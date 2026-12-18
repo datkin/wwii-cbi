@@ -1,0 +1,998 @@
+{
+"Alexandra Hospital": {
+"lat": 1.28644,
+"lon": 103.80122,
+"title": "Alexandra Hospital"
+},
+"Alor Setar": {
+"lat": 6.11833,
+"lon": 100.36944,
+"title": "Alor Setar"
+},
+"Andaman Islands": {
+"lat": 12.5,
+"lon": 92.75,
+"title": "Andaman Islands"
+},
+"Arau": {
+"lat": 6.43333,
+"lon": 100.26667,
+"title": "Arau"
+},
+"Ayer Hitam, Johor": null,
+"Bachok": {
+"lat": 6.0,
+"lon": 102.36667,
+"title": "Bachok District"
+},
+"Bagan Serai": {
+"lat": 5.01,
+"lon": 100.53,
+"title": "Bagan Serai"
+},
+"Bakri, Johor": {
+"lat": 2.05,
+"lon": 102.66667,
+"title": "Bukit Bakri"
+},
+"Baling": {
+"lat": 5.66667,
+"lon": 100.91667,
+"title": "Baling District"
+},
+"Bangkok": {
+"lat": 13.7525,
+"lon": 100.49417,
+"title": "Bangkok"
+},
+"Batu Gajah": {
+"lat": 4.78333,
+"lon": 101.06667,
+"title": "Batu Gajah"
+},
+"Batu Pahat": {
+"lat": 1.85222,
+"lon": 102.93722,
+"title": "Batu Pahat (town)"
+},
+"Beaufort, Sabah": {
+"lat": 5.34694,
+"lon": 115.74306,
+"title": "Beaufort, Malaysia"
+},
+"Bedong": {
+"lat": 5.73,
+"lon": 100.52,
+"title": "Bedong"
+},
+"Bekok": {
+"lat": 2.3,
+"lon": 103.13333,
+"title": "Bekok"
+},
+"Benut": {
+"lat": 1.63333,
+"lon": 103.26667,
+"title": "Benut"
+},
+"Bernam River": {
+"lat": 3.85,
+"lon": 100.81667,
+"title": "Bernam River"
+},
+"Beserah": {
+"lat": 3.91639,
+"lon": 103.365,
+"title": "Beserah"
+},
+"Besut District": {
+"lat": 5.58333,
+"lon": 102.5,
+"title": "Besut District"
+},
+"Betong": null,
+"Betong, Yala": null,
+"Borneo": {
+"lat": 0.0,
+"lon": 114.0,
+"title": "Borneo"
+},
+"Bukit Batok": {
+"lat": 1.35903,
+"lon": 103.76368,
+"title": "Bukit Batok"
+},
+"Bukit Gombak": {
+"lat": 1.36931,
+"lon": 103.75747,
+"title": "Bukit Gombak"
+},
+"Bukit Kayu Hitam": {
+"lat": 6.5097,
+"lon": 100.4204,
+"title": "Bukit Kayu Hitam"
+},
+"Bukit Mertajam": {
+"lat": 5.36547,
+"lon": 100.46066,
+"title": "Bukit Mertajam"
+},
+"Bukit Panjang": {
+"lat": 1.38083,
+"lon": 103.7625,
+"title": "Bukit Panjang"
+},
+"Bukit Timah": {
+"lat": 1.32941,
+"lon": 103.80208,
+"title": "Bukit Timah"
+},
+"Burma": {
+"lat": 21.0,
+"lon": 96.0,
+"title": "Myanmar"
+},
+"Butterworth, Penang": {
+"lat": 5.39417,
+"lon": 100.36639,
+"title": "Butterworth, Seberang Perai"
+},
+"Cam Ranh Bay": {
+"lat": 11.88889,
+"lon": 109.175,
+"title": "Cam Ranh Bay"
+},
+"Cape C\u00e0 Mau": {
+"lat": 8.62306,
+"lon": 104.71,
+"title": "Cape C\u00e0 Mau"
+},
+"Chaah": {
+"lat": 2.23333,
+"lon": 103.03333,
+"title": "Chaah"
+},
+"Changi": null,
+"Changkat Jong": null,
+"Changlun": {
+"lat": 6.4318,
+"lon": 100.43,
+"title": "Changlun"
+},
+"Chemor": {
+"lat": 4.71667,
+"lon": 101.11667,
+"title": "Chemor"
+},
+"Chenderiang": {
+"lat": 4.26667,
+"lon": 101.23333,
+"title": "Chenderiang"
+},
+"Chenderoh Dam": {
+"lat": 4.961,
+"lon": 100.9782,
+"title": "Chenderoh Power Station"
+},
+"Choa Chu Kang": {
+"lat": 1.38333,
+"lon": 103.75,
+"title": "Choa Chu Kang"
+},
+"Chukai": {
+"lat": 4.25,
+"lon": 103.41667,
+"title": "Chukai"
+},
+"C\u00f4n \u0110\u1ea3o": {
+"lat": 8.69306,
+"lon": 106.57667,
+"title": "C\u00f4n \u0110\u1ea3o"
+},
+"Dabong": {
+"lat": 5.3769,
+"lon": 102.0098,
+"title": "Dabong"
+},
+"Darwin, Northern Territory": {
+"lat": -12.43806,
+"lon": 130.84111,
+"title": "Darwin, Northern Territory"
+},
+"Dungun": {
+"lat": 4.75,
+"lon": 103.41667,
+"title": "Dungun District"
+},
+"Dutch East Indies": {
+"lat": -5.0,
+"lon": 120.0,
+"title": "Dutch East Indies"
+},
+"Egypt": {
+"lat": 30.03333,
+"lon": 31.21667,
+"title": "Egypt"
+},
+"Endau": {
+"lat": 2.65,
+"lon": 103.61667,
+"title": "Endau"
+},
+"Fort Canning Hill": {
+"lat": 1.29444,
+"lon": 103.84694,
+"title": "Fort Canning Hill"
+},
+"Fremantle": null,
+"Gambang": null,
+"Gambang, Pahang": {
+"lat": 3.71667,
+"lon": 103.1,
+"title": "Gambang, Pahang"
+},
+"Gemas": {
+"lat": 2.58333,
+"lon": 102.58333,
+"title": "Gemas"
+},
+"Gemencheh": {
+"lat": 2.08333,
+"lon": 102.07583,
+"title": "Gemencheh"
+},
+"Gerik": {
+"lat": 5.41667,
+"lon": 101.13333,
+"title": "Gerik"
+},
+"Gopeng": {
+"lat": 4.4717,
+"lon": 101.1654,
+"title": "Gopeng"
+},
+"Gua Musang": null,
+"Guangzhou": {
+"lat": 23.13,
+"lon": 113.26,
+"title": "Guangzhou"
+},
+"Gunung Pulai": null,
+"Gurun, Kedah": {
+"lat": 5.8202,
+"lon": 100.47732,
+"title": "Gurun, Kedah"
+},
+"Hainan": {
+"lat": 19.2,
+"lon": 109.7,
+"title": "Hainan"
+},
+"Hat Yai": {
+"lat": 7.01667,
+"lon": 100.46667,
+"title": "Hat Yai"
+},
+"Ho Chi Minh City": {
+"lat": 10.77556,
+"lon": 106.70194,
+"title": "Ho Chi Minh City"
+},
+"Honshu": {
+"lat": 36.0,
+"lon": 138.0,
+"title": "Honshu"
+},
+"Hutan Melintang": null,
+"India": {
+"lat": 28.61389,
+"lon": 77.20833,
+"title": "India"
+},
+"Ipoh": {
+"lat": 4.59722,
+"lon": 101.075,
+"title": "Ipoh"
+},
+"Istana (Singapore)": {
+"lat": 1.30778,
+"lon": 103.84306,
+"title": "The Istana"
+},
+"Isthmus of Kra": {
+"lat": 10.18333,
+"lon": 98.88333,
+"title": "Kra Isthmus"
+},
+"Japan": {
+"lat": 35.68333,
+"lon": 139.76667,
+"title": "Japan"
+},
+"Java": {
+"lat": -7.49167,
+"lon": 110.00444,
+"title": "Java"
+},
+"Jemaluang": {
+"lat": 2.28333,
+"lon": 103.86667,
+"title": "Jemaluang"
+},
+"Jementah": {
+"lat": 2.43333,
+"lon": 102.68333,
+"title": "Jementah"
+},
+"Jerlun": null,
+"Jitra": {
+"lat": 6.2644,
+"lon": 100.4202,
+"title": "Jitra"
+},
+"Johor": {
+"lat": 1.45556,
+"lon": 103.76111,
+"title": "Johor"
+},
+"Johor Bahru": {
+"lat": 1.45556,
+"lon": 103.76111,
+"title": "Johor Bahru"
+},
+"Johor-Singapore Causeway": null,
+"Jorak": null,
+"Jurong": {
+"lat": 1.34896,
+"lon": 103.71936,
+"title": "Jurong"
+},
+"Jurong River": {
+"lat": 1.3013,
+"lon": 103.7287,
+"title": "Sungei Jurong"
+},
+"Kahang": {
+"lat": 2.21389,
+"lon": 103.54028,
+"title": "Kahang"
+},
+"Kallang": {
+"lat": 1.31083,
+"lon": 103.86556,
+"title": "Kallang"
+},
+"Kampar, Perak": {
+"lat": 4.31278,
+"lon": 101.15325,
+"title": "Kampar, Perak"
+},
+"Kamunting": {
+"lat": 4.88333,
+"lon": 100.73333,
+"title": "Kamunting"
+},
+"Kangar": {
+"lat": 6.43333,
+"lon": 100.2,
+"title": "Kangar"
+},
+"Kawthaung": {
+"lat": 9.98333,
+"lon": 98.55,
+"title": "Kawthaung"
+},
+"Kedah": {
+"lat": 6.12833,
+"lon": 100.36278,
+"title": "Kedah"
+},
+"Kelantan": {
+"lat": 6.13333,
+"lon": 102.25,
+"title": "Kelantan"
+},
+"Kemaman": {
+"lat": 4.25,
+"lon": 103.16667,
+"title": "Kemaman District"
+},
+"Kepala Batas, Penang": {
+"lat": 5.51667,
+"lon": 100.41667,
+"title": "Kepala Batas, Seberang Perai"
+},
+"Keppel Harbour": {
+"lat": 1.26667,
+"lon": 103.83333,
+"title": "Keppel Harbour"
+},
+"Kerteh": {
+"lat": 4.525,
+"lon": 103.37222,
+"title": "Kerteh"
+},
+"Ketereh": {
+"lat": 5.95,
+"lon": 102.25,
+"title": "Ketereh"
+},
+"Kinta River": {
+"lat": 4.09444,
+"lon": 101.0125,
+"title": "Kinta River"
+},
+"Kluang": {
+"lat": 2.03361,
+"lon": 103.31944,
+"title": "Kluang"
+},
+"Kodiang": {
+"lat": 6.39444,
+"lon": 100.30417,
+"title": "Kodiang"
+},
+"Kota Bharu": {
+"lat": 6.13333,
+"lon": 102.25,
+"title": "Kota Bharu"
+},
+"Kota Kinabalu": {
+"lat": 5.975,
+"lon": 116.0725,
+"title": "Kota Kinabalu"
+},
+"Kota Tinggi": {
+"lat": 1.73333,
+"lon": 103.9,
+"title": "Kota Tinggi"
+},
+"Kranji": {
+"lat": 1.4228,
+"lon": 103.7504,
+"title": "Kranji"
+},
+"Kranji River": null,
+"Krian River": null,
+"Kuala Kangsar": {
+"lat": 4.76667,
+"lon": 100.93333,
+"title": "Kuala Kangsar (town)"
+},
+"Kuala Kedah": {
+"lat": 6.1,
+"lon": 100.3,
+"title": "Kuala Kedah"
+},
+"Kuala Ketil": {
+"lat": 5.6,
+"lon": 100.65,
+"title": "Kuala Ketil"
+},
+"Kuala Krai": {
+"lat": 5.53333,
+"lon": 102.2,
+"title": "Kuala Krai (town)"
+},
+"Kuala Lipis": {
+"lat": 4.18433,
+"lon": 102.05423,
+"title": "Kuala Lipis"
+},
+"Kuala Nerang": {
+"lat": 6.25,
+"lon": 100.6,
+"title": "Kuala Nerang"
+},
+"Kuala Terengganu": {
+"lat": 5.32917,
+"lon": 103.13611,
+"title": "Kuala Terengganu"
+},
+"Kuantan": {
+"lat": 3.81667,
+"lon": 103.33333,
+"title": "Kuantan"
+},
+"Kuching": {
+"lat": 1.5575,
+"lon": 110.34389,
+"title": "Kuching"
+},
+"Kudat": {
+"lat": 6.88333,
+"lon": 116.83333,
+"title": "Kudat"
+},
+"Kulai": {
+"lat": 1.66667,
+"lon": 103.6,
+"title": "Kulai"
+},
+"Labis": {
+"lat": 2.38194,
+"lon": 103.02,
+"title": "Labis"
+},
+"Lahad Datu": {
+"lat": 5.03,
+"lon": 118.34,
+"title": "Lahad Datu"
+},
+"Layang-Layang": null,
+"Layang-Layang, Johor": {
+"lat": 1.81667,
+"lon": 103.48333,
+"title": "Layang-Layang, Johor"
+},
+"Lenga": null,
+"Lenggong": {
+"lat": 5.06791,
+"lon": 100.97233,
+"title": "Lenggong"
+},
+"Lim Chu Kang": {
+"lat": 1.41667,
+"lon": 103.7,
+"title": "Lim Chu Kang"
+},
+"Lumut": null,
+"Lumut, Perak": {
+"lat": 4.233,
+"lon": 100.633,
+"title": "Lumut, Perak"
+},
+"Lutong": {
+"lat": 4.47229,
+"lon": 114.01086,
+"title": "Lutong"
+},
+"MacRitchie Reservoir": {
+"lat": 1.34361,
+"lon": 103.83111,
+"title": "MacRitchie Reservoir"
+},
+"Machang": null,
+"Machang, Kelantan": {
+"lat": 5.75,
+"lon": 102.25,
+"title": "Machang District"
+},
+"Malacca City": {
+"lat": 2.19444,
+"lon": 102.24861,
+"title": "Malacca City"
+},
+"Malaya": null,
+"Malim Nawar": {
+"lat": 4.35,
+"lon": 101.11667,
+"title": "Malim Nawar"
+},
+"Mandai": {
+"lat": 1.41167,
+"lon": 103.78639,
+"title": "Mandai"
+},
+"Maran, Pahang": {
+"lat": 3.58333,
+"lon": 102.76667,
+"title": "Maran (town)"
+},
+"Mawai": null,
+"Mawai, Johor": null,
+"Medan": {
+"lat": 3.58944,
+"lon": 98.67389,
+"title": "Medan"
+},
+"Mentakab": {
+"lat": 3.4846,
+"lon": 102.3503,
+"title": "Mentakab"
+},
+"Mersing": {
+"lat": 2.43333,
+"lon": 103.83333,
+"title": "Mersing"
+},
+"Muar": null,
+"Muar (town)": {
+"lat": 2.05,
+"lon": 102.56667,
+"title": "Muar (town)"
+},
+"Muar River": {
+"lat": 2.05,
+"lon": 102.56667,
+"title": "Muar River"
+},
+"Muda River": {
+"lat": 5.56667,
+"lon": 100.33333,
+"title": "Muda River"
+},
+"Nakhon Si Thammarat": {
+"lat": 8.43639,
+"lon": 99.96306,
+"title": "Nakhon Si Thammarat"
+},
+"Narathiwat": {
+"lat": 6.41667,
+"lon": 101.81667,
+"title": "Narathiwat"
+},
+"Negeri Sembilan": null,
+"Nibong Tebal": {
+"lat": 5.1695,
+"lon": 100.4785,
+"title": "Nibong Tebal"
+},
+"Old Ford Factory": null,
+"Padang Besar": null,
+"Padang Besar, Perlis": null,
+"Padang Rengas": {
+"lat": 4.76667,
+"lon": 100.85,
+"title": "Padang Rengas"
+},
+"Padang Terap District": {
+"lat": 6.25,
+"lon": 100.66667,
+"title": "Padang Terap District"
+},
+"Pahang": {
+"lat": 3.81667,
+"lon": 103.33333,
+"title": "Pahang"
+},
+"Palembang": {
+"lat": -2.98611,
+"lon": 104.75556,
+"title": "Palembang"
+},
+"Paloh": null,
+"Paloh, Johor": null,
+"Pangkor Island": {
+"lat": 4.22,
+"lon": 100.555,
+"title": "Pangkor Island"
+},
+"Parit Buntar": {
+"lat": 5.12056,
+"lon": 100.49056,
+"title": "Parit Buntar"
+},
+"Parit Jawa": {
+"lat": 1.95,
+"lon": 102.65,
+"title": "Parit Jawa"
+},
+"Parit Sulong": {
+"lat": 1.98167,
+"lon": 102.87833,
+"title": "Parit Sulong"
+},
+"Pasir Mas": {
+"lat": 6.03333,
+"lon": 102.13333,
+"title": "Pasir Mas (town)"
+},
+"Pasir Panjang": null,
+"Pasir Puteh": {
+"lat": 5.83333,
+"lon": 102.4,
+"title": "Pasir Puteh District"
+},
+"Pattani": null,
+"Paya Lebar": {
+"lat": 1.3533,
+"lon": 103.8937,
+"title": "Paya Lebar"
+},
+"Peirce Reservoir": null,
+"Pekan, Pahang": {
+"lat": 3.5,
+"lon": 103.41667,
+"title": "Pekan, Pahang"
+},
+"Penang Island": {
+"lat": 5.37,
+"lon": 100.26,
+"title": "Penang Island"
+},
+"Pengerang": {
+"lat": 1.36667,
+"lon": 104.11667,
+"title": "Pengerang"
+},
+"Pengkalan Hulu": {
+"lat": 5.70611,
+"lon": 100.99944,
+"title": "Pengkalan Hulu"
+},
+"Perak": {
+"lat": 4.6,
+"lon": 101.06667,
+"title": "Perak"
+},
+"Perak River": {
+"lat": 4.01667,
+"lon": 100.78333,
+"title": "Perak River"
+},
+"Perlis": {
+"lat": 6.43333,
+"lon": 100.2,
+"title": "Perlis"
+},
+"Pontian Kechil": {
+"lat": 1.47867,
+"lon": 103.38944,
+"title": "Pontian Kechil"
+},
+"Port Blair": {
+"lat": 11.66833,
+"lon": 92.73778,
+"title": "Port Blair"
+},
+"Port Moresby": {
+"lat": -9.47889,
+"lon": 147.14944,
+"title": "Port Moresby"
+},
+"Port Sudan": {
+"lat": 19.60194,
+"lon": 37.2075,
+"title": "Port Sudan"
+},
+"Port Weld": {
+"lat": 4.83811,
+"lon": 100.63081,
+"title": "Kuala Sepetang"
+},
+"Prachuap Khiri Khan": {
+"lat": 11.81667,
+"lon": 99.8,
+"title": "Prachuap Khiri Khan"
+},
+"Pulau Brani": {
+"lat": 1.26,
+"lon": 103.83333,
+"title": "Pulau Brani"
+},
+"Pulau Bukum": {
+"lat": 1.2339,
+"lon": 103.7656,
+"title": "Pulau Bukom"
+},
+"Pulau Tekong": {
+"lat": 1.40806,
+"lon": 104.05583,
+"title": "Pulau Tekong"
+},
+"Pulau Ubin": {
+"lat": 1.40944,
+"lon": 103.96,
+"title": "Pulau Ubin"
+},
+"Rengam": null,
+"Rengam, Johor": null,
+"Rengit": {
+"lat": 1.68056,
+"lon": 103.14722,
+"title": "Rengit"
+},
+"Sadao District": {
+"lat": 6.63861,
+"lon": 100.42389,
+"title": "Sadao district"
+},
+"Sandakan": {
+"lat": 5.83333,
+"lon": 118.11667,
+"title": "Sandakan"
+},
+"Sanggau": {
+"lat": 0.11944,
+"lon": 110.58889,
+"title": "Sanggau Regency"
+},
+"Sanya": {
+"lat": 18.25333,
+"lon": 109.50361,
+"title": "Sanya"
+},
+"Sarawak": {
+"lat": 1.5575,
+"lon": 110.34389,
+"title": "Sarawak"
+},
+"Sauk, Perak": null,
+"Seberang Perai": {
+"lat": 5.40832,
+"lon": 100.36955,
+"title": "Seberang Perai"
+},
+"Segamat": {
+"lat": 2.5,
+"lon": 102.91667,
+"title": "Segamat District"
+},
+"Selama": {
+"lat": 4.91667,
+"lon": 100.75,
+"title": "Larut, Matang and Selama District"
+},
+"Selangor": {
+"lat": 3.33333,
+"lon": 101.5,
+"title": "Selangor"
+},
+"Seletar Airport": {
+"lat": 1.41694,
+"lon": 103.86778,
+"title": "Seletar Airport"
+},
+"Senai": {
+"lat": 1.58333,
+"lon": 103.63333,
+"title": "Senai"
+},
+"Senggarang": null,
+"Sentosa": {
+"lat": 1.25011,
+"lon": 103.83093,
+"title": "Sentosa"
+},
+"Seria": {
+"lat": 4.61413,
+"lon": 114.33025,
+"title": "Seria"
+},
+"Shanghai": {
+"lat": 31.2325,
+"lon": 121.46917,
+"title": "Shanghai"
+},
+"Singapore": {
+"lat": 1.28333,
+"lon": 103.83333,
+"title": "Singapore"
+},
+"Singapore General Hospital": {
+"lat": 1.27867,
+"lon": 103.83436,
+"title": "Singapore General Hospital"
+},
+"Singkawang": {
+"lat": 0.9,
+"lon": 108.98333,
+"title": "Singkawang"
+},
+"Sitiawan": {
+"lat": 4.2168,
+"lon": 100.6978,
+"title": "Sitiawan"
+},
+"Skudai": {
+"lat": 1.53333,
+"lon": 103.66667,
+"title": "Skudai"
+},
+"Songkhla": {
+"lat": 7.20611,
+"lon": 100.59667,
+"title": "Songkhla"
+},
+"Sri Lanka": {
+"lat": 6.93333,
+"lon": 79.86667,
+"title": "Sri Lanka"
+},
+"Straits of Johor": {
+"lat": 1.44667,
+"lon": 103.75361,
+"title": "Straits of Johor"
+},
+"Sultan Abdul Halim Airport": {
+"lat": 6.19444,
+"lon": 100.40083,
+"title": "Sultan Abdul Halim Airport"
+},
+"Sultan Ismail Petra Airport": {
+"lat": 6.16726,
+"lon": 102.29221,
+"title": "Sultan Ismail Petra Airport"
+},
+"Sumatra": {
+"lat": 0.0,
+"lon": 102.0,
+"title": "Sumatra"
+},
+"Sungai Kolok": {
+"lat": 6.03333,
+"lon": 101.96667,
+"title": "Su-ngai Kolok"
+},
+"Sungai Petani": {
+"lat": 5.65,
+"lon": 100.5,
+"title": "Sungai Petani"
+},
+"Sungai Siput": {
+"lat": 4.82,
+"lon": 101.07,
+"title": "Sungai Siput"
+},
+"Surat Thani": {
+"lat": 9.13972,
+"lon": 99.33056,
+"title": "Surat Thani"
+},
+"Sydney": {
+"lat": -33.86778,
+"lon": 151.21,
+"title": "Sydney"
+},
+"Taiping, Perak": {
+"lat": 4.85,
+"lon": 100.73333,
+"title": "Taiping, Perak"
+},
+"Taiwan": {
+"lat": 25.06667,
+"lon": 121.51667,
+"title": "Taiwan"
+},
+"Tanah Merah": null,
+"Tanah Merah, Kelantan": null,
+"Tawau": {
+"lat": 4.25833,
+"lon": 117.89444,
+"title": "Tawau"
+},
+"Tebrau": {
+"lat": 1.53333,
+"lon": 103.75,
+"title": "Tebrau"
+},
+"Temoh": null,
+"Tengah Air Base": {
+"lat": 1.3875,
+"lon": 103.70833,
+"title": "Tengah Air Base"
+},
+"Terengganu": {
+"lat": 5.32917,
+"lon": 103.13611,
+"title": "Terengganu"
+},
+"Thailand": {
+"lat": 13.8,
+"lon": 100.55,
+"title": "Thailand"
+},
+"Upper Seletar Reservoir": {
+"lat": 1.40111,
+"lon": 103.80389,
+"title": "Upper Seletar Reservoir"
+},
+"West Kalimantan": {
+"lat": 0.0,
+"lon": 110.5,
+"title": "West Kalimantan"
+},
+"Woodlands": null,
+"Woodlands, Singapore": {
+"lat": 1.43627,
+"lon": 103.78671,
+"title": "Woodlands, Singapore"
+},
+"Yala": null,
+"Yong Peng": {
+"lat": 2.0,
+"lon": 103.06667,
+"title": "Yong Peng"
+}
+}

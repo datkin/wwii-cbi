@@ -1,0 +1,168 @@
+{"r":"loss","src":"wig14","s":[121],"u":"civilians","sd":"C","cat":"killed","n":600,"nq":"exact","b":"stated","c":"m","note":"Singapore Island civilians during January 1942, air attacks"}
+{"r":"loss","src":"wig14","s":[121],"u":"civilians","sd":"C","cat":"wounded","n":1512,"nq":"exact","b":"stated","c":"m","note":"'injured'; Singapore civilians during January"}
+{"r":"cmd","src":"wig14","s":[147,148],"d":"1941-12-31","u":"Civil Defence","sd":"C","who":"Brigadier I . Simson","ev":"assumed","b":"stated","c":"m","note":"appointed Director-General of Civil Defence on recommendation of Mr Duff Cooper"}
+{"r":"air","src":"wig14","s":[163],"sd":"J","tgt":"the island' s four airfields","pl":"the island","ac":[27,54],"typ":"bombers escorted by fighters","eff":"none_stated","b":"stated","c":"m","note":"two and sometimes three raids daily during latter half of January; formations of 27 to 54 bombers"}
+{"r":"mv","src":"wig14","s":[166],"t":"by the end of the month","u":"the whole of the surviving bomber force","sd":"C","to":"bases in southern Sumatra","kind":"withdraw","b":"stated","c":"m","note":"end of January; no day"}
+{"r":"ord","src":"wig14","s":[167,168],"d":"1942-01-30","by":"General Wavell","act":"withdraw","b":"stated","c":"m","note":"further withdrawals of aircraft from the island; no unit named"}
+{"r":"pos","src":"wig14","s":[167,168],"d":"1942-01-30","u":"eight Hurricanes","sd":"C","pl":"the island","rel":"at","b":"stated","c":"m","note":"left after Wavell's orders"}
+{"r":"pos","src":"wig14","s":[167,168],"d":"1942-01-30","u":"six Buffaloes","sd":"C","pl":"the island","rel":"at","b":"stated","c":"m","note":"left after Wavell's orders"}
+{"r":"pos","src":"wig14","s":[169],"d":"1942-01-29","u":"The main body of the 18th British Division","sd":"C","pl":"Singapore","rel":"at","b":"stated","c":"h"}
+{"r":"pos","src":"wig14","s":[169],"d":"1942-01-29","u":"53rd Brigade","pu":"the 18th British Division","sd":"C","pl":"Singapore","rel":"at","post":"reserve","b":"stated","c":"m","note":"taken into command reserve"}
+{"r":"pos","src":"wig14","s":[169,170],"d":"1942-02-05","u":"Its machine-gun and reconnaissance battalions","pu":"the 18th British Division","sd":"C","pl":"Singapore","rel":"at","b":"stated","c":"m","note":"arrived 5th February"}
+{"r":"ud","src":"wig14","s":[171],"u":"all the troops","sd":"C","men":85000,"nq":"approx","post":"garrison","b":"approx","c":"h","note":"total on Singapore Island: troops withdrawn from mainland, arrived from overseas, garrison"}
+{"r":"ud","src":"wig14","s":[171],"u":"all the troops","sd":"C","b":"approx","c":"h","cond":"about 15,000 in base, administrative and non-combatant duties"}
+{"r":"cmd","src":"wig14","s":[173],"u":"","sd":"C","who":"Percival","ev":"assumed","b":"stated","c":"m","note":"'Operational command was assumed by Percival' on Singapore Island; no day"}
+{"r":"x","src":"wig14","s":[174,177],"kind":"stats","sd":"C","txt":"infantry 45 battalions: 21 Indian, 13 UK, 6 Australian, 2 Malay, 3 SSVF; plus 3 machine-gun and a reconnaissance battalion","b":"stated","c":"m"}
+{"r":"ud","src":"wig14","s":[179],"u":"one of the Indian battalions","sd":"C","cond":"up to numerical strength","b":"stated","c":"m"}
+{"r":"ud","src":"wig14","s":[179],"u":"three","pu":"the 44th Brigade","sd":"C","cond":"recently arrived, semi-trained","b":"stated","c":"m"}
+{"r":"ud","src":"wig14","s":[179],"u":"nine","sd":"C","cond":"hastily reorganised with large intake of raw recruits","b":"stated","c":"m"}
+{"r":"ud","src":"wig14","s":[179],"u":"four","sd":"C","cond":"being re-formed, far from fit for action","b":"stated","c":"m"}
+{"r":"ud","src":"wig14","s":[180],"u":"Six of the United Kingdom battalions","pu":"the 54th and 55th Brigadesof the 18th Division","sd":"C","cond":"had only just landed in Malaya","b":"stated","c":"m"}
+{"r":"ud","src":"wig14","s":[180],"u":"the other seven battalions","sd":"C","cond":"under-manned","b":"stated","c":"m"}
+{"r":"ud","src":"wig14","s":[181],"u":"three","sd":"C","cond":"drawn heavily on recently-arrived, practically-untrained recruits","b":"stated","c":"m"}
+{"r":"ud","src":"wig14","s":[182],"u":"The Malay battalions","sd":"C","cond":"had not been in action","b":"stated","c":"m"}
+{"r":"ud","src":"wig14","s":[182],"u":"the Straits Settlements Volunteers","sd":"C","cond":"only sketchily trained","b":"stated","c":"m"}
+{"r":"ud","src":"wig14","s":[187,188],"u":"the three divisions they had on the mainland","sd":"J","men":60000,"nq":"approx","b":"estimated","c":"m","note":"Percival estimated they could deploy about 60,000 against the island"}
+{"r":"oob","src":"wig14","s":[217,218],"u":"one 15-inch","sd":"C","par":"two fire commands","rel":"part_of","b":"stated","c":"m","note":"each command had one"}
+{"r":"oob","src":"wig14","s":[217,218],"u":"one 9 .2-inch battery","sd":"C","par":"two fire commands","rel":"part_of","b":"stated","c":"m","note":"each command had one"}
+{"r":"oob","src":"wig14","s":[217,218],"u":"a number of 6-inch batteries","sd":"C","par":"two fire commands","rel":"part_of","b":"stated","c":"m","note":"each command had a number"}
+{"r":"ud","src":"wig14","s":[222,226],"u":"anti-aircraft guns","sd":"C","guns":152,"loc":"Keppel Harbour, and the airfields","b":"stated","c":"m","note":"available at the beginning of February"}
+{"r":"ord","src":"wig14","s":[237],"d":"1942-01-23","by":"Percival","to":"formation commanders","act":"hold","pl":"small defended localities to cover known approaches","b":"stated","c":"m","note":"secret letter outlining defence plan; no beach defence on northern and western shores"}
+{"r":"oob","src":"wig14","s":[248],"u":"III Indian Corps","sd":"C","par":"Northern Area","rel":"part_of","b":"stated","c":"m","note":"forces allotted to the area; Changi (exclusive) to the Pipe-line (exclusive)"}
+{"r":"oob","src":"wig14","s":[248],"u":"11th Indian and 18th British Divisions","sd":"C","par":"III Indian Corps","rel":"part_of","b":"stated","c":"h"}
+{"r":"oob","src":"wig14","s":[250],"u":"8th Australian Division","sd":"C","par":"Western Area","rel":"part_of","b":"stated","c":"m","note":"forces allotted; Pipe-line (inclusive) to the Sungei Jurong (exclusive)"}
+{"r":"oob","src":"wig14","s":[250],"u":"44th Indian Brigade","sd":"C","par":"Western Area","rel":"part_of","b":"stated","c":"m"}
+{"r":"oob","src":"wig14","s":[252],"u":"Fixed Defences","sd":"C","par":"Southern Area","rel":"part_of","b":"stated","c":"m","note":"Sungei Jurong (inclusive) to Changi (inclusive)"}
+{"r":"oob","src":"wig14","s":[252],"u":"1st and 2nd Malaya Infantry Brigades","sd":"C","par":"Southern Area","rel":"part_of","b":"stated","c":"m"}
+{"r":"oob","src":"wig14","s":[252],"u":"Straits Settlement Volunteer Force","sd":"C","par":"Southern Area","rel":"part_of","b":"stated","c":"m"}
+{"r":"oob","src":"wig14","s":[252],"u":"Fortress Troops","sd":"C","par":"Southern Area","rel":"part_of","b":"stated","c":"m"}
+{"r":"pos","src":"wig14","s":[256],"u":"the 12th Indian Brigade","sd":"C","post":"reserve","b":"stated","c":"m","note":"small central reserve held by Percival; plan, comprised only two battalions"}
+{"r":"oob","src":"wig14","s":[256,257],"u":"the Argylls","sd":"C","par":"the 12th Indian Brigade","rel":"part_of","b":"stated","c":"m"}
+{"r":"oob","src":"wig14","s":[256,257],"u":"the 4/19th Hyderabad","sd":"C","par":"the 12th Indian Brigade","rel":"part_of","b":"stated","c":"m"}
+{"r":"ud","src":"wig14","s":[257],"u":"the Argylls","sd":"C","men":400,"b":"stated","c":"h"}
+{"r":"ud","src":"wig14","s":[257],"u":"marines","pu":"the Argylls","sd":"C","men":150,"ocr":1,"raw":"15 0","b":"stated","c":"m"}
+{"r":"ud","src":"wig14","s":[257],"u":"the 4/19th Hyderabad","sd":"C","men":400,"cond":"most semi-trained","b":"stated","c":"h"}
+{"r":"ord","src":"wig14","s":[258],"to":"Commanders of the Northern and Western Areas","act":"hold","b":"stated","c":"m","note":"each to hold an infantry battalion at an hour's notice at night to support other areas"}
+{"r":"ord","src":"wig14","s":[259],"by":"Percival","to":"Dalforce","act":"form","b":"stated","c":"l","note":"arranged to expand rapidly the force of Chinese irregulars"}
+{"r":"oob","src":"wig14","s":[262,273],"u":"one undermanned brigade (the 8th)","pu":"the 9th Indian Division","sd":"C","par":"11th Indian Division","rel":"part_of","b":"stated","c":"m","note":"'taken into the 11th Indian ... Division' (split by footnote)"}
+{"r":"ord","src":"wig14","s":[274],"to":"Detachments from Dalforce","act":"hold","pl":"swamp areas where landings might occur","b":"stated","c":"m","note":"allotted to area commanders to patrol"}
+{"r":"ord","src":"wig14","s":[275],"to":"Such craft as the navy could muster","act":"hold","pl":"the sea approaches","b":"stated","c":"m","note":"to patrol; based on Keppel Harbour"}
+{"r":"pos","src":"wig14","s":[276],"u":"The sole remaining air squadron","sd":"C","pl":"the Kallang civil airport","rel":"at","b":"stated","c":"m"}
+{"r":"ord","src":"wig14","s":[276],"to":"The sole remaining air squadron","act":"support","b":"stated","c":"m","note":"cooperate with ground defences against attacks and spot Japanese concentrations"}
+{"r":"pos","src":"wig14","s":[277],"u":"Operational headquarters of Malaya Command","sd":"C","pl":"Sime road","rel":"at","b":"stated","c":"m"}
+{"r":"pos","src":"wig14","s":[277],"u":"Navy and Air Force headquarters","sd":"C","pl":"Sime road","rel":"at","b":"stated","c":"m"}
+{"r":"pos","src":"wig14","s":[277],"u":"Malaya Command administrative headquarters","sd":"C","pl":"Fort Canning","rel":"at","b":"stated","c":"m"}
+{"r":"dem","src":"wig14","s":[285],"obj":"installation","pl":"the naval base","by":"the navy","sd":"C","eff":"partial","b":"stated","c":"m","note":"'abandoned by the navy, and was being demolished' on withdrawal to the island"}
+{"r":"oob","src":"wig14","s":[315],"u":"five field artillery regiments","sd":"C","par":"the Northern Area","rel":"attached","b":"stated","c":"m","note":"artillery allotted"}
+{"r":"oob","src":"wig14","s":[315],"u":"two anti-tank regiments","sd":"C","par":"the Northern Area","rel":"attached","b":"stated","c":"m"}
+{"r":"oob","src":"wig14","s":[315],"u":"one mountain regiment","sd":"C","par":"the Northern Area","rel":"attached","b":"stated","c":"m"}
+{"r":"oob","src":"wig14","s":[315],"u":"three fixed batteries","sd":"C","par":"the Northern Area","rel":"attached","b":"stated","c":"m"}
+{"r":"oob","src":"wig14","s":[315],"u":"three field artillery regiments","sd":"C","par":"the Western Area","rel":"attached","b":"stated","c":"m","note":"received eventually"}
+{"r":"oob","src":"wig14","s":[315],"u":"three anti-tank batteries","sd":"C","par":"the Western Area","rel":"attached","b":"stated","c":"m"}
+{"r":"oob","src":"wig14","s":[315],"u":"one fixed battery","sd":"C","par":"the Western Area","rel":"attached","b":"stated","c":"m"}
+{"r":"oob","src":"wig14","s":[315,316],"u":"one field regiment","sd":"C","par":"The Southern Area","rel":"attached","b":"stated","c":"m"}
+{"r":"oob","src":"wig14","s":[315,316,318],"u":"one anti-tank battery","sd":"C","par":"The Southern Area","rel":"attached","b":"stated","c":"m"}
+{"r":"cmd","src":"wig14","s":[323],"u":"the 6th/15th Indian Brigade","sd":"C","who":"Lieut-Colonel Coates","ev":"assumed","b":"stated","c":"h","note":"in place of Brigadier Challen, missing since the brigade was dispersed on the west coast"}
+{"r":"oob","src":"wig14","s":[323,324],"u":"the British Battalion","sd":"C","par":"the 6th/15th Indian Brigade","rel":"part_of","b":"stated","c":"h"}
+{"r":"oob","src":"wig14","s":[323,324],"u":"the Jat Battalion","sd":"C","par":"the 6th/15th Indian Brigade","rel":"part_of","b":"stated","c":"h"}
+{"r":"oob","src":"wig14","s":[324],"u":"2/ and 4/Jat","sd":"C","par":"the Jat Battalion","rel":"amalgamated","b":"stated","c":"m"}
+{"r":"oob","src":"wig14","s":[323,324],"u":"3/16th Punjab","sd":"C","par":"the 6th/15th Indian Brigade","rel":"part_of","b":"stated","c":"h"}
+{"r":"cmd","src":"wig14","s":[325],"u":"the 8th Indian Brigade","sd":"C","who":"Colonel Trott","ev":"assumed","b":"stated","c":"h","note":"given command"}
+{"r":"oob","src":"wig14","s":[325],"u":"the 1/13th Frontier Force Rifles","sd":"C","par":"the 8th Indian Brigade","rel":"part_of","b":"stated","c":"h"}
+{"r":"oob","src":"wig14","s":[325],"u":"2/10th Baluch","sd":"C","par":"the 8th Indian Brigade","rel":"part_of","b":"stated","c":"h"}
+{"r":"oob","src":"wig14","s":[325],"u":"two companies of Bahawalpur Infantry","sd":"C","par":"the 8th Indian Brigade","rel":"part_of","b":"stated","c":"h"}
+{"r":"oob","src":"wig14","s":[325],"u":"the Garhwal Battalion","sd":"C","par":"the 8th Indian Brigade","rel":"part_of","b":"stated","c":"h"}
+{"r":"oob","src":"wig14","s":[325],"u":"2nd and 5th Royal Garhwal Rifles","sd":"C","par":"the Garhwal Battalion","rel":"amalgamated","b":"stated","c":"h","note":"Garhwal Battalion formed from survivors and reinforcements"}
+{"r":"x","src":"wig14","s":[326],"kind":"status","u":"the 2/29th","sd":"C","txt":"took in 500 reinforcements after depletion at Muar","b":"stated","c":"m"}
+{"r":"x","src":"wig14","s":[326],"kind":"status","u":"the 2/ 19th","sd":"C","txt":"370 reinforcements went into the battalion","b":"stated","c":"m"}
+{"r":"x","src":"wig14","s":[327],"kind":"status","u":"The 2/ 18th","sd":"C","txt":"received ninety men to replace its losses on the east coast","b":"stated","c":"m"}
+{"r":"cmd","src":"wig14","s":[336],"d":"1942-01-25","u":"the 2/29th","sd":"C","who":"Major Pond","ev":"assumed","b":"stated","c":"h"}
+{"r":"pos","src":"wig14","s":[352],"u":"The 27th Brigade","sd":"C","pl":"the Causeway sector","rel":"in_area","b":"stated","c":"h"}
+{"r":"pos","src":"wig14","s":[352],"u":"the 22nd Brigade","sd":"C","pl":"the Sungei Berih","rel":"toward","b":"stated","c":"h"}
+{"r":"pos","src":"wig14","s":[353],"u":"the 2/29th Battalion","sd":"C","pl":"the Causeway sector","rel":"in_area","post":"reserve","b":"stated","c":"m","note":"to be retained; regarded as a divisional reserve"}
+{"r":"pos","src":"wig14","s":[355],"u":"The 44th Indian Brigade","sd":"C","pl":"the south-west sector","rel":"in_area","b":"stated","c":"m","note":"allotted; coastline from the Berih to the Jurong"}
+{"r":"oob","src":"wig14","s":[357],"u":"2/26th","sd":"C","par":"27th Australian Brigade","rel":"part_of","b":"stated","c":"h"}
+{"r":"oob","src":"wig14","s":[357],"u":"2/29th","sd":"C","par":"27th Australian Brigade","rel":"part_of","b":"stated","c":"h"}
+{"r":"oob","src":"wig14","s":[357],"u":"2/30th Battalions","sd":"C","par":"27th Australian Brigade","rel":"part_of","b":"stated","c":"h"}
+{"r":"oob","src":"wig14","s":[357],"u":"13th Anti-tank Battery","sd":"C","par":"27th Australian Brigade","rel":"under_command","b":"stated","c":"h"}
+{"r":"oob","src":"wig14","s":[357],"u":"2/12th Field Company","sd":"C","par":"27th Australian Brigade","rel":"under_command","b":"stated","c":"h"}
+{"r":"oob","src":"wig14","s":[357],"u":"\"B\" Company 2/4th Machine Gun Battalion","sd":"C","par":"27th Australian Brigade","rel":"under_command","b":"stated","c":"h"}
+{"r":"oob","src":"wig14","s":[357],"u":"2/9th Field Ambulance","sd":"C","par":"27th Australian Brigade","rel":"under_command","b":"stated","c":"h"}
+{"r":"oob","src":"wig14","s":[357],"u":"2/10th Field Regiment, less one battery","sd":"C","par":"27th Australian Brigade","rel":"support","b":"stated","c":"h"}
+{"r":"oob","src":"wig14","s":[358],"u":"2/18th","sd":"C","par":"22nd Australian Brigade","rel":"part_of","b":"stated","c":"h"}
+{"r":"oob","src":"wig14","s":[358],"u":"2/19th","sd":"C","par":"22nd Australian Brigade","rel":"part_of","b":"stated","c":"h"}
+{"r":"oob","src":"wig14","s":[358],"u":"2/20th Battalions","sd":"C","par":"22nd Australian Brigade","rel":"part_of","b":"stated","c":"h"}
+{"r":"oob","src":"wig14","s":[358],"u":"15th Anti-tank Battery","sd":"C","par":"22nd Australian Brigade","rel":"under_command","b":"stated","c":"h"}
+{"r":"oob","src":"wig14","s":[358],"u":"2/10th Field Company","sd":"C","par":"22nd Australian Brigade","rel":"under_command","b":"stated","c":"h"}
+{"r":"oob","src":"wig14","s":[358],"u":"\"D\" Company 2/4th Machine Gun Battalion","sd":"C","par":"22nd Australian Brigade","rel":"under_command","b":"stated","c":"h"}
+{"r":"oob","src":"wig14","s":[358],"u":"2/10th Field Ambulance","sd":"C","par":"22nd Australian Brigade","rel":"under_command","b":"stated","c":"h"}
+{"r":"oob","src":"wig14","s":[358],"u":"2/15th Field Regiment, less one battery","sd":"C","par":"22nd Australian Brigade","rel":"support","b":"stated","c":"h"}
+{"r":"oob","src":"wig14","s":[359],"u":"6/1st","sd":"C","par":"44th Indian Brigade","rel":"part_of","b":"stated","c":"h"}
+{"r":"oob","src":"wig14","s":[359],"u":"7/8th","sd":"C","par":"44th Indian Brigade","rel":"part_of","b":"stated","c":"h"}
+{"r":"oob","src":"wig14","s":[359],"u":"6/14th Punjab Regiments","sd":"C","par":"44th Indian Brigade","rel":"part_of","b":"stated","c":"h"}
+{"r":"oob","src":"wig14","s":[359],"u":"16th Anti-tank Battery","sd":"C","par":"44th Indian Brigade","rel":"under_command","b":"stated","c":"h"}
+{"r":"oob","src":"wig14","s":[359],"u":"a field company of Indian Sappers and Miners","sd":"C","par":"44th Indian Brigade","rel":"under_command","b":"stated","c":"h"}
+{"r":"oob","src":"wig14","s":[359],"u":"\"C\" Company 2/4th Machine Gun Battalion","sd":"C","par":"44th Indian Brigade","rel":"under_command","b":"stated","c":"h"}
+{"r":"oob","src":"wig14","s":[359],"u":"19th Battery 2/10th Field Regiment","sd":"C","par":"44th Indian Brigade","rel":"support","b":"stated","c":"h"}
+{"r":"oob","src":"wig14","s":[359],"u":"65th Battery 2/15th Field Regiment","sd":"C","par":"44th Indian Brigade","rel":"support","b":"stated","c":"h"}
+{"r":"pos","src":"wig14","s":[361],"u":"Bennett's headquarters","sd":"C","pl":"Hillview Estate, on Jurong road","rel":"at","b":"stated","c":"h"}
+{"r":"pos","src":"wig14","s":[373,374],"u":"the 2/30th Battalion","sd":"C","pl":"the entrance to the Causeway","rel":"at","b":"stated","c":"h","note":"placed by Maxwell"}
+{"r":"pos","src":"wig14","s":[373,374],"u":"the 2/26th","sd":"C","pl":"the left of this position, covering the coast and the area near the mouth of the Kranji","rel":"near","post":"cover","b":"stated","c":"h","note":"placed by Maxwell"}
+{"r":"pos","src":"wig14","s":[376,377],"u":"\"B\"","pu":"The 2/26th Battalion","sd":"C","pl":"north of the Kranji road","rel":"north_of","b":"stated","c":"h"}
+{"r":"pos","src":"wig14","s":[376,377],"u":"\"A\"","pu":"The 2/26th Battalion","sd":"C","pl":"\"B \" Company' s left","rel":"at","b":"stated","c":"m"}
+{"r":"pos","src":"wig14","s":[376,378],"u":"\"C\" Company","pu":"The 2/26th Battalion","sd":"C","pl":"the area of the junction of the Kranji road and the railway","rel":"at","b":"stated","c":"h"}
+{"r":"pos","src":"wig14","s":[376,379],"u":"\" D \" Company","pu":"The 2/26th Battalion","sd":"C","pl":"near where the Kranji road met the trunk road","rel":"near","post":"reserve","b":"stated","c":"h"}
+{"r":"pos","src":"wig14","s":[383],"u":"The 60th Battery","sd":"C","pl":"about a mile and a half east of Mandai Road village","rel":"at","b":"stated","c":"h"}
+{"r":"oob","src":"wig14","s":[383],"u":"The 60th Battery","sd":"C","par":"the 2/30th Battalion","rel":"support","b":"stated","c":"h"}
+{"r":"pos","src":"wig14","s":[383],"u":"the 20th Battery","sd":"C","pl":"west of Yew Tee village","rel":"west_of","b":"stated","c":"h"}
+{"r":"oob","src":"wig14","s":[383],"u":"the 20th Battery","sd":"C","par":"the 2/26th Battalion","rel":"support","b":"stated","c":"h"}
+{"r":"pos","src":"wig14","s":[384],"u":"Brigade headquarters","sd":"C","pl":"the Singapore Dairy Farm","rel":"at","b":"stated","c":"m","note":"27th Brigade (Causeway sector), by context; east of the trunk road"}
+{"r":"pos","src":"wig14","s":[385],"u":"the 28th Indian Brigade","sd":"C","pl":"immediately to the right (east) of the Causeway sector","rel":"east_of","b":"stated","c":"h"}
+{"r":"pos","src":"wig14","s":[388],"u":"2/20th","sd":"C","pl":"the Kranji to near the Sungei Sarimbun","rel":"along","b":"stated","c":"h","note":"placed by Taylor; frontage 8,000 yards"}
+{"r":"oob","src":"wig14","s":[388],"u":"a company of Dalforce","sd":"C","par":"2/20th","rel":"under_command","b":"stated","c":"h"}
+{"r":"pos","src":"wig14","s":[388],"u":"the 2/18th","sd":"C","pl":"from this point to the Sungei Murai","rel":"along","b":"stated","c":"h","note":"placed by Taylor"}
+{"r":"pos","src":"wig14","s":[388,402],"u":"the 2/19th Battalion","sd":"C","pl":"from the Murai to the Sungei Berth and the Choa Chu Kang road","rel":"along","b":"stated","c":"h","note":"placed by Taylor"}
+{"r":"ord","src":"wig14","s":[403],"to":"each battalion","act":"hold","pl":"its headquarters area","b":"stated","c":"m","note":"to hold one company in reserve; 22nd Brigade left without reserve battalion"}
+{"r":"pos","src":"wig14","s":[387,404],"u":"Brigade headquarters","sd":"C","pl":"a little south of Ama Keng village","rel":"south_of","b":"stated","c":"m","note":"22nd Brigade"}
+{"r":"pos","src":"wig14","s":[405],"u":"The Jind Infantry Regiment","sd":"C","pl":"the near-by Tengah airfield","rel":"at","b":"stated","c":"h","post":"garrison"}
+{"r":"oob","src":"wig14","s":[405],"u":"The Jind Infantry Regiment","sd":"C","par":"Taylor","rel":"under_command","b":"stated","c":"h"}
+{"r":"pos","src":"wig14","s":[406,407],"u":"The 6/ 14th Punjab","sd":"C","pl":"the right","rel":"at","b":"stated","c":"h","post":"defend"}
+{"r":"pos","src":"wig14","s":[406,407],"u":"the 6/1st","sd":"C","pl":"the centre","rel":"at","b":"stated","c":"h","post":"defend"}
+{"r":"pos","src":"wig14","s":[406,407],"u":"the 7/8th","sd":"C","pl":"the left","rel":"at","b":"stated","c":"h","post":"defend","note":"facing south"}
+{"r":"pos","src":"wig14","s":[406],"u":"two companies","sd":"C","pl":"","rel":"at","b":"stated","c":"m","post":"reserve","pu":"his three battalions","note":"Ballentine held two companies in reserve"}
+{"r":"air","src":"wig14","s":[410],"t":"early days of February","sd":"J","tgt":"the island ' s airfields","pl":"the island","typ":"bombers","eff":"delay","b":"stated","c":"m","note":"difficult to operate remaining aircraft"}
+{"r":"x","src":"wig14","s":[418],"kind":"supply","u":"","sd":"C","txt":"ammunition ration plan: 25-pounders 12 rounds a day, 18-pounders 25, 4 .5-inch howitzers 29","b":"stated","c":"m"}
+{"r":"x","src":"wig14","s":[419],"d":"1942-02-04","kind":"supply","u":"Malaya Command","sd":"C","txt":"ruled ammunition allocations not transferable from gun to gun nor accumulative","b":"stated","c":"m"}
+{"r":"ord","src":"wig14","s":[427],"by":"Bennett","to":"the artillery","act":"deny","pl":"the town","b":"stated","c":"m","note":"not to fire on Johore administration building town unless enemy presence proved"}
+{"r":"ord","src":"wig14","s":[429],"act":"deny","pl":"a defined area along the Sungei Tebrau","b":"stated","c":"m","note":"no firing, to let 22nd Indian Brigade survivors pass"}
+{"r":"ord","src":"wig14","s":[430],"to":"the forward artillery observation posts and the Pasir Laba fort","act":"hold","b":"stated","c":"m","note":"not to challenge or engage craft under 100 feet long"}
+{"r":"oob","src":"wig14","s":[433],"u":"The Pasir Laba fort","sd":"C","par":"Western Area Headquarters","rel":"under_command","b":"stated","c":"h"}
+{"r":"oob","src":"wig14","s":[433],"u":"a company of the Malay Regiment","sd":"C","par":"The Pasir Laba fort","rel":"part_of","b":"stated","c":"m","note":"for its local defence"}
+{"r":"oob","src":"wig14","s":[436],"u":"the 2/ 10th and 2/ 15th Field Regiments","sd":"C","par":"Callaghan","rel":"support","b":"stated","c":"m","note":"remain in support, controlled directly by Callaghan; Bennett concurred"}
+{"r":"ord","src":"wig14","s":[441],"d":"1942-02-02","to":"the two regiments","act":"form","b":"stated","c":"m","note":"one extra troop each, 'G' Troop, with six surplus 4 .5-inch howitzers"}
+{"r":"x","src":"wig14","s":[447,448],"kind":"supply","u":"the 27th Brigade","sd":"C","pl":"the naval base","txt":"received clothing, tinned food, tobacco, telephone hand-sets, signal cable and beer from stores left by the navy","b":"stated","c":"m"}
+{"r":"ord","src":"wig14","s":[453],"by":"Bennett","to":"Australian patrols","act":"move","pl":"the mainland","b":"stated","c":"m","note":"to cross the Strait at night and reconnoitre a day or more"}
+{"r":"ord","src":"wig14","s":[455,457],"d":"1942-02-03","to":"companies and mortar units in the sector","act":"hold","pl":"second and third positions","b":"stated","c":"l","note":"ordered to prepare second and third positions; 27th Brigade sector"}
+{"r":"ord","src":"wig14","s":[463,464],"d":"1942-02-03","dq":"ctx","by":"Bennett","to":"Major Robertson, of the 2/20th Battalion","act":"form","b":"stated","c":"m","note":"Special Reserve Battalion from surplus ASC and ordnance men and 2/4th MG Bn reinforcements"}
+{"r":"pos","src":"wig14","s":[468,470],"u":"\"D\" Company","pu":"the 2/19th Battalion","sd":"C","pl":"Tom Vincent's headquarters","rel":"at","b":"quoted","c":"m","note":"coastal positions near the Sungei Berih; diary of 2/19th officer, no day"}
+{"r":"pos","src":"wig14","s":[468,474],"u":"\"B\" Company","pu":"the 2/19th Battalion","sd":"C","pl":"Dick Keegan","rel":"at","b":"quoted","c":"m","note":"at his headquarters; further north of D Company; no day"}
+{"r":"mv","src":"wig14","s":[505],"u":"the air force","sd":"C","fr":"Tengah airfield","kind":"withdraw","b":"stated","c":"m","note":"airfield abandoned after shelling and bombing; early February, no day"}
+{"r":"eng","src":"wig14","s":[528],"id":"wgm08-w1","d":"1942-02-05","att":["the Japanese"],"def":["the 18th Division"],"pl":"the 18th Division' s part of the Northern Area","rel":"in_area","out":"unclear","tac":["arty"],"b":"stated","c":"m","note":"heavy bombardment and movements opposite on mainland"}
+{"r":"eng","src":"wig14","s":[528,529],"id":"wgm08-w2","d":"1942-02-05","att":["the Japanese"],"pl":"Government House","rel":"at","out":"unclear","tac":["arty"],"b":"stated","c":"m","note":"long-range gun shelled Government House"}
+{"r":"air","src":"wig14","s":[529],"d":"1942-02-05","dq":"ctx","sd":"J","tgt":"the liner Empress of Asia","pl":"off the south-west coast of the island","eff":"damage","b":"stated","c":"h","note":"caught fire, abandoned sinking"}
+{"r":"eq","src":"wig14","s":[530,531],"d":"1942-02-05","dq":"ctx","u":"","sd":"C","item":"weapon","nq":"most","how":"lost","b":"stated","c":"m","note":"troops of 18th Division from Empress of Asia; 'nearly all their weapons and equipment were lost'"}
+{"r":"cmd","src":"wig14","s":[537],"u":"the Australian artillery","sd":"C","who":"Lieut-Colonel McEachern","ev":"assumed","b":"stated","c":"m","note":"acted as commander while Callaghan sick with malaria; early February"}
+{"r":"cmd","src":"wig14","s":[540],"u":"the 2/19th","sd":"C","who":"Major Robertson","ev":"assumed","b":"stated","c":"h","note":"Anderson admitted to hospital; Robertson of the 2/20th; early February, no day"}
+{"r":"cmd","src":"wig14","s":[541],"u":"the Special Reserve Battalion","sd":"C","who":"Major Saggers","ev":"assumed","b":"stated","c":"h","note":"command given"}
+{"r":"oob","src":"wig14","s":[542],"u":"An \"X\" Battalion","sd":"C","par":"LieutColonel Boyes","rel":"under_command","b":"stated","c":"h","note":"formed of spare men and reinforcements"}
+{"r":"cmd","src":"wig14","s":[543],"u":"the 2/26th Battalion","sd":"C","who":"Major Oakes","ev":"assumed","b":"stated","c":"h","note":"promoted to lieut-colonel in Boyes' stead"}
+{"r":"pos","src":"wig14","s":[558],"d":"1942-02-06","u":"a cruiser","sd":"J","pl":"the Anambas Islands","rel":"at","b":"reported","c":"m","note":"air reconnaissance report from Palembang"}
+{"r":"pos","src":"wig14","s":[558],"d":"1942-02-06","u":"four destroyers","sd":"J","pl":"the Anambas Islands","rel":"at","b":"reported","c":"m"}
+{"r":"pos","src":"wig14","s":[558],"d":"1942-02-06","u":"four merchant ships","sd":"J","pl":"the Anambas Islands","rel":"at","b":"reported","c":"m"}
+{"r":"eng","src":"wig14","s":[561],"id":"wgm08-w3","d":"1942-02-07","def":["the 18th Division's area"],"att":["the Japanese artillery"],"pl":"the 18th Division's area","rel":"in_area","out":"unclear","tac":["arty"],"b":"stated","c":"m","note":"increased fire, range extended to outer suburbs"}
+{"r":"air","src":"wig14","s":[562],"d":"1942-02-07","dq":"ctx","sd":"J","tgt":"targets in the city","eff":"none_stated","b":"stated","c":"m","note":"bombing on a larger scale than hitherto"}
+{"r":"pos","src":"wig14","s":[562],"d":"1942-02-07","dq":"ctx","t":"during the night","u":"Japanese troops","sd":"J","pl":"Ubin Island","rel":"at","b":"stated","c":"m","note":"landed during the night; night of 6/7 or 7th by context"}
+{"r":"ud","src":"wig14","s":[564,565],"d":"1942-02-07","t":"night 7th-8th","u":"Japanese troops","sd":"J","loc":"the mainland opposite the 2/20th and 2/19th sectors","cond":"large concentrations in the area","b":"reported","c":"m","note":"patrol reports received night 7th-8th"}
+{"r":"ord","src":"wig14","s":[594,595],"d":"1942-01-31","by":"Yamashita","to":"the entire available fighting strength","act":"attack","pl":"Singapore","b":"stated","c":"m","note":"orders issued from command post at Kluang"}
+{"r":"ord","src":"wig14","s":[595,596],"d":"1942-01-31","by":"Yamashita","to":"His airmen","act":"support","b":"stated","c":"m","note":"cooperate in attack with heavy concentration of planes"}
+{"r":"ord","src":"wig14","s":[594,595,596],"d":"1942-01-31","by":"Yamashita","to":"the supporting field artillery","act":"attack","pl":"installations and artillery on the island","b":"stated","c":"m","note":"intense artillery fire provided for"}

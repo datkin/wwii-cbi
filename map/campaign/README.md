@@ -49,6 +49,15 @@ URL parameters:
 | `build_state.py` → `campaign.json` | units/tracks, fronts, moves, sectors, force, coverage, cited sentence texts |
 | `index.html` | the viewer (Leaflet 1.9.4 from cdnjs) |
 
+## Place gazetteer for the full extraction (places.csv, place_map.csv)
+
+`build_places.py` resolves every distinct place string in `extract/runs/sonnet-v0.3-full/*.jsonl` (re-runnable while batches are still landing) to a canonical place id. It extends the prototype above: the prototype `BASE` places and the hand-read gold rows are reused as method `existing`. Inputs are `places_seed.csv` (hand place list), `place_alias.csv` (hand aliases for hard strings), `place_fix.csv` (HIND tile reads) and `wiki_cache.json` (`fetch_wiki.py`). Outputs are `places.csv`, `place_map.csv` and `GAZETTEER_REPORT.md` (coverage, top unresolved strings, conflicts; hand notes in `report_notes.md`).
+
+```sh
+python3 map/campaign/fetch_wiki.py          # only if new `wiki` titles were added to places_seed.csv
+python3 map/campaign/build_places.py        # -> places.csv, place_map.csv, GAZETTEER_REPORT.md
+```
+
 ## Layers and what they mean
 
 - **Units.** Each dot is a unit's latest observation that is no more than 3 days old.

@@ -1,0 +1,301 @@
+{"r":"ord","src":"wig07","s":[6],"d":"1941-11-29","to":"Air Headquarters","act":"support","pl":"Operation MATADO R","b":"stated","c":"h","note":"warned to be ready at twelve hours' notice"}
+{"r":"mv","src":"wig07","s":[7],"u":"Additional air forces","sd":"C","to":"north Malaya","kind":"reinforce","b":"stated","c":"h"}
+{"r":"pos","src":"wig07","s":[8],"u":"the 22nd Australian Brigade","sd":"C","pl":"the Mersing area","rel":"in_area","b":"stated","c":"m","note":"proposed relief by 27th Brigade indefinitely postponed"}
+{"r":"pos","src":"wig07","s":[9,10],"u":"the 2/15th Punjab","sd":"C","pl":"Sarawak","rel":"in_area","b":"stated","c":"h","note":"only Indian battalion there, late November"}
+{"r":"pos","src":"wig07","s":[12,13],"d":"1941-12-08","u":"36 (TB) Sqn RAF","sd":"C","pl":"Singapore Island","rel":"in_area","b":"stated","c":"l","note":"garbled table; Seletar follows in list; Vildebeeste"}
+{"r":"pos","src":"wig07","s":[12,13],"d":"1941-12-08","u":"No. 100 (TB) Sqn RAF","sd":"C","pl":"Singapore Island","rel":"in_area","b":"stated","c":"l","note":"garbled table; base pairing unclear"}
+{"r":"pos","src":"wig07","s":[12,14],"d":"1941-12-08","u":"205 (FB) Sqn RAF","sd":"C","pl":"Singapore Island","rel":"in_area","b":"stated","c":"l","note":"garbled table; Tengah follows in list"}
+{"r":"pos","src":"wig07","s":[12,15],"d":"1941-12-08","u":"34 (B) Sqn RAF","sd":"C","pl":"Singapore Island","rel":"in_area","b":"stated","c":"l","note":"garbled table; Sembawang follows in list"}
+{"r":"pos","src":"wig07","s":[12,16],"d":"1941-12-08","u":"453 (F) Sqn RAAF","sd":"C","pl":"Singapore Island","rel":"in_area","b":"stated","c":"l","note":"garbled table; Kallang follows in list"}
+{"r":"pos","src":"wig07","s":[12,17],"d":"1941-12-08","u":"243 (F) Sqn RAF","sd":"C","pl":"Singapore Island","rel":"in_area","b":"stated","c":"l","note":"garbled table; base pairing unclear"}
+{"r":"pos","src":"wig07","s":[12,17],"d":"1941-12-08","u":"No. 488 (F) Sqn RNZA F","sd":"C","pl":"Singapore Island","rel":"in_area","ocr":1,"raw":"RNZA F","b":"stated","c":"l","note":"garbled table; base pairing unclear"}
+{"r":"pos","src":"wig07","s":[12,17,18],"d":"1941-12-08","u":"21 (F) Sqn RAAF","sd":"C","pl":"Northern Malay a","rel":"in_area","ocr":1,"raw":"Malay a","b":"stated","c":"l","note":"garbled table; Sungei Patani listed nearby"}
+{"r":"pos","src":"wig07","s":[12,17,18],"d":"1941-12-08","u":"No. 27 (NF) Sqn RAF","sd":"C","pl":"Northern Malay a","rel":"in_area","ocr":1,"raw":"Malay a","b":"stated","c":"l","note":"garbled table; base pairing unclear"}
+{"r":"pos","src":"wig07","s":[12,17,18],"d":"1941-12-08","u":"No. 1 (GR) Sqn RAAF","sd":"C","pl":"Northern Malay a","rel":"in_area","ocr":1,"raw":"Malay a","b":"stated","c":"l","note":"garbled table; Kota Bharu listed nearby; Det"}
+{"r":"pos","src":"wig07","s":[12,17,20],"d":"1941-12-08","u":"No. 8 (GR) Sqn RAAF","sd":"C","pl":"Northern Malay a","rel":"in_area","ocr":1,"raw":"Malay a","b":"stated","c":"l","note":"garbled table; base pairing unclear"}
+{"r":"pos","src":"wig07","s":[12,17,20],"d":"1941-12-08","u":"No. 60 (B) Sqn RAF","sd":"C","pl":"Northern Malay a","rel":"in_area","ocr":1,"raw":"Malay a","b":"stated","c":"l","note":"garbled table; Kuantan listed nearby"}
+{"r":"pos","src":"wig07","s":[12,17,21],"d":"1941-12-08","u":"62 (B) Sqn RAF","sd":"C","pl":"Northern Malay a","rel":"in_area","ocr":1,"raw":"Malay a","b":"stated","c":"l","note":"garbled table; Alor Star follows in list"}
+{"r":"x","src":"wig07","s":[25],"d":"1941-12-08","dq":"ctx","kind":"stats","sd":"C","pl":"Malaya","txt":"161 first-line aircraft in Malaya at outbreak of war, including 3 Catalinas with Dutch crews on Singapore Island","b":"stated","c":"m"}
+{"r":"x","src":"wig07","s":[28],"d":"1941-12-01","kind":"command","sd":"C","txt":"Brooke-Popham ordered the second degree of readiness; Volunteers being mobilised","b":"stated","c":"h"}
+{"r":"x","src":"wig07","s":[34],"d":"1941-12-05","kind":"command","sd":"C","pl":"Kra Isthmus","txt":"Authority to order MATADOR without reference to the War Office reached Brooke-Popham","b":"stated","c":"h"}
+{"r":"mv","src":"wig07","s":[39],"d":"1941-12-05","u":"Repulse","sd":"C","fr":"Singapore","to":"Darwin","kind":"redeploy","b":"stated","c":"h","note":"screened by Tenedos and Vampire"}
+{"r":"x","src":"wig07","s":[41,53,54],"d":"1941-12-06","kind":"intel","sd":"C","pl":"Cape Cambodia","txt":"Hudson of No . 1 Squadron R .A .A .F reported three transports and a cruiser 80 miles south of Cape Cambodia; two further convoys of twenty-two transports sighted","b":"reported","c":"m"}
+{"r":"ord","src":"wig07","s":[56],"d":"1941-12-06","dq":"ctx","to":"the air force","act":"hold","b":"stated","c":"m","note":"under orders not to attack"}
+{"r":"mv","src":"wig07","s":[65],"d":"1941-12-07","u":"One Catalina flyingboat","sd":"C","to":"Singapore","t":"8 a .m .","b":"stated","c":"h","note":"returned without sighting the convoys"}
+{"r":"x","src":"wig07","s":[76],"d":"1941-12-07","dq":"ctx","t":"3 .45","kind":"intel","sd":"C","txt":"Hudson of No. 8 Australian Squadron sighted a Japanese vessel with many men on deck in khaki","b":"reported","c":"m"}
+{"r":"x","src":"wig07","s":[77],"d":"1941-12-07","dq":"ctx","t":"5 .50","kind":"intel","sd":"C","pl":"Kota Bharu","txt":"Hudson sighted a merchant vessel and a cruiser about 112 miles north of Kota Bharu; the cruiser fired at it","b":"reported","c":"m"}
+{"r":"x","src":"wig07","s":[78],"d":"1941-12-07","dq":"ctx","t":"6 .48 p .m","kind":"intel","sd":"C","pl":"Kota Bharu","txt":"four Japanese vessels seen off Thailand about 150 miles from Kota Bharu, steaming south","b":"reported","c":"m"}
+{"r":"ord","src":"wig07","s":[86],"d":"1941-12-07","dq":"ctx","to":"General Heath","act":"move","b":"stated","c":"m","note":"to be ready to put MATADOR into effect at dawn; MATADOR itself not ordered that night"}
+{"r":"pos","src":"wig07","s":[92],"d":"1941-12-07","dq":"ctx","t":"before midnight","u":"Japanese ships","sd":"J","pl":"the coast near Kota Bharu","rel":"near","b":"stated","c":"h"}
+{"r":"pos","src":"wig07","s":[94],"d":"1941-12-07","dq":"ctx","u":"the 1st Hyderabad","sd":"C","pl":"Kota Bharu, Gong Kedah, and Machang","rel":"at","post":"garrison","b":"stated","c":"m","note":"airfields guarded by the 1st Hyderabad and the 1st Mysore State Infantry"}
+{"r":"pos","src":"wig07","s":[94],"d":"1941-12-07","dq":"ctx","u":"the 1st Mysore State Infantry","sd":"C","pl":"Kota Bharu, Gong Kedah, and Machang","rel":"at","post":"garrison","b":"stated","c":"m"}
+{"r":"oob","src":"wig07","s":[97],"u":"3/17th Dogras","sd":"C","par":"the 8th Brigade","rel":"part_of","b":"stated","c":"h"}
+{"r":"oob","src":"wig07","s":[97,98],"u":"2/10th Baluch","sd":"C","par":"the 8th Brigade","rel":"part_of","b":"stated","c":"h"}
+{"r":"oob","src":"wig07","s":[97,99],"u":"1/13th Frontier Force Rifles","sd":"C","par":"the 8th Brigade","rel":"part_of","b":"stated","c":"h"}
+{"r":"oob","src":"wig07","s":[97,100],"u":"2/12th Frontier Force Regiment","sd":"C","par":"the 8th Brigade","rel":"attached","b":"stated","c":"m","note":"on loan from 22nd Indian Brigade"}
+{"r":"oob","src":"wig07","s":[97,101],"u":"73rd Field Battery","sd":"C","par":"the 8th Brigade","rel":"part_of","b":"stated","c":"h"}
+{"r":"oob","src":"wig07","s":[97,101],"u":"21st Mountain Battery","sd":"C","par":"the 8th Brigade","rel":"part_of","b":"stated","c":"h"}
+{"r":"pos","src":"wig07","s":[97],"d":"1941-12-07","dq":"ctx","u":"3/17th Dogras","sd":"C","pl":"beaches north and east of Kota Bharu","rel":"along","post":"defend","b":"stated","c":"h"}
+{"r":"pos","src":"wig07","s":[98],"d":"1941-12-07","dq":"ctx","u":"2/10th Baluch","sd":"C","pl":"20 miles of beaches south of Dogras","rel":"south_of","post":"defend","b":"stated","c":"h"}
+{"r":"pos","src":"wig07","s":[99],"d":"1941-12-07","dq":"ctx","u":"1/13th Frontier Force Rifles","sd":"C","post":"reserve","b":"stated","c":"h"}
+{"r":"pos","src":"wig07","s":[100],"d":"1941-12-07","dq":"ctx","u":"2/12th Frontier Force Regiment","sd":"C","post":"reserve","b":"stated","c":"h"}
+{"r":"pos","src":"wig07","s":[100],"d":"1941-12-07","dq":"ctx","u":"one company","pu":"2/12th Frontier Force Regiment","sd":"C","pl":"the frontier with Thailand","rel":"toward","b":"stated","c":"h","note":"patrolling towards the frontier"}
+{"r":"eng","src":"wig07","s":[97,102,103],"id":"wgm01-w1","d":"1941-12-08","t":"about 12 .30 a .m .","att":["Japanese troops"],"def":["the Dogras"],"pl":"a small river-mouth between the Sabak and Badang beaches","rel":"between","out":"unclear","tac":["seaborne","arty"],"b":"stated","c":"h","note":"shelling of two pill-boxes, landing, fierce fighting"}
+{"r":"mv","src":"wig07","s":[102,103],"d":"1941-12-08","t":"about 12 .30 a .m .","u":"Japanese troops","sd":"J","to":"a small river-mouth","kind":"landing","b":"stated","c":"h"}
+{"r":"ord","src":"wig07","s":[105,106],"d":"1941-12-08","dq":"ctx","to":"The Officer Commanding the Kota Bharu airfield","act":"attack","b":"stated","c":"m","note":"authority to take offensive action with No. 1 Squadron's ten Hudsons"}
+{"r":"ord","src":"wig07","s":[107],"d":"1941-12-08","dq":"ctx","to":"Vildebeestes at Gong Kedah","act":"attack","pl":"the Kota Bharu area","b":"stated","c":"h","note":"shipping, at first light"}
+{"r":"ord","src":"wig07","s":[107],"d":"1941-12-08","dq":"ctx","to":"five air squadrons at Kuantan, Sungei Patani, Tengah and Alor Star","act":"attack","pl":"the Kota Bharu area","b":"stated","c":"h","note":"shipping, at first light"}
+{"r":"air","src":"wig07","s":[108],"d":"1941-12-08","dq":"ctx","sd":"C","tgt":"enemy ships and crowded landing barges","pl":"Kota Bharu","eff":"casualties","b":"stated","c":"h","note":"Australian airmen bombed and machine-gunned; damage and casualties"}
+{"r":"eq","src":"wig07","s":[110,112],"d":"1941-12-12","u":"Toro Maru","sd":"J","item":"boat","n":1,"nq":"exact","how":"destroyed","by":"K12","b":"stated","c":"m","note":"transport sunk off Kota Bharu; footnote text garbled"}
+{"r":"eq","src":"wig07","s":[113],"d":"1941-12-12","dq":"ctx","u":"Tosan Maru","sd":"J","item":"boat","n":1,"nq":"exact","how":"damaged","by":"The 016","ocr":1,"raw":"016","b":"stated","c":"m","note":"at Patani"}
+{"r":"eq","src":"wig07","s":[113],"d":"1941-12-12","dq":"ctx","u":"Sakina Maru","sd":"J","item":"boat","n":1,"nq":"exact","how":"damaged","by":"The 016","ocr":1,"raw":"016","b":"stated","c":"m","note":"at Patani"}
+{"r":"eq","src":"wig07","s":[113],"d":"1941-12-12","dq":"ctx","u":"Ayato Maru","sd":"J","item":"boat","n":1,"nq":"exact","how":"damaged","by":"The 016","ocr":1,"raw":"016","b":"stated","c":"m","note":"at Patani"}
+{"r":"eq","src":"wig07","s":[113],"d":"1941-12-12","dq":"ctx","u":"Asosan Maru","sd":"J","item":"boat","n":1,"nq":"exact","how":"damaged","by":"The 016","ocr":1,"raw":"016","b":"stated","c":"m","note":"at Patani"}
+{"r":"eq","src":"wig07","s":[114],"d":"1941-12-13","u":"Taisan Maru","sd":"J","item":"boat","n":1,"nq":"exact","how":"destroyed","by":"The K12","b":"reported","c":"m","note":"credited with sinking naval tanker near Kota Bharu; may have been burnt-out Awagisan Maru"}
+{"r":"ord","src":"wig07","s":[121],"d":"1941-12-08","dq":"ctx","act":"counterattack","pl":"the beaches","b":"stated","c":"m","note":"arrangements for counter-attacks after dawn, air support understood"}
+{"r":"air","src":"wig07","s":[122,123],"d":"1941-12-08","dq":"ctx","t":"soon after 4 a .m .","sd":"J","tgt":"Seletar and Tengah air fields","pl":"Singapore Island","ac":"some seventeen Japanese aircraft","eff":"damage","b":"stated","c":"m","note":"most bombs fell there, little damage"}
+{"r":"air","src":"wig07","s":[122,123],"d":"1941-12-08","dq":"ctx","t":"soon after 4 a .m .","sd":"J","tgt":"Raffles Square","pl":"Singapore","ac":"some seventeen Japanese aircraft","eff":"casualties","kill":200,"b":"approx","c":"m","note":"'about 200 casualties' among the Asian population"}
+{"r":"ud","src":"wig07","s":[292,293],"u":"The XXV Japanese Army","sd":"J","men":125400,"b":"stated","c":"h","note":"exclusive of 56th Division; 7,320 vehicles, 11,516 horses"}
+{"r":"ord","src":"wig07","s":[299],"to":"The 5th Japanese Division","act":"move","pl":"Singora and Patani","b":"stated","c":"m","note":"plan: main landings"}
+{"r":"ord","src":"wig07","s":[300],"to":"The main body of the 9th Infantry Brigade (11th and 41st Regiments)","act":"move","pl":"west Malaya along the Singora-Alor Star road","b":"stated","c":"m","note":"plan"}
+{"r":"ord","src":"wig07","s":[300],"to":"the 42nd Regiment (of the 21st Brigade)","act":"move","pl":"the Patani-Kroh road","b":"stated","c":"m","note":"plan"}
+{"r":"ord","src":"wig07","s":[301],"to":"The 56th Regiment detached from the 18th Division","act":"move","pl":"Kota Bharu","b":"stated","c":"m","note":"plan: subsidiary landing, then push south along east coast"}
+{"r":"ord","src":"wig07","s":[338],"to":"The 143rd Regiment of the 55th Division (XV Japanese Army)","act":"move","pl":"north of Singora","b":"stated","c":"m","note":"plan: land concurrently with first landings"}
+{"r":"ord","src":"wig07","s":[338],"to":"The 143rd Regiment of the 55th Division (XV Japanese Army)","act":"hold","pl":"the railway between Bangkok and the frontier with Malaya","b":"stated","c":"m","note":"plan: secure"}
+{"r":"ord","src":"wig07","s":[338],"to":"The 143rd Regiment of the 55th Division (XV Japanese Army)","act":"occupy","pl":"Victoria Point","b":"stated","c":"m","note":"plan: capture"}
+{"r":"ord","src":"wig07","s":[339],"to":"The Guards Division","act":"move","pl":"Bangkok","b":"stated","c":"m","note":"plan: small detachment by sea on morning of 8th December"}
+{"r":"ord","src":"wig07","s":[341],"to":"The Guards","act":"follow","pl":"the advance of 5th Division","b":"stated","c":"m","note":"plan: moving overland, then revert to XXV Army"}
+{"r":"ord","src":"wig07","s":[342],"to":"The 18th Division, less the 56th Regiment","act":"move","pl":"Singora and Patani","b":"stated","c":"m","note":"plan: land early in January, then northern Malaya and Penang"}
+{"r":"oob","src":"wig07","s":[303],"u":"Imperial Guards","sd":"J","par":"XXV Army","rel":"part_of","b":"stated","c":"h"}
+{"r":"oob","src":"wig07","s":[303,305],"u":"5th Division","sd":"J","par":"XXV Army","rel":"part_of","b":"stated","c":"h"}
+{"r":"oob","src":"wig07","s":[303,307],"u":"18th Division","sd":"J","par":"XXV Army","rel":"part_of","b":"stated","c":"h"}
+{"r":"oob","src":"wig07","s":[303],"u":"3rd, 4th and 5th Konoye Regts","sd":"J","par":"Imperial Guards","rel":"part_of","b":"stated","c":"h"}
+{"r":"oob","src":"wig07","s":[305],"u":"9th Infantry Brigade","sd":"J","par":"5th Division","rel":"part_of","b":"stated","c":"h"}
+{"r":"oob","src":"wig07","s":[305],"u":"11th and 41st Regts","sd":"J","par":"9th Infantry Brigade","rel":"part_of","b":"stated","c":"h"}
+{"r":"oob","src":"wig07","s":[305],"u":"21st Infantry Brigade","sd":"J","par":"5th Division","rel":"part_of","b":"stated","c":"h"}
+{"r":"oob","src":"wig07","s":[305],"u":"21st and 42nd Regts","sd":"J","par":"21st Infantry Brigade","rel":"part_of","b":"stated","c":"h"}
+{"r":"oob","src":"wig07","s":[307],"u":"23rd Infantry Brigade","sd":"J","par":"18th Division","rel":"part_of","b":"stated","c":"h"}
+{"r":"oob","src":"wig07","s":[307],"u":"55th and 56th Regts","sd":"J","par":"23rd Infantry Brigade","rel":"part_of","b":"stated","c":"h"}
+{"r":"oob","src":"wig07","s":[307],"u":"35th Infantry Brigade","sd":"J","par":"18th Division","rel":"part_of","b":"stated","c":"h"}
+{"r":"oob","src":"wig07","s":[307],"u":"114th and 124th Regts","sd":"J","par":"35th Infantry Brigade","rel":"part_of","b":"stated","c":"h"}
+{"r":"ud","src":"wig07","s":[303,304],"u":"Imperial Guards","sd":"J","men":12600,"b":"stated","c":"h","note":"total strength"}
+{"r":"ud","src":"wig07","s":[305,306],"u":"5th Division","sd":"J","men":15300,"b":"stated","c":"h","note":"total strength"}
+{"r":"ud","src":"wig07","s":[307,308],"u":"18th Division","sd":"J","men":22200,"b":"stated","c":"h","note":"total strength"}
+{"r":"ud","src":"wig07","s":[303],"u":"3rd, 4th and 5th Konoye Regts","sd":"J","men":2600,"b":"stated","c":"h","note":"each regiment 2,600 strong"}
+{"r":"ud","src":"wig07","s":[305],"u":"11th and 41st Regts","sd":"J","men":2600,"b":"stated","c":"h","note":"each regiment 2,600 strong"}
+{"r":"ud","src":"wig07","s":[305],"u":"21st and 42nd Regts","sd":"J","men":2600,"b":"stated","c":"h","note":"each regiment 2,600 strong"}
+{"r":"ud","src":"wig07","s":[307],"u":"55th and 56th Regts","sd":"J","men":3500,"b":"stated","c":"h","note":"each regiment 3,500 strong"}
+{"r":"ud","src":"wig07","s":[307],"u":"114th and 124th Regts","sd":"J","men":3500,"b":"stated","c":"h","note":"each regiment 3,500 strong"}
+{"r":"oob","src":"wig07","s":[309],"u":"1st Independent Anti-Tank Battalion","sd":"J","par":"XXV Army","rel":"part_of","b":"stated","c":"h"}
+{"r":"oob","src":"wig07","s":[310],"u":"Eight independent anti-tank companies","sd":"J","par":"XXV Army","rel":"part_of","b":"stated","c":"h"}
+{"r":"oob","src":"wig07","s":[311],"u":"3rd Tank Group","sd":"J","par":"XXV Army","rel":"part_of","b":"stated","c":"h"}
+{"r":"oob","src":"wig07","s":[311],"u":"1st","sd":"J","par":"3rd Tank Group","rel":"part_of","b":"stated","c":"m","note":"1st tank regiment"}
+{"r":"oob","src":"wig07","s":[311],"u":"2nd","sd":"J","par":"3rd Tank Group","rel":"part_of","b":"stated","c":"m","note":"2nd (Medium) tank regiment"}
+{"r":"oob","src":"wig07","s":[311],"u":"6th (Medium)","sd":"J","par":"3rd Tank Group","rel":"part_of","b":"stated","c":"m","note":"6th tank regiment"}
+{"r":"oob","src":"wig07","s":[311],"u":"14th (Light )","sd":"J","par":"3rd Tank Group","rel":"part_of","b":"stated","c":"m","note":"14th tank regiment"}
+{"r":"oob","src":"wig07","s":[312],"u":"3rd Independent Mountain Artillery Regt","sd":"J","par":"XXV Army","rel":"part_of","b":"stated","c":"h"}
+{"r":"oob","src":"wig07","s":[312],"u":"3rd and 18th Heavy Field Artillery Regts","sd":"J","par":"XXV Army","rel":"part_of","b":"stated","c":"h"}
+{"r":"oob","src":"wig07","s":[313],"u":"21st Heavy Field Artillery Battalion","sd":"J","par":"XXV Army","rel":"part_of","b":"stated","c":"h"}
+{"r":"oob","src":"wig07","s":[314],"u":"Two trench mortar battalions (3rd and 5th)","sd":"J","par":"XXV Army","rel":"part_of","b":"stated","c":"h"}
+{"r":"oob","src":"wig07","s":[315],"u":"14th Independent Mortar Battalion","sd":"J","par":"XXV Army","rel":"part_of","b":"stated","c":"h"}
+{"r":"oob","src":"wig07","s":[316],"u":"17th Field Air Defence Unit","sd":"J","par":"XXV Army","rel":"part_of","b":"stated","c":"h"}
+{"r":"oob","src":"wig07","s":[317],"u":"Three independent field anti-aircraft companies","sd":"J","par":"XXV Army","rel":"part_of","b":"stated","c":"h"}
+{"r":"oob","src":"wig07","s":[318],"u":"1st Balloon Company","sd":"J","par":"XXV Army","rel":"part_of","b":"stated","c":"h"}
+{"r":"oob","src":"wig07","s":[319],"u":"Three independent engineer regiments (4th, 15th and 23rd)","sd":"J","par":"XXV Army","rel":"part_of","b":"stated","c":"h"}
+{"r":"oob","src":"wig07","s":[320],"u":"5th Independent Heavy Bridging Company","sd":"J","par":"XXV Army","rel":"part_of","b":"stated","c":"h"}
+{"r":"oob","src":"wig07","s":[321],"u":"Three bridging material companies (21st, 22nd and 27th)","sd":"J","par":"XXV Army","rel":"part_of","b":"stated","c":"h"}
+{"r":"oob","src":"wig07","s":[322],"u":"Two river crossing material companies (10th and 15th)","sd":"J","par":"XXV Army","rel":"part_of","b":"stated","c":"h"}
+{"r":"oob","src":"wig07","s":[323],"u":"21st River Crossing Company","sd":"J","par":"XXV Army","rel":"part_of","b":"stated","c":"h"}
+{"r":"oob","src":"wig07","s":[324],"u":"2nd Field Military Police Unit","sd":"J","par":"XXV Army","rel":"part_of","b":"stated","c":"h"}
+{"r":"oob","src":"wig07","s":[325],"u":"2nd Railway Unit","sd":"J","par":"XXV Army","rel":"part_of","b":"stated","c":"h"}
+{"r":"oob","src":"wig07","s":[326],"u":"25th Army Signal Unit","sd":"J","par":"XXV Army","rel":"part_of","b":"stated","c":"h"}
+{"r":"oob","src":"wig07","s":[327],"u":"Line of communication headquarters and units","sd":"J","par":"XXV Army","rel":"part_of","b":"stated","c":"h"}
+{"r":"oob","src":"wig07","s":[330],"d":"1942-01-29","u":"The 2nd (Medium) Tank Regiment","sd":"J","par":"XVI Army","rel":"detached","b":"stated","c":"h","note":"transferred to XVI Army"}
+{"r":"ud","src":"wig07","s":[330,331],"d":"1942-01-29","u":"The group","sd":"J","tanks":79,"b":"stated","c":"m","note":"3rd Tank Group; medium tanks after the transfer"}
+{"r":"ud","src":"wig07","s":[330,331],"d":"1942-01-29","u":"The group","sd":"J","tanks":100,"b":"stated","c":"m","note":"3rd Tank Group; light tanks after the transfer"}
+{"r":"x","src":"wig07","s":[346],"kind":"other","sd":"J","pl":"Phuquok Island","txt":"air field hurriedly constructed on Phuquok Island, within 300 miles of Kota Bharu","b":"stated","c":"m"}
+{"r":"ord","src":"wig07","s":[349],"to":"the 3rd Air Group","act":"support","b":"stated","c":"m","note":"plan: 612 planes to protect convoy, cooperate at landings and with ground forces"}
+{"r":"mv","src":"wig07","s":[350],"d":"1941-12-03","u":"Two slow transports","sd":"J","fr":"Samah Harbour, Hainan Island","mode":"sea","b":"stated","c":"h"}
+{"r":"mv","src":"wig07","s":[350],"d":"1941-12-04","u":"others","sd":"J","fr":"Samah Harbour, Hainan Island","mode":"sea","b":"stated","c":"m","note":"'others early on the 4th', carrying first flight of 5th Division"}
+{"r":"mv","src":"wig07","s":[351],"d":"1941-12-05","t":"afternoon","u":"The 143rd Regiment","sd":"J","fr":"Saigon","mode":"sea","b":"stated","c":"h"}
+{"r":"ord","src":"wig07","s":[352],"to":"the two convoys","act":"move","pl":"a point (9°25' north, 102°20' east) in the Gulf of Siam","b":"stated","c":"m","note":"to meet on the morning of the 7th"}
+{"r":"mv","src":"wig07","s":[360],"d":"1941-12-07","dq":"ctx","u":"A force of some 5,500 men","sd":"J","to":"Kota Bharu","mode":"sea","kind":"landing","b":"approx","c":"h"}
+{"r":"pos","src":"wig07","s":[360],"d":"1941-12-07","dq":"ctx","t":"10 .20 p .m .","u":"A force of some 5,500 men","sd":"J","pl":"Kota Bharu","rel":"near","b":"approx","c":"h","note":"cast anchor"}
+{"r":"ud","src":"wig07","s":[360],"d":"1941-12-07","dq":"ctx","u":"A force of some 5,500 men","sd":"J","men":5500,"nq":"approx","b":"approx","c":"h"}
+{"r":"eq","src":"wig07","s":[363],"d":"1941-12-08","dq":"ctx","u":"the Awagisan Maru","sd":"J","item":"boat","n":1,"nq":"exact","how":"abandoned","b":"stated","c":"h","note":"caught fire under air attack"}
+{"r":"eq","src":"wig07","s":[363],"d":"1941-12-08","dq":"ctx","u":"another","sd":"J","item":"boat","n":1,"nq":"exact","how":"damaged","b":"stated","c":"m","note":"transport on which a fire started and was put out"}
+{"r":"eq","src":"wig07","s":[363],"d":"1941-12-08","dq":"ctx","u":"the third","sd":"J","item":"boat","n":1,"nq":"exact","how":"damaged","b":"stated","c":"m","note":"third transport"}
+{"r":"loss","src":"wig07","s":[364],"d":"1941-12-08","dq":"ctx","u":"The units which first landed","sd":"J","cat":"casualties","nq":"many","b":"stated","c":"h","note":"lost heavily penetrating the wire on the beaches"}
+{"r":"mv","src":"wig07","s":[367,369],"d":"1941-12-08","dq":"ctx","t":"by 3 .3 0 a .m .","u":"The troops in the first flights","sd":"J","to":"Singora","kind":"landing","ocr":1,"raw":"3 .3 0","b":"stated","c":"m"}
+{"r":"mv","src":"wig07","s":[367,369],"d":"1941-12-08","dq":"ctx","t":"by 3 .3 0 a .m .","u":"The troops in the first flights","sd":"J","to":"Patani","kind":"landing","ocr":1,"raw":"3 .3 0","b":"stated","c":"m"}
+{"r":"ud","src":"wig07","s":[369],"d":"1941-12-08","dq":"ctx","u":"The troops in the first flights","sd":"J","men":13500,"nq":"approx","loc":"Singora","b":"approx","c":"h"}
+{"r":"ud","src":"wig07","s":[369],"d":"1941-12-08","dq":"ctx","u":"The troops in the first flights","sd":"J","men":7550,"loc":"Patani","b":"stated","c":"m"}
+{"r":"eng","src":"wig07","s":[367,368],"id":"wgm01-w2","d":"1941-12-08","dq":"ctx","def":["Thai military and police forces"],"pl":"Singora","rel":"at","out":"overrun","t_end":"about midday","b":"stated","c":"m","note":"some resistance, overcome by about midday"}
+{"r":"ud","src":"wig07","s":[370],"d":"1941-12-08","dq":"ctx","u":"troops landed at these places and at Kota Bharu","sd":"J","men":26640,"fmen":17230,"nq":"approx","b":"approx","c":"m","note":"total landed about 26,640, of whom 17,230 combat troops"}
+{"r":"air","src":"wig08","s":[2,3,4],"d":"1941-12-08","sd":"C","tgt":"Japanese ships and troops engaged in the landing at Kota Bharu","pl":"Kota Bharu","ac":"Hudsons of No . 1 Squadron R .A .A .F","eff":"damage","b":"stated","c":"h","note":"seventeen sorties by dawn on 8th December"}
+{"r":"eq","src":"wig08","s":[7],"d":"1941-12-08","dq":"ctx","u":"one transport","sd":"J","item":"boat","n":1,"nq":"exact","how":"destroyed","b":"reported","c":"m","note":"'blown up' when results were reviewed"}
+{"r":"eq","src":"wig08","s":[7],"d":"1941-12-08","dq":"ctx","u":"one containing tanks and artillery","sd":"J","item":"boat","n":1,"nq":"exact","how":"damaged","b":"reported","c":"m","note":"set ablaze"}
+{"r":"eq","src":"wig08","s":[7],"d":"1941-12-08","dq":"ctx","u":"one","sd":"J","item":"boat","n":1,"nq":"exact","how":"destroyed","b":"reported","c":"m","note":"disappeared after receiving direct hits"}
+{"r":"eq","src":"wig08","s":[3,4,8],"d":"1941-12-08","dq":"ctx","u":"No . 1 Squadron R .A .A .F","sd":"C","item":"aircraft","n":2,"nq":"exact","how":"lost","b":"stated","c":"h","note":"two of ten serviceable Hudsons, with crews"}
+{"r":"eq","src":"wig08","s":[3,4,10],"d":"1941-12-08","dq":"ctx","u":"No . 1 Squadron R .A .A .F","sd":"C","item":"aircraft","nq":"most","how":"damaged","b":"stated","c":"m","note":"most of the other Hudsons damaged, made serviceable after daylight"}
+{"r":"air","src":"wig08","s":[4,11],"d":"1941-12-08","dq":"ctx","sd":"C","tgt":"landing craft and Japanese troops ashore","pl":"Kota Bharu","eff":"none_stated","b":"stated","c":"m"}
+{"r":"air","src":"wig08","s":[13,14],"d":"1941-12-08","dq":"ctx","t":"7 .30 a.m .","sd":"J","tgt":"Malaya ' s northern airfields","eff":"damage","b":"stated","c":"h","note":"light bombs against planes and personnel; airfield surfaces not seriously damaged"}
+{"r":"air","src":"wig08","s":[18],"d":"1941-12-08","dq":"ctx","sd":"J","tgt":"Kot a Bharu airfield","pl":"Kota Bharu","eff":"none_stated","ocr":1,"raw":"Kot a Bharu","b":"stated","c":"h","note":"eight attacks in ten hours; frequently strafed"}
+{"r":"eq","src":"wig08","s":[21],"d":"1941-12-08","dq":"ctx","u":"The Awagisan Maru","sd":"J","item":"boat","n":1,"nq":"exact","how":"destroyed","b":"stated","c":"h","note":"sunk"}
+{"r":"eq","src":"wig08","s":[21],"d":"1941-12-08","dq":"ctx","u":"Ayato Maru","sd":"J","item":"boat","n":1,"nq":"exact","how":"damaged","b":"stated","c":"h"}
+{"r":"eq","src":"wig08","s":[21],"d":"1941-12-08","dq":"ctx","u":"Sakewa Maru","sd":"J","item":"boat","n":1,"nq":"exact","how":"damaged","b":"stated","c":"h"}
+{"r":"ord","src":"wig08","s":[33,34],"d":"1941-12-08","by":"Brigadier Key","to":"the 1/13th Frontier Force Rifles","act":"move","b":"stated","c":"h","note":"ordered forward to close the gap before dusk; delayed by rivers and creeks"}
+{"r":"ord","src":"wig08","s":[33,34],"d":"1941-12-08","by":"Brigadier Key","to":"the 2/ 12th Frontier Force Regiment","act":"move","b":"stated","c":"h","note":"ordered forward to close the gap before dusk; delayed by rivers and creeks"}
+{"r":"mv","src":"wig08","s":[33,43],"d":"1941-12-08","t":"dusk","u":"the Australian ground staff","sd":"C","to":"Krai","mode":"mt","b":"stated","c":"m","note":"left by truck with station headquarters staff; to entrain for Singapore"}
+{"r":"pos","src":"wig08","s":[44],"d":"1941-12-08","dq":"ctx","t":"soon after dark","u":"Japanese transports","sd":"J","pl":"the beach","rel":"near","b":"stated","c":"m"}
+{"r":"ord","src":"wig08","s":[33,44],"d":"1941-12-08","by":"Key","to":"his forward troops","act":"withdraw","pl":"a position north of Kota Bharu township","b":"stated","c":"h","note":"during the night, with higher approval"}
+{"r":"mv","src":"wig08","s":[33,45],"d":"1941-12-08","t":"By midnight","u":"the troops and guns on the airfield","sd":"C","fr":"the airfield","kind":"withdraw","b":"stated","c":"h"}
+{"r":"pos","src":"wig08","s":[33,45],"d":"1941-12-08","t":"By midnight","u":"enemy","sd":"J","pl":"the airfield","rel":"at","b":"stated","c":"m","note":"airfield in enemy hands"}
+{"r":"x","src":"wig08","s":[47],"d":"1941-12-08","kind":"intel","sd":"C","pl":"Singora","txt":"dawn air reconnaissance revealed main Japanese landings at Singora and Patani; many Japanese fighters using Singora airfield later in the morning","b":"stated","c":"h"}
+{"r":"pos","src":"wig08","s":[48,49],"d":"1941-12-08","dq":"ctx","u":"three battalions","pu":"11th Indian Division","sd":"C","pl":"trains","rel":"near","b":"stated","c":"m","note":"'beside trains'"}
+{"r":"pos","src":"wig08","s":[48,49],"d":"1941-12-08","dq":"ctx","u":"two","pu":"11th Indian Division","sd":"C","pl":"camp","rel":"at","b":"stated","c":"m","note":"two battalions in camp with trucks loaded"}
+{"r":"pos","src":"wig08","s":[48,49],"d":"1941-12-08","dq":"ctx","u":"one","pu":"11th Indian Division","sd":"C","pl":"the frontier","rel":"near","b":"stated","c":"m","note":"one battalion forward near the frontier"}
+{"r":"ord","src":"wig08","s":[50,51,67],"d":"1941-12-08","dq":"ctx","t":"11 .30 a.m .","to":"III Indian Corps","act":"occupy","pl":"selected defensive positions on the Singora and Kroh-Patani roads","b":"stated","c":"h","note":"alternative plan; orders reached corps headquarters at 11.30 a.m."}
+{"r":"ord","src":"wig08","s":[50,51,67],"d":"1941-12-08","dq":"ctx","t":"11 .30 a.m .","to":"III Indian Corps","act":"move","pl":"towards Singora","b":"stated","c":"h","note":"dispatch a mobile column to obstruct the Japanese advance"}
+{"r":"oob","src":"wig08","s":[68],"d":"1941-12-08","dq":"ctx","u":"The 28th Indian Brigade","sd":"C","par":"the 11th Division","rel":"attached","b":"stated","c":"h","note":"allotted as a reserve force"}
+{"r":"mv","src":"wig08","s":[68],"d":"1941-12-08","dq":"ctx","t":"5 p .m","u":"The 28th Indian Brigade","sd":"C","fr":"Ipoh","mode":"rail","b":"stated","c":"h","note":"entrained at Ipoh"}
+{"r":"oob","src":"wig08","s":[75],"d":"1941-12-08","dq":"ctx","u":"3/16th Punjab","sd":"C","par":"\"Krohcol\"","rel":"part_of","b":"stated","c":"h","note":"in the first instance"}
+{"r":"mv","src":"wig08","s":[75],"d":"1941-12-08","dq":"ctx","u":"\"Krohcol\"","sd":"C","fr":"Kroh","to":"\"The Ledge \"","kind":"advance","b":"stated","c":"h","note":"sent to seize; thirty miles beyond the frontier"}
+{"r":"oob","src":"wig08","s":[76],"d":"1941-12-08","dq":"ctx","u":"two companies","pu":"1/8th Punjab","sd":"C","par":"\"Laycol\"","rel":"part_of","b":"stated","c":"h"}
+{"r":"mv","src":"wig08","s":[76],"d":"1941-12-08","dq":"ctx","u":"\"Laycol\"","sd":"C","to":"Ban Sadao","via":"the Changlun road","kind":"advance","b":"stated","c":"h"}
+{"r":"mv","src":"wig08","s":[77],"d":"1941-12-08","dq":"ctx","u":"An armoured train","sd":"C","fr":"Padang Besar","to":"Thailand","mode":"rail","kind":"advance","b":"stated","c":"h"}
+{"r":"eng","src":"wig08","s":[78,79],"id":"wgm01-w3","d":"1941-12-08","dq":"ctx","t":"mid-afternoon","att":["Thai armed constabulary"],"def":["The vanguard of Krohcol"],"pl":"the frontier","rel":"at","out":"halted","b":"stated","c":"h","note":"fired upon on crossing the frontier"}
+{"r":"pos","src":"wig08","s":[78,79],"d":"1941-12-08","dq":"ctx","t":"night","u":"Krohcol","sd":"C","pl":"the frontier","rel":"near","post":"harbour","b":"stated","c":"m","note":"cleared only three miles of the road, halted for the night"}
+{"r":"pos","src":"wig08","s":[80],"d":"1941-12-08","dq":"ctx","t":"dusk","u":"Laycol","sd":"C","pl":"Ban Sadao","rel":"at","b":"stated","c":"h","note":"position north of the village"}
+{"r":"eng","src":"wig08","s":[80,81,82,83],"id":"wgm01-w4","d":"1941-12-08","dq":"ctx","t":"about 9 p .m .","att":["a Japanese columnof thirty-five vehicles"],"def":["Laycol"],"pl":"Ban Sadao","rel":"at","out":"withdrew","tac":["tank","env"],"b":"stated","c":"h","note":"Japanese infantry had dismounted and began an enveloping movement"}
+{"r":"eq","src":"wig08","s":[82],"e":"wgm01-w4","d":"1941-12-08","dq":"ctx","u":"","sd":"J","item":"tank","n":2,"nq":"exact","how":"knocked_out","b":"stated","c":"h","note":"by gun and rifle fire"}
+{"r":"mv","src":"wig08","s":[83],"d":"1941-12-08","dq":"ctx","u":"Laycol","sd":"C","kind":"withdraw","b":"stated","c":"h"}
+{"r":"dem","src":"wig08","s":[83],"d":"1941-12-08","dq":"ctx","obj":"bridge","by":"Laycol","sd":"C","eff":"blown","b":"stated","c":"h","note":"one of two bridges destroyed on its way"}
+{"r":"dem","src":"wig08","s":[83],"d":"1941-12-08","dq":"ctx","obj":"bridge","by":"Laycol","sd":"C","eff":"blown","b":"stated","c":"h","note":"second of two bridges destroyed"}
+{"r":"dem","src":"wig08","s":[83],"d":"1941-12-08","dq":"ctx","obj":"bridge","by":"Laycol","sd":"C","eff":"partial","b":"stated","c":"h","note":"third bridge partly destroyed"}
+{"r":"mv","src":"wig08","s":[84],"d":"1941-12-08","dq":"ctx","u":"The train party","sd":"C","to":"Khlaung Ngae","mode":"rail","b":"stated","c":"h"}
+{"r":"dem","src":"wig08","s":[84],"d":"1941-12-08","dq":"ctx","obj":"railway_bridge","pl":"Khlaung Ngae","by":"The train party","sd":"C","eff":"blown","b":"stated","c":"h","note":"200-foot bridge on the line to Singora"}
+{"r":"mv","src":"wig08","s":[84],"d":"1941-12-08","dq":"ctx","u":"The train party","sd":"C","kind":"withdraw","b":"stated","c":"h"}
+{"r":"x","src":"wig08","s":[100],"d":"1941-12-08","dq":"ctx","kind":"stats","sd":"J","pl":"southern Indo-China","txt":"Japanese aircraft operating from Thailand and southern Indo-China totalled about 530","b":"approx","c":"m"}
+{"r":"x","src":"wig08","s":[105],"d":"1941-12-08","dq":"ctx","kind":"stats","sd":"C","txt":"Of 110 operational aircraft based in the area at the beginning of the day, only 50 remained fit for use","b":"stated","c":"h"}
+{"r":"mv","src":"wig08","s":[115,116],"d":"1941-12-10","dq":"ctx","u":"twenty-two Glenn Martin Dutch bombers","sd":"C","kind":"reinforce","b":"stated","c":"m","note":"arrived next day after the 9th"}
+{"r":"mv","src":"wig08","s":[115,116],"d":"1941-12-10","dq":"ctx","u":"nine Buffalo fighters","sd":"C","kind":"reinforce","b":"stated","c":"m","note":"arrived next day after the 9th"}
+{"r":"ord","src":"wig08","s":[117,118],"to":"the Dutch aircraft","act":"withdraw","pl":"the Netherlands East Indies","b":"stated","c":"m","note":"crews to be trained first"}
+{"r":"ord","src":"wig08","s":[112,113,122],"d":"1941-12-08","dq":"ctx","by":"Admiral Sir Tom Phillips","to":"a powerful naval force","act":"attack","b":"stated","c":"l","note":"endeavour to attack at dawn on the 10th the Japanese invasion force vessels"}
+{"r":"oob","src":"wig08","s":[123],"d":"1941-12-08","u":"Prince of Wales","sd":"C","par":"\"Z\" Force","rel":"part_of","b":"stated","c":"h"}
+{"r":"oob","src":"wig08","s":[123],"d":"1941-12-08","u":"Repulse","sd":"C","par":"\"Z\" Force","rel":"part_of","b":"stated","c":"h"}
+{"r":"oob","src":"wig08","s":[123],"d":"1941-12-08","u":"an escort of four destroyers","sd":"C","par":"\"Z\" Force","rel":"part_of","b":"stated","c":"h","note":"included the Australian vessel Vampire"}
+{"r":"mv","src":"wig08","s":[123],"d":"1941-12-08","t":"5 .35 p .m .","u":"\"Z\" Force","sd":"C","fr":"Singapore Base","mode":"sea","kind":"advance","b":"stated","c":"h"}
+{"r":"mv","src":"wig08","s":[123,155],"d":"1941-12-09","dq":"ctx","t":"8 .40 p .m .","u":"\"Z\" Force","sd":"C","kind":"redeploy","mode":"sea","b":"stated","c":"m","note":"turned south-south-east; destination not named"}
+{"r":"ord","src":"wig08","s":[149],"by":"Admiral Phillips","to":"Air Headquarters","act":"support","pl":"off Singora","b":"stated","c":"m","note":"asked to make reconnaissances to the northward and give fighter protection"}
+{"r":"mv","src":"wig08","s":[125],"d":"1941-12-08","dq":"ctx","t":"night","u":"Brigadier Key' s troops","sd":"C","fr":"the forward positions","kind":"withdraw","b":"stated","c":"m","note":"darkness and heavy rain; night 8/9"}
+{"r":"pos","src":"wig08","s":[125,129],"d":"1941-12-09","t":"by dawn","u":"The brigade","sd":"C","pl":"its new position","rel":"at","b":"stated","c":"m","note":"Kota Bharu front"}
+{"r":"pos","src":"wig08","s":[129],"d":"1941-12-09","t":"by dawn","u":"4/19th Hyderabad","sd":"C","pl":"a supporting position","rel":"at","post":"cover","b":"stated","c":"m","note":"brought from command reserve"}
+{"r":"eng","src":"wig08","s":[125,129,130],"id":"wgm01-w5","d":"1941-12-09","t":"dawn","att":["the enemy"],"def":["The brigade"],"pl":"the right flank of the position","rel":"at","tac":["infil"],"out":"unclear","b":"stated","c":"m","note":"heavy fire; further infiltration followed"}
+{"r":"ord","src":"wig08","s":[132,133],"d":"1941-12-09","dq":"ctx","by":"Key","to":"The brigade","act":"withdraw","b":"stated","c":"m","note":"general withdrawal southward; decision day inferred from preceding events"}
+{"r":"mv","src":"wig08","s":[133],"t":"night","u":"The brigade","sd":"C","to":"Chondong","via":"the Hyderabads","kind":"withdraw","b":"stated","c":"h","note":"on the way to Kuala Krai"}
+{"r":"pos","src":"wig08","s":[133],"d":"1941-12-11","u":"The brigade","sd":"C","pl":"Machang","rel":"in_area","b":"stated","c":"h","note":"occupying positions at Machang"}
+{"r":"dem","src":"wig08","s":[134],"obj":"road","sd":"C","eff":"blown","b":"stated","c":"m","note":"demolitions along the road during the withdrawal"}
+{"r":"dem","src":"wig08","s":[134],"obj":"installation","sd":"C","eff":"blown","b":"stated","c":"m","note":"demolitions along the railway during the withdrawal"}
+{"r":"dem","src":"wig08","s":[134],"obj":"airfield","pl":"Gong Kedah","sd":"C","eff":"blown","b":"stated","c":"m"}
+{"r":"dem","src":"wig08","s":[134],"obj":"airfield","pl":"Machang","sd":"C","eff":"blown","b":"stated","c":"m"}
+{"r":"loss","src":"wig08","s":[141],"u":"the equivalent of three bomber squadrons and one fighter squadron","sd":"C","cat":"destroyed","b":"stated","c":"m","note":"lost in the air or on the ground within forty eight hours of the Kota Bharu landing"}
+{"r":"mv","src":"wig08","s":[142],"u":"squadrons","sd":"C","fr":"Alor Star","b":"stated","c":"m","note":"withdrawn from Alor Star airfield"}
+{"r":"mv","src":"wig08","s":[142],"u":"squadrons","sd":"C","fr":"Sungei Patani","b":"stated","c":"m","note":"withdrawn from Sungei Patani airfield"}
+{"r":"mv","src":"wig08","s":[142],"u":"squadrons","sd":"C","fr":"Kuantan","b":"stated","c":"m","note":"withdrawn from Kuantan on the east coast"}
+{"r":"mv","src":"wig08","s":[142],"u":"squadrons","sd":"C","fr":"Kelantan","b":"stated","c":"m","note":"withdrawn from airfields in Kelantan"}
+{"r":"dem","src":"wig08","s":[146],"d":"1941-12-10","obj":"airfield","pl":"Alor Star","sd":"C","eff":"blown","b":"stated","c":"m","note":"explosions and smoke seen by troops forward of Alor Star"}
+{"r":"ord","src":"wig08","s":[147],"to":"the army","act":"demolish","b":"stated","c":"m","note":"demolitions by explosives only by the army"}
+{"r":"ord","src":"wig08","s":[158],"d":"1941-12-09","t":"6 .35 p .m .","to":"The destroyer Tenedos","act":"withdraw","pl":"Singapore","b":"stated","c":"h","note":"fuel running low"}
+{"r":"air","src":"wig08","s":[158],"d":"1941-12-10","dq":"ctx","t":"soon after 10 a .m","sd":"J","tgt":"The destroyer Tenedos","eff":"none_stated","b":"reported","c":"m","note":"reported being bombed from 140 miles south-east"}
+{"r":"x","src":"wig08","s":[160,162],"d":"1941-12-09","kind":"intel","sd":"J","txt":"a submarine reported the whereabouts of \"Z\" Force on the afternoon of 9th December","b":"reported","c":"m"}
+{"r":"x","src":"wig08","s":[165],"d":"1941-12-10","kind":"intel","sd":"J","txt":"another submarine reported \"Z\" Force early on 10th December steaming south","b":"reported","c":"m"}
+{"r":"air","src":"wig08","s":[166,169],"d":"1941-12-10","dq":"ctx","t":"about 11 a .m","sd":"J","tgt":"the Prince of Wales and Repulse","ac":"27 bombers and 61 torpedo planes","eff":"none_stated","b":"stated","c":"m","note":"striking force from 21st and 22nd Air Flotillas directed to the ships at about 11 a.m."}
+{"r":"air","src":"wig08","s":[170],"d":"1941-12-10","dq":"ctx","sd":"J","tgt":"Repulse","ac":"high-level bombers","eff":"damage","b":"stated","c":"h","note":"direct hit"}
+{"r":"air","src":"wig08","s":[171,172],"d":"1941-12-10","dq":"ctx","sd":"J","tgt":"Prince of Wales","ac":"torpedo bombers","eff":"damage","b":"stated","c":"h","note":"hit by two torpedoes, speed reduced to 15 knots, steering gear failed"}
+{"r":"eq","src":"wig08","s":[173,174],"d":"1941-12-10","dq":"ctx","t":"12 .33 p .m .","u":"Repulse","sd":"C","item":"boat","n":1,"nq":"exact","how":"destroyed","b":"stated","c":"h","note":"sank"}
+{"r":"eq","src":"wig08","s":[173,174],"d":"1941-12-10","dq":"ctx","t":"1 .15 p .m .","u":"Prince of Wales","sd":"C","item":"boat","n":1,"nq":"exact","how":"destroyed","b":"stated","c":"h","note":"sank"}
+{"r":"mv","src":"wig08","s":[176,177],"d":"1941-12-10","dq":"ctx","u":"eleven Buffaloes of No . 453 Squadron R .A .A .F","sd":"C","fr":"Sembawang","b":"stated","c":"h","note":"sent to the scene of the battle about an hour after Repulse's signal"}
+{"r":"loss","src":"wig08","s":[186],"d":"1941-12-10","dq":"ctx","u":"naval personnel","sd":"C","cat":"casualties","n":845,"nq":"exact","b":"stated","c":"m","note":"845 highly trained naval personnel lost with the two ships"}
+{"r":"cmd","src":"wig08","s":[219],"d":"1941-12-10","u":"the Eastern Fleet","sd":"C","who":"Vice-Admiral Layton","ev":"assumed","b":"stated","c":"h"}
+{"r":"oob","src":"wig08","s":[215,217],"d":"1941-12-11","u":"the 18th British Division","sd":"C","par":"General Wavell","rel":"under_command","b":"stated","c":"h","note":"decided by the Chiefs of Staff: placed at his disposal"}
+{"r":"oob","src":"wig08","s":[215,217],"d":"1941-12-11","u":"some anti-tank and anti-aircraft regiments","sd":"C","par":"General Wavell","rel":"under_command","b":"stated","c":"h","note":"decided by the Chiefs of Staff: placed at his disposal"}
+{"r":"ord","src":"wig08","s":[227],"d":"1941-12-17","to":"one of four old \" R\" class battleships","act":"move","pl":"the Far East","b":"stated","c":"m","note":"Layton informed on 17th December that it was being sent"}
+{"r":"pos","src":"wig08","s":[229],"d":"1941-12-09","t":"night","u":"Krohcol","sd":"C","pl":"Betong","rel":"at","post":"harbour","b":"stated","c":"h","note":"the column spent the night at Betong"}
+{"r":"mv","src":"wig08","s":[230],"d":"1941-12-10","dq":"ctx","u":"the Japanese","sd":"J","via":"the road through Kroh","kind":"advance","b":"stated","c":"m","note":"forced march forestalled the column; seeking to get behind the 11th Division"}
+{"r":"mv","src":"wig08","s":[231],"d":"1941-12-10","dq":"ctx","u":"the 3/16th Punjab","sd":"C","to":"The Ledge","mode":"mt","kind":"advance","b":"stated","c":"h","note":"got to within about five miles of The Ledge; transported by 2/3rd Australian Reserve Motor Transport Company"}
+{"r":"eng","src":"wig08","s":[231,232,233],"id":"wgm01-w6","d":"1941-12-10","dq":"ctx","att":["Japanese tanks"],"def":["the leading company"],"pl":"The Ledge","rel":"near","out":"unclear","tac":["tank"],"b":"stated","c":"m","note":"leading company of the 3/16th Punjab came under fire; one company trapped, another cut off; the Indians fought on"}
+{"r":"pos","src":"wig08","s":[234],"d":"1941-12-10","dq":"ctx","u":"The 5/ 14th Punjab, less a company","sd":"C","pl":"Betong","rel":"north_of","post":"cover","b":"stated","c":"h","note":"arrived at Kroh; supporting position"}
+{"r":"pos","src":"wig08","s":[234],"d":"1941-12-10","dq":"ctx","u":"the 10th Mountain Battery","sd":"C","pl":"Betong","rel":"north_of","post":"cover","b":"stated","c":"h","note":"arrived at Kroh; supporting position"}
+{"r":"pos","src":"wig08","s":[236],"u":"The 15th Indian Brigade","sd":"C","pl":"the right sector","rel":"in_area","post":"defend","b":"stated","c":"m","note":"right sector extending 6,000 yards to the road through Kodiang to Kangar; Jitra line"}
+{"r":"pos","src":"wig08","s":[236],"u":"the 6th Indian Brigade","sd":"C","pl":"the left","rel":"in_area","post":"defend","b":"stated","c":"m","note":"left sector, 18,000 yards from the road to the coast; Jitra line"}
+{"r":"pos","src":"wig08","s":[237],"u":"The 28th Brigade","sd":"C","post":"reserve","b":"stated","c":"h"}
+{"r":"ord","src":"wig08","s":[238,255],"act":"support","to":"two batteries of the 155th Field Regiment","b":"stated","c":"m","note":"support to be given at the Jitra line"}
+{"r":"ord","src":"wig08","s":[238,255],"act":"support","to":"a battery of the 22nd","b":"stated","c":"m","note":"support to be given at the Jitra line; 22nd Mountain Regiment (name split across sentences)"}
+{"r":"ord","src":"wig08","s":[255],"act":"support","to":"three batteries of the 80th Anti-Tank Regiment","b":"stated","c":"m","note":"due to arrive later"}
+{"r":"ord","src":"wig08","s":[255],"act":"support","to":"the 137th Field Regiment","b":"stated","c":"m","note":"due to arrive later"}
+{"r":"ord","src":"wig08","s":[255],"act":"support","to":"an anti-aircraft battery","b":"stated","c":"m","note":"due to arrive later"}
+{"r":"pos","src":"wig08","s":[256],"u":"the 2/9th Jat","sd":"C","pl":"the right of the 15th Brigade' s sector","rel":"in_area","post":"defend","b":"stated","c":"h"}
+{"r":"pos","src":"wig08","s":[258],"u":"the 1/Leicester","sd":"C","pl":"the left of the Jats","rel":"near","post":"defend","b":"stated","c":"h"}
+{"r":"pos","src":"wig08","s":[259],"u":"the 2/East Surrey","sd":"C","pl":"the Kodiang road to the railway","rel":"along","post":"defend","b":"stated","c":"h","note":"6th Brigade sector"}
+{"r":"pos","src":"wig08","s":[259],"u":"the 2/ 16th Punjab","sd":"C","pl":"the coast","rel":"toward","post":"defend","b":"stated","c":"m","note":"the remaining distance to the coast, 6th Brigade sector"}
+{"r":"pos","src":"wig08","s":[259,260],"u":"one Punjab company","pu":"the 2/ 16th Punjab","sd":"C","pl":"the railway","rel":"astride","post":"cover","b":"stated","c":"m"}
+{"r":"pos","src":"wig08","s":[259,260],"u":"one","pu":"the 2/ 16th Punjab","sd":"C","pl":"the coast","rel":"near","post":"cover","b":"stated","c":"m","note":"one company adjoining the coast"}
+{"r":"oob","src":"wig08","s":[262],"u":"the 1/14th Punjab","sd":"C","par":"the 15th Brigade","rel":"part_of","b":"stated","c":"h","note":"reserve battalion"}
+{"r":"pos","src":"wig08","s":[262],"u":"A detachment","pu":"1/14th Punjab","sd":"C","pl":"Asun","rel":"at","post":"outpost","b":"stated","c":"m","note":"on the main (Singora) road, three miles north of the main position"}
+{"r":"oob","src":"wig08","s":[263],"u":"1/8th Punjab","sd":"C","par":"the 6th Brigade","rel":"part_of","b":"stated","c":"h","note":"reserve battalion"}
+{"r":"pos","src":"wig08","s":[263],"u":"two companies","pu":"1/8th Punjab","sd":"C","pl":"Kanjong Iman","rel":"at","post":"outpost","b":"stated","c":"h"}
+{"r":"pos","src":"wig08","s":[263],"u":"a mountain battery detachment","sd":"C","pl":"Kanjong Iman","rel":"at","post":"outpost","b":"stated","c":"m"}
+{"r":"eng","src":"wig08","s":[265,266],"id":"wgm01-w7","d":"1941-12-10","t":"early","att":["a Japanese advance-guard"],"def":["one of the detachments, from 1/14th Punjab"],"pl":"the frontier","rel":"south_of","out":"withdrew","b":"stated","c":"m","note":"detachment gradually withdrew, delaying the enemy"}
+{"r":"mv","src":"wig08","s":[265,266],"d":"1941-12-10","t":"early","u":"one of the detachments","pu":"1/14th Punjab","sd":"C","kind":"withdraw","b":"stated","c":"m"}
+{"r":"ord","src":"wig08","s":[267],"d":"1941-12-10","dq":"ctx","by":"General Murray-Lyon","to":"Garrett","act":"hold","pl":"the approach to Jitra","until":"12th December","b":"stated","c":"h"}
+{"r":"oob","src":"wig08","s":[267],"d":"1941-12-10","dq":"ctx","u":"the 2/1st Gurkha Rifles (less a company)","sd":"C","par":"Garrett","rel":"attached","b":"stated","c":"h","note":"from the 28th Brigade, assigned to assist him"}
+{"r":"mv","src":"wig08","s":[267,268],"d":"1941-12-10","dq":"ctx","u":"the Gurkhas","sd":"C","to":"Asun","b":"stated","c":"h","note":"2/1st Gurkha Rifles sent by Garrett"}
+{"r":"mv","src":"wig08","s":[268],"d":"1941-12-10","dq":"ctx","u":"the 1/14th Punjab","sd":"C","to":"Changlun","kind":"redeploy","b":"stated","c":"h","note":"concentrated forward round Changlun"}
+{"r":"mv","src":"wig08","s":[269],"d":"1941-12-10","dq":"ctx","u":"The foremost troops on the Kodiang road","sd":"C","to":"Kodiang","kind":"withdraw","b":"stated","c":"h"}
+{"r":"dem","src":"wig08","s":[269],"d":"1941-12-10","dq":"ctx","obj":"installation","pl":"the railway","by":"The foremost troops on the Kodiang road","sd":"C","eff":"blown","b":"stated","c":"m","note":"demolitions along the railway"}
+{"r":"eng","src":"wig08","s":[272],"id":"wgm01-w8","d":"1941-12-11","t":"morning","att":["the Japanese"],"def":["the 1/14th Punjabs"],"pl":"Changlun","rel":"at","out":"withdrew","b":"stated","c":"h"}
+{"r":"eq","src":"wig08","s":[272,273],"e":"wgm01-w8","d":"1941-12-11","u":"the 1/14th Punjabs","sd":"C","item":"gun_at","n":2,"nq":"exact","how":"lost","b":"stated","c":"h"}
+{"r":"ord","src":"wig08","s":[272,273],"d":"1941-12-11","to":"the 1/14th Punjabs","act":"withdraw","pl":"a position about two miles north of Asun","b":"stated","c":"h"}
+{"r":"eng","src":"wig08","s":[272,274,276],"id":"wgm01-w9","d":"1941-12-11","t":"about 4 .30 p .m .","att":["Japanese medium tanks, followed by motorised infantry"],"def":["the column"],"pl":"the rear of the column","rel":"at","out":"overrun","tac":["tank","surprise"],"b":"stated","c":"m","note":"attacked while the 1/14th Punjabs' withdrawal was in progress; Japanese broke through"}
+{"r":"eq","src":"wig08","s":[276],"e":"wgm01-w9","d":"1941-12-11","dq":"ctx","u":"","sd":"C","item":"gun_at","n":2,"nq":"exact","how":"overrun","b":"stated","c":"h"}
+{"r":"eq","src":"wig08","s":[276],"e":"wgm01-w9","d":"1941-12-11","dq":"ctx","u":"","sd":"C","item":"gun","n":2,"nq":"exact","how":"overrun","b":"stated","c":"h","note":"two mountain guns"}
+{"r":"eng","src":"wig08","s":[276,279,280,281],"id":"wgm01-w10","d":"1941-12-11","dq":"ctx","att":["Japanese infantry"],"def":["the Gurkhas"],"pl":"the bridge in front of the Asun outpost position","rel":"at","out":"overrun","tac":["tank","demo_fail"],"b":"stated","c":"m","note":"broke through outpost, overwhelmed most forward troops, isolated battalion headquarters; 2/1st Gurkha"}
+{"r":"dem","src":"wig08","s":[276,279],"d":"1941-12-11","dq":"ctx","obj":"bridge","pl":"the bridge in front of the Asun outpost position","sd":"C","eff":"failed","b":"stated","c":"h","note":"demolition charge failed to go off"}
+{"r":"eq","src":"wig08","s":[279],"e":"wgm01-w10","d":"1941-12-11","dq":"ctx","u":"","sd":"J","item":"tank","n":1,"nq":"exact","how":"disabled","b":"stated","c":"m","note":"leading tank stopped by anti-tank rifle fire and blocked the road"}
+{"r":"eng","src":"wig08","s":[291],"id":"wgm01-w11","d":"1941-12-11","dq":"ctx","t":"By 8 .30 p .m .","att":["the tanks"],"def":["a forward patrol of the 1/Leicesters"],"out":"overrun","tac":["tank","roadblock"],"b":"stated","c":"m","note":"leading tanks disabled, forming a temporary road block"}
+{"r":"eq","src":"wig08","s":[291],"e":"wgm01-w11","d":"1941-12-11","dq":"ctx","u":"","sd":"J","item":"tank","nq":"some","how":"disabled","b":"stated","c":"m","note":"the leading tanks"}
+{"r":"dem","src":"wig08","s":[293,294,296],"d":"1941-12-11","obj":"bridge","pl":"the Kodiang road","sd":"C","eff":"blown","b":"stated","c":"m","note":"premature demolition; no fighting"}
+{"r":"eq","src":"wig08","s":[294,296],"d":"1941-12-11","dq":"ctx","u":"outpost troops","sd":"C","item":"vehicle","nq":"some","how":"abandoned","b":"stated","c":"m","note":"trucks and carriers left behind; covering and outpost troops"}
+{"r":"eq","src":"wig08","s":[294,296],"d":"1941-12-11","dq":"ctx","u":"outpost troops","sd":"C","item":"gun","n":4,"nq":"exact","how":"abandoned","b":"stated","c":"m","note":"four mountain guns left behind; covering and outpost troops"}
+{"r":"eq","src":"wig08","s":[294,296],"d":"1941-12-11","dq":"ctx","u":"outpost troops","sd":"C","item":"gun_at","n":7,"nq":"exact","how":"abandoned","b":"stated","c":"m","note":"seven anti-tank guns left behind; covering and outpost troops"}
+{"r":"oob","src":"wig08","s":[297],"d":"1941-12-11","dq":"ctx","u":"the 15th Brigade","sd":"C","par":"Carpendale","rel":"under_command","b":"stated","c":"m","note":"in the absence of Garrett, who was missing"}
+{"r":"oob","src":"wig08","s":[297],"d":"1941-12-11","dq":"ctx","u":"the 2/2nd Gurkhas","sd":"C","par":"the 15th Brigade","rel":"attached","b":"stated","c":"m","note":"from the 28th Brigade; replacing the 1/14th Punjab as brigade reserve"}
+{"r":"pos","src":"wig08","s":[298],"d":"1941-12-11","dq":"ctx","u":"the 2/9th Gurkhas","sd":"C","pl":"the Alor Star-Sungei Patani area","rel":"in_area","post":"cover","b":"stated","c":"m"}
+{"r":"eng","src":"wig08","s":[299,301],"id":"wgm01-w12","d":"1941-12-12","t":"before dawn","att":["the Japanese"],"def":["the right forward company of the Leicesters"],"pl":"the main road","rel":"along","out":"held","b":"stated","c":"h","note":"three hours of sharp fighting; enemy penetrated between the two battalions"}
+{"r":"mv","src":"wig08","s":[302,303],"d":"1941-12-12","dq":"ctx","u":"four companies","pu":"the 6th Brigade","sd":"C","to":"Carpendale's sector","kind":"reinforce","b":"stated","c":"m","note":"obtained by Carpendale from Lay; seen at 9 a.m."}
+{"r":"eng","src":"wig08","s":[304,305],"id":"wgm01-w13","d":"1941-12-11","t":"afternoon","att":["the Japanese"],"def":["the 3/16th Punjab"],"pl":"The Ledge","rel":"near","out":"held","b":"stated","c":"h","note":"successive attacks in strength repulsed; outflanking movements threatening"}
+{"r":"loss","src":"wig08","s":[305],"e":"wgm01-w13","d":"1941-12-11","u":"the 3/16th Punjab","sd":"C","cat":"casualties","nq":"many","b":"stated","c":"h","note":"heavy casualties"}
+{"r":"ord","src":"wig08","s":[306,307],"by":"Colonel Moorhead","to":"the 3/16th","act":"withdraw","pl":"through the 5/ 14th Punjab","b":"stated","c":"m","note":"arranged after permission to retire; early on 12th December"}
+{"r":"ord","src":"wig08","s":[309,311],"d":"1941-12-12","dq":"ctx","by":"Percival","act":"hold","pl":"the Jitra position","b":"stated","c":"m","note":"with War Council endorsement; battle to be fought out pending further instructions"}
+{"r":"ord","src":"wig08","s":[312],"d":"1941-12-12","by":"Major-General Kawamura","to":"the 41st Infantry Regiment","act":"relieve","b":"stated","c":"m","note":"take over task of advance-guard"}
+{"r":"ord","src":"wig08","s":[312],"d":"1941-12-12","t":"night","by":"Major-General Kawamura","to":"the 41st Infantry Regiment","act":"attack","pl":"the eastern side of the main road near Jitra","b":"stated","c":"h"}
+{"r":"ord","src":"wig08","s":[312],"d":"1941-12-12","t":"night","by":"Major-General Kawamura","to":"11th Infantry Regiment","act":"attack","pl":"the western side","b":"stated","c":"h"}
+{"r":"eng","src":"wig08","s":[315,316],"id":"wgm01-w14","d":"1941-12-12","dq":"ctx","t":"night","att":["The advance-guard"],"def":["the left forward company of the Jats"],"out":"overrun","b":"stated","c":"m","note":"attack in battalion strength east of the road; wedge driven between Jat and Leicester battalions"}
+{"r":"eng","src":"wig08","s":[317,318],"id":"wgm01-w15","d":"1941-12-12","dq":"ctx","att":["the Japanese battalion"],"def":["2/2nd Gurkhas","the Leicesters","the carrier platoon"],"pl":"the south bank of the Sungei Bata","rel":"along","out":"held","b":"stated","c":"m","note":"Japanese repulsed by carrier platoon of 2/East Surrey; Gurkhas and Leicesters stood their ground"}
+{"r":"ord","src":"wig08","s":[321],"d":"1941-12-12","dq":"ctx","by":"Murray-Lyon","to":"the Leicesters","act":"move","pl":"the gap","b":"stated","c":"h","note":"to close the gap, concentrating on defence of the Bata bridge"}
+{"r":"ord","src":"wig08","s":[321],"d":"1941-12-12","dq":"ctx","by":"Murray-Lyon","to":"the Jats","act":"withdraw","b":"stated","c":"h"}
+{"r":"loss","src":"wig08","s":[323],"d":"1941-12-12","dq":"ctx","u":"the Leicesters","sd":"C","cat":"casualties","nq":"many","b":"stated","c":"m","note":"lost heavily while taking up new positions"}
+{"r":"ord","src":"wig08","s":[326],"d":"1941-12-12","dq":"ctx","by":"Murray-Lyon","to":"the 6th Brigade sector","act":"withdraw","b":"stated","c":"m"}
+{"r":"ord","src":"wig08","s":[327,328],"d":"1941-12-12","dq":"ctx","by":"Heath","to":"Murray-Lyon","act":"withdraw","b":"stated","c":"m","note":"discretionary power to withdraw"}
+{"r":"oob","src":"wig08","s":[328,329],"d":"1941-12-12","dq":"ctx","t":"midnight","u":"Krohcol","sd":"C","par":"Murray-Lyon","rel":"detached","b":"stated","c":"m","note":"would cease to be under his control from midnight"}
+{"r":"ord","src":"wig08","s":[331],"d":"1941-12-12","dq":"ctx","by":"Murray-Lyon","to":"the division","act":"withdraw","pl":"the south bank of the Sungei Kedah, at Alor Star","b":"stated","c":"m","note":"first stage of move to Gurun"}
+{"r":"ord","src":"wig08","s":[331],"d":"1941-12-12","dq":"ctx","by":"Murray-Lyon","to":"the division","act":"withdraw","pl":"Gurun","b":"stated","c":"m","note":"second stage"}
+{"r":"eng","src":"wig08","s":[333],"id":"wgm01-w16","d":"1941-12-13","t":"before 2 a .m .","att":["a Japanese attempt to rush it"],"def":["2/2nd Gurkhas"],"pl":"The Bata bridge","rel":"at","out":"held","b":"stated","c":"m","note":"attempt frustrated"}
+{"r":"dem","src":"wig08","s":[333],"d":"1941-12-13","t":"2 a .m .","obj":"bridge","pl":"The Bata bridge","sd":"C","eff":"blown","b":"stated","c":"h"}
+{"r":"mv","src":"wig08","s":[333],"d":"1941-12-13","u":"2/2nd Gurkhas","sd":"C","kind":"withdraw","via":"a rearguard of the 2/9th Gurkhas","b":"stated","c":"m"}
+{"r":"pos","src":"wig08","s":[333],"d":"1941-12-13","u":"a rearguard","pu":"the 2/9th Gurkhas","sd":"C","post":"rearguard","b":"stated","c":"m"}
+{"r":"oob","src":"wig08","s":[335],"u":"5th Reconnaissance","sd":"J","par":"The advance-guard of the 5th Division","rel":"part_of","ocr":1,"raw":"5th Reconnaissance ... Regiment","b":"stated","c":"m","note":"footnote garbled; 5th Reconnaissance Regiment"}
+{"r":"oob","src":"wig08","s":[335],"u":"II/41st Battalion","sd":"J","par":"The advance-guard of the 5th Division","rel":"part_of","b":"stated","c":"m"}
+{"r":"oob","src":"wig08","s":[335],"u":"artillery company","sd":"J","par":"The advance-guard of the 5th Division","rel":"part_of","b":"stated","c":"m","note":"a mountain artillery company"}
+{"r":"oob","src":"wig08","s":[335],"u":"a tank company","sd":"J","par":"The advance-guard of the 5th Division","rel":"part_of","b":"stated","c":"h"}

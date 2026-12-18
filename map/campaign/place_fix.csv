@@ -1,0 +1,28 @@
+# id,lat,lon,acc_m,method,note   (coordinates read off the georeferenced HIND 1076 z11/z12 tiles; label position, +-0.5-1 km)
+bakri,2.013,102.680,1000,hind_tile,HIND 'Bakri' label S of the Muar-Batu Pahat road
+parit_sulong,1.975,102.884,1000,hind_tile,HIND 'Parit Sulong'
+bukit_pelandok,1.940,102.913,1500,hind_tile,HIND 'Bt Pelandok'
+bukit_payong,1.955,102.880,1500,hind_tile,HIND 'Bt Payong'
+simpang_jeram,2.050,102.660,1500,hind_tile,HIND 'Simpang Jeram' on the Muar-Bakri road
+jorak,2.130,102.660,1500,hind_tile,HIND 'Jorak'
+lenga,2.280,102.820,1500,hind_tile,HIND 'Kg Lenga'
+grisek,2.210,102.720,1500,hind_tile,HIND 'Kg Grisek'
+parit_jawa,1.960,102.662,1500,hind_tile,HIND 'Parit Jawa' on the Muar-Batu Pahat coast road
+blanja,4.508,100.908,1000,hind_tile,HIND 'Kg Tanjong Blanja'; pontoon bridge 1.2 km SE
+titi_karangan,5.518,100.632,1000,hind_tile,HIND 'Titi Karangan'
+padang_serai,5.515,100.569,1500,hind_tile,HIND 'Padang Serai'
+merbau_pulas,5.562,100.651,1500,hind_tile,HIND 'Merbau Pulas'
+kepala_batas_penang,5.525,100.428,1500,hind_tile,HIND 'Kepala Batas' (Province Wellesley)
+bukit_mertajam,5.365,100.485,1500,hind_tile,HIND 'Bt Mertajam'
+kroh,5.712,100.993,1000,hind_tile,HIND 'Kroh' (Pengkalan Hulu)
+klian_intan,5.640,101.040,1500,hind_tile,HIND 'Klian Intan' PTO PS
+senggarang,1.748,103.071,1200,hind_tile,HIND 'Senggarang' PTO on the Batu Pahat-Pontian road
+gemencheh,2.596,102.509,1500,road_offset,Gemencheh bridge ~7 mi W of Gemas on the trunk road (prototype); Wikipedia coordinates for Gemencheh are wrong (2.08 N)
+rengit,1.677,103.133,1200,hind_tile,HIND 'Rengit' (agrees with Wikipedia)
+benut,1.638,103.262,1200,hind_tile,HIND 'Benut' PTO (agrees with Wikipedia)
+batu_pahat,1.832,102.945,1500,hind_tile,HIND 'Bandar Penggaram (Batu Pahat)'
+langgar,6.140,100.427,1500,hind_tile,HIND 'Langgar' E of Alor Star
+asun,6.315,100.438,1500,hind_tile,HIND 'Asun' N of Jitra (typed position was S of Jitra)
+gong_kedah,6.190,100.385,1500,hind_tile,HIND 'Aerodrome' at Kepala Batas/Anak Bukit N of Alor Star
+kepala_batas,6.210,100.385,1500,hind_tile,HIND 'Kepala Batas' (Kedah)
+jitra,6.264,100.425,1000,hind_tile,HIND 'JITRA'

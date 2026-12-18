@@ -1,0 +1,10 @@
+# norm_key;place_id;relation;km;conf;note     place_id may be UNRES (reason in note) or ms:perak:<n> / ms:kl:<n>. Keys are normalised (see build_places.norm).
+frontier;UNRES;;;;which frontier (Thai-Malay border in the north, Kelantan, Trengganu/Pahang): needs record context
+the border;UNRES;;;;which border: needs record context
+terap;UNRES;;;;ambiguous: Padang Terap (Kedah), Terap near Kulim, or other; needs record context
+sungei;UNRES;;;;truncated: 'Sungei' with no name
+cluny estate;ms:perak:73;;;m;Kirby Map 16: Cluny Estate at MS 73 (Slim River sector); a Cluny Road also exists on Singapore Island
+slim river village;ms:perak:76;;;m;HIND 'Slim' village at the Slim River bridge (MS 76)
+the slim river village area;ms:perak:76;;;m;
+the slim position;ms:perak:72;;;l;Slim River position, MS 68-77 centre
+the railway bridge on the slim;ms:perak:76;;;m;railway bridge over the Slim River near the trunk road bridge

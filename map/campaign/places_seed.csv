@@ -1,0 +1,354 @@
+# id;name;alt;kind;lat;lon;acc_m;wiki;note
+# Lines starting '#' ignored. A name already in the prototype gazetteer (build_gazetteer.BASE) keeps its coordinates (method existing); only alt/kind are merged.
+# Coordinates typed here are modern reference positions from general knowledge; fetch_wiki.py cross-checks them against Wikipedia where a wiki title is given.
+;Alor Star;Alor Setar|Alor Staar|ALOR STAR;town;6.1210;100.3680;1500;Alor Setar;state capital of Kedah
+;Jitra;S. Jitra|Jitra position|Jitra line|Jitra town;town;6.2640;100.4210;1000;Jitra;
+;Changlun;Changloon|Chanloon|Chongdong|Chondong|Changlun town;town;6.4260;100.4310;1500;Changlun;
+;Kodiang;Kodiang road|Kodiang town;town;6.3330;100.3000;1500;Kodiang;
+;Padang Besar;Padang Bezar;town;6.6580;100.3200;1500;Padang Besar, Perlis;Siamese frontier railway/road post
+;Kangar;;town;6.4400;100.2000;1500;Kangar;
+;Arau;;town;6.4300;100.2700;1500;Arau;
+;Perlis;State of Perlis|Perlis State;state;6.4500;100.2000;15000;Perlis;
+;Kedah;State of Kedah|Kedah State|S. Kedah|Kedah area;state;6.1200;100.3700;40000;Kedah;
+;Sungei Patani;Sungai Petani|Sg. Patani|S. Patani|Sungai Patani|Sungei Patani town|Sungei Patani area;town;5.6470;100.4880;1500;Sungai Petani;
+;Gurun;The Gurun|Gurun position|Gurun town;town;5.8200;100.4730;1500;Gurun, Kedah;
+;Gong Kedah;Gong Kedah aerodrome|Gong Kedah airfield|Alor Star aerodrome|Alor Star airfield|Gong Kedak;airfield;6.1900;100.4000;2000;Sultan Abdul Halim Airport;RAF Alor Star = Gong Kedah
+;Kuala Kedah;;town;6.1000;100.2900;2000;Kuala Kedah;
+;Sungei Kedah;Kedah River|River Kedah;river;6.1100;100.3500;3000;;
+;Sungei Jitra;Jitra river;river;6.2700;100.4200;1500;;
+;Kuala Ketil;;town;5.6700;100.6400;2000;Kuala Ketil;
+;Baling;Baling town|Baling road;town;5.6760;100.9160;2000;Baling;
+;Kroh;Kroh town|Kroh road|Keroh|Pengkalan Hulu;town;5.7070;101.0160;2000;Pengkalan Hulu;Kroh = Pengkalan Hulu (Perak side of the Thai border)
+;Betong;Betong town|Betong Salient;town;5.7730;101.0710;3000;Betong;Thai side of the border N of Kroh
+;Klian Intan;Kalian Intan;kampong;5.7450;101.1100;3000;;
+;Grik;Gerik|Grik town|Grik road;town;5.4300;101.1300;2000;Gerik;
+;Lenggong;Langgong|Lenggong town;town;5.1000;100.9800;2000;Lenggong;
+;Kota Tampan;Kotah Tampan|Kotah;kampong;5.0900;100.9800;3000;;near Lenggong
+;Selama;Selama town|Selama bridge|The Selama bridge;town;5.2150;100.6970;2000;Selama;
+;Sungei Muda;Muda River|River Muda|Muda|S. Muda|Muda river;river;5.5700;100.5500;4000;Muda River;Kedah/Province Wellesley boundary
+;Batu Pekaka;Batu Pekka|Batu Pekaka Bridge;kampong;5.7000;100.7000;6000;;Muda bridge; position uncertain
+;Province Wellesley;Province Welleslay|Seberang Perai;area;5.3800;100.4000;12000;Seberang Perai;
+;Butterworth;Butterworth aerodrome|Butterworth airfield|Butterworth ferry;town;5.3990;100.3640;1500;Butterworth, Penang;
+;Penang;Penang Island|PENANG|George Town|Georgetown|Penang Is|PENANG Island;island;5.4140;100.3290;8000;Penang Island;island centroid
+;Prai;;town;5.3800;100.3900;2000;;
+;Nibong Tebal;;town;5.1670;100.4780;2000;Nibong Tebal;
+;Sungei Krian;River Krian|Krian River|Krian|S. Krian|R. Krian;river;5.1600;100.5300;5000;Krian River;Perak/Province Wellesley boundary
+;Kubang Krian;;kampong;5.1600;100.5000;4000;;
+;Parit Buntar;;town;5.1230;100.4950;2000;Parit Buntar;
+;Bagan Serai;Began Serai|Bagan Sarai;town;5.0100;100.5360;2000;Bagan Serai;
+;Taiping;Taiping town|Taiping area;town;4.8500;100.7400;1500;Taiping, Perak;
+;Port Weld;;town;4.8300;100.6300;2500;Port Weld;
+;Kuala Kangsar;Kuala Kangsar town|KUALA KANGSAR|Kuala Kansar;town;4.7710;100.9400;1500;Kuala Kangsar;
+;Chemor;;town;4.7000;101.1000;2500;Chemor;
+;Ipoh;Ipoh town|Ipoh area;town;4.5970;101.0900;1500;Ipoh;
+;Gopeng;Gopeng town;town;4.4700;101.1700;1500;Gopeng;
+;Kampar;Kampar town|Kampar village|Kampar area;town;4.3000;101.1500;1500;Kampar, Perak;
+;Kampar position;Kampar line|the Kampar position|main sector of the Kampar position;area;4.3000;101.1200;5000;;Kampar defensive position (hills W and S of the town)
+;Temoh;Temoh bridge;kampong;4.3400;101.2100;1500;Temoh;
+;Tapah Road;Tapah Road station;rail_station;4.2060;101.2820;1500;;rail junction E of Tapah
+;Malim Nawar;Malim Nawar station;town;4.2420;101.1320;1500;Malim Nawar;
+;Batu Gajah;;town;4.4700;101.0400;1500;Batu Gajah;
+;Sungei Siput;S. Siput|Sungei Siput town|Sungai Siput;town;4.8130;101.0680;1500;Sungai Siput;
+;Dipang;The Dipang bridge|Dipang bridge;kampong;4.2700;101.1900;2000;;
+;Sahum;Kg. Sahum|Kampong Sahum|The Sahum|Sahum road|Kg Sahum;kampong;4.3000;101.2700;3000;;near Tapah/Kampar road
+;Changkat Jong;;town;4.1820;101.0030;2000;Changkat Jong;
+;Bernam River;River Bernam|Sungei Bernam|S. Bernam|Bernam;river;3.7000;101.3600;5000;Bernam River;Perak/Selangor boundary
+;Kuala Lipis;Kuala Lipis town;town;4.1850;102.0510;2000;Kuala Lipis;
+;Lumut;;town;4.2340;100.6290;2000;Lumut, Perak;
+;Sitiawan;;town;4.2100;100.7000;2000;Sitiawan;
+;Pangkor;Pangkor Island;island;4.2200;100.5600;5000;Pangkor Island;
+;Perak;State of Perak|Perak State|PERAK|Perak area|S. Perak;state;4.6000;101.0000;50000;Perak;
+;Perak River;River Perak|Sungei Perak|Perak river;river;4.6000;100.9000;5000;Perak River;
+;Chenderoh Lake;Chenderoh;area;4.9800;100.9900;5000;Chenderoh Dam;
+;Hutan Melintang;Utan Melintang|Menintam;town;3.8800;100.9300;3000;Hutan Melintang;
+;Chenderiang;;kampong;4.3400;101.2700;3000;Chenderiang;
+;Singora;Songkhla|Songkla|SINGORA|Singora aerodrome|Singora Beach;town;7.2000;100.6000;3000;Songkhla;
+;Patani;Pattani|PATTANI|Patani town|Patani Beach|Patani aerodrome|Pattani town;town;6.8700;101.2500;3000;Pattani;
+;Pattani Province;the coast of PATTANI|PATTANI area|Province of Patani;area;6.8000;101.2000;30000;;
+;Sungei Kolok;Sungai Kolok|Sungei Golok|Kolok;town;6.0270;101.9660;2500;Sungai Kolok;Thai side of Kelantan border
+;Haadyai;Hat Yai;town;7.0100;100.4700;3000;Hat Yai;
+;Ban Sadao;Sadao;town;6.6400;100.4260;3000;Sadao District;
+;Khlaung Ngae;Klong Ngeh|Klong Gnea|Khlong Ngae|Klong Ngae;town;6.6900;100.4100;3000;;
+;Yala;Jala;town;6.5400;101.2800;3000;Yala;
+;Narathiwat;Bangnara;town;6.4250;101.8230;3000;Narathiwat;
+;Bukit Kayu Hitam;Bt. Kayu Hitam|Kayu Hitam;kampong;6.5200;100.4300;2500;Bukit Kayu Hitam;frontier post
+;Bangkok;;town;13.7500;100.5000;5000;Bangkok;
+;Hainan;Hainan Island;island;19.0000;109.7000;100000;Hainan;
+;Saigon;;town;10.7800;106.7000;5000;Ho Chi Minh City;
+;Indo-China;French Indo-China|Indo China;area;14.0000;105.0000;500000;;
+;Siam;Thailand|SIAM|Siamese territory|the Siamese side of the border;area;14.0000;101.0000;500000;Thailand;
+;Asun;Asun station;kampong;6.2300;100.4300;2500;;Kedah, S of Jitra on the main road (Jitra line rear)
+;Bakri;Bakri town|Bakri village|Bakri area|Bakri-Muar|Bakri aerodrome;town;2.0330;102.7500;2500;Bakri, Johor;
+;Parit Sulong;Parit Sulong bridge|Parit Sulong area;kampong;1.9500;102.9600;2500;Parit Sulong;
+;Bukit Pelandok;Bt. Pelandok|Bukit Pelandok road;kampong;2.0000;102.9000;4000;;between Bakri and Parit Sulong
+;Simpang Jeram;Simpang Jeram area;kampong;2.0500;102.7000;3000;;Muar-Bakri road
+;Jorak;;kampong;2.0600;102.6700;3000;Jorak;
+;Grisek;Grisek crossing;kampong;2.2000;102.6500;5000;;Sungei Muar ferry; position approximate
+;Lenga;Lenga crossing;kampong;2.2000;102.6500;5000;Lenga;
+;Gemencheh;Gemencheh river|River Gemencheh|Gemencheh bridge;kampong;2.5700;102.5400;2500;Gemencheh;
+;Batu Pahat;Batu Pahat town|Bara Pahat|Batu Pahat area;town;1.8500;102.9300;1500;Batu Pahat;
+;Senggarang;Senggarang bridge;kampong;1.8000;102.9000;2500;Senggarang;
+;Rengit;Rengit bridge|Rengit area|Rengitto;kampong;1.7000;103.0000;3000;Rengit;
+;Benut;Benut bridge|Benut town;kampong;1.7600;103.0900;3000;Benut;
+;Pontian Kechil;Pontian|Pontian Kecil|Pontian Kechil town;town;1.4850;103.3900;1500;Pontian Kechil;
+;Pontian Besar;;kampong;1.4800;103.3500;3000;;
+;Yong Peng;Yong Peng town|Yong Peng area;town;2.0130;103.0580;1500;Yong Peng;
+;Ayer Hitam;AYER HITAM|Ayer Hitam town|Ayer Hitam area|Ayer Itam;town;1.9170;103.1920;1500;Ayer Hitam, Johor;
+;Kluang;KLUANG|Kluang town|Kluang area|Kluang aerodrome|Kluang airfield;town;2.0300;103.3180;1500;Kluang;
+;Layang Layang;Layang-Layang;kampong;1.9500;103.4200;3000;Layang-Layang, Johor;
+;Rengam;Rengam town;town;1.8640;103.3180;1500;Rengam, Johor;
+;Sedenak;Sedenak town|Sedenak area;kampong;1.6600;103.5900;3000;;
+;Kulai;Kulai town|Kulai area;town;1.6570;103.6020;2000;Kulai;
+;Skudai;Skudai town|Skudai river|Sungei Skudai;town;1.5370;103.6580;2000;Skudai;
+;Mawai;Mawai crossroads;kampong;1.8500;103.8300;4000;Mawai, Johor;
+;Jemaluang;Jemaluang|Jemuluang|Jemaluang area|Jemaluang position|Jemuluang area|JEMALUANG;kampong;2.2100;103.8700;2500;Jemaluang;
+;Mersing;MERSING|Mersing town|Mersing area|Mersing bridge;town;2.4310;103.8350;1500;Mersing;
+;Sungei Mersing;S. Mersing|Mersing River|River Mersing;river;2.4300;103.8300;3000;;
+;Endau;ENDAU|Endau town|Endau area|Endau-Mersing|Sungei Endau|River Endau|S. Endau;town;2.6500;103.6200;2000;Endau;
+;Endau-Mersing road;Endau-Mersing|Endau Mersing road|road between Endau and Mersing;area;2.5400;103.7300;15000;;road, midpoint
+;Kahang;Kahang town|Kahang road;kampong;2.2300;103.5700;3500;Kahang;
+;Kota Tinggi;Kota Tinggi town;town;1.7300;103.9000;2000;Kota Tinggi;
+;Kluang-Ayer Hitam;;area;1.9700;103.2600;12000;;
+;Batu Anam;Batu Anam road;town;2.5800;102.7060;600;;existing
+;Segamat;SEGAMAT|Segamat town|Segamat area|Sungei Segamat|River Segamat|S. Segamat;town;2.5084;102.8124;1000;Segamat;
+;Jementah;Jementah station;town;2.4500;102.7000;1000;Jementah;
+;Gemas;GEMAS|Gemas town|Gemas area|Gemas station|Gemas bridge|Gemas position;town;2.5800;102.6000;1000;Gemas;
+;Buloh Kasap;Bulloh Kasap;town;2.5500;102.7650;1000;;
+;Labis;Labis town|Labis area;town;2.3930;103.0360;1000;Labis;
+;Chaah;Chaah town;town;2.2640;103.0800;1500;Chaah;
+;Bekok;Bekok station;town;2.3200;103.1500;2500;Bekok;
+;Paloh;Paloh station;kampong;2.2000;103.2200;4000;Paloh, Johor;
+;Mengkibol;Sungei Mengkibol;river;2.0300;103.3200;3000;;river at Kluang
+;Sungei Segamat Halt;S. Sayong Halt|Sungei Sayong Halt|Sayong Halt;rail_station;1.7300;103.7500;4000;;
+;Sungei Muar;Muar River|River Muar|S. Muar|Muar river|Rivers Muar|Sungei Muar line;river;2.0700;102.5900;6000;Muar River;
+;Sungei Batu Pahat;S. Batu Pahat|Batu Pahat river|Sungei Batu Pahat river;river;1.8700;102.9400;4000;;
+;Sungei Benut;S. Benut|Benut river;river;1.7600;103.0900;3500;;
+;Sungei Sembrong;;river;1.9500;103.0800;4000;;
+;Sungei Sarimbun;Sarimbun river|River Sarimbun;river;1.4150;103.6900;2000;;Singapore, NW coast
+;Muar;MUAR|Muar town|Muar area|Muar ferry|Muar bridge;town;2.0450;102.5680;1500;Muar (town);
+;Tangkak;Tangkak town;town;2.2700;102.5400;1000;;
+;Kuala Kemasin;;kampong;2.0000;103.2500;8000;;uncertain
+;Sungei Rengit;;river;1.7000;103.0000;3000;;
+;Johore;JOHORE|Johore State|State of Johore|Johore area|the JOHORE area|Johor;state;2.0500;103.3000;60000;Johor;
+;Johore Bahru;Johore Baru|Johore Bahru town|Johore Bahru area|JOHORE BAHRU|Johor Bahru|Johore Bharu;town;1.4600;103.7600;1500;Johor Bahru;
+;South Johore;southern Johore|the south of Johore;area;1.8000;103.5000;35000;;
+;Central Johore;central Johore;area;2.1000;103.2000;40000;;
+;North-West Johore;the North-West portion of Johore|north-west Johore|NW Johore;area;2.0000;102.8000;25000;;
+;East Johore;eastern Johore;area;2.0000;103.7000;40000;;
+;Pengerang;Pengerang area|Pengerang peninsula;kampong;1.3800;104.1500;5000;Pengerang;
+;Tebrau;Tebrau river|Sungei Tebrau;kampong;1.5300;103.7900;3000;Tebrau;
+;Johore Strait;the Straits of Johore|Straits of Johore|Johore Straits|the Straits|Strait;area;1.4500;103.8000;15000;Straits of Johor;
+;The Causeway;Causeway|the Causeway|Johore Causeway|Johore causeway;bridge;1.4640;103.7640;300;Johor-Singapore Causeway;
+;Malacca;MALACCA|Malacca town|Malacca area|Malacca State|Melaka|State of Malacca;town;2.1960;102.2480;2000;Malacca City;
+;Jasin;;town;2.3100;102.3940;700;;
+;Alor Gajah;;town;2.3930;102.2150;600;;
+;Kuala Pilah;;town;2.7400;102.2500;1500;;
+;Negri Sembilan;Negri Sembilan State|Negeri Sembilan|State of Negri Sembilan;state;2.7200;102.2500;30000;Negeri Sembilan;
+;Rantau;Rantau Negri Sembilan|RANSU;town;2.5800;101.9700;4000;;
+;Selangor;SELANGOR|Selangor State|State of Selangor|Selangor area;state;3.3000;101.5000;40000;Selangor;
+;Malaya;MALAYA|Malay Peninsula|British Malaya;area;4.0000;102.0000;400000;Malaya;
+;Northern Malaya;Northern Malay;area;5.5000;100.7000;100000;;
+;Pahang;PAHANG|Pahang State|State of Pahang|Pahang area;state;3.8000;102.6000;60000;Pahang;
+;Kelantan;KELANTAN|Kelantan State|State of Kelantan|Kelantan area;state;5.3000;102.0000;50000;Kelantan;
+;Trengganu;Terengganu|Trengganu State|TRENGGANU;state;4.8000;103.0000;50000;Terengganu;
+;Kota Bharu;KOTA BHARU|Kotabharu|Kota-Bharu|Kota Bharu town|Kota Bharu airfield|Kota Bharu aerodrome|Kota Bahru|Kota Bahru aerodrome|Kota Bharu township|Kotah Bharu;town;6.1300;102.2400;2000;Kota Bharu;
+;Pengkalan Chepa;Pengkalan Chepa aerodrome|Sungei Pengkalen Chepa|Pengkalen Chepa|Pengkalan Chepa airfield;airfield;6.1670;102.2930;2000;Sultan Ismail Petra Airport;
+;Machang;Machang town|Machang road;town;5.7640;102.2260;2000;Machang, Kelantan;
+;Kuala Krai;Kuala Kurai|Kuala Kurai;town;5.5300;102.2000;2000;Kuala Krai;
+;Dabong;;kampong;5.3800;102.0200;3000;Dabong;
+;Gua Musang;;town;4.8800;101.9700;2500;Gua Musang;
+;Tanah Merah;Tanah Merah town;town;5.8100;102.1500;2000;Tanah Merah, Kelantan;
+;Pasir Puteh;Pasir Putih;town;5.8300;102.4000;2500;Pasir Puteh;
+;Pasir Mas;;town;6.0400;102.1400;2500;Pasir Mas;
+;Peringat;Peringat road;kampong;6.0900;102.2400;2500;;Kota Bharu outskirts
+;Badang;Badang road;kampong;6.1300;102.2400;4000;;Kelantan; position approximate
+;Kuala Trengganu;Kuala Terengganu;town;5.3300;103.1400;2500;Kuala Terengganu;
+;Kemaman;;town;4.2330;103.4200;2000;Kemaman;
+;Dungun;;town;4.7600;103.4200;2500;Dungun;
+;Besut;;town;5.8300;102.5700;3000;Besut District;
+;Kuantan;KUANTAN|Kuantan town|Kuantan area|Kuantan aerodrome|Kuantan airfield;town;3.8100;103.3300;2000;Kuantan;
+;Pekan;Pekan road junction|Pekan town;town;3.4900;103.4000;2500;Pekan, Pahang;
+;Maran;MARAN|Maran town;town;3.5800;102.7700;2500;Maran, Pahang;
+;Gambang;Gambang aerodrome;kampong;3.7100;103.1100;3000;Gambang, Pahang;
+;Beserah;;kampong;3.8400;103.3700;2500;Beserah;
+;Kuantan-Maran road;Kuantan-Maran|Kuantan Maran road;area;3.7000;102.9000;25000;;
+;Sungei Kuantan;River Kuantan|Kuantan River;river;3.8100;103.3300;3000;;
+;Sungei Balok;S. Balok|Balok;river;3.9400;103.3800;3000;;
+;Mentakab;;town;3.4800;102.3500;2000;Mentakab;
+;Kuala Lumpur;KUALA LUMPUR|Kuala-Lumpur|LUALA LUMPUR|Kuala Lumpur area|K.L.|Kuala Lumpur town;town;3.1480;101.6950;1000;;existing
+;Singapore Island;SINGAPORE ISLAND|Singapore island|the island|The Island|the Island|Singapore Is|SINGAPORE Island|the Singapore Island;island;1.3500;103.8100;20000;Singapore;island centroid
+;Singapore Fortress;Singapore Base|the Singapore Fortress|Fortress Singapore;area;1.3500;103.8100;20000;;
+;Singapore Town;the town of Singapore|Singapore City|Singapore city;town;1.2850;103.8500;3000;;
+;Kranji;Kranji village|Kranji area|Kranji Aerodrome;kampong;1.4250;103.7600;1500;Kranji;
+;Sungei Kranji;River Kranji|Kranji river|S. Kranji|Kranji River;river;1.4350;103.7400;2500;Kranji River;
+;Sarimbun;Sarimbun area|Sarimbun beach|Pulau Sarimbun|Sarimbun Island;kampong;1.4200;103.6900;2000;;NW coast
+;Lim Chu Kang;;kampong;1.4300;103.7050;2500;Lim Chu Kang;
+;Tanjong Murai;Murai Point|Sungei Murai|Murai;kampong;1.4350;103.7100;3000;;
+;Jurong;Jurong area|Jurong village|Jurong Road|Jurong road|Jurong town;kampong;1.3330;103.7200;2500;Jurong;
+;Sungei Jurong;River Jurong|Jurong river|S. Jurong|Jurong River;river;1.3150;103.7100;3000;Jurong River;
+;Kranji-Jurong Line;Kranji-Jurong Switch Line|Kranji-Jurong|Jurong Line|Jurong-Kranji line|Jurong Switch Line|Kranji—Jurong Switch Line|Kranji—Jurong Line|the Kranji—Jurong Switch Line;area;1.3800;103.7200;7000;;
+;Pasir Panjang;Pasir Panjang Ridge|Pasir Panjang area|Pasir Panjang village|Pasir Panjang road;kampong;1.2900;103.7900;1500;Pasir Panjang;
+;Bukit Panjang;Bukit Panjang Village|Bt. Panjang|Bukit Panjang village|Bukit Panjang area;kampong;1.3780;103.7620;1200;Bukit Panjang;
+;Bukit Timah;Bt. Timah|Bukit Timah Village|Bukit Timah village|Bukit Timah area|Bukit Timah Road|Bukit Timah feature|Bukit Timah Rifle Range|Bukit Timah Hill;kampong;1.3330;103.7760;1500;Bukit Timah;
+;Mandai;Mandai Road|Mandai Village|Mandai village|MANDAI Plateau|Mandai Plateau|Bukit Mandai|Mandai area;kampong;1.4050;103.7900;1800;Mandai;
+;Seletar;Seletar aerodrome|Seletar airfield|Sungei Seletar|Seletar Rifle Range;airfield;1.4170;103.8700;2500;Seletar Airport;
+;Seletar Reservoir;Upper Seletar Reservoir;area;1.4000;103.8000;2500;Upper Seletar Reservoir;
+;Paya Lebar;Paya Lebar area|Paya Lebar village;kampong;1.3600;103.8900;2000;Paya Lebar;
+;Kallang;Kallang aerodrome|Kallang airfield|Kallang Airport|Kallang area;airfield;1.3100;103.8700;1500;Kallang;
+;Alexandra;Alexandra Hospital|Alexandra area|Alexandra Road;area;1.2870;103.8010;1200;Alexandra Hospital;
+;Tengah;Tengah airfield|Tengah aerodrome|Tengah Airfield|Tengah area;airfield;1.3830;103.7110;2000;Tengah Air Base;
+;Nee Soon;Nee Soon Village|Nee Soon area|Nee Soon road;kampong;1.4150;103.8200;1800;;
+;Sembawang;Sembawang Aerodrome|Sembawang airfield|Sembawang area;airfield;1.4250;103.8150;2500;;
+;Naval Base;the Naval Base|Naval Base area|Singapore Naval Base|Sembawang Naval Base|The Naval Base|Naval Base area;area;1.4600;103.8300;4000;;
+;Woodlands;;kampong;1.4400;103.7900;2500;Woodlands, Singapore;
+;Changi;Changi village|Changi area|Changi Point|Changi Cantonment;kampong;1.3900;103.9900;2500;Changi;
+;Keppel Harbour;Keppel Golf Course|Keppel;area;1.2650;103.8200;2000;Keppel Harbour;
+;Fort Canning;;hill;1.2950;103.8450;800;Fort Canning Hill;
+;Tanglin;Tanglin Barracks|Tanglin Halt;area;1.3050;103.8150;1500;;
+;Buona Vista;Buona Vista Road|Buona Vista 15 in. Battery|Buona Vista Battery;area;1.3070;103.7900;1500;;
+;Holland Road;Holland Road area;area;1.3110;103.7970;1500;;
+;Ulu Pandan;Ulu Pandan Road|Ulu Pandan Roads;area;1.3200;103.7600;2000;;
+;Pandan;;area;1.3150;103.7500;2500;;
+;Reformatory Road;Reformatory;area;1.3230;103.7700;2000;;road (now Clementi Road)
+;Farrer Road;;area;1.3170;103.8070;1500;;
+;Adam Road;Adam Park|Adam;area;1.3270;103.8140;1500;;
+;Bukit Brown;;hill;1.3400;103.8400;1500;;
+;Thomson;Thomson Road|Thomson Village|Thompson Road|Thompsons Ridge;area;1.3400;103.8450;2000;;
+;Braddell Road;Braddell|Braddell Roads;area;1.3450;103.8400;1500;;
+;Choa Chu Kang;Choa Chu Kang Road;kampong;1.3850;103.7450;2000;Choa Chu Kang;
+;Keat Hong;Keat Hong Village;kampong;1.3800;103.7400;2000;;
+;Ama Keng;Ama Keng Village;kampong;1.3900;103.6800;2500;;
+;Bulim;;kampong;1.3500;103.7000;2500;;
+;Bukit Gombak;;hill;1.3600;103.7500;1500;Bukit Gombak;
+;Pulau Ubin;;island;1.4050;103.9600;3000;Pulau Ubin;
+;Pulau Tekong;Tekong|Tekong Island;island;1.4100;104.0500;4000;Pulau Tekong;
+;Blakang Mati;;island;1.2500;103.8200;2000;Sentosa;
+;Pulau Brani;;island;1.2650;103.8350;1500;Pulau Brani;
+;Pulau Bukum;;island;1.2300;103.7700;2000;Pulau Bukum;
+;Peirce Reservoir;Peirce;area;1.3600;103.8250;2000;Peirce Reservoir;
+;MacRitchie Reservoir;Reservoir|Reservoir Area|Reservoir-Racecourse|Reservoir area;area;1.3430;103.8330;2500;MacRitchie Reservoir;
+;Racecourse;Race Course|Racecourse Village|Singapore Racecourse|Bukit Timah Racecourse;area;1.3350;103.7880;1500;;Bukit Timah Turf Club
+;Sime Road;Sime Road Camp;area;1.3450;103.8350;1500;;
+;Ford Factory;;area;1.3500;103.7600;1500;Old Ford Factory;
+;Bidadari;Bidadari Cemetery|Bidadari Cemetery area;area;1.3400;103.8700;1500;;
+;Woodleigh;;area;1.3400;103.8750;1500;;
+;Serangoon;Serangoon Road;area;1.3500;103.8700;2500;;
+;Tyersall;Tyersall Park;area;1.3150;103.8130;1500;;
+;Dairy Farm;;area;1.3600;103.7800;2000;;
+;Mount Pleasant;Mount Pleasant Road|Mount Pleasant Ridge;area;1.3200;103.8300;1500;;
+;Cluny Estate Singapore;;area;1.3200;103.8150;1500;;Cluny Road, Singapore Botanic Gardens
+;Singapore Harbour Board;Singapore Harbour;area;1.2650;103.8300;2500;;
+;Lornie Road;Lornie Roads;area;1.3430;103.8200;1500;;
+;Depot Road;Depot Roads;area;1.2850;103.8050;1500;;
+;Victory Camp;;area;1.3300;103.7700;3000;;
+;Sumatra;SUMATRA;area;-0.5000;101.5000;400000;Sumatra;outside theatre
+;Java;Batavia;area;-6.2000;106.8000;300000;Java;outside theatre
+;Palembang;;town;-2.9900;104.7500;5000;Palembang;
+;Netherlands East Indies;the Netherlands East Indies|NEI|Dutch East Indies|Anambas Islands;area;-3.0000;110.0000;1000000;Dutch East Indies;
+;Burma;;area;19.0000;96.0000;500000;Burma;
+;Victoria Point;;town;9.9700;98.5500;5000;Kawthaung;
+;India;Bombay;area;21.0000;78.0000;1000000;India;
+;Darwin;;town;-12.4600;130.8400;5000;Darwin, Northern Territory;
+;Sandakan;;town;5.8400;118.1200;5000;Sandakan;
+;Kuching;;town;1.5500;110.3400;5000;Kuching;
+;Jesselton;;town;5.9800;116.0700;5000;Kota Kinabalu;
+;Sarawak;;area;2.5000;113.0000;300000;Sarawak;
+;Blanja;Tanjong Blanja|Blanja bridge|Blanja ferry|Blanja area|Blanja front|Blangia|BLANGIA;kampong;4.508;100.908;1000;;Perak River crossing S of Kuala Kangsar; HIND 'Kg Tanjong Blanja' + pontoon bridge
+;Titi Karangan;Titi Karangan area|Titi Karangan line;kampong;5.518;100.632;1000;;Kedah (Kulim district)
+;Padang Serai;Padang Serai area;kampong;5.515;100.569;1500;;Kedah (Kulim district)
+;Merbau Pulas;Merbau Pulas bridge;kampong;5.562;100.651;1500;;Kedah
+;Parit Jawa;Parit Jawa road|Parit Jawa village;kampong;1.960;102.662;1500;Parit Jawa;Muar coast road
+;Bukit Payong;Bt. Payong;hill;1.955;102.880;1500;;E of Parit Sulong
+;Langgar;Langgar area;kampong;6.110;100.330;4000;;Kedah, W of Alor Star; position approximate
+;Kati;;kampong;4.400;100.950;6000;;Perak, uncertain
+;Sauk;;town;5.000;101.020;2500;Sauk, Perak;
+;Kamunting;;town;4.910;100.700;2000;Kamunting;
+;Padang Rengas;;town;4.800;100.960;2000;Padang Rengas;
+;Sungei Kinta;Kinta River|Sungei Kinta area|River Kinta|KINTA River area;river;4.480;101.020;6000;Kinta River;
+;Bukit Mertajam;Bt. Mertajam|Bukit Mertajam area;town;5.365;100.480;1500;Bukit Mertajam;
+;Kepala Batas Penang;Kapala Batas|Kepala Batas Province Wellesley;town;5.525;100.428;2000;Kepala Batas, Penang;
+;Sabak;Sabak beach|Sabang beach|Sabak creek;kampong;6.215;102.290;3000;;Kelantan landing beach (Sabak), NE of Kota Bharu
+;Ketereh;;kampong;5.980;102.280;3000;Ketereh;
+;Bachok;;town;6.067;102.400;2500;Bachok;
+;Chukai;;town;4.233;103.420;2500;Chukai;
+;Kerteh;;town;4.510;103.450;2500;Kerteh;
+;Kuala Terengganu;;town;5.330;103.140;2500;;
+;Ledge;The Ledge|Ledge position|the Ledge position;area;5.840;101.120;8000;;Krohcol position N of Betong on the Kroh-Patani road; location uncertain (not on HIND)
+;Krohcol;Kroh Column|Krohcol position;area;5.760;101.070;5000;;
+;Kluang-Mersing road;;area;2.100;103.700;20000;;
+;Niyor;NIYOR;kampong;2.180;103.750;4000;;Johore, Kluang-Mersing road; uncertain
+;Jabor;Jabor Valley|Jabor valley|Sungei Jabor;area;3.900;103.350;5000;;Kuantan, W; uncertain
+;Sungei Bata;S. Bata|The Bata bridge|Bata River|River Bata|Sungei Bata line;river;2.000;103.800;20000;;uncertain (Johore east?)
+;Sungei Lalang;S. Lalang|Sungei Lalang position;river;2.730;101.900;20000;;uncertain
+;Kuala Kubu Bharu;Kuala Kubu;town;3.567;101.655;600;;
+;Bukit Timah;BUKITIMAH|Bukit Timah plateau|BUKIPANJANG;kampong;1.333;103.776;1500;;
+;Skudai;SUKUDAI|Sukudai;town;1.537;103.658;2000;;
+;Gemas;GHEMAS;town;2.580;102.600;1000;;
+;Kuantan;KUATAN;town;3.810;103.330;2000;;
+;Lawin;Lawin corner|Lawin area;kampong;4.776;100.905;2500;;Perak, W of Kuala Kangsar (HIND 'Lawin R.S.')
+;Jerlun;;kampong;6.200;100.240;5000;Jerlun;Kedah
+;Kedai Lalat;Kedai Lalat road;kampong;6.210;100.410;4000;;Kedah, Jitra line
+;Sungei Raja Gali;Sungei Raja Gali bridge|Sungei Raja Gali beach|Sungei Raja Gali line|S. Raja Gali;river;6.215;100.400;5000;;Kedah, Jitra line; location approximate
+;Bedong;;town;5.668;100.533;2500;Bedong;
+;Kuala Nerang;;town;6.263;100.612;2500;Kuala Nerang;
+;Padang Terap;Sungei Padang Terap|River Padang Terap|Terap river;area;6.250;100.600;10000;Padang Terap District;
+;Bukit Batok;;kampong;1.349;103.749;2000;Bukit Batok;
+;Ang Mo Kio;Ang Mo Kio village area|Ang Mo Kio village;kampong;1.370;103.845;2000;;
+;Ballestier Road;;area;1.325;103.845;1500;;
+;Government House;;area;1.300;103.845;1000;Istana (Singapore);
+;General Hospital;;area;1.279;103.834;1000;Singapore General Hospital;
+;Holland Village;Holland Village area;kampong;1.312;103.795;1500;;
+;Marsiling Estate;;area;1.440;103.780;2000;;
+;Kampong Eunos;;kampong;1.328;103.900;2000;;
+;Loyang;;kampong;1.370;103.970;2500;;
+;Tanjong Gul;;kampong;1.310;103.670;2500;;
+;Yew Tee;Yew Tee village;kampong;1.397;103.747;2000;;
+;Gillman Barracks;;area;1.280;103.800;1200;;
+;Senai;;town;1.604;103.645;2500;Senai;
+;Gunong Pulai;Gunung Pulai;hill;1.600;103.530;4000;Gunung Pulai;
+;Bentong;;town;3.520;101.910;1500;;
+;Kuala Lipis;;town;4.185;102.051;2000;;
+;Port Blair;;town;11.620;92.730;5000;Port Blair;external
+;Andaman Islands;ANDAMAN|Andaman;area;12.000;93.000;300000;Andaman Islands;external
+;Cam Ranh Bay;CAM-RANH Bay|CAMRANA Bay|Cam Ranh|Gulf of CAM-RAN|the Gulf of CAM-RAN;area;12.100;109.200;20000;Cam Ranh Bay;external
+;Cape Cambodia;Cape Camau;area;8.620;104.720;20000;Cape Cà Mau;external
+;Pulau Condore;Condore;island;8.700;106.600;10000;Côn Đảo;external
+;Formosa;FORMOSA|Taiwan;area;23.700;121.000;200000;Taiwan;external
+;Canton;CANTON|North Western CANTON area|Kwangtung;town;23.130;113.260;50000;Guangzhou;external
+;Shanghai;SHANGHAI;town;31.230;121.470;50000;Shanghai;external
+;Japan;;area;36.000;138.000;1000000;Japan;external
+;Honshu;HONSHU;island;36.000;138.000;300000;Honshu;external
+;Ceylon;;area;7.900;80.800;300000;Sri Lanka;external
+;Egypt;;area;26.000;30.000;1000000;Egypt;external
+;Port Moresby;;town;-9.440;147.180;10000;Port Moresby;external
+;Fremantle;;town;-32.050;115.750;10000;Fremantle;external
+;Sydney;;town;-33.870;151.210;20000;Sydney;external
+;Port Sudan;;town;19.620;37.220;10000;Port Sudan;external
+;Kra Isthmus;Kra Isthmus;area;10.400;99.000;50000;Isthmus of Kra;external
+;Prachuab;Prachuap;town;11.810;99.800;5000;Prachuap Khiri Khan;external
+;Bandon;;town;9.100;99.300;5000;Surat Thani;external
+;Nakhorn;Nakhon Si Thammarat;town;8.430;99.960;5000;Nakhon Si Thammarat;external
+;Medan;MEDAN;town;3.590;98.670;10000;Medan;external
+;Port of Sanya;Sanya|SANYA|Port SANYA|SAN-AH|SAN-AH harbor;town;18.250;109.500;10000;Sanya;external; Hainan
+;Singkawang;;town;0.910;108.980;5000;Singkawang;external
+;Sanggau;;town;0.120;110.600;5000;Sanggau;external
+;Tawau;;town;4.250;117.890;5000;Tawau;external
+;Kudat;;town;6.890;116.840;5000;Kudat;external
+;Lahad Datu;;town;5.030;118.330;5000;Lahad Datu;external
+;Beaufort;;town;5.350;115.750;5000;Beaufort, Sabah;external
+;Seria;;town;4.610;114.320;5000;Seria;external
+;Lutong;;town;4.480;114.010;5000;Lutong;external
+;British Borneo;British North Borneo|North Borneo|Borneo;area;5.000;116.000;400000;Borneo;external
+;Dutch West Borneo;Dutch JWest Borneo frontier|Dutch territory;area;0.000;110.500;300000;West Kalimantan;external
+;West Coast;the west coast|the west coast of Malaya|west coast;area;3.500;101.000;150000;;coastal strip; no point
+;East Coast;the east coast|the East Coast|east coast;area;4.000;103.300;150000;;coastal strip; no point
+;Western Area;the western area|Western Area Singapore;area;1.360;103.700;9000;;Singapore Island command area (W of Bukit Timah road); centroid
+;Northern Area;Northern Area Singapore;area;1.420;103.800;8000;;Singapore Island command area (N); centroid; in 1941 text may mean N Malaya
+;Southern Area;the Southern Area|Southern Area Singapore;area;1.285;103.820;6000;;Singapore Island command area (S, town); centroid
+;Eastern Area;Eastern Area Singapore;area;1.370;103.930;8000;;Singapore Island command area (E); centroid
+;Line of Communication Area;the Line of Communication Area|Communication Area|L of C Area;area;3.000;101.700;60000;;L of C area (Selangor/NS); uncertain
+;Sungei Selangor;Selangor River|River Selangor|S. Selangor|the Selangor river|Selangor river;river;3.365;101.410;3000;;trunk-road/coast bridges at Batang Berjuntai (prototype gazetteer)
+;Kepala Batas;Kepala Batas Kedah|Kepala Batas road;kampong;6.210;100.385;2000;;Kedah, S of Jitra on the Alor Star road (HIND)
+;Anak Bukit;Anak Bukit Station;kampong;6.180;100.377;1500;;N edge of Alor Star (HIND)
+;Siputeh;Siputeh area;kampong;4.468;100.979;1500;;Perak, S of Ipoh (HIND)
+;Nithsdale Estate;the Nithsdale Estate|Nithsdale|Nithsdale and adjacent Joo Lye Estates;area;1.360;103.875;2500;;Singapore (Serangoon/Hougang); typed
