@@ -1,0 +1,80 @@
+{"kind": "pred", "_pid": 1192, "label": "cgm"}
+{"kind": "pred", "_pid": 1233, "label": "cgm"}
+{"kind": "pred", "_pid": 1236, "label": "duplicate"}
+{"kind": "pred", "_pid": 1250, "label": "wrong:type(gold pos)"}
+{"kind": "pred", "_pid": 1296, "label": "wrong:type(gold x)"}
+{"kind": "pred", "_pid": 1304, "label": "out_of_scope"}
+{"kind": "pred", "_pid": 1349, "label": "wrong:type(gold oob)"}
+{"kind": "pred", "_pid": 1363, "label": "matcher_fn(fixed:oob inverse)"}
+{"kind": "pred", "_pid": 1373, "label": "duplicate"}
+{"kind": "pred", "_pid": 1390, "label": "cgm"}
+{"kind": "pred", "_pid": 1415, "label": "cgm"}
+{"kind": "pred", "_pid": 1549, "label": "out_of_scope"}
+{"kind": "pred", "_pid": 55, "label": "matcher_fn(fixed:oob inverse)"}
+{"kind": "pred", "_pid": 65, "label": "cgm"}
+{"kind": "pred", "_pid": 67, "label": "out_of_scope"}
+{"kind": "pred", "_pid": 81, "label": "out_of_scope"}
+{"kind": "pred", "_pid": 112, "label": "wrong:type(gold ud)"}
+{"kind": "pred", "_pid": 137, "label": "matcher_fn(x txt; gold assigned elsewhere)"}
+{"kind": "pred", "_pid": 144, "label": "cgm"}
+{"kind": "pred", "_pid": 154, "label": "cgm"}
+{"kind": "pred", "_pid": 179, "label": "out_of_scope"}
+{"kind": "pred", "_pid": 187, "label": "cgm"}
+{"kind": "pred", "_pid": 214, "label": "wrong:type(gold ud)"}
+{"kind": "pred", "_pid": 224, "label": "out_of_scope"}
+{"kind": "pred", "_pid": 284, "label": "cgm(should be ord)"}
+{"kind": "pred", "_pid": 309, "label": "wrong(belongs in air.kill)"}
+{"kind": "pred", "_pid": 323, "label": "cgm(split order)"}
+{"kind": "pred", "_pid": 362, "label": "wrong:type(gold dem)"}
+{"kind": "pred", "_pid": 390, "label": "cgm"}
+{"kind": "pred", "_pid": 746, "label": "cgm"}
+{"kind": "pred", "_pid": 431, "label": "wrong:type(gold ord)"}
+{"kind": "pred", "_pid": 436, "label": "wrong:type(gold ord)"}
+{"kind": "pred", "_pid": 472, "label": "out_of_scope(no locatable place)"}
+{"kind": "pred", "_pid": 499, "label": "cgm"}
+{"kind": "pred", "_pid": 503, "label": "wrong:type(gold pos)"}
+{"kind": "pred", "_pid": 599, "label": "wrong:type(gold oob)"}
+{"kind": "pred", "_pid": 674, "label": "wrong:type(gold ord)"}
+{"kind": "pred", "_pid": 687, "label": "cgm"}
+{"kind": "pred", "_pid": 724, "label": "wrong:type(order, not move)"}
+{"kind": "pred", "_pid": 1103, "label": "cgm"}
+{"kind": "gold", "_gid": 471, "label": "matcher_fn(fixed:oob inverse)"}
+{"kind": "gold", "_gid": 491, "label": "matcher_fn(fixed:date order vs execution)"}
+{"kind": "gold", "_gid": 522, "label": "other_type(x)"}
+{"kind": "gold", "_gid": 520, "label": "matcher_fn(fixed:date; weak pair)"}
+{"kind": "gold", "_gid": 477, "label": "genuinely_missed"}
+{"kind": "gold", "_gid": 545, "label": "other_type(mv)"}
+{"kind": "gold", "_gid": 543, "label": "other_type(dem)"}
+{"kind": "gold", "_gid": 505, "label": "genuinely_missed"}
+{"kind": "gold", "_gid": 561, "label": "matcher_fn(fixed:oob inverse)"}
+{"kind": "gold", "_gid": 591, "label": "genuinely_missed"}
+{"kind": "gold", "_gid": 10, "label": "genuinely_missed"}
+{"kind": "gold", "_gid": 67, "label": "genuinely_missed"}
+{"kind": "gold", "_gid": 68, "label": "other_type(mv)"}
+{"kind": "gold", "_gid": 72, "label": "other_type(mv)"}
+{"kind": "gold", "_gid": 79, "label": "genuinely_missed"}
+{"kind": "gold", "_gid": 117, "label": "matcher_fn(fixed:oob inverse)"}
+{"kind": "gold", "_gid": 121, "label": "gold_error(oob without par)"}
+{"kind": "gold", "_gid": 122, "label": "other_type(mv)"}
+{"kind": "gold", "_gid": 135, "label": "gold_error(reinforced_by direction inverted)"}
+{"kind": "gold", "_gid": 149, "label": "genuinely_missed"}
+{"kind": "gold", "_gid": 150, "label": "other_type(mv)"}
+{"kind": "gold", "_gid": 151, "label": "genuinely_missed"}
+{"kind": "gold", "_gid": 164, "label": "genuinely_missed"}
+{"kind": "gold", "_gid": 173, "label": "other_type(mv)"}
+{"kind": "gold", "_gid": 406, "label": "genuinely_missed"}
+{"kind": "gold", "_gid": 409, "label": "other_type(x)"}
+{"kind": "gold", "_gid": 434, "label": "genuinely_missed"}
+{"kind": "gold", "_gid": 439, "label": "genuinely_missed"}
+{"kind": "gold", "_gid": 181, "label": "other_type(pos)"}
+{"kind": "gold", "_gid": 189, "label": "genuinely_missed"}
+{"kind": "gold", "_gid": 190, "label": "genuinely_missed"}
+{"kind": "gold", "_gid": 192, "label": "genuinely_missed"}
+{"kind": "gold", "_gid": 207, "label": "gold_error(figurative loss, c:l)"}
+{"kind": "gold", "_gid": 276, "label": "other_type(x, partial)"}
+{"kind": "gold", "_gid": 311, "label": "genuinely_missed"}
+{"kind": "gold", "_gid": 320, "label": "genuinely_missed"}
+{"kind": "gold", "_gid": 339, "label": "genuinely_missed"}
+{"kind": "gold", "_gid": 379, "label": "genuinely_missed"}
+{"kind": "gold", "_gid": 380, "label": "genuinely_missed"}
+{"kind": "gold", "_gid": 388, "label": "genuinely_missed"}

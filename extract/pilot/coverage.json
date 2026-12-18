@@ -1,0 +1,56 @@
+{
+  "_doc": [
+    "Gold coverage map for extract/score.py (pilot gold set, seg-v0 / seg-jm1 sentence numbers).",
+    "slices: what each extractor run file covers. A run file <name>.jsonl is scored against the gold records whose LAST cited sentence falls in one of its ranges (the ranges are the chunk s-ranges of the listed seg files).",
+    "complete: sentence spans where the gold set is believed complete, i.e. every extractable fact was coded. Precision is computed only over predictions whose LAST cited sentence (the fact sentence; antecedents come earlier) falls in a complete span.",
+    "light: spans inside a slice that the gold author skimmed or skipped; listed for the record, not used by the scorer except in the report.",
+    "Derivation: the trial note (2026-12-18-trial-extraction.md) gives the slice locations and says Wigmore gold is 'Gemas only'; the JM-54 note says the slice was coded from pp. 071-087 with OOB context from pp. 064-066 and the HQ move on p. 095, and that the totals file holds only the p. 095-096 statistics, the p. 120 table and the p. 034 chart. The span ends below were then set from where gold citations are dense (no uncited run of more than about 12 sentences that contains extractable facts), checked by reading the uncited runs.",
+    "Recall is always reported on ALL gold in the slice, and separately on gold in complete spans."
+  ],
+  "slices": {
+    "kirby1":  {"src": "kirby1", "seg": ["kirby1_a", "kirby1_b"], "ranges": [[4715, 5021], [5171, 5203]]},
+    "prasad":  {"src": "prasad", "seg": ["prasad_a", "prasad_b"], "ranges": [[4207, 4347], [4554, 4847]]},
+    "perc":    {"src": "perc",   "seg": ["perc"],                 "ranges": [[2099, 2239]]},
+    "wig11":   {"src": "wig11",  "seg": ["wig11_all"],            "ranges": [[1, 684]]},
+    "jm54_a":  {"src": "jm54",   "seg": ["jm54_a"],               "ranges": [[749, 1090]]},
+    "jm54_bc": {"src": "jm54",   "seg": ["jm54_b", "jm54_c"],     "ranges": [[1346, 1358], [392, 402]]}
+  },
+  "complete": {
+    "kirby1": [
+      {"span": [4715, 5021], "why": "Ch. XVII, Slim River to loss of KL, 1-15 Jan; gold dense throughout (largest uncited run 11 sentences, analysis and a biography footnote)"},
+      {"span": [5171, 5203], "why": "Ch. XIX, Gemas ambush and Mukaide Detachment"}
+    ],
+    "prasad": [
+      {"span": [4230, 4333], "why": "Rout at Trolak and Slim River, 5-8 Jan, from the first coded fact to the end of the narrative"},
+      {"span": [4554, 4579], "why": "LoC breakdown: Wavell's plan, 8-10 Jan"},
+      {"span": [4601, 4604], "why": "Segamat-Muar line orders"},
+      {"span": [4635, 4847], "why": "Selangor and KL, 8-14 Jan, through the 14/15 Jan dispositions"}
+    ],
+    "perc": [
+      {"span": [2099, 2227], "why": "paras 293-314; largest uncited run 10 sentences (para 297, analysis)"}
+    ],
+    "wig11": [
+      {"span": [355, 357], "why": "Westforce dispositions on the trunk road behind the 2/30th"},
+      {"span": [428, 455], "why": "the Gemas ambush itself, 14 Jan"},
+      {"span": [643, 651], "why": "2/30th losses and the Mukaide Force"}
+    ],
+    "jm54": [
+      {"span": [800, 973], "why": "JM-54 pp. 071-087, 4-15 Jan: the coded slice"},
+      {"span": [1072, 1085], "why": "p. 095-096 appendix campaign statistics (gold_jm54_totals)"},
+      {"span": [401, 402], "why": "p. 034 strength chart, army figures (gold_jm54_totals)"},
+      {"span": [1352, 1353], "why": "p. 120 surrender table (gold_jm54_totals)"}
+    ]
+  },
+  "light": {
+    "prasad": [[4207, 4229], [4334, 4347], [4580, 4600], [4605, 4634]],
+    "perc": [[2228, 2239]],
+    "wig11": [[1, 354], [358, 427], [456, 642], [652, 684]],
+    "jm54": [[749, 799], [974, 1071], [1086, 1090], [392, 400], [1346, 1351], [1354, 1358]]
+  },
+  "light_notes": {
+    "prasad": "4207-4229 terrain and 4 Jan background with map-OCR junk; 4334-4347 chapter analysis; 4580-4600 Segamat conference of 5 Jan and Wavell's plan (analysis); 4605-4634 Selangor 1-5 Jan (Kuala Selangor landing, cyclist attack 4/5 Jan) not coded",
+    "perc": "para 315 Wavell visit 13 Jan and para 316 administrative situation, not coded",
+    "wig11": "gold is Gemas-only and selective: only spot facts were coded from 303-327 (Westforce deployment) and 370-390 (B Company preparations); biography footnotes 391-427; withdrawal of the cut-off party 456-642 (only 468 and 522 coded)",
+    "jm54": "749-799 Dec-4 Jan narrative (only OOB sentences 753-755 and 773 coded); 974-1067 operations after 15 Jan not coded; 1068 HQ move coded as a spot fact; 392-400 chart title, per-place figures and air strength not coded; 1346-1351 surrender narrative not coded"
+  }
+}
