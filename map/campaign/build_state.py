@@ -94,6 +94,9 @@ MOD_TYPES = {"inf", "recce", "mixed", "armour", "mg", "hq", "vol", "cav"}   # co
 MOD_SKIP_ECH_LOW = {"coy", "bty", "sqn", "troop"}
 ISLAND_FROM = datetime(1942, 2, 1)        # all Commonwealth troops were on Singapore island from 1 Feb (withdrawal over the Causeway 31 Jan)
 CAUSEWAY_LAT = 1.465
+ISLAND_RATIO_FROM = datetime(1942, 2, 9)  # first 18:00 with Japanese ashore (landings night 8/9 Feb): island force ratio counted by area
+def on_island(ll):
+    return 1.20 < ll[0] < CAUSEWAY_LAT and 103.60 < ll[1] < 104.10
 MOD_SKIP_ECH = {"army", "army_group", "command", "fleet"}
 # Singapore island areas, transcribed from Percival's despatch (perc:3105-3125), Wigmore ch.14 (wig14:248-256) and Prasad
 # (prasad:5857-5878). Area boundaries: Northern = Changi (excl.) to the pipe-line (excl.); Western = pipe-line (incl.) to the
@@ -1119,14 +1122,21 @@ class Builder:
         return out
 
     # -- force ratio per front segment (axis)
-    def force(self, front_keys):
+    def force(self, front_keys, mod=None):
         combat = [u for u in self.R.units if self.str.is_combat(u)]
         tanks = [u for u, v in self.R.units.items() if v["est_tanks"] and v["echelon"] != "bde" and u not in combat]
         out = []
         for day in DAYS:
             t = day.replace(hour=18)
             d = day.strftime("%Y-%m-%d")
+            island = t >= ISLAND_RATIO_FROM
+            if island:
+                row = self.force_island(t, d, combat, tanks, mod or {})
+                if row:
+                    out.append(row)
             for a, L in self.axes.items():
+                if a == "singapore" and t >= ISLAND_FROM:
+                    continue                        # 1-8 Feb: strait between the sides, no contact; from 9 Feb: area row
                 key = None
                 for k in front_keys[a]:
                     if k["t"] <= t.strftime("%Y-%m-%dT%H:%M"):
@@ -1142,6 +1152,8 @@ class Builder:
                     o, via = self.position(uid, t)
                     if not o or o["acc"] > FRONT_ACC or o.get("jump"):
                         continue
+                    if t >= ISLAND_FROM and on_island(o["ll"]):
+                        continue                    # counted in the island area row, not on a mainland axis
                     dd, c = L.project(o["ll"])
                     if dd > AXIS_DIST or abs(c - contact) > WINDOW:
                         continue
@@ -1187,6 +1199,92 @@ class Builder:
                             "ratio_lo": None if rlo is None else round(rlo, 2), "ratio_hi": None if rhi is None else round(rhi, 2),
                             "modelled": True, "gap": gap, "cutoff": cutoff[:10]})
         return out
+
+    def force_island(self, t, d, combat, tanks, mod):
+        """Singapore island from 9 Feb: one area count instead of a contact window on an axis (the island fighting has no
+        single axis, and axis projection put the whole garrison 'behind' the J front). Every combat unit located on the
+        island counts: its own observation (<= 3 days), else its MODELLED position that day (disposition / area / carry).
+        A Japanese division located on the island brings its combat sub-units that are not located anywhere else
+        ('with its division', assumed)."""
+        ts = t.strftime("%Y-%m-%dT%H:%M")
+        sides = {"J": {"lo": 0, "hi": 0, "tanks": 0, "units": []}, "C": {"lo": 0, "hi": 0, "tanks": 0, "units": []}}
+        def modpos(uid):
+            for g in mod.get(uid, []):
+                if g["d0"] <= d <= g["d1"]:
+                    return g
+            return None
+        where, elsewhere = {}, set()
+        for uid in set(combat) | set(tanks) | {u for u in self.R.units if u[0] == "J" and self.R.units[u]["echelon"] == "div"}:
+            if uid in self.ended and self.ended[uid][0] <= t:
+                continue
+            o, via = self.position(uid, t, parent_fallback=False)
+            if o and (o["acc"] > FRONT_ACC or o.get("jump")):
+                o = None
+            src = "obs"
+            if not o:
+                o, src = modpos(uid), "mod"
+            if not o:
+                continue
+            if on_island(o["ll"]):
+                where[uid] = (o, src)
+            else:
+                elsewhere.add(uid)
+        def add(uid, o, src, via=""):
+            sd = uid[0]
+            ent = {"u": uid, "lbl": self.R.units[uid]["short"], "pos": o.get("pl", ""), "ot": o.get("t", o.get("at", ts)), "via": via,
+                   "s": (o.get("s") or [])[:2], "k": o["k"] if src == "obs" else "modelled (" + o["k"] + ")", "km": 0}
+            if o.get("k") == "inferred_enemy":
+                ent["inf"] = 1
+            if self.str.is_combat(uid):
+                lo, hi, basis, fs = self.str.band(uid, t)
+                ent.update(lo=round(lo), hi=round(hi), basis=basis)
+                if fs:
+                    ent["fs"] = [fs]
+                sides[sd]["lo"] += lo
+                sides[sd]["hi"] += hi
+            tk = int(float(self.R.units[uid]["est_tanks"] or 0))
+            if tk and not (uid == "J_1TK" and "J_MUKAIDE" in where):
+                ent["tanks"] = tk
+                sides[sd]["tanks"] += tk
+            sides[sd]["units"].append(ent)
+        counted = set()
+        for uid, (o, src) in sorted(where.items()):
+            if uid in combat or uid in tanks:
+                add(uid, o, src)
+                counted.add(uid)
+        # Japanese divisions on the island: bring their unlocated combat sub-units
+        for div, (o, src) in sorted(where.items()):
+            if div[0] != "J" or self.R.units[div]["echelon"] != "div":
+                continue
+            for uid in combat + tanks:
+                if uid[0] != "J" or uid in counted or uid in elsewhere or uid in where:
+                    continue
+                if div in self.org.chain(uid, d):
+                    if not self.obs.get(uid):
+                        continue        # never located in the campaign (e.g. 124 Inf, detached to Borneo): not assumed present
+                    if any(a in where or a in elsewhere for a in self.org.chain(uid, d) if a != div and self.R.units[a]["echelon"] != "div"):
+                        continue        # its regiment has a position of its own
+                    if uid == "J_1TK" and "J_MUKAIDE" in counted:
+                        continue        # Mukaide Det is built round 1 Tank Regt: do not count its tanks twice
+                    add(uid, dict(o, pl=(o.get("pl") or "") + " (with its division, assumed)"), src, via=div)
+                    counted.add(uid)
+        if not sides["J"]["units"] and not sides["C"]["units"]:
+            return None
+        J, C = sides["J"], sides["C"]
+        for s_ in (J, C):
+            s_["lo"], s_["hi"] = round(s_["lo"]), round(s_["hi"])
+            s_["units"] = sorted(s_["units"], key=lambda e: -(e.get("hi") or 0))[:40]
+        rlo = J["lo"] / C["hi"] if C["hi"] and J["hi"] else None
+        rhi = J["hi"] / C["lo"] if C["lo"] and J["hi"] else None
+        gap = "no Japanese infantry located on the island" if not J["hi"] else "no Commonwealth infantry located on the island" if not C["hi"] else ""
+        for e in J["units"] + C["units"]:
+            self.cited.update(e.get("s", []))
+        row = {"axis": "singapore", "date": d, "t": ts, "contact": "whole island, area count", "area": 1, "J": J, "C": C,
+               "ratio_lo": None if rlo is None else round(rlo, 2), "ratio_hi": None if rhi is None else round(rhi, 2),
+               "modelled": True, "gap": gap, "cutoff": []}
+        if any(e.get("inf") for e in J["units"] + C["units"]):
+            row["inf"] = 1
+        return row
 
     # -- modelled layer: last known / assigned position -----------------------------------------------------------
     def load_modelled_inputs(self):
@@ -1498,10 +1596,10 @@ def main():
     moves = B.build_moves()
     fr = B.fronts()
     fkeys = {k: v["keys"] for k, v in fr.items()}
-    force = B.force(fkeys)
     sectors = B.sectors()
     anchors = B.anchors()
     mod = B.modelled(fkeys)
+    force = B.force(fkeys, mod)
 
     U = {}
     for uid, obs in B.obs.items():
@@ -1586,7 +1684,7 @@ def main():
                      f"A position that implies more than {JUMP_KM_DAY:.0f} km/day against the unit's other positions is flagged (orange ring) and kept out of fronts and force windows, not deleted.",
                      "Fronts are derived, not stated; axes are straight segments between towns except Tapah-Labis (traced road).",
                      "Command sectors are hulls of the located units of a formation on that day (parents by date from oob_timeline.csv); they are not stated boundaries.",
-                     "Force ratios are MODELLED: stated strengths (+-15%) from strength_timeline.csv, else establishment (60-100%).",
+                     "Force ratios are MODELLED: stated strengths (+-15%) from strength_timeline.csv, else establishment (60-100%). From 9 Feb Singapore island is one area count (own position, else modelled position); a Japanese division on the island brings its combat sub-units not located elsewhere (assumed).",
                      "INFERRED ENEMY (k=inferred_enemy, red hollow dot, '?' suffix): a generic Japanese reference ('the enemy', 'the Japanese', 'enemy tanks') attributed to a formation by record date and place -> front axis -> units/j_axis_formations.csv (units/enemy_attribution.py). Not stated by any source; never overrides a stated observation of the same unit within 24 h; only conf h may advance the J front; fronts, force rows and sectors that use one carry an 'includes inferred enemy attribution' flag. The panel toggle hides them.",
                  ]},
         "units": U, "mod": mod, "moves": moves, "fronts": fr, "anchors": anchors, "sectors": sectors, "force": force,
@@ -1594,7 +1692,10 @@ def main():
                      "each day, using each unit's latest position up to 3 days old (or its parent's that day). Infantry, cavalry, "
                      "armoured-car and mixed detachments only; tanks counted separately. Commonwealth units more than 2 km behind "
                      "the Japanese front are listed as cut off and not counted. Strength: latest stated value (+-15%%), else "
-                     "establishment (60-100%%). Ratio band = J low / C high .. J high / C low." % (AXIS_DIST // 1000, WINDOW // 1000),
+                     "establishment (60-100%%). Ratio band = J low / C high .. J high / C low. From 9 Feb 1942 Singapore island is one "
+                     "area count: every combat unit located on the island (own position up to 3 days old, else its MODELLED position), and a "
+                     "Japanese division on the island brings its combat sub-units that are not located elsewhere (assumed); mainland axes "
+                     "then exclude island positions." % (AXIS_DIST // 1000, WINDOW // 1000),
         "coverage": cov,
     }
     cites = {k: (B.sents.get(k, "")[:420]) for k in sorted(B.cited)}
