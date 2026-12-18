@@ -1,0 +1,54 @@
+# search/ - structured search index over the source corpus
+
+A SQLite database (`search/corpus.sqlite`, git-ignored, ~19 MB) built by script from the segmented sources, the extracted records and the unit / place tables. It exists to find gaps and contradictions in the extraction (sentences that state a unit's position that no record captured; the same unit placed in two places the same day) and to look up the source text for any unit, place or phrase. Read-only on `extract/`, `units/`, `map/campaign/` (`units/runs_io.materialise` writes its usual git-ignored `units/_runs/` copies).
+
+## Rebuild
+
+```sh
+python3 search/build_index.py           # ~5 s, 19 MB
+python3 search/build_index.py --cands   # + ~570 extra unit mentions from phrase patterns via units/build_aliases rules; ~2.5 min; noisy, off by default
+python3 search/make_reports.py          # search/reports/gaps_J.md, conflicts.md (reads reports/fp_estimate.txt)
+```
+Re-run after new batches land (`units/landed_batches.txt`, `units/rebuild.py`, `map/campaign/build_places.py`).
+
+## Tables
+
+| table | contents |
+|---|---|
+| `sentences(src,n,text,page,chunk_id,heading,date_lo,date_hi,date_basis,is_heading)` | all 18,929 sentences of `extract/full/seg/*.sents.jsonl`; `src` is the record `src` (kirby1, prasad, perc, bp, wig07..wig17, jm54, jm107), `n` the global sentence number. `sentences_fts`: FTS5, `tokenize='trigram'` (case-insensitive, substring/OCR-tolerant, query terms >= 3 chars) |
+| `mentions(src,n,kind,id,surface,conf,method,start)` | `kind` unit or place, tagged on the raw sentence text |
+| `records(rid,file,line,type,src,s,d,dq,t,u,pl,unit_ids,place_ids,side,superseded,conf)` | 10,648 records (landed batches + `supp-jm54`) plus 70 superseded lines (`superseded=1`, kept for reference, ignored by queries). `rid` = `<file>:<line>` (1-based line of the file); `unit_ids`/`place_ids` are `\|a\|b\|` strings |
+| `record_sents(rid,src,n)` | cited sentences |
+| `record_units(rid,unit_id,role,placing,sub)` | units resolved by `units/resolve.py Resolver.record` (date/source-scoped rules apply). `placing=1` when the record places that unit: `pos` (u, with `pl`), `mv` (u, with `to`), `eng` (att/def, with `pl`), `ord` (`to`, with `pl`). `sub=1` when the name was a sub-unit resolved to its parent |
+| `record_places(rid,role,raw,place_id,lat,lon,acc_m,relation)` | record place strings via `place_map.csv` (offsets/midpoints as built there), fallback `places.csv` names |
+| `dispositions`, `places`, `units`, `oob_timeline` | copies of `island_dispositions.csv`, `places.csv`, `units.csv` (+ `ech_w` echelon weight), `oob_timeline.csv` |
+
+### Sentence dates (`date_lo`/`date_hi`, `date_basis`)
+`stated`: explicit dates in the sentence ("9th January", "7th/8th December 1941", "on the 15th" resolved against the last date, forward-biased); window = earliest..latest date named. `carried`: no date, but an explicit date within the previous 30 sentence numbers: window = [that sentence's lo, its hi + 2 days]. `heading`: no carried date, but a dated heading is in force. `none`: otherwise (2,874). Only dates 1 Nov 1941 - 31 Mar 1942 are read. Known limits: OCR-garbled days ("roth", "rath") are not read (the sentence gets the other date or the carried window), `carried` windows are guesses of up to 3 days after the last date, a bare "the 28th" can pick the wrong month when the last date is old. 73% of sentences are `carried`, so treat windows as windows.
+
+### Mentions
+- **Units**: every alias string of `units/aliases.csv` that resolves to a unit id (all methods except generic/non-unit/anaphoric), plus `units.csv` names, matched on tokens, longest match, case-sensitive unless the alias has a digit; aliases equal to a place name, bare ordinals ("the 5th") and short surnames are skipped. Each match is resolved with `Resolver.name(alias, src, n, date)` so source/sentence-scoped and date-scoped rules apply. `conf` is the alias confidence (`h`,`m`,`l`; sub-unit names `m`); `p` = a commander's name (method `person`; excluded from `gaps` and `unit` unless `--persons`). Coverage check: 92% of the (unit, sentence) pairs of placing records are found in the raw text of a cited sentence. Anaphora ("the brigade") is not tagged.
+- **Places**: `places.csv` name + alt names and `place_map.csv` raw strings with a single place id, token match, longest match, first letter must be capitalised; one-word names of 3 letters or fewer and common words/state names (`PLACE_STOP`) are skipped. `conf` h (acc <= 3 km), m (<= 10 km), l (vaguer or state/island/area).
+
+## q.py
+
+```sh
+python3 search/q.py text "Slim River" --from 1942-01-05 --to 1942-01-10 -n 10   # FTS5 trigram; plain words = AND; "quote phrases"; OCR-tolerant substrings: text "Gemas" matches GEMAS
+python3 search/q.py unit C_2_29AIF --from 1942-01-14 --to 1942-01-20            # sentences naming the unit, each with the records citing it or "NO RECORD" (* = record places it)
+python3 search/q.py unit "Guards" --unextracted                                  # name/short/id substring, or a surface string; only sentences with no record on that unit
+python3 search/q.py near Muar --km 15 --from 1942-01-18 --to 1942-01-20 --side J # placing records + sentences with places within 15 km (place id/name or "lat,lon")
+python3 search/q.py gaps --side J --from 1941-12-08 --to 1942-02-15 -n 30        # see below; --src S, --no-plans, --max-per-unit N
+python3 search/q.py conflicts --from 1942-01-01 --to 1942-01-31 --km 30 --sents  # --same-src also allows two records of one source
+python3 search/q.py ctx jm54 760 -k 5                                            # sentence +-5 with heading, mentions and records
+```
+All take `--json` (and `--full` for untrimmed text). Record marks: `<rid type* date u= pl=>`, `*` = the record places a unit. In Python: `import q; con = common.connect(); q.gaps(con, 'J', '1941-12-08', '1942-02-15')`, also `text_search`, `unit_sentences`, `near`, `conflicts`, `ctx`.
+
+**gaps**: sentences with a unit of the side (mention conf h/m) + a place (conf h/m, acc <= 8 km) + a date window of <= 10 days overlapping `--from/--to`, where no non-superseded record citing the sentence has `placing=1` for that unit. Without `--side`, J first (+1.5). Rank = unit echelon weight (army 6 ... company 1) + 6 x mean over the window days of 1/(1+units of that side already placed by records dated that day) + 1 if `stated` - 0.15 per extra window day. `P` marks sentences with plan/order words (likely intentions).
+**conflicts**: same unit, same day (record `d`), `pos`/`mv`/`eng` placings > km apart with place acc <= 10 km, from different `src`; sub-unit resolutions excluded; `--sents` adds single-unit single-place stated-date sentences as pseudo-records (`sent:<src>:<n>`).
+
+## First job (reports/)
+- `reports/gaps_J.md` - `gaps --side J`, 8 Dec 1941 - 15 Feb 1942: 155 flagged sentences (jm54 67, jm107 28, kirby1 23, prasad 11, Wigmore 25, perc 1); by month Dec 52, Jan 72, Feb 31; most missing: 5th Div, Imperial Guards Div, 25th Army. **False-positive estimate from reading 20 random flags: ~85% false positives, ~15% (3/20) real extractable Japanese positions** (plans/orders 7, flagged unit only a passing mention while the actor is already placed 4, table rows 2, air raids/vessels 3, enemy intelligence 1). Most flags have some other record citing them: they are resolution/slot differences more than missing extraction.
+- `reports/conflicts.md` - top 50; leads include mis-mapped places (`Milestone 71/72` read on the wrong road, `the Causeway` at Kangar vs Singapore, `the gap`, `SLIM` vs `Singora` for 5th Div on 8 Jan, a `mv` to Kota Bharu in jm54 on 28 Dec).
+
+## Limits
+J gaps are few because J unit mentions are only found where the alias table already has the string (about 1,750 J mentions, 805 sentences with a J unit and a place in range). Wigmore/Kirby/Prasad refer to "the Japanese" or to anaphors for most Japanese actions, which no sentence-level tagging resolves; use `--cands` or extend `units/aliases.csv`. Place tagging has no disambiguation for generic names ("the Gap", "the Causeway" resolve to one place each).
