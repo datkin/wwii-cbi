@@ -1,95 +1,136 @@
-# Kirby vol. I, Appendix 10 — Malaya Command, Order of Battle, 7th December 1941 (fold-out facing p. 512)
+# Kirby vol. I, Appendix 10: Malaya Command, Order of Battle, 7th December 1941 (fold-out facing p. 512)
 
-Source: Kirby, *The War Against Japan*, vol. I (HMSO 1957), fold-out chart listed as "facing page 512".
-PDF p. 624 of `cache/kirby/kirby_vol1.pdf`; full-resolution render `cache/kirby_pages/k600-624.png`
-(600 dpi, 3596×5613) and `k300-624.png`. PDF pp. 623 and 625 are blank.
+Source: Kirby, *The War Against Japan*, vol. I (HMSO 1957), fold-out chart "facing page 512".
+**Transcribed from a complete image of the chart supplied by the user on 2026-12-18**, cached at
+`cache/kirby_app10_user.webp` (2000×1300 px, colour). The scan in `cache/kirby/kirby_vol1.pdf`
+(PDF p. 624) caught only the lower-right panel. That partial transcription is replaced here. Where both exist, they agree.
 
-## Status: only one panel of the fold-out survives in the scan
+Conventions: text and abbreviations **as printed**. Superscript note markers are shown as ⁽ⁿ⁾.
+Commanders are given in parentheses as printed. Indentation shows the chart's tree.
 
-The Google Books scan (and the archive.org djvu text, which is derived from the same scan — its
-lines 31378–31400 contain only these same fragments) captured **only the right-hand / lower panel**
-of the folded chart. The title block, H.Q. Malaya Command, Singapore Fortress, A.A. Defences, the
-III Indian Corps headquarters line, 11th Indian Division with 6th, 15th and 28th Brigades, 12th
-Indian Brigade and the A.I.F. Malaya headquarters column are **not in the scan**. The notes are lost
-except the cut-off word "...orps." at the foot.
+## Chart
 
-The complete chart is printed as **Prasad, Appendix C**, "Malaya Command — Order of Battle — 8 December
-1941", p. 405. It is transcribed in `sources/text/prasad/appC_malaya_command_oob.md`, and the
-hierarchy and unit lists match wherever both survive. Use Prasad App. C as the full chart, and this
-file to check Kirby's commanders and his exact wording.
+- **H.Q. MALAYA COMMAND** (Lt.-Gen. A. E. Percival)
+  - **Singapore Fortress**⁽⁵⁾ (Maj.-Gen. F. Keith Simmons)
+    - **1st Malaya Inf. Bde.** (Brig. G. G. R. Williams)
+      - 2nd Loyals
+      - 1st Malay Regt.
+    - **2nd Malaya Inf. Bde.** (Brig. F. H. Fraser)
+      - 1st Manchester
+      - 2nd Gordons
+      - 2/17th Dogras
+    - **Coast and A.A. Defences**
+      - 7th Coast Regt.
+      - 9th Coast Regt.
+      - 16th Defence Regt.
+      - 35th Fortress Coy.
+      - 41st Fortress Coy.
+      - 3rd Hy. A.A. Regt.
+      - 1st Hy. A.A. Regt. (H.K.S.R.A.) (less one bty.)⁽⁴⁾
+      - 2nd Hy. A.A. Regt. (H.K.S.R.A.) (less one bty.)⁽⁴⁾
+      - 3rd Lt. A.A. Regt. (H.K.S.R.A.) (less one bty.)⁽⁴⁾
+      - 1st A.A. Regt. I.A.
+      - 5th S/L Regt.
+      - Jind Infantry I.S.F.
+      - Kapurthala Infantry I.S.F.
+  - **12th Ind. Inf. Bde.** (Brig. A. C. M. Paris)
+    - 122nd Fd. Regt.
+    - 15th Fd. Coy. S. & M.
+    - 2nd A. & S. H.
+    - 5/2nd Punjab
+    - 4/19th Hyderabad
+  - **III Indian Corps**⁽⁵⁾ (Lt.-Gen. Sir Lewis Heath)
+    - **11th Indian Div.** (Maj.-Gen. D. M. Murray-Lyon)
+      - 3rd Cav. (less one sqn.)
+      - 137th Fd. Regt.
+      - 155th Fd. Regt.
+      - 80th A/Tk. Regt. (less one bty.)
+      - 23rd Fd. Coy. S. & M.
+      - 43rd Fd. Park Coy.
+      - **6th Ind. Inf. Bde.** (Brig. W. O. Lay)
+        - 22nd Mtn. Regt. (less 21st Mtn. Bty.)
+        - 17th Fd. Coy. S. & M.
+        - 2nd East Surrey
+        - 1/8th Punjab
+        - 2/16th Punjab
+      - **15th Ind. Inf. Bde.** (Brig. K. A. Garrett)
+        - 3rd Fd. Coy. S. & M.
+        - 1st Leicester
+        - 2/9th Jat
+        - 1/14th Punjab
+        - 3/16th Punjab⁽¹⁾
+    - **Corps Reserve**
+      - **28th Ind. Inf. Bde.** (Brig. W. St. J. Carpendale)
+        - 2/1st Gurkha Rifles
+        - 2/2nd Gurkha Rifles
+        - 2/9th Gurkha Rifles
+    - **H.Q. L. of C. Area** (Brig. R. G. Moir)
+      - H.Q. F.M.S.V.F.
+    - **Penang Fortress** (Brig. C. A. Lyon)
+      - 11th Coast Regt.
+      - 36th Fortress Coy.
+      - 5/14th Punjab⁽²⁾
+    - **9th Indian Div.** (Maj.-Gen. A. E. Barstow)
+      - 5th Fd. Regt.
+      - 88th Fd. Regt.
+      - 1st Bty. 80th A/Tk. Regt.
+      - 42nd Fd. Park Coy. S. & M.
+      - **8th Ind. Inf. Bde.** (Brig. B. W. Key)
+        - 21st Mtn. Bty. (less one section)
+        - 19th Fd. Coy. S. & M.
+        - 2/10th Baluch
+        - 3/17th Dogras
+        - 1/13th F.F. Rifles
+      - **22nd Ind. Inf. Bde.** (Brig. G. W. A. Painter)
+        - One Sec. 21st Mtn. Bty.
+        - 22nd Fd. Coy. S. & M.
+        - 5/11th Sikhs
+        - 2/18th R. Garhwal Rifles
+        - 2/12th F.F. Regt.⁽³⁾
+    - **Airfield Defence Troops**
+      - 1st Bahawalpur Infantry I.S.F.
+      - 1st Hyderabad Infantry I.S.F.
+      - 1st Mysore Infantry I.S.F.
+  - **8th Aus. Div.** (Maj.-Gen. H. G. Bennett)
+    - 2/10th Fd. Regt.
+    - 2/15th Fd. Regt.
+    - 4th A/Tk. Regt. (less one bty.)
+    - 2/10th Fd. Coy.
+    - 2/12th Fd. Coy.
+    - 2/6th Fd. Park Coy.
+    - **22nd Aus. Inf. Bde.** (Brig. H. B. Taylor)
+      - 2/18th Bn.
+      - 2/19th Bn.
+      - 2/20th Bn.
+    - **27th Aus. Inf. Bde.** (Brig. D. S. Maxwell)
+      - 2/26th Bn.
+      - 2/29th Bn.
+      - 2/30th Bn.
+  - **O.C. Troops Sarawak & Brunei** (Lt.-Col. C. M. Lane)
+    - 2/15th Punjab
+    - Detachment H.K.S.R.A. (two 6-in. guns)
+    - Detachment 35th Fortress Coy.
+  - **O.C. Troops Christmas Is.**
+    - Detachment H.K.S.R.A. (one 6-in. gun).
 
-Conventions: text **as printed** in Kirby. `…` marks text cut off at the fold. [?] marks an unclear
-reading. [P: …] marks a reconstruction from Prasad App. C, which is not Kirby's text.
+## Notes (as printed)
 
-## Transcription of the surviving panel (top to bottom, left to right)
+1. Allotted for defence of Kroh road.
+2. In reserve for defence of Kroh road.
+3. Temporarily attached to 8th Ind. Inf. Bde.
+4. The missing battery was attached to III Corps.
+5. For Volunteer Forces see Appendix 13.
 
-### Top tier (children of H.Q. Malaya Command; the left part is lost)
+## Counts and cross-checks
 
-- *A.I.F. Malaya* column, cut at the fold. Only the line ends survive:
-  - "…G. Bennett)"  → (Maj.-Gen. H. G. Bennett) [P: A.I.F. Malaya]
-  - "…t." / "…t." / "…t." / "…)" / "…." / "…." / "… Coy."
-    [P: 2/10 Fd Regt; 2/15 Fd Regt; 4 A.Tk. Regt (less one Bty); 2/10 Fd Coy; 2/15 Fd Coy; 2/5 Fd Park Coy]
-  - *27th Aus. Inf. Bde.* (child of the A.I.F. column; its sibling 22nd Aus. Inf. Bde. is lost at the fold)
-    - (Brig. D. S. Maxwell)
-    - 2/26th Bn.
-    - 2/29th Bn.
-    - 2/30th Bn.
-- *O.C. Troops Sarawak & Brunei*
-  - (Lt.-Col. C. M. Lane)
-  - 2/15th Punjab
-  - Detachment H.K.S.R.A. (two 6-in. guns)
-  - Detachment 35th Fortress Coy.
-- *O.C. Troops Christmas Is.*
-  - Detachment H.K.S.R.A. (one 6-in. gun).
-
-### III Indian Corps tier (the corps HQ box is lost; three children survive)
-
-- *Penang Fortress*, partly cut: "…nang Fortress"
-  - "(…rig. C. A. Lyon)" → (Brig. C. A. Lyon)
-  - "…th Coast Regt." [P: 11 Coast Regt]
-  - "…th Fortress Coy." [P: 36 Fortress Coy]
-  - "…14th Punjab²" [P: 5/14 Punjab] (footnote 2 is lost)
-- *9th Indian Div.*
-  - (Maj.-Gen. A. E. Barstow)
-  - 5th Fd. Regt.
-  - 88th Fd. Regt.
-  - 1st Bty. 80th A/Tk. Regt.
-  - 42nd Fd. Park Coy. S. & M.
-  - *8th Ind. Inf. Bde.*
-    - (Brig. B. W. Key)
-    - 21st Mtn. Bty. (less one section)
-    - 19th Fd. Coy. S. & M.
-    - 2/10th Baluch
-    - 3/17th Dogras
-    - 1/13th F.F. Rifles
-  - *22nd Ind. Inf. Bde.*
-    - (Brig. G. W. A. Painter)
-    - One Sec. 21st Mtn. Bty.
-    - 22nd Fd. Coy. S. & M.
-    - 5/11th Sikhs
-    - 2/18th R. Garhwal Rifles
-    - 2/12th F.F. Regt.³ (footnote 3 is lost)
-- *Airfield Defence Troops*
-  - 1st Bahawalpur Infantry I.S.F.
-  - 1st Hyderabad Infantry I.S.F.
-  - 1st Mysore Infantry I.S.F.
-
-### Foot of panel
-
-- "…orps." (the end of a lost note, perhaps "…Corps." [?])
-
-## Differences from Prasad App. C (8 Dec 1941)
-
-| Item | Kirby App. 10 (7 Dec) | Prasad App. C (8 Dec) |
-|---|---|---|
-| 2/12th F.F. Regt. | under **22nd** Ind. Inf. Bde., with footnote 3 (text lost) | under **8** Ind Inf Bde |
-| Sarawak R.A. detachment | "Detachment H.K.S.R.A. (two 6-in. guns)" + "Detachment 35th Fortress Coy." | "R.A. Det (Two 6″ guns)"; no fortress coy |
-| Christmas Is. | "O.C. Troops Christmas Is. — Detachment H.K.S.R.A. (one 6-in. gun)" | "O.C. R.A. Det. Christmas Is. one 6″ gun" |
-| Airfield Defence Troops (3 I.S.F. bns) | present as a separate box | not shown as a box; Prasad has Mysore Inf in Kelantan in its text and maps |
-| Commanders | given (Lane, Lyon, Barstow, Key, Painter, Maxwell, Bennett) | none given |
-
-Kirby's narrative (pp. 188–189, ch. XI "The Invasion of Siam and Malaya", the
-Kota Bharu landing) has Brigadier Key moving 2/12th Frontier Force on the night of 7/8 Dec, i.e.
-the battalion was with 8th Brigade in Kelantan; cf. Prasad's *Kelantan Troop Dispositions* map
-(p. 124), "2/12 F.F.R.". Kirby's chart footnote 3 presumably explains the attachment, but its text
-is lost [?].
+- **Infantry battalions:** 32 regular battalions, the same total as Percival App. B. They are: Singapore Fortress 5; 12 Bde 3; 6 Bde 3; 15 Bde 4;
+  28 Bde 3; Penang 1; 8 Bde 3; 22 Bde 3; 8 Aus Div 6; Sarawak 1. There are also 5 Indian State Forces battalions:
+  Jind and Kapurthala under Singapore Fortress, and Bahawalpur, Hyderabad and Mysore as Airfield Defence Troops. Percival App. B has no
+  Airfield Defence Troops box. Volunteer forces are excluded here (note 5 points to App. 13).
+- **2/12th F.F. Regt.:** this settles the question raised in `sources/text/percival/appB_crosscheck.md`. The battalion was **on the strength of
+  22nd Ind. Inf. Bde. and temporarily attached to 8th Ind. Inf. Bde.** (note 3). That matches Percival paras 125, 132 and 163
+  (in reserve in Kelantan on 8 Dec; later "rejoined its brigade at Kuantan").
+- **Kroh road:** notes 1 and 2 record that 3/16th Punjab (15 Bde) was allotted to the Kroh road and 5/14th Punjab (Penang) was in
+  reserve for it. This is the Krohcol arrangement. In the OOB data they need dated attachment links, not a change of parent.
+- **Commanders:** the chart names every formation commander down to brigade. Prasad App. C and Percival App. B give none.
+  The one known discrepancy is Lane's initials: Kirby "C. M. Lane", Percival "C. W. Lane".
