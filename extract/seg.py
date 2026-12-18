@@ -40,6 +40,8 @@ Usage
   seg.py gazette cache/gazette/38215.pdf --src perc --paras 293-310 ...
   seg.py pdf cache/wigmore/ch11.pdf --src wig11 --pages 9-14 ...
   seg.py jm sources/text/JM-54 --src jm54 --pages 71-87 --out extract/pilot/seg/jm54
+  seg.py pdf cache/wigmore/ch07.pdf --src wig07 --sents 1-126,289-371 --out extract/full/seg/wig07
+  (--sents selects by sentence number, for sources whose pages or paragraphs do not delimit the part wanted)
 """
 from __future__ import annotations
 
@@ -483,6 +485,8 @@ def main(argv=None):
     ap.add_argument("--lines", help="a-b file-line range to keep (djvu)")
     ap.add_argument("--pages", help="a-b page range to keep")
     ap.add_argument("--paras", help="a-b despatch paragraph range to keep (gazette)")
+    ap.add_argument("--sents", help="a-b[,c-d...] sentence-number ranges to keep (any kind); selection only, "
+                                    "numbering is unchanged")
     ap.add_argument("--keep-duplicates", action="store_true", help="jm: do not drop duplicate page scans")
     ap.add_argument("--first-page", type=int, default=1, help="printed page number of PDF page 1 (gazette)")
     ap.add_argument("--target", type=int, default=1200, help="target words per chunk")
@@ -502,7 +506,9 @@ def main(argv=None):
 
     rng = lambda r: tuple(int(x) for x in r.split("-")) if r else None
     lr, pr, par = rng(a.lines), rng(a.pages), rng(a.paras)
-    keep = [s for s in sents if (lr is None or lr[0] <= s.line <= lr[1]) and _in_range(s.page, pr) and _in_range(s.para, par)]
+    sr = [rng(x) for x in a.sents.split(",")] if a.sents else None
+    keep = [s for s in sents if (lr is None or lr[0] <= s.line <= lr[1]) and _in_range(s.page, pr) and _in_range(s.para, par)
+            and (sr is None or any(lo <= s.n <= hi for lo, hi in sr))]
 
     a.out.parent.mkdir(parents=True, exist_ok=True)
     with open(f"{a.out}.sents.jsonl", "w") as f:

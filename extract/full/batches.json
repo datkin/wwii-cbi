@@ -1,0 +1,1097 @@
+[
+ {
+  "batch": "kir01",
+  "source": "Kirby vol. I",
+  "chunks": [
+   "kirby1_c11-001",
+   "kirby1_c11-002",
+   "kirby1_c11-003",
+   "kirby1_c11-004",
+   "kirby1_c11-005",
+   "kirby1_c11-006",
+   "kirby1_c11-007",
+   "kirby1_c11-008",
+   "kirby1_c11-009",
+   "kirby1_c11-010"
+  ],
+  "n": 10,
+  "words": 12183,
+  "srcs": [
+   "kirby1"
+  ],
+  "s": [
+   3160,
+   3641
+  ],
+  "prev_chunk": null,
+  "input": "extract/full/seg/batches/kir01.chunks.jsonl",
+  "output": "extract/runs/sonnet-v0.3-full/kir01.jsonl"
+ },
+ {
+  "batch": "kir02",
+  "source": "Kirby vol. I",
+  "chunks": [
+   "kirby1_c11-011",
+   "kirby1_c11-012",
+   "kirby1_c11-013",
+   "kirby1_c11-014",
+   "kirby1_c11-015",
+   "kirby1_c11-016",
+   "kirby1_c11-017",
+   "kirby1_c14-001",
+   "kirby1_c14-002",
+   "kirby1_c14-003"
+  ],
+  "n": 10,
+  "words": 11173,
+  "srcs": [
+   "kirby1"
+  ],
+  "s": [
+   3642,
+   4172
+  ],
+  "prev_chunk": "kirby1_c11-010",
+  "input": "extract/full/seg/batches/kir02.chunks.jsonl",
+  "output": "extract/runs/sonnet-v0.3-full/kir02.jsonl"
+ },
+ {
+  "batch": "kir03",
+  "source": "Kirby vol. I",
+  "chunks": [
+   "kirby1_c14-004",
+   "kirby1_c14-005",
+   "kirby1_c14-006",
+   "kirby1_c14-007",
+   "kirby1_c14-008",
+   "kirby1_c14-009",
+   "kirby1_c14-010",
+   "kirby1_c14-011",
+   "kirby1_c14-012",
+   "kirby1_c17-001"
+  ],
+  "n": 10,
+  "words": 11727,
+  "srcs": [
+   "kirby1"
+  ],
+  "s": [
+   4173,
+   4708
+  ],
+  "prev_chunk": "kirby1_c14-003",
+  "input": "extract/full/seg/batches/kir03.chunks.jsonl",
+  "output": "extract/runs/sonnet-v0.3-full/kir03.jsonl"
+ },
+ {
+  "batch": "kir04",
+  "source": "Kirby vol. I",
+  "chunks": [
+   "kirby1_c17-002",
+   "kirby1_c17-003",
+   "kirby1_c17-004",
+   "kirby1_c17-005",
+   "kirby1_c17-006",
+   "kirby1_c17-007",
+   "kirby1_c17-008",
+   "kirby1_c19-001",
+   "kirby1_c19-002"
+  ],
+  "n": 9,
+  "words": 10834,
+  "srcs": [
+   "kirby1"
+  ],
+  "s": [
+   4709,
+   5249
+  ],
+  "prev_chunk": "kirby1_c17-001",
+  "input": "extract/full/seg/batches/kir04.chunks.jsonl",
+  "output": "extract/runs/sonnet-v0.3-full/kir04.jsonl"
+ },
+ {
+  "batch": "kir05",
+  "source": "Kirby vol. I",
+  "chunks": [
+   "kirby1_c19-003",
+   "kirby1_c19-004",
+   "kirby1_c19-005",
+   "kirby1_c19-006",
+   "kirby1_c19-007",
+   "kirby1_c19-008",
+   "kirby1_c19-009",
+   "kirby1_c19-010",
+   "kirby1_c19-011"
+  ],
+  "n": 9,
+  "words": 11017,
+  "srcs": [
+   "kirby1"
+  ],
+  "s": [
+   5250,
+   5668
+  ],
+  "prev_chunk": "kirby1_c19-002",
+  "input": "extract/full/seg/batches/kir05.chunks.jsonl",
+  "output": "extract/runs/sonnet-v0.3-full/kir05.jsonl"
+ },
+ {
+  "batch": "kir06",
+  "source": "Kirby vol. I",
+  "chunks": [
+   "kirby1_c19-012",
+   "kirby1_c19-013",
+   "kirby1_c19-014",
+   "kirby1_c19-015",
+   "kirby1_c19-016",
+   "kirby1_c19-017",
+   "kirby1_c22-001",
+   "kirby1_c22-002",
+   "kirby1_c22-003"
+  ],
+  "n": 9,
+  "words": 10162,
+  "srcs": [
+   "kirby1"
+  ],
+  "s": [
+   5669,
+   6255
+  ],
+  "prev_chunk": "kirby1_c19-011",
+  "input": "extract/full/seg/batches/kir06.chunks.jsonl",
+  "output": "extract/runs/sonnet-v0.3-full/kir06.jsonl"
+ },
+ {
+  "batch": "kir07",
+  "source": "Kirby vol. I",
+  "chunks": [
+   "kirby1_c22-004",
+   "kirby1_c22-005",
+   "kirby1_c22-006",
+   "kirby1_c22-007",
+   "kirby1_c22-008",
+   "kirby1_c22-009",
+   "kirby1_c22-010",
+   "kirby1_c22-011",
+   "kirby1_c22-012"
+  ],
+  "n": 9,
+  "words": 10900,
+  "srcs": [
+   "kirby1"
+  ],
+  "s": [
+   6256,
+   6675
+  ],
+  "prev_chunk": "kirby1_c22-003",
+  "input": "extract/full/seg/batches/kir07.chunks.jsonl",
+  "output": "extract/runs/sonnet-v0.3-full/kir07.jsonl"
+ },
+ {
+  "batch": "kir08",
+  "source": "Kirby vol. I",
+  "chunks": [
+   "kirby1_c22-013",
+   "kirby1_c22-014",
+   "kirby1_c22-015",
+   "kirby1_c22-016",
+   "kirby1_c22-017",
+   "kirby1_c22-018",
+   "kirby1_c22-019",
+   "kirby1_c22-020",
+   "kirby1_c22-021"
+  ],
+  "n": 9,
+  "words": 10945,
+  "srcs": [
+   "kirby1"
+  ],
+  "s": [
+   6676,
+   7114
+  ],
+  "prev_chunk": "kirby1_c22-012",
+  "input": "extract/full/seg/batches/kir08.chunks.jsonl",
+  "output": "extract/runs/sonnet-v0.3-full/kir08.jsonl"
+ },
+ {
+  "batch": "pra01",
+  "source": "Prasad",
+  "chunks": [
+   "prasad_c07-001",
+   "prasad_c07-002",
+   "prasad_c07-003",
+   "prasad_c07-004",
+   "prasad_c07-005",
+   "prasad_c07-006",
+   "prasad_c07-007",
+   "prasad_c07-008",
+   "prasad_c07-009",
+   "prasad_c07-010"
+  ],
+  "n": 10,
+  "words": 12254,
+  "srcs": [
+   "prasad"
+  ],
+  "s": [
+   2551,
+   3099
+  ],
+  "prev_chunk": null,
+  "input": "extract/full/seg/batches/pra01.chunks.jsonl",
+  "output": "extract/runs/sonnet-v0.3-full/pra01.jsonl"
+ },
+ {
+  "batch": "pra02",
+  "source": "Prasad",
+  "chunks": [
+   "prasad_c07-011",
+   "prasad_c07-012",
+   "prasad_c07-013",
+   "prasad_c07-014",
+   "prasad_c07-015",
+   "prasad_c07-016",
+   "prasad_c07-017",
+   "prasad_c07-018",
+   "prasad_c07-019",
+   "prasad_c07-020"
+  ],
+  "n": 10,
+  "words": 12160,
+  "srcs": [
+   "prasad"
+  ],
+  "s": [
+   3100,
+   3673
+  ],
+  "prev_chunk": "prasad_c07-010",
+  "input": "extract/full/seg/batches/pra02.chunks.jsonl",
+  "output": "extract/runs/sonnet-v0.3-full/pra02.jsonl"
+ },
+ {
+  "batch": "pra03",
+  "source": "Prasad",
+  "chunks": [
+   "prasad_c07-021",
+   "prasad_c07-022",
+   "prasad_c07-023",
+   "prasad_c07-024",
+   "prasad_c07-025",
+   "prasad_c07-026",
+   "prasad_c07-027",
+   "prasad_c07-028",
+   "prasad_c07-029",
+   "prasad_c07-030"
+  ],
+  "n": 10,
+  "words": 12311,
+  "srcs": [
+   "prasad"
+  ],
+  "s": [
+   3674,
+   4172
+  ],
+  "prev_chunk": "prasad_c07-020",
+  "input": "extract/full/seg/batches/pra03.chunks.jsonl",
+  "output": "extract/runs/sonnet-v0.3-full/pra03.jsonl"
+ },
+ {
+  "batch": "pra04",
+  "source": "Prasad",
+  "chunks": [
+   "prasad_c07-031",
+   "prasad_c07-032",
+   "prasad_c07-033",
+   "prasad_c07-034",
+   "prasad_c07-035",
+   "prasad_c07-036",
+   "prasad_c07-037",
+   "prasad_c07-038",
+   "prasad_c07-039",
+   "prasad_c07-040"
+  ],
+  "n": 10,
+  "words": 12352,
+  "srcs": [
+   "prasad"
+  ],
+  "s": [
+   4173,
+   4700
+  ],
+  "prev_chunk": "prasad_c07-030",
+  "input": "extract/full/seg/batches/pra04.chunks.jsonl",
+  "output": "extract/runs/sonnet-v0.3-full/pra04.jsonl"
+ },
+ {
+  "batch": "pra05",
+  "source": "Prasad",
+  "chunks": [
+   "prasad_c07-041",
+   "prasad_c07-042",
+   "prasad_c07-043",
+   "prasad_c07-044",
+   "prasad_c07-045",
+   "prasad_c07-046",
+   "prasad_c07-047",
+   "prasad_c07-048",
+   "prasad_c07-049",
+   "prasad_c07-050"
+  ],
+  "n": 10,
+  "words": 12190,
+  "srcs": [
+   "prasad"
+  ],
+  "s": [
+   4701,
+   5251
+  ],
+  "prev_chunk": "prasad_c07-040",
+  "input": "extract/full/seg/batches/pra05.chunks.jsonl",
+  "output": "extract/runs/sonnet-v0.3-full/pra05.jsonl"
+ },
+ {
+  "batch": "pra06",
+  "source": "Prasad",
+  "chunks": [
+   "prasad_c07-051",
+   "prasad_c07-052",
+   "prasad_c07-053",
+   "prasad_c07-054",
+   "prasad_c07-055",
+   "prasad_c07-056",
+   "prasad_c07-057",
+   "prasad_c07-058",
+   "prasad_c07-059",
+   "prasad_c07-060"
+  ],
+  "n": 10,
+  "words": 12264,
+  "srcs": [
+   "prasad"
+  ],
+  "s": [
+   5252,
+   5752
+  ],
+  "prev_chunk": "prasad_c07-050",
+  "input": "extract/full/seg/batches/pra06.chunks.jsonl",
+  "output": "extract/runs/sonnet-v0.3-full/pra06.jsonl"
+ },
+ {
+  "batch": "pra07",
+  "source": "Prasad",
+  "chunks": [
+   "prasad_c07-061",
+   "prasad_c07-062",
+   "prasad_c07-063",
+   "prasad_c07-064",
+   "prasad_c07-065",
+   "prasad_c07-066",
+   "prasad_c07-067",
+   "prasad_c07-068",
+   "prasad_c07-069",
+   "prasad_c07-070"
+  ],
+  "n": 10,
+  "words": 12244,
+  "srcs": [
+   "prasad"
+  ],
+  "s": [
+   5753,
+   6251
+  ],
+  "prev_chunk": "prasad_c07-060",
+  "input": "extract/full/seg/batches/pra07.chunks.jsonl",
+  "output": "extract/runs/sonnet-v0.3-full/pra07.jsonl"
+ },
+ {
+  "batch": "pra08",
+  "source": "Prasad",
+  "chunks": [
+   "prasad_c07-071",
+   "prasad_c07-072",
+   "prasad_c07-073",
+   "prasad_c07-074",
+   "prasad_c07-075",
+   "prasad_c07-076",
+   "prasad_c07-077",
+   "prasad_c07-078",
+   "prasad_c07-079",
+   "prasad_c07-080"
+  ],
+  "n": 10,
+  "words": 11157,
+  "srcs": [
+   "prasad"
+  ],
+  "s": [
+   6252,
+   6751
+  ],
+  "prev_chunk": "prasad_c07-070",
+  "input": "extract/full/seg/batches/pra08.chunks.jsonl",
+  "output": "extract/runs/sonnet-v0.3-full/pra08.jsonl"
+ },
+ {
+  "batch": "per01",
+  "source": "Percival, LG 38215",
+  "chunks": [
+   "perc_p2-001",
+   "perc_p2-002",
+   "perc_p2-003",
+   "perc_p2-004",
+   "perc_p2-005",
+   "perc_p2-006",
+   "perc_p2-007",
+   "perc_p2-008",
+   "perc_p2-009"
+  ],
+  "n": 9,
+  "words": 11020,
+  "srcs": [
+   "perc"
+  ],
+  "s": [
+   998,
+   1465
+  ],
+  "prev_chunk": null,
+  "input": "extract/full/seg/batches/per01.chunks.jsonl",
+  "output": "extract/runs/sonnet-v0.3-full/per01.jsonl"
+ },
+ {
+  "batch": "per02",
+  "source": "Percival, LG 38215",
+  "chunks": [
+   "perc_p2-010",
+   "perc_p2-011",
+   "perc_p2-012",
+   "perc_p2-013",
+   "perc_p2-014",
+   "perc_p2-015",
+   "perc_p2-016",
+   "perc_p2-017",
+   "perc_p2-018"
+  ],
+  "n": 9,
+  "words": 10895,
+  "srcs": [
+   "perc"
+  ],
+  "s": [
+   1466,
+   1931
+  ],
+  "prev_chunk": "perc_p2-009",
+  "input": "extract/full/seg/batches/per02.chunks.jsonl",
+  "output": "extract/runs/sonnet-v0.3-full/per02.jsonl"
+ },
+ {
+  "batch": "per03",
+  "source": "Percival, LG 38215",
+  "chunks": [
+   "perc_p2-019",
+   "perc_p2-020",
+   "perc_p2-021",
+   "perc_p2-022",
+   "perc_p2-023",
+   "perc_p2-024",
+   "perc_p2-025",
+   "perc_p2-026",
+   "perc_p2-027"
+  ],
+  "n": 9,
+  "words": 11033,
+  "srcs": [
+   "perc"
+  ],
+  "s": [
+   1932,
+   2448
+  ],
+  "prev_chunk": "perc_p2-018",
+  "input": "extract/full/seg/batches/per03.chunks.jsonl",
+  "output": "extract/runs/sonnet-v0.3-full/per03.jsonl"
+ },
+ {
+  "batch": "per04",
+  "source": "Percival, LG 38215",
+  "chunks": [
+   "perc_p2-028",
+   "perc_p2-029",
+   "perc_p2-030",
+   "perc_p2-031",
+   "perc_p2-032",
+   "perc_p2-033",
+   "perc_p2-034",
+   "perc_p2-035"
+  ],
+  "n": 8,
+  "words": 9828,
+  "srcs": [
+   "perc"
+  ],
+  "s": [
+   2449,
+   2899
+  ],
+  "prev_chunk": "perc_p2-027",
+  "input": "extract/full/seg/batches/per04.chunks.jsonl",
+  "output": "extract/runs/sonnet-v0.3-full/per04.jsonl"
+ },
+ {
+  "batch": "per05",
+  "source": "Percival, LG 38215",
+  "chunks": [
+   "perc_p2-036",
+   "perc_p2-037",
+   "perc_p2-038",
+   "perc_p2-039",
+   "perc_p2-040",
+   "perc_p2-041",
+   "perc_p2-042",
+   "perc_p2-043"
+  ],
+  "n": 8,
+  "words": 9802,
+  "srcs": [
+   "perc"
+  ],
+  "s": [
+   2900,
+   3351
+  ],
+  "prev_chunk": "perc_p2-035",
+  "input": "extract/full/seg/batches/per05.chunks.jsonl",
+  "output": "extract/runs/sonnet-v0.3-full/per05.jsonl"
+ },
+ {
+  "batch": "per06",
+  "source": "Percival, LG 38215",
+  "chunks": [
+   "perc_p2-044",
+   "perc_p2-045",
+   "perc_p2-046",
+   "perc_p2-047",
+   "perc_p2-048",
+   "perc_p2-049",
+   "perc_p2-050",
+   "perc_p2-051"
+  ],
+  "n": 8,
+  "words": 8595,
+  "srcs": [
+   "perc"
+  ],
+  "s": [
+   3352,
+   3741
+  ],
+  "prev_chunk": "perc_p2-043",
+  "input": "extract/full/seg/batches/per06.chunks.jsonl",
+  "output": "extract/runs/sonnet-v0.3-full/per06.jsonl"
+ },
+ {
+  "batch": "bpo01",
+  "source": "Brooke-Popham, LG 38183",
+  "chunks": [
+   "bp_ops-001",
+   "bp_ops-002",
+   "bp_ops-003",
+   "bp_ops-004",
+   "bp_ops-005",
+   "bp_ops-006"
+  ],
+  "n": 6,
+  "words": 6122,
+  "srcs": [
+   "bp"
+  ],
+  "s": [
+   846,
+   1083
+  ],
+  "prev_chunk": null,
+  "input": "extract/full/seg/batches/bpo01.chunks.jsonl",
+  "output": "extract/runs/sonnet-v0.3-full/bpo01.jsonl"
+ },
+ {
+  "batch": "wgm01",
+  "source": "Wigmore",
+  "chunks": [
+   "wig07-001",
+   "wig07-002",
+   "wig07-003",
+   "wig07-004",
+   "wig08-001",
+   "wig08-002",
+   "wig08-003",
+   "wig08-004",
+   "wig08-005",
+   "wig08-006"
+  ],
+  "n": 10,
+  "words": 11621,
+  "srcs": [
+   "wig07",
+   "wig08"
+  ],
+  "s": [
+   1,
+   338
+  ],
+  "prev_chunk": null,
+  "input": "extract/full/seg/batches/wgm01.chunks.jsonl",
+  "output": "extract/runs/sonnet-v0.3-full/wgm01.jsonl"
+ },
+ {
+  "batch": "wgm02",
+  "source": "Wigmore",
+  "chunks": [
+   "wig08-007",
+   "wig09-001",
+   "wig09-002",
+   "wig09-003",
+   "wig09-004",
+   "wig09-005",
+   "wig09-006",
+   "wig09-007",
+   "wig09-008",
+   "wig10-001"
+  ],
+  "n": 10,
+  "words": 11188,
+  "srcs": [
+   "wig08",
+   "wig09",
+   "wig10"
+  ],
+  "s": [
+   339,
+   326
+  ],
+  "prev_chunk": "wig08-006",
+  "input": "extract/full/seg/batches/wgm02.chunks.jsonl",
+  "output": "extract/runs/sonnet-v0.3-full/wgm02.jsonl"
+ },
+ {
+  "batch": "wgm03",
+  "source": "Wigmore",
+  "chunks": [
+   "wig10-002",
+   "wig10-003",
+   "wig10-004",
+   "wig10-005",
+   "wig10-006",
+   "wig10-007",
+   "wig10-008",
+   "wig11-001",
+   "wig11-002",
+   "wig11-003"
+  ],
+  "n": 10,
+  "words": 11249,
+  "srcs": [
+   "wig10",
+   "wig11"
+  ],
+  "s": [
+   327,
+   141
+  ],
+  "prev_chunk": "wig10-001",
+  "input": "extract/full/seg/batches/wgm03.chunks.jsonl",
+  "output": "extract/runs/sonnet-v0.3-full/wgm03.jsonl"
+ },
+ {
+  "batch": "wgm04",
+  "source": "Wigmore",
+  "chunks": [
+   "wig11-004",
+   "wig11-005",
+   "wig11-006",
+   "wig11-007",
+   "wig11-008",
+   "wig11-009",
+   "wig11-010",
+   "wig11-011",
+   "wig12-001",
+   "wig12-002"
+  ],
+  "n": 10,
+  "words": 11780,
+  "srcs": [
+   "wig11",
+   "wig12"
+  ],
+  "s": [
+   142,
+   105
+  ],
+  "prev_chunk": "wig11-003",
+  "input": "extract/full/seg/batches/wgm04.chunks.jsonl",
+  "output": "extract/runs/sonnet-v0.3-full/wgm04.jsonl"
+ },
+ {
+  "batch": "wgm05",
+  "source": "Wigmore",
+  "chunks": [
+   "wig12-003",
+   "wig12-004",
+   "wig12-005",
+   "wig12-006",
+   "wig12-007",
+   "wig12-008",
+   "wig12-009",
+   "wig12-010",
+   "wig12-011",
+   "wig12-012"
+  ],
+  "n": 10,
+  "words": 12106,
+  "srcs": [
+   "wig12"
+  ],
+  "s": [
+   106,
+   756
+  ],
+  "prev_chunk": "wig12-002",
+  "input": "extract/full/seg/batches/wgm05.chunks.jsonl",
+  "output": "extract/runs/sonnet-v0.3-full/wgm05.jsonl"
+ },
+ {
+  "batch": "wgm06",
+  "source": "Wigmore",
+  "chunks": [
+   "wig12-013",
+   "wig12-014",
+   "wig12-015",
+   "wig13-001",
+   "wig13-002",
+   "wig13-003",
+   "wig13-004",
+   "wig13-005",
+   "wig13-006",
+   "wig13-007"
+  ],
+  "n": 10,
+  "words": 11118,
+  "srcs": [
+   "wig12",
+   "wig13"
+  ],
+  "s": [
+   757,
+   393
+  ],
+  "prev_chunk": "wig12-012",
+  "input": "extract/full/seg/batches/wgm06.chunks.jsonl",
+  "output": "extract/runs/sonnet-v0.3-full/wgm06.jsonl"
+ },
+ {
+  "batch": "wgm07",
+  "source": "Wigmore",
+  "chunks": [
+   "wig13-008",
+   "wig13-009",
+   "wig13-010",
+   "wig13-011",
+   "wig13-012",
+   "wig13-013",
+   "wig13-014",
+   "wig13-015",
+   "wig13-016",
+   "wig14-001"
+  ],
+  "n": 10,
+  "words": 12109,
+  "srcs": [
+   "wig13",
+   "wig14"
+  ],
+  "s": [
+   394,
+   51
+  ],
+  "prev_chunk": "wig13-007",
+  "input": "extract/full/seg/batches/wgm07.chunks.jsonl",
+  "output": "extract/runs/sonnet-v0.3-full/wgm07.jsonl"
+ },
+ {
+  "batch": "wgm08",
+  "source": "Wigmore",
+  "chunks": [
+   "wig14-002",
+   "wig14-003",
+   "wig14-004",
+   "wig14-005",
+   "wig14-006",
+   "wig14-007",
+   "wig14-008",
+   "wig14-009",
+   "wig14-010",
+   "wig14-011"
+  ],
+  "n": 10,
+  "words": 12195,
+  "srcs": [
+   "wig14"
+  ],
+  "s": [
+   52,
+   596
+  ],
+  "prev_chunk": "wig14-001",
+  "input": "extract/full/seg/batches/wgm08.chunks.jsonl",
+  "output": "extract/runs/sonnet-v0.3-full/wgm08.jsonl"
+ },
+ {
+  "batch": "wgm09",
+  "source": "Wigmore",
+  "chunks": [
+   "wig14-012",
+   "wig15-001",
+   "wig15-002",
+   "wig15-003",
+   "wig15-004",
+   "wig15-005",
+   "wig15-006",
+   "wig15-007",
+   "wig15-008",
+   "wig15-009"
+  ],
+  "n": 10,
+  "words": 11473,
+  "srcs": [
+   "wig14",
+   "wig15"
+  ],
+  "s": [
+   597,
+   548
+  ],
+  "prev_chunk": "wig14-011",
+  "input": "extract/full/seg/batches/wgm09.chunks.jsonl",
+  "output": "extract/runs/sonnet-v0.3-full/wgm09.jsonl"
+ },
+ {
+  "batch": "wgm10",
+  "source": "Wigmore",
+  "chunks": [
+   "wig15-010",
+   "wig15-011",
+   "wig15-012",
+   "wig15-013",
+   "wig16-001",
+   "wig16-002",
+   "wig16-003",
+   "wig16-004",
+   "wig16-005",
+   "wig16-006"
+  ],
+  "n": 10,
+  "words": 11032,
+  "srcs": [
+   "wig15",
+   "wig16"
+  ],
+  "s": [
+   549,
+   343
+  ],
+  "prev_chunk": "wig15-009",
+  "input": "extract/full/seg/batches/wgm10.chunks.jsonl",
+  "output": "extract/runs/sonnet-v0.3-full/wgm10.jsonl"
+ },
+ {
+  "batch": "wgm11",
+  "source": "Wigmore",
+  "chunks": [
+   "wig16-007",
+   "wig16-008",
+   "wig16-009",
+   "wig16-010",
+   "wig16-011",
+   "wig16-012",
+   "wig16-013",
+   "wig16-014",
+   "wig16-015",
+   "wig17-001"
+  ],
+  "n": 10,
+  "words": 11858,
+  "srcs": [
+   "wig16",
+   "wig17"
+  ],
+  "s": [
+   344,
+   46
+  ],
+  "prev_chunk": "wig16-006",
+  "input": "extract/full/seg/batches/wgm11.chunks.jsonl",
+  "output": "extract/runs/sonnet-v0.3-full/wgm11.jsonl"
+ },
+ {
+  "batch": "wgm12",
+  "source": "Wigmore",
+  "chunks": [
+   "wig17-002",
+   "wig17-003",
+   "wig17-004",
+   "wig17-005",
+   "wig17-006",
+   "wig17-007",
+   "wig17-008",
+   "wig17-009",
+   "wig17-010"
+  ],
+  "n": 9,
+  "words": 9876,
+  "srcs": [
+   "wig17"
+  ],
+  "s": [
+   47,
+   506
+  ],
+  "prev_chunk": "wig17-001",
+  "input": "extract/full/seg/batches/wgm12.chunks.jsonl",
+  "output": "extract/runs/sonnet-v0.3-full/wgm12.jsonl"
+ },
+ {
+  "batch": "jma01",
+  "source": "JM-54",
+  "chunks": [
+   "jm54_all-001",
+   "jm54_all-002",
+   "jm54_all-003",
+   "jm54_all-004",
+   "jm54_all-005",
+   "jm54_all-006",
+   "jm54_all-007",
+   "jm54_all-008"
+  ],
+  "n": 8,
+  "words": 10035,
+  "srcs": [
+   "jm54"
+  ],
+  "s": [
+   152,
+   609
+  ],
+  "prev_chunk": null,
+  "input": "extract/full/seg/batches/jma01.chunks.jsonl",
+  "output": "extract/runs/sonnet-v0.3-full/jma01.jsonl"
+ },
+ {
+  "batch": "jma02",
+  "source": "JM-54",
+  "chunks": [
+   "jm54_all-009",
+   "jm54_all-010",
+   "jm54_all-011",
+   "jm54_all-012",
+   "jm54_all-013",
+   "jm54_all-014",
+   "jm54_all-015",
+   "jm54_all-016"
+  ],
+  "n": 8,
+  "words": 9767,
+  "srcs": [
+   "jm54"
+  ],
+  "s": [
+   610,
+   1018
+  ],
+  "prev_chunk": "jm54_all-008",
+  "input": "extract/full/seg/batches/jma02.chunks.jsonl",
+  "output": "extract/runs/sonnet-v0.3-full/jma02.jsonl"
+ },
+ {
+  "batch": "jma03",
+  "source": "JM-54",
+  "chunks": [
+   "jm54_all-017",
+   "jm54_all-018",
+   "jm54_all-019",
+   "jm54_all-020",
+   "jm54_all-021",
+   "jm54_all-022",
+   "jm54_all-023"
+  ],
+  "n": 7,
+  "words": 8296,
+  "srcs": [
+   "jm54"
+  ],
+  "s": [
+   1019,
+   1403
+  ],
+  "prev_chunk": "jm54_all-016",
+  "input": "extract/full/seg/batches/jma03.chunks.jsonl",
+  "output": "extract/runs/sonnet-v0.3-full/jma03.jsonl"
+ },
+ {
+  "batch": "jmb01",
+  "source": "JM-107",
+  "chunks": [
+   "jm107_all-001",
+   "jm107_all-002",
+   "jm107_all-003",
+   "jm107_all-004",
+   "jm107_all-005",
+   "jm107_all-006"
+  ],
+  "n": 6,
+  "words": 7359,
+  "srcs": [
+   "jm107"
+  ],
+  "s": [
+   85,
+   394
+  ],
+  "prev_chunk": null,
+  "input": "extract/full/seg/batches/jmb01.chunks.jsonl",
+  "output": "extract/runs/sonnet-v0.3-full/jmb01.jsonl"
+ },
+ {
+  "batch": "jmb02",
+  "source": "JM-107",
+  "chunks": [
+   "jm107_all-007",
+   "jm107_all-008",
+   "jm107_all-009",
+   "jm107_all-010",
+   "jm107_all-011"
+  ],
+  "n": 5,
+  "words": 6545,
+  "srcs": [
+   "jm107"
+  ],
+  "s": [
+   395,
+   644
+  ],
+  "prev_chunk": "jm107_all-006",
+  "input": "extract/full/seg/batches/jmb02.chunks.jsonl",
+  "output": "extract/runs/sonnet-v0.3-full/jmb02.jsonl"
+ }
+]

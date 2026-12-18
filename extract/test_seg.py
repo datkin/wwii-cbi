@@ -40,7 +40,7 @@ def _sents(path: Path) -> dict[int, dict]:
     if not path.exists():  # extract/pilot/seg/ is git-ignored: rebuild a jm file from sources/text
         prefix = path.name.split(".")[0]
         argv = dict(V0)[prefix]
-        subprocess.run([sys.executable, str(SEG), *argv, "--out", str(PILOT / prefix)], cwd=ROOT, check=True,
+        subprocess.run([sys.executable, "-I", str(SEG), *argv, "--out", str(PILOT / prefix)], cwd=ROOT, check=True,
                        capture_output=True)
     return {r["n"]: r for r in map(json.loads, path.open())}
 
@@ -52,7 +52,7 @@ def test_pilot_segmentation_is_reproducible():
                 print(f"skip {prefix}: source or pilot segmentation not present")
                 continue
             out = Path(tmp) / prefix
-            subprocess.run([sys.executable, str(SEG), *argv, "--out", str(out)], cwd=ROOT, check=True,
+            subprocess.run([sys.executable, "-I", str(SEG), *argv, "--out", str(out)], cwd=ROOT, check=True,
                            capture_output=True)
             for ext in (".sents.jsonl", ".chunks.jsonl"):
                 assert (Path(f"{out}{ext}")).read_bytes() == (PILOT / f"{prefix}{ext}").read_bytes(), prefix + ext

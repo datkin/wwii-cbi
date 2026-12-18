@@ -106,7 +106,17 @@ ORD_WORD.update({30: "thirtieth", 31: "thirty[- ]first"})
 # OCR misreadings of day digits seen in the Kirby / Prasad / Percival OCR: Ist, roth, loth, gth, rath, nth, 2oth, aist
 _OCR_DIGIT = {"l": "1", "I": "1", "i": "1", "|": "1", "!": "1", "t": "1", "r": "1", "o": "0", "O": "0", "s": "5",
               "S": "5", "b": "8", "q": "9", "g": "94", "z": "12", "Z": "12", "a": "2"}
-_NOT_UNIT = r"(?!\s*(?:[A-Z](?!an\b|anuary|eb|ebruary|ec|ecember)))"  # next word is not a unit name
+# A day token followed by one of these words is a unit number ("11th Division", "45th Indian Brigade",
+# "2nd Loyals"), not a day. Any other following word, including a place ("the 15th Gemas was bombed"), is a day.
+UNIT_WORDS = (r"Div|Indi|Brig|Austral|Air\b|Inf|Escort|Arm(?:y|ies)|Bat|Guard|Indep|Cav|Destroy|Field|Regt|Regim|"
+              r"Eng(?:r|ineer)|Tank|Brit|Seaplane|Loyal|Echelon|Compan|Coy|Railway|Anti|Heavy|Light|SubDiv|Base\b|"
+              r"Cruiser|Jat|Navy|Malay|Argyll|A\.?I\.?F|Garhwal|Gurkha|Punjab|Sikh|Dogra|Hyderabad|Frontier|Rajput|"
+              r"Norfolk|Suffolk|Cambridge|Manchester|Gordon|East Surrey|Leicester|Corps|Squadron|Mountain|Fortress|"
+              r"Pioneer|Bahawalpur|Mysore|Fighter|Bomb|Flotilla|Fleet|Group|Wing|Imperial|Royal|Pursuit|Motor|"
+              r"Machine|Medium|Recon|Transport|Signal|Sapper|Volunteer|Hussar|Lancer|Highland|Fusilier|Sentai|Sqn|Bn\b|Bde\b")
+_NOT_UNIT = rf"(?!\s*(?:{UNIT_WORDS}))"  # next word is not a unit word
+_NOT_DAY_WORDS = {"and"}  # English words that pass the suffix test ('a' + 'nd' = 2nd)
+_DAY_SUFFIX = {1: "st", 21: "st", 31: "st", 2: "nd", 22: "nd", 3: "rd", 23: "rd"}
 
 
 def _ocr_days(tok: str) -> set[int]:
@@ -130,7 +140,7 @@ def day_status(d: str, text: str) -> str:
     token such as 'roth' or 'gth'), or 'absent'. Unit numbers ('11th Division', '5/14th Punjab') do not
     count; a day needs an ordinal suffix, a month name next to it, or a night form ('4th/5th', '9/10')."""
     day = int(d[8:10])
-    pats = [rf"(?<![\d/.]){day}(?:st|nd|rd|th|d)\b{_NOT_UNIT}", rf"(?<![\d/.]){day}\s+{MONTHS}",
+    pats = [rf"(?<![\d/.])(?<!\d ){day}(?:st|nd|rd|th|d)\b{_NOT_UNIT}", rf"(?<![\d/.])(?<!\d ){day}\s+{MONTHS}",
             rf"{MONTHS}\s+{day}(?!\d)", rf"(?<![\d/]){day}(?:st|nd|rd|th)?/\d{{1,2}}(?:st|nd|rd|th)?\b{_NOT_UNIT}",
             rf"(?<![\d/])\d{{1,2}}(?:st|nd|rd|th)?/{day}(?:st|nd|rd|th)?\b{_NOT_UNIT}",
             rf"\b{ORD_WORD[day]}\b"]
@@ -140,7 +150,15 @@ def day_status(d: str, text: str) -> str:
         tok = m.group(1)
         if tok.isdigit():
             continue
+        # the suffix must agree with the day ('aist' = 21st, 'roth' = 10th), so words such as 'lost'
+        # ('lo' + 'st' would be 10 with the wrong suffix) and 'last' are not read as days
+        if _DAY_SUFFIX.get(day, "th") != m.group(2).lower() or (tok + m.group(2)).lower() in _NOT_DAY_WORDS:
+            continue
         if day in _ocr_days(tok) and re.match(_NOT_UNIT, text[m.end():]):
+            return "ocr"
+    # a day split by OCR spacing: '1 5 January', '1 5th'
+    for m in re.finditer(rf"(?<![\d/.])(\d) (\d)(?:(st|nd|rd|th)\b{_NOT_UNIT}|\s+{MONTHS})", text):
+        if int(m.group(1) + m.group(2)) == day:
             return "ocr"
     return "absent"
 

@@ -360,3 +360,32 @@ The deciding factor is downstream cost. The game data needs correct dates, outco
    - Slot rules: `by` must be named in the cited sentences, and no event may be inferred.
    - A list ruling to match the gold: split lists into one record per item.
 4. **Spot-check during the full run.** Adjudicate a 40-record sample from every 100 chunks.
+
+### Addendum: round-3 prep (gold v1.1, check.py, instructions v0.3, full segmentation)
+
+Done on 2026-12-18, working through the "Before the full run" list. Items 1–3 are done; item 4 is in `extract/full/PLAN.md` §3.
+
+**Gold v1.1** (`extract/pilot/gold_v1_1.py`, run after `gold_v1.py`; idempotent, and `gold_v1.py && gold_v1_1.py` reproduces the files byte for byte). 846 → **860 records**, `check.py` 0 errors, 0 warnings; `coverage.json` version bumped, spans unchanged.
+- §4 type table applied. "Reached / arrived / entered / occupied" with no origin or route on the record: 12 `mv` → `pos` (e.g. 5th Guards at Ipoh, Kirby s4950; 8th Brigade at Batu Anam, s5020; Muar River, JM-54 s972). The same verbs on an `mv` that keeps an origin or route: 11 arrival `pos` added beside the `mv` (e.g. 28th Brigade survivors at Tanjong Malim, Kirby s4880). "Was to / were to / was ordered to": 5 `mv`/`pos` → `ord`, plus the missing L of C troops item of Prasad s4816. "Was sent" narrated as done: 1 `pos` → `mv` (45th Bde, Prasad s4579). "Placed under command", also when decided ("would be placed", "was to come under command"), stays `oob`: that is the v0.3 ruling (§5.11).
+- Adjudicated errors: gold 407 (Prasad s4754, `oob` par "Klang") → one `ord` hold Klang bridge per assigned unit (4), replacing the addressee-less s4753 `ord`; gold 756 (`ud` restating a unit name) deleted; gold 666 (`dem` captured_intact for "secured") → `pos` of the tank company at the bridge; gold 778 (Kuantan night assault) dated 31 Dec, not 3 Jan; the Key `cmd` → assumed 15 Jan citing s4843–44 ("took over"), plus Paris relieved 14 Jan (s4843).
+- `dq` recomputed with the fixed `check.py` (below): 6 gold records changed (4 `ocr` → `ctx` where only "lost" had read as a day; 2 `ctx` → none for "the 15th Gemas").
+
+**Rescored against gold v1.1** (instructions v0.2, 0 leaks; run directories not overwritten, rerun with `python3 extract/score.py <copy> --instructions extract/INSTRUCTIONS_v0.2.md`):
+
+| run | gold v1 P / R | gold v1.1 P / R | R counting other-type finds |
+|---|---|---|---|
+| haiku-v0.2 (6 slices) | 0.65 / 0.81 | **0.67 / 0.83** (690/1027, 710/860) | 0.90 |
+| sonnet-v0.2 (3 slices) | 0.65 / 0.82 | **0.68 / 0.84** (600/886, 609/726) | 0.91 |
+| haiku-v0.2-same3 | 0.64 / 0.82 | **0.66 / 0.83** (594/894, 604/726) | 0.91 |
+
+The gain is the type disputes the adjudication tagged `gold_type_arguable`; Sonnet gains a little more because it followed the §4 table more often. The recommendation stands.
+
+**check.py.** Three false positives in the day check (`day_status`), with tests in `extract/test_check.py`:
+- a day before a capitalised word was read as a unit number, so "the 15th Gemas" was not a day. A unit number now needs a unit word after it (Division, Brigade, Indian, Punjab, Guards, …; list `UNIT_WORDS`);
+- OCR-day tokens must carry the right ordinal suffix for the day ("aist" = 21st, "roth" = 10th), so "lost" ("lo" + "st") is no longer the 10th and "last" not the 12th; "and" ("a" + "nd") is excluded by name;
+- "1 5 January" is now the OCR-garbled 15th (`dq` "ocr") and no longer the 5th.
+On the round-2 outputs, all 9 `dq` warnings are gone (all were false positives). New warnings are true ones: 6 on JM-54 "27th RENGITTO" date lists where the runs wrote `ctx`, and records the runs had set to `ocr` to satisfy the old checker ("lost", "and").
+
+**Instructions v0.3** (`extract/INSTRUCTIONS_v0.3.md`, v0.2 kept): §5.11 "placed under command" is `oob` (narrated, decided or ordered; never `ord`; a new placement on a later date is a new record); §5.12 one record per fact; §5.13 `by`, `pu`, `to`, `par` name only what the cited sentences name, and no inferred events (no `cmd` for a commander only named); §5.14 lists split one record per item. New worked examples from Kirby s6618–6629 and Prasad s5124–5126, outside every slice; all 54 example records pass `check.py`, and `score.py --instructions extract/INSTRUCTIONS_v0.3.md` excludes 0 gold and 0 predictions. Run brief: `extract/runs/BRIEF_v0.3.md`.
+
+**Full segmentation** (`extract/full/make_seg.sh`, `PLAN.md`): Kirby XI–XII, XIV–XV, XVII, XIX–XX, XXII–XXIV; Prasad VII–XI; Percival Parts II–III; Brooke-Popham sections XI–XII; Wigmore ch. 7–17 without the Pearl Harbor, Hong Kong, Philippines and escape passages; JM-54 pp. 10–123; JM-107 pp. 8–69. **365 chunks, 433k words, 40 batches.** `seg.py` gained only a `--sents` selection option. All 2,019 pilot sentences are identical in the full segmentation (`extract/test_full_seg.py`), so `extract/full/to_slices.py` + `score.py --seg extract/full/seg` scores the full run against the gold without renumbering.
