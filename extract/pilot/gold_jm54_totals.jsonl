@@ -1,0 +1,26 @@
+{"r":"x","src":"jm54","s":[1074,1076,1077],"kind":"campaign_stats","sd":"J","txt":"landing 8 Dec to Johore Strait: 55 days; 1100 km (20 km/day); 95 engagements; 250 bridges repaired (5/day); 650 km on water","b":"stated","c":"h"}
+{"r":"ud","src":"jm54","s":[1080,1081],"u":"Our forces","sd":"J","all":35000,"nq":"approx","b":"stated","c":"h","note":"'No. of men that participated in the operation'; mainland to Johore Strait (appendix to Ch. I-V)"}
+{"r":"ud","src":"jm54","s":[1080,1081],"u":"Enemy forces","sd":"C","all":80000,"nq":"approx","b":"estimated","c":"h","note":"same table; mainland phase"}
+{"r":"loss","src":"jm54","s":[1081],"u":"the enemy","sd":"C","cat":"casualties","n":25000,"nq":"approx","b":"claimed","c":"h","note":"'approximately 25,000 or 5 Brigades'; mainland phase"}
+{"r":"eq","src":"jm54","s":[1082],"u":"","sd":"C","item":"aircraft","n":13,"nq":"exact","how":"captured","b":"claimed","c":"h","note":"'13 planes'; mainland phase"}
+{"r":"eq","src":"jm54","s":[1082],"u":"","sd":"C","item":"gun_field","n":330,"nq":"approx","how":"captured","b":"claimed","c":"h","note":"'guns of several types'; mainland phase"}
+{"r":"eq","src":"jm54","s":[1082],"u":"","sd":"C","item":"mmg","n":550,"nq":"approx","how":"captured","b":"claimed","c":"h","note":"'heavy and light machine guns'; mainland phase"}
+{"r":"eq","src":"jm54","s":[1082],"u":"","sd":"C","item":"tank","n":50,"nq":"approx","how":"captured","b":"claimed","c":"h","note":"'tanks and armored cars'; mainland phase"}
+{"r":"eq","src":"jm54","s":[1082],"u":"","sd":"C","item":"vehicle","n":3600,"nq":"approx","how":"captured","b":"claimed","c":"h","note":"'vehicles'; mainland phase"}
+{"r":"loss","src":"jm54","s":[1083],"u":"Our","sd":"J","cat":"killed","n":1793,"nq":"exact","b":"stated","c":"h","note":"'Our Casualities death - 1793'; mainland phase, 8 Dec to Johore Strait"}
+{"r":"loss","src":"jm54","s":[1083],"u":"Our","sd":"J","cat":"wounded","n":2772,"nq":"exact","b":"stated","c":"h","note":"mainland phase, 8 Dec to Johore Strait"}
+{"r":"x","src":"jm54","s":[1084,1085],"kind":"sickness","sd":"J","txt":"very few cases of sickness from malaria and heat; malaria cases were recurrences from China","b":"stated","c":"h"}
+{"r":"loss","src":"jm54","s":[1352,1353],"d":"1942-02-15","dq":"ctx","u":"enemy soldiers","sd":"C","cat":"captured","n":100000,"nq":"approx","b":"claimed","c":"h","note":"'including about 50,000 white soldiers'; 'successes and casualties of the battle' after Singapore surrender"}
+{"r":"loss","src":"jm54","s":[1352,1353],"d":"1942-02-15","dq":"ctx","u":"Our","sd":"J","cat":"killed","n":1714,"nq":"exact","b":"stated","c":"h","note":"'Killed in action--1714 men'; scope 'the battle' (Singapore section, Ch. VI)"}
+{"r":"loss","src":"jm54","s":[1352,1353],"d":"1942-02-15","dq":"ctx","u":"Our","sd":"J","cat":"wounded","n":3378,"nq":"exact","b":"stated","c":"h","note":"'Wounded in action--3378'"}
+{"r":"eq","src":"jm54","s":[1353],"d":"1942-02-15","dq":"ctx","u":"","sd":"C","item":"gun_field","n":740,"nq":"approx","how":"captured","b":"claimed","c":"h","note":"'Cannons--about 740 pieces'"}
+{"r":"eq","src":"jm54","s":[1353],"d":"1942-02-15","dq":"ctx","u":"","sd":"C","item":"mmg","n":2500,"nq":"at_least","how":"captured","b":"claimed","c":"h","note":"'Heavy and light machine guns--over 2500'"}
+{"r":"eq","src":"jm54","s":[1353],"d":"1942-02-15","dq":"ctx","u":"","sd":"C","item":"weapon","n":65000,"nq":"approx","how":"captured","b":"claimed","c":"h","note":"'Rifles--about 65,000'"}
+{"r":"eq","src":"jm54","s":[1353],"d":"1942-02-15","dq":"ctx","u":"","sd":"C","item":"vehicle","n":10000,"nq":"approx","how":"captured","b":"claimed","c":"h","note":"'Motor cars--about 10,000'"}
+{"r":"eq","src":"jm54","s":[1353],"d":"1942-02-15","dq":"ctx","u":"","sd":"C","item":"tank","n":200,"nq":"approx","how":"captured","b":"claimed","c":"h","note":"'Tanks and armored cars--about 200'"}
+{"r":"eq","src":"jm54","s":[1353],"d":"1942-02-15","dq":"ctx","u":"","sd":"C","item":"aircraft","n":10,"nq":"exact","how":"captured","b":"claimed","c":"h","note":"'Airplanes--10'"}
+{"r":"ud","src":"jm54","s":[393,401],"u":"REGULAR ARMY","sd":"C","all":[70000,80000],"nq":"approx","ocr":1,"raw":"APPROX. 80,000 TO 70,000 [?]","b":"estimated","c":"h","note":"pre-war chart 'AUTUMN 1946 [sic]'"}
+{"r":"ud","src":"jm54","s":[393,401],"u":"BRITISH","sd":"C","all":10700,"nq":"approx","b":"estimated","c":"h","note":"pre-war chart, regular army"}
+{"r":"ud","src":"jm54","s":[393,401],"u":"INDIAN","sd":"C","all":[30000,35000],"nq":"approx","b":"estimated","c":"h","note":"pre-war chart, regular army"}
+{"r":"ud","src":"jm54","s":[393,401],"u":"AUSTRALIAN","sd":"C","all":[20000,25000],"nq":"approx","b":"estimated","c":"h","note":"pre-war chart, regular army"}
+{"r":"ud","src":"jm54","s":[393,402],"u":"VOLUNTEERS","sd":"C","all":20000,"nq":"approx","b":"estimated","c":"h","note":"pre-war chart"}

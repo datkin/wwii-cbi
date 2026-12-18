@@ -1,4 +1,6 @@
-# Extraction instructions v0 (Malaya 1941–42)
+# Extraction instructions v0.1 (Malaya 1941–42)
+
+v0.1 (2026-12-18) adds the Japanese-monograph rules and four closed-list values; see "Changes in v0.1" at the end. Everything in v0 still holds.
 
 You will read one chunk of a historical text about the Malayan campaign. Every sentence in the chunk starts with its number in square brackets, like `[4796]`. Your job is to write **facts the text states** as JSON Lines, with one fact per line. You must not interpret, sum, convert or guess. Code later resolves names, places, units and dates; your job is only to record what this text says and where it says it.
 
@@ -124,7 +126,8 @@ Keys: `kind`, `u`, `sd`, `pl`, `txt`.
 
 - **post**: defend outpost delay rearguard reserve rest harbour move withdraw attack counterattack pursue ambush garrison cover
 - **rel** (spatial: pos, eng): at near astride toward between north_of south_of east_of west_of ahead_of behind along in_area
-- **rel** (oob): part_of composed_of under_command attached support reinforced_by detached amalgamated formed passed_through
+- **rel** (oob): part_of composed_of under_command attached support reinforced_by detached amalgamated formed passed_through same_as
+  - `same_as` (v0.1): `u` is another name for `par`, e.g. "the Ichikawa Detachment, the 3rd Battalion of the 11th Infantry Regiment".
 - **out**: held checked halted withdrew broke_contact overrun dispersed surrounded surrendered att_withdrew att_ambushed unclear
 - **tac**: tank inf_follow env infil frontal night mine roadblock demo demo_fail ambush surprise air arty mortar at counterattack river seaborne bicycle close comms_fail pursuit
   - `env` means envelopment or a flank attack.
@@ -140,7 +143,8 @@ Keys: `kind`, `u`, `sd`, `pl`, `txt`.
 - **obj** (dem): bridge railway_bridge road culvert airfield stores petrol installation ferry
 - **eff** (dem): blown failed partial prepared intact repaired captured_intact
 - **eff** (air): casualties damage morale delay destroyed none_stated
-- **act** (ord): hold deny delay withdraw move attack counterattack pursue follow demolish block ambush form rest
+- **act** (ord): hold deny delay withdraw move attack counterattack pursue follow demolish block ambush form rest occupy relieve repair support
+  - v0.1 additions: `occupy` (seize a place), `relieve` (overtake and replace another unit), `repair` (bridges, roads, airfields), `support` (assist or cooperate with another unit's action).
 - **ev** (cmd): assumed relieved killed wounded captured
 
 ## Examples (from the gold set)
@@ -200,3 +204,23 @@ Something the schema does not cover:
 - Did you cover every sentence that states a strength, a loss, a time, a move, a demolition or an order?
 - Is every record's actor or place findable in its cited sentences? If not, add the antecedent sentence.
 - Are there no sums, no corrected spellings, and no values outside the closed lists?
+
+## Changes in v0.1: Japanese monographs (JM-54, JM-107)
+
+The source ids are `jm54` and `jm107`. The text is the corrected English transcription, one file per page image. `seg.py jm` numbers the sentences across the whole volume, after dropping duplicate scans. The pointer is `page` (the image number, e.g. "084") and `line` (the line in that page file). `pp` holds the typed or handwritten page number where the page header gives one.
+
+1. **Transcriber markers.** The text contains `[illeg]`, `[sic]`, `[sic?]`, `[?]`, `(TN-?)`, `[hw: ...]` (a handwritten addition) and `[struck: ...]` (struck-through typing).
+   - Copy a name as printed, but leave out a marker that follows it: "RANSU (TN-?)" becomes `"to":"RANSU"`.
+   - Set `ocr:1` when the name or number carries `[sic?]`, `[?]`, `(TN-?)` or `[illeg]`. A plain `[sic]` means the transcriber confirmed the typing; mention it in `note` if it matters.
+   - Never use the text of a `[struck: ...]` marker as a value.
+2. **Sides.** "our", "our forces", "the Army", "the detachment" are `sd:"J"`; "the enemy" is `sd:"C"`.
+3. **Basis.**
+   - The Japanese side's own moves, orders, times and losses: `stated`.
+   - Results claimed against the enemy ("annihilated", "defeated", "crushed", "captured many war prizes", enemy casualty totals): `claimed`.
+   - Identifications or appreciations of the enemy ("estimated after the battle", "it was believed"): `estimated`.
+   - Do the same for Commonwealth sources writing about the Japanese, as in v0.
+4. **Clock times.** Copy them as written ("1330", "11:15", "1200 hour of the 13th"). Do not convert them. Which clock JM-54 uses (Tokyo time or local Malayan time) is not settled; see `docs/design/2026-12-18-jm54-reconciliation.md`.
+5. **Tabulated lists.** The JM sometimes gives a list such as "KUALA KUBU BALU on the 9th 11:15 RASA On the 9th 1400 ...". Write one record per item, cite the sentence that introduces the list together with the list sentence, and set `c:"m"` if the pairing of place and time depends on the layout.
+6. **Repairs.** Japanese bridge and road repairs are `dem` records with `eff:"repaired"`. `by` is the repairing unit and `sd` is its side. `pl` may be `""` when no place is given ("repaired destroyed bridges"). A count, a time or a rate goes in `note`.
+7. **Map and chart sheets.** Chunk text marks caption lines `(map)`. Do not extract from a caption. Do extract from chart data, such as the strength chart on JM-54 p. 034.
+8. **Order paragraphs.** A numbered order ("1. The Army will ...", "2. The KONOYE Division will ...") gives one `ord` record per numbered item. Cite the sentence that gives the date and place of issue ("issued the following orders at IPOH on 10 January") as well as the item itself.

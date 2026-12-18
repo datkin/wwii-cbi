@@ -18,6 +18,14 @@ Source kinds
   pdf      single-column PDF with a text layer (Wigmore chapters).
            Pointer: PDF page (1-based) + line within the extracted text.
            OmniPage letter-spacing artefacts ("compan y") are repaired.
+  jm       Japanese Monograph corrected transcription: a directory with one
+           NNN.txt per page image (sources/text/JM-54/). Pointer: page =
+           image number ("084"), line = line within that page file; the
+           handwritten/typed page number, if the header gives one, goes in
+           `pp`. Duplicate scans of a page are dropped (JM_DUPLICATES), so
+           sentence numbers depend on that table: changing it re-numbers.
+           Lines made only of editorial brackets ("[hw: 69]", "[map: ...]")
+           are dropped; inline markers ([illeg], [sic?], (TN-?)) are kept.
 
 Output (JSON Lines)
   <out>.sents.jsonl  one record per sentence: {n, t, line, page, para, fn}
@@ -30,6 +38,7 @@ Usage
          --lines 16950-18030 --out extract/pilot/seg/kirby1
   seg.py gazette cache/gazette/38215.pdf --src perc --paras 293-310 ...
   seg.py pdf cache/wigmore/ch11.pdf --src wig11 --pages 9-14 ...
+  seg.py jm sources/text/JM-54 --src jm54 --pages 71-87 --out extract/pilot/seg/jm54
 """
 from __future__ import annotations
 
@@ -43,6 +52,7 @@ from dataclasses import dataclass, field
 from pathlib import Path
 
 SEG_VERSION = "seg-v0"
+JM_SEG_VERSION = "seg-jm1"  # jm kind: v0 splitting + page-file reader, duplicate table, list-item rule
 
 # ---------------------------------------------------------------- lines
 
@@ -54,6 +64,8 @@ class Line:
     para: str | None = None   # despatch paragraph number (gazette)
     fn: bool = False     # looks like a footnote line
     brk: bool = False    # paragraph break before this line
+    pp: str | None = None     # printed / handwritten page number (jm)
+    cap: bool = False    # map / chart caption (jm): kept, but outside the running text
 
 
 HEAD_WORD = re.compile(r"^[A-Z][A-Z'’\-—\.,&]*$")
@@ -271,6 +283,61 @@ def read_pdf(pdf: Path) -> list[Line]:
     return out
 
 
+# ------------------------------------------------------- japanese monographs
+
+# Scans of the same typescript page that appear twice in a volume: {vol: {dropped image: kept image}}.
+# The poorer or partial scan is dropped. Changing this table re-numbers every later sentence.
+JM_DUPLICATES = {
+    "JM-54": {
+        "016": "015",  # partial re-photograph of the lower half of 015
+        "083": "084",  # 083 smeared at line ends; 084 is the clean re-scan
+        "097": "096",  # 097 is the poorer second scan
+        "113": "114",  # 113 is the poorer scan
+    },
+}
+_BRACKETS = re.compile(r"\[[^\]]*\]")
+
+
+def _jm_pp(header: str) -> str | None:
+    """Printed page number from a JM page header line, e.g. '[hw: 77]  [hw page no. 68]' -> '68'."""
+    m = (re.search(r"hw page no\.?\s*(\w+)", header) or re.search(r"typed page (\w+)", header)
+         or re.search(r"printed page(?: number)?:\s*(\w+)", header))
+    return m.group(1) if m else None
+
+
+def read_jm(folder: Path, drop: set[str] | None = None) -> list[Line]:
+    vol = folder.name
+    drop = set(JM_DUPLICATES.get(vol, {})) if drop is None else drop
+    out: list[Line] = []
+    for f in sorted(folder.glob("[0-9][0-9][0-9].txt")):
+        img = f.stem
+        if img in drop:
+            continue
+        raw = f.read_text(encoding="utf-8").splitlines()
+        # on a map or chart sheet, the title lines above the "[map: ...]" marker are a caption
+        map_at = next((i for i, x in enumerate(raw, 1) if x.lstrip().startswith("[map")), 0)
+        pp = None
+        blank = True  # a page break counts as a paragraph break; _join rejoins lowercase continuations
+        prev_cap = False
+        for i, s in enumerate(raw, 1):
+            if i == 1 and s.startswith("#"):
+                continue
+            if i <= 3 and pp is None and s.lstrip().startswith("["):
+                pp = _jm_pp(s)
+            if not s.strip():
+                blank = True
+                continue
+            rest = _BRACKETS.sub("", s)
+            if not re.search(r"[A-Za-z0-9]", rest):
+                continue  # editorial-only line ([hw: ...], [map: ...], [note: ...])
+            if re.fullmatch(r"\s*\d{1,3}\s*", s):
+                continue  # bare page number at foot (JM-107)
+            cap = i < map_at
+            out.append(Line(s.rstrip(), i, img, brk=blank or cap != prev_cap, pp=pp, cap=cap))
+            blank, prev_cap = False, cap
+    return out
+
+
 # ------------------------------------------------------------- sentences
 
 ABBR = {
@@ -290,6 +357,9 @@ class Sent:
     para: str | None
     fn: bool
     line_end: int = 0
+    pp: str | None = None
+    page_end: str | None = None
+    cap: bool = False
 
 
 def _join(lines: list[Line]) -> list[tuple[str, Line]]:
@@ -298,21 +368,24 @@ def _join(lines: list[Line]) -> list[tuple[str, Line]]:
     last_body: list[Line] | None = None
     for ln in lines:
         t = re.sub(r"^[|'‘_.,;:\s]+", "", ln.text)
-        cont = t[:1].islower() and not ln.fn
-        if cont and last_body is not None and (ln.brk or paras[-1][-1].fn):
-            # text resumes after a page break / footnote block: rejoin its paragraph
+        aside = ln.fn or ln.cap
+        cont = t[:1].islower() and not aside
+        if cont and last_body is not None and (ln.brk or paras[-1][-1].fn or paras[-1][-1].cap):
+            # text resumes after a page break / footnote block / map sheet: rejoin its paragraph
             last_body.append(ln)
             continue
-        if not paras or ln.brk or (ln.fn != paras[-1][-1].fn):
+        if not paras or ln.brk or (aside != (paras[-1][-1].fn or paras[-1][-1].cap)):
             paras.append([ln])
         else:
             paras[-1].append(ln)
-        if not ln.fn:
+        if not aside:
             last_body = paras[-1]
     return paras
 
 
-def split_sentences(lines: list[Line]) -> list[Sent]:
+def split_sentences(lines: list[Line], list_items: bool = False) -> list[Sent]:
+    """list_items (jm): a run-in list number ("... discipline. 2. No physical ...") opens a sentence
+    instead of standing alone. Off for the v0 sources so their numbering does not move."""
     sents: list[Sent] = []
     for para in _join(lines):
         text = ""
@@ -337,6 +410,8 @@ def split_sentences(lines: list[Line]) -> list[Sent]:
             word = tok.group(1).lower().rstrip(".") if tok else ""
             if re.fullmatch(r"[\s'‘.,-]*\d{1,3}\.", pre):
                 continue  # despatch paragraph number at paragraph start
+            if list_items and re.search(r"[.:;!?)\]]\s+\d{1,2}\.$", pre):
+                continue  # run-in list number
             if tok and (len(tok.group(1)) == 1 or word in ABBR or re.fullmatch(r"([a-z]\.)+[a-z]?", word)):
                 # initials, abbreviations; a.m./p.m. still end a sentence before a capital
                 if word not in ("a.m", "p.m"):
@@ -349,7 +424,8 @@ def split_sentences(lines: list[Line]) -> list[Sent]:
                 continue
             first = max((o for o in offs if o[0] <= a), key=lambda o: o[0])[1]
             last = max((o for o in offs if o[0] <= max(a, b - 1)), key=lambda o: o[0])[1]
-            sents.append(Sent(len(sents) + 1, seg, first.line, first.page, first.para, first.fn, last.line))
+            sents.append(Sent(len(sents) + 1, seg, first.line, first.page, first.para, first.fn, last.line,
+                              first.pp, last.page if last.page != first.page else None, first.cap))
     return sents
 
 
@@ -367,7 +443,7 @@ def _in_range(v, rng):
     return rng[0] <= x <= rng[1]
 
 
-def chunk(sents: list[Sent], src: str, target: int, hard: int) -> list[dict]:
+def chunk(sents: list[Sent], src: str, target: int, hard: int, version: str = SEG_VERSION) -> list[dict]:
     chunks, cur, words = [], [], 0
     def flush():
         nonlocal cur, words
@@ -375,12 +451,12 @@ def chunk(sents: list[Sent], src: str, target: int, hard: int) -> list[dict]:
             pages = [s.page for s in cur if s.page]
             paras = [s.para for s in cur if s.para]
             chunks.append({
-                "src": src, "chunk": f"{src}-{len(chunks) + 1:03d}", "seg": SEG_VERSION,
+                "src": src, "chunk": f"{src}-{len(chunks) + 1:03d}", "seg": version,
                 "s": [cur[0].n, cur[-1].n], "line": [cur[0].line, cur[-1].line_end],
                 "page": [pages[0], pages[-1]] if pages else None,
                 "para": [paras[0], paras[-1]] if paras else None,
                 "words": words,
-                "text": "\n".join(f"[{s.n}]{'(fn)' if s.fn else ''} {s.t}" for s in cur),
+                "text": "\n".join(f"[{s.n}]{'(fn)' if s.fn else ''}{'(map)' if s.cap else ''} {s.t}" for s in cur),
             })
         cur, words = [], 0
     for s in sents:
@@ -396,12 +472,13 @@ def chunk(sents: list[Sent], src: str, target: int, hard: int) -> list[dict]:
 
 def main(argv=None):
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
-    ap.add_argument("kind", choices=["djvu", "gazette", "pdf"])
+    ap.add_argument("kind", choices=["djvu", "gazette", "pdf", "jm"])
     ap.add_argument("path", type=Path)
     ap.add_argument("--src", required=True, help="source_id, e.g. kirby1, prasad, perc, wig11")
     ap.add_argument("--lines", help="a-b file-line range to keep (djvu)")
     ap.add_argument("--pages", help="a-b page range to keep")
     ap.add_argument("--paras", help="a-b despatch paragraph range to keep (gazette)")
+    ap.add_argument("--keep-duplicates", action="store_true", help="jm: do not drop duplicate page scans")
     ap.add_argument("--first-page", type=int, default=1, help="printed page number of PDF page 1 (gazette)")
     ap.add_argument("--target", type=int, default=1200, help="target words per chunk")
     ap.add_argument("--hard", type=int, default=2000, help="max words per chunk")
@@ -412,9 +489,11 @@ def main(argv=None):
         lines = read_djvu(a.path)
     elif a.kind == "gazette":
         lines = read_gazette(a.path, a.first_page)
+    elif a.kind == "jm":
+        lines = read_jm(a.path, set() if a.keep_duplicates else None)
     else:
         lines = read_pdf(a.path)
-    sents = split_sentences(lines)
+    sents = split_sentences(lines, list_items=a.kind == "jm")
 
     rng = lambda r: tuple(int(x) for x in r.split("-")) if r else None
     lr, pr, par = rng(a.lines), rng(a.pages), rng(a.paras)
@@ -428,8 +507,14 @@ def main(argv=None):
                 rec["para"] = s.para
             if s.fn:
                 rec["fn"] = 1
+            if s.page_end and a.kind == "jm":
+                rec["page_end"] = s.page_end
+            if s.pp:
+                rec["pp"] = s.pp
+            if s.cap:
+                rec["cap"] = 1
             f.write(json.dumps(rec, ensure_ascii=False) + "\n")
-    chunks = chunk(keep, a.src, a.target, a.hard)
+    chunks = chunk(keep, a.src, a.target, a.hard, JM_SEG_VERSION if a.kind == "jm" else SEG_VERSION)
     with open(f"{a.out}.chunks.jsonl", "w") as f:
         for c in chunks:
             f.write(json.dumps(c, ensure_ascii=False) + "\n")

@@ -1,5 +1,7 @@
 #!/usr/bin/env python3
-"""Mechanical validation of extraction records (gold or model output), schema v0.
+"""Mechanical validation of extraction records (gold or model output), schema v0.1.
+
+v0.1 (2026-12-18, JM-54 gold): oob rel `same_as`; ord act `occupy`, `relieve`, `repair`, `support`.
 
 Checks: JSON parses; `r` is a known record type; required keys present; no
 unknown keys; closed-list values legal; dates ISO 1941-12..1942-02; cited
@@ -46,7 +48,7 @@ CLOSED = {
             "ahead_of", "behind", "along", "in_area",
             # oob relations
             "part_of", "composed_of", "under_command", "attached", "support", "reinforced_by", "detached",
-            "amalgamated", "formed", "passed_through"},
+            "amalgamated", "formed", "passed_through", "same_as"},
     "out": {"held", "checked", "halted", "withdrew", "broke_contact", "overrun", "dispersed", "surrounded",
             "surrendered", "att_withdrew", "att_ambushed", "unclear"},
     "tac": {"tank", "inf_follow", "env", "infil", "frontal", "night", "mine", "roadblock", "demo", "demo_fail",
@@ -65,7 +67,7 @@ CLOSED = {
     "obj": {"bridge", "railway_bridge", "road", "culvert", "airfield", "stores", "petrol", "installation", "ferry"},
     "eff": None,   # differs by type, checked below
     "act": {"hold", "deny", "delay", "withdraw", "move", "attack", "counterattack", "pursue", "follow", "demolish",
-            "block", "ambush", "form", "rest"},
+            "block", "ambush", "form", "rest", "occupy", "relieve", "repair", "support"},
     "ev": {"assumed", "relieved", "killed", "wounded", "captured"},
 }
 MV_KIND = {"advance", "withdraw", "redeploy", "reinforce", "landing", "pursue", "counterattack"}
