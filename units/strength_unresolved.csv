@@ -1,0 +1,142 @@
+unit_id,date,men,off,ors,all,fmen,guns,tanks,pct,strw,kind,basis,src,conf,note,unit_raw
+,1941-12-08,,,,,,,,,10 A.F.Vs,reported,stated,bp:863,m,'already employing 10 A.F.Vs',the enemy
+,,,,,,,,,,some sixty aircraft,reported,approx,bp:879,m,reconnaissances on the 9th and loth December revealed concentrations; no single ,aircraft
+,,,,,,,,,,eighty to a hundred aircraft,reported,approx,bp:879,m,reconnaissances on the 9th and loth December revealed concentrations; no single ,aircraft
+,1941-12-10,,,,,,,,,about 30,reported,estimated,bp:900,h,,Zero-type fighters
+,1941-12-10,,,,,,,,,about 70,reported,estimated,bp:900,h,,"aircraft, mainly Zero fighters"
+,1941-12-11,,,,,,,,,"at least two divisions, supported by 250-300 aircraft",reported,estimated,bp:911,m,in Malaya by the 11th,the Japanese
+,,5000,,,,,,,,,reported,estimated,jm54:395,m,intelligence chart; nq=approx,
+,,3000,,,,,,,,,reported,estimated,jm54:395,l,nq=approx,
+,,3000,,,,,,,,,reported,estimated,jm54:395,l,nq=approx,
+,,2000,,,,,,,,,reported,estimated,jm54:395,m,'2 OR 3 SQUADRONS'; nq=approx,
+,,6000,,,,,,,,,reported,estimated,jm54:395,l,nq=approx,
+,,5000,,,,,,,,,reported,estimated,jm54:395,l,nq=approx,
+,,100,,,,,,,,,reported,estimated,jm54:395,l,nq=approx,
+,,2000,,,,,,,,,reported,estimated,jm54:395,m,"INDIAN TROOPS, ONE SQUADRON; nq=approx",
+,,1000,,,,,,,,,reported,estimated,jm54:395,m,nq=approx,
+,,5000,,,,,,,,,reported,estimated,jm54:395,m,INDIAN TROOPS; nq=approx,
+,,300,,,,,,,,,reported,estimated,jm54:395,m,nq=approx,
+,,2000,,,,,,,,,reported,estimated,jm54:395,m,nq=approx,
+,,2000,,,,,,,,,reported,estimated,jm54:395,m,AUSTRALIAN TROOPS; nq=approx,
+,,1000,,,,,,,,,reported,estimated,jm54:395,m,INDIAN TROOPS; nq=approx,
+,,10000,,,,,,,,,reported,estimated,jm54:395,m,"'APPROX. 5,000 INDIAN TROOPS'; nq=approx",
+,,13000,,,,,,,,,reported,estimated,jm54:395,m,'MAINLY WHITE WITH SOME INDIAN TROOPS',
+,,"[70000, 80000]",,,,,,,,,reported,estimated,jm54:401,l,nq=approx,REGULAR ARMY
+,,10700,,,,,,,,,reported,estimated,jm54:401,m,nq=approx,BRITISH
+,,"[30000, 35000]",,,,,,,,,reported,estimated,jm54:401,m,nq=approx,INDIAN
+,,"[20000, 25000]",,,,,,,,,reported,estimated,jm54:401,m,nq=approx,AUSTRALIAN
+,,20000,,,,,,,,,reported,estimated,jm54:402,m,nq=approx,VOLUNTEERS
+,,25000,,,,,,,,,reported,approx,jm54:404,m,mustering its reserves; nq=approx,THAI
+,,9000,,,,,,,,,reported,estimated,jm54:593,m,"INDIAN 70%, WHITE 30%; before the engagement; nq=approx",the Northeast MALAY Army Headquarter
+,,"[5000, 6000]",,,,,,,,,after_loss,stated,jm54:594,m,after an engagement at KOTABHARU; formed from the 12th Frontier of the 2nd Batta; nq=approx,they
+,1942-01-15,1600,,,,,,,,,reported,reported,jm54:917,m,,an enemy force
+,1942-01-15,600,,,,,,,,,reported,approx,jm54:973,m,nq=approx,an enemy force
+,1942-01-18,1000,,,,,,,,,reported,approx,jm54:982,m,equipped with several guns; nq=approx,an enemy force
+,,35000,,,,,,,,,reported,approx,jm54:1080,h,No. of men that participated in the operation; nq=approx,Our forces
+,,80000,,,,,,,,,reported,approx,jm54:1080,h,No. of men that participated in the operation; nq=approx,Enemy forces
+,,30000,,,,,,,,,reported,estimated,jm54:1094,h,defensive strength estimated; field army 5 to 6 brigades; nq=approx,the enemy forces at SINGAPORE
+,,,,,,,,,,3 regiments,reported,stated,jm54:1138,m,Principal collected military strength of the Army,Tank Corps
+,1941-12-10,600,,,,,,,,,reported,approx,kirby1:3397,h,nq=approx,the battalions
+,1941-12-08,,,,,,,,,110 operational,reported,stated,kirby1:3419,m,,the total number of operational aircraft based on airfields in northern Malaya
+,1941-12-08,,,,,,,,,only fifty fit for operations,after_loss,stated,kirby1:3419,m,,the total number of operational aircraft based on airfields in northern Malaya
+,1941-12-08,,,,,,,,,some 530 aircraft,reported,approx,kirby1:3424,m,operating from southern Indo-China and southern Siam; relatively slight loss; nq=approx,some 530 aircraft of the Japanese naval and army air forces
+,1941-12-10,,42,754,,,,,,,after_loss,stated,kirby1:3536,h,"42 of 69 officers (incl. Captain Tennant) and 754 of 1,240 ratings picked up by ; loss cat survivors",the Repulse
+,1941-12-10,,90,1195,,,,,,,after_loss,stated,kirby1:3545,h,"90 of 110 officers and 1,195 of 1,502 ratings rescued; loss cat survivors",the Prince of Wales
+,1941-12-09,,,,,,,,,unable to muster more than ten serviceable aircraft,reported,stated,kirby1:3599,h,nq=at_most,the combined British fighter and bomber force
+,1941-12-09,,,,,,,,,operating some hundred and fifty aircraft from forward airfields in the Singora—Patani area,reported,approx,kirby1:3599,h,nq=approx,the Japanese
+,,,,,,,16,,,,reported,stated,kirby1:4414,h,,6th Heavy Anti-Aircraft Regiment
+,,,,,,,24,,,,reported,stated,kirby1:4414,h,,35th Light Anti-Aircraft Regiment
+,,,,,,,,,,some fifty-six serviceable aircraft daily,reported,approx,kirby1:4972,h,,a fighter force of one Dutch and four British Buffalo squadrons
+,1942-01-19,,7,190,,,,,,,after_loss,stated,kirby1:5337,h,'reduced to only seven officers and 190 other ranks',the two leading companies
+,1942-01-22,500,,,,,,,,,reported,approx,kirby1:5401,m,succeeded in making their way; including some walking wounded; nq=approx,Australians
+,1942-01-22,400,,,,,,,,,reported,stated,kirby1:5401,m,succeeded in making their way; nq=exact,Indian troops
+,1942-01-22,7000,,,,,,,,,reported,stated,kirby1:5547,h,largely young and partly trained recruits; nq=exact,Indian reinforcements
+,1942-01-24,1900,,,,,,,,,reported,approx,kirby1:5547,h,"'some 1,900'; nq=approx",Australian reinforcements
+,1942-01-27,1200,,,,,,,,,reported,approx,kirby1:5637,h,exhausted; nq=approx,one contingent
+,1942-02-01,,,,2700,,,,,,reported,approx,kirby1:5652,m,"'some 2,700 ranks of the brigade reached safety'; nq=approx",the brigade
+,,85000,,,,,,,,,reported,approx,kirby1:6177,h,"including some 15,000 base, administrative and noncombatant troops; nq=approx",the garrison
+,1942-02-10,,,,,,,50,,,reported,approx,kirby1:6703,h,nq=approx,the column of about fifty tanks
+,1941-12-06,,,,,,,,,"twenty-two 10,000 ton ships escorted by one battleship, five cruisers and seven destroyers",reported,reported,perc:1009,h,,one convoy
+,1941-12-06,,,,,,,,,twenty-one ships escorted by two cruisers and ten destroyers,reported,reported,perc:1009,m,'the other' = other convoy,the other
+,,,,,,,,,,rather less than one Japanese division,reported,estimated,perc:1098,h,,the forces landed in Kelantan
+,,,,,,,,,,three squadrons of dismounted men,reported,stated,perc:1137,m,many recruits with little training; very few trained drivers,The 3 Indian C avalry
+,1941-12-11,20,,,,,,,,,after_loss,stated,perc:1165,m,only 20 survivors ever rejoined; nq=exact; loss cat survivors,the forward companies
+,1941-12-09,300,,,,,,,,,reported,approx,perc:1173,m,'some 300 strong'; opposed to our column; nq=approx,the detachment of the Thailand Armed Constabulary
+,1941-12-11,,,,,,,,,four enemy battalions,reported,estimated,perc:1184,m,estimate of the commander Krohcol,the enemy
+,1941-12-10,600,,,,,,,,,reported,stated,perc:1201,m,'each'; Kelantan front; now up to 600 or more; nq=at_least,the battalions which had been heavily engaged
+,1941-12-10,2185,,,,,,,,,after_loss,stated,perc:1226,m,picked up by the destroyers and brought to Singapore; nq=exact; loss cat survivors,"the "" Prince of Wales "" and "" Repulse"""
+,,,,,,,,,,some 300 modern aircraft,reported,estimated,perc:1271,m,'it is probable' they were operating some 300 modern aircraft,The enemy
+,1941-12-11,,,,,,,,,18,after_loss,stated,perc:1282,m,"aircraft available; table garbled, number read after the item",V i c k e r s Vildebeeste Torpedo-Bombers
+,1941-12-11,,,,,,,,,5,reported,stated,perc:1282,l,table garbled; pairing uncertain,Sharks
+,1941-12-11,,,,,,,,,4,reported,stated,perc:1282,l,table garbled; '5 Swordfish ... 4': pairing uncertain,Swordfish
+,1941-12-11,,,,,,,,,4,after_loss,stated,perc:1282,m,table garbled; number read after the item,Hudson General Reconnaissance
+,1941-12-11,,,,,,,,,17,after_loss,stated,perc:1282,m,table garbled; number read after the item,Buffalo Fighters
+,1941-12-11,,,,,,,,,13,after_loss,stated,perc:1282,m,table garbled; number read after the item,Glenn Martin Bombers (N.E.I.)
+,1941-12-11,,,,,,,,,8,after_loss,stated,perc:1282,m,table garbled; number read after the item,Blenheim IV Bombers
+,1941-12-11,,,,,,,,,26,after_loss,stated,perc:1282,m,table garbled; number read after the item,Buffalo Fighters
+,1941-12-12,,,,,,,,,one Japanese division at most,after_loss,estimated,perc:1355,m,"in the message, 'Estimated that you are only [garbled] opposed by one Japanese d",Japanese
+,,,,,,,,,,barely one division,reported,stated,perc:1530,m,"apart from the Volunteer units, including the 12 Indian Brigade Group and ist Li; nq=approx",Our strength on the west coast
+,,,,,,,,,,over 100,reported,stated,perc:1690,h,nq=at_least,Japanese aircraft
+,1942-01-19,600,,,,,,,,,reported,estimated,perc:1739,h,'estimated at 600 strong'; nq=approx,a Japanese force
+,1942-01-02,,,,,,,,,about one battalion,reported,approx,perc:2047,m,,an enemy force
+,,,,,80,,,,,,reported,approx,perc:2311,h,'about 80 all told'; nq=approx,the detachment of Dutch Marechaussees
+,,,,,,,,,,two divisions in front line on the west coast,reported,stated,perc:2325,m,,the enemy
+,,,,,,,,,,equivalent of two divisions in reserve (west coast),reported,estimated,perc:2325,m,,the enemy
+,,,,,,,,,,a minimum of one division,reported,stated,perc:2327,m,,the enemy
+,,,,,,,,,,at least two divisions in reserve,reported,estimated,perc:2328,m,believed; plus an air-borne landing formation known to be there,the enemy
+,1942-01-14,250,,,,,,,,,reported,approx,perc:2396,h,had passed through towards the main position; nq=approx,cyclists
+,1942-01-14,500,,,,,,,,,reported,stated,perc:2396,h,nq=approx,cyclists
+,1942-01-14,500,,,,,,,,,reported,stated,perc:2396,h,another 500 seen approaching; nq=approx,cyclists
+,,550,,,,,,,,,after_loss,approx,perc:2492,m,'some 550 Australian troops ... rejoined'; nq=approx; loss cat survivors,Australian troops
+,,400,,,,,,,,,after_loss,approx,perc:2492,m,'some 400 Indian troops ... rejoined'; nq=approx; loss cat survivors,Indian troops
+,,60000,,,,,,,,,reported,estimated,perc:3017,m,"three divisions deployable against Singapore Island, 'if up to strength'; nq=approx",the Japanese
+,1942-01-31,85000,,,,,,,,,reported,estimated,perc:3023,m,'I believe'; no official figures; includes base and administrative troops; nq=approx,our own strength
+,1942-01-31,70000,,,,,,,,,reported,estimated,perc:3023,m,"'about 70,000 of the total were armed and equipped'; nq=approx",our own strength
+,1942-02-08,13000,,,,,,,,,reported,reported,perc:3263,m,"'ascertained from Japanese sources that 13,000 troops landed'",troops
+,1942-02-09,10000,,,,,,,,,reported,reported,perc:3263,m,"a further 10,000 landed",troops
+,1942-02-09,400,,,,,,,,,reported,stated,perc:3300,h,,one Indian Battalion
+,1942-02-16,,,,,,,175,,,reported,stated,perc:3691,m,175 Medium and Light Tanks took part in a military demonstration,Japanese troops
+,,,,,,,,12,,,reported,estimated,prasad:2994,m,Divisional Headquarters estimate: twelve tanks and a battalion of infantry in lo,the Japanese column
+,,400,,,,,,,,,reported,quoted,prasad:2995,m,four hundred fighting engineers; Nippon Times,Honda Company
+,1941-12-11,,,,,,,,,,after_loss,stated,prasad:3074,l,garbled; the rest of the two forward companies and the covering company never re; nq=few; loss cat survivors,the two forward companies
+,1941-12-08,150,,,,,,,,,reported,estimated,prasad:3134,h,nq=exact,Thai gendarmes
+,1941-12-09,350,,,,,,,,,reported,approx,prasad:3138,h,nq=approx,Thai gendarmes
+,1941-12-12,,,,,,,,,,after_loss,stated,prasad:3314,h,'only a few survivors emerged'; nq=few; sub-unit of ; loss cat survivors,D Company
+,1941-12-13,90,,,,,,,,,after_loss,stated,prasad:3381,m,ninety Gurkha survivors and their commander from Asun; nq=exact,Gurkha survivors
+,1941-12-17,200,,,,,,,,,reported,approx,prasad:3681,h,incl. a large body of 1/8 Punjab; nq=approx; sub-unit of ,stragglers
+,,,,,,,,17,,,reported,stated,prasad:3918,l,garbled sentence; 'seventeen light tanks and four hundred men to be in charge'; sub-unit of ,one squadron
+,1941-12-26,3,,,,,,,,,after_loss,stated,prasad:4002,m,killed all but about three; nq=approx; loss cat survivors,A Pl. of enemy on bicycles
+,1941-12-28,2000,,,,,,,,,reported,reported,prasad:4104,m,"'approximately 2,000'; moving towards Pusing and Batu Gajah; nq=approx",Japanese
+,1942-01-07,,,,,,,30,,,reported,stated,prasad:4259,m,,a detachment
+,1941-12-21,"[250, 300]",,,,,,,,,reported,reported,prasad:4429,m,,a body of Japanese troops
+,1941-12-25,150,,,,,,,,,reported,reported,prasad:4435,m,brigade report of strength,the Japanese
+,1941-12-26,150,,,,,,,,,reported,stated,prasad:4438,l,'150 strong in motor transport'; place garbled,The Japanese
+,1942-01-04,800,,,,,,,,,reported,approx,prasad:4627,m,'nearly 800 men'; nq=approx,a Japanese cyclist force
+,1942-01-14,,,,80,,,,,,reported,stated,prasad:4857,h,eighty all told with European officers,the detachment of Dutch Marechaussees
+,,3000,,,,,,,,,reported,stated,prasad:4965,m,the 11th Indian Division; very defective weapons,the latter division
+,1942-01-23,550,,,,,,,,,after_loss,approx,prasad:5092,h,rejoined their units at Yong Peng; nq=approx; loss cat survivors,Australians
+,1942-01-23,400,,,,,,,,,after_loss,approx,prasad:5092,h,rejoined their units at Yong Peng; nq=approx; loss cat survivors,Indians
+,,7000,,,,,,,,,reported,stated,prasad:5278,m,"'included 7,000 Indian troops'; nq=exact",The reinforcements
+,1942-01-27,2000,,,,,,,,,reported,stated,prasad:5472,m,'as many as two thousand'; nq=at_most,those who went towards the coast
+,1942-01-29,600,,,,,,,,,after_loss,stated,prasad:5597,m,'six hundred still remained' at end of day; nq=approx,The crowd at Ponggor
+,1942-02-07,400,,,,,,,,,reported,approx,prasad:5978,h,used in the attack on Pulau Lubin,Japanese troops
+,1942-02-11,150,,,,,,,,,reported,approx,prasad:6200,m,22nd Australian Brigade; 'some 150 men were left',the reserve portions of this brigade
+,1942-02-11,80,,,,,,,,,reported,stated,prasad:6221,h,on reaching the Reformatory Road,the Australian Reserve Battalion
+,1942-01-29,,,,,,,79,,,after_loss,stated,wig07:330,m,3rd Tank Group; medium tanks after the transfer,The group
+,1942-01-29,,,,,,,100,,,after_loss,stated,wig07:330,m,3rd Tank Group; light tanks after the transfer,The group
+,1941-12-07,5500,,,,,,,,,reported,approx,wig07:360,h,nq=approx,"A force of some 5,500 men"
+,1941-12-08,13500,,,,,,,,,reported,approx,wig07:369,h,nq=approx,The troops in the first flights
+,1941-12-08,7550,,,,,,,,,reported,stated,wig07:369,m,,The troops in the first flights
+,1941-12-08,26640,,,,17230,,,,,reported,approx,wig07:370,m,"total landed about 26,640, of whom 17,230 combat troops; nq=approx",troops landed at these places and at Kota Bharu
+,1941-12-22,,,,,,,,,four of sixteen Buffaloes operational,reported,stated,wig09:361,h,squadron = No . 453 Squadron R .A .A .F . (361),the squadron
+,,,,,200,,,,,,after_loss,approx,wig11:238,h,"the Jat-Punjab Battalion, reduced to about 200 all ranks; nq=approx; sub-unit of ",The battalion
+,1942-01-16,,,,,,,,,,after_loss,stated,wig12:59,m,few men got back; nq=few; loss cat survivors,the other two companies
+,1942-01-19,"[400, 500]",,,,,,,,,reported,stated,wig12:344,m,'400 to 500 Japanese',Japanese
+,1942-01-19,,7,150,,,,,,,reported,stated,wig12:387,m,"'seven officers and 150 others in several groups, including Jats'",others
+,1942-01-19,150,,,,,,,,,reported,approx,wig12:499,m,"'numbering about 150', disposed in perimeter formation; nq=approx",Newton' s and Varley 's men
+,1942-01-22,110,,,,,,,,,reported,estimated,wig12:798,m,"Hackney's estimate of the remnant of the force at Parit Sulong, taken prisoner",110 Australians
+,1942-01-22,40,,,,,,,,,reported,estimated,wig12:798,m,"Hackney's estimate of the remnant of the force at Parit Sulong, taken prisoner",40 Indians
+,,310,,,,,,,,,reported,stated,wig12:854,m,"'Captain Harris, Lieutenant Reynolds, and 310 others'",the main body of the survivors
+,,271,,,,,,,,,reported,stated,wig12:883,m,Anderson's battalion; 271 left including fifty-two wounded; at Yong Peng,his battalion
+,1942-01-24,1907,,,,,,,,,reported,stated,wig13:206,m,arrived 24 January; for other units,"1,907 largely untrained reinforcements"
+,,34370,,,,,,,,,reported,stated,wig13:257,m,including Sparrow Force and Gull Force,the Australian land forces in the A.B.D.A. area

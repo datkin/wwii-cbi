@@ -18,8 +18,13 @@ import argparse
 import csv
 import glob
 import json
+import os
 import re
 import sys
+
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import commanders_seed as CS  # noqa: E402
+import ext_defs as X  # noqa: E402
 
 UNIT_KEYS = {"u", "pu", "att", "def", "par"}
 ROLE_BY_TYPE = {"ord": ("by", "to"), "dem": ("by",), "eq": ("by",), "air": ("tgt",)}
@@ -35,12 +40,26 @@ OCR = [(r"\bgth\b", "9th"), (r"\bgend\b", "42nd"), (r"\bgist\b", "41st"), (r"\b2
 
 def norm(s):
     t = s.lower().strip().replace("\u2014", "-")
+    t = re.sub(r"[\u2018\u2019\u201c\u201d\"']", "", t)
     t = re.sub(r"\s+", " ", t)
     return t
 
 
+OCR2 = [(r"\bgrd\b", "3rd"), (r"\both\b", "9th"), (r"\brrgth\b", "114th"), (r"\b27st\b", "21st"), (r"\b4ist\b", "41st"), (r"\bnth\b", "11th"),
+        (r"\b1ith\b", "11th"), (r"\bi2th\b", "12th"), (r"\bi5th\b", "15th"), (r"\brst\b", "1st"), (r"\broth\b", "10th"), (r"\brooth\b", "100th"),
+        (r"\b12nd\b", "2nd"), (r"\b011iff\b", "olliff"), (r"\bi (?=leicester|malaya)", "1 "), (r"\bthe i ", "the 1 "), (r"\bimperial guards? diviston", "imperial guards division"),
+        (r"\bjmperial", "imperial"), (r"\bimpertal", "imperial"), (r"diviston", "division"), (r"divtston", "division"), (r"\bbriagde\b", "brigade"), (r"\s?\.\s?(?=brigade\b)", " "), (r"infanry", "infantry"),
+        (r"(?<=\d)o(?=\d|th\b|st\b)", "0"), (r"2/go0th", "2/30th"), (r"2/r1oth", "2/10th"), (r"2/roth", "2/10th"), (r"(?<=/)r(?=\d)", "1"),
+        (r"(?<=\d) ?/ ?(?=\d)", "/"), (r"\b5/n\b", "5/11"), (r"\b5/n(?=th)", "5/11"), (r"gurkh a", "gurkha"), (r"\bg\.r\.?(?=\s|$)", "gurkha rifles"),
+        (r"\bth\b(?= regiment)", "th"), (r"\bcambridgeshire regiment", "cambridgeshire"), (r"\bfrontier force rifles?\b", "frontier force rifles"),
+        (r"\bf\. ?f\. ?(?:regt|regiment|rifles)?", "frontier force"), (r"\ba and sh\b|\ba and s\.? h\b|\baand sh\b|\ba & s\.? ?h\b", "argyll and sutherland highlanders"),
+        (r"\bamalgamated\b", "amalgamated")]
+
+
 def ocr_fix(t):
     for a, b in OCR:
+        t = re.sub(a, b, t)
+    for a, b in OCR2:
         t = re.sub(a, b, t)
     return t
 
@@ -243,9 +262,67 @@ def collect(files):
                         continue
                     o = occ.setdefault(x, {"n": 0, "sides": set(), "ctx": set(), "keys": set()})
                     o["n"] += 1; o["keys"].add(k)
-                    if r.get("sd"): o["sides"].add(r["sd"])
+                    sd = r.get("sd")
+                    if sd and k == "by" and r["r"] in ("eq", "dem"):
+                        sd = {"J": "C", "C": "J"}.get(sd) if r["r"] == "eq" else None   # sd = side that lost the item; the actor is the other side
+                    if sd: o["sides"].add(sd)
                     o["ctx"].add((r["src"], r["s"][-1]))
     return occ
+
+
+SUBHEAD = (r"^(?:(?:the|a|an|one|two|three|four|five|six|seven|eight|nine|ten|each|both|all|some|\d+|[a-d]|[a-d] (?:and|or) [a-d]|"
+           r"remaining|other|leading|forward|reserve|rear|left|right|small|main|whole|part|first|second|third|fourth|depleted|surviving|advance|advanced|"
+           r"\w+-\w+|his|its|their|headquarters|remnants?|survivors?|elements?|balance|rest|remainder|body)\s+)*"
+           r"(?:companies|company|coy|platoons?|squadrons?|troops?|batter(?:y|ies)|sections?|parties|party|elements?|detachments?|remnants?|remainder|rest|"
+           r"balance|parts?|survivors?|headquarters|main body|main force|main strength|bodies|battalions?|regiments?|column|columns|guns|men|patrol)\b")
+SUBSPLIT = re.compile(SUBHEAD + r"(?:\s*\([^)]*\))?\s*(?:of|from|with|in|/|,|-|:)?\s*(?:the\s+)?(?P<rest>\S.*)$")
+SUBPRE = re.compile(r"^(?P<h>(?:the|a|an|one|two|three|four|\d+|[a-d]|\w+)(?:\s+\w+){0,3}?)\s+(?:company|companies|coy|battery|batteries|squadron|platoon|troop|section)\b[ ,/:-]*(?:of |from )?(?:the )?(?P<rest>.+)$")
+ANAPH = re.compile(r"^(?:[a-z'\u2019\u2018-]+(?: [a-z'\u2019\u2018-]+)*)$")
+
+
+def is_anaphoric(t):
+    toks = re.findall(r"[a-z'-]+", t)
+    return bool(toks) and not re.search(r"\d", t) and all(w in X.ANAPH_WORDS for w in toks)
+
+
+def person_rows(t0, tt):
+    for rx, tenures, conf, note in CS.PERSONS:
+        if re.fullmatch(rx, t0) or re.fullmatch(rx, tt):
+            ids = tenures[0][0]
+            n = note + ("; tenures: " + ", ".join(f"{u}[{f or ''}..{to or ''}]" for u, f, to in tenures) if len(tenures) > 1 else "")
+            return ids, conf, n
+    return None
+
+
+def core(name, t0, tt, t, side, t_pre):
+    """Return (ids, method, conf, note) or None. t0 normalised, tt OCR-repaired, t = tt without leading 'the'."""
+    hit = lambda rx: re.search(rx, t) or re.search(rx, tt)
+    pr = person_rows(t0, tt)
+    if pr:
+        return (pr[0], "person", pr[1], pr[2])
+    for rx, ids, conf, note in PERSONS:
+        if hit(rx):
+            return (ids, "person", conf, note)
+    for rx, ids, conf, note, sd in RULES:
+        if side and sd != side and not (side == "J" and ids.startswith("C_") and "enemy" in t):
+            continue
+        if hit(rx):
+            m = "multi" if ";" in ids else (t_pre or ("exact" if (re.fullmatch(rx.strip("^$"), t) or re.fullmatch(rx.strip("^$"), tt)) else "pattern"))
+            return (ids, m, conf if m != "ocr" or conf == "l" else "m", note)
+    for rx, ids, conf, note, sd in X.ALIAS_EXT:
+        if side and sd and sd != side:
+            continue
+        if hit(rx):
+            m = "multi" if ";" in ids else (t_pre or ("exact" if (re.fullmatch(rx.strip("^$"), t) or re.fullmatch(rx.strip("^$"), tt)) else "pattern"))
+            return (ids, m, conf if m != "ocr" or conf == "l" else "m", note)
+    for d in X.DEFS:
+        i, sd, rx = d[0], d[1], d[11]
+        if side and sd != side:
+            continue
+        if hit(rx):
+            m = t_pre or ("exact" if (re.fullmatch(rx.strip("^$"), t) or re.fullmatch(rx.strip("^$"), tt)) else "pattern")
+            return (i, m, "m" if m == "ocr" else "h", "")
+    return None
 
 
 def classify(name, sides, ctxs):
@@ -254,37 +331,54 @@ def classify(name, sides, ctxs):
     meth_ocr = "ocr" if ocr_fix(t0) != t0 else None
     # drop "(less X)", "less X", "except X": the excluded part must not decide the match
     t0 = re.sub(r"[,(]?\s*\b(?:less|except|lacking|minus)\b[^)]*\)?", "", t0).strip()
+    t0 = re.sub(r"\s*\([^)]*\)\s*$", "", t0).strip() if re.search(r"\([^)]*\)\s*$", t0) and not re.search(r"\(\w\)", t0) else t0
     t = ocr_fix(t0); t = re.sub(r"^the ", "", t) if not re.match(GENERIC_J, t) else t
-    for src, lo, hi, rx, ids, conf, note in CONTEXT:
+    for src, lo, hi, rx, ids, conf, note in CONTEXT + X.CONTEXT_EXT:
         if re.search(rx, t0) or re.search(rx, t):
             hits = [c for c in ctxs if c[0] == src and lo <= c[1] <= hi]
             if hits:
-                rows.append((src, lo, hi, ids, "context", conf, note))
+                rows.append((src, lo, hi, ids, "context", conf, note, ""))
     if name == "":
-        return rows + [("", "", "", "", "unresolved", "", "empty name (allowed by schema when unnamed)")]
+        return rows + [("", "", "", "", "unresolved", "", "empty name (allowed by schema when unnamed)", "")]
     tt = ocr_fix(t0)
-    hit = lambda rx: re.search(rx, t) or re.search(rx, tt)
-    for rx, ids, conf, note in PERSONS:
-        if hit(rx):
-            return rows + [("", "", "", ids, "person", conf, note)]
     side = next(iter(sides)) if len(sides) == 1 else ""
-    for rx, ids, conf, note, sd in RULES:
-        if side and sd != side and not (side == "J" and ids.startswith("C_") and "enemy" in t):
-            continue
-        if hit(rx):
-            m = "multi" if ";" in ids else (meth_ocr or ("exact" if (re.fullmatch(rx.strip("^$"), t) or re.fullmatch(rx.strip("^$"), tt)) else "pattern"))
-            return rows + [("", "", "", ids, m, conf if m != "ocr" or conf == "l" else "m", note)]
+    r = core(name, t0, tt, t, side, meth_ocr)
+    sub = ""
+    if r is None:
+        # sub-unit named with its parent: strip the sub-unit head, resolve the rest
+        for rxs in (SUBSPLIT, SUBPRE):
+            m = rxs.match(t) or rxs.match(tt)
+            if m:
+                rest = m.group("rest").strip()
+                rest = re.sub(r"^(?:the |of )", "", rest)
+                rr = core(name, rest, ocr_fix(rest), rest, side, meth_ocr)
+                if rr and rr[1] != "person":
+                    r = (rr[0], "subunit_of", rr[2] if rr[2] else "m", ("sub-unit of " + rr[0] + ("; " + rr[3] if rr[3] else "")))
+                    sub = "1"
+                    break
+                if re.search(r"japanese|enemy", rest) and side in ("J", "C", ""):
+                    r = ("J_GEN" if "japanese" in rest else "SIDE_GEN", "generic", "m", "sub-unit of the side"); sub = "1"; break
+    elif re.match(SUBHEAD, t) and r[1] not in ("person",) and re.match(r"^(?:\w+ ){0,3}(?:compan|coy|platoon|squadron|troop|batter|section|party|remnant|remainder|survivor|detachment of)", t):
+        sub = "1"
+    if r is not None:
+        return rows + [("", "", "", r[0], r[1], r[2], r[3], sub)]
     if re.match(SUBUNIT, t) or re.match(SUBUNIT, t0):
-        return rows + [("", "", "", "", "subunit", "", "resolved per record from pu, else unresolved")]
+        return rows + [("", "", "", "", "subunit", "", "resolved per record from pu, else unresolved", "1")]
+    for rx, tag in X.NONUNIT:
+        if re.search(rx, t):
+            return rows + [("", "", "", "", "nonunit", "", tag, "")]
     if re.match(GENERIC_J, t0) or re.match(GENERIC_J, t):
         if "japanese" in t:
             side = "J"
         if side in ("J", "C"):
-            return rows + [("", "", "", side + "_GEN", "generic", "h", "side-level reference")]
-        return rows + [("", "", "", "SIDE_GEN", "generic", "m", "side-level reference; side taken from the record (sd, or the opposite of the other party)")]
-    if re.search(r"sector|area|johore|airfield|aerodrome|singapore|singora|gemas|road|jungle|position|conference|fighters|buffaloes|rifle", t):
-        return rows + [("", "", "", "", "unresolved", "", "not a unit (area, place or object in a unit field)")]
-    return rows + [("", "", "", "", "unresolved", "", "")]
+            return rows + [("", "", "", side + "_GEN", "generic", "h", "side-level reference", "")]
+        return rows + [("", "", "", "SIDE_GEN", "generic", "m", "side-level reference; side taken from the record (sd, or the opposite of the other party)", "")]
+    if is_anaphoric(t) or is_anaphoric(t0):
+        return rows + [("", "", "", "", "anaphoric", "", "pronoun/antecedent form: resolve per record from pu or the previous sentence", "")]
+    if re.search(r"sector|area|johore|airfield|aerodrome|singapore|singora|gemas|road|jungle|position|conference|fighters|buffaloes|rifle|"
+                 r"\bmuar\b|endau|mersing|kota|ipoh|tengah|seletar|penang|butterworth|kuala|tanjong|machang|alor|kuantan|slim|bridge|river|island|pill-?box|ferry", t):
+        return rows + [("", "", "", "", "nonunit", "", "place or object in a unit field", "")]
+    return rows + [("", "", "", "", "unresolved", "", "", "")]
 
 
 def main():
@@ -295,12 +389,12 @@ def main():
     files = [f for g in a.files for f in sorted(glob.glob(g))]
     occ = collect(files)
     w = csv.writer(open(a.out, "w", newline=""))
-    w.writerow(["name", "src", "s_lo", "s_hi", "ids", "method", "conf", "n", "note"])
+    w.writerow(["name", "src", "s_lo", "s_hi", "ids", "method", "conf", "n", "note", "subunit"])
     stats = {}
     for name in sorted(occ):
         o = occ[name]
-        for src, lo, hi, ids, m, conf, note in classify(name, o["sides"], o["ctx"]):
-            w.writerow([name, src, lo, hi, ids, m, conf, o["n"], note])
+        for src, lo, hi, ids, m, conf, note, sub in classify(name, o["sides"], o["ctx"]):
+            w.writerow([name, src, lo, hi, ids, m, conf, o["n"], note, sub])
             stats[m] = stats.get(m, 0) + 1
     print(len(occ), "names;", stats, file=sys.stderr)
 

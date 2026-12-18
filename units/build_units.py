@@ -1,0 +1,78 @@
+"""Build units/units.csv = units_proto.csv (the 108-unit prototype, ids frozen) + corrections + ext_defs.DEFS.
+
+usage: python3 units/build_units.py        (writes units/units.csv; prints a summary; also writes units/units_added.txt)
+
+Parent-at-start corrections to the prototype are listed in PARENT_FIX (each is logged in the unit's note). Ids never change.
+"""
+import csv
+import os
+import sys
+
+HERE = os.path.dirname(os.path.abspath(__file__))
+sys.path.insert(0, HERE)
+from ext_defs import DEFS  # noqa: E402
+
+COLS = ["id", "side", "short", "name", "echelon", "type", "parent", "est_men", "est_tanks", "src", "note"]
+
+PARENT_FIX = {  # id: (new parent, reason)
+    "C_2LOYALS": ("C_1MALAYABDE", "Kirby App.10 / Percival App.B: 1 Malaya Bde (prototype had Malaya Cmd)"),
+    "C_1BAHAW": ("C_AFDEF", "Kirby App.10: Airfield Defence Troops (two coys were with 8 Bde in Feb, W p.296)"),
+    "C_JATPJB": ("C_15BDE", "Kirby App.10: 2/9th Jat in 15 Ind Bde at 7 Dec (prototype: L of C)"),
+    "C_3_17DOG": ("C_8BDE", "Kirby App.10 / Percival App.B: 8 Ind Bde (prototype: L of C)"),
+    "C_2_16PJB": ("C_6BDE", "Kirby App.10: 6 Ind Bde at 7 Dec; to 28 Bde only when 6/15 Bde was reshaped"),
+    "C_5_14PJB": ("C_PENANG", "Kirby App.10 / Percival App.B: Penang Fortress at 7 Dec (12 Bde from 1 Jan, see timeline)"),
+    "C_2SEL": ("C_FMSVF", "FMSVF battalion (prototype: L of C)"),
+    "C_3SEL": ("C_FMSVF", "FMSVF battalion (prototype: L of C)"),
+    "C_3NS": ("C_FMSVF", "FMSVF battalion (prototype: L of C)"),
+    "C_FMSVF_AC": ("C_FMSVF", "FMSVF armoured car company"),
+    "C_2MALAY": ("C_1MALAYABDE", "reconstructed/oob_1942-02-08.csv; not in the Dec 1941 charts"),
+    "C_56INF": ("J_23BDE", ""), "J_56INF": ("J_23BDE", "Kirby App.15: 23rd Inf Bde (Takumi)"),
+    "J_55INF": ("J_23BDE", "Kirby App.15: 23rd Inf Bde (Takumi)"),
+    "J_114INF": ("J_35BDE", "Kirby App.15: 35th Inf Bde (Kawaguchi), which went to Borneo; 114th came to Malaya"),
+}
+FIELD_FIX = {  # id: {field: value}
+    "J_11INF": {"est_men": "2600"}, "J_41INF": {"est_men": "2600"}, "J_21INF": {"est_men": "2600"}, "J_42INF": {"est_men": "2600"},
+    "J_4GDS": {"est_men": "2600"}, "J_5GDS": {"est_men": "2600"},
+    "J_5DIV": {"est_men": "15342"}, "J_IGD": {"est_men": "12649"}, "J_18DIV": {"est_men": "22206"},
+    "J_25ARMY": {"est_men": "125408"}, "J_3TKGP": {"est_tanks": "179"},
+}
+FIELD_NOTE = {"J_5DIV": "Kirby App.15: 15,342 men, 1,008 vehicles (mechanized)", "J_IGD": "Kirby App.15: 12,649 men, 914 vehicles",
+              "J_18DIV": "Kirby App.15: 22,206 men, 5,707 horses", "J_25ARMY": "Kirby App.15 note 1: 125,408 earmarked (A 88,689 + B 36,719); far fewer landed",
+              "J_3TKGP": "Kirby App.15 note 3: 79 medium + 100 light at end Jan 1942 (after 2nd Tank Regt left)"}
+
+
+def main():
+    rows = list(csv.DictReader(open(os.path.join(HERE, "units_proto.csv"))))
+    ids = {r["id"] for r in rows}
+    log = []
+    for r in rows:
+        if r["id"] in PARENT_FIX and PARENT_FIX[r["id"]][1]:
+            p, why = PARENT_FIX[r["id"]]
+            if r["parent"] != p:
+                log.append(f"{r['id']}: parent {r['parent']} -> {p} ({why})")
+                r["note"] = (r["note"] + "; " if r["note"] else "") + f"parent corrected from {r['parent']}: {why}"
+                r["parent"] = p
+        for k, v in FIELD_FIX.get(r["id"], {}).items():
+            r[k] = v
+        if r["id"] in FIELD_NOTE:
+            r["note"] = (r["note"] + "; " if r["note"] else "") + FIELD_NOTE[r["id"]]
+    added = []
+    for d in DEFS:
+        i, side, short, name, ech, typ, par, men, tk, src, note, _rx = d
+        if i in ids:
+            continue
+        ids.add(i)
+        rows.append(dict(id=i, side=side, short=short, name=name, echelon=ech, type=typ, parent=par, est_men=men, est_tanks=tk, src=src, note=note))
+        added.append(i)
+    bad = [r["id"] for r in rows if r["parent"] and r["parent"] not in ids]
+    if bad:
+        print("WARNING parents missing:", bad, file=sys.stderr)
+    with open(os.path.join(HERE, "units.csv"), "w", newline="") as f:
+        w = csv.DictWriter(f, COLS); w.writeheader(); w.writerows(rows)
+    open(os.path.join(HERE, "units_parent_fixes.txt"), "w").write("\n".join(log) + "\n")
+    open(os.path.join(HERE, "units_added.txt"), "w").write("\n".join(added) + "\n")
+    print(f"units.csv: {len(rows)} units ({len(added)} added, {len(log)} parent corrections)")
+
+
+if __name__ == "__main__":
+    main()

@@ -1,0 +1,148 @@
+src,s,date,u_raw,rel,par_raw,side_unresolved
+jm54,179,1941-11-14,each unit,under_command,the 25th Army,u
+jm54,317,1941-11-23,The second wave unit,under_command,the 6th Tank regiment commander,u
+kirby1,3483,1941-12-08,three destroyer divisions,support,The convoys,u
+kirby1,3483,1941-12-08,Vice-Admiral Kurita’s 7th Crutser Squadron,support,The convoys,u
+prasad,2972,1941-12-08,two companies 1/8 Punjab,part_of,a mechanised column,par
+wig08,123,1941-12-08,Prince of Wales,part_of,"""Z"" Force",u
+wig08,123,1941-12-08,Repulse,part_of,"""Z"" Force",u
+wig08,123,1941-12-08,an escort of four destroyers,part_of,"""Z"" Force",u
+bp,888,1941-12-09,three squadrons of Glenn Martin bombers,part_of,Dutch air reinforcements,u
+bp,888,1941-12-09,one squadron of nine Buffalo fighters,part_of,Dutch air reinforcements,u
+bp,896,1941-12-09,transports,part_of,A large force,u
+bp,896,1941-12-09,a battleship,part_of,A large force,u
+bp,896,1941-12-09,three cruisers,part_of,A large force,u
+bp,896,1941-12-09,eleven destroyers,part_of,A large force,u
+kirby1,3350,1941-12-09,the mechanized force,passed_through,1/14th Punjab,u
+kirby1,3431,1941-12-09,four Dutch submarines,under_command,British orders,u
+kirby1,3431,1941-12-09,the cruiser Fava,under_command,British orders,u
+prasad,2990,1941-12-09,two companies of 2/16 Punjab,part_of,the forward covering detachment,par
+prasad,2990,1941-12-09,7 Indian Mountain Battery,part_of,the forward covering detachment,par
+prasad,3170,1941-12-10,Indian Mountain Battery,under_command,5/14 Punjab (less one company),u
+jm54,464,1941-12-11,Tank Company,part_of,Advance Unit,par
+jm54,464,1941-12-11,Regimental headquarters,part_of,Main Body,u
+jm54,464,1941-12-11,2nd Company (less one platoon),part_of,Main Body,u
+jm54,464,1941-12-11,Mountain artillery company,part_of,Main Body,u
+jm54,464,1941-12-11,1st company,part_of,Main Body,u
+kirby1,4405,1941-12-11,one anti-tank regiment,attached,General Sir Archibald Wavell,u
+wig08,215,1941-12-11,some anti-tank and anti-aircraft regiments,under_command,General Wavell,u
+jm54,586,1941-12-12,The MASAKI Detachment,under_command,Army,par
+perc,1337,1941-12-12,i-| battalions,attached,the Commander 15 Brigade,u
+perc,1435,1941-12-12,Fortress Headquarters and Signals,part_of,The garrison,par
+perc,1435,1941-12-12,ii Coast Regt. Hong Kong and Singapore Royal Artillery,part_of,The garrison,u
+perc,1435,1941-12-12,36 Fortress Company Royal Engineers,part_of,The garrison,par
+perc,1435,1941-12-12,One Company 5/14 Punjab Regt.,part_of,The garrison,par
+perc,1435,1941-12-12,i Independent Company,part_of,The garrison,par
+perc,1435,1941-12-12,Detachment of 3 Indian Cavalry,part_of,The garrison,par
+perc,1435,1941-12-12,The 3 (Penang and Province Wellesley) Battalion S.S.V.F.,part_of,The garrison,par
+prasad,3199,1941-12-12,Krohcol,under_command,the Corps Commander,par
+prasad,3357,1941-12-12,501 Field Battery,support,the 28th Indian Infantry Brigade,u
+prasad,3478,1941-12-14,D Company,under_command,1/8 Punjab,u
+prasad,3486,1941-12-14,The 88th Field Regiment,support,the two forward brigades,par
+prasad,3486,1941-12-14,G Battery of the 155th Field Regiment,support,the two forward brigades,par
+prasad,3580,1941-12-15,Infantry Brigade still on the ground,under_command,the Officer Commanding 2/9 G.R.,u
+prasad,3620,1941-12-16,the Mountain Battery,under_command,137 Field Regiment,u
+prasad,3641,1941-12-16,5/14 Punjab,under_command,its command,par
+jm54,705,1941-12-17,Strong unit from the Detachment,under_command,the 18th Division Commander,u
+kirby1,4426,1941-12-17,The wing headquarters and ground staff for the remaining three squadrons,under_command,"the Commander-in-Chief, India",u
+perc,1509,1941-12-17,"H.M.S. "" Scout """,part_of,the Perak Flotilla,u
+kirby1,4114,1941-12-18,the destroyer Scout,part_of,the Perak Flotilla,u
+kirby1,4114,1941-12-18,some light craft,part_of,the Perak Flotilla,u
+perc,1558,1941-12-18,The 12 Indian Brigade Group,part_of,the ii Indian- Division,par
+wig09,236,1941-12-18,the 6th and 15th Indian Brigades,amalgamated,the 6th/15th Brigade,par
+prasad,3733,1941-12-20,Krohcol,under_command,the commander of the brigade,par
+kirby1,4161,1941-12-21,all troops west of the Perak River,under_command,11th Division,u
+kirby1,4165,1941-12-21,a mountain battery,support,2/1st Gurkha Rifles,u
+kirby1,4165,1941-12-21,a troop of anti-tank guns,support,2/1st Gurkha Rifles,u
+perc,1619,1941-12-21,all troops west of the River Perak,under_command,the Commander ii Indian Division,u
+prasad,3741,1941-12-21,the 12th Indian Infantry Brigade,under_command,The Divisional Commander,par
+prasad,3832,1941-12-21,278 Field Battery,support,the battalions on the Grik road,par
+prasad,3768,1941-12-22,2/2 Gurkha Rifles,under_command,Corps,par
+perc,1639,1941-12-23,all combatant troops north of the Rivers Slim and Bernam,under_command,The Commander n Indian Division,u
+jm54,745,1941-12-25,The detachment at PENANG,under_command,army command,par
+perc,1717,1941-12-29,The force,under_command,the local Dutch commander,u
+jm54,744,1941-12-30,A part of the force required for the sea operation,under_command,the 5th Division Commander,u
+prasad,4461,1941-12-30,one troop of armoured cars,attached,the Brigade Commander,par
+prasad,3933,1942-01-01,the smaller Fighter Control Headquarters in Singapore,same_as,No. 224(F) Group,u
+jm54,771,1942-01-02,the two units,under_command,Colonel WATANABE,u
+kirby1,4353,1942-01-02,J///4th Guards Battalion,attached,The Japanese force which had landed at Utan Melintang,par
+jm54,793,1942-01-03,the Yoshida Detachment,under_command,this detachment,par
+kirby1,4882,1942-01-07,some engineers,part_of,the spearhead of the Japanese attack,u
+perc,2096,1942-01-07,the Pioneer Battalion,under_command,3 Indian Corps,u
+perc,1882,1942-01-08,the existing labour companies,under_command,a Director of Army Labour,u
+wig11,192,1942-01-09,Corps troops,part_of,III Indian Corps,u
+wig11,305,1942-01-13,the 29th Field Battery,under_command,The 2/26th Battalion,u
+kirby1,5174,1942-01-14,a battalion of infantry mounted on bicycles,part_of,the Mukatde Detachment,u
+kirby1,5174,1942-01-14,some artillery and engineer units,support,the Mukatde Detachment,u
+wig11,359,1942-01-14,Royal Artillery units,support,Other Indian units,u
+wig11,651,1942-01-15,it,under_command,the 9th Brigade,u
+perc,2422,1942-01-16,the 53 British Infantry Brigade,under_command,the Commander 3 Indian,par
+wig12,96,1942-01-17,the newly-arrived 53rd Brigade Group,under_command,corps command,par
+kirby1,5290,1942-01-18,the Muar front,under_command,III Corps,u
+perc,2447,1942-01-18,the whole of the Muar front,under_command,the Commander 3 Indian Corps,u
+perc,2448,1942-01-18,the whole of the Muar front,under_command,the Commander 3 Indian Corps,u
+wig12,207,1942-01-18,A British field battery,attached,the 2/19th,u
+wig12,246,1942-01-18,the whole of the forces on the Muar front,under_command,General Heath,u
+kirby1,5342,1942-01-19,an Australian battalion of five companies,part_of,the depleted brigade,u
+kirby1,5342,1942-01-19,a composite Indian battalion,part_of,the depleted brigade,u
+perc,2552,1942-01-19,II Heavy Anti-Aircraft Battery,under_command,the 6/15 Infantry Brigade,u
+wig13,32,1942-01-19,the 2/9th Field Ambulance,part_of,Eastforce,u
+wig12,447,1942-01-20,two companies of Jats,attached,The force,par
+wig12,447,1942-01-20,a composite force of Rajputs and Garhwalis,attached,The force,par
+kirby1,5357,1942-01-21,all troops in the Muar—Yong Peng area,under_command,Westforce,u
+perc,2475,1942-01-21,all troops on the Yong Peng—Muar road,under_command,the Commander Westforce,u
+perc,2520,1942-01-21,All troops in the Mersing and Kahang area,part_of,Eastforce,u
+prasad,5214,1942-01-21,5 Norfolk,support,his brigade,par
+wig12,599,1942-01-21,all troops on the Muar road,under_command,Bennett,u
+wig12,630,1942-01-21,All troops in the Mersing and Kahang area,part_of,Eastforce,u
+wig12,630,1942-01-21,the A .I .F .,part_of,Westforce,u
+perc,2732,1942-01-22,attached troops,attached,The 44 Indian Infantry Brigade,u
+kirby1,5481,1942-01-23,the three forces,under_command,III Corps,u
+perc,2527,1942-01-23,all troops in Johore,under_command,The Commander 3 Indian Corps,u
+kirby1,5586,1942-01-24,one battery of 155th,support,11th Division,u
+prasad,5312,1942-01-24,battery,under_command,5/11 Sikh,u
+kirby1,5602,1942-01-25,a field battery,under_command,53rd Brigade,u
+kirby1,5615,1942-01-25,the troops at Senggarang and Rengit,under_command,Challen,u
+kirby1,5691,1942-01-25,two field batteries,support,2/18th Battalion,u
+wig13,286,1942-01-25,a field battery,under_command,the 53rd Brigade,u
+kirby1,5723,1942-01-27,one company,part_of,8th Brigade,u
+kirby1,5724,1942-01-27,an amalgamated battalion,part_of,22nd Brigade,u
+kirby1,5724,1942-01-27,one company,amalgamated,an amalgamated battalion,par
+kirby1,5724,1942-01-27,2/18th Garhwalis,amalgamated,an amalgamated battalion,par
+prasad,5607,1942-01-29,four 4:5-Howitzers,support,The Gurkhas,u
+wig07,330,1942-01-29,The 2nd (Medium) Tank Regiment,detached,XVI Army,par
+prasad,5689,1942-01-30,344 Field Battery,support,3 Cavalry,u
+jm54,1131,1942-01-31,Missing Units Remaining in SAIGON,detached,KONOYE Division,u
+jm54,1133,1942-01-31,Engineers of the 21st Base Force,attached,18th Division,u
+jm54,1137,1942-01-31,Engineers of the 21st Independent Brigade,part_of,Army Crossing Operations Unit,u
+prasad,6045,1942-02-01,Hertfordshire Yeomanry,support,the 28th Indian Infantry Brigade,u
+prasad,6046,1942-02-01,A Company Manchester Regiment,attached,2/2 Gurkha,u
+jm54,1225,1942-02-04,Division Artillery,under_command,The Army Artillery Unit commander,u
+prasad,5925,1942-02-07,this combined battalion,under_command,the 8th Indian Infantry Brigade,u
+prasad,5925,1942-02-08,this combined battalion,attached,the 2nd Malaya Infantry Brigade,u
+prasad,6013,1942-02-08,one company of Dalforce,under_command,B and D Companies,par
+kirby1,6410,1942-02-09,2/29th Battalion,under_command,22nd Brigade,par
+kirby1,6411,1942-02-09,the Special Reserve Battalion,under_command,22nd Brigade,par
+kirby1,6411,1942-02-09,the reserve company of 2/4th Machine-Gun Battalion,under_command,22nd Brigade,par
+perc,3299,1942-02-09,one Indian Battalion,part_of,12 Indian Infantry Brigade,u
+kirby1,6619,1942-02-10,This force,under_command,Western Area,u
+kirby1,6682,1942-02-10,2/18th,part_of,22nd Brigade,par
+kirby1,6682,1942-02-10,‘X’ Battalion,part_of,22nd Brigade,par
+kirby1,6682,1942-02-10,‘Merrett’s Force’,part_of,22nd Brigade,par
+perc,3366,1942-02-10,a force of three infantry battalions,under_command,the Commander Western Area,u
+perc,3366,1942-02-10,a force of three infantry battalions,part_of,the 18 British Division,u
+perc,3377,1942-02-10,"27 Australian Infantry , Brigade",under_command,n Indian Division,u
+kirby1,6626,1942-02-11,One battery of 5th Field Regiment,support,the force,par
+kirby1,6818,1942-02-11,an engineer battalion,attached,1st Malaya Brigade,u
+perc,3419,1942-02-11,three infantry battalions,part_of,Massy Force,u
+perc,3419,1942-02-11,a light tank squadron,part_of,Massy Force,u
+perc,3419,1942-02-11,a battery of artillery,part_of,Massy Force,u
+perc,3419,1942-02-11,a detachment of mechanized cavalry,part_of,Massy Force,u
+perc,3437,1942-02-11,Torn Force,under_command,Massy Force,u
+prasad,6256,1942-02-11,The whole force,under_command,Massy Force,u
+kirby1,6853,1942-02-12,127th Australian Brigade Headquarters,part_of,8th Australian Division,u
+kirby1,6870,1942-02-12,The 2/26th Battalion,under_command,22nd Brigade,par
+prasad,6338,1942-02-12,2 Gordon Highlanders,under_command,the Australian Command,par
+prasad,6416,1942-02-12,two companies of reinforcements for the same British regiment,part_of,Wells Force,u
+prasad,6440,1942-02-12,3 Heavy Anti-Aircraft Battery,attached,1 Malaya Battalion,u
+prasad,6491,1942-02-14,All battalions,under_command,Southern Area,u

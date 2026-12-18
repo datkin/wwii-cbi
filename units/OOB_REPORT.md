@@ -1,0 +1,182 @@
+# OOB and unit-normalisation report
+
+Generated 2026-12-18 from 32 landed batches (bpo01, jma01, jma02, jma03, kir01, kir02, kir03, kir04, kir05, kir06, kir07, kir08, per01, per02, per03, per04, per05, per06, pra01, pra02, pra03, pra04, pra05, pra06, pra07, pra08, wgm01, wgm02, wgm03, wgm04, wgm05, wgm06); 8897 records; 289 units (204 Commonwealth, 85 Japanese). Rebuild: `python3 units/rebuild.py`.
+
+## 1. Coverage of unit names
+
+10903 non-empty unit-name occurrences. **Resolved to a unit: 7669 (70.3%)**; generic side-level 798 (7.3%); anaphoric 957 (8.8%); not a unit 609 (5.6%); unresolved 870 (8.0%). Of the names that could in principle resolve (resolved + unresolved), **89.8%** do.
+
+By source (occurrences):
+
+| src | names | resolved | generic | anaphoric | not a unit | unresolved | resolved of resolvable |
+|---|---:|---:|---:|---:|---:|---:|---:|
+| bp | 144 | 47.2% | 16.0% | 6.2% | 26.4% | 4.2% | 91.9% |
+| jm54 | 1435 | 67.8% | 8.6% | 11.4% | 2.6% | 9.5% | 87.7% |
+| kirby1 | 2907 | 75.3% | 5.2% | 7.0% | 6.6% | 6.0% | 92.6% |
+| perc | 1530 | 61.7% | 9.8% | 11.2% | 9.0% | 8.2% | 88.2% |
+| prasad | 3252 | 72.7% | 8.1% | 8.4% | 3.3% | 7.6% | 90.6% |
+| wig07 | 172 | 73.3% | 1.2% | 5.2% | 10.5% | 9.9% | 88.1% |
+| wig08 | 200 | 66.5% | 3.5% | 9.5% | 12.0% | 8.5% | 88.7% |
+| wig09 | 213 | 72.3% | 7.5% | 10.8% | 2.8% | 6.6% | 91.7% |
+| wig10 | 202 | 70.3% | 5.0% | 10.9% | 3.5% | 10.4% | 87.1% |
+| wig11 | 226 | 72.6% | 4.0% | 4.0% | 3.5% | 15.9% | 82.0% |
+| wig12 | 389 | 60.9% | 8.0% | 11.1% | 7.2% | 12.9% | 82.6% |
+| wig13 | 233 | 75.1% | 5.6% | 5.2% | 3.0% | 11.2% | 87.1% |
+
+By record type (records whose primary unit names all resolve / records with a primary name):
+
+| src | cmd | dem | eng | eq | loss | mv | oob | ord | pos | ud | x | all |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+| bp | 100.0% (1) | 66.7% (3) | 69.2% (13) | 0.0% (1) | 50.0% (6) | 57.1% (42) | 30.0% (10) | 100.0% (12) | 82.6% (23) | 28.6% (7) | - | 63.6% (118) |
+| jm54 | 66.7% (3) | 95.5% (22) | 43.5% (69) | 0.0% (2) | 64.0% (25) | 68.6% (207) | 71.9% (228) | 63.8% (271) | 79.4% (136) | 77.8% (27) | 100.0% (4) | 68.5% (994) |
+| kirby1 | 83.9% (31) | 45.7% (35) | 67.0% (182) | 53.3% (30) | 70.1% (67) | 69.1% (314) | 71.4% (304) | 80.2% (529) | 83.2% (369) | 73.4% (79) | 100.0% (18) | 75.0% (1958) |
+| perc | 95.8% (24) | 55.6% (9) | 58.6% (133) | 11.8% (17) | 61.3% (62) | 56.2% (185) | 61.0% (136) | 73.7% (213) | 70.6% (252) | 55.6% (63) | 66.7% (3) | 64.3% (1097) |
+| prasad | 73.1% (26) | 59.3% (27) | 62.9% (267) | 57.1% (7) | 70.0% (110) | 81.6% (511) | 77.7% (269) | 82.8% (471) | 88.3% (678) | 71.9% (64) | 57.1% (7) | 80.0% (2437) |
+| wig07 | - | - | 50.0% (2) | 0.0% (9) | 0.0% (1) | 30.0% (10) | 86.0% (43) | 72.2% (18) | 87.5% (24) | 60.0% (15) | - | 68.9% (122) |
+| wig08 | 100.0% (1) | 60.0% (5) | 35.7% (14) | 21.4% (14) | 50.0% (4) | 58.6% (29) | 60.0% (20) | 65.5% (29) | 85.2% (27) | 100.0% (2) | - | 60.0% (145) |
+| wig09 | 80.0% (10) | 100.0% (1) | 62.5% (24) | - | 57.1% (7) | 78.9% (19) | 78.6% (14) | 61.8% (34) | 82.6% (23) | 50.0% (2) | - | 70.9% (134) |
+| wig10 | 0.0% (1) | 100.0% (1) | 47.8% (23) | 40.0% (5) | 55.6% (9) | 69.6% (23) | 53.8% (13) | 80.0% (35) | 90.3% (31) | 100.0% (6) | - | 70.7% (147) |
+| wig11 | 71.4% (7) | 100.0% (3) | 14.3% (7) | - | 37.5% (8) | 71.4% (14) | 84.2% (38) | 56.2% (32) | 70.0% (30) | 50.0% (2) | 0.0% (1) | 66.2% (142) |
+| wig12 | 85.7% (7) | 66.7% (3) | 32.7% (55) | 0.0% (3) | 30.8% (13) | 58.1% (31) | 54.2% (24) | 81.4% (59) | 72.5% (40) | 61.1% (18) | 50.0% (4) | 58.8% (257) |
+| wig13 | 50.0% (2) | 100.0% (1) | 50.0% (20) | 0.0% (2) | 75.0% (8) | 68.2% (22) | 90.5% (21) | 87.0% (46) | 74.2% (31) | 33.3% (3) | - | 74.4% (156) |
+| **all** | 81.4% (113) | 64.5% (110) | 57.8% (809) | 30.0% (90) | 64.1% (320) | 70.9% (1407) | 72.1% (1120) | 76.8% (1749) | 82.6% (1664) | 67.0% (288) | 81.1% (37) | 72.8% (7707) |
+
+## 2. Units added this round
+
+181 added to the 108 that existed before (the 108 prototype units); total now 289. Ids of the prototype are unchanged; 14 prototype parents were corrected to the Dec 1941 charts (units/units_parent_fixes.txt).
+
+**Commonwealth** (122): `C_SINGFORT`, `C_AADEF`, `C_COASTDEF`, `C_PENANG`, `C_AFDEF`, `C_SARAWAK`, `C_CHRISTMAS`, `C_FMSVF`, `C_SSVF`, `C_JOHOREMF`, `C_DALFORCE`, `C_WESTAREA`, `C_NORTHAREA`, `C_KROHCOL`, `C_LAYCOL`, `C_BANCOL`, `C_MASSY`, `C_TOM`, `C_MERRETT`, `C_MURRAY`, `C_MACFORCE`, `C_HOLMES`, `C_WELLS`, `C_ANDERSON`, `C_NORGROUP`, `C_ZFORCE`, `C_KUANTANF`, `C_BATUPAHAT`, `C_MUARFORCE`, `C_KELANTANF`, `C_ENDAUF`, `C_COVERING`, `C_CMDRESERVE`, `C_CHANGI`, `C_ARMOURTRAIN`, `C_6BDE`, `C_44BDE`, `C_54BDE`, `C_55BDE`, `C_2SSVFBDE`, `C_1MANCH`, `C_2GORDON`, `C_1MALAY`, `C_MALAYREGT`, `C_2ESURREY`, `C_1LEIC`, `C_1_8PJB`, `C_1_13FFR`, `C_6_1PJB`, `C_7_8PJB`, `C_6_14PJB`, `C_9_14PJB`, `C_1HYDISF`, `C_1MYSISF`, `C_JINDISF`, `C_KAPISF`, `C_2_18AIF`, `C_2_19AIF`, `C_2_20AIF`, `C_2_4MG`, `C_ASRB`, `C_XBN`, `C_2_15PJB`, `C_5NORF`, `C_6NORF`, `C_4NORF`, `C_NORFOLKS`, `C_4SUFF`, `C_5SUFF`, `C_2CAMB`, `C_1CAMB`, `C_5BEDS`, `C_1_5SHERW`, `C_9NF`, `C_18RECON`, `C_118FD`, `C_135FD`, `C_148FD`, `C_125ATK`, `C_85ATK`, `C_100LTSQN`, `C_5FD`, `C_2_10FD`, `C_4ATKAUS`, `C_21MTN`, `C_7COAST`, `C_9COAST`, `C_16DEF`, `C_11COAST`, `C_3AA`, `C_1HAA`, `C_2HAA`, `C_3LAA`, `C_1AAIA`, `C_5SL`, `C_35FORT`, `C_41FORT`, `C_36FORT`, `C_17FDCOY`, `C_19FDCOY`, `C_22FDCOY`, `C_43FDPARK`, `C_42FDPARK`, `C_287FDCOY`, `C_288FDCOY`, `C_560FDCOY`, `C_2_10FDCOY`, `C_2_12FDCOY`, `C_27FDAMB`, `C_AIRHQ`, `C_RAF`, `C_RAAF`, `C_225BG`, `C_FLTSQN`, `C_COASTAL`, `C_EASTFLEET`, `C_RNSING`, `C_FEC`, `C_65BTY`, `C_17DIV`, `C_3HUSSARS`, `C_3MRC`
+
+**Japanese** (59): `J_ARMYART`, `J_ARMYAD`, `J_ARMYXING`, `J_3AIR`, `J_15ARMY`, `J_16ARMY`, `J_55DIV`, `J_56DIV`, `J_38DIV`, `J_143INF`, `J_23BDE`, `J_35BDE`, `J_124INF`, `J_3GDS`, `J_GDSINFGP`, `J_MASAKI`, `J_5RECON`, `J_SAEKI`, `J_5FA`, `J_5ENGR`, `J_5TRANS`, `J_GDSRECON`, `J_GDSART`, `J_GDSENG`, `J_GDSTRANS`, `J_18MTNART`, `J_12ENG`, `J_18RECON`, `J_12TRANS`, `J_2TK`, `J_14TK`, `J_1ATKBN`, `J_ATKCOY`, `J_3HFA`, `J_18HFA`, `J_21HFA`, `J_3MTNART`, `J_MORTAR`, `J_2HVYART`, `J_1AIRBDE`, `J_4ENG`, `J_14ENG`, `J_20ENG`, `J_23ENG`, `J_26ENG`, `J_5INDENG`, `J_BRIDGE`, `J_2RLY`, `J_9RLY`, `J_25SIG`, `J_ARMYHQ`, `J_PENANGDET`, `J_UBIN`, `J_SUGIURA`, `J_STRAITSBOAT`, `J_LOCTPS`, `J_21CAV`, `J_15CAV`, `J_GUNINF`
+
+## 3. Top 40 unresolved names (by frequency)
+
+| n | name | first seen |
+|---:|---|---|
+| 28 | the battalion | kirby1:3661 |
+| 11 | D Company | prasad:3165 |
+| 10 | one company | kirby1:5723 |
+| 7 | his headquarters | kirby1:4839 |
+| 7 | The battalion | kirby1:5335 |
+| 7 | B Company | prasad:3399 |
+| 6 | the main force | jm54:218 |
+| 6 | this party | kirby1:4825 |
+| 6 | the forward troops | perc:1710 |
+| 5 | the detachment | jm54:649 |
+| 5 | the station and squadron maintenance staff | kirby1:3376 |
+| 5 | this detachment | kirby1:4838 |
+| 5 | a field battery | kirby1:5182 |
+| 4 | The secondary landing forces | jm54:233 |
+| 4 | two companies | kirby1:3347 |
+| 4 | an anti-tank battery | kirby1:3854 |
+| 4 | the column | kirby1:5386 |
+| 4 | The 016 | wig07:113 |
+| 3 | 3 Infantry battalions | jm54:245 |
+| 3 | Units landing on the enemy coast | jm54:1188 |
+| 3 | two field batteries | kirby1:4881 |
+| 3 | The column | kirby1:5348 |
+| 3 | The party | perc:1675 |
+| 3 | cyclists | perc:2396 |
+| 3 | A Company | prasad:3157 |
+| 3 | Infantry Brigade still on the ground | prasad:3576 |
+| 3 | A force of some 5,500 men | wig07:360 |
+| 3 | The train party | wig08:84 |
+| 3 | The spearhead of the attack | wig10:628 |
+| 3 | Melville's company | wig11:533 |
+| 3 | gunners under Lieutenant McLeod | wig12:62 |
+| 3 | A troop of the gunners | wig12:135 |
+| 3 | a British field battery | wig13:245 |
+| 2 | the majority of the force | jm54:219 |
+| 2 | The 2nd Company | jm54:489 |
+| 2 | the 1st company | jm54:501 |
+| 2 | The front line units | jm54:510 |
+| 2 | The 1st Landing Force | jm54:618 |
+| 2 | The detachment | jm54:818 |
+| 2 | The 2nd Battalion | jm54:1014 |
+
+(687 distinct unresolved names, 870 occurrences; the full list: `python3 units/resolve.py <batches> --all`.)
+
+## 4. OOB conflicts
+
+41 conflicts in `units/oob_conflicts.csv`: 11 where a dated `oob` record contradicts the parent in force (a real reorganisation or a mis-coded record), 30 where the 8 Feb 1942 reconstruction disagrees with the state built from the records. Examples:
+
+- J_42INF: J_21BDE (kirby/app15.md; prasad/appH) vs J_TKBN5 (kirby1:4882) on 1942-01-07: oob record's parent ranks below its member (reversed u/par in the extraction, or an attachment)
+- C_IIICORPS: C_MALAYA (kirby/app10_oob.md) vs C_9DIV (wig11:97) on 1942-01-09: oob record's parent ranks below its member (reversed u/par in the extraction, or an attachment)
+- C_EASTFORCE: C_MALAYA (gold perc 2174) vs C_IIICORPS (wig11:192) on 1942-01-09: oob record changes the Dec-1941 parent
+- C_22AUSBDE: C_8AUSDIV (kirby/app10_oob.md) vs C_IIICORPS (perc:2172) on 1942-01-10: oob record changes the Dec-1941 parent
+- C_FMSVF_AC: C_FMSVF (gold prasad 4652) vs C_28BDE (prasad:4932) on 1942-01-14: oob record changes the Dec-1941 parent
+- C_FMSVF: C_LOC (kirby/app10_oob.md (H.Q. F.M.S.V.F. under L. of C. Area)) vs C_28BDE (prasad:4932) on 1942-01-14: oob record changes the Dec-1941 parent
+- C_53BDE: C_18DIV (gold kirby 4974-4982) vs C_11DIV (perc:2520) on 1942-01-21: oob record changes the Dec-1941 parent
+- C_3_16PJB: C_15BDE (kirby/app10_oob.md) vs C_53BDE (prasad:5308) on 1942-01-24: oob record changes the Dec-1941 parent
+- C_2_29AIF: C_27AUSBDE (kirby/app10_oob.md) vs C_12BDE (kirby1:6682) on 1942-02-10: oob record changes the Dec-1941 parent
+- C_2_30AIF: C_27AUSBDE (kirby/app10_oob.md) vs C_8AUSDIV (kirby1:6871) on 1942-02-13: oob record changes the Dec-1941 parent
+- C_2GORDON: C_2MALAYABDE (kirby/app10_oob.md) vs C_27AUSBDE (kirby1:7018) on 1942-02-13: oob record changes the Dec-1941 parent
+
+Reference-vs-reference disagreements, found while seeding (not in the CSV):
+
+- 28th Indian Bde: Kirby App.10 puts it under 'Corps Reserve' (III Corps); Percival App.B and Prasad App.C put it under 11th Indian Div. units.csv follows Percival/Prasad.
+- 5/14th Punjab: Penang Fortress (Kirby, Percival) at 7 Dec; 12 Bde in the prototype gold set from January; timeline row from the records.
+- 2/12th FF Regt: Percival App.B lists it under 8 Bde; Kirby App.10 note 3 settles it as 22 Bde 'temporarily attached to 8 Bde' (units.csv: 22 Bde).
+- Brigade grouping of 41st/42nd Inf Regts: Prasad App.H puts 41i, 42i under 21 Bde, 11i, 21i under 9 Bde; Kirby App.15 has 9 Bde = 11th+41st, 21 Bde = 21st+42nd (used; Kirby is consistent with its own text).
+- JM-54 detachment names (Kouda/Koura = Mukaide; Kiba = Koba/55th; Wami/Wabimi = Takumi/56th; Saeni/Saini/Saheki = Saeki) are identifications made here (conf m); see alias notes.
+- Kokushi (Prasad) / Kunishi (Kirby) and Iwakuro / Iwaguro are one man each; both spellings resolve.
+
+## 5. Units with weak data (Japanese first)
+
+Criteria: fewer than 5 mentions, no establishment strength, no commander row, no reported strength; listed when 3+ apply or fewer than 3 mentions. 57 of 85 Japanese units.
+
+| unit | name | flags |
+|---|---|---|
+| `J_124INF` | 124th Infantry Regiment (Borneo) | 0 mentions; no strength; no reported strength |
+| `J_12TRANS` | 12th Transport Regiment | 0 mentions; no strength; no commander; no reported strength |
+| `J_14ENG` | 14th Independent Engineer Regiment | 0 mentions; no strength; no commander; no reported strength |
+| `J_14TK` | 14th Tank Regiment (light) | 0 mentions; no commander |
+| `J_15CAV` | 15th Cavalry Regiment | 0 mentions; no strength; no commander; no reported strength |
+| `J_18RECON` | 18th Division 22nd Cavalry / Reconnaissance Battalion | 0 mentions; no strength; no commander; no reported strength |
+| `J_20ENG` | 20th Independent Engineer Regiment | 0 mentions; no strength; no commander; no reported strength |
+| `J_2HVYART` | 2nd Independent Heavy Artillery | 0 mentions; no strength; no commander; no reported strength |
+| `J_2TK` | 2nd Tank Regiment | 0 mentions; no strength; no commander; no reported strength |
+| `J_3GDS` | 3rd Guards Infantry Regiment | 0 mentions; no strength; no reported strength |
+| `J_4ENG` | 4th Independent Engineer Regiment | 0 mentions; no strength; no commander; no reported strength |
+| `J_55DIV` | Japanese 55th Division | 0 mentions; no strength; no commander; no reported strength |
+| `J_5INDENG` | 5th Independent Engineer Company/Regiment | 0 mentions; no strength; no commander; no reported strength |
+| `J_5TRANS` | 5th Transport Regiment | 0 mentions; no strength; no commander; no reported strength |
+| `J_9RLY` | 9th Railway Regiment | 0 mentions; no strength; no commander; no reported strength |
+| `J_ARMYHQ` | 25th Army Headquarters (staff) | 0 mentions; no strength; no commander; no reported strength |
+| `J_GDSART` | Guards Artillery (Field Artillery) Regiment | 0 mentions; no strength; no commander; no reported strength |
+| `J_GDSINFGP` | Guards Infantry Group Headquarters | 0 mentions; no strength; no reported strength |
+| `J_GDSRECON` | Guards Reconnaissance Regiment | 0 mentions; no strength; no commander; no reported strength |
+| `J_STRAITSBOAT` | Strait of Malacca Boat Column | 0 mentions; no strength; no commander; no reported strength |
+| `J_12ENG` | 12th Engineer Regiment | 1 mentions; no strength; no commander; no reported strength |
+| `J_16ARMY` | Japanese 16th Army | 1 mentions; no strength; no commander; no reported strength |
+| `J_18MTNART` | 18th Mountain Artillery Regiment | 1 mentions; no strength; no commander; no reported strength |
+| `J_1AIRBDE` | 1st Air Brigade | 1 mentions; no strength; no commander; no reported strength |
+| `J_38DIV` | Japanese 38th Division | 1 mentions; no strength; no commander; no reported strength |
+| `J_3HFA` | 3rd Heavy Field Artillery Regiment | 1 mentions; no strength; no commander; no reported strength |
+| `J_ATKCOY` | Independent anti-tank companies/units (numbered) | 1 mentions; no strength; no commander; no reported strength |
+| `J_I_4GDS` | I/4th Guards Battalion | 1 mentions; no commander |
+| `J_18HFA` | 18th Heavy Field Artillery Regiment | 2 mentions; no strength; no commander; no reported strength |
+| `J_21HFA` | 21st Heavy Field Artillery Battalion | 2 mentions; no strength; no commander; no reported strength |
+| `J_26ENG` | 26th Independent Engineer Regiment | 2 mentions; no strength; no commander; no reported strength |
+| `J_3MTNART` | 3rd Independent Mountain Artillery Regiment | 2 mentions; no strength; no commander; no reported strength |
+| `J_5FA` | 5th Field Artillery Regiment | 2 mentions; no strength; no commander; no reported strength |
+| `J_GDSENG` | Guards Engineer Regiment | 2 mentions; no strength; no commander; no reported strength |
+| `J_GDSTRANS` | Guards Transport Regiment | 2 mentions; no strength; no commander; no reported strength |
+| `J_GUNINF` | Infantry gun battalion / unit (regimental gun units) | 2 mentions; no strength; no commander; no reported strength |
+| `J_21CAV` | 21st Cavalry Regiment (6th Division) | 3 mentions; no strength; no commander; no reported strength |
+| `J_23ENG` | 23rd Independent Engineer Regiment | 3 mentions; no strength; no commander; no reported strength |
+| `J_5ENGR` | 5th Engineer Regiment | 3 mentions; no strength; no commander; no reported strength |
+| `J_UBIN` | Ubin Island Detachment (Guards: recon regt + mountain arty c | 3 mentions; no strength; no commander; no reported strength |
+| `J_35BDE` | 35th Infantry Brigade (Kawaguchi Detachment; Borneo) | 4 mentions; no strength; no reported strength |
+| `J_25SIG` | 25th Army Signal Unit | no strength; no commander; no reported strength |
+| `J_MORTAR` | Independent mortar / trench mortar battalions (3rd, 5th, 14t | no strength; no commander; no reported strength |
+| `J_56DIV` | Japanese 56th Division | no strength; no commander; no reported strength |
+| `J_PENANGDET` | Penang Detachment (III/41 Inf minus 2 coys + others) | no strength; no commander; no reported strength |
+
+Commonwealth battalion/regiment-level units never named in the landed batches (13): `C_2SSVFBDE`, `C_NORFOLKS`, `C_9NF`, `C_118FD`, `C_148FD`, `C_9COAST`, `C_16DEF`, `C_3AA`, `C_1HAA`, `C_2HAA`, `C_3LAA`, `C_1AAIA`, `C_5SL`
+
+Known data gaps: Japanese battalions below regiment are not separate units (only the III/11, III/4 Gds, I/II/III 4 Gds ids of the prototype); Japanese tank-regiment company numbers, Guards Division regiment commanders other than Kirby's names, and all brigade/regiment strengths after 8 Dec are not in the sources read; Japanese engineer, bridging, mortar, anti-tank and L-of-C units are lumped (J_BRIDGE, J_MORTAR, J_ATKCOY, J_LOCTPS) because JM-54 numbers them only in tabulations.
+
+## 6. Files
+
+units.csv (extended), aliases.csv, oob_timeline.csv, commanders.csv, strength_timeline.csv; side files: oob_conflicts.csv, oob_unresolved.csv (dated `oob` records whose u or par does not resolve), strength_unresolved.csv, commanders_skipped.txt, units_parent_fixes.txt, round_log.csv.

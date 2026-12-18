@@ -1,0 +1,165 @@
+unit_id,name,from_date,to_date,ev,src,conf,note,unit_raw
+C_11DIV,Maj-Gen D. M. Murray-Lyon,1941-12-07,1941-12-23,in_command,kirby/app10_oob.md (7 Dec 1941),h,stated as commanding at the chart date,
+C_11DIV,Brigadier Paris,1941-12-23,1942-01-14,assumed,wig09:300,m,unit from CMD_FIX (record's u empty/unresolved); of the 12th Brigade,the division
+C_11DIV,MurrayLyon,1941-12-23,1941-12-23,relieved,wig09:300,m,unit from CMD_FIX (record's u empty/unresolved); replaced by Brigadier Paris,the division
+C_11DIV,Brigadier Paris,1941-12-24,1942-01-14,assumed,kirby1:4245,h,replaced General Murray-Lyon,11th Division
+C_11DIV,Major-General Paris,1942-01-14,1942-01-14,relieved,prasad:4843,m,replaced by Major-General Key,the llth Indian Division
+C_11DIV,Major-General Key,1942-01-15,,assumed,prasad:4844,h,,the 11th Indian Division
+C_11DIV,Maj-Gen B. W. Key,1942-02-08,,in_command,reconstructed/oob_1942-02-08.csv,h,stated as commanding at the chart date,
+C_11DIV,Brigadier Paris,,,assumed,perc:1568,m,"appointed to succeed Major-General Murray Lyon, a few days later; date not given; ended by an undated relieved event",ii Indian Division
+C_11DIV,Key,,,assumed,kirby1:5257,h,Key relieved Paris when 11th Division reached Johore; date not given,11th Division
+C_11DIV,Major-General Murray-Lyon,,,relieved,prasad:3929,h,retirement; date not given,the 11th Indian Division
+C_11DIV,Major-General Paris,,,relieved,perc:2188,m,'in place of'; date not given,the n Indian Division
+C_12BDE,Brig A. C. M. Paris,1941-12-07,1941-12-23,in_command,kirby/app10_oob.md (7 Dec 1941),h,stated as commanding at the chart date,
+C_12BDE,Stewart,1941-12-23,,assumed,wig09:300,h,'was appointed commander of the 12th Brigade',the 12th Brigade
+C_12BDE,Brig A. C. M. Paris,1942-02-08,,in_command,reconstructed/oob_1942-02-08.csv,h,stated as commanding at the chart date,
+C_12BDE,Lt.-Col. Stewart,,,assumed,perc:1571,h,date not given,the 12 Brigade
+C_12BDE,Paris,,,assumed,kirby1:5257,h,Paris reverted to command of 12th Brigade; date not given,12th Brigade
+C_15BDE,Brig K. A. Garrett,1941-12-07,1941-12-11,in_command,kirby/app10_oob.md (7 Dec 1941),h,stated as commanding at the chart date,
+C_15BDE,Brigadier Carpendale,1941-12-11,1941-12-12,assumed,kirby1:3682,h,in place of Garrett who was missing; ordered by General Murray-Lyon,15th Brigade
+C_15BDE,Brigadier Garrett,1941-12-12,1941-12-23,assumed,perc:1332,h,returned the following day,15 Brigade
+C_15BDE,Brigadier Garrett,1941-12-14,1941-12-23,assumed,kirby1:3863,h,'had resumed command'; footnote to the Gurun dispositions,15th Brigade
+C_15BDE,Lieut-Colonel Moorhead,1941-12-23,1942-01-15,assumed,wig09:300,h,appointed,the 15th Brigade
+C_15BDE,Colonel Challen,1942-01-15,1942-01-27,assumed,prasad:4844,h,,the 15th Indian Infantry Brigade
+C_15BDE,Challen,1942-01-27,1942-01-27,captured,kirby1:5638,m,unit from CMD_FIX (record's u empty/unresolved); fell into enemy hands,the brigade
+C_15BDE,Lieut.-Colonel C. E. Morrison,1942-01-27,,assumed,kirby1:5640,m,unit from CMD_FIX (record's u empty/unresolved),the column
+C_15BDE,Brig J. B. Coates,1942-02-08,,in_command,reconstructed/oob_1942-02-08.csv (K-fold: Brig; Percival: Lt-Col),h,stated as commanding at the chart date,
+C_15BDE,Challen,,,assumed,kirby1:5300,m,unit from CMD_FIX (record's u empty/unresolved); took over from Moorhead; the 15th Brigade by context; date not given; ended by an undated captured event,the brigade
+C_15BDE,Lieutenant-Colonel Moorhead,,,assumed,prasad:3927,h,'command ... was given to'; date not given,new 15th Indian Infantry Brigade
+C_18DIV,Maj-Gen M. B. Beckwith-Smith,1942-02-08,,in_command,reconstructed/oob_1942-02-08.csv,h,stated as commanding at the chart date,
+C_1HYDISF,The commanding officer,1941-12-08,1941-12-08,killed,prasad:2800,h,,1 Hyderabad State Infantry
+C_1MALAYABDE,Brig G. G. R. Williams,1941-12-07,,in_command,kirby/app10_oob.md (7 Dec 1941),h,stated as commanding at the chart date,
+C_1MALAYABDE,Brig G. G. R. Williams,1942-02-08,,in_command,reconstructed/oob_1942-02-08.csv,h,stated as commanding at the chart date,
+C_1_8PJB,the commanding officer,1941-12-12,1941-12-12,killed,kirby1:3699,h,,1/8th Punjab
+C_22AUSBDE,Brig H. B. Taylor,1941-12-07,,in_command,kirby/app10_oob.md (7 Dec 1941),h,stated as commanding at the chart date,
+C_22AUSBDE,Brig H. B. Taylor,1942-02-08,,in_command,reconstructed/oob_1942-02-08.csv,h,stated as commanding at the chart date,
+C_22AUSBDE,Brigadier A. L. Varley,,,assumed,kirby1:6857,h,had succeeded Brigadier Taylor; date not given; date not given,22nd Australian Brigade
+C_22BDE,Brig G. W. A. Painter,1941-12-07,1942-02-01,in_command,kirby/app10_oob.md (7 Dec 1941),h,stated as commanding at the chart date,
+C_22BDE,Painter,1942-02-01,1942-02-01,captured,kirby1:5790,h,forced to surrender,22nd Indian Brigade
+C_23FDCOY,the Commander,1941-12-11,1941-12-11,wounded,prasad:3054,h,"by Japanese machine-gun fire, mending the wires",23 Indian Field Company
+C_23FDCOY,the officer commanding 23rd Field Company S. & M.,1941-12-11,1941-12-11,killed,kirby1:3668,h,,23rd Field Company S. & M.
+C_27AUSBDE,Brig D. S. Maxwell,1941-12-07,,in_command,kirby/app10_oob.md (7 Dec 1941),h,stated as commanding at the chart date,
+C_27AUSBDE,Brig D. S. Maxwell,1942-02-08,,in_command,reconstructed/oob_1942-02-08.csv,h,stated as commanding at the chart date,
+C_28BDE,Brig W. St. J. Carpendale,1941-12-07,1941-12-23,in_command,kirby/app10_oob.md (7 Dec 1941),h,stated as commanding at the chart date,
+C_28BDE,Brigadier Carpendale,1941-12-14,1941-12-23,assumed,kirby1:3863,h,'had reverted to the command',28th Brigade
+C_28BDE,Lieut Colonel Selby,1941-12-23,,assumed,wig09:300,h,appointed,28th Brigade
+C_28BDE,Brigadier Selby,1942-01-02,,assumed,prasad:4157,m,"unit from CMD_FIX (record's u empty/unresolved); garble, probably 5/14 Punjab",9/14 Punjab
+C_28BDE,Brig W. R. Selby,1942-02-08,,in_command,reconstructed/oob_1942-02-08.csv,h,stated as commanding at the chart date,
+C_28BDE,Lt.-Col. Selby,,,assumed,perc:1571,h,date not given,the 28 Brigade
+C_2ESURREY,the commanding officer,1941-12-15,1941-12-15,killed,kirby1:3872,h,,2nd East Surrey
+C_2MALAYABDE,Brig F. H. Fraser,1941-12-07,,in_command,kirby/app10_oob.md (7 Dec 1941),h,stated as commanding at the chart date,
+C_2MALAYABDE,Brig F. H. Fraser,1942-02-08,,in_command,reconstructed/oob_1942-02-08.csv,h,stated as commanding at the chart date,
+C_2_12FF,the company commander,1941-12-08,1941-12-08,killed,prasad:2761,h,held up by swampy ground near Sausage Island,the reinforcing company of 2/12 Frontier Force Regiment
+C_2_18AIF,Lt-Col Varley,1942-02-08,,in_command,reconstructed/oob_1942-02-08.csv,h,stated as commanding at the chart date,
+C_2_19AIF,Maj Robertson,1942-02-08,,in_command,reconstructed/oob_1942-02-08.csv (a different Robertson from the 2/29th's Lt-Col Robertson killed 18 Jan),h,stated as commanding at the chart date,
+C_2_20AIF,Lt-Col Assheton,1942-02-08,,in_command,reconstructed/oob_1942-02-08.csv,h,stated as commanding at the chart date,
+C_2_26AIF,Lt-Col Oakes,1942-02-08,,in_command,reconstructed/oob_1942-02-08.csv,h,stated as commanding at the chart date,
+C_2_26AIF,Major R. F. Oakes,1942-02-09,,assumed,kirby1:6514,h,relieved Lieut.-Colonel A. H. Boyes; footnote,2/26th Battalion
+C_2_29AIF,Major 011iff,1942-01-18,1942-01-19,assumed,wig12:196,m,unit from CMD_FIX (record's u empty/unresolved); 'now in command'; OCR for Olliff,
+C_2_29AIF,Robertson,1942-01-18,1942-01-18,wounded,wig12:196,m,unit from CMD_FIX (record's u empty/unresolved); commander of the 2/29th battalion,
+C_2_29AIF,Robertson,1942-01-18,1942-01-18,killed,wig12:198,m,unit from CMD_FIX (record's u empty/unresolved); died half an hour later,
+C_2_29AIF,011iff,1942-01-19,1942-01-19,killed,wig12:385,m,unit from CMD_FIX (record's u empty/unresolved); killed in the battalion's withdrawal; Olliff,
+C_2_29AIF,Captain Maher,1942-01-19,,assumed,wig12:392,h,ended by an undated wounded event,the 2/29th Battalion
+C_2_29AIF,Lt-Col Pond,1942-02-08,,in_command,reconstructed/oob_1942-02-08.csv,h,stated as commanding at the chart date,
+C_2_29AIF,Captain Maher,,,wounded,wig12:707,m,unit from CMD_FIX (record's u empty/unresolved); shrapnel; day 21st or 22nd not fixed; date not given,
+C_2_29AIF,Captain Maher,,,killed,wig12:707,m,unit from CMD_FIX (record's u empty/unresolved); killed when a shell blew up his car; day 21st or 22nd not fixed; date not given,
+C_2_30AIF,Captain Morrison,1942-01-15,1942-02-09,assumed,wig11:552,m,unit from CMD_FIX (record's u empty/unresolved),Melville
+C_2_30AIF,Melville,1942-01-15,1942-01-15,wounded,wig11:552,m,unit from CMD_FIX (record's u empty/unresolved),Melville
+C_2_30AIF,Lt-Col Galleghan,1942-02-08,1942-02-09,in_command,reconstructed/oob_1942-02-08.csv,h,stated as commanding at the chart date,
+C_2_30AIF,Galleghan,1942-02-09,1942-02-09,relieved,kirby1:6512,h,sent to hospital by Maxwell during the afternoon,2/30th Battalion
+C_2_30AIF,Major G. E. Ramsay,1942-02-09,,assumed,kirby1:6512,h,ordered by Maxwell to take Galleghan's place,2/30th Battalion
+C_3_16PJB,Brigadier Moorhead,1942-01-15,1942-01-20,assumed,prasad:4844,h,resumed command,3/16 Punjab
+C_3_16PJB,Moorhead,1942-01-20,1942-01-20,killed,kirby1:5308,h,,3/16th Punjab
+C_3_16PJB,Moorhead,,,assumed,kirby1:5300,h,reverted at his own request; date not given; ended by an undated killed event,3/16th Punjab
+C_44BDE,Brig G. C. Ballentine,1942-02-08,,in_command,reconstructed/oob_1942-02-08.csv,h,stated as commanding at the chart date,
+C_45BDE,Colonel Anderson,1942-01-19,1942-01-20,assumed,kirby1:5325,m,unit from CMD_FIX (record's u empty/unresolved); temporarily; of the 2/29th,45th Brigade
+C_45BDE,his Brigade Major,1942-01-19,1942-01-20,assumed,prasad:5052,m,unit from CMD_FIX (record's u empty/unresolved); temporarily; Brigade Commander shell-shocked,Brigade Headquarters
+C_45BDE,Brigadier Duncan,1942-01-20,1942-01-20,killed,kirby1:5325,h,brigade by context,45th Brigade
+C_45BDE,Lt.-Col. Anderson A.I.F.,1942-01-20,,assumed,perc:2472,h,command of the force devolved,45 Indian Brigade
+C_4_9JAT,Lieut-Colonel Williams,,,killed,wig12:377,m,unit from CMD_FIX (record's u empty/unresolved); no day in text sentences; day not given; date not given,the Jats
+C_53BDE,Brig C. L. B. Duke,1942-02-08,,in_command,reconstructed/oob_1942-02-08.csv,h,stated as commanding at the chart date,
+C_54BDE,Brig E. H. W. Backhouse,1942-02-08,,in_command,reconstructed/oob_1942-02-08.csv,h,stated as commanding at the chart date,
+C_55BDE,Brig T. H. Massy-Beresford,1942-02-08,,in_command,reconstructed/oob_1942-02-08.csv,h,stated as commanding at the chart date,
+C_5_18GARH,The commanding officer,1942-01-16,1942-01-16,killed,prasad:4991,h,ran into a Japanese position,5/18 Royal Garhwal Rifles
+C_5_18GARH,the officer commanding the Garhwalis,1942-01-16,1942-01-16,killed,kirby1:5230,m,unit from CMD_FIX (record's u empty/unresolved); killed on reconnaissance,the Garhwalis
+C_65BTY,Lieutenant Ross,1942-01-19,,assumed,wig12:392,h,,the 65th Battery
+C_65BTY,Major Julius,1942-01-19,1942-01-19,wounded,wig12:349,h,mortally wounded,the 65th Battery
+C_6BDE,Brig W. O. Lay,1941-12-07,,in_command,kirby/app10_oob.md (7 Dec 1941),h,stated as commanding at the chart date,
+C_6NORF,Brigadier Duke,1942-01-29,,assumed,prasad:5629,h,on arrival at Singapore,"the original battalions, namely, 5 and 6 Norfolks and 2 Cambridgeshire"
+C_6_15BDE,Brigadier Moorhead,,,relieved,perc:2190,h,'in lieu of'; date not given,the 6/15 Indian Infantry Brigade
+C_6_15BDE,Col. Challen,,,assumed,perc:2190,h,took over; date not given,the 6/15 Indian Infantry Brigade
+C_6_15BDE,Lt.-Col. Coates,,,assumed,perc:3190,h,"appointed in place of Brigadier Challen, missing; date not given",6/15 Indian Infantry Brigade
+C_6_15BDE,Lt.-Col. Moorhead,,,assumed,perc:1571,h,all brigade commanders had become casualties; date not given; ended by an undated relieved event,the 6/15 Brigade
+C_7_6RAJ,the commanding officer,1942-01-16,1942-01-16,killed,kirby1:5233,m,unit from CMD_FIX (record's u empty/unresolved),the Rayputana Rifles
+C_8AUSDIV,Maj-Gen H. G. Bennett,1941-12-07,,in_command,kirby/app10_oob.md (7 Dec 1941),h,stated as commanding at the chart date,
+C_8BDE,Brig B. W. Key,1941-12-07,,in_command,kirby/app10_oob.md (7 Dec 1941),h,stated as commanding at the chart date,
+C_8BDE,Brig W. A. Trott,1942-02-08,,in_command,reconstructed/oob_1942-02-08.csv,h,stated as commanding at the chart date,
+C_8BDE,Brigadier Lay,,,assumed,perc:2190,h,appointed; returned to duty; date not given,the 8 Indian Infantry Brigade
+C_8BDE,Col. Trott,,,assumed,perc:3191,h,appointed to command; date not given,8 Indian Infantry Brigade
+C_9DIV,Maj-Gen A. E. Barstow,1941-12-07,1942-01-28,in_command,kirby/app10_oob.md (7 Dec 1941),h,stated as commanding at the chart date,
+C_9DIV,General Barstow,1942-01-28,1942-01-28,killed,kirby1:5771,m,unit from CMD_FIX (record's u empty/unresolved); Japanese found his body at the foot of the embankment; 9th Division commander,
+C_ABDA,Wavell,1941-12-29,,assumed,wig11:60,m,unit from CMD_FIX (record's u empty/unresolved); Churchill formally assigned the command to Wavell,the command
+C_ABDA,General Sir Archibald Wavell,1942-01-03,,assumed,prasad:3925,m,unit from CMD_FIX (record's u empty/unresolved); appointed Supreme Commander,the American-British-Dutch-Australian (ABDA) area
+C_ABDA,General Sir Archibald Wavell,1942-01-07,,assumed,perc:1756,h,arrived at Singapore to assume the appointment,Supreme Commander South West Pacific Command
+C_ASRB,Maj A. E. Saggers,1942-02-08,,in_command,reconstructed/oob_1942-02-08.csv,h,stated as commanding at the chart date,
+C_COASTAL,Brigadier Moorhead,1942-01-05,,assumed,kirby1:4734,m,"unit from CMD_FIX (record's u empty/unresolved); whole coastal area including Kuala Selangor, Batang Berjuntai, Rawang and Kapar",the coastal area
+C_DALFORCE,Lt-Col J. D. Dalley,1942-02-08,,in_command,reconstructed/oob_1942-02-08.csv,h,stated as commanding at the chart date,
+C_EASTFLEET,"The Commander-in-Chief, Eastern Fleet",1941-12-10,1941-12-10,killed,perc:1229,h,'was lost',Eastern Fleet
+C_EASTFLEET,Vice-Admiral Layton,1941-12-10,,assumed,wig08:219,h,,the Eastern Fleet
+C_EASTFLEET,Admiral Sir Tom Phillips,,,assumed,bp:914,h,'was taking over from Sir Geoffrey Layton as Commander-in-Chief'; date not given,Eastern Fleet
+C_EASTFLEET,Vice-Admiral Sir Geoffrey Layton,,,assumed,perc:1229,h,succeeded the lost Commander-in-Chief; date not given,Eastern Fleet
+C_EASTFORCE,Taylor,1942-01-19,,assumed,wig13:32,h,'to be commanded by Taylor',Eastforce
+C_FEC,Lt.-Gen. Sir Henry Pownall,1941-12-23,,assumed,perc:1755,h,arrived to succeed Air Chief Marshal Sir Robert Brooke Popham,Commander-in-Chief Far East
+C_FEC,Air Chief Marshal Sir Robert Brooke-Popham,1941-12-27,1941-12-27,relieved,prasad:3923,m,unit from CMD_FIX (record's u empty/unresolved),"Gommander-in-Chief, Far East"
+C_FEC,Lieut.-General Sir Henry Pownall,1941-12-27,,assumed,kirby1:4239,m,unit from CMD_FIX (record's u empty/unresolved); took over from Air Chief Marshal Sir Robert Brooke-Popham four days after 23rd December,the Far East
+C_IIICORPS,Lt-Gen Sir Lewis Heath,1941-12-07,,in_command,kirby/app10_oob.md (7 Dec 1941),h,stated as commanding at the chart date,
+C_IIICORPS,Heath,1942-01-14,,assumed,prasad:4796,m,unit from CMD_FIX (record's u empty/unresolved),south and east Johore
+C_KROHCOL,Heath,1941-12-12,1941-12-14,assumed,kirby1:3812,h,took over direct command of Krohcol and responsibility for the Kroh—Baling road,Krohcol
+C_KROHCOL,the Commander 3 Indian Corps,1941-12-12,1941-12-14,assumed,perc:1399,h,took over direct command from the Commander 13 Indian Division,Krohcol
+C_KROHCOL,Brigadier Paris,1941-12-14,,assumed,wig09:84,h,Heath handed over command of the column,Krohcol
+C_KROHCOL,the Commander 12 Indian Infantry Brigade,1941-12-14,,assumed,perc:1400,h,,Krohcol
+C_LOC,Brig R. G. Moir,1941-12-07,1942-01-05,in_command,kirby/app10_oob.md (7 Dec 1941),h,stated as commanding at the chart date,
+C_LOC,Brigadier Moir,1942-01-05,1942-01-05,relieved,kirby1:4730,m,unit from CMD_FIX (record's u empty/unresolved),Brigadier Moir's force
+C_MALAYA,Lt-Gen A. E. Percival,1941-12-07,,in_command,kirby/app10_oob.md (7 Dec 1941),h,stated as commanding at the chart date,
+C_MALAYA,General Percival,1942-01-31,,assumed,kirby1:6176,m,unit from CMD_FIX (record's u empty/unresolved); operational command; gist read as 31st,all troops on the island
+C_MALAYA,"the G.O.C., Malaya",,,assumed,perc:3145,m,"unit from CMD_FIX (record's u empty/unresolved); duties passed from the Commander, Singapore Fortress to the G.O.C., Malaya; date not given",Martial Law Administrator
+C_NORTHAREA,Lt-Gen Sir Lewis Heath,1942-02-08,1942-02-11,in_command,reconstructed/oob_1942-02-08.csv,h,stated as commanding at the chart date,
+C_NORTHAREA,III Indian Corps,1942-02-11,,assumed,prasad:6309,h,took over command of all troops as far left as the Bukit Timah Road inclusive,the Northern Area
+C_PENANG,Brig C. A. Lyon,1941-12-07,,in_command,kirby/app10_oob.md (7 Dec 1941),h,stated as commanding at the chart date,
+C_RAF,Air Vice-Marshal P. C. Maltby,1942-02-10,,assumed,kirby1:6630,m,unit from CMD_FIX (record's u empty/unresolved); placed in command by Wavell,all the British and Commonwealth air forces in Java and Sumatra
+C_RNSING,Rear-Admiral Spooner,1942-01-05,,assumed,perc:1754,h,,Senior Naval Officer at Singapore
+C_RNSING,Rear-Admiral Spooner,,,assumed,wig11:122,m,"unit from CMD_FIX (record's u empty/unresolved); Admiral Layton transferred to Batavia, leaving Spooner in local command; date not given",the small British naval force remaining at Singapore
+C_SARAWAK,Lt-Col C. M. Lane,1941-12-07,,in_command,kirby/app10_oob.md (7 Dec 1941); Percival prints C. W. Lane,h,stated as commanding at the chart date,
+C_SINGFORT,Maj-Gen F. Keith Simmons,1941-12-07,,in_command,kirby/app10_oob.md (7 Dec 1941),h,stated as commanding at the chart date,
+C_SINGFORT,Maj-Gen F. Keith Simmons,1942-02-08,,in_command,reconstructed/oob_1942-02-08.csv,h,stated as commanding at the chart date,
+C_SSVF,Col Grimwood,1942-02-08,,in_command,reconstructed/oob_1942-02-08.csv,h,stated as commanding at the chart date,
+C_WESTAREA,Maj-Gen H. G. Bennett,1942-02-08,,in_command,reconstructed/oob_1942-02-08.csv,h,stated as commanding at the chart date,
+C_WESTFORCE,Gordon Bennett,1942-01-14,,assumed,prasad:4796,m,unit from CMD_FIX (record's u empty/unresolved),the forward area
+C_XBN,Lt-Col Boyes,1942-02-08,1942-02-11,in_command,reconstructed/oob_1942-02-08.csv,h,stated as commanding at the chart date,
+C_XBN,Boyes,1942-02-09,1942-02-11,assumed,kirby1:6515,h,battalion forming in Singapore from disbanded administrative units,X’ Battalion
+C_XBN,Colonel Boyes,1942-02-11,1942-02-11,killed,kirby1:6727,h,,‘X’ Battalion
+J_114INF,Col Hisashi Kohisa,1941-12-08,,in_command,prasad/appH_japanese_units.md,h,stated as commanding at the chart date,
+J_11INF,Col Watanabe,1941-12-08,,in_command,kirby/app15.md (8 Dec 1941),h,stated as commanding at the chart date,
+J_124INF,Col Meinosuke Oka,1941-12-08,,in_command,prasad/appH_japanese_units.md (Borneo),h,stated as commanding at the chart date,
+J_18DIV,Lt-Gen R. Mutaguchi,1941-12-08,,in_command,kirby/app15.md (8 Dec 1941),h,stated as commanding at the chart date,
+J_21BDE,Maj-Gen E. Sugiura,1941-12-08,,in_command,kirby/app15.md (8 Dec 1941),h,stated as commanding at the chart date,
+J_21INF,Col Harada,1941-12-08,,in_command,kirby/app15.md (8 Dec 1941),h,stated as commanding at the chart date,
+J_23BDE,Maj-Gen H. Takumi,1941-12-08,,in_command,kirby/app15.md (8 Dec 1941),h,stated as commanding at the chart date,
+J_25ARMY,SOSAKU SUZUKI,1941-11-06,,assumed,jm54:176,h,appointed chief of staff; date 1941-11-06,the 25th Army
+J_25ARMY,TOMOYUKI YAMASHITA,1941-11-06,,assumed,jm54:176,h,appointed commander; date 1941-11-06,the 25th Army
+J_25ARMY,Lt-Gen T. Yamashita,1941-12-08,,in_command,kirby/app15.md (8 Dec 1941),h,stated as commanding at the chart date,
+J_35BDE,Maj-Gen K. Kawaguchi,1941-12-08,,in_command,kirby/app15.md (8 Dec 1941) (Borneo),h,stated as commanding at the chart date,
+J_3AIR,Lt-Gen Michio Sugawara,1941-12-08,,in_command,prasad/appH_japanese_units.md,h,stated as commanding at the chart date,
+J_3GDS,Col Yoshio Oinuma,1941-12-08,,in_command,prasad/appH_japanese_units.md (guard duty in French Indo-China),h,stated as commanding at the chart date,
+J_41INF,Col Okabe,1941-12-08,,in_command,kirby/app15.md (8 Dec 1941),h,stated as commanding at the chart date,
+J_42INF,Col Ando,1941-12-08,,in_command,kirby/app15.md (8 Dec 1941),h,stated as commanding at the chart date,
+J_4GDS,Col Kunishi (Prasad: Kokushi),1941-12-08,,in_command,kirby/app15.md (8 Dec 1941); prasad/appH_japanese_units.md,h,stated as commanding at the chart date,
+J_55INF,Col Koba,1941-12-08,,in_command,kirby/app15.md (8 Dec 1941),h,stated as commanding at the chart date,
+J_56INF,Col Nasu,1941-12-08,,in_command,kirby/app15.md (8 Dec 1941),h,stated as commanding at the chart date,
+J_5DIV,Lt-Gen T. Matsui,1941-12-08,,in_command,kirby/app15.md (8 Dec 1941),h,stated as commanding at the chart date,
+J_5GDS,Col Iwaguro (Prasad: Iwakuro),1941-12-08,,in_command,kirby/app15.md (8 Dec 1941); prasad/appH_japanese_units.md,h,stated as commanding at the chart date,
+J_9BDE,Maj-Gen S. Kawamura,1941-12-08,,in_command,kirby/app15.md (8 Dec 1941),h,stated as commanding at the chart date,
+J_ARMYXING,The commander of the engineer unit of the tank group,,,assumed,jm54:759,m,unit from CMD_FIX (record's u empty/unresolved); took charge of the river crossing for rear and mobile units; date not given,the engineer unit for the river crossing
+J_GDSINFGP,Maj-Gen Takashi Kobayashi,1941-12-08,,in_command,prasad/appH_japanese_units.md,h,stated as commanding at the chart date,
+J_IGD,Lt-Gen T. Nishimura,1941-12-08,,in_command,kirby/app15.md (8 Dec 1941),h,stated as commanding at the chart date,
+J_SOUTHERN,Gen Hisaichi Terauchi,1941-12-08,,in_command,prasad/appH_japanese_units.md,h,stated as commanding at the chart date,
