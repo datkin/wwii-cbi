@@ -118,3 +118,4 @@ python3 -I extract/test_full_seg.py           # pilot ids preserved, gold citati
 
   Kirby recall is low because kir05 holds part of that slice and hasn't run yet.
 - Prasad batches left 55–64 "name not verbatim" warnings each. From jma03 on, every worker prompt carries a coordinator addendum on names: cite the antecedent sentence; fix every name-not-verbatim warning, never leave it; put clarifications in `note`. The batches without the addendum are kir04, pra04, pra05, per03, wgm03, wgm04, jma01 and jma02.
+- **Kirby OCR digit "g".** The djvu OCR prints several digits as "g": 9 ("gth" = 9th, and "goth" = 9th in ch. XI), 3 ("grd" = 3rd), and 4 ("gend" = 42nd, "gist" = 41st). In ch. XIV–XV, "goth" may also be the 30th. Workers chose by context: kir01 read the 9th, kir03 the 30th. resolve.py must check every Kirby record with `ocr:1` whose `raw` holds "g" against the chronology from the other sources before using its date.
