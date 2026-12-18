@@ -3,6 +3,8 @@
 Format and method: the usage-budget skill (datkin/ai-resources, plugins/multi-session-orchestrator/skills/usage-budget).
 Newest first; keep ~50 lines.
 
+- 2026-12-18T14:50Z u=0.32 reset=Sun04:00Z H=13.2 N=2 F=3.64%/h k=$17.7/% A=$32.2/h S=$26.7/h → HOLD
+  (S1h=$41.7, above 1.2·A, with 3 extraction workers plus the prototype agent. u is stale (13:58Z reading). Action: the extraction drops to 2 concurrent Sonnet workers.)
 - 2026-12-18T13:58Z u=0.32 reset=Sun04:00Z H=14.0 N=2 F=3.43%/h k=$17.7/% A=$30.3/h S=$15.4/h → OPEN
   (k reused from ledger. S from 37 results 11:35–13:52Z /3h, so slightly understated (process restarted 11:34). Plan: full extraction at ≤3 concurrent Sonnet workers; recheck hourly.)
 - 2026-12-18T12:05Z u=0.30 reset=Sun04:00Z H=15.9 N=2 F=3.14%/h k=$17.7/% A=$27.7/h S=$10.0/h → OPEN
