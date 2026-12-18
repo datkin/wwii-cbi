@@ -1,0 +1,17 @@
+# JM-107 page 059 (image 059.tif)
+
+Chart No. 5a
+Task Organization of the Malay Force
+9 - 28 Jan 1942
+
+| Units and Unit Commanders | Composition | Principle Mission |
+|---|---|---|
+| Unit directly under the cmdr (V. Adm J. Ozawa, C in C of So Exped Fleet) | Chokai (CA) and DesDiv 12 (Shirakumo and Murakumo) | Support of overall operations |
+| Main Force (V. Adm T. Kurita, Cmdr of CruDiv 7) [Escort Gp (Cmdr of CruDiv 7)] | CruDiv 7 (Kumano, Suzuya, Mikuma and Mogami), DesDiv 19 (Ayanami, Isonami and Uranami) and Yura (CL) (after 21 January) | 1. Attacks on enemy surface craft. 2. Indirect escort of convoys. 3. Aid the establishment of supply base of the Base Forces and the establishment of seaplane base of 2d Air Unit |
+| [1st Escort Gp (Cmdr of DesRon 3)] Unit directly under the cmdr (Cmdr of DesRon 3) | Sendai (CL) and DesDiv 19 (Shikinami) | (missions 1-3 below apply to the 1st Escort Gp units) |
+| Support for AM Unit (Cmdr, DesDiv 11) | DesDiv 11 (Hatsuyuki and Shirayuki) and 11th SC Div (Nos. 7, 8, 9) | 1. Escort of the convoy (11 transports) carrying the main body of 18th Div to Singora. 2. Escort of Army air units (on two transports) from Singora to Endau. 3. Support of the operations of Anambas Base Force |
+| AM Unit (Cmdr of 1st AM Div, under cmdr of DesDiv 11) | 1st AM Div (Nos. 1, 2, 3, 4, 5), Rumoi Maru (XAM), Otowa Maru (XAM), and four converted picket boats | (as above) |
+| Direct Escort Unit (Cmdr of DesDiv 20 under cmdr of DesDiv 11) | DesDiv 20 (Yugiri, Asagiri and Amagiri) and Fubuki (DD) | (as above) |
+
+[page is printed rotated 90 degrees; mission cells for the 1st Escort Gp span its rows]
+52

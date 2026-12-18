@@ -1,0 +1,52 @@
+# JM-107 page 071 (image 071.tif)
+
+[left column]
+Base Forces, Japanese
+    Borneo: 30
+    9th: 9; 36; 50; units assigned, Chart 6, 60
+    11th Spec: 36
+Batavia: 16th Army to, 59
+Batu Phat: 56; 60
+Borneo: 1; key points around reconnoitered, 27; Kawaguchi Det to, 30; 35
+Burma: 3; assigned invasion strength, 5
+
+Camau Point: 35; 36
+Camranh Bay: 15; 22; Phase II Landing Force assembles at, 35; warships return to 37; 39; 48; 49; 51; 55; 56; naval forces return to, 57; 1st Escort Unit returns to, 58
+Camranh Bay Coaling Stn: 2
+Camranh Bay Water Supply Depot: 3
+Canberra Maru, Japanese transport: arrives at Endau, 57
+Carrier Division, Japanese
+    4th: 55; leaves Camranh Bay, 56; returns to Camranh Bay, 58
+Chokai, Japanese cruiser: 9; FF, Malay Force, 17; advs sth of Gulf of Thailand, 19; moves toward Camranh Bay, 21; to support Phase II landings, 35; 36; 44; 48; 51; 55; 56; 59; moves to S'pore, 60
+Chosa Maru, Japanese minelayer: to lay mines off Api Pt, 11; turns back, 15
+Chumphon: 9; Japanese land at, 20
+Cruiser Divisions, Japanese
+    4th: 17
+    7th: 4; 9; escorts 1st wave troops, 25th Army, 17; moves toward Camranh Bay, 21; 45; assigned support Opn "S", 51; 55; leaves Camranh Bay, 56; arrives Anambas Is, 58
+
+[right column]
+Decision to go to war: 11
+Destroyer Divisions, Japanese
+    4th: left Mako, 17; to sweep waters for Phase II Landing Force, 35
+    5th: 44
+    6th: left Mako, 17
+    8th: 44; 45
+    11th: leaves Samah, 17; 45; 57; moves to S'pore, 60
+    12th: escort to Borneo, 30; 44; 48; moves to S'pore, 60
+    19th: arrives off Kota Bharu, 20; escort to Malaya, 30; 44; 45; assigned support Opn "S", 51; returns to Camranh Bay, 58, moves to S'pore, 60
+    20th: escorts convoy to Malaya, 30; escorts 18th Div to Singora, then proceeds to Endau, 57
+    22d: 44
+Destroyer Squadrons, Japanese
+    3d: 4; 5; 8; 10; at Kota Bharu, 20; moves toward Camranh Bay, 21; 55; leaves Camranh Bay, 56; ordered support opn clearing S'pore & Johore Straits, 59; moved to S'pore, 60
+    5th: 44; 45; returned to Formosa, 48
+Detachments, Japanese
+    Kawaguchi: to Borneo, 30
+    Takumi: 35; occupies Kuala Krai, 38; occupies Kuantan, 42
+    Uno (15th Army): left Saint Jacques, 17
+Divisions, Japanese
+    Imperial Guard: 5
+    5th: 5; to Malaya, 30
+    18th: 5; to Malaya, 30; 50; 51; to land at Singora, 56; 57
+    33d: 5; to land at Saigon, 44
+
+64

@@ -1,0 +1,17 @@
+# JM-107 page 020 (image 020.tif)
+
+[page printed rotated 90 degrees]
+
+Chart No. 1b
+
+| Units and Unit Commanders | Composition | Principle Mission |
+|---|---|---|
+| 1st Air Gp (R. Adm S. Matsunaga, Cmdr 22d Air Flot) | 22d Flot ((Mihoro Air Gp, Genzan Air Gp, Hakaze (DD) and Fujikawa Maru (AK)), Det, 21st Air Flot (Main body of Kanoya Air Gp with 27 land-based atk planes)) | 1. Attack hostile aircraft and vessels. 2. Search and reconnaissance. 3. Protect anchorages at Singora and Patani from enemy air raids. 4. Provide air cover for convoys on high sea. 5. Air patrol over air bases against enemy air raids |
+| 2d Air Gp (R. Adm O. Imamura, Cmdr of 12th Seaplane Tender Div) | AV Div 12 ((Kamikawa Maru (XAV) and Sagara Maru (XAV) (XAV)) and Sanyo Maru (XAV) (18 Ohsa-planes [sic?] and five 0-type recon seaplanes)) | 1. Provide air cover for convoys. Protect the anchorages at Singora and Patani from enemy air raids. 2. Establish a seaplane base at Singora. |
+| Base Force (R. Adm K. Hiraoka, Cmdr of 9th Base Force) | Base Force 9 ((Gd Unit 91 (less 1 1/2 land def plat), Comm Unit 91, Hatsutaka (CM), Nojima Maru (AF), Eiko Maru (XFG), and SC Div 91 (Choko Maru and Shohan Maru (XYN)), No. 7 and No. 12 [illeg]) | 1. Indirect escort of convoys. 2. Establish beachhead at Singora (a supplementary beachhead at Patani, if desirable) 3. Aid in establishing seaplane base at Singora. |
+| Submarine Force (Cmdr of 4th Submarine Squadron): 4th Submarine Sq (R. Adm S. Yoshitomi, Cmdr SubRon 4) | SubRon 4 ((FF Kinu (CL), SubDiv 18 (I-53, 54 and 55), SubDiv 19 (I-56, 57 and 58), SubDiv 21 (RO-33 and 34), and Nagoya Maru), SubDiv 13 (I-121 and 122)) | 1. Attack enemy warships coming northward from Singapore area. 2. Lay mines in Singapore Strait 3. Reconnaissance |
+| Submarine Force: 5th Submarine Sq (R. Adm T. Daigo, Cmdr SubRon 5) | SubRon 5 (FF Yura (CL), SubDiv 29 (I-64 and 62), SubDiv 30 (I-65 and 66), and Rio De Janeiro Maru (XAS)) | (same as above) |
+
+[reading note: the Submarine Force row's mission text spans both submarine squadron rows]
+
+13
