@@ -96,7 +96,7 @@ def norm(s: str) -> str:
 
 # ---------------------------------------------------------------- dates in the text
 
-MONTHS = r"(?:January|Jan\.?|February|Feb\.?|December|Dec\.?)"
+MONTHS = r"(?:September|Sept?\.?|October|Oct\.?|November|Nov\.?|December|Dec\.?|January|Jan\.?|February|Feb\.?|March|Mar\.?)"
 _ORD_WORDS = ["first", "second", "third", "fourth", "fifth", "sixth", "seventh", "eighth", "ninth", "tenth",
               "eleventh", "twelfth", "thirteenth", "fourteenth", "fifteenth", "sixteenth", "seventeenth",
               "eighteenth", "nineteenth", "twentieth"]
