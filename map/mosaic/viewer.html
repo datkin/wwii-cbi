@@ -12,16 +12,22 @@
  .sheetlbl span{display:inline-block;transform:translate(-50%,-50%);font:600 12px system-ui,sans-serif;color:#5b2a86;white-space:nowrap;text-align:center;text-shadow:0 0 3px #fff,0 0 3px #fff}
  #panel{position:absolute;z-index:1000;top:10px;right:10px;background:#fffffff2;padding:10px 12px;border-radius:6px;
         box-shadow:0 1px 4px #0004;max-width:300px}
+ #panel.collapsed{padding:0} #panel.collapsed > :not(#tog){display:none}
+ #tog{float:right;margin:-4px -6px 0 8px;border:0;background:none;font:600 13px system-ui,sans-serif;cursor:pointer;color:#333;padding:4px 6px}
+ #panel.collapsed #tog{float:none;margin:0;padding:7px 10px}
  #panel h3{margin:0 0 6px;font-size:14px} #panel label{display:block;margin:4px 0}
  #panel fieldset{border:1px solid #ccc;border-radius:4px;margin:6px 0;padding:4px 8px}
  #panel legend{font-size:12px;color:#444}
  .note{color:#555;font-size:12px} .warn{color:#8a4b00}
+ /* packed tiles are canvases: overlap by 1px so overzoomed tiles show no hairline seams */
+ .mosaic canvas.leaflet-tile{width:257px!important;height:257px!important}
 </style></head><body>
 <div id="map"></div>
-<div id="panel">
+<div id="panel" class="collapsed">
+ <button id="tog" aria-expanded="false" title="Show or hide map options">&#9776; Map</button>
  <h3>Malaya 1941&ndash;42: HIND 1076 mosaic</h3>
  <fieldset><legend>Period map</legend>
-  <label><input type="radio" name="src" value="tiles" id="srcT"> Full tile pyramid (25 m sheets, z6&ndash;12)</label>
+  <label><input type="radio" name="src" value="tiles" id="srcT"> Tiles (<span id="tz">z6&ndash;12</span>)</label>
   <label><input type="radio" name="src" value="preview" id="srcP" checked> Single preview image</label>
   <div id="srcnote" class="note"></div>
  </fieldset>
@@ -34,7 +40,10 @@
 // Paths: the preview and basemap sit beside this page when published; in the repo the basemap is in ../viewer/
 // and the tiles in ../../cache/maps/tiles/ (serve the repo root with any static server). ?tiles=<url> overrides.
 const q = new URLSearchParams(location.search);
-const TILE_ROOT = q.get('tiles') || '../../cache/maps/tiles';
+let TILE_ROOT = q.get('tiles') || 'tiles';
+const tog = document.getElementById('tog'), panel = document.getElementById('panel');
+tog.onclick = () => { const c = panel.classList.toggle('collapsed');
+  tog.setAttribute('aria-expanded', String(!c)); tog.innerHTML = c ? '&#9776; Map' : '&times;'; };
 const map = L.map('map', {zoomSnap: 0.5, minZoom: 5, maxZoom: 14}).setView([4.3, 101.8], 7);
 map.attributionControl.addAttribution('Period map: HIND 1076 (Survey of India edn of GSGS 4218, 1944&ndash;45), ANU Map Collection, copyright expired; 2A stand-in: AMS L509 NB 47-3 (1964) | Reference: Natural Earth');
 map.createPane('base'); map.getPane('base').style.zIndex = 450;
@@ -47,7 +56,7 @@ function useSource(s) {
   current = s === 'tiles' ? tiles : preview;
   if (current) { current.setOpacity(opacity()); current.addTo(map); }
   srcnote.textContent = s === 'tiles'
-    ? (tiles ? 'Tiles from ' + TILE_ROOT + ' (overzoomed beyond z12).' : 'Tiles not reachable here.')
+    ? (tiles ? `Tiles to z${tiles.options.maxNativeZoom} (~${Math.round(40075016*Math.cos(4.5*Math.PI/180)/256/2**tiles.options.maxNativeZoom)} m/px), overzoomed beyond.` : 'Tiles not reachable here.')
     : (meta ? `Preview: ${meta.size[0]}\u00d7${meta.size[1]} px at ${meta.res} m/px, ${meta.mb} MB.` : '');
 }
 document.querySelectorAll('input[name=src]').forEach(r => r.onchange = e => useSource(e.target.value));
@@ -72,12 +81,35 @@ fetch('preview.json').then(r => r.json()).then(m => {
     'features join across sheet edges within ~25 m (median), worst seen 330 m. A ~300 m no-data strip separates 2A from 2E (datum difference).';
   map.fitBounds(m.bounds_wgs84, {padding: [10, 10]});
   // probe for the tile pyramid; fall back to the preview if absent
-  fetch(TILE_ROOT + '/tiles.json').then(r => { if (!r.ok) throw 0; return r.json(); }).then(t => {
-    tiles = L.tileLayer(TILE_ROOT + '/{z}/{x}/{y}.webp', {minZoom: 5, maxZoom: 14, minNativeZoom: t.zmin, maxNativeZoom: t.zmax,
-                                                         bounds: t.bounds_wgs84, opacity: opacity(), className: 'mosaic'});
+  const probe = u => fetch(u + '/tiles.json').then(r => { if (!r.ok) throw 0; return r.json(); }).then(t => (TILE_ROOT = u, t));
+  const dirLayer = t => L.tileLayer(TILE_ROOT + '/{z}/{x}/{y}.webp', {minZoom: 5, maxZoom: 14, minNativeZoom: t.zmin,
+      maxNativeZoom: t.zmax, bounds: t.bounds_wgs84, opacity: opacity(), className: 'mosaic'});
+  // Packed pyramid (tilepack.json + tp_*.webp sprite sheets, see map/pack_tiles.py): tiles are cut out onto canvases.
+  const packLayer = t => {
+    const bufs = {};
+    const bundle = i => bufs[i] || (bufs[i] = new Promise((ok, no) => {
+      const im = new Image(); im.onload = () => ok(im); im.onerror = no; im.src = t.bundles[i].file; }));
+    const Pack = L.GridLayer.extend({createTile(c, done) {
+      const cv = document.createElement('canvas'); cv.width = cv.height = t.tile_size;
+      const e = t.index[c.z + '/' + c.x + '/' + c.y];
+      if (!e) { setTimeout(() => done(null, cv), 0); return cv; }
+      const s = t.tile_size;
+      bundle(e[0]).then(im => { cv.getContext('2d').drawImage(im, e[1] * s, e[2] * s, s, s, 0, 0, s, s); done(null, cv); },
+                        err => done(err || new Error('tile'), cv));
+      return cv; }});
+    return new Pack({minZoom: 5, maxZoom: 14, minNativeZoom: t.zmin, maxNativeZoom: t.zmax, bounds: t.bounds_wgs84,
+                     opacity: opacity(), className: 'mosaic', tileSize: t.tile_size});
+  };
+  const ready = t => {
+    document.getElementById('tz').textContent = `z${t.zmin}\u2013${t.zmax}`;
     document.getElementById('srcT').checked = q.get('src') !== 'preview';
     useSource(document.getElementById('srcT').checked ? 'tiles' : 'preview');
-  }).catch(() => { document.getElementById('srcT').disabled = true; useSource('preview'); });
+  };
+  probe(TILE_ROOT).catch(() => q.get('tiles') ? Promise.reject() : probe('../../cache/maps/tiles'))
+    .then(t => { tiles = dirLayer(t); ready(t); })
+    .catch(() => fetch('tilepack.json').then(r => { if (!r.ok) throw 0; return r.json(); })
+      .then(t => { TILE_ROOT = 'tilepack'; tiles = packLayer(t); ready(t); }))
+    .catch(() => { document.getElementById('srcT').disabled = true; useSource('preview'); });
 });
 
 const base = L.layerGroup();

@@ -262,3 +262,9 @@ The numbering scheme was checked against the known sheets Penang 2I, Kuala Lipis
 | 3 | Kroh / the Ledge | 2I/8 or 2J/5 (border) | 5.70N 101.0E |
 | 3 | Gurun | 2I/2 | 5.82N 100.47E |
 | 3 | Kuantan | 3D/1, 3D/2 | 3.8N 103.2–103.33E |
+
+**Received 2026-12-18:** NLA nla.obj-257424152 is HIND 1035 sheet 3B/2 "Sungkai", 4th edn 1945. It covers Trolak, Kampong Slim, Slim River Bridge and the Klapa Bali, Tilau and Cluny estates. The sheet number derived above was correct. Two downloads are kept in cache/maps/nla_raw/257424152/ (not in git):
+- **JPG:** 3875×5000 at 150 dpi, about 8 m/px on the ground, 7.6 MB.
+- **TIF:** 12188×15728 at 600 dpi, about 2 m/px, 575 MB raw.
+
+The JPG is enough for terrain classes, roads, milestones and most names. The TIF adds legible rubber hatching, small estate names and tracks. **Policy:** JPGs for the other sheets; the TIF only for a sheet that needs close reading.
