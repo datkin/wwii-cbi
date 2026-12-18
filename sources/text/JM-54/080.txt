@@ -1,0 +1,20 @@
+# JM-54 page 080 (image 080.tif)
+[hw: 74]  [hw page no. 65]
+
+[map: railway transportation capacity diagram (military and commuting trains per day on the railway lines). Legend: "Military = Military trains; commuting = Commuting trains; ( ) = Figures in ( ) shows number of trains". Labels, north to south along a vertical trunk line:]
+[map label: CHENGKIANG]
+[map label: (KOCHIU) KOKIUCHANG]  [map label: commuting (1)]
+[map label: UBON]
+[map label: Military (2) commuting (1-2)]   [west of trunk, north]
+[map label: BANGKOK]  [map label: Military (3-4) commuting (1)]
+[map label: PHOM PENH]
+[map label: Military (2-3) commuting (1) (HAAD YAI) HAT YAI]
+[map label: Military (3)]
+[map label: SHINGORA]
+[map label: Military (2-3)]
+[map label: KOTA BHARU]
+[map label: Military (5-6)]
+[map label: (SUNGEI) (PATTANI) SUNGKEI PATANI]
+[map label: TAIPING]
+
+The railway unit, following the occupation of KUALA LUMPUR by the Army, took charge of the railway factories in the area and commenced repairing railway equipments.
