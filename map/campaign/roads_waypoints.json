@@ -319,5 +319,503 @@
     "Port Swettenham"
    ]
   ]
+ },
+ "trunk_north": {
+  "desc": "Trunk road north: Sadao - Bukit Kayu Hitam - Jitra - Alor Star - Gurun - Sungei Patani - Bukit Mertajam - Prai - Nibong Tebal - Parit Buntar - Bagan Serai - Taiping - Kuala Kangsar - Ipoh - Kampar - Tapah.",
+  "waypoints": [
+   [
+    6.64,
+    100.42,
+    "Sadao"
+   ],
+   [
+    6.51,
+    100.42,
+    "Bukit Kayu Hitam"
+   ],
+   [
+    6.264,
+    100.425,
+    "Jitra"
+   ],
+   [
+    6.118,
+    100.369,
+    "Alor Star"
+   ],
+   [
+    5.82,
+    100.477,
+    "Gurun"
+   ],
+   [
+    5.65,
+    100.5,
+    "Sungei Patani"
+   ],
+   [
+    5.358,
+    100.463,
+    "Bukit Mertajam"
+   ],
+   [
+    5.375,
+    100.4,
+    "Prai"
+   ],
+   [
+    5.165,
+    100.48,
+    "Nibong Tebal"
+   ],
+   [
+    5.12,
+    100.49,
+    "Parit Buntar"
+   ],
+   [
+    5.01,
+    100.53,
+    "Bagan Serai"
+   ],
+   [
+    4.85,
+    100.74,
+    "Taiping"
+   ],
+   [
+    4.767,
+    100.933,
+    "Kuala Kangsar"
+   ],
+   [
+    4.825,
+    101.072,
+    "Sungei Siput"
+   ],
+   [
+    4.713,
+    101.115,
+    "Chemor"
+   ],
+   [
+    4.597,
+    101.09,
+    "Ipoh"
+   ],
+   [
+    4.313,
+    101.153,
+    "Kampar"
+   ],
+   [
+    4.197,
+    101.262,
+    "Tapah"
+   ]
+  ]
+ },
+ "trunk_johore": {
+  "desc": "Trunk road Labis - Yong Peng - Ayer Hitam - Kulai (telegraph-line road) - Johore Bahru - Causeway - Woodlands - Bukit Timah - Singapore.",
+  "waypoints": [
+   [
+    2.385,
+    103.02,
+    "Labis"
+   ],
+   [
+    2.01,
+    103.06,
+    "Yong Peng"
+   ],
+   [
+    1.917,
+    103.192,
+    "Ayer Hitam"
+   ],
+   [
+    1.667,
+    103.6,
+    "Kulai"
+   ],
+   [
+    1.46,
+    103.76,
+    "Johore Bahru"
+   ],
+   [
+    1.436,
+    103.777,
+    "Woodlands"
+   ],
+   [
+    1.335,
+    103.795,
+    "Bukit Timah"
+   ],
+   [
+    1.29,
+    103.85,
+    "Singapore"
+   ]
+  ]
+ },
+ "kroh_road": {
+  "desc": "Kroh road: Patani - Yala - Betong - Kroh - Grik - Lenggong - Kuala Kangsar.",
+  "waypoints": [
+   [
+    6.87,
+    101.25,
+    "Patani"
+   ],
+   [
+    6.54,
+    101.28,
+    "Yala"
+   ],
+   [
+    5.773,
+    101.071,
+    "Betong"
+   ],
+   [
+    5.712,
+    100.993,
+    "Kroh"
+   ],
+   [
+    5.417,
+    101.133,
+    "Grik"
+   ],
+   [
+    5.068,
+    100.972,
+    "Lenggong"
+   ],
+   [
+    4.767,
+    100.933,
+    "Kuala Kangsar"
+   ]
+  ]
+ },
+ "kelantan_road": {
+  "desc": "Kelantan: Kota Bharu - Tanah Merah - Kuala Krai by road; Kuala Krai - Gua Musang - Kuala Lipis - Jerantut - Temerloh by the railway ink (no road).",
+  "waypoints": [
+   [
+    6.13,
+    102.24,
+    "Kota Bharu"
+   ],
+   [
+    6.045,
+    102.14,
+    "Pasir Mas"
+   ],
+   [
+    5.81,
+    102.15,
+    "Tanah Merah"
+   ],
+   [
+    5.533,
+    102.2,
+    "Kuala Krai"
+   ],
+   [
+    5.402,
+    102.23,
+    "Manek Urai",
+    "rail"
+   ],
+   [
+    5.37,
+    102.01,
+    "Dabong",
+    "rail"
+   ],
+   [
+    5.15,
+    102.03,
+    "Bertam",
+    "rail"
+   ],
+   [
+    4.88,
+    101.97,
+    "Gua Musang",
+    "rail"
+   ],
+   [
+    4.184,
+    102.054,
+    "Kuala Lipis",
+    "rail"
+   ],
+   [
+    3.94,
+    102.36,
+    "Jerantut",
+    "rail"
+   ],
+   [
+    3.45,
+    102.42,
+    "Temerloh",
+    "rail"
+   ]
+  ]
+ },
+ "pahang_road": {
+  "desc": "Pahang: Kuantan - Maran - Temerloh - Bentong - KL.",
+  "waypoints": [
+   [
+    3.81,
+    103.33,
+    "Kuantan"
+   ],
+   [
+    3.583,
+    102.767,
+    "Maran"
+   ],
+   [
+    3.45,
+    102.42,
+    "Temerloh"
+   ],
+   [
+    3.52,
+    101.91,
+    "Bentong"
+   ],
+   [
+    3.148,
+    101.695,
+    "Kuala Lumpur"
+   ]
+  ]
+ },
+ "east_coast_road": {
+  "desc": "East coast: Kuantan - Pekan traced; Pekan - Endau STRAIGHT (no road in 1941, swamp/coast; Japanese came by sea); Endau - Mersing - Jemaluang - Kluang traced.",
+  "waypoints": [
+   [
+    3.81,
+    103.33,
+    "Kuantan"
+   ],
+   [
+    3.5,
+    103.417,
+    "Pekan"
+   ],
+   [
+    2.65,
+    103.62,
+    "Endau",
+    "straight"
+   ],
+   [
+    2.43,
+    103.84,
+    "Mersing"
+   ],
+   [
+    2.283,
+    103.867,
+    "Jemaluang"
+   ],
+   [
+    2.03,
+    103.32,
+    "Kluang"
+   ]
+  ]
+ },
+ "coast_road": {
+  "desc": "West coast road: Kuala Selangor - Klang - Port Dickson - Malacca - Muar - Bakri - Parit Sulong - Batu Pahat - Senggarang - Pontian - Johore Bahru.",
+  "waypoints": [
+   [
+    3.34,
+    101.252,
+    "Kuala Selangor"
+   ],
+   [
+    3.137,
+    101.36,
+    "Kapar"
+   ],
+   [
+    3.044,
+    101.446,
+    "Klang"
+   ],
+   [
+    2.69,
+    101.745,
+    "Sepang"
+   ],
+   [
+    2.522,
+    101.796,
+    "Port Dickson"
+   ],
+   [
+    2.196,
+    102.248,
+    "Malacca"
+   ],
+   [
+    2.045,
+    102.568,
+    "Muar"
+   ],
+   [
+    2.013,
+    102.68,
+    "Bakri"
+   ],
+   [
+    1.98,
+    102.874,
+    "Parit Sulong"
+   ],
+   [
+    1.85,
+    102.941,
+    "Batu Pahat"
+   ],
+   [
+    1.748,
+    103.071,
+    "Senggarang"
+   ],
+   [
+    1.487,
+    103.389,
+    "Pontian Kechil"
+   ],
+   [
+    1.519,
+    103.465,
+    "Peng Raja"
+   ],
+   [
+    1.507,
+    103.525,
+    "Pulai"
+   ],
+   [
+    1.46,
+    103.76,
+    "Johore Bahru"
+   ]
+  ]
+ },
+ "kluang_road": {
+  "desc": "Kluang: Labis - Paloh - Kluang - Rengam - Kulai; and Yong Peng - Kluang.",
+  "waypoints": [
+   [
+    2.393,
+    103.036,
+    "Labis"
+   ],
+   [
+    2.2,
+    103.22,
+    "Paloh"
+   ],
+   [
+    2.03,
+    103.32,
+    "Kluang"
+   ],
+   [
+    1.88,
+    103.39,
+    "Rengam"
+   ],
+   [
+    1.667,
+    103.6,
+    "Kulai"
+   ]
+  ]
+ },
+ "singapore_west": {
+  "desc": "Singapore Island: Ama Keng - Choa Chu Kang - Bukit Panjang - Bukit Timah - Singapore.",
+  "waypoints": [
+   [
+    1.405,
+    103.675,
+    "Ama Keng"
+   ],
+   [
+    1.378,
+    103.72,
+    "Choa Chu Kang"
+   ],
+   [
+    1.378,
+    103.765,
+    "Bukit Panjang"
+   ],
+   [
+    1.335,
+    103.795,
+    "Bukit Timah"
+   ],
+   [
+    1.29,
+    103.85,
+    "Singapore"
+   ]
+  ]
+ },
+ "jurong_road": {
+  "desc": "Singapore: Jurong - Jurong Road - Bukit Timah (Jurong line road).",
+  "waypoints": [
+   [
+    1.352,
+    103.706,
+    "Jurong"
+   ],
+   [
+    1.335,
+    103.795,
+    "Bukit Timah"
+   ]
+  ]
+ },
+ "kranji_road": {
+  "desc": "Singapore: Kranji - Woodlands (Kranji end of the Kranji-Jurong line).",
+  "waypoints": [
+   [
+    1.428,
+    103.745,
+    "Kranji"
+   ],
+   [
+    1.436,
+    103.777,
+    "Woodlands"
+   ]
+  ]
+ },
+ "yong_peng_kluang": {
+  "desc": "Yong Peng - Kluang road (branch of the Kluang axis; not part of the single-polyline kluang axis).",
+  "waypoints": [
+   [
+    2.01,
+    103.06,
+    "Yong Peng"
+   ],
+   [
+    2.03,
+    103.32,
+    "Kluang"
+   ]
+  ]
  }
 }

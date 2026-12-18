@@ -99,6 +99,8 @@ URL parameters: `?t=1942-01-07T08:30`, `&view=lat,lon,zoom`, `&panel=open`, `&fo
 | `index.html` | the viewer (Leaflet 1.9.4 from cdnjs) |
 | `places.csv`, `place_map.csv`, `build_places.py`, `places_seed.csv`, `place_alias.csv`, `place_fix.csv`, `GAZETTEER_REPORT.md` | gazetteer for the full run (method notes in `report_notes.md`; `fetch_wiki.py` refreshes `wiki_cache.json`) |
 | `front_axes.json` (optional) | traced axes from another job, read by `build_state.py` if present |
-| `roads.json`, `roads_waypoints.json`, `trace_roads.py`, `geo.py`, `milestones.csv` | trunk road traced on the HIND tiles, chainage and milestone helpers |
+| `roads.json`, `roads_waypoints.json`, `trace_roads.py` | roads traced on the HIND tiles (red road ink; thin black railway ink for the Kuala Krai - Temerloh line) between hand-placed waypoints: trunk Sadao - Singapore, Kroh, Kelantan, Pahang, east coast, west coast, Kluang and Singapore roads, plus Buloh and Klang roads. Only Pekan - Endau is straight |
+| `front_axes.json`, `make_front_axes.py` | the eight front axes as single polylines (~300 m spacing) concatenated from `roads.json`, with traced_km / straight_km |
+| `geo.py`, `milestones.csv` | chainage and milestone helpers |
 | `gazetteer.csv`, `build_gazetteer.py` | prototype gazetteer; fallback only |
 | `dist/` | `index.html`, `campaign.json`, `sentences.json`, `tilepack.json`; `tp_*.webp` are not committed (rebuild with `map/pack_tiles.py`) |

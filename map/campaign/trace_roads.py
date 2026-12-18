@@ -8,6 +8,8 @@ pixel (~38 m at z12) plus the sheet's georeferencing error (README: median ~70 m
 
 Waypoints are only guides: each is snapped to the nearest red pixel within 30 px (~1.1 km).
 Roads whose waypoints are marked "straight" are not traced (towns joined by straight segments).
+A fourth waypoint element "rail" traces the segment ending at that waypoint on the thin black railway line
+instead of red road ink (used where the railway is the only communication, e.g. Kuala Krai - Gua Musang).
 
 usage: python3 -I map/campaign/trace_roads.py cache/maps/tiles map/campaign/roads_waypoints.json map/campaign/roads.json
 Run with -I: the tiles are downloaded data.
@@ -19,6 +21,7 @@ import sys
 
 import numpy as np
 from PIL import Image
+from scipy import ndimage
 from scipy.sparse import coo_matrix
 from scipy.sparse.csgraph import dijkstra
 
@@ -39,7 +42,7 @@ def ll(x, y, z=Z):
     return lat, lon
 
 
-def load(td, x0, y0, x1, y1):
+def load(td, x0, y0, x1, y1, rail=False):
     W, H = x1 - x0, y1 - y0
     im = Image.new("RGB", (W, H), (255, 255, 255))
     for tx in range(x0 // 256, x1 // 256 + 1):
@@ -49,14 +52,26 @@ def load(td, x0, y0, x1, y1):
                 im.paste(Image.open(p).convert("RGB"), (tx * 256 - x0, ty * 256 - y0))
     a = np.asarray(im).astype(np.int16)
     r, g, b = a[..., 0], a[..., 1], a[..., 2]
+    if rail:   # railway ink: thin near-black line (road ink is red)
+        dark = (np.maximum(np.maximum(r, g), b) < 110) & (np.abs(r - b) < 45)
+        # drop the printed graticule / grid: perfectly vertical or horizontal dark runs of 40+ px
+        for st in (np.array([[0, 1, 0]] * 3), np.array([[0, 0, 0], [1, 1, 1], [0, 0, 0]])):
+            lab, n = ndimage.label(dark, structure=st)
+            if n:
+                sizes = ndimage.sum(dark, lab, index=np.arange(1, n + 1))
+                for k, (sl, sz) in enumerate(zip(ndimage.find_objects(lab), sizes), 1):
+                    h, w = sl[0].stop - sl[0].start, sl[1].stop - sl[1].start
+                    if (h >= 40 and w <= 3) or (w >= 40 and h <= 3):
+                        dark[sl][lab[sl] == k] = False
+        return dark
     return (r > 140) & (r - g > 60) & (r - b > 50)
 
 
-def trace_pair(td, p, q, margin=40, off_cost=25.0):
+def trace_pair(td, p, q, margin=40, off_cost=25.0, rail=False):
     (xa, ya), (xb, yb) = px(*p), px(*q)
     x0 = int(min(xa, xb)) - margin; x1 = int(max(xa, xb)) + margin
     y0 = int(min(ya, yb)) - margin; y1 = int(max(ya, yb)) + margin
-    red = load(td, x0, y0, x1, y1)
+    red = load(td, x0, y0, x1, y1, rail)
     H, W = red.shape
     cost = np.where(red, 1.0, off_cost)
 
@@ -90,6 +105,13 @@ def trace_pair(td, p, q, margin=40, off_cost=25.0):
     pts = [(int(k % W), int(k // W)) for k in path]
     onred = sum(red[v, u] for u, v in pts) / max(1, len(pts))
     return [ll(u + x0 + 0.5, v + y0 + 0.5) for u, v in pts], float(onred), oka and okb
+
+
+def length_km(pts):
+    t = 0.0
+    for (a, b), (c, d) in zip(pts, pts[1:]):
+        t += math.hypot((d - b) * 111.32 * math.cos(math.radians((a + c) / 2)), (c - a) * 110.54)
+    return t
 
 
 def simplify(pts, tol_m=15.0):
@@ -127,13 +149,21 @@ def main():
             if road.get("straight") or (len(b) > 3 and b[3] == "straight"):
                 seg, onred, ok = [p, q], 0.0, True
             else:
-                seg, onred, ok = trace_pair(td, p, q)
+                seg, onred, ok = trace_pair(td, p, q, rail=(len(b) > 3 and b[3] == "rail"))
+            st = road.get("straight") or (len(b) > 3 and b[3] == "straight")
+            km, skm = length_km(seg), length_km([p, q])
             stats.append({"from": a[2] if len(a) > 2 else "", "to": b[2] if len(b) > 2 else "",
-                          "on_red": round(onred, 3), "snapped": ok})
+                          "on_red": round(onred, 3), "snapped": ok, "straight": bool(st),
+                          "km": round(km, 2), "straight_km": round(skm, 2),
+                          "ratio": round(km / skm, 2) if skm > 0.05 else 1.0})
+            if not st and (km / max(skm, 0.05) > 1.8 or not ok or onred < 0.5):
+                print("  SUSPECT", name, stats[-1]["from"], "->", stats[-1]["to"], stats[-1])
             line += seg if not line else seg[1:]
         line = simplify(line)
         res[name] = {"desc": road.get("desc", ""), "traced": not road.get("straight"),
                      "waypoints": wps, "segments": stats,
+                     "km_traced": round(sum(t["km"] for t in stats if not t["straight"]), 1),
+                     "km_straight": round(sum(t["km"] for t in stats if t["straight"]), 1),
                      "line": [[round(a, 5), round(b, 5)] for a, b in line]}
         print(name, len(line), "pts", "min on_red", min(s["on_red"] for s in stats))
     json.dump(res, open(out, "w"), indent=0, separators=(",", ":"))
