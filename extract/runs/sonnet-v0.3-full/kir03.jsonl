@@ -1,0 +1,229 @@
+{"r":"mv","src":"kirby1","s":[4180],"d":"1941-12-23","u":"4th Guards Regiment","sd":"J","fr":"Siam","to":"the Taiping area","arr":"23rd","b":"stated","c":"h"}
+{"r":"pos","src":"kirby1","s":[4180],"u":"4th Guards Regiment","sd":"J","pl":"Kuala Kangsar","rel":"at","b":"stated","c":"h","note":"concentrated there by Yamashita"}
+{"r":"pos","src":"kirby1","s":[4180],"u":"5th Division","sd":"J","pl":"the Blanja area","rel":"in_area","b":"stated","c":"h","note":"concentrated there by Yamashita"}
+{"r":"ord","src":"kirby1","s":[4179,4180,4181],"by":"Yamashita","to":"4th Guards Regiment","act":"occupy","pl":"the east bank opposite Kuala Kangsar","b":"stated","c":"h","note":"gain a footing; 'the former' = 4th Guards Regiment"}
+{"r":"ord","src":"kirby1","s":[4182,4183,4184],"by":"Heath","to":"11th Division","act":"move","pl":"the general line Sungei Siput—Siputeh","b":"stated","c":"h"}
+{"r":"ord","src":"kirby1","s":[4182,4184],"by":"Heath","to":"Murray-Lyon","act":"rest","b":"stated","c":"h","note":"rest and reorganize weary troops during the pause"}
+{"r":"air","src":"kirby1","s":[4186],"sd":"J","tgt":"the Ipoh airfield","pl":"Ipoh","eff":"none_stated","b":"stated","c":"h","note":"intensive bombing begun"}
+{"r":"mv","src":"kirby1","s":[4187],"d":"1941-12-19","u":"all aircraft in support of III Corps","sd":"C","to":"Kuala Lumpur","kind":"withdraw","b":"stated","c":"h"}
+{"r":"dem","src":"kirby1","s":[4188,4189],"obj":"airfield","pl":"airfields in north-west Malaya","sd":"C","eff":"partial","b":"stated","c":"h","note":"runways only partly cratered"}
+{"r":"dem","src":"kirby1","s":[4189,4195],"obj":"petrol","pl":"the Sungei Patani airfield","sd":"C","eff":"intact","b":"stated","c":"h","note":"stocks of high octane petrol left intact; footnote: between 100,000 and 200,000 gallons"}
+{"r":"dem","src":"kirby1","s":[4189],"obj":"airfield","pl":"","by":"the Japanese","sd":"J","eff":"repaired","b":"stated","c":"h","note":"cratered runways repaired with road metal"}
+{"r":"pos","src":"kirby1","s":[4191],"d":"1941-12-20","u":"the Japanese","sd":"J","pl":"the captured airfields in the north-west of Malaya","rel":"at","b":"stated","c":"m","note":"using the airfields from the 20th"}
+{"r":"pos","src":"kirby1","s":[4192],"u":"more than fifty aircraft","sd":"J","pl":"Sungei Patani","rel":"at","b":"stated","c":"m","note":"most were fighters"}
+{"r":"air","src":"kirby1","s":[4192,4193,4196],"d":"1941-12-21","t":"first light","sd":"C","tgt":"Sungei Patani","pl":"Sungei Patani","ac":"Blenheim bombers","eff":"none_stated","b":"stated","c":"m","note":"attempt from Singapore failed owing to bad weather"}
+{"r":"pos","src":"kirby1","s":[4197],"u":"453(F) Squadron","sd":"C","pl":"the airfield at Kuala Lumpur","rel":"at","b":"stated","c":"h"}
+{"r":"eng","src":"kirby1","s":[4197,4198],"id":"k1","d":"1941-12-21","att":["enemy fighters and bombers"],"def":["453(F) Squadron"],"pl":"the airfield at Kuala Lumpur","rel":"at","out":"unclear","tac":["air"],"b":"stated","c":"m","note":"on the 21st and 22nd; many individual air combats"}
+{"r":"ud","src":"kirby1","s":[4197,4200],"d":"1941-12-22","u":"453(F) Squadron","sd":"C","cond":"only three Buffaloes left fit for action","b":"stated","c":"h"}
+{"r":"ord","src":"kirby1","s":[4203],"d":"1941-12-22","dq":"ctx","by":"Air Vice-Marshal Pulford","to":"453(F) Squadron","act":"move","pl":"Singapore","b":"stated","c":"h"}
+{"r":"ord","src":"kirby1","s":[4203],"d":"1941-12-22","dq":"ctx","by":"Air Vice-Marshal Pulford","act":"withdraw","pl":"Kuala Lumpur airfield","b":"stated","c":"h","note":"evacuation to begin early on the 23rd"}
+{"r":"ord","src":"kirby1","s":[4207],"d":"1941-12-27","act":"move","pl":"Sumatra","b":"stated","c":"m","note":"decided to base bomber aircraft in Sumatra"}
+{"r":"ord","src":"kirby1","s":[4207],"d":"1941-12-27","act":"form","pl":"Sumatra","b":"stated","c":"h","note":"a nucleus bomber group"}
+{"r":"mv","src":"kirby1","s":[4208],"u":"Dutch fighter aircraft","sd":"C","fr":"Singapore","to":"Palembang","b":"stated","c":"h"}
+{"r":"oob","src":"kirby1","s":[4218,4227],"u":"A composite fighter squadron","sd":"C","par":"III Corps","rel":"support","b":"stated","c":"m","note":"formed to co-operate with III Corps, Kuala Lumpur as advanced landing ground"}
+{"r":"x","src":"kirby1","s":[4233],"d":"1941-12-26","kind":"intel","sd":"J","pl":"Singora","txt":"thirty-four transport and supply ships observed off Singora","b":"reported","c":"h"}
+{"r":"x","src":"kirby1","s":[4233],"d":"1941-12-27","kind":"intel","sd":"J","pl":"Sungei Patani","txt":"no less than 120 aircraft reported at Sungei Patani","b":"reported","c":"h"}
+{"r":"air","src":"kirby1","s":[4234],"d":"1941-12-27","dq":"ctx","t":"night","sd":"C","tgt":"the airfield at Sungei Patani","pl":"Sungei Patani","ac":"six Blenheim bombers of 34 (B) Squadron","eff":"damage","lost":0,"b":"stated","c":"h","note":"numerous fires and a large explosion; returned without loss"}
+{"r":"eq","src":"kirby1","s":[4234,4235],"d":"1941-12-27","dq":"ctx","u":"","sd":"J","item":"aircraft","n":12,"nq":"exact","how":"damaged","by":"34 (B) Squadron","b":"stated","c":"m","note":"twelve fighters 'destroyed or damaged'"}
+{"r":"eq","src":"kirby1","s":[4234,4235],"d":"1941-12-27","dq":"ctx","u":"","sd":"J","item":"aircraft","n":3,"nq":"exact","how":"damaged","by":"34 (B) Squadron","b":"stated","c":"h","note":"three bombers damaged"}
+{"r":"air","src":"kirby1","s":[4234,4236],"d":"1941-12-28","dq":"ctx","t":"night","sd":"C","tgt":"The target","pl":"Sungei Patani","eff":"damage","lost":1,"b":"stated","c":"h","note":"target attacked again; more fires and damage"}
+{"r":"eq","src":"kirby1","s":[4234,4236],"d":"1941-12-28","dq":"ctx","u":"","sd":"C","item":"aircraft","n":1,"nq":"exact","how":"lost","b":"stated","c":"h","note":"one Blenheim failed to return"}
+{"r":"cmd","src":"kirby1","s":[4239],"d":"1941-12-27","dq":"ctx","u":"the Far East","sd":"C","who":"Lieut.-General Sir Henry Pownall","ev":"assumed","b":"stated","c":"h","note":"took over from Air Chief Marshal Sir Robert Brooke-Popham four days after 23rd December"}
+{"r":"cmd","src":"kirby1","s":[4245],"d":"1941-12-24","u":"11th Division","sd":"C","who":"Brigadier Paris","ev":"assumed","b":"stated","c":"h","note":"replaced General Murray-Lyon"}
+{"r":"ord","src":"kirby1","s":[4246],"by":"Heath","to":"15th Brigade","act":"occupy","pl":"the Kampar position","b":"stated","c":"h"}
+{"r":"ord","src":"kirby1","s":[4246],"by":"Heath","to":"12th","act":"delay","pl":"the main road north and south of Ipoh","b":"stated","c":"m","note":"'12th and 28th Brigades ... respectively'"}
+{"r":"ord","src":"kirby1","s":[4246],"by":"Heath","to":"28th Brigades","act":"delay","pl":"the Blanja front","b":"stated","c":"m","note":"'12th and 28th Brigades ... respectively'"}
+{"r":"mv","src":"kirby1","s":[4247],"d":"1941-12-23","u":"15th Brigade","sd":"C","to":"the Kampar position","b":"stated","c":"h"}
+{"r":"ud","src":"kirby1","s":[4247],"u":"15th Brigade","sd":"C","cond":"rested and partly re-equipped","b":"stated","c":"h"}
+{"r":"ord","src":"kirby1","s":[4249],"by":"Percival","to":"surplus officers from the Public Works Department","act":"form","pl":"selected areas","b":"stated","c":"m","note":"works groups under the State Engineers; in the week after the 23rd"}
+{"r":"oob","src":"kirby1","s":[4250],"u":"the State Engineers","sd":"C","par":"Heath","rel":"under_command","ocr":1,"raw":"2oth","b":"stated","c":"m","note":"'would report to them for orders'; informed Heath and Bennett"}
+{"r":"oob","src":"kirby1","s":[4250],"u":"the State Engineers","sd":"C","par":"Bennett","rel":"under_command","ocr":1,"raw":"2oth","b":"stated","c":"m","note":"'would report to them for orders'; informed Heath and Bennett"}
+{"r":"oob","src":"kirby1","s":[4259],"u":"the British Battalion","sd":"C","par":"15th Brigade","rel":"part_of","b":"stated","c":"h","note":"after reorganization"}
+{"r":"oob","src":"kirby1","s":[4259],"u":"1st Leicestershire","sd":"C","par":"the British Battalion","rel":"amalgamated","b":"stated","c":"h"}
+{"r":"oob","src":"kirby1","s":[4259],"u":"2nd East Surrey","sd":"C","par":"the British Battalion","rel":"amalgamated","b":"stated","c":"h"}
+{"r":"oob","src":"kirby1","s":[4259],"u":"the composite Jat/Punjab Battalion","sd":"C","par":"15th Brigade","rel":"part_of","b":"stated","c":"h"}
+{"r":"oob","src":"kirby1","s":[4259],"u":"1/14th Punjab","sd":"C","par":"15th Brigade","rel":"part_of","b":"stated","c":"h"}
+{"r":"oob","src":"kirby1","s":[4259],"u":"2/16th Punjab","sd":"C","par":"15th Brigade","rel":"part_of","b":"stated","c":"h"}
+{"r":"oob","src":"kirby1","s":[4259],"u":"3/16th Punjab","sd":"C","par":"15th Brigade","rel":"part_of","b":"stated","c":"h"}
+{"r":"pos","src":"kirby1","s":[4260],"d":"1941-12-26","t":"morning","u":"4th Guards Regiment","sd":"J","pl":"the Perak River","rel":"east_of","b":"stated","c":"h"}
+{"r":"ord","src":"kirby1","s":[4260],"to":"4th Guards Regiment","act":"move","pl":"Ipoh","b":"stated","c":"h","note":"orders to advance on Ipoh"}
+{"r":"mv","src":"kirby1","s":[4260],"u":"The Japanese","sd":"J","via":"the Perak River","kind":"advance","b":"stated","c":"m","note":"crossed unopposed"}
+{"r":"ord","src":"kirby1","s":[4261,4264],"by":"General Yamashita","to":"5th Diviston","act":"move","pl":"Kuala Lumpur","b":"stated","c":"m","note":"after capture of Ipoh, advance rapidly southwards on the trunk road; 'Diviston' as printed"}
+{"r":"ord","src":"kirby1","s":[4261,4264],"by":"General Yamashita","to":"4th Guards Regiment","act":"hold","b":"stated","c":"m","note":"to be kept in reserve"}
+{"r":"pos","src":"kirby1","s":[4265],"u":"12th Brigade","sd":"C","pl":"the trunk road north of Ipoh covering Chemor","rel":"along","post":"defend","b":"stated","c":"h","note":"Brigadier Stewart disposed his battalions in depth"}
+{"r":"oob","src":"kirby1","s":[4265],"u":"137th Field Regiment","sd":"C","par":"12th Brigade","rel":"support","b":"stated","c":"h"}
+{"r":"eng","src":"kirby1","s":[4265,4266,4267],"id":"k2","d":"1941-12-26","t":"afternoon","att":["the Japanese 4th Guards Regiment"],"pl":"the trunk road north of Ipoh","rel":"along","out":"unclear","t_end":"the next day","b":"stated","c":"m","note":"fierce fighting continued next day; enemy gained about three miles; defender 12th Brigade (4265)"}
+{"r":"loss","src":"kirby1","s":[4267],"e":"k2","u":"the enemy","sd":"J","cat":"casualties","nq":"many","b":"stated","c":"m","note":"'at heavy cost'"}
+{"r":"loss","src":"kirby1","s":[4268],"e":"k2","u":"The 12th Brigade","sd":"C","cat":"casualties","n":200,"nq":"approx","b":"approx","c":"h"}
+{"r":"loss","src":"kirby1","s":[4268],"e":"k2","u":"a company of 4/19th Hyderabad","sd":"C","cat":"casualties","nq":"most","b":"stated","c":"m","note":"surrounded and almost annihilated; included in the 200"}
+{"r":"ud","src":"kirby1","s":[4269],"u":"12th Brigade","sd":"C","cond":"deeply fatigued; in contact almost continuously for twelve days","b":"stated","c":"h"}
+{"r":"ord","src":"kirby1","s":[4269],"to":"General Paris","act":"delay","pl":"north of Kampar","b":"stated","c":"h","note":"also to keep division intact to hold the Kampar position"}
+{"r":"ord","src":"kirby1","s":[4278,4279],"d":"1941-12-27","by":"Paris","to":"both brigades","act":"withdraw","pl":"south of Ipoh","b":"stated","c":"h","note":"night of the 27th/28th"}
+{"r":"ord","src":"kirby1","s":[4278,4279],"d":"1941-12-27","by":"Paris","to":"28th Brigade","act":"move","pl":"Sahum","b":"stated","c":"h","note":"on the right flank of the Kampar position"}
+{"r":"ord","src":"kirby1","s":[4278,4279],"d":"1941-12-27","by":"Paris","to":"12th Brigade","act":"move","pl":"covering positions in depth along the main road from Gopeng to Dipang","b":"stated","c":"h"}
+{"r":"eng","src":"kirby1","s":[4282,4283,4284],"id":"k3","d":"1941-12-28","t":"afternoon","att":["The Japanese"],"def":["the troops"],"pl":"Gopeng","rel":"at","out":"withdrew","tac":["air","arty"],"t_end":"29th","b":"stated","c":"m","note":"action lasted through the night and continued on the 29th; dive-bombing and artillery"}
+{"r":"mv","src":"kirby1","s":[4284],"d":"1941-12-29","dq":"ctx","t":"midday","u":"the troops","sd":"C","to":"within three miles of Dipang","kind":"withdraw","b":"stated","c":"m"}
+{"r":"ord","src":"kirby1","s":[4285],"d":"1941-12-29","dq":"ctx","by":"Paris","to":"28th Brigade","act":"block","pl":"the bridge across the Sungei Kampar at Dipang","b":"stated","c":"h","note":"establish a two-company bridgehead covering the bridge"}
+{"r":"ord","src":"kirby1","s":[4285],"d":"1941-12-29","dq":"ctx","by":"Paris","to":"Stewart","act":"withdraw","pl":"Dipang","b":"stated","c":"h","note":"permission to withdraw through Dipang at 7 p.m."}
+{"r":"eng","src":"kirby1","s":[4286,4287],"id":"k4","d":"1941-12-29","dq":"ctx","t":"3 p.m.","att":["the Japanese"],"def":["the tired Argylls"],"rel":"near","out":"withdrew","tac":["tank"],"b":"stated","c":"m","note":"about eight tanks; tanks failed to break through; Argylls forced back on 5/2nd Punjab"}
+{"r":"pos","src":"kirby1","s":[4287,4288],"d":"1941-12-29","dq":"ctx","u":"5/2nd Punjab","sd":"C","pl":"Dipang","rel":"north_of","dist":"about three-quarters of a mile","post":"delay","b":"stated","c":"m","note":"check position established by Lieut.-Colonel C. C. Deakin"}
+{"r":"pos","src":"kirby1","s":[4288],"d":"1941-12-29","dq":"ctx","u":"a troop of 2nd Anti-Tank Battery","sd":"C","pl":"Dipang","rel":"north_of","post":"cover","b":"stated","c":"m","note":"covered the check position"}
+{"r":"mv","src":"kirby1","s":[4289,4290],"d":"1941-12-29","dq":"ctx","t":"about 6.15 p.m.","u":"12th Brigade","sd":"C","to":"Bidor","kind":"withdraw","b":"stated","c":"h"}
+{"r":"pos","src":"kirby1","s":[4290,4300],"d":"1941-12-29","dq":"ctx","u":"One company 2/9th Gurkha Rifles","sd":"C","pl":"the bridgehead","rel":"at","post":"cover","b":"stated","c":"m","note":"footnote: the bridgehead troops"}
+{"r":"pos","src":"kirby1","s":[4290,4300],"d":"1941-12-29","dq":"ctx","u":"one company 2/2nd Gurkha Rifles","sd":"C","pl":"the bridgehead","rel":"at","post":"cover","b":"stated","c":"m","note":"footnote: the bridgehead troops"}
+{"r":"dem","src":"kirby1","s":[4291,4292],"d":"1941-12-29","obj":"bridge","pl":"the Dipang bridge","sd":"C","eff":"prepared","b":"stated","c":"h"}
+{"r":"ord","src":"kirby1","s":[4292],"d":"1941-12-29","by":"28th Brigade","to":"23rd Field Company","act":"withdraw","b":"stated","c":"h","note":"withdraw the charges from the Dipang bridge, morning of the 29th"}
+{"r":"oob","src":"kirby1","s":[4294],"d":"1941-12-29","dq":"ctx","u":"grd Field Company","sd":"C","par":"12th Brigade","rel":"under_command","ocr":1,"raw":"grd","b":"stated","c":"m","note":"probably the 23rd Field Company of 4292"}
+{"r":"ord","src":"kirby1","s":[4294,4295],"d":"1941-12-29","dq":"ctx","to":"grd Field Company","act":"demolish","pl":"the bridge","b":"stated","c":"m","note":"told to have the bridge ready in half an hour"}
+{"r":"dem","src":"kirby1","s":[4291,4298],"d":"1941-12-29","dq":"ctx","obj":"bridge","pl":"the Dipang bridge","sd":"C","eff":"failed","b":"stated","c":"h","note":"charges failed to explode; wet primers"}
+{"r":"dem","src":"kirby1","s":[4291,4299],"d":"1941-12-29","dq":"ctx","obj":"bridge","pl":"the Dipang bridge","sd":"C","eff":"blown","b":"stated","c":"h","note":"at the third blow one end dropped into the river"}
+{"r":"mv","src":"kirby1","s":[4302,4303],"d":"1941-12-28","u":"Roseforce","sd":"C","to":"the coast near Trong","mode":"sea","kind":"landing","b":"stated","c":"h","note":"transported by the Perak Flotilla for a raid"}
+{"r":"eng","src":"kirby1","s":[4302,4303],"id":"k5","d":"1941-12-28","att":["Roseforce"],"def":["motor transport on the coastal road and staff cars carrying senior Japanese officers"],"pl":"the coastal road","rel":"along","out":"overrun","tac":["ambush"],"b":"stated","c":"m"}
+{"r":"eq","src":"kirby1","s":[4303],"e":"k5","d":"1941-12-28","dq":"ctx","u":"","sd":"J","item":"vehicle","nq":"some","how":"destroyed","by":"Roseforce","b":"stated","c":"m","note":"some motor transport and staff cars"}
+{"r":"mv","src":"kirby1","s":[4304],"u":"the raiding party","sd":"C","to":"Port Swettenham","b":"stated","c":"h"}
+{"r":"air","src":"kirby1","s":[4305],"d":"1941-12-30","dq":"ctx","sd":"J","tgt":"H.M.S. Kudat","pl":"Port Swettenham","eff":"destroyed","b":"stated","c":"h","note":"base depot ship bombed and sunk"}
+{"r":"air","src":"kirby1","s":[4306],"sd":"J","tgt":"five fast motor boats","eff":"destroyed","b":"stated","c":"h","note":"sunk or driven ashore on their way north"}
+{"r":"pos","src":"kirby1","s":[4313],"u":"The 15th Brigade","sd":"C","pl":"the trunk road at Kampar village","rel":"astride","post":"defend","b":"stated","c":"h","note":"disposed in considerable depth"}
+{"r":"oob","src":"kirby1","s":[4313],"u":"88th Field Regiment","sd":"C","par":"The 15th Brigade","rel":"under_command","b":"stated","c":"h"}
+{"r":"oob","src":"kirby1","s":[4313],"u":"273rd Anti-Tank Battery","sd":"C","par":"The 15th Brigade","rel":"under_command","b":"stated","c":"h"}
+{"r":"pos","src":"kirby1","s":[4314],"u":"The 28th Brigade","sd":"C","pl":"the Sahum road","rel":"astride","post":"defend","b":"stated","c":"h","note":"in depth"}
+{"r":"oob","src":"kirby1","s":[4314],"u":"155th Field Regiment","sd":"C","par":"The 28th Brigade","rel":"support","b":"stated","c":"h"}
+{"r":"oob","src":"kirby1","s":[4314],"u":"one troop","pu":"215th Anti-Tank Battery","sd":"C","par":"The 28th Brigade","rel":"support","b":"stated","c":"h"}
+{"r":"ord","src":"kirby1","s":[4314],"to":"The 28th Brigade","act":"hold","pl":"the Sahum road","b":"stated","c":"m","note":"initially given the role of protecting the road itself"}
+{"r":"pos","src":"kirby1","s":[4315],"u":"12th Brigade","sd":"C","pl":"Bidor","rel":"at","b":"stated","c":"h","note":"placed by Paris against threat from Telok Anson"}
+{"r":"oob","src":"kirby1","s":[4315],"u":"two troops","pu":"215th Anti-Tank Battery","sd":"C","par":"12th Brigade","rel":"support","b":"stated","c":"h"}
+{"r":"ord","src":"kirby1","s":[4315],"by":"Paris","to":"1st Independent Company","act":"deny","pl":"the approaches to Telok Anson","b":"stated","c":"h","note":"guard the approaches"}
+{"r":"ord","src":"kirby1","s":[4315],"by":"Paris","to":"3rd Cavalry","act":"deny","pl":"the approaches to Telok Anson","b":"stated","c":"h","note":"guard the approaches"}
+{"r":"pos","src":"kirby1","s":[4316],"u":"5/14th Punjab","sd":"C","pl":"Temoh","rel":"at","post":"reserve","b":"stated","c":"h","note":"divisional reserve"}
+{"r":"pos","src":"kirby1","s":[4316],"u":"a mountain battery","sd":"C","pl":"Temoh","rel":"at","post":"reserve","b":"stated","c":"h","note":"divisional reserve"}
+{"r":"pos","src":"kirby1","s":[4316],"u":"an anti-tank battery","sd":"C","pl":"Temoh","rel":"at","post":"reserve","b":"stated","c":"h","note":"divisional reserve"}
+{"r":"pos","src":"kirby1","s":[4317],"d":"1941-12-30","dq":"ocr","u":"their patrols","sd":"J","pl":"the Sahum road","rel":"east_of","ocr":1,"raw":"goth","b":"stated","c":"h","note":"Japanese patrols observed"}
+{"r":"ord","src":"kirby1","s":[4318],"d":"1941-12-30","dq":"ctx","to":"2/1st Gurkha Rifles","act":"move","pl":"Temoh","b":"stated","c":"h","note":"to increase the divisional reserve; 'that day'"}
+{"r":"mv","src":"kirby1","s":[4317,4318],"d":"1941-12-30","dq":"ocr","u":"2/9th Gurkha Rifles","sd":"C","fr":"its exposed outpost position","kind":"withdraw","ocr":1,"raw":"goth","b":"stated","c":"h","note":"withdrawn by Brigadier Selby to replace the 2/1st"}
+{"r":"x","src":"kirby1","s":[4318],"d":"1941-12-31","kind":"intel","sd":"J","pl":"Pangkor Island","txt":"air reconnaissance reported small convoys of boats off Pangkor Island","b":"reported","c":"h"}
+{"r":"pos","src":"kirby1","s":[4319],"d":"1941-12-31","dq":"ctx","t":"afternoon","u":"enemy troops","sd":"J","pl":"Lumut","rel":"at","b":"stated","c":"h","note":"observed by a patrol of 1st Independent Company"}
+{"r":"pos","src":"kirby1","s":[4319],"d":"1941-12-31","dq":"ctx","t":"afternoon","u":"enemy troops","sd":"J","pl":"Simpang Ampat","rel":"east_of","dist":"a few miles","b":"stated","c":"h","note":"observed by a patrol of 1st Independent Company"}
+{"r":"pos","src":"kirby1","s":[4320],"d":"1941-12-31","dq":"ctx","u":"strong Japanese patrols","sd":"J","pl":"the Cicely Estate","rel":"in_area","b":"reported","c":"h"}
+{"r":"ord","src":"kirby1","s":[4321],"d":"1941-12-31","dq":"ctx","by":"Paris","to":"his reserve","act":"move","pl":"the Kampar—Changkat Jong road","b":"stated","c":"h","note":"during the night from Temoh"}
+{"r":"ord","src":"kirby1","s":[4322],"to":"9th Infantry Brigade","act":"attack","pl":"Kampar","b":"stated","c":"h","note":"Japanese plan, as now known"}
+{"r":"ord","src":"kirby1","s":[4322],"to":"gst Infantry Regiment","act":"attack","pl":"astride the road","ocr":1,"raw":"gst","b":"stated","c":"m","note":"Japanese plan"}
+{"r":"ord","src":"kirby1","s":[4322],"to":"g2nd","act":"attack","ocr":1,"raw":"g2nd","b":"stated","c":"m","note":"encircling movement to envelop the British left flank"}
+{"r":"mv","src":"kirby1","s":[4323],"u":"The gend Regiment","sd":"J","to":"its allotted position","ocr":1,"raw":"gend","b":"stated","c":"m","note":"three days' march across swamps; arrived exhausted and too late"}
+{"r":"eng","src":"kirby1","s":[4324,4325],"id":"k6","d":"1942-01-01","dq":"ctx","t":"7 a.m.","att":["the Japanese"],"def":["the British Battalion"],"pl":"Kampar","rel":"at","out":"held","tac":["arty","frontal"],"b":"stated","c":"h","note":"attack down the trunk road after half an hour of bombardment"}
+{"r":"pos","src":"kirby1","s":[4326,4328],"d":"1942-01-01","dq":"ctx","t":"nightfall","u":"the Japanese","sd":"J","pl":"the northern edge of Thompsons Ridge","rel":"at","b":"stated","c":"h"}
+{"r":"ord","src":"kirby1","s":[4330],"d":"1942-01-01","dq":"ctx","by":"Paris","to":"2/2nd Gurkha Rifles","act":"move","pl":"the Slim River area","b":"stated","c":"h","note":"ordered 28th Brigade to send it"}
+{"r":"pos","src":"kirby1","s":[4331],"d":"1942-01-01","dq":"ctx","t":"about 9 a.m.","u":"a tug and four barges","sd":"J","pl":"a sandbank at the mouth of the Perak River","rel":"at","b":"stated","c":"h","note":"grounded"}
+{"r":"pos","src":"kirby1","s":[4334],"d":"1942-01-01","dq":"ctx","t":"evening","u":"a flotilla of seven small steamers","sd":"J","pl":"the mouth of the Bernam River","rel":"at","b":"reported","c":"h"}
+{"r":"mv","src":"kirby1","s":[4334],"d":"1942-01-01","dq":"ctx","t":"about 7.30 p.m.","u":"one and a half battalions","pu":"the Japanese 11th Infantry Regiment","sd":"J","fr":"Port Weld","to":"Utan Melintang","kind":"landing","mode":"sea","b":"stated","c":"h"}
+{"r":"eng","src":"kirby1","s":[4334,4335],"id":"k7","d":"1942-01-01","dq":"ctx","t_end":"8 p.m.","att":["the enemy"],"def":["a patrol of 3rd Cavalry"],"pl":"Utan Melintang","rel":"at","out":"withdrew","b":"stated","c":"m","note":"patrol driven back; village in 4334"}
+{"r":"pos","src":"kirby1","s":[4334,4335],"d":"1942-01-01","dq":"ctx","t":"8 p.m.","u":"the enemy","sd":"J","pl":"the village","rel":"at","b":"stated","c":"m","note":"gained possession by 8 p.m."}
+{"r":"pos","src":"kirby1","s":[4335],"d":"1942-01-01","dq":"ctx","t":"8 p.m.","u":"the enemy","sd":"J","pl":"the crossroads about half a mile further north","rel":"at","b":"stated","c":"h"}
+{"r":"ord","src":"kirby1","s":[4336],"d":"1942-01-01","dq":"ctx","by":"Paris","to":"12th Brigade","act":"hold","pl":"the approaches from Telok Anson to Bidor and Tapah","b":"stated","c":"h","note":"with 137th Field Regiment in support"}
+{"r":"ord","src":"kirby1","s":[4342],"d":"1942-01-01","dq":"ctx","by":"Percival","to":"11th Division","act":"withdraw","pl":"Kampar","b":"stated","c":"m","note":"agreed to the withdrawal Paris had asked for"}
+{"r":"ord","src":"kirby1","s":[4342],"d":"1942-01-01","dq":"ctx","by":"Percival","to":"III Corps","act":"hold","pl":"north of Kuala Kubu","until":"the 15th","b":"stated","c":"m","note":"the understanding on which the withdrawal was agreed"}
+{"r":"eng","src":"kirby1","s":[4343,4346],"id":"k8","d":"1942-01-02","t":"dawn","att":["the Japanese"],"pl":"Thompsons Ridge","rel":"at","out":"unclear","b":"stated","c":"h","note":"renewed attack astride the trunk road"}
+{"r":"pos","src":"kirby1","s":[4347],"d":"1942-01-02","dq":"ctx","t":"midday","u":"they","sd":"J","pl":"Green Ridge","rel":"at","b":"stated","c":"m","note":"'they' = the Japanese of 4343; penetrated as far as Green Ridge"}
+{"r":"eng","src":"kirby1","s":[4348],"id":"k9","d":"1942-01-02","dq":"ctx","t":"afternoon","att":["the Gujar and Sikh company of the Jat/Punjab Battalion"],"pl":"the ridge","rel":"at","out":"withdrew","tac":["counterattack"],"b":"stated","c":"m","note":"retook the ridge; an immediate counter-attack earlier had failed"}
+{"r":"loss","src":"kirby1","s":[4348],"e":"k9","d":"1942-01-02","dq":"ctx","u":"the Gujar and Sikh company of the Jat/Punjab Battalion","sd":"C","cat":"casualties","nq":"many","b":"stated","c":"h","note":"'heavy casualties'"}
+{"r":"oob","src":"kirby1","s":[4353],"d":"1942-01-02","dq":"ctx","u":"J///4th Guards Battalion","sd":"J","par":"The Japanese force which had landed at Utan Melintang","rel":"attached","ocr":1,"raw":"J///4th","b":"stated","c":"m","note":"reinforced on the 2nd"}
+{"r":"mv","src":"kirby1","s":[4353],"d":"1942-01-02","dq":"ctx","t":"7 a.m.","u":"J///4th Guards Battalion","sd":"J","to":"Telok Anson","via":"the Perak River","mode":"boat","kind":"landing","ocr":1,"raw":"J///4th","b":"stated","c":"m"}
+{"r":"eng","src":"kirby1","s":[4353],"id":"k10","d":"1942-01-02","dq":"ctx","t":"7 a.m.","att":["J///4th Guards Battalion"],"def":["1st Independent Company"],"pl":"Telok Anson","rel":"at","out":"unclear","ocr":1,"raw":"J///4th","b":"stated","c":"m","note":"street fighting"}
+{"r":"pos","src":"kirby1","s":[4354],"d":"1942-01-02","dq":"ctx","u":"2nd Argylls","sd":"C","pl":"Telok Anson","rel":"east_of","dist":"some four miles","post":"defend","b":"stated","c":"h"}
+{"r":"pos","src":"kirby1","s":[4354],"d":"1942-01-02","dq":"ctx","u":"the rest of the brigade","pu":"12th Brigade","sd":"C","pl":"2nd Argylls","rel":"behind","post":"defend","b":"stated","c":"m"}
+{"r":"mv","src":"kirby1","s":[4355],"d":"1942-01-02","dq":"ctx","t":"9 a.m.","u":"rst Independent Company","sd":"C","to":"Degong","kind":"withdraw","ocr":1,"raw":"rst","b":"stated","c":"h","note":"withdrawn through 2nd Argylls and the rest of 12th Brigade"}
+{"r":"mv","src":"kirby1","s":[4355],"d":"1942-01-02","dq":"ctx","t":"9 a.m.","u":"3rd Cavalry","sd":"C","to":"Degong","kind":"withdraw","b":"stated","c":"h","note":"withdrawn through 2nd Argylls and the rest of 12th Brigade"}
+{"r":"eng","src":"kirby1","s":[4357],"id":"k11","d":"1942-01-02","dq":"ctx","t":"2 p.m.","att":["the leading enemy troops"],"def":["2nd Argylls"],"rel":"near","out":"withdrew","b":"stated","c":"h","note":"Argylls withdrew slowly"}
+{"r":"pos","src":"kirby1","s":[4357],"d":"1942-01-02","dq":"ctx","t":"nightfall","u":"12th Brigade","sd":"C","pl":"Telok Anson","rel":"east_of","dist":"some seven miles","post":"defend","b":"stated","c":"h","note":"position on the road"}
+{"r":"ord","src":"kirby1","s":[4358,4359],"d":"1942-01-02","dq":"ctx","by":"Paris","to":"28th Brigade","act":"hold","pl":"north of Tapah","until":"dusk on the grd","b":"stated","c":"h","note":"'grd' = 3rd"}
+{"r":"ord","src":"kirby1","s":[4358,4359],"d":"1942-01-02","dq":"ctx","by":"Paris","to":"12th Brigade","act":"deny","pl":"Ayer Kuning","until":"midnight on the 3rd/4th","b":"stated","c":"h"}
+{"r":"ord","src":"kirby1","s":[4358,4359],"d":"1942-01-02","dq":"ctx","by":"Paris","to":"15th Brigade","act":"withdraw","pl":"Kampar","b":"stated","c":"h","note":"to begin at 9 p.m."}
+{"r":"ord","src":"kirby1","s":[4358,4359],"d":"1942-01-02","dq":"ctx","by":"Paris","to":"15th Brigade","act":"hold","pl":"the road junction at Bidor","until":"both the other brigades had cleared it","b":"stated","c":"h","note":"cover the junction"}
+{"r":"eng","src":"kirby1","s":[4360],"id":"k12","d":"1942-01-03","dq":"ocr","att":["the enemy"],"pl":"Tapah and Ayer Kuning","rel":"at","out":"held","ocr":1,"raw":"grd","b":"stated","c":"h","note":"enemy held throughout the day"}
+{"r":"mv","src":"kirby1","s":[4361],"d":"1942-01-03","t":"night of the 3rd/4th January","u":"28th and rath Brigades","sd":"C","to":"the Slim River area","via":"15th Brigade at Bidor","kind":"withdraw","ocr":1,"raw":"rath","b":"stated","c":"h","note":"rath = 12th"}
+{"r":"mv","src":"kirby1","s":[4362],"u":"The 15th Brigade","sd":"C","to":"Sungkai","kind":"withdraw","b":"stated","c":"h","note":"then withdrew, after the night of 3rd/4th"}
+{"r":"mv","src":"kirby1","s":[4368],"d":"1942-01-03","u":"45th Indian Infantry Brigade","sd":"C","to":"Singapore","mode":"sea","kind":"reinforce","b":"stated","c":"h","note":"first reinforcement convoy"}
+{"r":"oob","src":"kirby1","s":[4405,4406,4407],"d":"1941-12-11","u":"18th British Division","sd":"C","par":"General Sir Archibald Wavell","rel":"attached","b":"stated","c":"h","note":"decided by the Chiefs of Staff; 'put at the disposal of'"}
+{"r":"oob","src":"kirby1","s":[4405,4406,4407],"d":"1941-12-11","u":"one anti-tank regiment","sd":"C","par":"General Sir Archibald Wavell","rel":"attached","b":"stated","c":"h","note":"decided by the Chiefs of Staff; 'put at the disposal of'"}
+{"r":"ord","src":"kirby1","s":[4405,4406,4407],"d":"1941-12-11","by":"The Chiefs of Staff","to":"the other anti-tank regiment","act":"move","pl":"India","b":"stated","c":"h","note":"for subsequent delivery to Malaya"}
+{"r":"ord","src":"kirby1","s":[4405,4406,4407],"d":"1941-12-11","by":"The Chiefs of Staff","to":"both anti-aircraft regiments","act":"move","pl":"India","b":"stated","c":"h","note":"for subsequent delivery to Malaya"}
+{"r":"ord","src":"kirby1","s":[4405,4407],"d":"1941-12-11","by":"The Chiefs of Staff","to":"17th Indian Division","act":"hold","pl":"India","b":"stated","c":"h","note":"remain in India to be used as Wavell thought fit"}
+{"r":"ud","src":"kirby1","s":[4414],"u":"85th Anti-Tank Regiment","sd":"C","guns":48,"b":"stated","c":"h"}
+{"r":"ud","src":"kirby1","s":[4414],"u":"6th Heavy Anti-Aircraft Regiment","sd":"C","guns":16,"b":"stated","c":"h"}
+{"r":"ud","src":"kirby1","s":[4414],"u":"35th Light Anti-Aircraft Regiment","sd":"C","guns":24,"b":"stated","c":"h"}
+{"r":"mv","src":"kirby1","s":[4411],"d":"1941-12-19","u":"Australian air crews","sd":"C","fr":"Singapore","to":"Darwin","b":"stated","c":"h","note":"to collect eight Hudson II aircraft, delivered four days later"}
+{"r":"mv","src":"kirby1","s":[4411],"d":"1941-12-23","dq":"ctx","u":"eight Hudson II aircraft","sd":"C","fr":"Darwin","b":"stated","c":"m","note":"delivered safely four days after the 19th"}
+{"r":"mv","src":"kirby1","s":[4412],"d":"1941-12-12","u":"twelve Blenheim IV aircraft","sd":"C","fr":"Egypt","to":"Singapore","b":"stated","c":"h","note":"between the 12th and 14th December, by the air reinforcement route"}
+{"r":"air","src":"kirby1","s":[4419],"d":"1941-12-12","sd":"J","tgt":"the airfield at Victoria Point","pl":"Victoria Point","eff":"none_stated","b":"stated","c":"h"}
+{"r":"pos","src":"kirby1","s":[4419,4420],"d":"1941-12-15","u":"the Japanese","sd":"J","pl":"the airfield at Victoria Point","rel":"at","b":"stated","c":"h","note":"occupied on the 15th"}
+{"r":"ord","src":"kirby1","s":[4423],"d":"1941-12-17","to":"A Hurricane wing","act":"move","pl":"Singapore","b":"stated","c":"h","note":"diverted from a convoy at the Cape"}
+{"r":"ord","src":"kirby1","s":[4425],"d":"1941-12-17","dq":"ctx","to":"the fifty-one aircraft","act":"move","pl":"Singapore","b":"stated","c":"h","note":"transhipped at Durban on the 18th with pilots and ground staff for one squadron"}
+{"r":"ord","src":"kirby1","s":[4426],"d":"1941-12-17","dq":"ctx","to":"The wing headquarters and ground staff for the remaining three squadrons","act":"move","pl":"Bombay","b":"stated","c":"h"}
+{"r":"oob","src":"kirby1","s":[4426],"d":"1941-12-17","dq":"ctx","u":"The wing headquarters and ground staff for the remaining three squadrons","sd":"C","par":"the Commander-in-Chief, India","rel":"under_command","b":"stated","c":"m","note":"'placed at the disposal of'"}
+{"r":"ord","src":"kirby1","s":[4427],"to":"the Athene","act":"move","pl":"Takoradi","b":"stated","c":"h","note":"from Gibraltar, to embark forty Hurricanes"}
+{"r":"ord","src":"kirby1","s":[4427],"to":"the Athene","act":"move","pl":"Bombay","b":"stated","c":"h","note":"deliver the Hurricanes"}
+{"r":"ord","src":"kirby1","s":[4427],"to":"the Athene","act":"move","pl":"Port Sudan","b":"stated","c":"h","note":"for a further forty"}
+{"r":"mv","src":"kirby1","s":[4427,4441],"u":"H.M.S. Athene","sd":"C","to":"Batavia","b":"stated","c":"m","note":"footnote: diverted after embarking forty Hurricanes at Takoradi"}
+{"r":"ord","src":"kirby1","s":[4428],"to":"thirty-six light bombers (Hudson III)","act":"move","pl":"the Far East","b":"stated","c":"h","note":"to be flown from the United Kingdom"}
+{"r":"mv","src":"kirby1","s":[4428,4429],"d":"1941-12-29","u":"The first of these","sd":"C","b":"stated","c":"m","note":"first Hudson III left on the 29th December; by 6 January twenty-three en route"}
+{"r":"ord","src":"kirby1","s":[4431,4435],"d":"1941-12-12","by":"the Prime Minister","to":"18th Division","act":"move","pl":"Bombay","b":"quoted","c":"h"}
+{"r":"ord","src":"kirby1","s":[4431,4435],"d":"1941-12-12","by":"the Prime Minister","to":"four fighter squadrons of R.A.F.","act":"move","pl":"Bombay","b":"quoted","c":"h"}
+{"r":"ord","src":"kirby1","s":[4445,4446],"by":"Wavell","to":"45th Infantry Brigade Group (17th Indian Division)","act":"move","pl":"Burma","b":"stated","c":"h","note":"to sail from Bombay on the 22nd December"}
+{"r":"oob","src":"kirby1","s":[4445],"u":"45th Infantry Brigade Group","sd":"C","par":"17th Indian Division","rel":"part_of","b":"stated","c":"h"}
+{"r":"ord","src":"kirby1","s":[4460],"by":"the Chiefs of Staff","to":"45th Infantry Brigade","act":"move","pl":"Singapore","b":"stated","c":"h","note":"asked Wavell to divert it from Burma"}
+{"r":"ord","src":"kirby1","s":[4472],"d":"1941-12-23","by":"the Chiefs of Staff","to":"the Mount Vernon","act":"move","pl":"Singapore","b":"stated","c":"h","note":"go direct, subject to American approval; carrying 53rd Brigade Group"}
+{"r":"ord","src":"kirby1","s":[4474],"d":"1941-12-23","to":"44th Indian Infantry Brigade","act":"move","pl":"Singapore","b":"stated","c":"m","note":"to embark as soon after 1 January as an escort could be provided"}
+{"r":"ord","src":"kirby1","s":[4475,4476],"to":"a machine-gun battalion","act":"move","pl":"Singapore","b":"stated","c":"m","note":"Australian offer accepted; arrangements put in hand"}
+{"r":"ord","src":"kirby1","s":[4475,4476],"to":"1,900 reinforcements for 8th Australian Division","act":"move","pl":"Singapore","b":"stated","c":"m","note":"Australian offer accepted; arrangements put in hand"}
+{"r":"pos","src":"kirby1","s":[4483],"d":"1941-12-25","u":"seven Blenheims","sd":"C","pl":"Singapore","rel":"at","b":"stated","c":"h","note":"out of eighteen bombers despatched from the Middle East"}
+{"r":"ord","src":"kirby1","s":[4491,4492,4493],"by":"Auchinleck","to":"the /ndomitable","act":"move","pl":"Port Sudan","b":"stated","c":"m","note":"on arrival at Durban on the 31st December; to embark forty-eight Hurricanes; /ndomitable is OCR of the carrier's name"}
+{"r":"ord","src":"kirby1","s":[4491,4492,4493],"by":"Auchinleck","to":"the /ndomitable","act":"move","pl":"Sumatra or Java","b":"stated","c":"m","note":"sail eastwards, fly off aircraft, thence to Singapore"}
+{"r":"ord","src":"kirby1","s":[4494],"by":"Auchinleck","to":"3rd Hussars","act":"move","b":"stated","c":"m","note":"fifty light tanks to be despatched, half manned by 3rd Hussars"}
+{"r":"ord","src":"kirby1","s":[4494],"by":"Auchinleck","to":"an Indian squadron","act":"move","b":"stated","c":"m","note":"fifty light tanks to be despatched, half manned by the Indian squadron"}
+{"r":"oob","src":"kirby1","s":[4494],"u":"a brigade headquarters","sd":"C","par":"an armoured brigade","rel":"part_of","b":"stated","c":"h"}
+{"r":"oob","src":"kirby1","s":[4494],"u":"two regiments","sd":"C","par":"an armoured brigade","rel":"part_of","b":"stated","c":"h","note":"equipped with American light cruiser tanks"}
+{"r":"ord","src":"kirby1","s":[4496],"d":"1941-12-29","by":"the Chiefs of Staff","to":"two anti-aircraft regiments","act":"move","pl":"Singapore","b":"stated","c":"h","note":"due at Durban on the 8th January on their way to Suez; go direct"}
+{"r":"ord","src":"kirby1","s":[4496],"d":"1941-12-29","by":"the Chiefs of Staff","to":"the ground staff of a wing headquarters and three R.A.F. squadrons","act":"move","pl":"Singapore","b":"stated","c":"h","note":"due at Durban on the 8th January; go direct"}
+{"r":"ord","src":"kirby1","s":[4525,4527],"d":"1942-01-01","by":"the Chiefs of Staff","to":"two divisions and one armoured brigade","act":"reinforce","pl":"Malaya","b":"stated","c":"m","note":"reinforcements allotted"}
+{"r":"ord","src":"kirby1","s":[4525,4527],"d":"1942-01-01","by":"the Chiefs of Staff","to":"two divisions","act":"reinforce","pl":"the Netherlands East Indies","b":"stated","c":"m","note":"reinforcements allotted"}
+{"r":"ord","src":"kirby1","s":[4525,4527],"d":"1942-01-01","by":"the Chiefs of Staff","to":"two divisions and one light tank squadron","act":"reinforce","pl":"Burma","b":"stated","c":"m","note":"reinforcements allotted"}
+{"r":"ord","src":"kirby1","s":[4525,4534],"d":"1942-01-01","by":"the Chiefs of Staff","to":"The remainder of 18th Division","act":"move","pl":"Malaya","b":"stated","c":"m","note":"then at Bombay; to go at once"}
+{"r":"ord","src":"kirby1","s":[4525,4534],"d":"1942-01-01","by":"the Chiefs of Staff","to":"Middle East Command","act":"move","b":"stated","c":"m","note":"to despatch 7th Armoured Brigade"}
+{"r":"ord","src":"kirby1","s":[4525,4534],"d":"1942-01-01","by":"the Chiefs of Staff","to":"Middle East Command","act":"move","pl":"the Netherlands East Indies","b":"stated","c":"m","note":"prepare 1st Australian Corps for despatch"}
+{"r":"oob","src":"kirby1","s":[4534],"u":"6th and 7th Australian Divisions","sd":"C","par":"1st Australian Corps","rel":"part_of","b":"stated","c":"h"}
+{"r":"ord","src":"kirby1","s":[4539,4540],"to":"53rd British Brigade Group","act":"move","b":"stated","c":"m","note":"due on the 13th (January), without transport and guns, with additional Hurricanes and artillery regiments"}
+{"r":"ord","src":"kirby1","s":[4539,4540,4542],"to":"44th Indian Brigade","act":"move","b":"stated","c":"m","note":"due about the 25th (January)"}
+{"r":"ord","src":"kirby1","s":[4539,4540,4542],"to":"2/4th Australian Machine-Gun Battalion","act":"move","b":"stated","c":"m","note":"due about the 25th (January)"}
+{"r":"ord","src":"kirby1","s":[4539,4540,4542],"to":"the reinforcements for 8th Australian Division","act":"move","b":"stated","c":"m","note":"due about the 25th (January)"}
+{"r":"ord","src":"kirby1","s":[4539,4542],"to":"the remainder of 18th Division","act":"move","b":"stated","c":"m","note":"due at the end of January"}
+{"r":"ord","src":"kirby1","s":[4539,4542],"to":"the reinforcements for 9th and 11th Indian Divisions","act":"move","b":"stated","c":"m","note":"due on the 5th February"}
+{"r":"ord","src":"kirby1","s":[4663],"by":"General Yamashita","to":"two battalions of 55th Infantry Regiment","act":"occupy","pl":"Kuantan","b":"stated","c":"h","note":"surprise landing about the 28th December to capture the airfield; later postponed"}
+{"r":"pos","src":"kirby1","s":[4665],"d":"1941-12-19","u":"56th Infantry Regiment","sd":"J","pl":"Kuala Krai","rel":"at","b":"stated","c":"h","note":"after occupying"}
+{"r":"mv","src":"kirby1","s":[4665],"u":"56th Infantry Regiment","sd":"J","via":"the coast","kind":"advance","b":"stated","c":"m"}
+{"r":"pos","src":"kirby1","s":[4665],"d":"1941-12-23","u":"56th Infantry Regiment","sd":"J","pl":"Kuantan","rel":"north_of","b":"stated","c":"m","note":"made contact with patrols of 22nd Indian Brigade north of Kuantan"}
+{"r":"mv","src":"kirby1","s":[4667],"d":"1941-12-30","dq":"ocr","u":"The 55th Infantry Regiment","sd":"J","to":"Kota Bharu","kind":"landing","ocr":1,"raw":"goth","b":"stated","c":"h"}
+{"r":"ord","src":"kirby1","s":[4667],"d":"1941-12-30","dq":"ocr","to":"The 55th Infantry Regiment","act":"follow","pl":"Kuantan","ocr":1,"raw":"goth","b":"stated","c":"h","note":"to follow the 56th down the coast towards Kuantan"}
+{"r":"ord","src":"kirby1","s":[4668],"to":"The 22nd Brigade","act":"hold","pl":"the Kuantan airfield","b":"stated","c":"h","note":"the task of defending"}
+{"r":"pos","src":"kirby1","s":[4668,4669],"u":"The 22nd Brigade","sd":"C","pl":"the river","rel":"astride","post":"defend","b":"stated","c":"h"}
+{"r":"pos","src":"kirby1","s":[4670],"u":"The 2/18th Royal Garhwal Rifles","sd":"C","pl":"the beach defences stretching eleven miles northward from Kuantan","rel":"along","post":"defend","b":"stated","c":"h"}
+{"r":"oob","src":"kirby1","s":[4670],"u":"a company","pu":"2/12th Frontier Force Regiment","sd":"C","par":"The 2/18th Royal Garhwal Rifles","rel":"under_command","b":"stated","c":"h"}
+{"r":"pos","src":"kirby1","s":[4670],"u":"5/11th Sikhs","sd":"C","pl":"the river","rel":"along","post":"defend","b":"stated","c":"h","note":"the line of the river itself"}
+{"r":"pos","src":"kirby1","s":[4671],"u":"The 2/12th (less one company)","sd":"C","pl":"Gambang","rel":"near","dist":"some fifteen miles westwards on the Jerantut road","post":"reserve","b":"stated","c":"h"}
+{"r":"oob","src":"kirby1","s":[4668,4672],"u":"5th Field Regiment (less one battery)","sd":"C","par":"The 22nd Brigade","rel":"support","b":"stated","c":"h"}
+{"r":"oob","src":"kirby1","s":[4668,4672],"u":"a battery of 88th Field Regiment","sd":"C","par":"The 22nd Brigade","rel":"support","b":"stated","c":"h"}
+{"r":"mv","src":"kirby1","s":[4679,4681],"d":"1941-12-28","dq":"ctx","u":"the reserve company of the Garhwalis","sd":"C","to":"the Jabor valley","b":"stated","c":"m","note":"to cover the threatened northern flank"}
+{"r":"ord","src":"kirby1","s":[4682,4685],"d":"1941-12-29","by":"Heath","to":"Barstow","act":"move","b":"stated","c":"m","note":"issue instruction to Commander 22nd Brigade to redispose the brigade behind the river"}
+{"r":"ord","src":"kirby1","s":[4687],"d":"1941-12-30","dq":"ocr","by":"Painter","to":"the Garhwalis","act":"withdraw","pl":"an outpost position covering the river line","ocr":1,"raw":"goth","b":"stated","c":"h"}
+{"r":"ord","src":"kirby1","s":[4687],"d":"1941-12-30","dq":"ocr","by":"Painter","to":"all guns and transport","act":"move","pl":"the ferry","ocr":1,"raw":"goth","b":"stated","c":"h","note":"to cross by the ferry that night"}
+{"r":"eng","src":"kirby1","s":[4688,4689],"id":"k13","d":"1941-12-30","dq":"ctx","att":["the Japanese"],"def":["the Garhwalis"],"pl":"the Jabor valley","rel":"along","out":"withdrew","tac":["frontal"],"b":"stated","c":"h","note":"overran the left flank; two companies cut off; battalion driven back to the bank of the river (east, text garbled)"}
+{"r":"air","src":"kirby1","s":[4690,4691],"d":"1941-12-30","dq":"ctx","sd":"J","tgt":"the ferry","eff":"damage","b":"stated","c":"h","note":"repeated attempts; one half of the divided ferry sunk"}
+{"r":"ord","src":"kirby1","s":[4692,4693,4696,4697],"d":"1941-12-31","to":"Painter","act":"deny","pl":"the Kuantan airfield","b":"stated","c":"m","note":"order received in reply; hold the enemy within limits of not jeopardizing the brigade"}
+{"r":"mv","src":"kirby1","s":[4699],"d":"1941-12-31","u":"the 2/12th","sd":"C","to":"the airfield perimeter","b":"stated","c":"h","note":"moved by Painter to defend it"}
+{"r":"ord","src":"kirby1","s":[4699],"d":"1941-12-31","by":"Painter","to":"the hard-pressed Garhwalis","act":"withdraw","pl":"west of the river","b":"stated","c":"h","note":"during the night of the 31st December/1st January"}
+{"r":"ud","src":"kirby1","s":[4700],"d":"1941-12-31","dq":"ctx","u":"The Garhwalis","sd":"C","men":300,"nq":"approx","b":"approx","c":"h"}
+{"r":"mv","src":"kirby1","s":[4700],"d":"1941-12-31","dq":"ctx","t":"that night","u":"The Garhwalis","sd":"C","to":"the airfield","via":"the river","b":"stated","c":"h"}
+{"r":"dem","src":"kirby1","s":[4701],"d":"1941-12-31","dq":"ctx","obj":"ferry","sd":"C","eff":"blown","b":"stated","c":"m","note":"'The ferry was then destroyed'"}
+{"r":"ord","src":"kirby1","s":[4702],"d":"1942-01-01","to":"Painter","act":"deny","pl":"the airfield","until":"a period of five days from the rst","ocr":1,"raw":"rst","b":"stated","c":"h"}
+{"r":"mv","src":"kirby1","s":[4703],"d":"1942-01-01","dq":"ocr","u":"The Japanese","sd":"J","to":"the airfield","via":"the river","kind":"advance","ocr":1,"raw":"Ist","b":"stated","c":"m","note":"on the 1st and 2nd crossed the river and infiltrated"}
+{"r":"ord","src":"kirby1","s":[4707],"d":"1942-01-02","by":"Heath","to":"22nd Brigade","act":"withdraw","pl":"Jerantut","b":"stated","c":"h"}
+{"r":"ord","src":"kirby1","s":[4707],"d":"1942-01-02","by":"Heath","act":"withdraw","pl":"Kuantan airfield","b":"stated","c":"m","note":"airfield ordered to be abandoned"}
+{"r":"dem","src":"kirby1","s":[4708],"d":"1942-01-02","dq":"ctx","obj":"installation","pl":"the airfield","sd":"C","eff":"blown","b":"stated","c":"h","note":"buildings and installations demolished"}

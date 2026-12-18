@@ -1,0 +1,385 @@
+{"r":"eng","src":"prasad","s":[4173],"id":"pra04-p1","d":"1942-01-02","dq":"ctx","att":["Another force"],"def":["the British artillery"],"pl":"Kuala Selangor","rel":"at","out":"att_withdrew","tac":["seaborne"],"b":"stated","c":"m"}
+{"r":"loss","src":"prasad","s":[4173],"e":"pra04-p1","d":"1942-01-02","dq":"ctx","u":"Another force","sd":"J","cat":"casualties","b":"stated","c":"m"}
+{"r":"ord","src":"prasad","s":[4174],"d":"1942-01-03","dq":"ctx","to":"the llth Indian Division","act":"withdraw","note":"thin out in front for a general withdrawal to a selected position in the rear","ocr":1,"raw":"llth","b":"stated","c":"m"}
+{"r":"ord","src":"prasad","s":[4175],"d":"1942-01-03","dq":"ctx","by":"Major-General Paris","to":"all brigades in the north","act":"withdraw","pl":"the Slim position","b":"stated","c":"h","note":"during the night"}
+{"r":"ord","src":"prasad","s":[4175,4176],"d":"1942-01-03","dq":"ctx","by":"Major-General Paris","to":"the 6/15 Indian Infantry Brigade","act":"withdraw","b":"stated","c":"h","note":"zero hour 2100 hours"}
+{"r":"ord","src":"prasad","s":[4175,4176],"d":"1942-01-03","dq":"ctx","by":"Major-General Paris","to":"the 12th Indian Infantry Brigade","act":"deny","pl":"the road junction at Kg. Ayer Kunin","until":"the 28th Indian Infantry Brigade had cleared Bidor about midnight of 3/4 January","b":"stated","c":"h"}
+{"r":"ord","src":"prasad","s":[4175,4176],"d":"1942-01-03","dq":"ctx","by":"Major-General Paris","to":"the 12th Indian Infantry Brigade","act":"occupy","pl":"the Trolak section of the new Slim","b":"stated","c":"h","note":"after passing through 6/15 Brigade at Bidor"}
+{"r":"oob","src":"prasad","s":[4184],"d":"1942-01-03","dq":"ctx","u":"B Squadron of 3 Cavalry","sd":"C","par":"2/2 Gurkha Regiment","rel":"attached","b":"stated","c":"m","note":"was to leave 12th Indian Infantry Brigade and join 2/2 Gurkha in Slim River area"}
+{"r":"ord","src":"prasad","s":[4185],"d":"1942-01-03","dq":"ctx","to":"The divisional headquarters","act":"move","pl":"Sungkai","b":"stated","c":"m"}
+{"r":"mv","src":"prasad","s":[4186],"d":"1942-01-03","dq":"ctx","t":"2130 hours","u":"the 6/15 Indian Infantry Brigade","sd":"C","kind":"withdraw","b":"stated","c":"h"}
+{"r":"loss","src":"prasad","s":[4187],"d":"1942-01-03","dq":"ctx","u":"The forward companies","pu":"the 6/15 Indian Infantry Brigade","sd":"C","cat":"casualties","b":"stated","c":"m"}
+{"r":"mv","src":"prasad","s":[4188],"d":"1942-01-03","dq":"ctx","u":"1/14 and 3/16 Punjab","sd":"C","kind":"withdraw","b":"stated","c":"h"}
+{"r":"eng","src":"prasad","s":[4189,4190],"id":"pra04-p2","d":"1942-01-03","dq":"ctx","t":"2230 hours","att":["a Japanese company"],"def":["2/16 Punjab"],"out":"att_withdrew","tac":["arty"],"b":"stated","c":"m","note":"enfilade fire; Japanese fell back"}
+{"r":"loss","src":"prasad","s":[4190],"e":"pra04-p2","d":"1942-01-03","dq":"ctx","u":"the Japanese","sd":"J","cat":"casualties","nq":"some","b":"stated","c":"m","note":"'some loss'"}
+{"r":"mv","src":"prasad","s":[4189,4191],"d":"1942-01-03","dq":"ctx","t":"2230 hours","u":"2/16 Punjab","sd":"C","kind":"withdraw","b":"stated","c":"h"}
+{"r":"mv","src":"prasad","s":[4192],"d":"1942-01-03","dq":"ctx","t":"until 0500 hours on the next day","u":"the Japanese","sd":"J","kind":"pursue","b":"stated","c":"m","note":"following up withdrawal of 6/15 Indian Infantry Brigade"}
+{"r":"pos","src":"prasad","s":[4193],"d":"1942-01-03","t":"morning","u":"the 28th Indian Infantry Brigade","pu":"the 11th Indian Division","sd":"C","pl":"Tapah area","rel":"in_area","b":"stated","c":"h"}
+{"r":"pos","src":"prasad","s":[4193],"d":"1942-01-03","t":"morning","u":"the 6/15 Indian Infantry Brigade","pu":"the 11th Indian Division","sd":"C","pl":"Bidor area","rel":"in_area","b":"stated","c":"h"}
+{"r":"pos","src":"prasad","s":[4193,4194],"d":"1942-01-03","t":"morning","u":"the 12th Indian Infantry Brigade","pu":"the 11th Indian Division","sd":"C","pl":"Ct. Jong area","rel":"in_area","ocr":1,"raw":"Ct. Jong","b":"stated","c":"m"}
+{"r":"air","src":"prasad","s":[4196],"sd":"J","tgt":"Tanjong Malim","pl":"Tanjong Malim","b":"stated","c":"m"}
+{"r":"air","src":"prasad","s":[4196],"sd":"J","tgt":"Tengah","pl":"Tengah","b":"stated","c":"m"}
+{"r":"air","src":"prasad","s":[4197],"sd":"J","tgt":"Tapah bridge","pl":"Tapah","b":"stated","c":"m"}
+{"r":"air","src":"prasad","s":[4197],"sd":"J","tgt":"the Sungkai area","pl":"Sungkai","b":"stated","c":"m"}
+{"r":"air","src":"prasad","s":[4198],"sd":"J","tgt":"Rasa","pl":"Rasa","b":"stated","c":"m"}
+{"r":"air","src":"prasad","s":[4198],"sd":"J","tgt":"Kerling","pl":"Kerling","b":"stated","c":"m"}
+{"r":"mv","src":"prasad","s":[4201],"d":"1942-01-04","t":"before the dawn","u":"The 12th Indian Infantry Brigade","sd":"C","to":"Trolak area","kind":"withdraw","b":"stated","c":"h"}
+{"r":"mv","src":"prasad","s":[4201],"d":"1942-01-04","u":"the 6/15 and 28th Indian Infantry Brigades","sd":"C","to":"Sungkai and Slim river areas","b":"stated","c":"m"}
+{"r":"mv","src":"prasad","s":[4202],"d":"1942-01-04","dq":"ctx","u":"58 Field Regiment (less 464 Field Battery)","sd":"C","to":"Kuala Lumpur","b":"stated","c":"m"}
+{"r":"ord","src":"prasad","s":[4216,4218,4225],"d":"1942-01-04","by":"General Percival","to":"Lieut.-General Heath","act":"deny","pl":"Kuala Lumpur and Port Swettenham aerodromes","b":"stated","c":"h","note":"prevent enemy control for as long as possible"}
+{"r":"ord","src":"prasad","s":[4216,4218,4225],"d":"1942-01-04","by":"General Percival","to":"Lieut.-General Heath","act":"delay","pl":"the trunk road","b":"stated","c":"m","note":"hold up the Japanese advance"}
+{"r":"ord","src":"prasad","s":[4216,4218,4225],"d":"1942-01-04","by":"General Percival","to":"Lieut.-General Heath","act":"block","pl":"near Kuala Selangor and Port Swettenham","b":"stated","c":"m","note":"guard against Japanese landings from the sea"}
+{"r":"ord","src":"prasad","s":[4227],"d":"1942-01-04","dq":"ctx","to":"the 6/15 Indian Infantry Brigade","act":"withdraw","pl":"Tonjong Malim","b":"stated","c":"h"}
+{"r":"pos","src":"prasad","s":[4227],"d":"1942-01-04","dq":"ctx","u":"the 12th Indian Infantry Brigade","sd":"C","pl":"the Trolak area","rel":"in_area","b":"stated","c":"h","note":"remained"}
+{"r":"air","src":"prasad","s":[4228],"d":"1942-01-04","sd":"J","tgt":"Tanjong Malim","pl":"Tanjong Malim","eff":"damage","b":"stated","c":"h"}
+{"r":"eq","src":"prasad","s":[4228],"d":"1942-01-04","u":"","sd":"C","item":"vehicle","nq":"some","how":"destroyed","by":"the Japanese","b":"stated","c":"h","note":"vehicles on convoy duty"}
+{"r":"mv","src":"prasad","s":[4229],"d":"1942-01-04","t":"dusk","u":"the 6/15 Indian Infantry Brigade","sd":"C","kind":"withdraw","b":"stated","c":"h","dq":"ctx"}
+{"r":"air","src":"prasad","s":[4230],"d":"1942-01-05","dq":"ctx","sd":"J","tgt":"the railway or targets on the road","ac":"two or three aircraft at a time","b":"stated","c":"m"}
+{"r":"eng","src":"prasad","s":[4231,4232,4233],"id":"pra04-p3","d":"1942-01-05","dq":"ctx","t":"afternoon","att":["A large party of Japanese"],"def":["The Ahir Company of 4/19 Hyderabad"],"pl":"the railway","rel":"along","out":"checked","b":"stated","c":"m"}
+{"r":"loss","src":"prasad","s":[4234],"e":"pra04-p3","d":"1942-01-05","dq":"ctx","u":"Japanese","sd":"J","cat":"casualties","n":150,"nq":"approx","b":"estimated","c":"m","note":"'Reliable estimates'"}
+{"r":"ord","src":"prasad","s":[4234],"d":"1942-01-05","dq":"ctx","by":"the Brigade Major","to":"4/19 Hyderabad","act":"withdraw","b":"stated","c":"m","note":"countermanded later"}
+{"r":"oob","src":"prasad","s":[4235],"u":"5/14 Punjab","sd":"C","par":"the 12th Indian Infantry Brigade","rel":"under_command","b":"stated","c":"h"}
+{"r":"ord","src":"prasad","s":[4235],"to":"5/14 Punjab","act":"hold","pl":"a position astride the road, about three miles south of Trolak","b":"stated","c":"h"}
+{"r":"pos","src":"prasad","s":[4236],"u":"the 28th Indian Infantry Brigade","sd":"C","pl":"Slim river position","rel":"at","post":"defend","b":"stated","c":"m","note":"behind 5/14 Punjab"}
+{"r":"ord","src":"prasad","s":[4237],"to":"2/9 Gurkha","act":"hold","pl":"the junction of the main road with the loop road near the Slim river railway station","b":"stated","c":"h","note":"to cover"}
+{"r":"ord","src":"prasad","s":[4237],"to":"2/1 Gurkha","act":"hold","pl":"a position between the Slim river and Slim","b":"stated","c":"h"}
+{"r":"ord","src":"prasad","s":[4237],"to":"2/2 Gurkha","act":"hold","pl":"the south-western sector of the whole area","b":"stated","c":"m","note":"responsible broadly"}
+{"r":"pos","src":"prasad","s":[4238],"u":"2/1 Gurkha","sd":"C","pl":"Slim river railway station","rel":"near","post":"rest","b":"stated","c":"h","note":"in harbour"}
+{"r":"pos","src":"prasad","s":[4238],"u":"2/9 Gurkha","sd":"C","pl":"Slim river railway station","rel":"near","post":"rest","b":"stated","c":"h","note":"in harbour"}
+{"r":"pos","src":"prasad","s":[4238],"u":"5/14 Punjab","sd":"C","pl":"Slim river railway station","rel":"near","post":"rest","b":"stated","c":"h","note":"in harbour"}
+{"r":"pos","src":"prasad","s":[4238,4241],"u":"2/2 Gurkha","sd":"C","pl":"from the bridge over the Bernam river to the Slim river railway station","rel":"between","b":"stated","c":"m","note":"companies scattered"}
+{"r":"oob","src":"prasad","s":[4242],"u":"The 155 Field Regiment","sd":"C","par":"the 28th Indian Infantry Brigade","rel":"attached","b":"stated","c":"h","note":"allotted"}
+{"r":"x","src":"prasad","s":[4250],"d":"1942-01-06","t":"Late in the afternoon","kind":"intel","sd":"C","txt":"Tamil refugee told 12th Brigade commander the Japanese were ready to attack with eighty tanks","b":"reported","c":"m"}
+{"r":"dem","src":"prasad","s":[4250],"d":"1942-01-06","obj":"bridge","pl":"Sungkai","sd":"J","eff":"repaired","b":"reported","c":"l","note":"refugee's report that the bridge at Sungkai had been repaired"}
+{"r":"pos","src":"prasad","s":[4254],"u":"a detachment of two anti-tank guns","sd":"C","post":"cover","note":"covered the rear minefield","b":"stated","c":"m"}
+{"r":"eng","src":"prasad","s":[4259,4260],"id":"pra04-p4","d":"1942-01-07","t":"0300 hours","att":["a detachment of 30 tanks"],"def":["4/19 Hyderabad"],"out":"overrun","tac":["tank","night","arty","mortar"],"b":"stated","c":"h","note":"in moonlight; both forward companies engaged; anti-tank gunners overrun"}
+{"r":"ud","src":"prasad","s":[4259],"d":"1942-01-07","u":"a detachment","sd":"J","tanks":30,"b":"stated","c":"m"}
+{"r":"ord","src":"prasad","s":[4261],"d":"1942-01-07","dq":"ctx","to":"4/19 Hyderabad","act":"withdraw","b":"stated","c":"m","note":"permission given to withdraw"}
+{"r":"ud","src":"prasad","s":[4268],"d":"1942-01-07","dq":"ctx","u":"4/19 Hyderabad","sd":"C","cond":"had only three companies","b":"stated","c":"m"}
+{"r":"loss","src":"prasad","s":[4268],"e":"pra04-p4","d":"1942-01-07","dq":"ctx","u":"many of them","pu":"4/19 Hyderabad","sd":"C","cat":"missing","nq":"many","b":"stated","c":"m","note":"cut off and not seen again"}
+{"r":"pos","src":"prasad","s":[4270],"d":"1942-01-07","dq":"ctx","t":"By 0430 hours","u":"the Japanese","sd":"J","pl":"5/2 Punjab area","rel":"in_area","b":"stated","c":"h"}
+{"r":"pos","src":"prasad","s":[4271],"d":"1942-01-07","dq":"ctx","t":"By 0630 hours","u":"the Japanese","sd":"J","pl":"the area held by the Argylls","rel":"in_area","b":"stated","c":"h"}
+{"r":"eng","src":"prasad","s":[4274,4275],"id":"pra04-p5","d":"1942-01-07","dq":"ctx","t":"By 0450 hours","att":["the Japanese"],"def":["D Company"],"out":"dispersed","b":"stated","c":"m","note":"D Company of 5/2 Punjab, forward position"}
+{"r":"eq","src":"prasad","s":[4277],"e":"pra04-p5","d":"1942-01-07","dq":"ctx","u":"","sd":"J","item":"tank","n":4,"nq":"exact","how":"destroyed","b":"stated","c":"m","note":"'blown up or disabled' in the second minefield"}
+{"r":"ud","src":"prasad","s":[4278],"d":"1942-01-07","dq":"ctx","u":"C","pu":"5/2 Punjab","sd":"C","cond":"disintegrated","b":"stated","c":"m"}
+{"r":"ud","src":"prasad","s":[4278],"d":"1942-01-07","dq":"ctx","u":"A","pu":"5/2 Punjab","sd":"C","cond":"out of touch","b":"stated","c":"m"}
+{"r":"pos","src":"prasad","s":[4278],"d":"1942-01-07","dq":"ctx","u":"B","pu":"5/2 Punjab","sd":"C","pl":"the rear of the cutting","rel":"at","post":"defend","b":"stated","c":"m","note":"still fighting, grenades and Molotov cocktails"}
+{"r":"pos","src":"prasad","s":[4279,4281],"d":"1942-01-07","dq":"ctx","t":"0630 hours","u":"the tanks","sd":"J","pl":"the disused loop road","rel":"at","b":"stated","c":"m","note":"discovered and passed on to it"}
+{"r":"mv","src":"prasad","s":[4282,4284],"d":"1942-01-07","dq":"ctx","u":"5/2 Punjab","sd":"C","kind":"withdraw","b":"stated","c":"h","note":"made its way through the encircling Japanese infantry"}
+{"r":"mv","src":"prasad","s":[4283],"d":"1942-01-07","dq":"ctx","u":"the Japanese infantry","sd":"J","via":"the jungle track","b":"stated","c":"m","note":"round the east flank to encircle"}
+{"r":"eng","src":"prasad","s":[4287,4288],"id":"pra04-p6","d":"1942-01-07","dq":"ctx","att":["The tanks"],"def":["C Company of the battalion"],"pl":"the road","rel":"along","out":"overrun","tac":["tank"],"b":"stated","c":"m","note":"Argylls; no anti-tank obstacle prepared"}
+{"r":"ord","src":"prasad","s":[4289],"d":"1942-01-07","dq":"ctx","by":"the battalion commander","to":"the battalion","act":"withdraw","b":"stated","c":"m","note":"he left at 0800 hours; Argylls"}
+{"r":"mv","src":"prasad","s":[4290],"d":"1942-01-07","dq":"ctx","u":"A Company","pu":"the Argylls","sd":"C","to":"2/2 Gurkha near Slim river","via":"the railway","b":"stated","c":"h"}
+{"r":"mv","src":"prasad","s":[4290],"d":"1942-01-07","dq":"ctx","u":"B and C","pu":"the Argylls","sd":"C","kind":"withdraw","b":"stated","c":"m","note":"went into the wilderness to the east and west"}
+{"r":"loss","src":"prasad","s":[4290],"d":"1942-01-07","dq":"ctx","u":"D","pu":"the Argylls","sd":"C","cat":"destroyed","b":"stated","c":"m","note":"turned west, 'virtually annihilated'"}
+{"r":"mv","src":"prasad","s":[4292],"d":"1942-01-07","dq":"ctx","u":"the Japanese","sd":"J","to":"the Slim river area","kind":"advance","b":"stated","c":"m"}
+{"r":"pos","src":"prasad","s":[4294],"d":"1942-01-07","dq":"ctx","u":"The Japanese","sd":"J","pl":"the main road up to Milestone 79","rel":"along","b":"stated","c":"m","note":"within a few hours"}
+{"r":"eng","src":"prasad","s":[4296,4297],"id":"pra04-p7","d":"1942-01-07","dq":"ctx","t":"0715 hours","att":["The Japanese"],"def":["5/14 Punjab"],"pl":"a point about a mile from the Slim river","rel":"near","out":"overrun","b":"stated","c":"h","note":"marching to the cemetry"}
+{"r":"loss","src":"prasad","s":[4298],"e":"pra04-p7","d":"1942-01-07","dq":"ctx","u":"5/14 Punjab","sd":"C","cat":"survivors","n":135,"nq":"exact","of":"men","b":"stated","c":"m","note":"'All but a hundred and thirty-five men were dead or ineffective'"}
+{"r":"pos","src":"prasad","s":[4298],"d":"1942-01-08","dq":"ctx","u":"the survivors","pu":"5/14 Punjab","sd":"C","pl":"Tanjong Malim","rel":"at","b":"stated","c":"m"}
+{"r":"eng","src":"prasad","s":[4307],"id":"pra04-p8","d":"1942-01-07","dq":"ctx","att":["the Japanese tanks"],"def":["the troop of 215 Anti-Tank Battery"],"out":"unclear","tac":["tank"],"b":"stated","c":"m","note":"'next victim'; troop was moving up north"}
+{"r":"pos","src":"prasad","s":[4309,4310],"d":"1942-01-07","dq":"ctx","u":"2/9 Gurkha","pu":"the 28th Indian Infantry Brigade","sd":"C","pl":"the previously reconnoitred points","rel":"at","post":"defend","b":"stated","c":"m","note":"hastily deployed before the Japanese arrived"}
+{"r":"eng","src":"prasad","s":[4313],"id":"pra04-p9","d":"1942-01-07","dq":"ctx","att":["the Japanese"],"def":["A Company and battalion headquarters of 2/9 Gurkha"],"out":"overrun","tac":["tank"],"b":"stated","c":"m","note":"'just blasted'"}
+{"r":"eng","src":"prasad","s":[4313],"id":"pra04-p10","d":"1942-01-07","dq":"ctx","att":["the Japanese"],"def":["2/1 Gurkha"],"pl":"293804","rel":"at","grid":"293804","out":"overrun","tac":["tank"],"b":"stated","c":"m","note":"'tore to pieces'"}
+{"r":"mv","src":"prasad","s":[4313],"d":"1942-01-07","dq":"ctx","u":"all stragglers","sd":"C","to":"Tanjong Malim","via":"the railway bridge on the Slim","kind":"withdraw","b":"stated","c":"m","note":"collected by Brigadier Selby"}
+{"r":"pos","src":"prasad","s":[4313],"d":"1942-01-07","dq":"ctx","u":"the Argylls","sd":"C","pl":"the railway bridge on the Slim","rel":"at","post":"cover","b":"stated","c":"m"}
+{"r":"pos","src":"prasad","s":[4313],"d":"1942-01-07","dq":"ctx","u":"some Gurkhas of 2/2 Rifles","sd":"C","pl":"the railway bridge on the Slim","rel":"at","post":"cover","b":"stated","c":"m"}
+{"r":"ord","src":"prasad","s":[4314],"d":"1942-01-07","dq":"ctx","act":"demolish","b":"stated","c":"m","note":"all vehicles, carriers, medium machine-guns, mortars etc. to be destroyed"}
+{"r":"loss","src":"prasad","s":[4315],"d":"1942-01-07","dq":"ctx","u":"A and C Companies","pu":"2/2 Gurkha","sd":"C","cat":"drowned","nq":"most","b":"stated","c":"m","note":"tried to cross the river further down"}
+{"r":"eng","src":"prasad","s":[4319],"id":"pra04-p11","d":"1942-01-07","dq":"ctx","att":["the Japanese"],"def":["36 Field Ambulance","137 Field Regiment","wandering individuals"],"pl":"the bridge","rel":"near","out":"overrun","b":"stated","c":"m","note":"spirited but futile resistance"}
+{"r":"eng","src":"prasad","s":[4320],"id":"pra04-p12","d":"1942-01-07","dq":"ctx","att":["the Japanese"],"def":["16 Light Anti-Aircraft Battery"],"pl":"the bridge","rel":"at","out":"overrun","b":"stated","c":"m","note":"fired a few rounds, overrun and destroyed"}
+{"r":"eng","src":"prasad","s":[4321,4323],"id":"pra04-p13","d":"1942-01-07","dq":"ctx","att":["the Japanese"],"def":["155 Field Regiment"],"pl":"Milestone 78","rel":"at","out":"checked","tac":["tank","arty"],"b":"stated","c":"m","note":"pushed back; howitzer opened fire at 25 yards"}
+{"r":"eq","src":"prasad","s":[4323],"e":"pra04-p13","d":"1942-01-07","dq":"ctx","u":"","sd":"J","item":"tank","n":1,"nq":"exact","how":"destroyed","by":"155 Field Regiment","b":"stated","c":"m","note":"first tank set on fire"}
+{"r":"eq","src":"prasad","s":[4325],"e":"pra04-p13","d":"1942-01-07","dq":"ctx","u":"","sd":"J","item":"tank","n":1,"nq":"exact","how":"damaged","by":"155 Field Regiment","b":"stated","c":"m","note":"second tank"}
+{"r":"mv","src":"prasad","s":[4329],"d":"1942-01-07","dq":"ctx","u":"The Rear Headquarters and B Battery","pu":"155 Field Regiment","sd":"C","kind":"withdraw","b":"stated","c":"m","note":"moved back"}
+{"r":"mv","src":"prasad","s":[4329],"d":"1942-01-07","dq":"ctx","u":"GC Battery","pu":"155 Field Regiment","sd":"C","kind":"withdraw","ocr":1,"raw":"GC Battery","b":"stated","c":"m","note":"evacuated all troops and transports"}
+{"r":"dem","src":"prasad","s":[4330],"d":"1942-01-07","dq":"ctx","obj":"bridge","pl":"up to Tanjong Malim","sd":"C","eff":"blown","b":"stated","c":"m","note":"all bridges"}
+{"r":"loss","src":"prasad","s":[4332],"u":"one division of the enemy","sd":"C","cat":"destroyed","b":"claimed","c":"m","note":"'almost completely annihilated'"}
+{"r":"loss","src":"prasad","s":[4333],"u":"enemy","sd":"C","cat":"killed","nq":"several_hundred","b":"claimed","c":"m","note":"dead abandoned bodies"}
+{"r":"loss","src":"prasad","s":[4333],"u":"Prisoners of War","sd":"C","cat":"captured","n":1500,"nq":"exact","b":"claimed","c":"h"}
+{"r":"eq","src":"prasad","s":[4333],"u":"","sd":"C","item":"weapon","n":68,"nq":"exact","how":"captured","b":"claimed","c":"m","note":"'68 weapons including 12 cm howitzers, anti-tank guns'"}
+{"r":"eq","src":"prasad","s":[4333],"u":"","sd":"C","item":"armoured_car","n":50,"nq":"exact","how":"captured","b":"claimed","c":"h"}
+{"r":"eq","src":"prasad","s":[4333],"u":"","sd":"C","item":"vehicle","n":500,"nq":"exact","how":"captured","b":"claimed","c":"h","note":"'500 various types of vehicles'"}
+{"r":"loss","src":"prasad","s":[4333],"d":"1942-01-09","u":"11 Division","sd":"C","cat":"casualties","nq":"many","b":"quoted","c":"m","note":"'heavy casualties in men and equipment' in Perak and Selangor"}
+{"r":"mv","src":"prasad","s":[4370],"u":"The 22nd Indian Infantry Brigade","sd":"C","to":"Kuantan area","kind":"redeploy","b":"stated","c":"m","note":"'sent to this area'"}
+{"r":"oob","src":"prasad","s":[4370],"u":"2/18 Royal Garhwal Rifles","sd":"C","par":"The 22nd Indian Infantry Brigade","rel":"part_of","b":"stated","c":"h"}
+{"r":"oob","src":"prasad","s":[4370],"u":"5th Duke of Connaughts Own Battalion, the 11th Sikh Regiment","sd":"C","par":"The 22nd Indian Infantry Brigade","rel":"part_of","b":"stated","c":"m","note":"later called 5/11 Sikh"}
+{"r":"oob","src":"prasad","s":[4370],"u":"one detached section of two 3:7” howitzers of 21 Mountain Battery","sd":"C","par":"The 22nd Indian Infantry Brigade","rel":"attached","b":"stated","c":"m"}
+{"r":"oob","src":"prasad","s":[4370],"u":"Headquarters 5 Field Regiment","sd":"C","par":"The 22nd Indian Infantry Brigade","rel":"support","b":"stated","c":"m"}
+{"r":"oob","src":"prasad","s":[4370],"u":"63/81 Battery","sd":"C","par":"The 22nd Indian Infantry Brigade","rel":"support","b":"stated","c":"m"}
+{"r":"oob","src":"prasad","s":[4370,4371],"u":"22 Field Company Sappers and Miners","sd":"C","par":"The 22nd Indian Infantry Brigade","rel":"attached","b":"stated","c":"m","note":"'Other troops'"}
+{"r":"oob","src":"prasad","s":[4370,4371],"u":"27 Field Ambulance","sd":"C","par":"The 22nd Indian Infantry Brigade","rel":"attached","b":"stated","c":"m","note":"'Other troops'"}
+{"r":"oob","src":"prasad","s":[4370,4371],"u":"47 Mobile Workshops","sd":"C","par":"The 22nd Indian Infantry Brigade","rel":"attached","b":"stated","c":"m","note":"'Other troops'"}
+{"r":"pos","src":"prasad","s":[4372,4373],"u":"2/18 Garhwal","sd":"C","pl":"the coast from the S. Balok to the mouth of S. Kuantan","rel":"along","post":"defend","b":"stated","c":"h","note":"forward line; to stop any hostile landing"}
+{"r":"pos","src":"prasad","s":[4374],"u":"B","pu":"2/18 Garhwal","sd":"C","pl":"the southern sector","rel":"at","post":"defend","b":"stated","c":"h"}
+{"r":"pos","src":"prasad","s":[4374],"u":"A","pu":"2/18 Garhwal","sd":"C","pl":"the central sector","rel":"at","post":"defend","b":"stated","c":"h"}
+{"r":"pos","src":"prasad","s":[4374],"u":"D","pu":"2/18 Garhwal","sd":"C","pl":"the northern sector","rel":"at","post":"defend","b":"stated","c":"h"}
+{"r":"pos","src":"prasad","s":[4374],"u":"C Company","pu":"2/18 Garhwal","sd":"C","pl":"the Beserah-Ayar Puteh road junction","rel":"at","post":"reserve","b":"stated","c":"h","note":"to cover withdrawal from northern and central sectors"}
+{"r":"pos","src":"prasad","s":[4377],"u":"5/11 Sikh","sd":"C","pl":"the river line from the bend near Bukit Rangin to the first bend west of the bridge on the Pekan road","rel":"along","post":"defend","b":"stated","c":"h"}
+{"r":"pos","src":"prasad","s":[4377,4381],"u":"A Company","pu":"5/11 Sikh","sd":"C","pl":"the aerodrome","rel":"at","post":"garrison","b":"stated","c":"m"}
+{"r":"pos","src":"prasad","s":[4377,4382],"u":"B Company","pu":"5/11 Sikh","sd":"C","pl":"the southern theatre of operations from Milestone 21 to Pekan","rel":"along","post":"defend","b":"stated","c":"m"}
+{"r":"pos","src":"prasad","s":[4377,4383],"u":"CG Company","pu":"5/11 Sikh","sd":"C","pl":"the long river front, north-west of Setong Kol to the first bend west of the Sungei Belat bridge","rel":"behind","post":"defend","ocr":1,"raw":"CG Company","b":"stated","c":"m"}
+{"r":"pos","src":"prasad","s":[4385],"u":"D Company","pu":"5/11 Sikh","sd":"C","pl":"the rubber plantations at about Milestone 6","rel":"near","post":"reserve","b":"stated","c":"m","note":"with battalion headquarters and headquarters company"}
+{"r":"pos","src":"prasad","s":[4387],"u":"Headquarters 5 Field Regiment","sd":"C","pl":"Beserah, Sungei Balok, Milestone 5, Town Camp and Victory Camp at Milestone 10","rel":"in_area","b":"stated","c":"m","note":"'distributed widely'; arrived 6 December 1941; pairing with 63/81 Battery not stated"}
+{"r":"pos","src":"prasad","s":[4387],"u":"63/81 Battery","sd":"C","pl":"Beserah, Sungei Balok, Milestone 5, Town Camp and Victory Camp at Milestone 10","rel":"in_area","b":"stated","c":"m","note":"'distributed widely'; arrived 6 December 1941; pairing with HQ 5 Field Regiment not stated"}
+{"r":"pos","src":"prasad","s":[4387],"u":"The Sappers and Miners","sd":"C","pl":"Valentia Camp at Milestone 11","rel":"at","b":"stated","c":"h"}
+{"r":"pos","src":"prasad","s":[4387],"u":"27 Field Ambulance","sd":"C","pl":"Valentia Camp at Milestone 11","rel":"at","b":"stated","c":"h"}
+{"r":"pos","src":"prasad","s":[4388],"u":"Advanced Brigade Headquarters","pu":"22nd Indian Infantry Brigade","sd":"C","pl":"Milestone 1 on the road to Sungei Lembing tin mines","rel":"at","b":"stated","c":"m"}
+{"r":"pos","src":"prasad","s":[4389],"u":"Rear Brigade Headquarters","pu":"22nd Indian Infantry Brigade","sd":"C","pl":"Volunteer Camp at Milestone 9","rel":"at","b":"stated","c":"m"}
+{"r":"x","src":"prasad","s":[4390],"d":"1941-12-08","kind":"stats","sd":"C","pl":"Kuantan aerodrome","txt":"21 aircraft: 10 new Hudsons, 8 old Blenheims, 2 Swordfish, 1 Vildebeeste","b":"stated","c":"h"}
+{"r":"x","src":"prasad","s":[4391],"d":"1941-12-08","dq":"ctx","kind":"supply","sd":"C","pl":"Kuantan aerodrome","txt":"every type of bomb including 500-lb armour piercing, incendiaries and 21 torpedoes","b":"stated","c":"m"}
+{"r":"air","src":"prasad","s":[4404],"d":"1941-12-09","t":"noon","sd":"J","tgt":"Kuantan aerodrome","pl":"Kuantan","typ":"high bombing then low-level strafing","eff":"damage","b":"quoted","c":"m","note":"first high bombing"}
+{"r":"eq","src":"prasad","s":[4406],"d":"1941-12-09","dq":"ctx","u":"","sd":"C","item":"aircraft","nq":"most","how":"lost","b":"stated","c":"m","note":"'more than half of the craft had been lost'"}
+{"r":"ord","src":"prasad","s":[4406],"d":"1941-12-09","dq":"ctx","by":"Royal Air Force","to":"air force","act":"withdraw","pl":"Kuantan aerodrome","b":"stated","c":"m"}
+{"r":"dem","src":"prasad","s":[4408],"d":"1941-12-09","t":"evening","obj":"road","pl":"the Pekan road beyond the bridge at Milestone 21","sd":"C","eff":"blown","b":"stated","c":"m","note":"all demolitions; Pekan Polo-ground first"}
+{"r":"x","src":"prasad","s":[4409],"d":"1941-12-09","dq":"ctx","t":"night","kind":"naval","sd":"C","pl":"Singapore","txt":"two ships, one carrying Kuantan aerodrome ground staff, slipped away to Singapore despite mines in the estuary","b":"stated","c":"h"}
+{"r":"x","src":"prasad","s":[4410],"d":"1941-12-09","dq":"ctx","t":"1900 hours","kind":"intel","sd":"C","pl":"Bukit Pelingdong","txt":"observation post reported small ships out at sea","b":"reported","c":"m"}
+{"r":"x","src":"prasad","s":[4411],"d":"1941-12-09","dq":"ctx","t":"2200 hours","kind":"intel","sd":"C","pl":"D Company area","txt":"report of firing on a boat in D Company area","b":"reported","c":"m"}
+{"r":"air","src":"prasad","s":[4419],"sd":"J","tgt":"the town","pl":"Kuantan","b":"stated","c":"m","note":"flew over the area every day, bombed important places and machine-gunned the town"}
+{"r":"air","src":"prasad","s":[4420],"d":"1941-12-13","sd":"J","tgt":"the aerodrome","pl":"Kuantan","ac":"twenty-seven planes","eff":"damage","b":"stated","c":"h","note":"'did little damage'"}
+{"r":"ud","src":"prasad","s":[4429],"d":"1941-12-21","dq":"ctx","u":"a body of Japanese troops","sd":"J","men":[250,300],"loc":"Kuala Trengganu","b":"reported","c":"m"}
+{"r":"eng","src":"prasad","s":[4429],"id":"pra04-p14","d":"1941-12-21","dq":"ctx","att":["Japanese troops"],"def":["the Garhwal patrol"],"pl":"Kerteh","rel":"near","out":"unclear","b":"stated","c":"m","note":"contact"}
+{"r":"eng","src":"prasad","s":[4430],"id":"pra04-p15","d":"1941-12-22","att":["Japanese forces coming south"],"def":["the Garhwal patrol"],"pl":"the north of the Kemaman river","rel":"north_of","out":"unclear","b":"stated","c":"m"}
+{"r":"pos","src":"prasad","s":[4430],"d":"1941-12-23","u":"a large Japanese force","sd":"J","pl":"the area south of Marang and Dungun","rel":"in_area","b":"reported","c":"m","note":"by motor transport; news reached Kuantan on 23 December"}
+{"r":"mv","src":"prasad","s":[4431],"d":"1941-12-23","dq":"ctx","u":"CO Company","pu":"2/18 Royal Garhwal Rifles","sd":"C","to":"the road junction of Jeram-Kuantan and Jabor Valley roads","ocr":1,"raw":"CO Company","b":"stated","c":"m","note":"taken out of battalion reserve"}
+{"r":"pos","src":"prasad","s":[4431],"d":"1941-12-23","dq":"ctx","u":"A Company","pu":"2/12 Frontier Force Regiment","sd":"C","post":"reserve","b":"stated","c":"m","note":"filled the battalion reserve place"}
+{"r":"mv","src":"prasad","s":[4431,4432],"d":"1941-12-24","u":"the rest of the regiment","pu":"2/12 Frontier Force Regiment","sd":"C","fr":"Kelantan","to":"Milestone 10 on Kuantan-Maran road","b":"stated","c":"m"}
+{"r":"mv","src":"prasad","s":[4432],"d":"1941-12-24","u":"21 Mountain Battery (less a detached section)","sd":"C","fr":"Kelantan","to":"Milestone 9 on Kuantan-Maran road","b":"stated","c":"m"}
+{"r":"mv","src":"prasad","s":[4433],"d":"1941-12-24","dq":"ctx","u":"The detached section","pu":"21 Mountain Battery","sd":"C","to":"a position near Milestone 10","b":"stated","c":"m","note":"to cover open ground suitable for parachute landings"}
+{"r":"pos","src":"prasad","s":[4434],"d":"1941-12-25","u":"the Japanese","sd":"J","pl":"Kemaman","rel":"north_of","b":"stated","c":"m","note":"in civil control of Trengganu"}
+{"r":"ud","src":"prasad","s":[4435,4437],"d":"1941-12-25","dq":"ctx","u":"the Japanese","sd":"J","men":150,"loc":"north of Chukai","b":"reported","c":"m","note":"brigade report of strength"}
+{"r":"mv","src":"prasad","s":[4437],"d":"1941-12-26","u":"2/12 Frontier Force Regiment","sd":"C","to":"a hide-out in the rubber plantation two furlongs east of Gambang","b":"stated","c":"h"}
+{"r":"mv","src":"prasad","s":[4437],"d":"1941-12-26","u":"all the six guns of 21 Mountain Battery","sd":"C","to":"a hide-out in the rubber plantation two furlongs east of Gambang","b":"stated","c":"h"}
+{"r":"ud","src":"prasad","s":[4438,4439],"d":"1941-12-26","dq":"ctx","u":"The Japanese","sd":"J","men":150,"loc":"Ke. S. War","ocr":1,"raw":"Ke. S. War","b":"stated","c":"l","note":"'150 strong in motor transport'; place garbled"}
+{"r":"eng","src":"prasad","s":[4440,4441,4442,4443,4444],"id":"pra04-p16","d":"1941-12-26","dq":"ctx","t":"1000 hours","t_end":"1625 hours","att":["Enemy troops"],"pl":"S. Balok","rel":"near","out":"unclear","tac":["arty"],"b":"quoted","c":"m","note":"2/18 Royal Garhwal Rifles report; trucks debussed, artillery fired"}
+{"r":"eq","src":"prasad","s":[4445],"e":"pra04-p16","d":"1941-12-26","dq":"ctx","u":"This Japanese contingent","sd":"J","item":"vehicle","n":2,"nq":"exact","how":"destroyed","b":"stated","c":"m","note":"two of five lorries"}
+{"r":"mv","src":"prasad","s":[4445],"d":"1941-12-26","dq":"ctx","u":"F Troop of 464 Battery","pu":"88 Field Regiment Royal Artillery","sd":"C","fr":"Milestone 5","to":"a position four miles along the Ayer Puteh Road","b":"stated","c":"m"}
+{"r":"eng","src":"prasad","s":[4446],"id":"pra04-p17","d":"1941-12-27","att":["the Japanese troops"],"def":["the 22nd Indian Infantry Brigade"],"pl":"the north bank of the Balok river","rel":"at","out":"held","tac":["arty","mortar"],"b":"stated","c":"m","note":"artillery and 2-inch mortars kept them at a distance"}
+{"r":"air","src":"prasad","s":[4447],"d":"1941-12-27","dq":"ctx","sd":"J","tgt":"Beserah","pl":"Beserah","eff":"none_stated","b":"stated","c":"m","note":"no casualties"}
+{"r":"pos","src":"prasad","s":[4447],"d":"1941-12-28","u":"a river block of infantry and artillery available at Gambang","sd":"C","pl":"Lubok Paku","rel":"at","post":"defend","b":"stated","c":"m"}
+{"r":"pos","src":"prasad","s":[4449,4458],"d":"1941-12-28","dq":"ctx","u":"the Japanese","sd":"J","pl":"S. Balok position","rel":"at","b":"stated","c":"m","note":"consolidated their hold; infantry reinforced and collected"}
+{"r":"eng","src":"prasad","s":[4449,4450],"id":"pra04-p18","d":"1941-12-28","dq":"ctx","att":["the Japanese"],"def":["the defenders"],"pl":"S. Balok position","rel":"at","out":"held","tac":["mortar","arty"],"b":"stated","c":"m","note":"Japanese mortars silenced by artillery fire"}
+{"r":"air","src":"prasad","s":[4451,4458],"d":"1941-12-28","dq":"ctx","sd":"J","tgt":"forward areas and beaches","ac":"Five Japanese planes","b":"stated","c":"m"}
+{"r":"air","src":"prasad","s":[4458,4459],"d":"1941-12-29","sd":"J","tgt":"Kuantan town","pl":"Kuantan","b":"stated","c":"m","note":"bombed and machine-gunned"}
+{"r":"air","src":"prasad","s":[4459],"d":"1941-12-29","dq":"ctx","sd":"J","tgt":"the northern sector","ac":"five Army-97 heavy bombers","b":"stated","c":"m"}
+{"r":"air","src":"prasad","s":[4459,4460],"d":"1941-12-30","sd":"J","tgt":"Gambang","pl":"Gambang","eff":"damage","b":"stated","c":"h","note":"hospital damaged, no military casualties"}
+{"r":"oob","src":"prasad","s":[4461,4462],"d":"1941-12-30","dq":"ctx","u":"one troop of armoured cars","pu":"FMSVF Armoured Car Squadron","sd":"C","par":"the Brigade Commander","rel":"attached","b":"stated","c":"m","note":"'about the same time'; to patrol the track north of Jabor Tengah"}
+{"r":"eng","src":"prasad","s":[4463,4464,4465],"id":"pra04-p19","d":"1941-12-30","t":"early in the morning","att":["The Japanese"],"def":["the 22nd Indian Infantry Brigade"],"pl":"Kg. Jabor Ulu to Semambu Estate","rel":"in_area","out":"unclear","tac":["infil"],"b":"stated","c":"m","note":"two lines of advance: between 5/11 Sikh and 2/18 Garhwal Rifles, and on the aerodrome"}
+{"r":"mv","src":"prasad","s":[4465],"d":"1941-12-30","dq":"ctx","u":"The Japanese","sd":"J","to":"Jabor valley","via":"from the north evading patrols","kind":"advance","b":"stated","c":"m"}
+{"r":"pos","src":"prasad","s":[4465],"d":"1941-12-30","t":"0945 hours","u":"fifty Japanese troops","sd":"J","pl":"584902","rel":"at","grid":"584902","b":"reported","c":"m","dq":"ctx"}
+{"r":"pos","src":"prasad","s":[4465],"d":"1941-12-30","t":"1305 hours","u":"the Japanese in considerable numbers","sd":"J","pl":"south of Bukit Tinggi cross-roads","rel":"south_of","grid":"610856","b":"reported","c":"m","dq":"ctx"}
+{"r":"air","src":"prasad","s":[4465],"d":"1941-12-30","t":"1515 hours","sd":"J","tgt":"the ferry","eff":"damage","b":"stated","c":"m","note":"heavily bombed; telephone wires to Kuantan cut","dq":"ctx"}
+{"r":"mv","src":"prasad","s":[4470],"d":"1941-12-30","t":"by evening","u":"the forward companies","pu":"2/18 Royal Garhwal Rifles","sd":"C","kind":"withdraw","b":"stated","c":"h","note":"withdrawn from the coast","dq":"ctx"}
+{"r":"pos","src":"prasad","s":[4470],"d":"1941-12-30","t":"by evening","u":"2/18 Royal Garhwal Rifles","sd":"C","pl":"a line from Beserah to Songsang","rel":"along","post":"defend","b":"stated","c":"l","note":"line formed to block the roads from the north","dq":"ctx"}
+{"r":"pos","src":"prasad","s":[4471,4472],"d":"1941-12-30","dq":"ctx","u":"the company in the central sector","pu":"2/18 Royal Garhwal Rifles","sd":"C","post":"reserve","b":"stated","c":"m","note":"pulled into reserve; both reserve companies committed"}
+{"r":"ord","src":"prasad","s":[4473],"d":"1941-12-30","dq":"ctx","to":"2/18 Royal Garhwal Rifles","act":"occupy","pl":"newly defined outpost line","b":"stated","c":"m"}
+{"r":"ord","src":"prasad","s":[4473],"d":"1941-12-30","dq":"ctx","t":"during the night","act":"withdraw","pl":"across the river","note":"all guns and remaining vehicles","b":"stated","c":"m"}
+{"r":"mv","src":"prasad","s":[4473],"d":"1941-12-30","dq":"ctx","t":"night","u":"The guns","sd":"C","kind":"withdraw","b":"stated","c":"m"}
+{"r":"dem","src":"prasad","s":[4474],"d":"1941-12-30","dq":"ctx","t":"during the night","obj":"installation","pl":"Kuantan town","sd":"C","eff":"blown","b":"stated","c":"m","note":"the wireless station"}
+{"r":"dem","src":"prasad","s":[4474],"d":"1941-12-30","dq":"ctx","t":"during the night","obj":"installation","pl":"Kuantan town","sd":"C","eff":"blown","b":"stated","c":"m","note":"the wharf"}
+{"r":"dem","src":"prasad","s":[4474],"d":"1941-12-30","dq":"ctx","t":"during the night","obj":"installation","pl":"Kuantan town","sd":"C","eff":"blown","b":"stated","c":"m","note":"the pier"}
+{"r":"dem","src":"prasad","s":[4474,4478],"d":"1941-12-30","dq":"ctx","t":"during the night","obj":"petrol","pl":"Kuantan town","sd":"C","eff":"blown","b":"stated","c":"m","note":"the APC and 'Socony' oil tanks"}
+{"r":"mv","src":"prasad","s":[4478],"d":"1941-12-30","dq":"ctx","t":"night","u":"everything on wheels","sd":"C","to":"the south bank of the Kuantan","b":"stated","c":"m"}
+{"r":"dem","src":"prasad","s":[4479],"d":"1941-12-30","dq":"ctx","t":"by 1630 hours","obj":"ferry","pl":"Kuantan","sd":"C","eff":"repaired","note":"the first ferry, which had been bombed","b":"stated","c":"m"}
+{"r":"mv","src":"prasad","s":[4479],"d":"1941-12-31","t":"by 0510 hours","u":"transport, guns and heavy stores","sd":"C","via":"the two ferries","note":"evacuated across the river","b":"stated","c":"m"}
+{"r":"pos","src":"prasad","s":[4482],"d":"1941-12-30","dq":"ctx","t":"night","u":"D Company","pu":"5/11 Sikh","sd":"C","pl":"Bukit Rangin position","rel":"at","post":"defend","b":"stated","c":"m"}
+{"r":"mv","src":"prasad","s":[4483],"d":"1941-12-30","dq":"ctx","t":"night","u":"B Company","pu":"5/11 Sikh","sd":"C","fr":"the Taj Line","to":"Milestone 6 on the main road","kind":"withdraw","b":"stated","c":"m","note":"into reserve"}
+{"r":"dem","src":"prasad","s":[4483],"d":"1941-12-30","dq":"ctx","t":"night","obj":"bridge","pl":"Belat","by":"B Company","sd":"C","eff":"blown","b":"stated","c":"m"}
+{"r":"pos","src":"prasad","s":[4484],"d":"1941-12-30","dq":"ctx","u":"The detachment at Pekan","sd":"C","pl":"Pekan","rel":"at","b":"stated","c":"m","note":"remained there alone"}
+{"r":"mv","src":"prasad","s":[4487],"d":"1941-12-30","dq":"ctx","t":"night 30/31","u":"One group","sd":"J","via":"a northwesterly direction to cross the Kuantan river in the upper regions","b":"stated","c":"m","note":"intending to attack the aerodrome from the west"}
+{"r":"mv","src":"prasad","s":[4488],"d":"1941-12-31","u":"Another group","sd":"J","to":"Kuantan town","b":"stated","c":"m"}
+{"r":"eng","src":"prasad","s":[4488],"id":"pra04-p20","d":"1941-12-31","t":"0540 hours","att":["Another group"],"def":["the post at the north bank of the ferry"],"pl":"the ferry","rel":"at","out":"unclear","b":"stated","c":"m"}
+{"r":"pos","src":"prasad","s":[4489],"d":"1941-12-31","t":"morning","u":"the Japanese","sd":"J","pl":"the Setongkol area","rel":"in_area","b":"stated","c":"m","note":"by infiltration"}
+{"r":"pos","src":"prasad","s":[4490],"d":"1941-12-31","dq":"ctx","u":"its Headquarters","pu":"The 9/18 Royal Garhwal Rifles","sd":"C","pl":"Tanah Puteh ferry","rel":"at","ocr":1,"raw":"9/18","b":"stated","c":"m"}
+{"r":"pos","src":"prasad","s":[4490],"d":"1941-12-31","dq":"ctx","u":"A Company","pu":"The 9/18 Royal Garhwal Rifles","sd":"C","pl":"Tanah Puteh ferry","rel":"at","ocr":1,"raw":"9/18","b":"stated","c":"m"}
+{"r":"pos","src":"prasad","s":[4490],"d":"1941-12-31","dq":"ctx","u":"its D Company","pu":"The 9/18 Royal Garhwal Rifles","sd":"C","pl":"Beserah Gap","rel":"at","post":"cover","ocr":1,"raw":"9/18","b":"stated","c":"m","note":"covering Beserah-Semambu area"}
+{"r":"loss","src":"prasad","s":[4490],"d":"1941-12-31","dq":"ctx","u":"its CG Gompany","pu":"The 9/18 Royal Garhwal Rifles","sd":"C","cat":"missing","n":1,"of":"companies","ocr":1,"raw":"CG Gompany","b":"stated","c":"m"}
+{"r":"pos","src":"prasad","s":[4490],"d":"1941-12-31","dq":"ctx","u":"its D Company","pu":"The 9/18 Royal Garhwal Rifles","sd":"C","pl":"Bukit Ubi area","rel":"in_area","ocr":1,"raw":"9/18","b":"reported","c":"l","note":"cut off from all communications; second D Company as printed"}
+{"r":"pos","src":"prasad","s":[4490],"d":"1941-12-31","dq":"ctx","u":"its E Company","pu":"The 9/18 Royal Garhwal Rifles","sd":"C","pl":"the cross-roads on Kuantan-Beserah road","rel":"at","ocr":1,"raw":"9/18","b":"stated","c":"m"}
+{"r":"ord","src":"prasad","s":[4495],"d":"1941-12-31","dq":"ctx","by":"the Brigade Commander","to":"2/18 Royal Garhwal Rifles","act":"withdraw","pl":"across the river","b":"stated","c":"h","note":"with artillery and mortar support, in the day or after sunset"}
+{"r":"mv","src":"prasad","s":[4501],"d":"1941-12-31","dq":"ctx","t":"evening","u":"as many as 300 men","pu":"2/18 Royal Garhwal Rifles","sd":"C","via":"across the river","b":"approx","c":"m"}
+{"r":"dem","src":"prasad","s":[4501],"d":"1941-12-31","dq":"ctx","t":"evening","obj":"ferry","pl":"Kuantan river","sd":"C","eff":"blown","b":"stated","c":"m","note":"'destroying the ferry'"}
+{"r":"mv","src":"prasad","s":[4501],"d":"1941-12-31","dq":"ctx","t":"evening","u":"B Echelon transport","sd":"C","to":"Marar","ocr":1,"raw":"Marar","b":"stated","c":"m"}
+{"r":"mv","src":"prasad","s":[4502],"d":"1941-12-31","dq":"ctx","t":"night","u":"the remainder of the battalion","pu":"2/18 Royal Garhwal Rifles","sd":"C","to":"Milestone 9 on the main road","kind":"withdraw","b":"stated","c":"m"}
+{"r":"mv","src":"prasad","s":[4502],"d":"1941-12-31","dq":"ctx","t":"night","u":"464 (25-pounder) Field Battery","sd":"C","to":"Jerantut","b":"stated","c":"m"}
+{"r":"dem","src":"prasad","s":[4502],"d":"1941-12-31","dq":"ctx","t":"night","obj":"petrol","pl":"the aerodrome","sd":"C","eff":"blown","b":"stated","c":"m","note":"petrol dumps destroyed"}
+{"r":"dem","src":"prasad","s":[4502],"d":"1941-12-31","dq":"ctx","t":"night","obj":"petrol","pl":"Pekan road junction","sd":"C","eff":"blown","b":"stated","c":"m","note":"petrol dumps destroyed"}
+{"r":"ord","src":"prasad","s":[4503,4504,4506],"d":"1941-12-31","dq":"ctx","by":"the Brigade Commander","to":"2/18 Royal Garhwal Rifles","act":"withdraw","pl":"the aerodrome area","b":"stated","c":"m","note":"further withdrawal, whole battalion, immediately"}
+{"r":"ord","src":"prasad","s":[4507],"d":"1941-12-31","dq":"ctx","by":"the Brigade Commander","to":"2/12 Frontier Force Regiment","act":"move","pl":"near the aerodrome area","note":"concentrate","b":"stated","c":"m"}
+{"r":"ord","src":"prasad","s":[4507],"d":"1941-12-31","dq":"ctx","by":"the Brigade Commander","to":"one company of 2/12 Frontier Force Regiment","act":"occupy","pl":"Pulau Manis","b":"stated","c":"m","note":"to find detachments"}
+{"r":"ord","src":"prasad","s":[4507],"d":"1941-12-31","dq":"ctx","by":"the Brigade Commander","to":"one company of 2/12 Frontier Force Regiment","act":"occupy","pl":"Lubok Paku","b":"stated","c":"m","note":"to find detachments"}
+{"r":"pos","src":"prasad","s":[4507],"d":"1941-12-31","dq":"ctx","u":"guns of 21 Mountain Battery","sd":"C","pl":"Pulau Manis","rel":"at","b":"stated","c":"m","note":"placed against hostile craft up the Pahang river"}
+{"r":"pos","src":"prasad","s":[4507],"d":"1941-12-31","dq":"ctx","u":"guns of 21 Mountain Battery","sd":"C","pl":"Lubok Paku","rel":"at","b":"stated","c":"m","note":"placed against hostile craft up the Pahang river"}
+{"r":"ord","src":"prasad","s":[4508],"d":"1942-01-01","act":"deny","pl":"the aerodrome","until":"5 January 1942","b":"stated","c":"m","note":"order of the day","dq":"ctx"}
+{"r":"ord","src":"prasad","s":[4517],"d":"1942-01-02","dq":"ctx","by":"the higher authorities","to":"the 22nd Indian Infantry Brigade","act":"withdraw","b":"stated","c":"h","note":"to take effect on the night of 3/4 January 1942"}
+{"r":"eng","src":"prasad","s":[4519,4520],"id":"pra04-p21","d":"1942-01-02","dq":"ctx","att":["The Japanese"],"pl":"the Batu Sawar track","rel":"at","out":"unclear","tac":["infil"],"b":"stated","c":"m","note":"fire exchanged"}
+{"r":"loss","src":"prasad","s":[4520],"e":"pra04-p21","d":"1942-01-02","dq":"ctx","u":"the Japanese","sd":"J","cat":"casualties","nq":"some","b":"stated","c":"m"}
+{"r":"eng","src":"prasad","s":[4521,4522],"id":"pra04-p22","d":"1942-01-02","dq":"ctx","t":"later in the evening","att":["two or three of their scouts"],"def":["the British gunners"],"pl":"Victory Camp","rel":"near","out":"att_withdrew","b":"stated","c":"m"}
+{"r":"mv","src":"prasad","s":[4527,4528],"d":"1942-01-03","dq":"ctx","u":"5/11 Sikh","sd":"C","kind":"withdraw","b":"stated","c":"h","note":"first batch to withdraw"}
+{"r":"mv","src":"prasad","s":[4527,4528],"d":"1942-01-03","dq":"ctx","u":"the bulk of 22 Field Company","sd":"C","kind":"withdraw","b":"stated","c":"h","note":"first batch to withdraw"}
+{"r":"mv","src":"prasad","s":[4530],"d":"1942-01-03","dq":"ctx","t":"By 1800 hours","u":"all units except the Brigade Headquarters, 2/12 Frontier Force Regiment (less two companies), one section FMSVF armoured car company and one section of 63/81 Battery","sd":"C","to":"beyond Milestone 11","kind":"withdraw","b":"stated","c":"m"}
+{"r":"eng","src":"prasad","s":[4533,4534,4535,4536],"id":"pra04-p23","d":"1942-01-03","dq":"ctx","t":"about 1930 hours","att":["the Japanese"],"def":["the brigade"],"pl":"the Volunteer Camp","rel":"at","out":"unclear","tac":["night","close","infil"],"b":"stated","c":"m","note":"crackers used for confusion; attack from the western boundary, then from the north"}
+{"r":"loss","src":"prasad","s":[4543],"e":"pra04-p23","d":"1942-01-03","dq":"ctx","u":"the Japanese","sd":"J","cat":"casualties","nq":"many","b":"stated","c":"l","note":"'heavy casualties'"}
+{"r":"mv","src":"prasad","s":[4537],"d":"1942-01-03","dq":"ctx","u":"the Brigade Headquarters staff","pu":"22nd Indian Infantry Brigade","sd":"C","kind":"withdraw","b":"stated","c":"m"}
+{"r":"eng","src":"prasad","s":[4540,4541],"id":"pra04-p24","d":"1942-01-03","dq":"ctx","att":["the Japanese"],"def":["B Company of 2/12 Frontier Force Regiment"],"pl":"the northern extremity some five hundred yards from the camp","rel":"near","out":"unclear","b":"stated","c":"m","note":"not at close quarters"}
+{"r":"pos","src":"prasad","s":[4545],"d":"1942-01-03","dq":"ctx","t":"midnight","u":"the Japanese","sd":"J","pl":"the aerodrome","rel":"at","b":"stated","c":"h"}
+{"r":"mv","src":"prasad","s":[4548],"u":"2/18 Royal Garhwal Rifles","sd":"C","to":"Raub","via":"the Jerantut ferry across the Pahang","b":"stated","c":"h"}
+{"r":"mv","src":"prasad","s":[4548],"u":"2/12 Frontier Force Regiment","sd":"C","to":"the Gap","via":"the Jerantut ferry across the Pahang","b":"stated","c":"h"}
+{"r":"mv","src":"prasad","s":[4548],"u":"5/11 Sikh","sd":"C","to":"Betong","via":"the Jerantut ferry across the Pahang","b":"stated","c":"h"}
+{"r":"ord","src":"prasad","s":[4557,4558,4562],"d":"1942-01-08","by":"General Wavell","to":"General Heath","act":"hold","pl":"Kuala Lumpur","b":"quoted","c":"m","note":"to cover Kuala Lumpur as long as possible without awaiting full-scale attack"}
+{"r":"ord","src":"prasad","s":[4557,4558,4562],"d":"1942-01-08","by":"General Wavell","to":"General Heath","act":"delay","note":"maximum delay by extensive demolitions","b":"quoted","c":"m"}
+{"r":"ord","src":"prasad","s":[4558,4564],"d":"1942-01-09","by":"General Wavell","to":"3rd Indian Corps","act":"delay","pl":"north of Kuala Lumpur","b":"quoted","c":"m","note":"as long as possible; not likely beyond January 11th"}
+{"r":"ord","src":"prasad","s":[4558,4564],"d":"1942-01-09","by":"General Wavell","to":"3rd Indian Corps","act":"withdraw","pl":"Johore","b":"quoted","c":"m","note":"by rail and road, leaving rearguards to cover demolitions"}
+{"r":"ord","src":"prasad","s":[4558,4564,4567],"d":"1942-01-09","by":"General Wavell","to":"8th Australian Division, less one brigade group in Mersing area","act":"move","pl":"north western frontier of Johore","b":"quoted","c":"m"}
+{"r":"ord","src":"prasad","s":[4558,4564,4567],"d":"1942-01-09","by":"General Wavell","to":"8th Australian Division, less one brigade group in Mersing area","act":"hold","pl":"the general line Segamat—Mount Ophir—mouth of Muar river","b":"quoted","c":"m","note":"prepare to fight a decisive battle"}
+{"r":"ord","src":"prasad","s":[4558,4568],"d":"1942-01-09","by":"General Wavell","to":"The brigade group in Mersing area","act":"move","note":"to join the remainder of 8th Australian Division once relieved by troops from Singapore Island","b":"quoted","c":"m","dq":"ctx"}
+{"r":"ord","src":"prasad","s":[4558,4569],"d":"1942-01-09","by":"General Wavell","to":"The 9th Indian Division","act":"form","note":"from freshest troops of 3rd Indian Corps and 45th Indian Infantry Brigade","b":"quoted","c":"m","dq":"ctx"}
+{"r":"oob","src":"prasad","s":[4569],"d":"1942-01-09","dq":"ctx","u":"The 9th Indian Division","sd":"C","par":"General Gordon Bennett","rel":"under_command","b":"quoted","c":"m","note":"for use in the southern portion of the position"}
+{"r":"ord","src":"prasad","s":[4558,4570],"d":"1942-01-09","by":"General Wavell","to":"8th Australian Division","act":"relieve","note":"send forward mobile detachments to relieve rearguards of 3rd Indian Corps and harass the enemy","b":"quoted","c":"m","dq":"ctx"}
+{"r":"ord","src":"prasad","s":[4558,4571],"d":"1942-01-09","by":"General Wavell","to":"3rd Indian Corps","act":"hold","pl":"east and west coasts of Johore south of the road Mersing—Kluang—Batu Pahat","b":"quoted","c":"m","dq":"ctx"}
+{"r":"ord","src":"prasad","s":[4558,4572],"d":"1942-01-09","by":"General Wavell","to":"3rd Indian Corps","act":"rest","note":"rest and refit 11th Indian Division","b":"quoted","c":"m","dq":"ctx"}
+{"r":"ord","src":"prasad","s":[4558,4572],"d":"1942-01-09","by":"General Wavell","to":"3rd Indian Corps","act":"form","note":"organise a general reserve from reinforcements as they arrived","b":"quoted","c":"m","dq":"ctx"}
+{"r":"mv","src":"prasad","s":[4578],"d":"1942-01-03","u":"the 45th Indian Infantry Brigade","sd":"C","to":"Singapore","kind":"reinforce","b":"stated","c":"h","note":"commanded by Brigadier Duncan; first reinforcement convoy"}
+{"r":"mv","src":"prasad","s":[4578],"d":"1942-01-03","u":"a pioneer battalion","sd":"C","to":"Singapore","kind":"reinforce","b":"stated","c":"m","note":"non-combatant labour unit"}
+{"r":"mv","src":"prasad","s":[4578,4579],"d":"1942-01-03","u":"This brigade","pu":"45th Indian Infantry Brigade","sd":"C","to":"the Malacca—Jasin area","b":"stated","c":"m","note":"sent at once"}
+{"r":"ord","src":"prasad","s":[4585],"d":"1942-01-05","dq":"ctx","to":"the 3rd Indian Corps","act":"withdraw","pl":"the general line Segamat-Muar","b":"quoted","c":"m","note":"fall back slowly by the west coast roads"}
+{"r":"ord","src":"prasad","s":[4585],"d":"1942-01-05","dq":"ctx","to":"the Australian Imperial Force","act":"hold","pl":"the east coast","b":"quoted","c":"m"}
+{"r":"ord","src":"prasad","s":[4588],"d":"1942-01-05","dq":"ctx","act":"hold","pl":"the south bank of the river","b":"stated","c":"m","note":"defences to be sited there"}
+{"r":"ord","src":"prasad","s":[4589],"d":"1942-01-05","dq":"ctx","to":"the commander of the Singapore Fortress","act":"hold","pl":"the western side of Singapore Island","b":"stated","c":"m","note":"asked to strengthen his defences on that side"}
+{"r":"ord","src":"prasad","s":[4590],"d":"1942-01-05","dq":"ctx","to":"the 45th Indian Infantry Brigade","act":"move","pl":"Muar","b":"stated","c":"m"}
+{"r":"ord","src":"prasad","s":[4590],"d":"1942-01-05","dq":"ctx","to":"the III Indian Corps","act":"hold","pl":"the west coast","b":"stated","c":"m"}
+{"r":"ord","src":"prasad","s":[4595,4596],"act":"hold","pl":"the north side of Singapore Island","b":"stated","c":"m","note":"defences ordered to be put in hand at once"}
+{"r":"ord","src":"prasad","s":[4601,4602],"d":"1942-01-10","act":"hold","pl":"the general line Batu Anam-Muar","b":"stated","c":"h","note":"main line of resistance, decided at Segamat conference"}
+{"r":"oob","src":"prasad","s":[4603],"d":"1942-01-10","dq":"ctx","u":"2/17 Dogra","sd":"C","par":"the 2nd Malaya Infantry Brigade","rel":"attached","b":"stated","c":"h"}
+{"r":"oob","src":"prasad","s":[4603],"d":"1942-01-10","dq":"ctx","u":"2 Garhwal","sd":"C","par":"the Ist Malaya Infantry Brigade, less one company","rel":"attached","ocr":1,"raw":"Ist","b":"stated","c":"h"}
+{"r":"ord","src":"prasad","s":[4603],"d":"1942-01-10","dq":"ctx","to":"2/17 Dogra","act":"move","pl":"the east coast","b":"stated","c":"h","note":"from the garrison of the Singapore Fortress to the mainland"}
+{"r":"ord","src":"prasad","s":[4603],"d":"1942-01-10","dq":"ctx","to":"2 Garhwal","act":"move","pl":"the Segamat area","b":"stated","c":"h","note":"from the garrison of the Singapore Fortress to the mainland"}
+{"r":"ord","src":"prasad","s":[4604],"d":"1942-01-10","dq":"ctx","by":"Lieutenant-General Percival","act":"hold","pl":"the line Segamat-Muar","b":"stated","c":"h","note":"no withdrawal beyond it without his personal permission"}
+{"r":"air","src":"prasad","s":[4609],"d":"1942-01-01","sd":"J","tgt":"Port Swettenham","pl":"Port Swettenham","eff":"damage","b":"stated","c":"h","note":"attacked severely"}
+{"r":"air","src":"prasad","s":[4609],"d":"1942-01-01","sd":"J","tgt":"Klang marshalling yard","pl":"Klang","b":"stated","c":"h"}
+{"r":"eq","src":"prasad","s":[4610],"e":"pra04-p1","d":"1942-01-02","u":"","sd":"J","item":"boat","n":1,"nq":"exact","how":"damaged","by":"the British artillery","b":"stated","c":"m","note":"a small steamer set on fire"}
+{"r":"eq","src":"prasad","s":[4610],"e":"pra04-p1","d":"1942-01-02","u":"","sd":"J","item":"boat","n":4,"nq":"exact","how":"destroyed","by":"the British artillery","b":"stated","c":"h","note":"four barges sunk"}
+{"r":"oob","src":"prasad","s":[4611],"u":"the Line of Communication Area","sd":"C","par":"Brigadier Moir","rel":"under_command","b":"stated","c":"m","note":"'under Brigadier Moir's command'"}
+{"r":"oob","src":"prasad","s":[4613],"u":"1 Perak","sd":"C","par":"FMSVF Brigade","rel":"part_of","b":"stated","c":"h"}
+{"r":"oob","src":"prasad","s":[4613],"u":"2 Selangor","sd":"C","par":"FMSVF Brigade","rel":"part_of","b":"stated","c":"h"}
+{"r":"oob","src":"prasad","s":[4613],"u":"3 Negri Sembilan","sd":"C","par":"FMSVF Brigade","rel":"part_of","b":"stated","c":"h"}
+{"r":"oob","src":"prasad","s":[4613],"u":"4 Pahang Battalions","sd":"C","par":"FMSVF Brigade","rel":"part_of","b":"stated","c":"h"}
+{"r":"oob","src":"prasad","s":[4613],"u":"Kedah and Kelantan Voluntary Forces","sd":"C","par":"FMSVF Brigade","rel":"part_of","b":"stated","c":"m","note":"with auxiliary units"}
+{"r":"pos","src":"prasad","s":[4613,4614],"u":"2 Selangor","sd":"C","pl":"the Line of Communication Area","rel":"in_area","b":"stated","c":"m","note":"one of only two units in service within the area"}
+{"r":"pos","src":"prasad","s":[4613,4614],"u":"3 Negri Sembilan","sd":"C","pl":"the Line of Communication Area","rel":"in_area","b":"stated","c":"m","note":"one of only two units in service within the area"}
+{"r":"mv","src":"prasad","s":[4618,4619],"d":"1942-01-02","dq":"ctx","u":"73 Field Battery","sd":"C","to":"the Line of Communication Area","b":"stated","c":"m","note":"'By 2. January'"}
+{"r":"mv","src":"prasad","s":[4618,4619],"d":"1942-01-02","dq":"ctx","u":"272 Anti-tank Battery","sd":"C","to":"the Line of Communication Area","b":"stated","c":"m"}
+{"r":"mv","src":"prasad","s":[4618,4619],"d":"1942-01-02","dq":"ctx","u":"3 Cavalry (less B Squadron)","sd":"C","to":"the Line of Communication Area","b":"stated","c":"m"}
+{"r":"mv","src":"prasad","s":[4618,4619,4620],"d":"1942-01-02","dq":"ctx","u":"3/17 Dogra Regiment","sd":"C","to":"Puchong area","b":"stated","c":"m","note":"brought into the area and sent to Puchong"}
+{"r":"pos","src":"prasad","s":[4620],"d":"1942-01-02","dq":"ctx","u":"3 Cavalry","sd":"C","pl":"Morib-Sepang and Dingkil section","rel":"in_area","b":"stated","c":"m"}
+{"r":"pos","src":"prasad","s":[4622],"d":"1942-01-03","u":"the Japanese vessels","sd":"J","pl":"Kuala Selangor","rel":"near","b":"stated","c":"h"}
+{"r":"air","src":"prasad","s":[4622],"d":"1942-01-03","sd":"J","tgt":"British movements","typ":"fighter patrols machine-gunning","b":"stated","c":"m","note":"throughout the day"}
+{"r":"air","src":"prasad","s":[4623],"d":"1942-01-03","dq":"ctx","sd":"C","tgt":"numerous small boats","pl":"off Port Swettenham","ac":"Blenheims","eff":"none_stated","b":"stated","c":"m","note":"'ineffective'"}
+{"r":"ud","src":"prasad","s":[4623],"d":"1942-01-04","u":"Japanese troops","sd":"J","nq":"many","loc":"Kuala Selangor area","b":"stated","c":"m","note":"'many hundreds' landed"}
+{"r":"pos","src":"prasad","s":[4624],"d":"1942-01-04","dq":"ctx","u":"battalion headquarters","pu":"2/9 Jat","sd":"C","pl":"Kuala Selangor","rel":"at","b":"stated","c":"m"}
+{"r":"pos","src":"prasad","s":[4624],"d":"1942-01-04","dq":"ctx","u":"a company","pu":"2/9 Jat","sd":"C","pl":"Kuala Selangor","rel":"at","b":"stated","c":"m","note":"companies 'respectively' at four places"}
+{"r":"pos","src":"prasad","s":[4624],"d":"1942-01-04","dq":"ctx","u":"a company","pu":"2/9 Jat","sd":"C","pl":"Klang","rel":"at","b":"stated","c":"m"}
+{"r":"pos","src":"prasad","s":[4624],"d":"1942-01-04","dq":"ctx","u":"a company","pu":"2/9 Jat","sd":"C","pl":"Jeram","rel":"at","b":"stated","c":"m"}
+{"r":"pos","src":"prasad","s":[4624],"d":"1942-01-04","dq":"ctx","u":"a company","pu":"2/9 Jat","sd":"C","pl":"Batang Berjuntai","rel":"at","b":"stated","c":"m"}
+{"r":"pos","src":"prasad","s":[4625],"d":"1942-01-04","dq":"ctx","u":"The machine-gun company","pu":"2/9 Jat","sd":"C","pl":"Jeram beach","rel":"at","b":"stated","c":"m"}
+{"r":"pos","src":"prasad","s":[4625],"d":"1942-01-04","dq":"ctx","u":"3 Cavalry","sd":"C","pl":"Kapar","rel":"at","b":"stated","c":"h"}
+{"r":"pos","src":"prasad","s":[4625],"d":"1942-01-04","dq":"ctx","u":"one of its squadrons","pu":"3 Cavalry","sd":"C","pl":"Kuala Selangor","rel":"at","b":"stated","c":"h","note":"with a volunteer 18-pounder Field Battery"}
+{"r":"mv","src":"prasad","s":[4625],"d":"1942-01-04","dq":"ctx","t":"evening","u":"3 Cavalry","sd":"C","to":"Batang Berjuntai","b":"stated","c":"h"}
+{"r":"mv","src":"prasad","s":[4625],"d":"1942-01-04","dq":"ctx","t":"evening","u":"3 Cavalry","sd":"C","to":"Bukit Robinson road junction","b":"stated","c":"h"}
+{"r":"mv","src":"prasad","s":[4625],"d":"1942-01-04","dq":"ctx","t":"evening","u":"464 Field Battery","sd":"C","fr":"Kuantan","to":"Port Dickson","b":"stated","c":"h","note":"except one troop sent to Morib"}
+{"r":"mv","src":"prasad","s":[4625],"d":"1942-01-04","dq":"ctx","t":"evening","u":"one troop","pu":"464 Field Battery","sd":"C","to":"Morib","b":"stated","c":"h"}
+{"r":"mv","src":"prasad","s":[4626],"d":"1942-01-04","dq":"ctx","u":"the Independent Company","sd":"C","to":"Port Swettenham","b":"stated","c":"m"}
+{"r":"mv","src":"prasad","s":[4626],"d":"1942-01-04","dq":"ctx","u":"2 Selangor Battalion","sd":"C","to":"Dingkil area","b":"stated","c":"m"}
+{"r":"eng","src":"prasad","s":[4627],"id":"pra04-p25","d":"1942-01-04","t":"night 4/5","att":["a Japanese cyclist force of nearly 800 men"],"def":["the defenders"],"pl":"a place eight miles north of Kuala Selangor along the coast","rel":"along","out":"unclear","tac":["bicycle"],"b":"stated","c":"m"}
+{"r":"ud","src":"prasad","s":[4627],"d":"1942-01-04","t":"night 4/5","u":"a Japanese cyclist force","sd":"J","men":800,"nq":"approx","b":"approx","c":"m","note":"'nearly 800 men'"}
+{"r":"mv","src":"prasad","s":[4627],"d":"1942-01-05","u":"the 15th Indian Infantry Brigade","sd":"C","to":"the Line of Communication Area","kind":"reinforce","b":"stated","c":"h"}
+{"r":"oob","src":"prasad","s":[4628],"d":"1942-01-05","dq":"ctx","u":"2/9 Jat","sd":"C","par":"The 15th Indian Infantry Brigade","rel":"under_command","b":"stated","c":"h"}
+{"r":"oob","src":"prasad","s":[4628],"d":"1942-01-05","dq":"ctx","u":"1/8 Punjab","sd":"C","par":"The 15th Indian Infantry Brigade","rel":"under_command","b":"stated","c":"h"}
+{"r":"oob","src":"prasad","s":[4628],"d":"1942-01-05","dq":"ctx","u":"3/17 Dogra","sd":"C","par":"The 15th Indian Infantry Brigade","rel":"under_command","b":"stated","c":"h"}
+{"r":"oob","src":"prasad","s":[4628,4632],"d":"1942-01-05","dq":"ctx","u":"3 Cavalry (less B Squadron)","sd":"C","par":"The 15th Indian Infantry Brigade","rel":"under_command","b":"stated","c":"m"}
+{"r":"oob","src":"prasad","s":[4628,4632],"d":"1942-01-05","dq":"ctx","u":"352 Field Battery","sd":"C","par":"The 15th Indian Infantry Brigade","rel":"under_command","b":"stated","c":"m"}
+{"r":"oob","src":"prasad","s":[4628,4632],"d":"1942-01-05","dq":"ctx","u":"FMSVF Light Battery","sd":"C","par":"The 15th Indian Infantry Brigade","rel":"under_command","b":"stated","c":"m"}
+{"r":"pos","src":"prasad","s":[4635,4638],"d":"1942-01-08","dq":"ctx","u":"2/16 Punjab","sd":"C","pl":"Tanjong Malim","rel":"at","b":"stated","c":"h"}
+{"r":"pos","src":"prasad","s":[4635,4638],"d":"1942-01-08","dq":"ctx","u":"B Battery","pu":"155 Field Regiment","sd":"C","pl":"Tanjong Malim","rel":"at","b":"stated","c":"h"}
+{"r":"pos","src":"prasad","s":[4635,4638],"d":"1942-01-08","dq":"ctx","u":"two troops of 2 Anti-Tank Battery","sd":"C","pl":"Tanjong Malim","rel":"at","b":"stated","c":"h"}
+{"r":"pos","src":"prasad","s":[4635,4639],"d":"1942-01-08","dq":"ctx","u":"The 28th Indian Infantry Brigade","sd":"C","pl":"Rasa","rel":"at","b":"stated","c":"h"}
+{"r":"ud","src":"prasad","s":[4639],"d":"1942-01-08","dq":"ctx","u":"The 28th Indian Infantry Brigade","sd":"C","strw":"only one battalion","b":"stated","c":"h"}
+{"r":"pos","src":"prasad","s":[4635,4639],"d":"1942-01-08","dq":"ctx","u":"the rest of 155 Field Regiment","sd":"C","pl":"Rasa","rel":"at","b":"stated","c":"h"}
+{"r":"pos","src":"prasad","s":[4635,4639],"d":"1942-01-08","dq":"ctx","u":"one troop of 2 Anti-Tank Battery","sd":"C","pl":"Rasa","rel":"at","b":"stated","c":"h"}
+{"r":"pos","src":"prasad","s":[4635,4639],"d":"1942-01-08","dq":"ctx","u":"one troop of 215 Anti-Tank Battery","sd":"C","pl":"Rasa","rel":"at","b":"stated","c":"h"}
+{"r":"pos","src":"prasad","s":[4635,4639],"d":"1942-01-08","dq":"ctx","u":"23 Field Company","sd":"C","pl":"Rasa","rel":"at","b":"stated","c":"h"}
+{"r":"pos","src":"prasad","s":[4635,4640],"d":"1942-01-08","dq":"ctx","u":"425 shattered men of the 12th Indian Infantry Brigade","sd":"C","post":"reserve","b":"stated","c":"h"}
+{"r":"ud","src":"prasad","s":[4640],"d":"1942-01-08","dq":"ctx","u":"the 12th Indian Infantry Brigade","sd":"C","men":425,"cond":"shattered","b":"stated","c":"h"}
+{"r":"pos","src":"prasad","s":[4635,4640],"d":"1942-01-08","dq":"ctx","u":"B Squadron of 3 Cavalry","sd":"C","post":"reserve","b":"stated","c":"h"}
+{"r":"pos","src":"prasad","s":[4635,4641],"d":"1942-01-08","dq":"ctx","u":"the 15th Indian Infantry Brigade","sd":"C","pl":"Selangor area","rel":"in_area","b":"stated","c":"h"}
+{"r":"pos","src":"prasad","s":[4642],"d":"1942-01-08","dq":"ctx","u":"1/14 Punjab","sd":"C","pl":"the south bank of S. Selangor, Socfin Estate","rel":"along","post":"defend","b":"stated","c":"h"}
+{"r":"pos","src":"prasad","s":[4643],"d":"1942-01-08","dq":"ctx","u":"the British Battalion","sd":"C","pl":"Batang Berjuntai","rel":"at","b":"stated","c":"h"}
+{"r":"pos","src":"prasad","s":[4644],"d":"1942-01-08","dq":"ctx","u":"3/16 Punjab","sd":"C","pl":"Bt. Robinson","rel":"at","b":"stated","c":"h"}
+{"r":"pos","src":"prasad","s":[4645],"d":"1942-01-08","dq":"ctx","u":"3/17 Dogra","sd":"C","pl":"Rawang","rel":"at","b":"stated","c":"h"}
+{"r":"pos","src":"prasad","s":[4647],"d":"1942-01-08","dq":"ctx","u":"Headquarters","pu":"2/9 Jat","sd":"C","pl":"Kuala Selangor","rel":"at","b":"stated","c":"h"}
+{"r":"pos","src":"prasad","s":[4647],"d":"1942-01-08","dq":"ctx","u":"A and B Companies","pu":"2/9 Jat","sd":"C","pl":"Kuala Selangor","rel":"at","b":"stated","c":"h"}
+{"r":"pos","src":"prasad","s":[4647],"d":"1942-01-08","dq":"ctx","u":"4 Mountain Battery","sd":"C","pl":"Kuala Selangor","rel":"at","b":"stated","c":"h"}
+{"r":"pos","src":"prasad","s":[4647],"d":"1942-01-08","dq":"ctx","u":"Volunteer Light Battery","sd":"C","pl":"Kuala Selangor","rel":"at","b":"stated","c":"h"}
+{"r":"pos","src":"prasad","s":[4647,4648],"d":"1942-01-08","dq":"ctx","u":"CG company","pu":"2/9 Jat","sd":"C","pl":"Jeram","rel":"at","ocr":1,"raw":"CG company","b":"stated","c":"m"}
+{"r":"pos","src":"prasad","s":[4647,4648],"d":"1942-01-08","dq":"ctx","u":"B company","pu":"2/9 Jat","sd":"C","pl":"Kapar","rel":"at","b":"stated","c":"m"}
+{"r":"pos","src":"prasad","s":[4648],"d":"1942-01-08","dq":"ctx","u":"headquarters","pu":"3 Cavalry","sd":"C","pl":"Kapar","rel":"at","b":"stated","c":"m"}
+{"r":"pos","src":"prasad","s":[4648],"d":"1942-01-08","dq":"ctx","u":"CG company","pu":"3 Cavalry","sd":"C","pl":"Kapar","rel":"at","ocr":1,"raw":"CG company","b":"stated","c":"m"}
+{"r":"pos","src":"prasad","s":[4650],"d":"1942-01-08","dq":"ctx","u":"3 Negri Sembilan Battalion","sd":"C","pl":"Klang","rel":"at","b":"stated","c":"m","note":"for Klang Aerodrome"}
+{"r":"pos","src":"prasad","s":[4650],"d":"1942-01-08","dq":"ctx","u":"3 Negri Sembilan Battalion","sd":"C","pl":"Port Swettenham","rel":"at","b":"stated","c":"m"}
+{"r":"pos","src":"prasad","s":[4651],"d":"1942-01-08","dq":"ctx","u":"the rest of 3 Selangor Battalion","sd":"C","pl":"Kuala Lumpur","rel":"at","b":"stated","c":"m","note":"one company for aerodrome"}
+{"r":"pos","src":"prasad","s":[4651],"d":"1942-01-08","dq":"ctx","u":"a detachment of 14 Anti-Aircraft Battery","sd":"C","pl":"Kuala Lumpur","rel":"at","b":"stated","c":"m"}
+{"r":"pos","src":"prasad","s":[4652],"d":"1942-01-08","dq":"ctx","u":"Armoured Car Company, FMSVF","sd":"C","post":"reserve","b":"stated","c":"h"}
+{"r":"pos","src":"prasad","s":[4654,4655],"d":"1942-01-08","dq":"ctx","u":"One company of 3/17 Dogra","sd":"C","pl":"the Port Swettenham—Kuala Lumpur Road-Puchong-Dingkil-Seremban-Morib","rel":"south_of","b":"stated","c":"m"}
+{"r":"pos","src":"prasad","s":[4654,4655],"d":"1942-01-08","dq":"ctx","u":"the Independent Company of Roseforce","sd":"C","pl":"the Port Swettenham—Kuala Lumpur Road-Puchong-Dingkil-Seremban-Morib","rel":"south_of","b":"stated","c":"m"}
+{"r":"pos","src":"prasad","s":[4654,4655],"d":"1942-01-08","dq":"ctx","u":"one squadron of 3 Cavalry","sd":"C","pl":"the Port Swettenham—Kuala Lumpur Road-Puchong-Dingkil-Seremban-Morib","rel":"south_of","b":"stated","c":"m"}
+{"r":"pos","src":"prasad","s":[4654,4655],"d":"1942-01-08","dq":"ctx","u":"88 Field Regiment","sd":"C","pl":"the Port Swettenham—Kuala Lumpur Road-Puchong-Dingkil-Seremban-Morib","rel":"south_of","b":"stated","c":"m"}
+{"r":"pos","src":"prasad","s":[4654,4655],"d":"1942-01-08","dq":"ctx","u":"272 Anti-Tank Battery","sd":"C","pl":"the Port Swettenham—Kuala Lumpur Road-Puchong-Dingkil-Seremban-Morib","rel":"south_of","b":"stated","c":"m"}
+{"r":"pos","src":"prasad","s":[4656],"d":"1942-01-08","dq":"ctx","u":"Two companies of 2 Malaya Battalion","sd":"C","pl":"Port Dickson and Sepang","rel":"at","b":"stated","c":"m"}
+{"r":"pos","src":"prasad","s":[4656],"d":"1942-01-08","dq":"ctx","u":"278 Field Battery","pu":"122 Field Regiment","sd":"C","pl":"Port Dickson and Sepang","rel":"at","b":"stated","c":"m"}
+{"r":"pos","src":"prasad","s":[4657],"d":"1942-01-08","dq":"ctx","u":"5/18 Royal Garhwal Rifles","sd":"C","pl":"Kajang","rel":"at","post":"reserve","b":"stated","c":"h"}
+{"r":"pos","src":"prasad","s":[4657],"d":"1942-01-08","dq":"ctx","u":"one troop 16 Light Anti-Aircraft Battery","sd":"C","pl":"Kajang","rel":"at","post":"reserve","b":"stated","c":"h"}
+{"r":"pos","src":"prasad","s":[4658],"d":"1942-01-08","dq":"ctx","u":"22nd Indian Infantry Brigade","sd":"C","pl":"the area from the Gap to Raub","rel":"in_area","b":"stated","c":"h"}
+{"r":"pos","src":"prasad","s":[4658],"d":"1942-01-08","dq":"ctx","u":"8th Indian Infantry Brigade","sd":"C","pl":"the crossings over the Pahang at Jerantut","rel":"at","b":"stated","c":"h"}
+{"r":"pos","src":"prasad","s":[4658],"d":"1942-01-08","dq":"ctx","u":"8th Indian Infantry Brigade","sd":"C","pl":"the crossings over the Pahang at Temerloh","rel":"at","b":"stated","c":"h"}
+{"r":"pos","src":"prasad","s":[4659],"d":"1942-01-08","dq":"ctx","u":"The Headquarters of the 11th Indian Division","sd":"C","pl":"Batu Caves","rel":"at","b":"stated","c":"h"}
+{"r":"ord","src":"prasad","s":[4665,4666],"d":"1942-01-09","dq":"ctx","to":"The 11th Indian Division","act":"withdraw","pl":"Mantin","b":"stated","c":"h","note":"only after midnight of 10/11 January 1942; first bound"}
+{"r":"ord","src":"prasad","s":[4665,4666],"d":"1942-01-09","dq":"ctx","to":"The 11th Indian Division","act":"demolish","b":"stated","c":"m","note":"as many demolitions as possible on its route"}
+{"r":"ord","src":"prasad","s":[4667,4668],"d":"1942-01-09","dq":"ctx","to":"The 9th Indian Division","act":"withdraw","pl":"Gemas","via":"Bentong, Kuala Pilah and Tampin","b":"stated","c":"h"}
+{"r":"dem","src":"prasad","s":[4670,4671,4672],"d":"1942-01-09","t":"1745 hours","obj":"airfield","pl":"Kuala Lumpur","sd":"C","eff":"blown","b":"stated","c":"m"}
+{"r":"dem","src":"prasad","s":[4678],"d":"1942-01-09","dq":"ctx","obj":"installation","pl":"Kuala Lumpur area","sd":"C","eff":"blown","b":"quoted","c":"m","note":"rubber factories denied"}
+{"r":"dem","src":"prasad","s":[4678],"d":"1942-01-09","dq":"ctx","obj":"installation","pl":"Kuala Lumpur area","sd":"C","eff":"blown","b":"quoted","c":"m","note":"mine machinery denied"}
+{"r":"dem","src":"prasad","s":[4678],"d":"1942-01-09","dq":"ctx","obj":"petrol","pl":"Kuala Lumpur area","sd":"C","eff":"blown","b":"quoted","c":"m","note":"petrol and oil stocks denied"}
+{"r":"ord","src":"prasad","s":[4679],"d":"1942-01-09","dq":"ctx","to":"the 11th Indian Division","act":"hold","pl":"Kuala Lumpur","until":"midnight of 10/11 January 1942","b":"stated","c":"h","note":"to hold the Japanese away"}
+{"r":"ord","src":"prasad","s":[4679],"d":"1942-01-09","dq":"ctx","by":"the Divisional Gommander","act":"deny","pl":"all roads","until":"1600 hours","b":"stated","c":"m","note":"1600 hours fixed as zero hour"}
+{"r":"ord","src":"prasad","s":[4680,4681],"d":"1942-01-09","dq":"ctx","to":"the 15th and 28th Indian Infantry Brigades","act":"withdraw","via":"Kuala Lumpur","b":"stated","c":"m","note":"simultaneously; key-points Rawang, S. Buloh and Klang"}
+{"r":"ord","src":"prasad","s":[4680,4681],"d":"1942-01-09","dq":"ctx","to":"the Line of Communication Area battalions","act":"withdraw","b":"stated","c":"m"}
+{"r":"ord","src":"prasad","s":[4681],"d":"1942-01-09","dq":"ctx","to":"the Line of Communication troops","act":"deny","pl":"Batu Tiga","b":"stated","c":"m","note":"while Kuala Lumpur was held"}
+{"r":"ord","src":"prasad","s":[4682],"d":"1942-01-09","dq":"ctx","to":"the 12th Indian Infantry Brigade","act":"withdraw","pl":"Mantin","b":"stated","c":"h","note":"first stage"}
+{"r":"ord","src":"prasad","s":[4682],"d":"1942-01-09","dq":"ctx","to":"the 15th Indian Infantry Brigade","act":"withdraw","pl":"Labu","b":"stated","c":"h","note":"first stage"}
+{"r":"ord","src":"prasad","s":[4682],"d":"1942-01-09","dq":"ctx","to":"the Line of Communication troops","act":"withdraw","pl":"Sepang","b":"stated","c":"h","note":"first stage"}
+{"r":"ord","src":"prasad","s":[4682],"d":"1942-01-09","dq":"ctx","to":"the Line of Communication troops","act":"withdraw","pl":"Port Dickson","b":"stated","c":"h","note":"first stage"}
+{"r":"ord","src":"prasad","s":[4683],"d":"1942-01-09","dq":"ctx","to":"the 28th Indian Infantry Brigade","act":"withdraw","pl":"Tampin","b":"stated","c":"h","note":"second stage"}
+{"r":"ord","src":"prasad","s":[4683],"d":"1942-01-09","dq":"ctx","to":"the 15th Indian Infantry Brigade","act":"withdraw","pl":"Alor Gajah","b":"stated","c":"h","note":"second stage"}
+{"r":"ord","src":"prasad","s":[4683],"d":"1942-01-09","dq":"ctx","to":"the Line of Communication troops","act":"withdraw","pl":"Malacca","b":"stated","c":"h","note":"second stage"}
+{"r":"ord","src":"prasad","s":[4684],"d":"1942-01-09","to":"the 28th Indian Infantry Brigade","act":"occupy","pl":"a front line position","b":"stated","c":"h"}
+{"r":"pos","src":"prasad","s":[4685],"d":"1942-01-09","dq":"ctx","u":"2/16 Punjab","sd":"C","pl":"a point slightly north of Serendah","rel":"north_of","b":"stated","c":"h"}
+{"r":"pos","src":"prasad","s":[4685],"d":"1942-01-09","dq":"ctx","u":"2/2 Gurkha Rifles","sd":"C","pl":"a reserve position to the south of Serendah","rel":"south_of","post":"reserve","b":"stated","c":"h"}
+{"r":"oob","src":"prasad","s":[4685],"d":"1942-01-09","dq":"ctx","u":"2/1 Gurkha Rifles","sd":"C","par":"2/2 Gurkha Rifles","rel":"amalgamated","b":"stated","c":"h"}
+{"r":"pos","src":"prasad","s":[4685],"d":"1942-01-09","dq":"ctx","u":"2/9 Gurkha Rifles","sd":"C","pl":"the right sector of the main position","rel":"at","post":"defend","b":"stated","c":"h"}
+{"r":"pos","src":"prasad","s":[4685],"d":"1942-01-09","dq":"ctx","u":"3/17 Dogra Regiment","sd":"C","pl":"the left sector of the main position, about one mile behind Serendah village","rel":"at","post":"defend","b":"stated","c":"h"}
+{"r":"oob","src":"prasad","s":[4686],"d":"1942-01-09","dq":"ctx","u":"5/11 Sikh","sd":"C","par":"the 15th Indian Infantry Brigade","rel":"attached","b":"stated","c":"m","note":"ordered to go there instead of joining the 28th Brigade"}
+{"r":"eng","src":"prasad","s":[4692],"id":"pra04-p26","d":"1942-01-09","dq":"ctx","t":"afternoon","att":["the forward elements of the Japanese"],"def":["2/16 Punjab"],"pl":"the north bank of the Serendah river","rel":"near","out":"withdrew","tac":["mortar"],"b":"stated","c":"m","note":"slight patrol skirmish"}
+{"r":"eng","src":"prasad","s":[4693,4694,4695],"id":"pra04-p27","d":"1942-01-09","dq":"ctx","t":"very early in the morning","def":["1/14 Punjab"],"pl":"the area occupied by the 15th Indian Infantry Brigade","rel":"in_area","out":"overrun","b":"stated","c":"m"}
+{"r":"ud","src":"prasad","s":[4695],"d":"1942-01-09","dq":"ctx","u":"1/14 Punjab","sd":"C","cond":"tired and weakened; practically ceased to be an operational battalion","b":"stated","c":"m"}
+{"r":"pos","src":"prasad","s":[4696],"d":"1942-01-09","dq":"ctx","u":"the British battalion","sd":"C","pl":"Milestone 27 on the S. Buloh road","rel":"at","b":"stated","c":"h"}
+{"r":"pos","src":"prasad","s":[4696],"d":"1942-01-09","dq":"ctx","u":"3/16 Punjab","sd":"C","pl":"Kuang","rel":"at","b":"stated","c":"h"}
+{"r":"pos","src":"prasad","s":[4696],"d":"1942-01-09","dq":"ctx","u":"5/11 Sikh","sd":"C","pl":"the road junction six miles west of Rawang and east of Batu Arang","rel":"at","b":"stated","c":"h"}
+{"r":"pos","src":"prasad","s":[4696],"d":"1942-01-09","dq":"ctx","u":"4 Mountain Battery","sd":"C","pl":"the road junction six miles west of Rawang and east of Batu Arang","rel":"at","b":"stated","c":"h"}
+{"r":"eng","src":"prasad","s":[4698],"id":"pra04-p28","d":"1942-01-09","dq":"ctx","t":"evening","def":["a patrol belonging to G Squadron of 3 Cavalry"],"pl":"north of Kapar","rel":"north_of","out":"unclear","tac":["ambush"],"b":"stated","c":"m"}
+{"r":"eq","src":"prasad","s":[4698],"e":"pra04-p28","d":"1942-01-09","dq":"ctx","u":"a patrol belonging to G Squadron of 3 Cavalry","sd":"C","item":"armoured_car","n":1,"nq":"exact","how":"destroyed","b":"stated","c":"h"}
+{"r":"mv","src":"prasad","s":[4699],"d":"1942-01-09","dq":"ctx","t":"later","u":"2/9 Jat (except B and D Companies)","sd":"C","to":"slightly to the north of Klang","kind":"withdraw","b":"stated","c":"h","note":"due to Japanese fire"}
+{"r":"mv","src":"prasad","s":[4700],"d":"1942-01-09","dq":"ctx","t":"afternoon","u":"A Squadron of 3 Gavalry","sd":"C","to":"Morib","b":"stated","c":"h","note":"moved by the Brigadier"}
+{"r":"mv","src":"prasad","s":[4700],"d":"1942-01-09","dq":"ctx","t":"afternoon","u":"the detached company of 3/17 Dogra Regiment","sd":"C","to":"Morib","b":"stated","c":"h"}
+{"r":"mv","src":"prasad","s":[4700],"d":"1942-01-09","dq":"ctx","t":"afternoon","u":"the Independent Company, Roseforce","sd":"C","to":"Morib","b":"stated","c":"h"}
+{"r":"mv","src":"prasad","s":[4700],"d":"1942-01-09","dq":"ctx","t":"afternoon","u":"464 Field Battery","sd":"C","to":"Morib","b":"stated","c":"h"}
+{"r":"mv","src":"prasad","s":[4700],"d":"1942-01-09","dq":"ctx","t":"afternoon","u":"351 Field Battery","sd":"C","to":"Morib","b":"stated","c":"m","note":"'in addition to'"}

@@ -1,0 +1,376 @@
+{"r": "cmd", "src": "jm54", "s": [176, 177], "u": "the 25th Army", "sd": "J", "who": "TOMOYUKI YAMASHITA", "ev": "assumed", "b": "stated", "c": "h", "note": "appointed commander; date 1941-11-06", "d": "1941-11-06"}
+{"r": "cmd", "src": "jm54", "s": [176, 177], "u": "the 25th Army", "sd": "J", "who": "SOSAKU SUZUKI", "ev": "assumed", "b": "stated", "c": "m", "note": "appointed chief of staff; date 1941-11-06", "d": "1941-11-06"}
+{"r": "oob", "src": "jm54", "s": [178], "u": "KONOYE", "sd": "J", "par": "the 25th Army", "rel": "part_of", "b": "stated", "c": "h", "note": "'KONOYE, 5th, 18th, and 56th Divisions'"}
+{"r": "oob", "src": "jm54", "s": [178], "u": "5th, 18th, and 56th Divisions", "sd": "J", "par": "the 25th Army", "rel": "part_of", "b": "stated", "c": "h"}
+{"r": "oob", "src": "jm54", "s": [179], "t": "2400 hours", "u": "each unit", "sd": "J", "par": "the 25th Army", "rel": "under_command", "b": "stated", "c": "m", "note": "date 1941-11-14", "d": "1941-11-14"}
+{"r": "pos", "src": "jm54", "s": [180], "u": "KONOYE Division", "sd": "J", "pl": "FRENCH-INDO-CHINA", "rel": "in_area", "post": "garrison", "b": "stated", "c": "h"}
+{"r": "pos", "src": "jm54", "s": [181], "u": "5th Division", "sd": "J", "pl": "SHANGHAI", "rel": "at", "post": "defend", "b": "stated", "c": "h"}
+{"r": "pos", "src": "jm54", "s": [181], "u": "18th Division", "sd": "J", "pl": "North Western CANTON area", "rel": "in_area", "post": "defend", "b": "stated", "c": "h"}
+{"r": "pos", "src": "jm54", "s": [181], "u": "56th Division", "sd": "J", "pl": "HONSHU", "rel": "at", "b": "stated", "c": "h", "note": "being mobilized"}
+{"r": "mv", "src": "jm54", "s": [199], "u": "the 25th Army, commander", "sd": "J", "fr": "SAIGON", "b": "stated", "c": "m", "note": "date 1941-11-15", "d": "1941-11-15"}
+{"r": "ord", "src": "jm54", "s": [191, 192], "by": "the Southern Army", "to": "The commander of the 25th Army", "act": "attack", "b": "stated", "c": "m", "note": "'will prepare the MALAYAN Operation'; date 1941-11-15", "d": "1941-11-15"}
+{"r": "ord", "src": "jm54", "s": [191, 193], "by": "the Southern Army", "to": "The commander of the 25th Army", "act": "support", "b": "stated", "c": "m", "note": "allot the ships for the 15th Army advancing towards THAILAND; date 1941-11-15", "d": "1941-11-15"}
+{"r": "mv", "src": "jm54", "s": [155], "d": "1941-12-04", "u": "the Army", "sd": "J", "fr": "SANYA", "kind": "landing", "note": "with the 5th Division as the main force", "b": "stated", "c": "h"}
+{"r": "mv", "src": "jm54", "s": [155, 156], "d": "1941-12-08", "u": "the Army", "sd": "J", "to": "Southern THAILAND", "kind": "landing", "b": "stated", "c": "h"}
+{"r": "mv", "src": "jm54", "s": [155, 156], "d": "1941-12-08", "u": "the Army", "sd": "J", "to": "Northern MALAYA", "kind": "landing", "b": "stated", "c": "h"}
+{"r": "pos", "src": "jm54", "s": [157, 158], "d": "1941-12-19", "u": "the army", "sd": "J", "pl": "PENANG", "rel": "at", "b": "stated", "c": "h", "note": "occupied"}
+{"r": "mv", "src": "jm54", "s": [157, 158], "d": "1941-12-26", "u": "the army", "sd": "J", "via": "the PERAK River", "b": "stated", "c": "h", "note": "crossed"}
+{"r": "pos", "src": "jm54", "s": [157, 159], "u": "the army", "sd": "J", "pl": "KUALA LUMPUR", "rel": "at", "b": "stated", "c": "h", "note": "occupied the capital"}
+{"r": "mv", "src": "jm54", "s": [160], "u": "the KONOYE Division", "sd": "J", "to": "the right flank position", "b": "stated", "c": "h"}
+{"r": "pos", "src": "jm54", "s": [161], "u": "the army", "sd": "J", "pl": "JOHORE BAHRU", "rel": "at", "b": "stated", "c": "h", "note": "occupied"}
+{"r": "mv", "src": "jm54", "s": [162], "t": "latter part of January", "u": "the 18th Division", "sd": "J", "to": "SONGKHLA", "kind": "landing", "b": "stated", "c": "h"}
+{"r": "pos", "src": "jm54", "s": [162, 163], "t": "first part of February", "u": "the 18th Division", "sd": "J", "pl": "the southern part of JOHORE Strait", "rel": "at", "b": "stated", "c": "h", "note": "reached"}
+{"r": "mv", "src": "jm54", "s": [164, 165, 166], "d": "1942-02-08", "u": "the army", "sd": "J", "fr": "the west side of the causeway bridge", "to": "SINGAPORE Island", "kind": "landing", "ocr": 1, "raw": "[8]th", "b": "stated", "c": "m", "note": "crossed the JOHORE Strate", "dq": "ctx"}
+{"r": "x", "src": "jm54", "s": [168], "d": "1942-02-15", "kind": "status", "sd": "C", "txt": "the enemy was compelled to surrender; unconditional surrender signed the same evening", "b": "stated", "c": "h"}
+{"r": "ord", "src": "jm54", "s": [169], "by": "the 25th Army", "to": "part of the forces", "act": "hold", "pl": "SINGAPORE", "b": "stated", "c": "m", "note": "remain behind to insure peace"}
+{"r": "ord", "src": "jm54", "s": [170], "to": "The KONOYE Division", "act": "move", "pl": "SUMATRA", "b": "stated", "c": "m", "note": "prepare for the operation of SUMATRA"}
+{"r": "ord", "src": "jm54", "s": [171], "to": "The 18th Division", "act": "move", "pl": "BURMA", "b": "stated", "c": "m", "note": "prepare for an advance to BURMA"}
+{"r": "mv", "src": "jm54", "s": [172], "u": "the KONOYE Division", "sd": "J", "to": "strategic points off the Mid-Northern parts of SUMATRA", "kind": "landing", "b": "stated", "c": "h", "note": "date 1942-03-12", "d": "1942-03-12"}
+{"r": "pos", "src": "jm54", "s": [172], "t": "latter part of March", "u": "the 18th Division", "sd": "J", "pl": "ANDAMAN Island", "rel": "at", "b": "stated", "c": "h", "note": "with a part of its forces; occupied"}
+{"r": "mv", "src": "jm54", "s": [173], "t": "April", "u": "the main forces of the 25th Army", "sd": "J", "to": "BURMA", "b": "stated", "c": "h"}
+{"r": "ord", "src": "jm54", "s": [211], "to": "the 25th Army", "act": "move", "pl": "the Southern half of MALAYA", "b": "stated", "c": "m", "note": "first stage: land its main forces, with air and naval aid"}
+{"r": "ord", "src": "jm54", "s": [211, 212], "to": "the 25th Army", "act": "move", "pl": "the PERAK River", "b": "stated", "c": "m"}
+{"r": "ord", "src": "jm54", "s": [211, 212], "to": "the 25th Army", "act": "attack", "pl": "the BRITISH Army", "b": "stated", "c": "m"}
+{"r": "ord", "src": "jm54", "s": [213], "to": "the 25th Army", "act": "reinforce", "pl": "the front line", "b": "stated", "c": "m", "note": "second stage"}
+{"r": "ord", "src": "jm54", "s": [213], "to": "the 25th Army", "act": "move", "pl": "the JOHORE Strait", "via": "LUALA LUMPUR", "b": "stated", "c": "m"}
+{"r": "ord", "src": "jm54", "s": [214], "to": "the 25th Army", "act": "attack", "pl": "SINGAPORE", "b": "stated", "c": "h"}
+{"r": "ord", "src": "jm54", "s": [215], "to": "a part of the 25th", "act": "move", "pl": "the south-eastern coast", "b": "stated", "c": "m", "note": "another landing, at a favorable time"}
+{"r": "ord", "src": "jm54", "s": [218], "to": "the main force", "act": "move", "pl": "Port SANYA", "b": "stated", "c": "h", "note": "assemble, with the 5th Division as nucleus"}
+{"r": "ord", "src": "jm54", "s": [218], "to": "the main force", "act": "move", "pl": "SANYA", "b": "stated", "c": "h", "note": "embark on X-4 Day under naval escort"}
+{"r": "ord", "src": "jm54", "s": [219], "to": "the majority of the force", "act": "move", "pl": "SONGKHLA", "b": "stated", "c": "h", "note": "land at dawn of X Day"}
+{"r": "ord", "src": "jm54", "s": [219], "to": "a smaller part", "act": "move", "pl": "PATTANI", "b": "stated", "c": "h", "note": "land at dawn of X Day"}
+{"r": "ord", "src": "jm54", "s": [219], "to": "the majority of the force", "act": "occupy", "pl": "the enemy air-fields", "b": "stated", "c": "m", "note": "in their respective areas; also the smaller part"}
+{"r": "ord", "src": "jm54", "s": [220], "to": "the forces", "act": "attack", "b": "stated", "c": "m", "note": "penetrate the border and defeat the enemy"}
+{"r": "ord", "src": "jm54", "s": [220, 221], "to": "the forces", "act": "move", "pl": "the PERAK River", "via": "ALOR STAR and \"BANDON\"", "b": "stated", "c": "m"}
+{"r": "ord", "src": "jm54", "s": [220, 221], "to": "the forces", "act": "hold", "pl": "the bridges on the route of advance", "b": "stated", "c": "m", "note": "keep under protection"}
+{"r": "ord", "src": "jm54", "s": [221], "to": "The KOTA BHARU Detachment", "act": "move", "pl": "Port of SANYA", "b": "stated", "c": "h", "note": "assemble; embark X-4 day under naval escort"}
+{"r": "ord", "src": "jm54", "s": [221, 222], "to": "The KOTA BHARU Detachment", "act": "move", "pl": "KOTA BHARU", "b": "stated", "c": "h", "note": "land at dawn of X-Day"}
+{"r": "ord", "src": "jm54", "s": [221, 222, 223], "to": "The KOTA BHARU Detachment", "act": "occupy", "pl": "the air field in the North-eastern part of KOTA BHARU", "b": "stated", "c": "m", "note": "first objective"}
+{"r": "ord", "src": "jm54", "s": [221, 222, 223], "to": "The KOTA BHARU Detachment", "act": "occupy", "pl": "TANAH MERAH", "b": "stated", "c": "m", "note": "next objective"}
+{"r": "ord", "src": "jm54", "s": [221, 222, 223], "to": "The KOTA BHARU Detachment", "act": "occupy", "pl": "KUALA BEST airfield", "b": "stated", "c": "m"}
+{"r": "ord", "src": "jm54", "s": [221, 225], "to": "The KOTA BHARU Detachment", "act": "move", "pl": "TRENNGANU", "b": "stated", "c": "m"}
+{"r": "ord", "src": "jm54", "s": [221, 225], "to": "The KOTA BHARU Detachment", "act": "move", "pl": "KUANTAN", "b": "stated", "c": "m"}
+{"r": "oob", "src": "jm54", "s": [227], "u": "the KONOYE Division", "sd": "J", "par": "the 15th Army's commander", "rel": "under_command", "b": "stated", "c": "m"}
+{"r": "ord", "src": "jm54", "s": [227], "to": "the KONOYE Division", "act": "move", "pl": "THAILAND", "b": "stated", "c": "h", "note": "after the outbreak of warfare"}
+{"r": "ord", "src": "jm54", "s": [228], "to": "they", "act": "follow", "pl": "the advancing 25th Army's main force", "b": "stated", "c": "m"}
+{"r": "ord", "src": "jm54", "s": [227, 228, 230], "to": "the KONOYE Division", "act": "move", "pl": "behind the 5th Division", "b": "stated", "c": "m", "note": "concentrate about 3 Infantry Battalions by X+15 Day at the latest"}
+{"r": "ord", "src": "jm54", "s": [230], "to": "The 3rd Air Corps", "act": "move", "b": "stated", "c": "m", "note": "deploy forces from South FRENCH INDO-CHINA before X-3 Day"}
+{"r": "ord", "src": "jm54", "s": [230], "to": "a part of their forces", "act": "support", "pl": "the convoy", "b": "stated", "c": "m"}
+{"r": "ord", "src": "jm54", "s": [231], "to": "the 3rd Air Corps", "act": "attack", "pl": "Northern MALAYA", "b": "stated", "c": "m", "note": "destroy enemy airfields and planes"}
+{"r": "ord", "src": "jm54", "s": [231], "to": "the 3rd Air Corps", "act": "support", "pl": "the 25th Armies main forces", "b": "stated", "c": "m", "note": "with naval air forces, protect landing"}
+{"r": "ord", "src": "jm54", "s": [232], "to": "the 3rd Air Corps", "act": "attack", "b": "stated", "c": "m", "note": "main strength to subdue the enemy air forces"}
+{"r": "ord", "src": "jm54", "s": [231, 233], "to": "the 3rd Air Corps", "act": "support", "pl": "the ground forces", "b": "stated", "c": "m"}
+{"r": "ord", "src": "jm54", "s": [233], "to": "The secondary landing forces", "act": "move", "pl": "CAM-RANH Bay", "b": "stated", "c": "h", "note": "gather before X-3 Day"}
+{"r": "ord", "src": "jm54", "s": [233], "to": "The secondary landing forces", "act": "move", "pl": "SONGKHLA", "b": "stated", "c": "m", "note": "land around X+8 day; also PATTANI and KOTA BHARU"}
+{"r": "ord", "src": "jm54", "s": [233], "to": "The secondary landing forces", "act": "move", "pl": "PATTANI", "b": "stated", "c": "m", "note": "land around X+8 day"}
+{"r": "ord", "src": "jm54", "s": [233], "to": "The secondary landing forces", "act": "move", "pl": "KOTA BHARU", "b": "stated", "c": "m", "note": "land around X+8 day"}
+{"r": "ord", "src": "jm54", "s": [234], "to": "The main forces", "act": "move", "pl": "FORMOSA", "b": "stated", "c": "m", "note": "assemble, then embark under naval escort"}
+{"r": "ord", "src": "jm54", "s": [234], "to": "The main forces", "act": "move", "pl": "CANTON", "b": "stated", "c": "m", "note": "assemble, then embark under naval escort"}
+{"r": "ord", "src": "jm54", "s": [235], "to": "the greater part of the main forces", "act": "move", "pl": "SONG-KHLA", "b": "stated", "c": "m", "note": "land on X+25 day"}
+{"r": "ord", "src": "jm54", "s": [235], "to": "the remainder", "act": "move", "pl": "PATANNI", "b": "stated", "c": "m", "note": "land on X+25 day"}
+{"r": "ord", "src": "jm54", "s": [235], "to": "both parties", "act": "move", "pl": "the rear of the 5th Division", "b": "stated", "c": "m"}
+{"r": "ord", "src": "jm54", "s": [235], "to": "the first landing forces", "act": "move", "pl": "the PERAK River", "b": "stated", "c": "m", "note": "cross the PERAK River"}
+{"r": "ord", "src": "jm54", "s": [235, 236], "to": "the first landing forces", "act": "move", "pl": "KUALA LUMPUR", "b": "stated", "c": "m", "note": "charge towards; before X+25 day"}
+{"r": "ord", "src": "jm54", "s": [237], "to": "they", "act": "move", "pl": "the JOHORE Strait", "b": "stated", "c": "m", "note": "after occupation of KUALA LUMPUR, defeating the enemy"}
+{"r": "ord", "src": "jm54", "s": [238], "to": "a part of the members", "act": "move", "pl": "the west coast", "b": "stated", "c": "m", "note": "advance by boats"}
+{"r": "ord", "src": "jm54", "s": [238], "to": "the 18th Division main forces", "act": "occupy", "pl": "PENANG Island", "b": "stated", "c": "h"}
+{"r": "ord", "src": "jm54", "s": [238], "to": "the 18th Division main forces", "act": "hold", "pl": "the northern rear area of the PERAK River", "b": "stated", "c": "m"}
+{"r": "ord", "src": "jm54", "s": [239], "to": "The 56th Division's main forces", "act": "move", "pl": "the areas between KUATAN and MERCHONG", "b": "stated", "c": "h", "note": "landings"}
+{"r": "ord", "src": "jm54", "s": [240], "to": "the 56th Division", "act": "move", "pl": "the JOHORE area", "b": "stated", "c": "h"}
+{"r": "ord", "src": "jm54", "s": [241], "to": "the 25th Army", "act": "move", "pl": "SINGAPORE", "via": "the JOHORE Strait", "b": "stated", "c": "h", "note": "cross from the west side of the cause way bridge"}
+{"r": "ord", "src": "jm54", "s": [241], "to": "The staff of the 25th Army Command Post", "act": "move", "pl": "SANYA", "b": "stated", "c": "m", "note": "depart SAIGON on X-15 day"}
+{"r": "ord", "src": "jm54", "s": [241, 242], "to": "The staff of the 25th Army Command Post", "act": "move", "pl": "SONGKHLA", "b": "stated", "c": "m", "note": "taking RYUJO MARU, dawn of X-Day"}
+{"r": "ord", "src": "jm54", "s": [243], "to": "the staff members", "act": "move", "pl": "TAIPING", "b": "stated", "c": "m"}
+{"r": "ord", "src": "jm54", "s": [243], "to": "the staff members", "act": "move", "pl": "KUALA LUMPUR", "b": "stated", "c": "m"}
+{"r": "ord", "src": "jm54", "s": [243], "to": "the staff members", "act": "move", "pl": "KLUANG", "b": "stated", "c": "m"}
+{"r": "oob", "src": "jm54", "s": [245], "u": "5th Division Headquarters", "sd": "J", "par": "Right Flank", "rel": "part_of", "b": "stated", "c": "m", "note": "first landing, east coast of SONGKHLA"}
+{"r": "oob", "src": "jm54", "s": [245], "u": "6 Infantry battalions", "sd": "J", "par": "Right Flank", "rel": "part_of", "b": "stated", "c": "m"}
+{"r": "oob", "src": "jm54", "s": [245], "u": "4 Artillery companies", "sd": "J", "par": "Right Flank", "rel": "part_of", "b": "stated", "c": "m"}
+{"r": "oob", "src": "jm54", "s": [245], "u": "3 Tank companies", "sd": "J", "par": "Right Flank", "rel": "part_of", "b": "stated", "c": "m"}
+{"r": "oob", "src": "jm54", "s": [245], "u": "Air Force", "sd": "J", "par": "Right Flank", "rel": "part_of", "b": "stated", "c": "m"}
+{"r": "oob", "src": "jm54", "s": [245], "u": "3 Infantry battalions", "sd": "J", "par": "Left Flank", "rel": "part_of", "b": "stated", "c": "m", "note": "first landing, west coast of PATTANI River"}
+{"r": "oob", "src": "jm54", "s": [245], "u": "2 Artillery companies", "sd": "J", "par": "Left Flank", "rel": "part_of", "b": "stated", "c": "m"}
+{"r": "oob", "src": "jm54", "s": [245], "u": "1 tank company", "sd": "J", "par": "Left Flank", "rel": "part_of", "b": "stated", "c": "m"}
+{"r": "oob", "src": "jm54", "s": [245], "u": "air force", "sd": "J", "par": "Left Flank", "rel": "part_of", "b": "stated", "c": "m"}
+{"r": "oob", "src": "jm54", "s": [245], "u": "Brigades Headquarters", "sd": "J", "par": "KOTA BHARU Detachment", "rel": "part_of", "b": "stated", "c": "m", "note": "first landing, east coast of KELANTAN River"}
+{"r": "oob", "src": "jm54", "s": [245], "u": "3 Infantry battalions", "sd": "J", "par": "KOTA BHARU Detachment", "rel": "part_of", "b": "stated", "c": "m"}
+{"r": "oob", "src": "jm54", "s": [245], "u": "1 Artillery company", "sd": "J", "par": "KOTA BHARU Detachment", "rel": "part_of", "b": "stated", "c": "m"}
+{"r": "oob", "src": "jm54", "s": [245], "u": "air force", "sd": "J", "par": "KOTA BHARU Detachment", "rel": "part_of", "b": "stated", "c": "m"}
+{"r": "ord", "src": "jm54", "s": [246], "to": "1 Heavy artillery battalion", "act": "move", "b": "stated", "c": "m", "note": "second landing: SONGKHLA by main forces, PATTANI and KOTA BHARU by a part"}
+{"r": "ord", "src": "jm54", "s": [246], "to": "4 Tank companies", "act": "move", "b": "stated", "c": "m", "note": "second landing: SONGKHLA by main forces, PATTANI and KOTA BHARU by a part"}
+{"r": "ord", "src": "jm54", "s": [247], "to": "3 Infantry battalions", "act": "move", "b": "stated", "c": "m", "note": "third landing, SONGKHLA main forces, PATTANI a part"}
+{"r": "ord", "src": "jm54", "s": [247], "to": "1 artillery battalion", "act": "move", "b": "stated", "c": "m", "note": "third landing"}
+{"r": "ord", "src": "jm54", "s": [247], "to": "Main force of the 18th Division", "act": "move", "b": "stated", "c": "m", "note": "third landing; 6 Infantry Battalions, 8 Artillery Battalions"}
+{"r": "ord", "src": "jm54", "s": [249], "to": "Part of KONOYE Division", "act": "move", "pl": "SONGKHLA", "b": "stated", "c": "h", "note": "Fourth Landing; 3 Infantry Battalions, 1 Artillery Battalion"}
+{"r": "ord", "src": "jm54", "s": [249], "to": "Main force of the 56th Division", "act": "move", "pl": "The coast between KUANTAN---MERCHONG", "b": "stated", "c": "h", "note": "Fifth Landing; 6 Infantry Battalions, 2 Artillery Battalions"}
+{"r": "ord", "src": "jm54", "s": [250], "to": "5th Division's first landing force", "act": "move", "b": "stated", "c": "m", "note": "landing to commence at 0300 hours of X-Day, within 36 hours"}
+{"r": "ord", "src": "jm54", "s": [251, 252], "to": "First landing force of the KOTA BHARU Detachment", "act": "move", "b": "stated", "c": "m", "note": "landing to commence at 0100 hours of X Day"}
+{"r": "ord", "src": "jm54", "s": [253], "to": "the transport group", "act": "move", "pl": "the coast of PATTANI", "b": "stated", "c": "m", "note": "retreat off the coast for the time being"}
+{"r": "ord", "src": "jm54", "s": [254], "to": "the transports", "act": "move", "pl": "the KOTA BHARU anchorage", "b": "stated", "c": "m", "note": "re-enter on the night of X Day under naval escorts"}
+{"r": "ord", "src": "jm54", "s": [255], "to": "The 5th Division and the KOTA BHARU Detachment", "act": "move", "b": "stated", "c": "m", "note": "commence landing at dawn of X+8 day, complete in 3 days"}
+{"r": "x", "src": "jm54", "s": [261, 262], "kind": "stats", "sd": "J", "txt": "Co-operating air forces, Army: 459 planes, reserve 153 planes", "b": "stated", "c": "m"}
+{"r": "x", "src": "jm54", "s": [261, 262], "kind": "stats", "sd": "J", "txt": "Co-operating air forces, Navy: 158 planes, reserve 29 planes", "b": "stated", "c": "m"}
+{"r": "oob", "src": "jm54", "s": [268], "u": "25th Army Headquarters", "sd": "J", "par": "the 25th Army", "rel": "part_of", "b": "stated", "c": "m"}
+{"r": "oob", "src": "jm54", "s": [268], "u": "Independent Anti-tank unit", "sd": "J", "par": "the 25th Army", "rel": "part_of", "b": "stated", "c": "m", "note": "1 Battalion and 8 companys"}
+{"r": "oob", "src": "jm54", "s": [268], "u": "3rd Tank group", "sd": "J", "par": "the 25th Army", "rel": "part_of", "b": "stated", "c": "m"}
+{"r": "oob", "src": "jm54", "s": [268], "u": "4 Tank Regiments", "sd": "J", "par": "3rd Tank group", "rel": "part_of", "b": "stated", "c": "m"}
+{"r": "oob", "src": "jm54", "s": [268], "u": "Independent Mountain Gun Unit", "sd": "J", "par": "the 25th Army", "rel": "part_of", "b": "stated", "c": "m", "note": "1 Regiment"}
+{"r": "oob", "src": "jm54", "s": [268], "u": "Medium Artillery Unit", "sd": "J", "par": "the 25th Army", "rel": "part_of", "b": "stated", "c": "m"}
+{"r": "oob", "src": "jm54", "s": [268], "u": "15 centimeter (mechanized) Howitzer", "sd": "J", "par": "Medium Artillery Unit", "rel": "part_of", "b": "stated", "c": "m", "note": "1 Regiment"}
+{"r": "oob", "src": "jm54", "s": [268], "u": "10 centimeter guns", "sd": "J", "par": "Medium Artillery Unit", "rel": "part_of", "b": "stated", "c": "m", "note": "1 Regiment"}
+{"r": "oob", "src": "jm54", "s": [268], "u": "15 centimeter (Horsedrawn) Howitzer", "sd": "J", "par": "Medium Artillery Unit", "rel": "part_of", "b": "stated", "c": "m", "note": "1 Battalion"}
+{"r": "oob", "src": "jm54", "s": [268], "u": "Independent Artillery Mortar Unit", "sd": "J", "par": "the 25th Army", "rel": "part_of", "b": "stated", "c": "m", "note": "1 Battalion"}
+{"r": "oob", "src": "jm54", "s": [268], "u": "Field Anti-Aircraft Defense Unit", "sd": "J", "par": "the 25th Army", "rel": "part_of", "b": "stated", "c": "m"}
+{"r": "oob", "src": "jm54", "s": [268], "u": "Anti-Aircraft Gun", "sd": "J", "par": "Field Anti-Aircraft Defense Unit", "rel": "part_of", "b": "stated", "c": "m", "note": "1 Regiment"}
+{"r": "oob", "src": "jm54", "s": [268], "u": "Field Anti-Aircraft Artillery", "sd": "J", "par": "Field Anti-Aircraft Defense Unit", "rel": "part_of", "b": "stated", "c": "m", "note": "4 Battalions"}
+{"r": "oob", "src": "jm54", "s": [268], "u": "Independent Anti-Aircraft Artillery", "sd": "J", "par": "Field Anti-Aircraft Defense Unit", "rel": "part_of", "b": "stated", "c": "m", "note": "3 Companies"}
+{"r": "oob", "src": "jm54", "s": [268], "u": "Engineer Unit", "sd": "J", "par": "the 25th Army", "rel": "part_of", "b": "stated", "c": "m"}
+{"r": "oob", "src": "jm54", "s": [268], "u": "General", "sd": "J", "par": "Engineer Unit", "rel": "part_of", "b": "stated", "c": "m", "note": "2 Regiments"}
+{"r": "oob", "src": "jm54", "s": [268], "u": "River Crossing", "sd": "J", "par": "Engineer Unit", "rel": "part_of", "b": "stated", "c": "m", "note": "1 Regiment"}
+{"r": "oob", "src": "jm54", "s": [269], "u": "Well-equipped River-Crossing", "sd": "J", "par": "Engineer Unit", "rel": "part_of", "b": "stated", "c": "m", "note": "1 Company"}
+{"r": "oob", "src": "jm54", "s": [269], "u": "Signal Unit", "sd": "J", "par": "the 25th Army", "rel": "part_of", "b": "stated", "c": "m", "note": "1 Regiment"}
+{"r": "oob", "src": "jm54", "s": [269], "u": "2nd Wire Communication", "sd": "J", "par": "Signal Unit", "rel": "part_of", "b": "stated", "c": "m", "note": "1 Company"}
+{"r": "oob", "src": "jm54", "s": [269], "u": "Railway Unit", "sd": "J", "par": "the 25th Army", "rel": "part_of", "b": "stated", "c": "m"}
+{"r": "oob", "src": "jm54", "s": [269], "u": "Railway", "sd": "J", "par": "Railway Unit", "rel": "part_of", "b": "stated", "c": "m", "note": "2 Regiments"}
+{"r": "oob", "src": "jm54", "s": [269], "u": "Specially Established Railway", "sd": "J", "par": "Railway Unit", "rel": "part_of", "b": "stated", "c": "m", "note": "2 Regiments"}
+{"r": "oob", "src": "jm54", "s": [269], "u": "Mortar Unit", "sd": "J", "par": "the 25th Army", "rel": "part_of", "b": "stated", "c": "m", "note": "2 Battalions"}
+{"r": "oob", "src": "jm54", "s": [269], "u": "Bridge Building Materials Unit", "sd": "J", "par": "the 25th Army", "rel": "part_of", "b": "stated", "c": "m", "note": "3 Companies"}
+{"r": "oob", "src": "jm54", "s": [269], "u": "River-Crossing Materials Unit", "sd": "J", "par": "the 25th Army", "rel": "part_of", "b": "stated", "c": "m", "note": "3 Companies"}
+{"r": "oob", "src": "jm54", "s": [269], "u": "Motor Transport Battalion", "sd": "J", "par": "the 25th Army", "rel": "part_of", "b": "stated", "c": "m", "note": "8 Battalions"}
+{"r": "oob", "src": "jm54", "s": [269], "u": "Motor Transport Company", "sd": "J", "par": "the 25th Army", "rel": "part_of", "b": "stated", "c": "m", "note": "5 Companies"}
+{"r": "oob", "src": "jm54", "s": [269], "u": "Motor Transport Regiment", "sd": "J", "par": "the 25th Army", "rel": "part_of", "b": "stated", "c": "m", "note": "1 Regiment"}
+{"r": "oob", "src": "jm54", "s": [269], "u": "Independent Transport Company", "sd": "J", "par": "the 25th Army", "rel": "part_of", "b": "stated", "c": "m", "note": "2 Companies"}
+{"r": "oob", "src": "jm54", "s": [269], "u": "Land", "sd": "J", "par": "Duty Unit", "rel": "part_of", "b": "stated", "c": "m", "note": "10 Companies"}
+{"r": "oob", "src": "jm54", "s": [269], "u": "Sea", "sd": "J", "par": "Duty Unit", "rel": "part_of", "b": "stated", "c": "m", "note": "2 Companies"}
+{"r": "oob", "src": "jm54", "s": [269], "u": "Constructions Duty", "sd": "J", "par": "Duty Unit", "rel": "part_of", "b": "stated", "c": "m", "note": "5 Companies"}
+{"r": "oob", "src": "jm54", "s": [269], "u": "Duty Unit", "sd": "J", "par": "the 25th Army", "rel": "part_of", "b": "stated", "c": "m"}
+{"r": "ord", "src": "jm54", "s": [275, 279], "by": "Commander-in-chief of the Southern Army", "to": "The 25th Army commander", "act": "move", "pl": "the MALAYA area", "b": "stated", "c": "h", "note": "risk a landing to gain a footing for the capture of SINGAPORE; date 1941-11-20", "d": "1941-11-20"}
+{"r": "ord", "src": "jm54", "s": [275, 280], "by": "Commander-in-chief of the Southern Army", "to": "the advance group", "act": "move", "pl": "the east coast of the central part of MALAY peninsula", "b": "stated", "c": "h", "note": "land at dawn of the first day; date 1941-11-20", "d": "1941-11-20"}
+{"r": "ord", "src": "jm54", "s": [275, 280, 281], "by": "Commander-in-chief of the Southern Army", "to": "the advance group", "act": "occupy", "pl": "the air base", "b": "stated", "c": "h", "note": "date 1941-11-20", "d": "1941-11-20"}
+{"r": "ord", "src": "jm54", "s": [275, 282], "by": "Commander-in-chief of the Southern Army", "to": "a small group of the advance unit", "act": "move", "pl": "the neck of the MALAY peninsula", "b": "stated", "c": "m", "note": "depending on the situation, with a part of the 15th Army; date 1941-11-20", "d": "1941-11-20"}
+{"r": "ord", "src": "jm54", "s": [275, 282], "by": "Commander-in-chief of the Southern Army", "to": "a small group of the advance unit", "act": "occupy", "pl": "the air base", "b": "stated", "c": "m", "note": "date 1941-11-20", "d": "1941-11-20"}
+{"r": "ord", "src": "jm54", "s": [275, 285], "by": "Commander-in-chief of the Southern Army", "to": "The remainder of the advance forces", "act": "move", "b": "stated", "c": "m", "note": "land swiftly; date 1941-11-20", "d": "1941-11-20"}
+{"r": "ord", "src": "jm54", "s": [275, 285], "by": "Commander-in-chief of the Southern Army", "to": "the main force of the army", "act": "move", "b": "stated", "c": "m", "note": "land twenty six days after the beginning of the operation; date 1941-11-20", "d": "1941-11-20"}
+{"r": "ord", "src": "jm54", "s": [275, 286], "by": "Commander-in-chief of the Southern Army", "to": "Each group", "act": "attack", "b": "stated", "c": "m", "note": "crush the enemy to the front; date 1941-11-20", "d": "1941-11-20"}
+{"r": "ord", "src": "jm54", "s": [275, 286], "by": "Commander-in-chief of the Southern Army", "to": "Each group", "act": "move", "pl": "the west coast", "b": "stated", "c": "m", "note": "then advance southward; date 1941-11-20", "d": "1941-11-20"}
+{"r": "ord", "src": "jm54", "s": [275, 287, 288], "by": "Commander-in-chief of the Southern Army", "to": "The 3rd Air Group commander", "act": "support", "b": "stated", "c": "m", "note": "cover the courses of navigation and anchorage of 15th Army portion and 25th Army advance force; date 1941-11-20", "d": "1941-11-20"}
+{"r": "ord", "src": "jm54", "s": [275, 287, 289], "by": "Commander-in-chief of the Southern Army", "to": "The 3rd Air Group commander", "act": "attack", "pl": "BRITISH MALAYA", "b": "stated", "c": "m", "note": "raid on the enemy airforces on the opening day; date 1941-11-20", "d": "1941-11-20"}
+{"r": "ord", "src": "jm54", "s": [275, 287, 290], "by": "Commander-in-chief of the Southern Army", "to": "The 3rd Air Group commander", "act": "occupy", "pl": "the airfields in the MAL-AYA area and central THAI", "b": "stated", "c": "m", "note": "secure and equip; date 1941-11-20", "d": "1941-11-20"}
+{"r": "ord", "src": "jm54", "s": [275, 292], "by": "Commander-in-chief of the Southern Army", "to": "The main force of the group", "act": "move", "pl": "the MALAY area", "b": "stated", "c": "m", "note": "date 1941-11-20", "d": "1941-11-20"}
+{"r": "ord", "src": "jm54", "s": [275, 292], "by": "Commander-in-chief of the Southern Army", "to": "a detachment", "act": "move", "pl": "Central THAI", "b": "stated", "c": "m", "note": "date 1941-11-20", "d": "1941-11-20"}
+{"r": "ord", "src": "jm54", "s": [275, 287, 294], "by": "Commander-in-chief of the Southern Army", "to": "The 3rd Air Group commander", "act": "attack", "pl": "SINGAPORE", "b": "stated", "c": "m", "note": "raid SINGAPORE and other important points; date 1941-11-20", "d": "1941-11-20"}
+{"r": "ord", "src": "jm54", "s": [275, 295], "by": "Commander-in-chief of the Southern Army", "to": "The 25th Army commander", "act": "support", "pl": "the 3rd Air Group", "b": "stated", "c": "m", "note": "cooperate in establishing and equipping the air bases; date 1941-11-20", "d": "1941-11-20"}
+{"r": "ord", "src": "jm54", "s": [299, 300], "by": "The 25th Army commander", "to": "The 25th Army", "act": "occupy", "pl": "SINGAPORE", "b": "stated", "c": "h", "note": "issued at SAIGON; date 1941-11-23", "d": "1941-11-23"}
+{"r": "ord", "src": "jm54", "s": [299, 300], "by": "The 25th Army commander", "to": "The 25th Army", "act": "attack", "pl": "the BRITISH far eastern foothold", "b": "stated", "c": "m", "note": "annihilate; date 1941-11-23", "d": "1941-11-23"}
+{"r": "ord", "src": "jm54", "s": [299, 301], "by": "The 25th Army commander", "to": "The Southern Expeditionary fleet", "act": "support", "b": "stated", "c": "m", "note": "cooperate in 25th Army operation; date 1941-11-23", "d": "1941-11-23"}
+{"r": "ord", "src": "jm54", "s": [299, 301], "by": "The 25th Army commander", "to": "the 3rd Air Group", "act": "support", "b": "stated", "c": "m", "note": "cooperate in 25th Army operation; date 1941-11-23", "d": "1941-11-23"}
+{"r": "ord", "src": "jm54", "s": [299, 301], "by": "The 25th Army commander", "to": "the 15th Army", "act": "support", "b": "stated", "c": "m", "note": "cooperate in 25th Army operation; date 1941-11-23", "d": "1941-11-23"}
+{"r": "ord", "src": "jm54", "s": [299, 302], "by": "The 25th Army commander", "to": "25th Army", "act": "move", "pl": "the east coast of the Central MALAY peninsula", "b": "stated", "c": "h", "note": "land at dawn of X day, with the navy; date 1941-11-23", "d": "1941-11-23"}
+{"r": "ord", "src": "jm54", "s": [303], "by": "The 25th Army commander", "to": "The main force", "act": "move", "pl": "the line of the PERAK River", "b": "stated", "c": "m", "note": "date 1941-11-23", "d": "1941-11-23"}
+{"r": "ord", "src": "jm54", "s": [303, 304], "by": "The 25th Army commander", "to": "The main force", "act": "occupy", "pl": "the fording point on the river", "b": "stated", "c": "m", "note": "date 1941-11-23", "d": "1941-11-23"}
+{"r": "ord", "src": "jm54", "s": [307], "by": "The 25th Army commander", "to": "The 5th Division", "act": "move", "pl": "SAN-AH", "b": "stated", "c": "m", "note": "'departed' from SAN-AH (HAINAN Island) on X-4 days, worded as an order item; date 1941-11-23", "d": "1941-11-23"}
+{"r": "ord", "src": "jm54", "s": [307, 308], "by": "The 25th Army commander", "to": "the main force", "act": "move", "pl": "SONGKHLA", "b": "stated", "c": "m", "note": "landed at dawn of X day, worded as an order item; date 1941-11-23", "d": "1941-11-23"}
+{"r": "ord", "src": "jm54", "s": [307, 309], "by": "The 25th Army commander", "to": "A portion of the force", "act": "move", "pl": "the TAPAH and PATTANI areas", "b": "stated", "c": "m", "note": "worded as an order item; date 1941-11-23", "d": "1941-11-23"}
+{"r": "ord", "src": "jm54", "s": [310], "by": "The 25th Army commander", "to": "a detachment", "act": "occupy", "pl": "the airfield", "b": "stated", "c": "m", "note": "date 1941-11-23", "d": "1941-11-23"}
+{"r": "ord", "src": "jm54", "s": [310], "by": "The 25th Army commander", "to": "a detachment", "act": "hold", "pl": "the key points north of SADAO and PETON", "b": "stated", "c": "m", "note": "date 1941-11-23", "d": "1941-11-23"}
+{"r": "ord", "src": "jm54", "s": [311], "by": "The 25th Army commander", "to": "the main force", "act": "move", "pl": "the SADAO area", "b": "stated", "c": "m", "note": "advance from the SADAO area; date 1941-11-23", "d": "1941-11-23"}
+{"r": "ord", "src": "jm54", "s": [311], "by": "The 25th Army commander", "to": "a part of the unit", "act": "move", "pl": "a line on the left bank of the PERAK River", "b": "stated", "c": "m", "note": "from PETON area; date 1941-11-23", "d": "1941-11-23"}
+{"r": "ord", "src": "jm54", "s": [311], "by": "The 25th Army commander", "to": "a part of the unit", "act": "occupy", "pl": "the fording point and the airfield", "b": "stated", "c": "m", "note": "date 1941-11-23", "d": "1941-11-23"}
+{"r": "ord", "src": "jm54", "s": [313], "by": "The 25th Army commander", "to": "The KOTA-BHARU detachment", "act": "move", "pl": "KOTA-BHARU", "b": "stated", "c": "m", "note": "land at dawn of X day; date 1941-11-23", "d": "1941-11-23"}
+{"r": "ord", "src": "jm54", "s": [313, 314], "by": "The 25th Army commander", "to": "The KOTA-BHARU detachment", "act": "occupy", "pl": "the enemy airfields", "b": "stated", "c": "l", "note": "if the main force landing is postponed; date 1941-11-23", "d": "1941-11-23"}
+{"r": "ord", "src": "jm54", "s": [316], "by": "The 25th Army commander", "to": "the convoy", "act": "move", "pl": "HAYCOCK Island", "b": "stated", "c": "m", "note": "await the opportunity in the vicinity; date 1941-11-23", "d": "1941-11-23"}
+{"r": "oob", "src": "jm54", "s": [317], "u": "The second wave unit", "sd": "J", "par": "the 6th Tank regiment commander", "rel": "under_command", "b": "stated", "c": "m", "note": "date 1941-11-23", "d": "1941-11-23"}
+{"r": "ord", "src": "jm54", "s": [317], "by": "The 25th Army commander", "to": "The second wave unit", "act": "move", "pl": "CAMRANA Bay", "b": "stated", "c": "m", "note": "depart on X-5 days; date 1941-11-23", "d": "1941-11-23"}
+{"r": "ord", "src": "jm54", "s": [318], "by": "The 25th Army commander", "to": "the main force", "act": "move", "pl": "SONGKHLA", "b": "stated", "c": "m", "note": "land on X+8 days; date 1941-11-23", "d": "1941-11-23"}
+{"r": "ord", "src": "jm54", "s": [318], "by": "The 25th Army commander", "to": "part of the unit", "act": "move", "pl": "PATTANI vicinity", "b": "stated", "c": "m", "note": "land on X+8 days; date 1941-11-23", "d": "1941-11-23"}
+{"r": "ord", "src": "jm54", "s": [317, 319], "by": "The 25th Army commander", "to": "The second wave unit", "act": "move", "pl": "the SUNGKEI-PATTANI area", "b": "stated", "c": "m", "note": "date 1941-11-23", "d": "1941-11-23"}
+{"r": "ord", "src": "jm54", "s": [320], "by": "The 25th Army commander", "to": "The 9th Railroad regiment commander", "act": "move", "pl": "KUALA KANSAR", "b": "stated", "c": "m", "note": "date 1941-11-23", "d": "1941-11-23"}
+{"r": "x", "src": "jm54", "s": [339], "d": "1941-12-02", "dq": "ctx", "t": "1400", "kind": "method", "sd": "J", "txt": "the army practiced landing for the first and last time; results very poor", "ocr": 1, "raw": "2 November [hw: Dec?]", "b": "stated", "c": "m"}
+{"r": "ord", "src": "jm54", "s": [343, 345, 347], "d": "1941-12-02", "t": "1930", "to": "The 25th Army commander", "act": "attack", "b": "stated", "c": "m", "note": "begin the operation; starting date 8 December; to be called off if the AMERICA-JAPAN negotiations succeeded"}
+{"r": "mv", "src": "jm54", "s": [350], "d": "1941-12-04", "t": "0630", "u": "15 transports", "sd": "J", "fr": "SAN-AH harbor", "b": "stated", "c": "h", "note": "under escort by the Southern Expeditionary Fleet"}
+{"r": "x", "src": "jm54", "s": [355], "d": "1941-12-05", "t": "evening", "kind": "intel", "sd": "J", "txt": "information received of the appearance of enemy submarines; no incident", "b": "reported", "c": "h"}
+{"r": "x", "src": "jm54", "s": [356], "d": "1941-12-06", "t": "noon", "kind": "intel", "sd": "J", "txt": "intelligence received of approaching enemy planes", "b": "reported", "c": "h"}
+{"r": "pos", "src": "jm54", "s": [357], "d": "1941-12-07", "dq": "ctx", "u": "the 3rd Air Group", "sd": "J", "pl": "the convoy", "rel": "at", "post": "cover", "b": "stated", "c": "m", "note": "covered the air above the convoy with many planes"}
+{"r": "pos", "src": "jm54", "s": [360], "u": "The convoy", "sd": "J", "pl": "point G", "rel": "at", "b": "stated", "c": "h", "note": "earlier than expected"}
+{"r": "x", "src": "jm54", "s": [361, 362], "kind": "command", "sd": "J", "pl": "KOTA-BHARU", "txt": "decided with the naval commander that landing would be carried out with the main force", "b": "stated", "c": "m"}
+{"r": "mv", "src": "jm54", "s": [389], "u": "The army and air forces", "sd": "C", "to": "the northern areas", "b": "stated", "c": "m", "note": "after November, before the war"}
+{"r": "x", "src": "jm54", "s": [390], "t": "end of November", "kind": "other", "sd": "C", "pl": "the KEDAH plain", "txt": "large scale army, navy, air forces manouver held", "b": "stated", "c": "m"}
+{"r": "ud", "src": "jm54", "s": [395], "u": "", "sd": "C", "men": 5000, "nq": "approx", "loc": "ALOR STAR", "b": "estimated", "c": "m", "note": "intelligence chart"}
+{"r": "ud", "src": "jm54", "s": [395], "u": "", "sd": "C", "men": 3000, "nq": "approx", "loc": "SUNGEI PATANI", "ocr": 1, "raw": "SUNGEI PATANI [?]", "b": "estimated", "c": "l"}
+{"r": "ud", "src": "jm54", "s": [395], "u": "", "sd": "C", "men": 3000, "nq": "approx", "loc": "KARAMAN", "ocr": 1, "raw": "KARAMAN [?]", "b": "estimated", "c": "l"}
+{"r": "ud", "src": "jm54", "s": [395], "u": "", "sd": "C", "men": 2000, "nq": "approx", "loc": "PENANG", "b": "estimated", "c": "m", "note": "'2 OR 3 SQUADRONS'"}
+{"r": "ud", "src": "jm54", "s": [395], "u": "", "sd": "C", "men": 6000, "nq": "approx", "loc": "BUTTERWORTH", "ocr": 1, "raw": "BUTTERWORTH 6,000 [?]", "b": "estimated", "c": "l"}
+{"r": "ud", "src": "jm54", "s": [395], "u": "", "sd": "C", "men": 5000, "nq": "approx", "loc": "KOTA BHARU", "ocr": 1, "raw": "KOTA BHARU 5,000 [?]", "b": "estimated", "c": "l"}
+{"r": "ud", "src": "jm54", "s": [395], "u": "", "sd": "C", "men": 100, "nq": "approx", "loc": "KEMAMAN", "ocr": 1, "raw": "KEMAMAN 100 [?]", "b": "estimated", "c": "l"}
+{"r": "ud", "src": "jm54", "s": [395], "u": "", "sd": "C", "men": 2000, "nq": "approx", "loc": "KUANTAN", "b": "estimated", "c": "m", "note": "INDIAN TROOPS, ONE SQUADRON"}
+{"r": "ud", "src": "jm54", "s": [395], "u": "", "sd": "C", "men": 1000, "nq": "approx", "loc": "TAIPING", "b": "estimated", "c": "m"}
+{"r": "ud", "src": "jm54", "s": [395], "u": "", "sd": "C", "men": 5000, "nq": "approx", "loc": "IPOH", "b": "estimated", "c": "m", "note": "INDIAN TROOPS"}
+{"r": "ud", "src": "jm54", "s": [395], "u": "", "sd": "C", "men": 300, "nq": "approx", "loc": "TELOK ANSON", "b": "estimated", "c": "m"}
+{"r": "ud", "src": "jm54", "s": [395], "u": "", "sd": "C", "men": 2000, "nq": "approx", "loc": "T. MALIM / RAWANG", "b": "estimated", "c": "m"}
+{"r": "ud", "src": "jm54", "s": [395], "u": "", "sd": "C", "men": 2000, "nq": "approx", "loc": "KUALA LUMPUR", "b": "estimated", "c": "m", "note": "AUSTRALIAN TROOPS"}
+{"r": "ud", "src": "jm54", "s": [395], "u": "", "sd": "C", "men": 1000, "nq": "approx", "loc": "SEREMBAN", "b": "estimated", "c": "m", "note": "INDIAN TROOPS"}
+{"r": "ud", "src": "jm54", "s": [395], "u": "", "sd": "C", "men": 10000, "nq": "approx", "loc": "south Johore", "b": "estimated", "c": "m", "note": "'APPROX. 5,000 INDIAN TROOPS'"}
+{"r": "ud", "src": "jm54", "s": [395], "u": "", "sd": "C", "men": 13000, "loc": "SINGAPORE", "b": "estimated", "c": "m", "note": "'MAINLY WHITE WITH SOME INDIAN TROOPS'"}
+{"r": "x", "src": "jm54", "s": [398], "kind": "stats", "sd": "C", "txt": "AIR FORCE APPROX. 280 PLANES: 10 FIGHTER SQUADRONS, ABOUT 100 PLANES", "b": "estimated", "c": "m"}
+{"r": "x", "src": "jm54", "s": [399], "kind": "stats", "sd": "C", "txt": "BOMBERS, ABOUT 130 PLANES: BLENHEIM 5-6 squadrons; FAIREY BUFFALO [sic] 3-4; SWORD FISH 3-4", "b": "estimated", "c": "m"}
+{"r": "x", "src": "jm54", "s": [400], "kind": "stats", "sd": "C", "txt": "RECONNAISSANCE 4 SQUADRONS", "b": "estimated", "c": "m"}
+{"r": "ud", "src": "jm54", "s": [401], "u": "REGULAR ARMY", "sd": "C", "men": [70000, 80000], "nq": "approx", "ocr": 1, "raw": "APPROX. 80,000 TO 70,000 [?]", "b": "estimated", "c": "l"}
+{"r": "ud", "src": "jm54", "s": [401], "u": "BRITISH", "sd": "C", "men": 10700, "nq": "approx", "b": "estimated", "c": "m"}
+{"r": "ud", "src": "jm54", "s": [401], "u": "INDIAN", "sd": "C", "men": [30000, 35000], "nq": "approx", "b": "estimated", "c": "m"}
+{"r": "ud", "src": "jm54", "s": [401], "u": "AUSTRALIAN", "sd": "C", "men": [20000, 25000], "nq": "approx", "b": "estimated", "c": "m"}
+{"r": "ud", "src": "jm54", "s": [402], "u": "VOLUNTEERS", "sd": "C", "men": 20000, "nq": "approx", "b": "estimated", "c": "m"}
+{"r": "ud", "src": "jm54", "s": [404], "t": "latter part of November", "u": "THAI", "men": 25000, "nq": "approx", "note": "mustering its reserves", "b": "approx", "c": "m"}
+{"r": "mv", "src": "jm54", "s": [415], "d": "1941-12-07", "dq": "ctx", "u": "Transports", "sd": "J", "to": "their respective landing point", "b": "stated", "c": "h"}
+{"r": "mv", "src": "jm54", "s": [415, 418], "d": "1941-12-07", "dq": "ctx", "t": "about 2400", "u": "Transports", "sd": "J", "to": "the respective anchorage", "b": "stated", "c": "m"}
+{"r": "mv", "src": "jm54", "s": [423, 424], "d": "1941-12-08", "dq": "ctx", "t": "0410", "u": "All units", "sd": "J", "to": "SONGKHLA", "kind": "landing", "b": "stated", "c": "h"}
+{"r": "mv", "src": "jm54", "s": [423, 424], "d": "1941-12-08", "dq": "ctx", "t": "0430", "u": "All units", "sd": "J", "to": "PATTANI", "kind": "landing", "b": "stated", "c": "h"}
+{"r": "mv", "src": "jm54", "s": [429], "d": "1941-12-08", "dq": "ctx", "t": "0215", "u": "the first landing", "sd": "J", "to": "KOTA-BHARU", "kind": "landing", "b": "stated", "c": "h"}
+{"r": "eng", "src": "jm54", "s": [429, 430], "id": "jma01-j1", "d": "1941-12-08", "dq": "ctx", "def": ["the first landing"], "pl": "KOTA-BHARU", "rel": "at", "out": "unclear", "tac": ["air"], "b": "stated", "c": "m", "note": "heavy enemy air and land resistance"}
+{"r": "eq", "src": "jm54", "s": [431], "e": "jma01-j1", "d": "1941-12-08", "dq": "ctx", "u": "", "sd": "J", "item": "boat", "how": "damaged", "b": "stated", "c": "m", "note": "'The transports were damaged'"}
+{"r": "x", "src": "jm54", "s": [433], "d": "1941-12-09", "t": "1900", "kind": "intel", "sd": "C", "pl": "the coast of TRENGGANU", "txt": "naval intelligence: 2 BRITISH warships proceeding northward", "b": "reported", "c": "h"}
+{"r": "ord", "src": "jm54", "s": [435], "d": "1941-12-09", "dq": "ctx", "to": "each transport", "act": "withdraw", "b": "stated", "c": "h", "note": "weigh anchor at sunset, return northward"}
+{"r": "mv", "src": "jm54", "s": [435, 436], "d": "1941-12-09", "dq": "ctx", "u": "the SONGKHLA anchorage", "sd": "J", "kind": "withdraw", "b": "stated", "c": "m", "note": "order carried out only there"}
+{"r": "air", "src": "jm54", "s": [438], "d": "1941-12-10", "sd": "J", "tgt": "PRINCE of WALES", "eff": "destroyed", "b": "stated", "c": "h", "note": "naval air force attacked and sank"}
+{"r": "air", "src": "jm54", "s": [438], "d": "1941-12-10", "sd": "J", "tgt": "REPULSE", "eff": "destroyed", "b": "stated", "c": "h", "note": "naval air force attacked and sank"}
+{"r": "eng", "src": "jm54", "s": [450, 457], "id": "jma01-j2", "att": ["The main force of the 5th Division"], "def": ["the enemy motorized unit"], "pl": "the SADAO vicinity", "rel": "in_area", "out": "dispersed", "tac": ["night"], "b": "stated", "c": "m", "note": "enemy had crossed the border to reconnoiter; 457 gives the night attack"}
+{"r": "eng", "src": "jm54", "s": [450], "id": "jma01-j3", "att": ["the ANDO Detachment (PATTANI landing unit)"], "def": ["the enemy motorized unit"], "pl": "the YALA vicinity", "rel": "in_area", "out": "dispersed", "b": "stated", "c": "m"}
+{"r": "mv", "src": "jm54", "s": [451], "d": "1941-12-10", "t": "0340", "u": "The main force of the 5th Division", "sd": "J", "to": "BRITISH MALAY", "kind": "advance", "b": "stated", "c": "h"}
+{"r": "mv", "src": "jm54", "s": [451], "d": "1941-12-15", "t": "1030", "u": "the ANDO Detachment", "sd": "J", "to": "BRITISH MALAY", "kind": "advance", "b": "stated", "c": "m"}
+{"r": "oob", "src": "jm54", "s": [452], "u": "the railroad regiment", "sd": "J", "par": "The railroad raiding force", "rel": "same_as", "b": "stated", "c": "m"}
+{"r": "oob", "src": "jm54", "s": [452], "u": "1 battalion of infantry", "sd": "J", "par": "the railroad regiment", "rel": "attached", "b": "stated", "c": "m"}
+{"r": "mv", "src": "jm54", "s": [452], "t": "0415", "u": "The railroad raiding force", "sd": "J", "to": "SONGKHLA", "kind": "landing", "b": "stated", "c": "h"}
+{"r": "pos", "src": "jm54", "s": [452, 453], "u": "The railroad raiding force", "sd": "J", "pl": "the railroad station", "rel": "at", "b": "stated", "c": "m", "note": "secured"}
+{"r": "mv", "src": "jm54", "s": [452, 454], "t": "0540 hours", "u": "The railroad raiding force", "sd": "J", "via": "the railroad tracks", "kind": "advance", "b": "stated", "c": "m"}
+{"r": "mv", "src": "jm54", "s": [452, 455], "d": "1941-12-11", "t": "dawn", "u": "The railroad raiding force", "sd": "J", "to": "BRITISH MALAY", "kind": "advance", "b": "stated", "c": "m"}
+{"r": "oob", "src": "jm54", "s": [458, 473], "d": "1941-12-09", "t": "evening", "u": "the SAENI unit", "sd": "J", "par": "Major General KAMAMURA", "rel": "under_command", "b": "stated", "c": "m", "note": "with the 5th Reconnaissance regiment as a neuclus"}
+{"r": "oob", "src": "jm54", "s": [458], "u": "the 5th Reconnaissance regiment", "sd": "J", "par": "the SAENI unit", "rel": "part_of", "b": "stated", "c": "m", "note": "nucleus"}
+{"r": "mv", "src": "jm54", "s": [458], "d": "1941-12-10", "t": "0430 hours", "u": "the SAENI unit", "sd": "J", "to": "the border", "kind": "advance", "b": "stated", "c": "h", "note": "penetrated the border"}
+{"r": "oob", "src": "jm54", "s": [459], "d": "1941-12-10", "t": "1400 hours", "u": "a tank company", "sd": "J", "par": "the SAINI Unit", "rel": "attached", "b": "stated", "c": "m"}
+{"r": "ord", "src": "jm54", "s": [459, 460], "d": "1941-12-10", "to": "the SAINI Unit", "act": "pursue", "b": "stated", "c": "m", "note": "pursue the defeated enemy before they destroy roads and bridges"}
+{"r": "ord", "src": "jm54", "s": [459, 460], "d": "1941-12-10", "to": "the SAINI Unit", "act": "move", "pl": "the PERAK river bridge", "b": "stated", "c": "m"}
+{"r": "mv", "src": "jm54", "s": [462], "d": "1941-12-11", "t": "noon", "u": "the SAINI unit", "sd": "J", "via": "CHANGLUN", "kind": "pursue", "b": "stated", "c": "h"}
+{"r": "oob", "src": "jm54", "s": [464], "d": "1941-12-11", "dq": "ctx", "u": "Tank Company", "sd": "J", "par": "Advance Unit", "rel": "part_of", "b": "stated", "c": "m", "note": "The 4th Company and 1 platoon of the 2nd Company"}
+{"r": "oob", "src": "jm54", "s": [464], "d": "1941-12-11", "dq": "ctx", "u": "Regimental headquarters", "sd": "J", "par": "Main Body", "rel": "part_of", "b": "stated", "c": "m"}
+{"r": "oob", "src": "jm54", "s": [464], "d": "1941-12-11", "dq": "ctx", "u": "2nd Company (less one platoon)", "sd": "J", "par": "Main Body", "rel": "part_of", "b": "stated", "c": "m"}
+{"r": "oob", "src": "jm54", "s": [464], "d": "1941-12-11", "dq": "ctx", "u": "Mountain artillery company", "sd": "J", "par": "Main Body", "rel": "part_of", "b": "stated", "c": "m"}
+{"r": "oob", "src": "jm54", "s": [464], "d": "1941-12-11", "dq": "ctx", "u": "1st company", "sd": "J", "par": "Main Body", "rel": "part_of", "b": "stated", "c": "m"}
+{"r": "eng", "src": "jm54", "s": [464, 466, 467], "id": "jma01-j4", "d": "1941-12-11", "dq": "ctx", "att": ["Our unit"], "def": ["the enemy motorized unit"], "pl": "the ASUN vicinity", "rel": "in_area", "out": "overrun", "tac": ["tank"], "b": "stated", "c": "m", "note": "within twenty minutes penetrated the whole depth of the defenses"}
+{"r": "eq", "src": "jm54", "s": [467], "e": "jma01-j4", "d": "1941-12-11", "dq": "ctx", "u": "", "sd": "C", "item": "tank", "nq": "many", "how": "abandoned", "b": "stated", "c": "m"}
+{"r": "eq", "src": "jm54", "s": [467], "e": "jma01-j4", "d": "1941-12-11", "dq": "ctx", "u": "", "sd": "C", "item": "vehicle", "nq": "many", "how": "abandoned", "b": "stated", "c": "m"}
+{"r": "oob", "src": "jm54", "s": [469], "u": "6th and 1[5?]th brigade", "sd": "C", "par": "11th Indian Division", "rel": "part_of", "ocr": 1, "raw": "1[5?]th", "b": "stated", "c": "m"}
+{"r": "ud", "src": "jm54", "s": [469, 470], "u": "11th Indian Division", "sd": "C", "men": 5400, "tanks": 90, "guns": 54, "nq": "approx", "b": "estimated", "c": "m", "note": "about 54 anti-tank guns; all units motorized"}
+{"r": "ud", "src": "jm54", "s": [473], "u": "SAINI Unit", "sd": "J", "men": 581, "b": "stated", "c": "h"}
+{"r": "oob", "src": "jm54", "s": [473], "u": "1 Company of the 1st tank regiment", "sd": "J", "par": "SAINI Unit", "rel": "part_of", "b": "stated", "c": "m"}
+{"r": "oob", "src": "jm54", "s": [473], "u": "1 Company (less one platoon) of the 5th field artillery regiment", "sd": "J", "par": "SAINI Unit", "rel": "part_of", "b": "stated", "c": "m"}
+{"r": "oob", "src": "jm54", "s": [473, 474], "u": "2nd battalion of the 41st Infantry regiment", "sd": "J", "par": "SAINI Unit", "rel": "part_of", "b": "stated", "c": "m", "note": "joined the battle on the 12th"}
+{"r": "oob", "src": "jm54", "s": [473, 474], "u": "Infantry gun unit of the 41st infantry regiment", "sd": "J", "par": "SAINI Unit", "rel": "part_of", "b": "stated", "c": "m", "note": "joined the battle on the 12th"}
+{"r": "pos", "src": "jm54", "s": [475], "d": "1941-12-11", "t": "about 1920", "u": "The SAINI unit", "sd": "J", "pl": "the CHICHIPAGI-YAGU pass", "rel": "at", "b": "stated", "c": "h"}
+{"r": "dem", "src": "jm54", "s": [475, 476], "d": "1941-12-11", "obj": "road", "pl": "the CHICHIPAGI-YAGU pass", "sd": "C", "eff": "prepared", "b": "stated", "c": "l", "note": "eight places with demolition charges placed but not exploded"}
+{"r": "eng", "src": "jm54", "s": [475, 477, 478, 486, 488], "id": "jma01-j5", "d": "1941-12-11", "att": ["The SAINI unit"], "def": ["enemy forces"], "pl": "the CHICHIPAGI-YAGU pass", "rel": "at", "out": "withdrew", "tac": ["counterattack", "env"], "t_end": "2020", "b": "stated", "c": "m", "note": "2nd Company attacked enemy left flank; enemy began to retreat toward JITRA at 2020"}
+{"r": "mv", "src": "jm54", "s": [488], "d": "1941-12-11", "dq": "ctx", "t": "2020", "u": "the enemy", "sd": "C", "to": "JITRA", "kind": "withdraw", "b": "stated", "c": "m"}
+{"r": "mv", "src": "jm54", "s": [489], "d": "1941-12-11", "dq": "ctx", "u": "The 2nd Company", "sd": "J", "to": "the rubber plantation", "kind": "pursue", "b": "stated", "c": "m"}
+{"r": "loss", "src": "jm54", "s": [489], "e": "jma01-j5", "d": "1941-12-11", "dq": "ctx", "u": "The 2nd Company", "sd": "J", "cat": "casualties", "b": "stated", "c": "m"}
+{"r": "mv", "src": "jm54", "s": [492], "d": "1941-12-11", "dq": "ctx", "t": "night", "u": "The main force", "sd": "J", "to": "JITRA", "kind": "advance", "b": "stated", "c": "m"}
+{"r": "eng", "src": "jm54", "s": [493, 494, 495], "id": "jma01-j6", "d": "1941-12-11", "dq": "ctx", "t": "night", "att": ["The SAINI unit commander"], "pl": "JITRA", "rel": "near", "out": "unclear", "tac": ["night", "arty"], "b": "stated", "c": "m", "note": "night attack broke through and secured one corner of the enemy positions; barrage from 20 odd guns in JITRA"}
+{"r": "eng", "src": "jm54", "s": [498, 499], "id": "jma01-j7", "d": "1941-12-12", "dq": "ctx", "t": "0350", "att": ["The 1st company"], "pl": "the enemy position on the east side of the road", "rel": "at", "tac": ["night"], "b": "stated", "c": "m"}
+{"r": "pos", "src": "jm54", "s": [501], "d": "1941-12-12", "dq": "ctx", "u": "the 1st company", "sd": "J", "pl": "the enemy pill-boxes on the east side of the main road", "rel": "at", "b": "stated", "c": "m", "note": "seized"}
+{"r": "ord", "src": "jm54", "s": [503], "d": "1941-12-12", "dq": "ctx", "by": "The regimental commander", "to": "the 1st company", "act": "hold", "pl": "the capture positions", "b": "stated", "c": "h"}
+{"r": "loss", "src": "jm54", "s": [505], "e": "jma01-j7", "d": "1941-12-12", "dq": "ctx", "u": "The 1st Company commander and his men", "sd": "J", "cat": "casualties", "nq": "many", "b": "stated", "c": "m", "note": "heavy casualties"}
+{"r": "eng", "src": "jm54", "s": [510], "id": "jma01-j8", "d": "1941-12-12", "dq": "ctx", "t": "dawn", "att": ["enemy tank-infantry"], "def": ["The front line units"], "out": "held", "tac": ["tank", "inf_follow", "counterattack"], "b": "stated", "c": "m", "note": "a series of counter-attacks; position secured by dawn"}
+{"r": "loss", "src": "jm54", "s": [510], "e": "jma01-j8", "d": "1941-12-12", "dq": "ctx", "u": "The front line units", "sd": "J", "cat": "casualties", "nq": "many", "b": "stated", "c": "m", "note": "heavy casualties"}
+{"r": "mv", "src": "jm54", "s": [513], "d": "1941-12-12", "dq": "ctx", "u": "The 4th Company", "sd": "J", "kind": "reinforce", "b": "stated", "c": "m", "note": "sent to reinforce the 1st line unit and support the 1st company"}
+{"r": "eng", "src": "jm54", "s": [514], "id": "jma01-j9", "d": "1941-12-12", "dq": "ctx", "t": "1320", "att": ["the newly arrived 2nd battalion of the 41st Infantry regiment"], "pl": "the position on the east side of the road", "rel": "at", "b": "stated", "c": "m"}
+{"r": "eng", "src": "jm54", "s": [517, 518], "id": "jma01-j10", "d": "1941-12-12", "dq": "ctx", "t": "1340", "att": ["200-300 enemy"], "def": ["a part of the 1st Company"], "pl": "the pill-box positions to the east side of the depression", "rel": "at", "out": "held", "tac": ["arty", "counterattack"], "b": "stated", "c": "m", "note": "4th Company commander took command of the holding force and put the enemy to flight southward"}
+{"r": "ord", "src": "jm54", "s": [520], "d": "1941-12-12", "dq": "ctx", "to": "41st Infantry regiment", "act": "relieve", "b": "stated", "c": "h", "note": "relieve the SAINI unit as front line unit"}
+{"r": "ord", "src": "jm54", "s": [520], "d": "1941-12-12", "dq": "ctx", "to": "41st Infantry regiment", "act": "attack", "pl": "the east side of the road", "b": "stated", "c": "h"}
+{"r": "ord", "src": "jm54", "s": [521], "d": "1941-12-12", "dq": "ctx", "t": "night", "to": "The 11th Infantry regiment", "act": "attack", "pl": "the west side of the road", "b": "stated", "c": "h"}
+{"r": "mv", "src": "jm54", "s": [522], "d": "1941-12-12", "dq": "ctx", "t": "about 1730 hours", "u": "the enemy", "sd": "C", "kind": "withdraw", "b": "stated", "c": "h"}
+{"r": "loss", "src": "jm54", "s": [525], "d": "1941-12-12", "dq": "ctx", "u": "The enemy", "sd": "C", "cat": "killed", "n": [500, 1000], "b": "estimated", "c": "h"}
+{"r": "loss", "src": "jm54", "s": [526], "d": "1941-12-12", "dq": "ctx", "u": "The INDIAN soldiers", "sd": "C", "cat": "captured", "n": 1000, "nq": "at_least", "b": "claimed", "c": "h"}
+{"r": "eq", "src": "jm54", "s": [527, 528], "d": "1941-12-12", "dq": "ctx", "u": "", "sd": "C", "item": "gun", "how": "captured", "ocr": 1, "raw": "5[?]", "b": "claimed", "c": "m", "note": "'Guns----5[?]'"}
+{"r": "eq", "src": "jm54", "s": [527, 528], "d": "1941-12-12", "dq": "ctx", "u": "", "sd": "C", "item": "mmg", "n": 50, "nq": "exact", "how": "captured", "b": "claimed", "c": "h", "note": "'Heavy and light machine guns----50'"}
+{"r": "eq", "src": "jm54", "s": [527, 528], "d": "1941-12-12", "dq": "ctx", "u": "", "sd": "C", "item": "vehicle", "n": 210, "nq": "exact", "how": "captured", "b": "claimed", "c": "h", "note": "'Armored cars, automobile, etc.----210'"}
+{"r": "loss", "src": "jm54", "s": [528], "d": "1941-12-12", "dq": "ctx", "u": "", "sd": "J", "cat": "killed", "n": 27, "nq": "exact", "b": "stated", "c": "h"}
+{"r": "loss", "src": "jm54", "s": [528], "d": "1941-12-12", "dq": "ctx", "u": "", "sd": "J", "cat": "wounded", "n": 83, "nq": "exact", "b": "stated", "c": "h"}
+{"r": "pos", "src": "jm54", "s": [531], "d": "1941-12-13", "t": "0900", "u": "the 11th Infantry regiment", "sd": "J", "pl": "the KEPARA-BATAS airfield", "rel": "at", "b": "stated", "c": "h"}
+{"r": "pos", "src": "jm54", "s": [531, 532], "d": "1941-12-13", "t": "1030", "u": "the advance units", "sd": "J", "pl": "ALOR STAR", "rel": "at", "b": "stated", "c": "h", "note": "occupied the strategic point"}
+{"r": "mv", "src": "jm54", "s": [534], "u": "The infantry unit attached to the railroad raiding force", "sd": "J", "to": "JITRA", "b": "stated", "c": "m", "note": "sent back to their original unit at JITRA"}
+{"r": "mv", "src": "jm54", "s": [543], "u": "A part of the main force of the 5th Division", "sd": "J", "to": "the air base at SUNGEI PATANI", "b": "stated", "c": "h"}
+{"r": "eng", "src": "jm54", "s": [544, 545], "id": "jma01-j11", "d": "1941-12-14", "t": "evening", "att": ["the main force"], "def": ["the enemy"], "pl": "GURUN (TN-?)", "rel": "at", "out": "dispersed", "tac": ["arty"], "t_end": "1200 hours of the 15th", "ocr": 1, "raw": "GURUN (TN-?)", "b": "stated", "c": "m", "note": "enemy artillery fire; advance guard completely routed the enemy by 1200 hours of the 15th"}
+{"r": "oob", "src": "jm54", "s": [547], "u": "the 41st Infantry Regiment", "sd": "J", "par": "KAWAMURA Force", "rel": "part_of", "b": "stated", "c": "m", "note": "nucleus"}
+{"r": "pos", "src": "jm54", "s": [548], "d": "1941-12-17", "u": "the KAWAMURA Force", "sd": "J", "pl": "SUNGEI PATANI", "rel": "at", "b": "stated", "c": "m", "note": "occupied"}
+{"r": "mv", "src": "jm54", "s": [549], "d": "1941-12-18", "u": "The 11th Regiment of the main force of the 5th Division", "sd": "J", "via": "the road between KETIL and NIPONTEBARU (TN-?)", "to": "KURIMU (TN-?)", "kind": "advance", "ocr": 1, "raw": "KURIMU (TN-?)", "b": "stated", "c": "m"}
+{"r": "pos", "src": "jm54", "s": [550], "d": "1941-12-19", "u": "The KAWAMURA Force", "sd": "J", "pl": "KURIMU", "rel": "at", "b": "stated", "c": "m", "note": "entered"}
+{"r": "mv", "src": "jm54", "s": [552], "d": "1941-12-16", "u": "the ENGLISH Army", "sd": "C", "fr": "PENANG Island", "kind": "withdraw", "b": "stated", "c": "h", "note": "evacuated"}
+{"r": "oob", "src": "jm54", "s": [553, 554], "u": "the 3rd Battalion (minus two companies) of the 41st Infantry Regiment", "sd": "J", "par": "PENANG Detachment", "rel": "part_of", "b": "stated", "c": "h"}
+{"r": "oob", "src": "jm54", "s": [553, 554], "u": "PENANG Detachment", "sd": "J", "par": "the 5th Division", "rel": "under_command", "b": "stated", "c": "m"}
+{"r": "mv", "src": "jm54", "s": [553, 555], "d": "1941-12-18", "t": "night of the 18th until dawn of the 19th", "u": "PENANG Detachment", "sd": "J", "via": "the MUDA River", "b": "stated", "c": "h", "note": "crossed"}
+{"r": "pos", "src": "jm54", "s": [553, 555], "d": "1941-12-19", "t": "1330 hours", "u": "PENANG Detachment", "sd": "J", "pl": "BUTTERWORTH", "rel": "at", "b": "stated", "c": "h", "note": "occupied"}
+{"r": "mv", "src": "jm54", "s": [553, 555, 556], "d": "1941-12-19", "t": "1630", "u": "PENANG Detachment", "sd": "J", "to": "GEORGETOWN", "kind": "landing", "b": "stated", "c": "h"}
+{"r": "dem", "src": "jm54", "s": [559], "d": "1941-12-20", "t": "morning", "obj": "bridge", "pl": "KETIL", "sd": "J", "eff": "repaired", "b": "stated", "c": "m", "note": "two bridges near KETIL"}
+{"r": "dem", "src": "jm54", "s": [559], "d": "1941-12-20", "t": "morning", "obj": "bridge", "pl": "KETIL", "sd": "J", "eff": "repaired", "b": "stated", "c": "m", "note": "second of two bridges near KETIL"}
+{"r": "mv", "src": "jm54", "s": [559], "d": "1941-12-20", "t": "morning", "u": "the main force of the 5th Division", "sd": "J", "to": "SELEMAR", "kind": "advance", "b": "stated", "c": "h"}
+{"r": "mv", "src": "jm54", "s": [560], "d": "1941-12-21", "u": "the advance party", "sd": "J", "via": "the KURIAN (TN-?) river", "to": "the Southern Part of the SELEMAR Bridge", "mode": "boat", "kind": "advance", "ocr": 1, "raw": "KURIAN (TN-?)", "b": "stated", "c": "m", "note": "crossed by collapsible boats"}
+{"r": "pos", "src": "jm54", "s": [561], "d": "1941-12-23", "t": "By 0800 hours", "u": "the advance company", "sd": "J", "pl": "TAIPING", "rel": "at", "b": "stated", "c": "h", "note": "occupied"}
+{"r": "pos", "src": "jm54", "s": [562, 571], "u": "The main force of the 5th Division", "sd": "J", "pl": "TAIPING", "rel": "near", "b": "stated", "c": "m", "note": "gradually assembled; began preparations for crossing the PERAK River"}
+{"r": "oob", "src": "jm54", "s": [563], "u": "1st and 6th Tank Regiment", "sd": "J", "par": "The Tank Unit", "rel": "part_of", "b": "stated", "c": "m"}
+{"r": "oob", "src": "jm54", "s": [563], "u": "one infantry company", "sd": "J", "par": "The Tank Unit", "rel": "part_of", "b": "stated", "c": "m"}
+{"r": "oob", "src": "jm54", "s": [563], "u": "The Tank Unit", "sd": "J", "par": "the 5th Division", "rel": "attached", "b": "stated", "c": "m"}
+{"r": "mv", "src": "jm54", "s": [563], "u": "The Tank Unit", "sd": "J", "to": "BANDABABU (TN-?)", "kind": "advance", "ocr": 1, "raw": "BANDABABU (TN-?)", "b": "stated", "c": "m"}
+{"r": "oob", "src": "jm54", "s": [563, 566], "t": "After the 25th", "u": "this unit", "sd": "J", "par": "Army", "rel": "under_command", "b": "stated", "c": "m", "note": "placed under direct Army control; 'this unit' = the Tank Unit"}
+{"r": "mv", "src": "jm54", "s": [567], "u": "The ANDO Detachment", "sd": "J", "via": "the right bank of the PERAK River", "kind": "advance", "b": "stated", "c": "h", "note": "south, repairing roads and bridges"}
+{"r": "eng", "src": "jm54", "s": [567, 568], "id": "jma01-j12", "d": "1941-12-19", "att": ["The ANDO Detachment"], "def": ["the enemy"], "pl": "the RENGON (TN-?) vicinity", "rel": "in_area", "out": "overrun", "ocr": 1, "raw": "RENGON (TN-?)", "b": "claimed", "c": "m", "note": "'wiped out'; enemy using 7 or 8 artillery pieces"}
+{"r": "pos", "src": "jm54", "s": [567, 569], "d": "1941-12-24", "u": "The ANDO Detachment", "sd": "J", "pl": "KUALA KANSAR", "rel": "at", "b": "stated", "c": "h", "note": "advanced into"}
+{"r": "dem", "src": "jm54", "s": [569], "d": "1941-12-23", "t": "morning", "obj": "bridge", "pl": "KUALA KANSAR", "sd": "C", "eff": "blown", "b": "stated", "c": "m", "note": "destroyed by the morning of the 23rd"}
+{"r": "pos", "src": "jm54", "s": [567, 570], "d": "1941-12-24", "dq": "ctx", "t": "toward evening", "u": "The ANDO Detachment", "sd": "J", "pl": "BURANJA (TN-?)", "rel": "at", "ocr": 1, "raw": "BURANJA (TN-?)", "b": "stated", "c": "m"}
+{"r": "dem", "src": "jm54", "s": [570], "d": "1941-12-24", "dq": "ctx", "obj": "bridge", "pl": "near BURANJA (TN-?)", "by": "the enemy", "sd": "C", "eff": "partial", "ocr": 1, "raw": "BURANJA (TN-?)", "b": "stated", "c": "m", "note": "pontoon bridge damaged by the enemy"}
+{"r": "mv", "src": "jm54", "s": [571], "u": "one battalion", "sd": "J", "pu": "the main force of the 5th Division", "to": "BURANJA (TN-?)", "ocr": 1, "raw": "BURANJA (TN-?)", "b": "stated", "c": "m"}
+{"r": "mv", "src": "jm54", "s": [572], "d": "1941-12-08", "u": "the main force", "sd": "J", "pu": "a guard division", "to": "THAILAND", "kind": "advance", "b": "stated", "c": "m", "note": "under the command of the 15th Army Commander; no enemy resistance"}
+{"r": "pos", "src": "jm54", "s": [572], "u": "A part of a guard division", "sd": "J", "pl": "FRENCH INDO-CHINA", "rel": "in_area", "b": "stated", "c": "m", "note": "one infantry Regiment"}
+{"r": "oob", "src": "jm54", "s": [572, 573], "d": "1941-12-11", "u": "Guard Division", "sd": "J", "par": "the 25th Army Commander", "rel": "under_command", "b": "stated", "c": "h", "note": "ordered by the Southern Army instead of the 15th Army Commander; time of change to be decided"}
+{"r": "x", "src": "jm54", "s": [572, 578], "d": "1941-12-11", "kind": "command", "sd": "J", "pl": "7 deg 20' North Latitude", "txt": "boundary of the operation zone of the 25th Army and the 15th Army to be the line at 7 deg 20' North Latitude", "b": "stated", "c": "m"}
+{"r": "ord", "src": "jm54", "s": [572, 580], "d": "1941-12-11", "by": "the Southern Army", "to": "The 25th Army Commander", "act": "hold", "pl": "the FRENCH INDO-CHINA and CAMBODIA Railway and THAILAND and BRITISH MALAY Railway", "b": "stated", "c": "m", "note": "control and manage unified military transportation after 20 December"}
+{"r": "oob", "src": "jm54", "s": [582], "u": "the 5th Guard Infantry Regiment", "sd": "J", "par": "the MASAKI Detachment", "rel": "part_of", "b": "stated", "c": "h"}
+{"r": "mv", "src": "jm54", "s": [582], "t": "after 11 Dec.", "u": "the MASAKI Detachment", "sd": "J", "to": "South THAILAND", "mode": "rail", "b": "stated", "c": "m"}
+{"r": "mv", "src": "jm54", "s": [583], "t": "After 17 Dec.", "u": "Guard Engineer Regiment", "sd": "J", "to": "HAJIYAI (TN-?) station", "ocr": 1, "raw": "HAJIYAI (TN-?)", "b": "stated", "c": "m"}
+{"r": "mv", "src": "jm54", "s": [583], "t": "After 17 Dec.", "u": "Guard Transport Regiment", "sd": "J", "to": "HAJIYAI (TN-?) station", "ocr": 1, "raw": "HAJIYAI (TN-?)", "b": "stated", "c": "m"}
+{"r": "mv", "src": "jm54", "s": [583], "t": "After 17 Dec.", "u": "the main strength of the Divisional Medical Unit", "sd": "J", "to": "HAJIYAI (TN-?) station", "ocr": 1, "raw": "HAJIYAI (TN-?)", "b": "stated", "c": "m"}
+{"r": "oob", "src": "jm54", "s": [583], "t": "After 17 Dec.", "u": "Guard Engineer Regiment", "sd": "J", "par": "the MASAKI Detachment Commander", "rel": "under_command", "b": "stated", "c": "m"}
+{"r": "oob", "src": "jm54", "s": [583], "t": "After 17 Dec.", "u": "Guard Transport Regiment", "sd": "J", "par": "the MASAKI Detachment Commander", "rel": "under_command", "b": "stated", "c": "m"}
+{"r": "oob", "src": "jm54", "s": [583], "t": "After 17 Dec.", "u": "the main strength of the Divisional Medical Unit", "sd": "J", "par": "the MASAKI Detachment Commander", "rel": "under_command", "b": "stated", "c": "m"}
+{"r": "mv", "src": "jm54", "s": [584], "t": "After 21 December", "u": "the Guard Division", "sd": "J", "to": "MALAY", "kind": "advance", "b": "stated", "c": "m"}
+{"r": "oob", "src": "jm54", "s": [586], "d": "1941-12-12", "u": "The MASAKI Detachment", "sd": "J", "par": "Army", "rel": "under_command", "b": "stated", "c": "m", "note": "placed under direct Army control"}
+{"r": "mv", "src": "jm54", "s": [586], "d": "1941-12-14", "u": "The MASAKI Detachment", "sd": "J", "fr": "YARA (TN-?)", "to": "BEDON (TN-?)", "kind": "advance", "ocr": 1, "raw": "BEDON (TN-?)", "b": "stated", "c": "m"}
+{"r": "pos", "src": "jm54", "s": [587], "d": "1941-12-17", "t": "01:00", "u": "The advance party of the MASAKI Detachment", "sd": "J", "pl": "DEDON (TN-?)", "rel": "at", "ocr": 1, "raw": "DEDON (TN-?)", "b": "stated", "c": "m"}
+{"r": "pos", "src": "jm54", "s": [587], "d": "1941-12-18", "t": "1100 hours", "u": "The advance party of the MASAKI Detachment", "sd": "J", "pl": "KURO (TN-?)", "rel": "at", "ocr": 1, "raw": "KURO (TN-?)", "b": "stated", "c": "m"}
+{"r": "ord", "src": "jm54", "s": [588], "to": "The Detachment", "act": "move", "pl": "Butterworth", "b": "stated", "c": "m"}
+{"r": "pos", "src": "jm54", "s": [588], "d": "1941-12-19", "u": "The Detachment", "sd": "J", "pl": "KETIL", "rel": "at", "b": "stated", "c": "m"}
+{"r": "ord", "src": "jm54", "s": [591], "to": "The guard division", "act": "move", "pl": "the TAIPING vicinity", "b": "stated", "c": "h", "note": "in proportion to the advance of the 5th Division"}
+{"r": "ud", "src": "jm54", "s": [593], "u": "the Northeast MALAY Army Headquarter", "sd": "C", "men": 9000, "nq": "approx", "loc": "TANOMERA (TN-?)", "ocr": 1, "raw": "TANOMERA (TN-?)", "b": "estimated", "c": "m", "note": "INDIAN 70%, WHITE 30%; before the engagement"}
+{"r": "ud", "src": "jm54", "s": [594], "u": "they", "sd": "C", "men": [5000, 6000], "nq": "approx", "b": "stated", "c": "m", "note": "after an engagement at KOTABHARU; formed from the 12th Frontier of the 2nd Battalion of the 8th and 22nd Infantry Brigades"}
+{"r": "x", "src": "jm54", "s": [595, 596], "kind": "stats", "sd": "C", "txt": "weapons: 4 15cm howitzers, over 20 field and mountain artillery, 4 AA guns, 14 mortars, 12 automatic cannons, 30 to 40 airplanes", "b": "stated", "c": "m"}
+{"r": "pos", "src": "jm54", "s": [598], "u": "8th Infantry Brigade Headquarter", "sd": "C", "pl": "airfield", "rel": "near", "b": "stated", "c": "m"}
+{"r": "pos", "src": "jm54", "s": [598, 599], "u": "1st HAIDERABATTO (TN-?)", "sd": "C", "pl": "airfield", "rel": "at", "post": "defend", "ocr": 1, "raw": "1st HAIDERABATTO (TN-?)", "b": "stated", "c": "l", "note": "in charge of airfield defence"}
+{"r": "pos", "src": "jm54", "s": [601], "u": "A part of 12th Frontier 2nd Battalion", "sd": "C", "pl": "TONBAWATTO (TN-?) vicinity to the PACHIKO (TN-?) vicinity", "rel": "along", "post": "defend", "ocr": 1, "raw": "TONBAWATTO (TN-?)", "b": "stated", "c": "l", "note": "in charge of coast defense via SABOK"}
+{"r": "pos", "src": "jm54", "s": [601], "u": "Main force of 12th Frontier", "sd": "C", "pl": "airfield", "rel": "near", "post": "reserve", "b": "stated", "c": "l"}
+{"r": "ud", "src": "jm54", "s": [606], "u": "the 23rd Infantry Brigade", "sd": "J", "men": 5300, "nq": "approx", "b": "approx", "c": "h", "note": "commanded by Major General WAMI"}
+{"r": "oob", "src": "jm54", "s": [607], "u": "23rd Infantry Brigade Headquarter", "sd": "J", "par": "23rd Infantry Brigade", "rel": "part_of", "b": "stated", "c": "m"}
+{"r": "oob", "src": "jm54", "s": [607], "u": "56th Infantry Regiment", "sd": "J", "par": "23rd Infantry Brigade", "rel": "part_of", "b": "stated", "c": "m"}
+{"r": "oob", "src": "jm54", "s": [607], "u": "One Company", "sd": "J", "pu": "the 18th Mountain Artillery Regiment", "par": "23rd Infantry Brigade", "rel": "part_of", "b": "stated", "c": "m"}
+{"r": "oob", "src": "jm54", "s": [607], "u": "One Company", "sd": "J", "pu": "the 12th Engineer Regiment", "par": "23rd Infantry Brigade", "rel": "part_of", "b": "stated", "c": "m"}
+{"r": "oob", "src": "jm54", "s": [607], "u": "A part of the 18th Division Signal Group", "sd": "J", "par": "23rd Infantry Brigade", "rel": "part_of", "b": "stated", "c": "m"}
+{"r": "oob", "src": "jm54", "s": [607], "u": "1/3 of the 18th Division Medical Unit", "sd": "J", "par": "23rd Infantry Brigade", "rel": "part_of", "b": "stated", "c": "m"}
+{"r": "oob", "src": "jm54", "s": [607], "u": "2nd Field Hospital", "sd": "J", "pu": "the 18th Division", "par": "23rd Infantry Brigade", "rel": "part_of", "b": "stated", "c": "m"}
+{"r": "oob", "src": "jm54", "s": [607], "u": "1/4 of the 11th Water Supply and Purification Department", "sd": "J", "par": "23rd Infantry Brigade", "rel": "part_of", "b": "stated", "c": "m"}
+{"r": "oob", "src": "jm54", "s": [607], "u": "1 Independent Anti-Tank Company", "sd": "J", "par": "23rd Infantry Brigade", "rel": "part_of", "b": "stated", "c": "m"}
+{"r": "oob", "src": "jm54", "s": [607], "u": "1 Independent Field Anti-Aircraft Artillery Company", "sd": "J", "par": "23rd Infantry Brigade", "rel": "part_of", "b": "stated", "c": "m"}
+{"r": "oob", "src": "jm54", "s": [607], "u": "14th Independent Engineer Regiment (minus 2 companies)", "sd": "J", "par": "23rd Infantry Brigade", "rel": "part_of", "b": "stated", "c": "m"}
+{"r": "oob", "src": "jm54", "s": [607], "u": "Main Strength of 49th Anchorage Headquarters", "sd": "J", "par": "23rd Infantry Brigade", "rel": "part_of", "b": "stated", "c": "m"}
+{"r": "oob", "src": "jm54", "s": [607], "u": "1 Seaduty Company (minus 1 platoon)", "sd": "J", "par": "23rd Infantry Brigade", "rel": "part_of", "b": "stated", "c": "m"}
+{"r": "oob", "src": "jm54", "s": [607], "u": "1 land duty Company (minus 2 platoon)", "sd": "J", "par": "23rd Infantry Brigade", "rel": "part_of", "b": "stated", "c": "m"}
+{"r": "oob", "src": "jm54", "s": [607], "u": "A part of 2nd Shipping A.A.A. Regiment", "sd": "J", "par": "23rd Infantry Brigade", "rel": "part_of", "b": "stated", "c": "m"}
+{"r": "oob", "src": "jm54", "s": [607], "u": "A part of Shipping Signal Unit", "sd": "J", "par": "23rd Infantry Brigade", "rel": "part_of", "b": "stated", "c": "m"}
+{"r": "oob", "src": "jm54", "s": [607], "u": "5th Airfield Company", "sd": "J", "par": "23rd Infantry Brigade", "rel": "under_command", "b": "stated", "c": "m", "note": "Forces under the Command of 23rd Brigade"}
+{"r": "oob", "src": "jm54", "s": [607], "u": "8th Field Airfield Construction Unit", "sd": "J", "par": "23rd Infantry Brigade", "rel": "under_command", "b": "stated", "c": "m"}
+{"r": "oob", "src": "jm54", "s": [608], "u": "A part of 15th Air Signal Unit", "sd": "J", "par": "23rd Infantry Brigade", "rel": "under_command", "b": "stated", "c": "m"}
+{"r": "oob", "src": "jm54", "s": [608], "u": "A part of 1st Meterorological Company", "sd": "J", "par": "23rd Infantry Brigade", "rel": "under_command", "b": "stated", "c": "m"}
