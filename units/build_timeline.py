@@ -27,6 +27,7 @@ STATE_RELS = ("under_command", "attached", "detached")
 MODEL = ("part_of",) + STATE_RELS
 RANK = {"army_group": 9, "army": 8, "command": 7, "corps": 7, "fortress": 6, "div": 6, "bde": 5, "regt": 4, "bn": 3, "hq": 3, "coy": 2, "bty": 2, "sqn": 2,
         "det": 4, "force": 5, "grp": 4, "fleet": 6, "": 3}
+EQUIV = {("C_CMDRESERVE", "C_MALAYA")}   # the reconstruction names HQ Malaya Command for units in the Command Reserve
 OVERLAY_PARENTS = ("force", "det", "grp", "fleet")   # task forces / detachments: part_of them is an operational overlay, not a change of parent
 
 
@@ -119,8 +120,24 @@ def main(files):
                     openrow[(u, "op")] = add(u, p, "part_of", r["d"], "", src, conf, "overlay: member of a task force/detachment (does not replace the formation parent)")
                     applied += 1
                     continue
+                if (r["rel"] == "part_of" and RANK.get(U[p]["echelon"], 3) < RANK.get(U[u]["echelon"], 3)
+                        and pres.method not in ("context", "subunit_of", "anaphoric") and U[u]["echelon"] not in OVERLAY_PARENTS):
+                    # echelons make the direction unambiguous (a corps cannot be part_of a division): apply with parent and member swapped
+                    u, p = p, u
+                    src += " swapped"
+                    seen.add((u, p, r["rel"], r["d"]))
+                    cur = openrow.get((u, "org"))
+                    if cur and cur["parent_id"] == p:
+                        continue                      # swapped record only restates the parent in force
+                    if cur:
+                        cur["to_date"] = r["d"]
+                        if cur["_ref"] and cur["from_date"] and cur["from_date"] <= "1941-12-08":
+                            conflicts.append((u, cur["parent_id"], p, cur["src"], src, r["d"], "oob record (applied swapped) changes the Dec-1941 parent"))
+                    openrow[(u, "org")] = add(u, p, "part_of", r["d"], "", src, "m", "swapped: record had parent and member reversed (echelons: " + U[u]["echelon"] + " < " + U[p]["echelon"] + ")" + (f"; CHANGE from {cur['parent_id']}" if cur else ""))
+                    applied += 1
+                    continue
                 if r["rel"] == "part_of" and RANK.get(U[p]["echelon"], 3) < RANK.get(U[u]["echelon"], 3):
-                    add(u, p, "part_of", r["d"], "", src, "l", "DIRECTION SUSPECT: parent ranks below the member; not applied")
+                    add(u, p, "part_of", r["d"], "", src, "l", "DIRECTION SUSPECT: parent ranks below the member but the parent is a context/overlay descriptor, so the direction is ambiguous; not applied")
                     conflicts.append((u, (openrow.get((u, "org")) or {}).get("parent_id", ""), p, (openrow.get((u, "org")) or {}).get("src", ""), src, r["d"],
                                       "oob record's parent ranks below its member (reversed u/par in the extraction, or an attachment)"))
                     continue
@@ -154,6 +171,27 @@ def main(files):
                             cur["to_date"] = r["d"]
                     add(u, p, "detached", r["d"], "", src, conf)
                 applied += 1
+    # dated reorganisations found in the narrative text by hand (units/oob_reorg.csv): cited in src, approximate dates flagged in note
+    rp = os.path.join(HERE, "oob_reorg.csv")
+    if os.path.exists(rp):
+        for r in sorted(csv.DictReader(open(rp)), key=lambda x: x["from_date"]):
+            u, p, rel, d = r["unit_id"], r["parent_id"], r["rel"], r["from_date"]
+            src = r["src"] + " (reorg)"
+            if rel == "part_of":
+                cur = openrow.get((u, "org"))
+                if cur and cur["parent_id"] == p:
+                    continue
+                note = "REORG: " + r["note"]
+                if cur:
+                    if not cur["to_date"] or cur["to_date"] > d:
+                        cur["to_date"] = d
+                    note += f"; CHANGE from {cur['parent_id']}"
+                openrow[(u, "org")] = add(u, p, "part_of", d, "", src, r["conf"], note)
+            else:
+                cur = openrow.get((u, "op"))
+                if cur and cur["to_date"] == "":
+                    cur["to_date"] = d
+                openrow[(u, "op")] = add(u, p, rel, d, "", src, r["conf"], "REORG: " + r["note"])
     # reconstruction comparison
     snap = os.path.join(ROOT, "sources", "text", "reconstructed", "oob_1942-02-08.csv")
     def rid(nm):
@@ -172,20 +210,27 @@ def main(files):
         # an overlay (under_command/attached) from the same parent also confirms the reconstruction
         overlay = [x for x in rows if x["unit_id"] == u and x["parent_id"] == p and x["rel"] in STATE_RELS and (not x["from_date"] or x["from_date"] <= "1942-02-08")
                    and (not x["to_date"] or x["to_date"] > "1942-02-08")]
-        if any(x["parent_id"] == p for x in state) or overlay:
+        if any(x["parent_id"] == p or (x["parent_id"], p) in EQUIV for x in state) or overlay:
             nmatch += 1
             continue
         old = state[-1] if state else None
-        conflicts.append((u, old["parent_id"] if old else "", p, old["src"] if old else "", "reconstructed/oob_1942-02-08.csv", "1942-02-08",
-                          "8 Feb reconstruction differs from the state built from the records (reorganisation not coded as dated oob, or error)"))
-        if old and not old["to_date"]:
-            old["to_date"] = "1942-02-07"
-            old["note"] += "; closed by 8 Feb reconstruction (change date unknown)"
+        if old:
+            conflicts.append((u, old["parent_id"], p, old["src"], "reconstructed/oob_1942-02-08.csv", "1942-02-08",
+                              "8 Feb reconstruction differs from the state built from the records; no dated source found in the landed facts (reorganisation not coded as dated oob, or error)"))
+            if not old["to_date"]:
+                old["to_date"] = "1942-02-07"
+                old["note"] += "; closed by 8 Feb reconstruction (change date unknown)"
         add(u, p, "part_of", "1942-02-08", "", "reconstructed/oob_1942-02-08.csv", r["conf"] or "m", f"8 Feb snapshot; {r['state'][:40]}", True)
     rows.sort(key=lambda x: (x["unit_id"], x["from_date"] or "0000", x["rel"]))
     with open(os.path.join(HERE, "oob_timeline.csv"), "w", newline="") as f:
         w = csv.DictWriter(f, ["unit_id", "parent_id", "rel", "from_date", "to_date", "src", "conf", "note"], extrasaction="ignore")
         w.writeheader(); w.writerows(rows)
+    EXPL = {("C_53BDE", "1942-01-21"): "EXPLAINED: kirby1:5385 puts 53 Bde under 11th Div only for the counter-attack ('would revert' to 18th Div): temporary under_command, not a change of parent",
+            ("C_4_19HYD", "1942-02-08"): "snapshot lists this unit twice (under 12 Bde and under HQ Malaya Command): internal inconsistency of the reconstruction; 12 Bde parent kept",
+            ("C_1BAHAW", "1942-02-08"): "snapshot lists Bahawalpur Inf twice (2 coys in 8 Bde, W p.296; ISF task cut, K-fold note 8): reconstruction's own CONFLICT C17",
+            ("C_KAPISF", "1942-02-08"): "snapshot lists the ISF unit under HQ Malaya Command (task cut, K-fold note 8) while the Dec-1941 chart has it in Singapore Fortress: no dated source",
+            ("C_FMSVF", "1942-02-08"): "FMSVF: kirby1/prasad:4932 puts it under 28 Bde in January; snapshot puts it under 18th Div; no dated source for the move"}
+    conflicts = [c if (c[0], c[5]) not in EXPL else c[:6] + (c[6] + "; " + EXPL[(c[0], c[5])],) for c in conflicts]
     with open(os.path.join(HERE, "oob_conflicts.csv"), "w", newline="") as f:
         w = csv.writer(f); w.writerow(["unit_id", "parent_in_timeline", "parent_in_other", "src_timeline", "src_other", "date", "what"])
         w.writerows(conflicts)

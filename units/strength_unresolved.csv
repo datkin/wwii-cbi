@@ -44,8 +44,6 @@ unit_id,date,men,off,ors,all,fmen,guns,tanks,pct,strw,kind,basis,src,conf,note,u
 ,1941-12-10,,90,1195,,,,,,,after_loss,stated,kirby1:3545,h,"90 of 110 officers and 1,195 of 1,502 ratings rescued; loss cat survivors",the Prince of Wales
 ,1941-12-09,,,,,,,,,unable to muster more than ten serviceable aircraft,reported,stated,kirby1:3599,h,nq=at_most,the combined British fighter and bomber force
 ,1941-12-09,,,,,,,,,operating some hundred and fifty aircraft from forward airfields in the Singora—Patani area,reported,approx,kirby1:3599,h,nq=approx,the Japanese
-,,,,,,,16,,,,reported,stated,kirby1:4414,h,,6th Heavy Anti-Aircraft Regiment
-,,,,,,,24,,,,reported,stated,kirby1:4414,h,,35th Light Anti-Aircraft Regiment
 ,,,,,,,,,,some fifty-six serviceable aircraft daily,reported,approx,kirby1:4972,h,,a fighter force of one Dutch and four British Buffalo squadrons
 ,1942-01-19,,7,190,,,,,,,after_loss,stated,kirby1:5337,h,'reduced to only seven officers and 190 other ranks',the two leading companies
 ,1942-01-22,500,,,,,,,,,reported,approx,kirby1:5401,m,succeeded in making their way; including some walking wounded; nq=approx,Australians
@@ -140,3 +138,30 @@ unit_id,date,men,off,ors,all,fmen,guns,tanks,pct,strw,kind,basis,src,conf,note,u
 ,,271,,,,,,,,,reported,stated,wig12:883,m,Anderson's battalion; 271 left including fifty-two wounded; at Yong Peng,his battalion
 ,1942-01-24,1907,,,,,,,,,reported,stated,wig13:206,m,arrived 24 January; for other units,"1,907 largely untrained reinforcements"
 ,,34370,,,,,,,,,reported,stated,wig13:257,m,including Sparrow Force and Gull Force,the Australian land forces in the A.B.D.A. area
+,1942-01-26,1000,,,,,,,,,reported,estimated,wig13:474,m,reported moving from Endau to Mersing; nq=approx,A force
+,1942-01-26,,,,,,,,,battalion strength,reported,estimated,wig13:476,m,,increasing numbers of Japanese
+,,,,,,,,,,about a platoon strong,after_loss,approx,wig13:515,m,reconstituted of survivors,Edgley's company
+,1942-01-29,,,,,,,,,three Japanese battalions,reported,estimated,wig13:758,m,brought forward; one battalion with infantry guns seen forming up on the road,Japanese
+,,85000,,,,,,,,,reported,approx,wig14:171,h,"total on Singapore Island: troops withdrawn from mainland, arrived from overseas; nq=approx",all the troops
+,,60000,,,,,,,,,reported,estimated,wig14:187,m,"Percival estimated they could deploy about 60,000 against the island; nq=approx",the three divisions they had on the mainland
+,,,,,,,152,,,,reported,stated,wig14:222,m,available at the beginning of February,anti-aircraft guns
+,1942-02-08,,,,,,,,,six battalions,reported,estimated,wig15:43,m,Taylor's estimate,the enemy
+,1942-02-09,,,,,,,,,two or more companies,reported,estimated,wig15:160,h,estimated approaching,Japanese
+,1942-02-09,,,,,,,,,,after_loss,stated,wig15:194,m,'only remnants of the company eventually reached rear positions'; nq=few; loss cat survivors,the company
+,1942-02-09,,4,41,,,,,,,after_loss,stated,wig15:217,h,only four officers and 41 others reached battalion headquarters; loss cat survivors,Okey's company
+,1942-02-09,,3,40,,,,,,,after_loss,stated,wig15:218,m,; loss cat survivors,Captain Johnstone's company
+,1942-02-09,,5,,,,,,,,reported,stated,wig15:219,m,"'five officers and 13 6 others'; others likely 136, left out",Chisholm's company
+,1942-02-09,,,,,,,,,up to fifty,reported,estimated,wig15:248,m,approaching small promontory in Keegan's sector,craft
+,1942-02-09,500,,,,,,,,,reported,approx,wig15:456,m,"Taylor's brigade, 'some 500 men' at his disposal; nq=approx",his own brigade
+,,,,,,,168,,,,reported,stated,wig15:544,h,'168 artillery guns massed by the Japanese for the assault',the Japanese
+,,,,,,,266,,,,reported,stated,wig15:544,m,'266 were available for the island's defence generally',the island's defence
+,1942-02-10,33000,,,,,,,,,reported,reported,wig16:175,m,"of Percival's 100,000",British
+,1942-02-10,17000,,,,,,,,,reported,reported,wig16:175,m,"'17,00 0' read as 17,000; of Percival's 100,000",Australian
+,1942-02-10,,,,,,,,,at least two battalions,reported,estimated,wig16:271,m,nq=at_least,enemy troops
+,1942-02-11,,,,,,,,,,after_loss,stated,wig16:337,m,only remnants got back to the Australian lines; loss cat survivors,his force
+,1942-02-11,80,,,,,,,,,after_loss,stated,wig16:389,m,Saggers could muster only eighty of his men,his men
+,1942-02-11,2000,,,,,,,,,reported,estimated,wig16:569,l,"sitting in the open; Japanese or Indians, opinion divided; nq=approx",troops
+,1942-02-11,22,,,,,,,,,after_loss,stated,wig16:630,m,'only 22 came out of action'; loss cat survivors,71 men led by Captain Griffin (2/18th Battalion)
+,1942-02-12,400,,,,,,,,,reported,approx,wig16:649,m,formed by Lieut-Colonel Kappe; 'the Snake Gully Rifles'; text split by footnotes; nq=approx,a modified infantry battalion
+,1942-02-12,800,,,,,,,,,reported,approx,wig16:718,m,Varley's; nq=approx,Australian troops at his disposal
+,1942-02-12,60,,,,,,,,,reported,approx,wig16:751,m,in the vicinity of the ridge; nq=approx,O ' Brien' s men

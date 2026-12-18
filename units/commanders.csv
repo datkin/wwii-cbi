@@ -51,15 +51,20 @@ C_2MALAYABDE,Brig F. H. Fraser,1941-12-07,,in_command,kirby/app10_oob.md (7 Dec 
 C_2MALAYABDE,Brig F. H. Fraser,1942-02-08,,in_command,reconstructed/oob_1942-02-08.csv,h,stated as commanding at the chart date,
 C_2_12FF,the company commander,1941-12-08,1941-12-08,killed,prasad:2761,h,held up by swampy ground near Sausage Island,the reinforcing company of 2/12 Frontier Force Regiment
 C_2_18AIF,Lt-Col Varley,1942-02-08,,in_command,reconstructed/oob_1942-02-08.csv,h,stated as commanding at the chart date,
+C_2_18AIF,Major W . E. Fraser,,,assumed,wig13:542,h,footnote: replaced Varley in command during this period; date not given,the 2/18th Battalion
 C_2_19AIF,Maj Robertson,1942-02-08,,in_command,reconstructed/oob_1942-02-08.csv (a different Robertson from the 2/29th's Lt-Col Robertson killed 18 Jan),h,stated as commanding at the chart date,
+C_2_19AIF,Major Robertson,1942-02-08,,assumed,wig15:12,m,bombardment prevented his reconnaissance on taking over command,2/ 19th Battalion
+C_2_19AIF,Major Robertson,,,assumed,wig14:540,h,"Anderson admitted to hospital; Robertson of the 2/20th; early February, no day; date not given",the 2/19th
 C_2_20AIF,Lt-Col Assheton,1942-02-08,,in_command,reconstructed/oob_1942-02-08.csv,h,stated as commanding at the chart date,
 C_2_26AIF,Lt-Col Oakes,1942-02-08,,in_command,reconstructed/oob_1942-02-08.csv,h,stated as commanding at the chart date,
 C_2_26AIF,Major R. F. Oakes,1942-02-09,,assumed,kirby1:6514,h,relieved Lieut.-Colonel A. H. Boyes; footnote,2/26th Battalion
+C_2_26AIF,Major Oakes,,,assumed,wig14:543,h,promoted to lieut-colonel in Boyes' stead; date not given,the 2/26th Battalion
 C_2_29AIF,Major 011iff,1942-01-18,1942-01-19,assumed,wig12:196,m,unit from CMD_FIX (record's u empty/unresolved); 'now in command'; OCR for Olliff,
 C_2_29AIF,Robertson,1942-01-18,1942-01-18,wounded,wig12:196,m,unit from CMD_FIX (record's u empty/unresolved); commander of the 2/29th battalion,
 C_2_29AIF,Robertson,1942-01-18,1942-01-18,killed,wig12:198,m,unit from CMD_FIX (record's u empty/unresolved); died half an hour later,
 C_2_29AIF,011iff,1942-01-19,1942-01-19,killed,wig12:385,m,unit from CMD_FIX (record's u empty/unresolved); killed in the battalion's withdrawal; Olliff,
-C_2_29AIF,Captain Maher,1942-01-19,,assumed,wig12:392,h,ended by an undated wounded event,the 2/29th Battalion
+C_2_29AIF,Captain Maher,1942-01-19,1942-01-25,assumed,wig12:392,h,,the 2/29th Battalion
+C_2_29AIF,Major Pond,1942-01-25,,assumed,wig14:336,h,,the 2/29th
 C_2_29AIF,Lt-Col Pond,1942-02-08,,in_command,reconstructed/oob_1942-02-08.csv,h,stated as commanding at the chart date,
 C_2_29AIF,Captain Maher,,,wounded,wig12:707,m,unit from CMD_FIX (record's u empty/unresolved); shrapnel; day 21st or 22nd not fixed; date not given,
 C_2_29AIF,Captain Maher,,,killed,wig12:707,m,unit from CMD_FIX (record's u empty/unresolved); killed when a shell blew up his car; day 21st or 22nd not fixed; date not given,
@@ -68,6 +73,7 @@ C_2_30AIF,Melville,1942-01-15,1942-01-15,wounded,wig11:552,m,unit from CMD_FIX (
 C_2_30AIF,Lt-Col Galleghan,1942-02-08,1942-02-09,in_command,reconstructed/oob_1942-02-08.csv,h,stated as commanding at the chart date,
 C_2_30AIF,Galleghan,1942-02-09,1942-02-09,relieved,kirby1:6512,h,sent to hospital by Maxwell during the afternoon,2/30th Battalion
 C_2_30AIF,Major G. E. Ramsay,1942-02-09,,assumed,kirby1:6512,h,ordered by Maxwell to take Galleghan's place,2/30th Battalion
+C_2_4MG,Lieut-Colonel Anketell,1942-02-12,1942-02-12,wounded,wig16:754,h,mortally wounded,2/4th Machine Gun Battalion
 C_3_16PJB,Brigadier Moorhead,1942-01-15,1942-01-20,assumed,prasad:4844,h,resumed command,3/16 Punjab
 C_3_16PJB,Moorhead,1942-01-20,1942-01-20,killed,kirby1:5308,h,,3/16th Punjab
 C_3_16PJB,Moorhead,,,assumed,kirby1:5300,h,reverted at his own request; date not given; ended by an undated killed event,3/16th Punjab
@@ -86,8 +92,9 @@ C_65BTY,Lieutenant Ross,1942-01-19,,assumed,wig12:392,h,,the 65th Battery
 C_65BTY,Major Julius,1942-01-19,1942-01-19,wounded,wig12:349,h,mortally wounded,the 65th Battery
 C_6BDE,Brig W. O. Lay,1941-12-07,,in_command,kirby/app10_oob.md (7 Dec 1941),h,stated as commanding at the chart date,
 C_6NORF,Brigadier Duke,1942-01-29,,assumed,prasad:5629,h,on arrival at Singapore,"the original battalions, namely, 5 and 6 Norfolks and 2 Cambridgeshire"
+C_6_15BDE,Challen,1942-01-26,1942-01-26,captured,wig13:426,h,,"Others, led by Challen"
 C_6_15BDE,Brigadier Moorhead,,,relieved,perc:2190,h,'in lieu of'; date not given,the 6/15 Indian Infantry Brigade
-C_6_15BDE,Col. Challen,,,assumed,perc:2190,h,took over; date not given,the 6/15 Indian Infantry Brigade
+C_6_15BDE,Col. Challen,,,assumed,perc:2190,h,took over; date not given; ended by an undated captured event,the 6/15 Indian Infantry Brigade
 C_6_15BDE,Lt.-Col. Coates,,,assumed,perc:3190,h,"appointed in place of Brigadier Challen, missing; date not given",6/15 Indian Infantry Brigade
 C_6_15BDE,Lt.-Col. Moorhead,,,assumed,perc:1571,h,all brigade commanders had become casualties; date not given; ended by an undated relieved event,the 6/15 Brigade
 C_7_6RAJ,the commanding officer,1942-01-16,1942-01-16,killed,kirby1:5233,m,unit from CMD_FIX (record's u empty/unresolved),the Rayputana Rifles
@@ -102,6 +109,7 @@ C_ABDA,Wavell,1941-12-29,,assumed,wig11:60,m,unit from CMD_FIX (record's u empty
 C_ABDA,General Sir Archibald Wavell,1942-01-03,,assumed,prasad:3925,m,unit from CMD_FIX (record's u empty/unresolved); appointed Supreme Commander,the American-British-Dutch-Australian (ABDA) area
 C_ABDA,General Sir Archibald Wavell,1942-01-07,,assumed,perc:1756,h,arrived at Singapore to assume the appointment,Supreme Commander South West Pacific Command
 C_ASRB,Maj A. E. Saggers,1942-02-08,,in_command,reconstructed/oob_1942-02-08.csv,h,stated as commanding at the chart date,
+C_ASRB,Major Saggers,,,assumed,wig14:541,h,command given; date not given,the Special Reserve Battalion
 C_COASTAL,Brigadier Moorhead,1942-01-05,,assumed,kirby1:4734,m,"unit from CMD_FIX (record's u empty/unresolved); whole coastal area including Kuala Selangor, Batang Berjuntai, Rawang and Kapar",the coastal area
 C_DALFORCE,Lt-Col J. D. Dalley,1942-02-08,,in_command,reconstructed/oob_1942-02-08.csv,h,stated as commanding at the chart date,
 C_EASTFLEET,"The Commander-in-Chief, Eastern Fleet",1941-12-10,1941-12-10,killed,perc:1229,h,'was lost',Eastern Fleet

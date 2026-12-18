@@ -45,7 +45,7 @@ def norm(s):
     return t
 
 
-OCR2 = [(r"\bgrd\b", "3rd"), (r"\both\b", "9th"), (r"\brrgth\b", "114th"), (r"\b27st\b", "21st"), (r"\b4ist\b", "41st"), (r"\bnth\b", "11th"),
+OCR2 = [(r"\bgrd\b", "3rd"), (r"\both\b", "9th"), (r"\brrgth\b", "114th"), (r"\b27st\b", "21st"), (r"\b4ist\b", "41st"), (r"\bnth\b", "11th"), (r"^ii coast", "11 coast"), (r"\bii indian", "11th indian"), (r"\bn indian(?= division)", "11th indian"), (r"\btorn force", "tom force"), (r"mukatde", "mukaide"),
         (r"\b1ith\b", "11th"), (r"\bi2th\b", "12th"), (r"\bi5th\b", "15th"), (r"\brst\b", "1st"), (r"\broth\b", "10th"), (r"\brooth\b", "100th"),
         (r"\b12nd\b", "2nd"), (r"\b011iff\b", "olliff"), (r"\bi (?=leicester|malaya)", "1 "), (r"\bthe i ", "the 1 "), (r"\bimperial guards? diviston", "imperial guards division"),
         (r"\bjmperial", "imperial"), (r"\bimpertal", "imperial"), (r"diviston", "division"), (r"divtston", "division"), (r"\bbriagde\b", "brigade"), (r"\s?\.\s?(?=brigade\b)", " "), (r"infanry", "infantry"),
@@ -186,13 +186,13 @@ RULES = [
     (r"yoshida|3rd battalion of the 4th infantry regiment", "J_III_4GDS", "h", "", "J"),
     (r"kokushi|4th infantry regiment of the imperial guard|^4 gi$|4th guards", "J_4GDS", "h", "", "J"),
     (r"iwase|^5 gi$|5th guards|9th guards", "J_5GDS", "m", "'gth Guards' read as 5th (OCR; kirby 4950 has 5th)", "J"),
-    (r"mukaide|kouda|koura", "J_MUKAIDE", "m", "JM-54 KOUDA/KOURA taken as the Mukaide Detachment (same role, place and day at Gemas)", "J"),
+    (r"mukaide|kouda|koura", "J_MUKAIDE", "h", "VERIFIED: JM-54 KOUDA/KOURA Det (nucleus 1st Tank Regt + 1 bn/art coy of 5th Div; 083:10, 085:3-10) = Kirby Mukaide Det (1st Tank Regt + bicycle bn; kirby1:5183, 5198; wig11:649-650): same force, Gemas bridge ambush 14 Jan, passed to 5th Div 15 Jan (jm54 086:10; kirby1:5198)", "J"),
     (r"1st tank regiment|1 company/1st tank regt|^1 tank regiment$", "J_1TK", "h", "", "J"),
     (r"6th tank", "J_6TK", "h", "", "J"),
     (r"3rd tank group", "J_3TKGP", "h", "", "J"),
     (r"15th (?:independent engineer|regiment of the independent engineer)", "J_15ENG", "h", "", "J"),
-    (r"wami", "J_56INF", "m", "JM-54 'WAMI' read as Takumi (same characters); Takumi Det = 23 Bde + 56th Inf (Prasad App H)", "J"),
-    (r"kiniwa|55th infantry regiment", "J_55INF", "m", "JM-54 'KINIWA' read as Koba Det (55th Inf)", "J"),
+    (r"wami|wabimi", "J_23BDE", "h", "VERIFIED: JM-54 WAMI/WABIMI Det = Takumi Det = 23rd Inf Bde (Maj-Gen WAMI) built on the 56th Inf Regt: jm54 051:10-25 (23 Bde HQ + 56th Inf), 058:32 (landed Kota Bharu), 078:8 (main force 56th Inf took Kuantan); Prasad appH:30 (23 Bde Takumi), jm107 018:10 (Takumi Det at Kota Bharu)", "J"),
+    (r"kiniwa|kiba|55th infantry regiment", "J_55INF", "h", "VERIFIED: JM-54 KIBA/KINIWA Det = 55th Inf Regt (Col. Koba): jm54 078:10 (KINIWA [sic], main force of 55th Inf, landed Kota Bharu 28 Dec, rushed overland to Kuantan, under WAMI Det cmdr in Jan); 093:6-14 (KIBA Det left Kuantan, Endau, Mersing 26 Jan, met SAHEKI Det near Zeraman); prasad appH:100-103 (Koba Det = 55i less 1 bn, Kuantan, Endau, Mersing); kirby app15:117", "J"),
     (r"56th infantry regiment", "J_56INF", "h", "", "J"),
     (r"114th infantry", "J_114INF", "h", "", "J"),
     (r"konoye|imperial guards? division", "J_IGD", "h", "", "J"),
@@ -213,11 +213,24 @@ PERSONS = [
     (r"brigadier lay", "C_8BDE", "h", "took over 8 Bde"), (r"brigadier taylor", "C_EASTFORCE", "h", "commanding Eastforce (22 Aus Bde)"),
     (r"challen", "C_6_15BDE", "h", "took over 6/15 Bde"),
     (r"^the new divisional commander$", "C_11DIV", "m", "Key"), (r"^the detachment commander$|^the watanabe detachment commander$", "J_11INF", "l", ""),
-    (r"^the wami detachment commander$", "J_56INF", "m", ""), (r"brigadier key|major-general key", "C_11DIV", "h", ""),
+    (r"^(?:the )?(?:corps|corps command|corps commander|corps troops)$|commander (?:3|iii|3rd) indian", "C_IIICORPS", "m", "round 2: only one corps (III Indian) in Malaya",),
+    (r"taylor ?s brigade", "C_22AUSBDE", "m", "round 2: Brigadier Taylor commanded 22nd Australian Brigade",),
+    (r"^the commander westforce$", "C_WESTFORCE", "m", "round 2",),
+    (r"^the wami detachment commander$", "J_23BDE", "h", "Maj-Gen Wami/Takumi, 23 Bde (jm54 051:11)"), (r"brigadier key|major-general key", "C_11DIV", "h", ""),
 ]
 GENERIC_J = r"^(?:the )?(?:japanese|enemy|the enemy|an enemy force|enemy troops|enemy infantry|enemy soldiers|japanese troops|japanese fighters|japanese on bicycles|japanese motor transport|our|our forces|our troops|our army|a part of the army|a part of the enemy|it|the cyclists|the column|the on-rushing column|the main force|the main body|the spearhead of the japanese attack|the japanese in battalion strength|about 120 enemy|enemy infantry \(estimated at two companies\)|a column of tanks, with infantry in lorries|an enemy\.attack|their advanced guard|the leading tank|these squadrons|his troops in the forward areas|the strong enemy force|the enemy force|an enemy force of approximately 600|the powerful enemy|the enemy front|the enemy position|the main force of the enemy.*|the enemy which was equipped with guns and tanks|the flanking battalion on both sides|the main force of the detachment|the main force of the watanabe detachment|the detachment|this detachment|the heavy weapon unit|1st echelon|2nd echelon|1st line units|the infantry.*)$"
 SUBUNIT = r"^(?:the )?(?:one infantry battalion|the spearhead of the detachment|battalion commander|the major party|\"?[a-d]\"? (?:company|squadron)|[a-d] and [a-d](?: companies)?|[a-d]|one company|the leading company|the next company|the two rear companies|their right forward company|the company defending the railway|the detached company of .*|his company|the party|this party|some parties|stragglers|the survivors|the remaining two|both brigades|each battalion|the battalion|the battalion's|his headquarters|his two remaining battalions|two battalions|two companies|one squadron|the brigade group remaining in the mersing area|the forward troops|the main force of the detachment|rear headquarters and b battery|the unprotected gun detachments|anti-tank gunners|sapper demolition party|two engineer platoons|the artillery unit|artillery units|the two field batteries|two field batteries|a field battery|one field artillery battery|an anti-tank battery|two troops of anti-tank guns|the only troop of anti-tank guns.*|a troop of .*|the 2 infantry companies of the koura|the tank company|the rest of the division|the remainder of the 11th indian division|the remaining force of the division|the rest of 18th division|divisional headquarters|headquarters a and b companies of 2/9 jat|1 .* of the 5th division|a part of the medical unit of the 5th division|1 company of the 15th regiment.*|1 company/6th tank regt)$"
 CONTEXT = [  # (src, s_lo, s_hi, normalised string regex, ids, conf, note)
+    ("prasad", 3741, 3741, r"^the divisional commander$", "C_11DIV", "m", "11th Indian Division commander (21 Dec 1941)"),
+    ("jm54", 586, 586, r"^army$", "J_25ARMY", "m", "25th Army"),
+    ("jm54", 745, 745, r"^army command$", "J_25ARMY", "m", "25th Army"),
+    ("kirby1", 5700, 5760, r"^(?:the )?22nd brigade$", "C_22BDE", "h", "Kirby 5718-5752: 22nd Indian Brigade at Layang Layang, 27-28 Jan"),
+    ("kirby1", 6400, 6900, r"^(?:the )?22nd brigade$", "C_22AUSBDE", "h", "Kirby Feb 1942: 22nd Australian Brigade (Taylor), Western Area"),
+    ("wig16", 1, 200, r"^(?:the )?22nd brigade$", "C_22AUSBDE", "h", "Wigmore 10 Feb: 22nd Australian Brigade"),
+    ("wig16", 17, 17, r"^divisional command$", "C_8AUSDIV", "m", "Wigmore 10 Feb: 8th Australian Division"),
+    ("perc", 1435, 1435, r"^the garrison$", "C_PENANG", "m", "Percival: garrison of Penang on 12 Dec 1941 (list in the paragraph)"),
+    ("prasad", 3160, 3175, r"^indian mountain battery$", "C_7MTNBTY", "m", "mountain battery with 5/14 Punjab north of Betong"),
+    ("prasad", 3615, 3625, r"^the mountain battery$", "C_7MTNBTY", "m", "mountain battery with 137 Field Regt, Kedah/Perak"),
     ("kirby1", 4700, 5300, r"^(?:the )?22nd brigade$", "C_22BDE", "h", "Kirby 5176: 22nd (Indian) Brigade on the Segamat-Malacca road"),
     ("jm54", 900, 920, r"^the 22nd brigade$", "C_22AUSBDE", "h", "JM-54 912: 22nd Brigade of the 8th Australian Division at Mersing"),
     ("jm54", 900, 920, r"^the 27th brigade$", "C_27AUSBDE", "h", ""),

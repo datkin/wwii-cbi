@@ -200,6 +200,9 @@ C_3AA,C,3 HAA,3rd Heavy Anti-Aircraft Regiment RA,regt,aa,C_AADEF,,,kirby/app10_
 C_1HAA,C,1 HAA HKSRA,1st Heavy AA Regiment (HKSRA),regt,aa,C_AADEF,,,kirby/app10_oob.md,
 C_2HAA,C,2 HAA HKSRA,2nd Heavy AA Regiment (HKSRA),regt,aa,C_AADEF,,,kirby/app10_oob.md,
 C_3LAA,C,3 LAA HKSRA,3rd Light AA Regiment (HKSRA),regt,aa,C_AADEF,,,kirby/app10_oob.md,
+C_6HAA,C,6 HAA,6th Heavy Anti-Aircraft Regiment RA (arrived Jan 1942),regt,aa,C_AADEF,,16,kirby1:4414,16 guns (kirby1:4414); added round 2
+C_35LAA,C,35 LAA,35th Light Anti-Aircraft Regiment RA (arrived Jan 1942),regt,aa,C_AADEF,,24,kirby1:4414,24 guns (kirby1:4414); added round 2
+C_7MTNBTY,C,7 Mtn Bty,"7th Indian Mountain Battery (Kedah covering detachment, Dec 1941)",bty,arty,C_11DIV,,,prasad:2990,with the Padang Besar forward covering detachment (prasad:2990) and 5/14 Punjab (prasad:3170); parent assumed 11 Div; added round 2
 C_1AAIA,C,1 AA IA,1st AA Regiment Indian Artillery,regt,aa,C_AADEF,,,kirby/app10_oob.md,
 C_5SL,C,5 S/L,5th Searchlight Regiment RA,regt,aa,C_AADEF,,,kirby/app10_oob.md,
 C_35FORT,C,35 Fortress Coy,35th Fortress Company RE,coy,eng,C_SINGFORT,,,kirby/app10_oob.md,
@@ -238,7 +241,7 @@ J_3GDS,J,3 Gds,3rd Guards Infantry Regiment,regt,inf,J_IGD,,,kirby/app15.md; pra
 J_GDSINFGP,J,Gds Inf Gp,Guards Infantry Group Headquarters,bde,hq,J_IGD,,,kirby/app15.md,Maj-Gen Kobayashi
 J_MASAKI,J,Masaki Det,"Masaki Detachment (Imperial Guards advance, 5 GDS nucleus)",det,mixed,J_IGD,,,jm54:582,5th Guards + engineer/transport/medical; direct Army control 12 Dec 1941
 J_5RECON,J,5 Recon,5th Reconnaissance Regiment,regt,recce,J_5DIV,,,kirby/app15.md,
-J_SAEKI,J,Saeki Det,Saeki Detachment (JM-54 SAENI/SAINI/SAHEKI Unit: 5th Recon Regt nucleus + tank company),det,recce,J_5DIV,,,jm54:458-473,JM-54 spellings vary
+J_SAEKI,J,Saeki Det,Saeki Detachment (JM-54 SAENI/SAINI/SAHEKI Unit: 5th Recon Regt nucleus + tank company),det,recce,J_5DIV,,,jm54:458-473,"VERIFIED: SAENI/SAINI (Jitra, 5th Recon Regt nucleus, 581 men: jm54 038:26-32, 040:5-12) and SAHEKI (Kluang/Zeraman, jm54 093:16, 094:4) = jm54 TOC 008:10 SAEKI Detachment; Kluang employment had 1 inf bn + art/eng coys (composition differs)"
 J_5FA,J,5 FA,5th Field Artillery Regiment,regt,arty,J_5DIV,,,kirby/app15.md,
 J_5ENGR,J,5 Eng,5th Engineer Regiment,regt,eng,J_5DIV,,,kirby/app15.md,
 J_5TRANS,J,5 Transport,5th Transport Regiment,regt,svc,J_5DIV,,,kirby/app15.md,

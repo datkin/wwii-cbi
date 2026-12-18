@@ -1,3 +1,14 @@
 prasad	3925	Sir Shenton Thomas	not a ground-unit commander
 wig10	500	Brigadier Simson	not a ground-unit commander
 wig13	245	its commander	not a ground-unit commander
+wig13	427	Lieut-Colonel Morrison	unit 'the men' unresolved
+wig13	760	Galleghan	unit 'the forces engaged with the Japanese' unresolved
+wig14	147	Brigadier I . Simson	not a ground-unit commander
+wig14	173	Percival	unit '' unresolved
+wig14	323	Lieut-Colonel Coates	unit 'the 6th/15th Indian Brigade' unresolved
+wig14	537	Lieut-Colonel McEachern	unit 'the Australian artillery' unresolved
+wig15	426	Assheton	unit '' unresolved
+wig16	110	Captain Bowring	unit 'the forward battalion' unresolved
+wig16	155	Air Vice-Marshal Maltby	unit 'the R .A .F . and R .A .A .F. units' unresolved
+wig16	697	Lieut-Colonel Varley	unit 'the brigade' unresolved
+wig17	344	Brigadier Callaghan	unit 'the 8th Division' unresolved

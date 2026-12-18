@@ -1,5 +1,5 @@
 unit_id,parent_id,rel,from_date,to_date,src,conf,note
-C_100LTSQN,C_IIICORPS,part_of,,,reconstructed/oob_1942-02-08.csv,l,parent at start (units.csv); start = first dated mention
+C_100LTSQN,C_IIICORPS,part_of,1942-02-11,,reconstructed/oob_1942-02-08.csv,m,parent at start (units.csv); start = first dated mention
 C_118FD,C_18DIV,part_of,,,kirby/app21_18div.md,l,parent at start (units.csv); start = first dated mention
 C_11COAST,C_PENANG,part_of,,,wig09:98,l,undated record: not applied to state
 C_11COAST,C_PENANG,part_of,1941-12-07,,kirby/app10_oob.md,h,parent at start (units.csv)
@@ -14,13 +14,15 @@ C_122FD,C_12BDE,part_of,1941-12-07,,kirby/app10_oob.md,h,parent at start (units.
 C_125ATK,C_18DIV,part_of,1942-02-05,,kirby/app21_18div.md,m,parent at start (units.csv); start = first dated mention
 C_12BDE,C_11DIV,amalgamated,,,wig10:622,l,undated record: not applied to state
 C_12BDE,C_11DIV,part_of,,,jm54:713,l,undated record: not applied to state
-C_12BDE,C_11DIV,part_of,1941-12-07,1942-02-07,kirby/app10_oob.md,h,parent at start (units.csv); closed by 8 Feb reconstruction (change date unknown)
+C_12BDE,C_11DIV,part_of,1941-12-07,1942-02-01,kirby/app10_oob.md,h,parent at start (units.csv)
 C_12BDE,C_IIICORPS,under_command,1941-12-12,1941-12-17,kirby1:3812,h,
 C_12BDE,C_11DIV,under_command,1941-12-17,1941-12-17,kirby1:4074,h,at By midnight
 C_12BDE,C_IIICORPS,under_command,1941-12-17,1941-12-21,kirby1:4086,m,at late
 C_12BDE,C_11DIV,under_command,1941-12-21,1942-02-09,kirby1:4161,h,at from midnight 21st/22nd
-C_12BDE,C_MALAYA,part_of,1942-02-08,,reconstructed/oob_1942-02-08.csv,h,8 Feb snapshot; weak
-C_12BDE,C_WESTAREA,under_command,1942-02-09,,kirby1:6417,h,at about 8.30 a.m.
+C_12BDE,C_CMDRESERVE,part_of,1942-02-01,,kirby1:6211 (reorg),m,REORG: 12th Ind Bde (Paris) to form the Command Reserve in Percival's island plan (no day given; approximate); earlier: sent to Singapore Island to re-form (kirby1:4947); CHANGE from C_11DIV
+C_12BDE,C_22AUSBDE,attached,1942-02-09,1942-02-10,wig15:465,m,
+C_12BDE,C_WESTAREA,under_command,1942-02-09,1942-02-09,kirby1:6417,h,at about 8.30 a.m.
+C_12BDE,C_WESTAREA,under_command,1942-02-10,,prasad:6167,m,
 C_135FD,C_53BDE,part_of,,,wig11:677,l,undated record: not applied to state
 C_135FD,C_18DIV,part_of,1942-01-16,1942-02-07,kirby/app21_18div.md; reconstructed/oob_1942-02-08.csv,m,parent at start (units.csv); start = first dated mention; closed by 8 Feb reconstruction (change date unknown)
 C_135FD,C_28BDE,part_of,1942-02-08,,reconstructed/oob_1942-02-08.csv,h,8 Feb snapshot; 
@@ -38,14 +40,16 @@ C_155FD,C_28BDE,under_command,,,kirby1:4747,l,undated record: not applied to sta
 C_155FD,C_11DIV,part_of,1941-12-07,,kirby/app10_oob.md,h,parent at start (units.csv)
 C_15BDE,C_6_15BDE,amalgamated,,,prasad:3772,l,undated record: not applied to state
 C_15BDE,C_11DIV,part_of,,,jm54:711,l,undated record: not applied to state
-C_15BDE,C_11DIV,part_of,1941-12-07,1942-02-07,kirby/app10_oob.md,h,parent at start (units.csv); closed by 8 Feb reconstruction (change date unknown)
+C_15BDE,C_11DIV,part_of,1941-12-07,1942-02-01,kirby/app10_oob.md,h,parent at start (units.csv)
 C_15BDE,C_28BDE,under_command,1941-12-11,1941-12-24,wig08:297,m,
 C_15BDE,C_11DIV,under_command,1941-12-24,1942-02-09,prasad:3773,m,at 0600 hours
-C_15BDE,C_IIICORPS,part_of,1942-02-08,,reconstructed/oob_1942-02-08.csv,h,8 Feb snapshot; reconstituted; half-trained reinforcemen
+C_15BDE,C_IIICORPS,part_of,1942-02-01,,kirby1:6471 (reorg),l,REORG: on 9 Feb Percival 'had already ordered III Corps to place 15th Brigade in Command Reserve' so 15 Bde sat under III Corps (Corps reserve) after leaving 11th Div; no day for the change (approximate); CHANGE from C_11DIV
 C_15BDE,C_WESTAREA,under_command,1942-02-09,1942-02-12,kirby1:6471,h,
 C_15BDE,C_22AUSBDE,attached,1942-02-12,,kirby1:6868,h,
+C_15FDCOY,C_IIICORPS,under_command,,,prasad:4821,l,undated record: not applied to state
 C_15FDCOY,C_12BDE,part_of,1941-12-07,,kirby/app10_oob.md,h,parent at start (units.csv)
 C_16ATK,C_44BDE,support,,,kirby1:6338,l,undated record: not applied to state
+C_16ATK,C_44BDE,under_command,,,wig14:359,l,undated record: not applied to state
 C_16ATK,C_11DIV,part_of,1941-12-07,,gold prasad,m,parent at start (units.csv)
 C_16ATK,C_2_30AIF,under_command,1942-01-13,,wig11:303,l,
 C_16DEF,C_SINGFORT,part_of,1941-12-07,,kirby/app10_oob.md,h,parent at start (units.csv)
@@ -57,10 +61,12 @@ C_18DIV,C_IIICORPS,part_of,,,perc:3100,l,undated record: not applied to state
 C_18DIV,C_IIICORPS,part_of,,,prasad:5857,l,undated record: not applied to state
 C_18DIV,J_25ARMY,part_of,,,prasad:5932,l,undated record: not applied to state
 C_18DIV,J_25ARMY,part_of,,,wig07:303,l,undated record: not applied to state
+C_18DIV,C_IIICORPS,part_of,,,wig14:248,l,undated record: not applied to state
+C_18DIV,C_IIICORPS,part_of,,,wig16:35,l,undated record: not applied to state
 C_18DIV,C_ABDA,attached,1941-12-11,1941-12-11,kirby1:4405,h,
-C_18DIV,C_MALAYA,part_of,1941-12-11,1942-02-07,kirby/app21_18div.md,m,parent at start (units.csv); start = first dated mention; closed by 8 Feb reconstruction (change date unknown)
+C_18DIV,C_MALAYA,part_of,1941-12-11,1942-02-01,kirby/app21_18div.md,m,parent at start (units.csv); start = first dated mention
 C_18DIV,C_ABDA,under_command,1941-12-11,,wig08:215,h,
-C_18DIV,C_IIICORPS,part_of,1942-02-08,,reconstructed/oob_1942-02-08.csv,h,8 Feb snapshot; newly landed
+C_18DIV,C_IIICORPS,part_of,1942-02-01,,kirby1:6207-6208 (reorg),m,"REORG: Northern Area: III Corps 'consisting of 11th Indian and 18th British Divisions' (island organisation; no day given, approximate); CHANGE from C_MALAYA"
 C_18RECON,C_TOM,part_of,,,kirby1:6625,l,undated record: not applied to state
 C_18RECON,C_18DIV,part_of,1942-02-11,,kirby/app21_18div.md,m,parent at start (units.csv); start = first dated mention
 C_19FDCOY,C_8BDE,part_of,1941-12-07,,kirby/app10_oob.md,h,parent at start (units.csv)
@@ -87,6 +93,7 @@ C_1MANCH,C_2MALAYABDE,part_of,1941-12-07,,kirby/app10_oob.md,h,parent at start (
 C_1MYSISF,C_AFDEF,part_of,1941-12-07,,kirby/app10_oob.md,h,parent at start (units.csv)
 C_1_13FFR,C_8BDE,part_of,,,prasad:5921,l,undated record: not applied to state
 C_1_13FFR,C_8BDE,part_of,,,wig07:97,l,undated record: not applied to state
+C_1_13FFR,C_8BDE,part_of,,,wig14:325,l,undated record: not applied to state
 C_1_13FFR,C_8BDE,part_of,1941-12-07,,kirby/app10_oob.md,h,parent at start (units.csv)
 C_1_14PJB,C_15BDE,part_of,,,kirby1:3653,l,undated record: not applied to state
 C_1_14PJB,C_15BDE,part_of,,,kirby1:4259,l,undated record: not applied to state
@@ -94,6 +101,7 @@ C_1_14PJB,C_28BDE,part_of,,,prasad:5912,l,undated record: not applied to state
 C_1_14PJB,C_15BDE,part_of,,,wig08:262,l,undated record: not applied to state
 C_1_14PJB,C_15BDE,part_of,1941-12-07,,kirby/app10_oob.md,h,parent at start (units.csv)
 C_1_5SHERW,C_TOM,part_of,,,kirby1:6625,l,undated record: not applied to state
+C_1_5SHERW,C_TOM,part_of,,,wig16:105,l,undated record: not applied to state
 C_1_5SHERW,C_55BDE,part_of,1942-02-08,,reconstructed/oob_1942-02-08.csv,l,8 Feb snapshot; newly landed
 C_1_5SHERW,C_55BDE,part_of,1942-02-11,,kirby/app21_18div.md,m,parent at start (units.csv); start = first dated mention
 C_1_5SHERW,C_22AUSBDE,attached,1942-02-12,1942-02-12,kirby1:6868,h,
@@ -153,6 +161,7 @@ C_28BDE,C_11DIV,under_command,1941-12-09,,prasad:2938,h,
 C_2ASH,C_FMSVF_AC,part_of,,,kirby1:4080,l,undated record: not applied to state
 C_2ASH,C_12BDE,part_of,,,kirby1:6211,l,undated record: not applied to state
 C_2ASH,C_2MALAYABDE,part_of,,,prasad:6338,l,undated record: not applied to state
+C_2ASH,C_12BDE,part_of,,,wig14:256,l,undated record: not applied to state
 C_2ASH,C_12BDE,part_of,1941-12-07,,kirby/app10_oob.md,h,parent at start (units.csv)
 C_2ASH,C_IIICORPS,under_command,1941-12-10,,perc:1252,h,
 C_2ATK,C_11DIV,part_of,1941-12-07,,gold prasad 4638,m,parent at start (units.csv)
@@ -192,24 +201,35 @@ C_2MALAY,C_1MALAYABDE,part_of,,,kirby1:6873,l,undated record: not applied to sta
 C_2MALAY,C_1MALAYABDE,part_of,1941-12-07,,gold prasad 4656,m,parent at start (units.csv)
 C_2MALAYABDE,C_SINGFORT,part_of,,,perc:3108,l,undated record: not applied to state
 C_2MALAYABDE,C_SINGFORT,part_of,,,prasad:5873,l,undated record: not applied to state
+C_2MALAYABDE,C_SINGFORT,part_of,,,wig14:252,l,undated record: not applied to state
 C_2MALAYABDE,C_MALAYA,part_of,1941-12-07,,kirby/app10_oob.md,h,parent at start (units.csv)
 C_2SEL,C_FMSVF,part_of,,,prasad:4613,l,undated record: not applied to state
 C_2SEL,C_FMSVF,part_of,1941-12-07,,gold prasad 4756,m,parent at start (units.csv)
 C_2SSVFBDE,C_SSVF,part_of,,,reconstructed/oob_1942-02-08.csv,l,parent at start (units.csv); start = first dated mention
 C_2_10BAL,C_8BDE,part_of,,,prasad:5921,l,undated record: not applied to state
 C_2_10BAL,C_8BDE,part_of,,,wig07:97,l,undated record: not applied to state
+C_2_10BAL,C_8BDE,part_of,,,wig14:325,l,undated record: not applied to state
 C_2_10BAL,C_8BDE,part_of,1941-12-07,,kirby/app10_oob.md,h,parent at start (units.csv)
 C_2_10FD,C_27AUSBDE,support,,,kirby1:6319,l,undated record: not applied to state
+C_2_10FD,C_27AUSBDE,support,,,wig14:357,l,undated record: not applied to state
+C_2_10FD,C_44BDE,support,,,wig14:359,l,undated record: not applied to state
+C_2_10FD,C_22AUSBDE,under_command,,,wig14:358,l,undated record: not applied to state
+C_2_10FD,C_22AUSBDE,under_command,,,wig14:358,l,undated record: not applied to state
 C_2_10FD,C_8AUSDIV,part_of,1941-12-07,,kirby/app10_oob.md,h,parent at start (units.csv)
-C_2_10FD,C_EASTFORCE,part_of,1942-01-19,1942-02-10,wig13:32,h,overlay: member of a task force/detachment (does not replace the formation parent)
-C_2_10FD,C_11DIV,under_command,1942-02-10,,kirby1:6653,m,at At about 3 p.m.
+C_2_10FD,C_EASTFORCE,part_of,1942-01-19,1942-02-09,wig13:32,h,overlay: member of a task force/detachment (does not replace the formation parent)
+C_2_10FD,C_2_18AIF,under_command,1942-02-09,1942-02-10,wig15:191,m,
+C_2_10FD,C_11DIV,under_command,1942-02-10,1942-02-10,kirby1:6653,m,at At about 3 p.m.
+C_2_10FD,C_8AUSDIV,under_command,1942-02-10,,wig16:17,m,
 C_2_10FDCOY,C_8AUSDIV,part_of,1941-12-07,,kirby/app10_oob.md,h,parent at start (units.csv)
 C_2_12FDCOY,C_8AUSDIV,part_of,1941-12-07,,kirby/app10_oob.md,h,parent at start (units.csv)
 C_2_12FF,C_8BDE,attached,,,wig07:97,l,undated record: not applied to state
+C_2_12FF,C_27AUSBDE,under_command,,,wig14:357,l,undated record: not applied to state
 C_2_12FF,C_22BDE,part_of,1941-12-07,,kirby/app10_oob.md,h,parent at start (units.csv)
 C_2_12FF,C_22BDE,attached,1941-12-22,,prasad:2867,m,
 C_2_15FD,C_22AUSBDE,support,,,kirby1:6322,l,undated record: not applied to state
 C_2_15FD,C_45BDE,support,,,wig12:6,l,undated record: not applied to state
+C_2_15FD,C_22AUSBDE,support,,,wig14:358,l,undated record: not applied to state
+C_2_15FD,C_44BDE,support,,,wig14:359,l,undated record: not applied to state
 C_2_15FD,C_8AUSDIV,part_of,1941-12-07,,kirby/app10_oob.md,h,parent at start (units.csv)
 C_2_15FD,C_2_30AIF,under_command,1942-01-13,,wig11:303,h,
 C_2_15PJB,C_SARAWAK,part_of,1941-12-07,,kirby/app10_oob.md,h,parent at start (units.csv)
@@ -221,30 +241,43 @@ C_2_17DOG,C_EASTFORCE,attached,1942-01-09,1942-01-10,wig11:221,h,
 C_2_17DOG,C_22AUSBDE,attached,1942-01-10,1942-01-10,perc:2174,h,
 C_2_17DOG,C_2MALAYABDE,attached,1942-01-10,1942-01-14,prasad:4603,h,
 C_2_17DOG,C_EASTFORCE,part_of,1942-01-14,,perc:2603,h,overlay: member of a task force/detachment (does not replace the formation parent)
+C_2_18AIF,C_22AUSBDE,part_of,,,wig14:358,l,undated record: not applied to state
 C_2_18AIF,C_22AUSBDE,part_of,1941-12-07,,kirby/app10_oob.md,h,parent at start (units.csv)
 C_2_18GARH,C_22BDE,part_of,,,prasad:4370,l,undated record: not applied to state
 C_2_18GARH,C_22BDE,part_of,1941-12-07,1942-02-07,kirby/app10_oob.md,h,parent at start (units.csv); closed by 8 Feb reconstruction (change date unknown)
 C_2_18GARH,C_1MALAYABDE,attached,1942-01-10,,prasad:4603,m,
 C_2_18GARH,C_8BDE,part_of,1942-02-08,,reconstructed/oob_1942-02-08.csv,h,8 Feb snapshot; amalgamated with 5/18th R. Garhwal Rif.
+C_2_19AIF,C_22AUSBDE,part_of,,,wig14:358,l,undated record: not applied to state
+C_2_19AIF,C_MERRETT,part_of,,,wig16:16,l,undated record: not applied to state
 C_2_19AIF,C_22AUSBDE,part_of,1941-12-07,,kirby/app10_oob.md,h,parent at start (units.csv)
 C_2_19AIF,C_WESTFORCE,part_of,1942-01-17,,wig12:105,h,overlay: member of a task force/detachment (does not replace the formation parent)
 C_2_1GR,C_28BDE,part_of,1941-12-07,,kirby/app10_oob.md,h,parent at start (units.csv)
 C_2_1GR,C_15BDE,attached,1941-12-10,1941-12-10,kirby1:3654,h,
 C_2_1GR,C_15BDE,under_command,1941-12-10,1941-12-13,prasad:3023,h,
 C_2_1GR,C_2_9GR,under_command,1941-12-13,,prasad:3423,m,
+C_2_20AIF,C_22AUSBDE,part_of,,,wig14:358,l,undated record: not applied to state
 C_2_20AIF,C_22AUSBDE,part_of,1941-12-07,,kirby/app10_oob.md,h,parent at start (units.csv)
 C_2_20AIF,C_ENDAUF,part_of,1942-01-07,1942-01-19,wig13:13,m,overlay: member of a task force/detachment (does not replace the formation parent)
-C_2_20AIF,C_EASTFORCE,part_of,1942-01-19,,wig13:32,h,overlay: member of a task force/detachment (does not replace the formation parent)
+C_2_20AIF,C_EASTFORCE,part_of,1942-01-19,1942-02-09,wig13:32,h,overlay: member of a task force/detachment (does not replace the formation parent)
+C_2_20AIF,C_MERRETT,under_command,1942-02-09,,wig15:490,h,
+C_2_26AIF,C_27AUSBDE,part_of,,,wig14:357,l,undated record: not applied to state
 C_2_26AIF,C_27AUSBDE,part_of,1941-12-07,,kirby/app10_oob.md,h,parent at start (units.csv)
+C_2_26AIF,C_22AUSBDE,under_command,1942-02-12,,kirby1:6870,h,at during the afternoon
+C_2_29AIF,C_27AUSBDE,part_of,,,wig14:357,l,undated record: not applied to state
 C_2_29AIF,C_27AUSBDE,part_of,1941-12-07,1942-02-10,kirby/app10_oob.md,h,parent at start (units.csv)
 C_2_29AIF,C_45BDE,attached,1942-01-16,1942-02-09,kirby1:5241,h,
-C_2_29AIF,C_22AUSBDE,under_command,1942-02-09,,perc:3293,h,at Shortly after midnight
+C_2_29AIF,C_22AUSBDE,under_command,1942-02-09,1942-02-10,kirby1:6410,h,at shortly after midnight
 C_2_29AIF,C_12BDE,part_of,1942-02-10,,kirby1:6682,h,CHANGE from C_27AUSBDE (a REFERENCE row: check)
+C_2_29AIF,C_12BDE,under_command,1942-02-10,1942-02-11,wig16:225,h,
+C_2_29AIF,C_TOM,under_command,1942-02-11,,wig16:427,h,
+C_2_2GR,C_28BDE,part_of,,,wig15:692,l,undated record: not applied to state
 C_2_2GR,C_28BDE,part_of,1941-12-07,,kirby/app10_oob.md,h,parent at start (units.csv)
 C_2_2GR,C_15BDE,attached,1941-12-11,1941-12-15,wig08:297,m,
 C_2_2GR,C_15BDE,under_command,1941-12-11,1941-12-11,kirby1:3682,m,
-C_2_2GR,C_28BDE,under_command,1941-12-15,,prasad:3578,m,
+C_2_2GR,C_28BDE,under_command,1941-12-15,1941-12-22,prasad:3578,m,
+C_2_2GR,C_IIICORPS,under_command,1941-12-22,,prasad:3768,m,
 C_2_30AIF,C_8AUSDIV,part_of,,,prasad:6500,l,undated record: not applied to state
+C_2_30AIF,C_27AUSBDE,part_of,,,wig14:357,l,undated record: not applied to state
 C_2_30AIF,C_27AUSBDE,part_of,1941-12-07,1942-02-13,kirby/app10_oob.md,h,parent at start (units.csv)
 C_2_30AIF,C_53BDE,under_command,1942-02-12,,kirby1:6849,h,
 C_2_30AIF,C_8AUSDIV,part_of,1942-02-13,,kirby1:6871,m,CHANGE from C_27AUSBDE (a REFERENCE row: check)
@@ -258,6 +291,7 @@ C_350BTY,C_11DIV,part_of,1941-12-07,,gold kirby 4863,m,parent at start (units.cs
 C_352BTY,C_88FD,part_of,1941-12-07,,gold prasad 4818/4836,m,parent at start (units.csv)
 C_352BTY,C_15BDE,under_command,1942-01-05,,prasad:4628,m,
 C_35FORT,C_SINGFORT,part_of,1941-12-07,,kirby/app10_oob.md,h,parent at start (units.csv)
+C_35LAA,C_AADEF,part_of,1942-01-13,,kirby1:4414,m,parent at start (units.csv); start = first dated mention
 C_36FDAMB,C_KROHCOL,part_of,,,prasad:3104,l,undated record: not applied to state
 C_36FDAMB,C_11DIV,part_of,1941-12-07,,gold prasad 4319,m,parent at start (units.csv)
 C_36FORT,C_PENANG,part_of,,,wig09:98,l,undated record: not applied to state
@@ -308,6 +342,7 @@ C_42FDPARK,C_9DIV,part_of,1941-12-07,,kirby/app10_oob.md,h,parent at start (unit
 C_43FDPARK,C_11DIV,part_of,1941-12-07,,kirby/app10_oob.md,h,parent at start (units.csv)
 C_44BDE,C_WESTAREA,part_of,,,perc:3111,l,undated record: not applied to state
 C_44BDE,C_WESTAREA,part_of,,,prasad:5868,l,undated record: not applied to state
+C_44BDE,C_WESTAREA,part_of,,,wig14:250,l,undated record: not applied to state
 C_44BDE,C_8AUSDIV,under_command,,,kirby1:6210,l,undated record: not applied to state
 C_44BDE,C_8AUSDIV,part_of,1942-01-22,,reconstructed/oob_1942-02-08.csv; prasad,m,parent at start (units.csv); start = first dated mention
 C_44BDE,C_WESTAREA,under_command,1942-02-10,,prasad:6167,m,
@@ -320,6 +355,8 @@ C_45BDE,C_WESTFORCE,under_command,1942-01-21,,prasad:5126,h,at 1200 hours
 C_464BTY,C_LOC,part_of,1941-12-07,,gold prasad 4700,m,parent at start (units.csv)
 C_4ATKAUS,C_27AUSBDE,support,,,kirby1:6319,l,undated record: not applied to state
 C_4ATKAUS,C_22AUSBDE,support,,,kirby1:6322,l,undated record: not applied to state
+C_4ATKAUS,C_27AUSBDE,under_command,,,wig14:357,l,undated record: not applied to state
+C_4ATKAUS,C_22AUSBDE,under_command,,,wig14:358,l,undated record: not applied to state
 C_4ATKAUS,C_8AUSDIV,part_of,1941-12-07,,kirby/app10_oob.md,h,parent at start (units.csv)
 C_4NORF,C_TOM,part_of,,,kirby1:6625,l,undated record: not applied to state
 C_4NORF,C_54BDE,part_of,1942-01-18,,kirby/app21_18div.md,m,parent at start (units.csv); start = first dated mention
@@ -327,9 +364,11 @@ C_4NORF,C_BATUPAHAT,under_command,1942-01-24,,perc:2559,l,at morning
 C_4SUFF,C_MASSY,part_of,,,kirby1:6782,l,undated record: not applied to state
 C_4SUFF,C_54BDE,part_of,1942-02-08,,reconstructed/oob_1942-02-08.csv,h,8 Feb snapshot; newly landed
 C_4SUFF,C_54BDE,part_of,1942-02-11,,kirby/app21_18div.md,m,parent at start (units.csv); start = first dated mention
+C_4SUFF,C_MASSY,part_of,1942-02-11,,wig16:472,h,overlay: member of a task force/detachment (does not replace the formation parent)
 C_4_19HYD,C_12BDE,part_of,,,kirby1:6211,l,undated record: not applied to state
 C_4_19HYD,C_8BDE,part_of,,,prasad:3791,l,undated record: not applied to state
 C_4_19HYD,C_12BDE,part_of,,,prasad:5916,l,undated record: not applied to state
+C_4_19HYD,C_12BDE,part_of,,,wig14:256,l,undated record: not applied to state
 C_4_19HYD,C_12BDE,part_of,1941-12-07,1942-02-07,kirby/app10_oob.md,h,parent at start (units.csv); closed by 8 Feb reconstruction (change date unknown)
 C_4_19HYD,C_9DIV,attached,1941-12-08,1941-12-08,kirby1:3371,m,
 C_4_19HYD,C_IIICORPS,under_command,1941-12-08,,perc:1101,h,at about 1130 hrs.
@@ -341,7 +380,8 @@ C_53BDE,C_18DIV,part_of,,,wig11:677,l,undated record: not applied to state
 C_53BDE,C_18DIV,part_of,1941-12-07,1942-01-21,gold kirby 4974-4982,m,parent at start (units.csv)
 C_53BDE,C_IIICORPS,under_command,1942-01-16,1942-01-16,kirby1:5246,h,
 C_53BDE,C_11DIV,under_command,1942-01-16,1942-01-17,perc:2422,m,
-C_53BDE,C_11DIV,attached,1942-01-17,1942-01-19,kirby1:5248,m,
+C_53BDE,C_11DIV,attached,1942-01-17,1942-01-17,kirby1:5248,m,
+C_53BDE,C_IIICORPS,under_command,1942-01-17,1942-01-19,wig12:96,m,
 C_53BDE,C_11DIV,under_command,1942-01-19,1942-01-21,perc:2457,m,
 C_53BDE,C_11DIV,part_of,1942-01-21,,perc:2520,m,CHANGE from C_18DIV (a REFERENCE row: check)
 C_53BDE,C_WESTFORCE,under_command,1942-01-21,1942-01-23,prasad:5126,h,at 1200 hours
@@ -360,9 +400,9 @@ C_5BEDS,C_SINGFORT,under_command,1942-02-10,1942-02-11,perc:3391,m,at 2200 hours
 C_5BEDS,C_1MALAYABDE,attached,1942-02-11,,kirby1:6818,h,
 C_5FD,C_44BDE,support,,,kirby1:6338,l,undated record: not applied to state
 C_5FD,C_22BDE,support,,,prasad:4370,l,undated record: not applied to state
-C_5FD,C_9DIV,part_of,1941-12-07,1942-02-07,kirby/app10_oob.md,h,parent at start (units.csv); closed by 8 Feb reconstruction (change date unknown)
-C_5FD,C_22BDE,attached,1942-01-24,,prasad:5309,m,at 1030 hours
-C_5FD,C_44BDE,part_of,1942-02-08,,reconstructed/oob_1942-02-08.csv,h,"8 Feb snapshot; arrived 6-7 Feb, replacing 2 Aus btys"
+C_5FD,C_9DIV,part_of,1941-12-07,,kirby/app10_oob.md,h,parent at start (units.csv)
+C_5FD,C_22BDE,attached,1942-01-24,1942-02-06,prasad:5309,m,at 1030 hours
+C_5FD,C_44BDE,attached,1942-02-06,,kirby1:6338-6339; reconstructed 8 Feb note (reorg),m,REORG: 5th Fd Regt in support of 44th Bde (arrived 6-7 Feb per the reconstruction); support relation not a formation parent
 C_5NORF,C_53BDE,part_of,,,wig11:677,l,undated record: not applied to state
 C_5NORF,C_53BDE,part_of,1942-01-18,,kirby/app21_18div.md,m,parent at start (units.csv); start = first dated mention
 C_5NORF,C_EASTFORCE,part_of,1942-01-18,1942-01-24,kirby1:5266,h,overlay: member of a task force/detachment (does not replace the formation parent)
@@ -375,8 +415,9 @@ C_5_11SIKH,C_18DIV,attached,,,prasad:6501,l,undated record: not applied to state
 C_5_11SIKH,C_MASSY,part_of,,,kirby1:6782,l,undated record: not applied to state
 C_5_11SIKH,C_22BDE,part_of,,,prasad:4370,l,undated record: not applied to state
 C_5_11SIKH,C_22BDE,part_of,1941-12-07,1942-01-19,kirby/app10_oob.md,h,parent at start (units.csv)
-C_5_11SIKH,C_15BDE,attached,1942-01-08,,kirby1:4990,h,
+C_5_11SIKH,C_15BDE,attached,1942-01-08,1942-02-11,kirby1:4990,h,
 C_5_11SIKH,C_22BDE,detached,1942-01-19,,prasad:5155,m,
+C_5_11SIKH,C_MASSY,part_of,1942-02-11,,wig16:472,h,overlay: member of a task force/detachment (does not replace the formation parent)
 C_5_14PJB,C_12BDE,attached,,,kirby1:4747,l,undated record: not applied to state
 C_5_14PJB,C_KROHCOL,part_of,,,perc:1064,l,undated record: not applied to state
 C_5_14PJB,C_KROHCOL,part_of,,,prasad:3087,l,undated record: not applied to state
@@ -395,17 +436,22 @@ C_5_2PJB,C_12BDE,part_of,1941-12-07,,kirby/app10_oob.md,h,parent at start (units
 C_5_2PJB,C_KROHCOL,under_command,1941-12-17,,prasad:3676,h,
 C_65BTY,C_8AUSDIV,part_of,1942-01-15,,wig12:113,m,parent at start (units.csv); start = first dated mention
 C_6BDE,C_11DIV,part_of,1941-12-07,,kirby/app10_oob.md,h,parent at start (units.csv)
+C_6HAA,C_AADEF,part_of,1942-01-13,,kirby1:4414,m,parent at start (units.csv); start = first dated mention
 C_6NORF,C_15BDE,part_of,,,kirby1:5655,l,undated record: not applied to state
 C_6NORF,C_53BDE,part_of,,,wig11:677,l,undated record: not applied to state
 C_6NORF,C_11DIV,attached,1942-01-16,1942-01-24,prasad:5016,h,
 C_6NORF,C_53BDE,part_of,1942-01-16,,kirby/app21_18div.md,m,parent at start (units.csv); start = first dated mention
 C_6NORF,C_BATUPAHAT,under_command,1942-01-24,,perc:2559,l,at morning
 C_6_14PJB,C_44BDE,part_of,,,kirby1:6343,l,undated record: not applied to state
+C_6_14PJB,C_44BDE,part_of,,,wig14:359,l,undated record: not applied to state
+C_6_14PJB,C_44BDE,part_of,,,wig16:129,l,undated record: not applied to state
 C_6_14PJB,C_44BDE,part_of,1942-02-08,,reconstructed/oob_1942-02-08.csv,h,8 Feb snapshot; semi-trained
 C_6_14PJB,C_44BDE,part_of,1942-02-09,,reconstructed/oob_1942-02-08.csv,m,parent at start (units.csv); start = first dated mention
 C_6_15BDE,C_11DIV,part_of,1941-12-07,,gold perc 2192ff,m,parent at start (units.csv)
 C_6_15BDE,C_WESTAREA,under_command,1942-02-09,,perc:3311,h,
 C_6_1PJB,C_44BDE,part_of,,,kirby1:6343,l,undated record: not applied to state
+C_6_1PJB,C_44BDE,part_of,,,wig14:359,l,undated record: not applied to state
+C_6_1PJB,C_44BDE,part_of,,,wig16:129,l,undated record: not applied to state
 C_6_1PJB,C_44BDE,part_of,1942-02-08,,reconstructed/oob_1942-02-08.csv,h,8 Feb snapshot; semi-trained
 C_6_1PJB,C_44BDE,part_of,1942-02-09,,reconstructed/oob_1942-02-08.csv,m,parent at start (units.csv); start = first dated mention
 C_73BTY,C_8BDE,part_of,,,wig07:97,l,undated record: not applied to state
@@ -415,16 +461,22 @@ C_73BTY,C_TESTER,under_command,1942-01-10,1942-01-11,kirby1:4996,h,
 C_73BTY,C_LOC,attached,1942-01-11,1942-01-14,prasad:4803,h,
 C_73BTY,C_WESTFORCE,under_command,1942-01-14,,prasad:4836,m,
 C_7COAST,C_SINGFORT,part_of,1941-12-07,,kirby/app10_oob.md,h,parent at start (units.csv)
+C_7MTNBTY,C_11DIV,part_of,1941-12-10,,prasad:2990,m,parent at start (units.csv); start = first dated mention
+C_7MTNBTY,C_5_14PJB,under_command,1941-12-10,1941-12-16,prasad:3170,m,
+C_7MTNBTY,C_137FD,under_command,1941-12-16,,prasad:3620,m,
 C_7_6RAJ,C_45BDE,part_of,,,kirby1:5188,l,undated record: not applied to state
 C_7_6RAJ,C_45BDE,part_of,1941-12-07,1942-02-07,gold prasad 4804,m,parent at start (units.csv); closed by 8 Feb reconstruction (change date unknown)
 C_7_6RAJ,C_IIICORPS,part_of,1942-02-08,,reconstructed/oob_1942-02-08.csv,l,8 Feb snapshot; reforming (inferred parent)
 C_7_8PJB,C_44BDE,part_of,,,kirby1:6343,l,undated record: not applied to state
+C_7_8PJB,C_44BDE,part_of,,,wig14:359,l,undated record: not applied to state
+C_7_8PJB,C_44BDE,part_of,,,wig16:129,l,undated record: not applied to state
 C_7_8PJB,C_44BDE,part_of,1942-02-08,,reconstructed/oob_1942-02-08.csv,h,8 Feb snapshot; semi-trained
 C_7_8PJB,C_44BDE,part_of,1942-02-09,,reconstructed/oob_1942-02-08.csv,m,parent at start (units.csv); start = first dated mention
 C_80ATK,C_15BDE,under_command,,,kirby1:4313,l,undated record: not applied to state
 C_80ATK,C_15BDE,under_command,,,wig10:427,l,undated record: not applied to state
 C_80ATK,C_11DIV,part_of,1941-12-07,1942-02-07,kirby/app10_oob.md,h,parent at start (units.csv); closed by 8 Feb reconstruction (change date unknown)
 C_80ATK,C_28BDE,part_of,1942-02-08,,reconstructed/oob_1942-02-08.csv,h,8 Feb snapshot; 
+C_85ATK,C_TOM,part_of,,,wig16:105,l,undated record: not applied to state
 C_85ATK,C_IIICORPS,part_of,1942-01-13,1942-02-07,reconstructed/oob_1942-02-08.csv,m,parent at start (units.csv); start = first dated mention; closed by 8 Feb reconstruction (change date unknown)
 C_85ATK,C_11DIV,part_of,1942-02-08,,reconstructed/oob_1942-02-08.csv,h,8 Feb snapshot; 
 C_88FD,C_LOC,part_of,,,kirby1:4735,l,undated record: not applied to state
@@ -437,12 +489,13 @@ C_88FD,C_LOC,attached,1942-01-11,1942-01-14,prasad:4803,m,
 C_88FD,C_WESTFORCE,under_command,1942-01-14,1942-01-24,prasad:4836,m,
 C_88FD,C_8BDE,attached,1942-01-24,,prasad:5309,m,at 1030 hours
 C_88FD,C_54BDE,part_of,1942-02-08,,reconstructed/oob_1942-02-08.csv,h,8 Feb snapshot; 
+C_8AUSDIV,C_WESTAREA,part_of,,,wig14:250,l,undated record: not applied to state
 C_8AUSDIV,C_MALAYA,part_of,1941-12-07,,kirby/app10_oob.md,h,parent at start (units.csv)
 C_8AUSDIV,C_WESTFORCE,part_of,1942-01-09,,wig11:188,h,overlay: member of a task force/detachment (does not replace the formation parent)
 C_8BDE,C_11DIV,amalgamated,,,kirby1:6218,l,undated record: not applied to state
 C_8BDE,C_9DIV,part_of,,,jm54:913,l,undated record: not applied to state
-C_8BDE,C_9DIV,part_of,1941-12-07,1942-02-07,kirby/app10_oob.md,h,parent at start (units.csv); closed by 8 Feb reconstruction (change date unknown)
-C_8BDE,C_11DIV,part_of,1942-02-08,,reconstructed/oob_1942-02-08.csv,h,8 Feb snapshot; 
+C_8BDE,C_9DIV,part_of,1941-12-07,1942-02-01,kirby/app10_oob.md,h,parent at start (units.csv)
+C_8BDE,C_11DIV,part_of,1942-02-01,,kirby1:6218-6219 (reorg),m,"REORG: 9th Indian Div broken up after loss of 22 Bde; 8 Bde absorbed into 11th Div. Source gives no day; date approximate (after the 31 Jan withdrawal to the island, before 8 Feb: kirby1:6303 has 8 Bde in 11 Div reserve); CHANGE from C_9DIV"
 C_9COAST,C_SINGFORT,part_of,1941-12-07,,kirby/app10_oob.md,h,parent at start (units.csv)
 C_9DIV,C_11DIV,amalgamated,,,perc:3099,l,undated record: not applied to state
 C_9DIV,C_IIICORPS,part_of,1941-12-07,,kirby/app10_oob.md,h,parent at start (units.csv)
@@ -465,6 +518,7 @@ C_ARMOURTRAIN,C_MALAYA,part_of,1941-12-08,,extract,m,parent at start (units.csv)
 C_ARMOURTRAIN,C_HOLMES,part_of,1941-12-16,,prasad:3619,h,overlay: member of a task force/detachment (does not replace the formation parent)
 C_ASRB,C_8AUSDIV,part_of,1942-02-08,,reconstructed/oob_1942-02-08.csv,h,8 Feb snapshot; newly formed (completed 8 Feb)
 C_ASRB,C_WESTAREA,part_of,1942-02-09,,reconstructed/oob_1942-02-08.csv,m,parent at start (units.csv); start = first dated mention
+C_ASRB,C_22AUSBDE,under_command,1942-02-09,,kirby1:6411,h,at 4.45 a.m.
 C_BANCOL,C_11DIV,part_of,1942-01-26,,extract,m,parent at start (units.csv); start = first dated mention
 C_BATUPAHAT,C_WESTFORCE,part_of,1942-01-16,,extract,m,parent at start (units.csv); start = first dated mention
 C_BATUPAHAT,C_11DIV,under_command,1942-01-16,1942-01-16,prasad:5014,h,
@@ -473,8 +527,9 @@ C_BRITBN,C_15BDE,part_of,,,kirby1:4259,l,undated record: not applied to state
 C_BRITBN,C_15BDE,part_of,,,kirby1:5655,l,undated record: not applied to state
 C_BRITBN,C_15BDE,part_of,1941-12-07,,gold kirby 4733/4736,m,parent at start (units.csv)
 C_BRITBN,C_6_15BDE,under_command,1942-01-19,1942-01-26,perc:2552,h,
-C_BRITBN,C_BATUPAHAT,part_of,1942-01-26,1942-02-12,prasad:5388,h,overlay: member of a task force/detachment (does not replace the formation parent)
-C_BRITBN,C_44BDE,under_command,1942-02-12,,prasad:6270,h,at By evening
+C_BRITBN,C_BATUPAHAT,part_of,1942-01-26,1942-02-11,prasad:5388,h,overlay: member of a task force/detachment (does not replace the formation parent)
+C_BRITBN,C_EASTFORCE,under_command,1942-02-11,1942-02-11,wig16:628,m,
+C_BRITBN,C_44BDE,under_command,1942-02-11,,wig16:635,m,
 C_CHANGI,C_SINGFORT,part_of,,,extract,l,parent at start (units.csv); start = first dated mention
 C_CHRISTMAS,C_MALAYA,part_of,1941-12-07,,kirby/app10_oob.md,h,parent at start (units.csv)
 C_CMDRESERVE,C_MALAYA,part_of,1941-12-12,,reconstructed/oob_1942-02-08.csv,m,parent at start (units.csv); start = first dated mention
@@ -501,6 +556,7 @@ C_FMSVF,C_MACFORCE,part_of,,,perc:1326,l,undated record: not applied to state
 C_FMSVF,C_SINGFORT,part_of,,,perc:3108,l,undated record: not applied to state
 C_FMSVF,C_SINGFORT,part_of,,,prasad:5873,l,undated record: not applied to state
 C_FMSVF,C_PENANG,part_of,,,wig09:98,l,undated record: not applied to state
+C_FMSVF,C_SINGFORT,part_of,,,wig14:252,l,undated record: not applied to state
 C_FMSVF,C_IIICORPS,under_command,,,kirby1:4250,l,undated record: not applied to state
 C_FMSVF,C_8AUSDIV,under_command,,,kirby1:4250,l,undated record: not applied to state
 C_FMSVF,C_LOC,part_of,1941-12-07,1942-01-14,kirby/app10_oob.md (H.Q. F.M.S.V.F. under L. of C. Area),h,parent at start (units.csv)
@@ -515,8 +571,8 @@ C_FMSVF_AC,C_FMSVF,part_of,1941-12-07,1942-01-14,gold prasad 4652,m,parent at st
 C_FMSVF_AC,C_28BDE,part_of,1942-01-14,,prasad:4932,h,CHANGE from C_FMSVF (a REFERENCE row: check)
 C_HOLMES,C_MALAYA,part_of,1941-12-16,,extract,m,parent at start (units.csv); start = first dated mention
 C_IIICORPS,C_NORTHAREA,part_of,,,perc:3105,l,undated record: not applied to state
+C_IIICORPS,C_NORTHAREA,part_of,,,wig14:248,l,undated record: not applied to state
 C_IIICORPS,C_MALAYA,part_of,1941-12-07,,kirby/app10_oob.md,h,parent at start (units.csv)
-C_IIICORPS,C_9DIV,part_of,1942-01-09,,wig11:97,l,DIRECTION SUSPECT: parent ranks below the member; not applied
 C_INDCOY,C_LOC,attached,,,kirby1:4730,l,undated record: not applied to state
 C_INDCOY,C_BATUPAHAT,part_of,,,kirby1:5260,l,undated record: not applied to state
 C_INDCOY,C_PENANG,part_of,,,wig09:98,l,undated record: not applied to state
@@ -536,6 +592,7 @@ C_JATPJB,C_TESTER,under_command,1942-01-10,1942-01-18,kirby1:4996,h,
 C_JATPJB,C_EASTFORCE,part_of,1942-01-18,1942-01-29,kirby1:5266,m,overlay: member of a task force/detachment (does not replace the formation parent)
 C_JATPJB,C_15BDE,attached,1942-01-29,,prasad:5630,m,
 C_JINDISF,C_22AUSBDE,under_command,,,kirby1:6333,l,undated record: not applied to state
+C_JINDISF,C_22AUSBDE,under_command,,,wig14:405,l,undated record: not applied to state
 C_JINDISF,C_SINGFORT,part_of,1941-12-07,,kirby/app10_oob.md,h,parent at start (units.csv)
 C_JOHOREMF,C_MALAYA,part_of,1942-01-14,,wig/kirby (named in oob records),m,parent at start (units.csv); start = first dated mention
 C_KAPISF,C_18DIV,attached,,,prasad:6501,l,undated record: not applied to state
@@ -544,6 +601,7 @@ C_KAPISF,C_MALAYA,part_of,1942-02-08,,reconstructed/oob_1942-02-08.csv,m,8 Feb s
 C_KELANTANF,C_9DIV,part_of,1941-12-09,,extract,m,parent at start (units.csv); start = first dated mention
 C_KROHCOL,C_IIICORPS,part_of,1941-12-07,,kirby/app10_oob.md notes 1-2,h,parent at start (units.csv)
 C_KROHCOL,C_11DIV,detached,1941-12-12,,kirby1:3740,m,
+C_KROHCOL,C_IIICORPS,under_command,1941-12-12,1941-12-14,prasad:3199,m,at night 12/13
 C_KROHCOL,C_12BDE,under_command,1941-12-14,1941-12-16,bp:996,m,
 C_KROHCOL,C_11DIV,under_command,1941-12-16,,prasad:3642,h,
 C_KUANTANF,C_IIICORPS,part_of,1942-01-03,,extract,m,parent at start (units.csv); start = first dated mention
@@ -556,7 +614,8 @@ C_MALAYREGT,C_1MALAYABDE,part_of,1941-12-07,,kirby/app10_oob.md,h,parent at star
 C_MASSY,C_18DIV,part_of,1942-02-11,,extract (kirby/prasad),m,parent at start (units.csv); start = first dated mention
 C_MASSY,C_55BDE,under_command,1942-02-11,1942-02-11,kirby1:6769,h,
 C_MASSY,C_IIICORPS,under_command,1942-02-11,,kirby1:6769,h,
-C_MERRETT,C_8AUSDIV,part_of,1942-02-10,,extract,m,parent at start (units.csv); start = first dated mention
+C_MERRETT,C_8AUSDIV,part_of,1942-02-09,1942-02-10,extract,m,parent at start (units.csv); start = first dated mention
+C_MERRETT,C_22AUSBDE,part_of,1942-02-10,,kirby1:6682,h,CHANGE from C_8AUSDIV (a REFERENCE row: check)
 C_MUARFORCE,C_WESTFORCE,part_of,1942-01-19,,extract,m,parent at start (units.csv); start = first dated mention
 C_MURRAY,C_MALAYA,part_of,1942-02-11,,extract,m,parent at start (units.csv); start = first dated mention
 C_NORFOLKS,C_53BDE,part_of,,,extract,l,parent at start (units.csv); start = first dated mention
@@ -580,14 +639,19 @@ C_SSVF,C_SINGFORT,under_command,,,kirby1:6208,l,undated record: not applied to s
 C_SSVF,C_SINGFORT,part_of,1941-12-07,,percival/appB_oob.md; reconstructed/oob_1942-02-08.csv,h,parent at start (units.csv)
 C_TESTER,C_LOC,part_of,1941-12-07,,gold kirby 5000-5001,m,parent at start (units.csv)
 C_TOM,C_MALAYA,part_of,1942-02-10,,extract,m,parent at start (units.csv); start = first dated mention
-C_TOM,C_IIICORPS,under_command,1942-02-11,,kirby1:6824,h,at At midnight
+C_TOM,C_WESTAREA,under_command,1942-02-10,1942-02-11,wig16:104,m,
+C_TOM,C_IIICORPS,under_command,1942-02-11,1942-02-11,kirby1:6824,h,at At midnight
+C_TOM,C_MASSY,under_command,1942-02-11,,perc:3437,m,at 2359 ihrs.
 C_WELLS,C_MALAYA,part_of,1942-02-12,,extract,m,parent at start (units.csv); start = first dated mention
 C_WESTAREA,C_8AUSDIV,under_command,,,prasad:5868,l,undated record: not applied to state
 C_WESTAREA,C_MALAYA,part_of,1942-02-09,,reconstructed/oob_1942-02-08.csv; kirby p.362,m,parent at start (units.csv); start = first dated mention
 C_WESTFORCE,C_IIICORPS,under_command,,,prasad:5285,l,undated record: not applied to state
 C_WESTFORCE,C_MALAYA,part_of,1941-12-07,,gold perc 2161; prasad 4796,m,parent at start (units.csv)
 C_WESTFORCE,C_IIICORPS,under_command,1942-01-21,,prasad:5239,h,
-C_XBN,C_WESTAREA,part_of,1942-02-09,,reconstructed/oob_1942-02-08.csv,m,parent at start (units.csv); start = first dated mention
+C_XBN,C_2_26AIF,under_command,,,wig14:542,l,undated record: not applied to state
+C_XBN,C_WESTAREA,part_of,1942-02-09,1942-02-10,reconstructed/oob_1942-02-08.csv,m,parent at start (units.csv); start = first dated mention
+C_XBN,C_22AUSBDE,part_of,1942-02-10,,kirby1:6682,h,CHANGE from C_WESTAREA (a REFERENCE row: check)
+C_XBN,C_22AUSBDE,under_command,1942-02-10,,wig16:62,m,
 C_ZFORCE,C_ABDA,part_of,1941-12-08,,extract,m,parent at start (units.csv); start = first dated mention
 J_114INF,J_35BDE,part_of,,,wig07:307,l,undated record: not applied to state
 J_114INF,J_35BDE,part_of,1941-12-08,,kirby/app15.md,h,parent at start (units.csv)
@@ -631,6 +695,7 @@ J_1ATKBN,J_IGD,attached,1942-01-31,1942-01-31,jm54:1131,h,
 J_1ATKBN,J_5DIV,attached,1942-01-31,1942-01-31,jm54:1132,h,
 J_1ATKBN,C_18DIV,attached,1942-01-31,,jm54:1133,m,
 J_1TK,J_5DIV,attached,,,kirby1:6354,l,undated record: not applied to state
+J_1TK,J_5DIV,attached,,,wig14:605,l,undated record: not applied to state
 J_1TK,J_MUKAIDE,part_of,,,jm54:939,l,undated record: not applied to state
 J_1TK,J_MUKAIDE,part_of,,,jm54:939,l,undated record: not applied to state
 J_1TK,J_MUKAIDE,part_of,,,wig11:650,l,undated record: not applied to state
@@ -649,8 +714,10 @@ J_21HFA,C_18DIV,attached,1942-01-31,,jm54:1133,m,
 J_21INF,J_5DIV,attached,,,prasad:4907,l,undated record: not applied to state
 J_21INF,J_5DIV,part_of,,,kirby1:3174,l,undated record: not applied to state
 J_21INF,J_21BDE,part_of,1941-12-08,,kirby/app15.md,h,parent at start (units.csv)
+J_23BDE,J_18DIV,part_of,,,jm54:1039,l,undated record: not applied to state
 J_23BDE,C_18DIV,part_of,,,wig07:307,l,undated record: not applied to state
 J_23BDE,J_18DIV,part_of,1941-12-08,,kirby/app15.md; prasad/appH,h,parent at start (units.csv)
+J_23BDE,J_18DIV,under_command,1942-01-31,,jm54:1063,m,
 J_23ENG,J_25ARMY,part_of,1941-12-08,,kirby/app15.md; app25,h,parent at start (units.csv)
 J_23ENG,C_18DIV,attached,1942-01-31,1942-01-31,jm54:1133,m,
 J_23ENG,J_ARMYXING,part_of,1942-01-31,,jm54:1137,h,overlay: member of a task force/detachment (does not replace the formation parent)
@@ -697,22 +764,20 @@ J_42INF,J_21BDE,part_of,,,wig07:305,l,undated record: not applied to state
 J_42INF,J_5DIV,part_of,,,wig10:548,l,undated record: not applied to state
 J_42INF,J_21BDE,part_of,,,wig11:652,l,undated record: not applied to state
 J_42INF,J_21BDE,part_of,1941-12-08,,kirby/app15.md; prasad/appH,h,parent at start (units.csv)
-J_42INF,J_TKBN5,part_of,1942-01-07,,kirby1:4882,l,DIRECTION SUSPECT: parent ranks below the member; not applied
+J_42INF,J_TKBN5,part_of,1942-01-07,,kirby1:4882,l,"DIRECTION SUSPECT: parent ranks below the member but the parent is a context/overlay descriptor, so the direction is ambiguous; not applied"
 J_4ENG,J_25ARMY,part_of,1941-12-08,,kirby/app15.md,h,parent at start (units.csv)
 J_4GDS,J_IGD,part_of,,,jm54:968,l,undated record: not applied to state
 J_4GDS,J_IGD,part_of,,,prasad:4969,l,undated record: not applied to state
 J_4GDS,J_IGD,part_of,1941-12-08,,kirby/app15.md; prasad/appH,h,parent at start (units.csv)
 J_55DIV,J_15ARMY,part_of,,,kirby p.3184,l,parent at start (units.csv); start = first dated mention
 J_55INF,C_18DIV,part_of,,,kirby1:5699,l,undated record: not applied to state
-J_55INF,J_56INF,under_command,,,jm54:1042,l,undated record: not applied to state
+J_55INF,J_23BDE,under_command,,,jm54:1042,l,undated record: not applied to state
 J_55INF,J_25ARMY,under_command,,,jm54:1042,l,undated record: not applied to state
 J_55INF,J_23BDE,part_of,1941-12-30,,prasad/appH,m,parent at start (units.csv); start = first dated mention
 J_55INF,C_18DIV,detached,1942-01-31,,jm54:1133,m,
-J_55INF,J_18DIV,under_command,1942-01-31,,jm54:1063,m,
 J_56DIV,J_25ARMY,part_of,,,jm54:178,l,undated record: not applied to state
 J_56DIV,J_25ARMY,part_of,1941-12-08,,kirby/app15.md note 2,h,parent at start (units.csv)
 J_56INF,J_23BDE,part_of,,,jm54:607,l,undated record: not applied to state
-J_56INF,J_18DIV,part_of,,,jm54:1039,l,undated record: not applied to state
 J_56INF,J_25ARMY,part_of,,,kirby1:3160,l,undated record: not applied to state
 J_56INF,C_18DIV,part_of,,,kirby1:5699,l,undated record: not applied to state
 J_56INF,J_23BDE,part_of,,,wig07:307,l,undated record: not applied to state
@@ -779,7 +844,7 @@ J_GDSINFGP,J_IGD,part_of,1941-12-08,,kirby/app15.md,h,parent at start (units.csv
 J_GDSRECON,J_IGD,part_of,1941-12-08,,kirby/app15.md,h,parent at start (units.csv)
 J_GDSTRANS,J_MASAKI,under_command,,,jm54:583,l,undated record: not applied to state
 J_GDSTRANS,J_IGD,part_of,1941-12-08,,kirby/app15.md,h,parent at start (units.csv)
-J_GUNINF,J_25ARMY,part_of,1942-02-10,,extract (kirby/jm54),m,parent at start (units.csv); start = first dated mention
+J_GUNINF,J_25ARMY,part_of,1942-01-29,,extract (kirby/jm54),m,parent at start (units.csv); start = first dated mention
 J_IGD,J_15ARMY,attached,,,kirby1:3175,l,undated record: not applied to state
 J_IGD,J_25ARMY,part_of,,,jm54:178,l,undated record: not applied to state
 J_IGD,J_MASAKI,part_of,,,jm54:582,l,undated record: not applied to state
@@ -816,6 +881,7 @@ J_LOCTPS,J_25ARMY,part_of,1941-12-08,,kirby/app15.md B; jm54:269,h,parent at sta
 J_LOCTPS,J_IGD,attached,1942-01-31,1942-01-31,jm54:1131,h,
 J_LOCTPS,C_18DIV,attached,1942-01-31,,jm54:1133,m,
 J_MASAKI,J_IGD,part_of,1941-12-12,,jm54:582,m,parent at start (units.csv); start = first dated mention
+J_MASAKI,J_25ARMY,under_command,1941-12-12,,jm54:586,m,
 J_MORTAR,J_25ARMY,part_of,,,jm54:268,l,undated record: not applied to state
 J_MORTAR,J_25ARMY,part_of,,,jm54:269,l,undated record: not applied to state
 J_MORTAR,J_25ARMY,part_of,,,wig07:314,l,undated record: not applied to state
@@ -824,9 +890,10 @@ J_MORTAR,J_25ARMY,part_of,1941-12-08,,kirby/app15.md,h,parent at start (units.cs
 J_MORTAR,J_5DIV,attached,1942-01-31,,jm54:1132,h,
 J_MUKAIDE,J_5DIV,part_of,1941-12-08,,gold kirby 5174; wig11 649-650,m,parent at start (units.csv)
 J_MUKAIDE,J_25ARMY,under_command,1942-01-10,1942-01-15,jm54:930,m,
-J_MUKAIDE,J_5DIV,under_command,1942-01-15,,jm54:954,m,
+J_MUKAIDE,J_5DIV,under_command,1942-01-15,,jm54:954,h,
 J_PENANGDET,J_5DIV,under_command,,,jm54:553,l,undated record: not applied to state
 J_PENANGDET,J_5DIV,part_of,1941-12-18,,jm54:553,m,parent at start (units.csv); start = first dated mention
+J_PENANGDET,J_25ARMY,under_command,1941-12-25,,jm54:745,m,
 J_SAEKI,J_55INF,support,,,jm54:1047,l,undated record: not applied to state
 J_SAEKI,J_5DIV,part_of,1941-12-09,,jm54:458-473,m,parent at start (units.csv); start = first dated mention
 J_SAEKI,J_9BDE,under_command,1941-12-09,,jm54:458,m,at evening
@@ -834,6 +901,7 @@ J_STRAITSBOAT,J_25ARMY,part_of,,,kirby/app26.md,l,parent at start (units.csv); s
 J_SUGIURA,J_5DIV,part_of,1942-01-25,,jm54:996,m,parent at start (units.csv); start = first dated mention
 J_TKBN5,J_5DIV,attached,,,jm54:563,l,undated record: not applied to state
 J_TKBN5,J_IGD,attached,,,kirby1:6357,l,undated record: not applied to state
+J_TKBN5,J_IGD,attached,,,wig14:600,l,undated record: not applied to state
 J_TKBN5,J_25ARMY,part_of,,,jm54:268,l,undated record: not applied to state
 J_TKBN5,J_3TKGP,part_of,,,jm54:268,l,undated record: not applied to state
 J_TKBN5,J_23BDE,part_of,,,jm54:607,l,undated record: not applied to state

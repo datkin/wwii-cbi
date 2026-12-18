@@ -1,0 +1,6 @@
+unit_id,parent_id,rel,from_date,src,conf,note
+C_8BDE,C_11DIV,part_of,1942-02-01,kirby1:6218-6219,m,"9th Indian Div broken up after loss of 22 Bde; 8 Bde absorbed into 11th Div. Source gives no day; date approximate (after the 31 Jan withdrawal to the island, before 8 Feb: kirby1:6303 has 8 Bde in 11 Div reserve)"
+C_12BDE,C_CMDRESERVE,part_of,1942-02-01,kirby1:6211,m,"12th Ind Bde (Paris) to form the Command Reserve in Percival's island plan (no day given; approximate); earlier: sent to Singapore Island to re-form (kirby1:4947)"
+C_15BDE,C_IIICORPS,part_of,1942-02-01,kirby1:6471,l,"on 9 Feb Percival 'had already ordered III Corps to place 15th Brigade in Command Reserve' so 15 Bde sat under III Corps (Corps reserve) after leaving 11th Div; no day for the change (approximate)"
+C_18DIV,C_IIICORPS,part_of,1942-02-01,kirby1:6207-6208,m,"Northern Area: III Corps 'consisting of 11th Indian and 18th British Divisions' (island organisation; no day given, approximate)"
+C_5FD,C_44BDE,attached,1942-02-06,kirby1:6338-6339; reconstructed 8 Feb note,m,"5th Fd Regt in support of 44th Bde (arrived 6-7 Feb per the reconstruction); support relation not a formation parent"

@@ -123,8 +123,16 @@ def main(files):
     L.append("- 5/14th Punjab: Penang Fortress (Kirby, Percival) at 7 Dec; 12 Bde in the prototype gold set from January; timeline row from the records.")
     L.append("- 2/12th FF Regt: Percival App.B lists it under 8 Bde; Kirby App.10 note 3 settles it as 22 Bde 'temporarily attached to 8 Bde' (units.csv: 22 Bde).")
     L.append("- Brigade grouping of 41st/42nd Inf Regts: Prasad App.H puts 41i, 42i under 21 Bde, 11i, 21i under 9 Bde; Kirby App.15 has 9 Bde = 11th+41st, 21 Bde = 21st+42nd (used; Kirby is consistent with its own text).")
-    L.append("- JM-54 detachment names (Kouda/Koura = Mukaide; Kiba = Koba/55th; Wami/Wabimi = Takumi/56th; Saeni/Saini/Saheki = Saeki) are identifications made here (conf m); see alias notes.")
+    L.append("- JM-54 detachment names, VERIFIED against the text in round 2 (conf h; evidence in the alias notes):")
+    L.append("  - WAMI/WABIMI Detachment = Takumi Detachment = 23rd Inf Bde (Maj-Gen Takumi/'Wami') built on the 56th Inf Regt (alias now J_23BDE, was J_56INF): jm54 051:10-25 (23 Bde HQ + 56th Inf), 058:32 (landed Kota Bharu), 078:8 (56th Inf main force took Kuantan 31 Dec); prasad appH:30; jm107 018:10.")
+    L.append("  - KIBA / KINIWA [sic] Detachment = Koba Detachment = 55th Inf Regt (Col. Koba) (J_55INF): jm54 078:10 (main force of 55th Inf, landed Kota Bharu 28 Dec, overland to Kuantan, under the Wami Det commander in Jan), 093:6-14 (Kuantan, Endau, Mersing 26 Jan); prasad appH:100-103. Kirby app15:116-118 lists both regiments under 23 Bde.")
+    L.append("  - KOUDA/KOURA Detachment = Mukaide Detachment (J_MUKAIDE): jm54 083:10, 085:3-23 (1st Tank Regt + 1 bn of 5th Div, Gemas bridge 14 Jan, under 5th Div 15 Jan: 086:10) = kirby1:5183, 5198 and wig11:649-650.")
+    L.append("  - SAENI/SAINI (Jitra, 5th Recon Regt nucleus, 581 men: jm54 038:26-32, 040:5-12) and SAHEKI (Kluang/Zeraman: jm54 093:16, 094:4) are the one SAEKI Detachment of the jm54 table of contents (008:10); the Kluang employment had a different make-up (1 inf bn + art/eng coys), so the identity of the two employments is by name only (J_SAEKI, conf m).")
     L.append("- Kokushi (Prasad) / Kunishi (Kirby) and Iwakuro / Iwaguro are one man each; both spellings resolve.\n")
+    L.append("### Round 2: reorganisations found in the text (units/oob_reorg.csv) and what is left\n")
+    L.append("- 8 Bde -> 11th Div: Kirby 6218-6219 (9th Div broken up, 8 Bde absorbed into 11th Div; no day given, dated approx 1 Feb); 12 Bde -> Command Reserve: kirby1:6211; 15 Bde under III Corps (Corps/Command Reserve): kirby1:6471 (9 Feb); 18th Div under III Corps: kirby1:6207-6208; 5th Fd Regt supporting 44 Bde: kirby1:6338-6339. Reorg rows are conf m/l and flagged approximate.")
+    L.append("- 53 Bde under 11th Div (21 Jan) is explained as a temporary under_command ('would revert', kirby1:5385). C_IIICORPS part_of C_9DIV (wig11:97) is a reversed record ('made up from'); applied swapped it only restates the Dec-1941 parent. J_42INF part_of J_TKBN5 (kirby1:4882, 'spearhead' column) is left DIRECTION SUSPECT (ambiguous).")
+    L.append("- Remaining 8 Feb conflicts have no dated source in the landed facts (the 'what' column says so); several are internal duplicates of the reconstruction (Bahawalpur, 4/19 Hyderabad, ISF units).\n")
     # weak
     comm = defaultdict(list)
     for r in csv.DictReader(open(os.path.join(HERE, "commanders.csv"))):

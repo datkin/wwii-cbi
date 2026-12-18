@@ -16,6 +16,7 @@ C_15BDE,1941-12-14,600,,,,,,,,,reported,approx,prasad:3489,h,"""barely six hundr
 C_15BDE,1941-12-14,600,,,,,,,,,reported,approx,wig09:135,h,nq=approx,15th Brigade
 C_15BDE,1942-01-28,1000,,,,,,,,,reported,approx,prasad:5559,m,approximately one thousand men passed through 2/2 Gurkha Rifles; nq=approx,the 15th Indian Infantry Brigade
 C_15BDE,1942-02-10,1500,,,,,,,,,reported,approx,kirby1:6682,h,nq=approx,15th Brigade
+C_15BDE,1942-02-10,1500,,,,,,,,,reported,approx,wig16:229,h,nq=approx,The 6th/ 15th Brigade
 C_15BDE,1942-02-11,1500,,,,,,,,,reported,approx,kirby1:6729,m,"'a brigade some 1,500 strong' before the march; nq=approx",15 Brigade
 C_15BDE,1942-02-11,400,,,,,,,,,after_loss,approx,kirby1:6729,m,'some 400 survivors'; reached 22nd Australian Brigade’s positions; nq=approx; loss cat survivors,15 Brigade
 C_16LAA,,,,,,,16,,,sixteen Bofors,reported,stated,perc:1136,h,,the 16 Light A.A. Battery
@@ -23,12 +24,13 @@ C_18DIV,,22200,,,,,,,,,reported,stated,wig07:307,m,total strength,18th Division
 C_1BAHAW,,600,,,,,,,,,establishment,stated,kirby/app10_oob.md (Airfield Defence),m,units.csv est_men/est_tanks: parent corrected from C_MALAYA: Kirby App.10: Airfield Defence Troops (two coys ,
 C_1LEIC,1941-12-13,50,,,,,,,,,after_loss,stated,prasad:3361,m,only fifty men had managed to cross the flooded river; nq=exact; ids ambiguous: C_1LEIC;C_BRITBN,the Leicesters
 C_1_14PJB,,800,,,,,,,,,establishment,stated,kirby/app10_oob.md,m,units.csv est_men/est_tanks: ,
+C_1_5SHERW,1942-02-12,100,,,,,,,,,reported,approx,wig16:719,m,nq=approx,Sherwood Foresters
+C_22AUSBDE,1942-02-10,1100,,,,,,,,,reported,approx,kirby1:6682,h,nq=approx,22nd Brigade
 C_22AUSBDE,1942-02-12,,,,800,,,,,,reported,stated,kirby1:6868,h,,22nd Australian Brigade
 C_22BDE,,350,,,,,,,,,after_loss,approx,kirby1:5790,h,"reduced to headquarters and some 350 troops; exhausted, practically without ammunition; nq=approx",22nd Indian Brigade
 C_22BDE,,,,,,,,,,,after_loss,approx,perc:2671,m,'only about IOQ were saved' ferrying across the Straits; probably 100; nq=approx; loss cat survivors,The 22 Brigade
 C_22BDE,1942-01-06,,,,,,,,,two-thirds of its original strength,reported,stated,kirby1:4714,m,,22nd Brigade
 C_22BDE,1942-01-28,,,,,,,,,,after_loss,stated,prasad:5531,m,'went into liquidation leaving only a few survivors'; nq=few; loss cat survivors,the whole of the 22nd Indian Inantry Brigade
-C_22BDE,1942-02-10,1100,,,,,,,,,reported,approx,kirby1:6682,l,nq=approx; ids ambiguous: C_22BDE;C_22AUSBDE,22nd Brigade
 C_28BDE,,,,,,,,,,total strength of less than one battalion,after_loss,stated,perc:2124,m,remaining two battalions; sub-unit of C_28BDE,the remaining two
 C_28BDE,1942-01-07,,,,,,,,,a third of its original strength,reported,stated,kirby1:4881,h,,28th Brigade
 C_28BDE,1942-01-08,,,,,,,,,only one battalion,after_loss,stated,prasad:4639,h,,The 28th Indian Infantry Brigade
@@ -37,9 +39,15 @@ C_2ASH,,800,,,,,,,,,establishment,stated,kirby/app10_oob.md,m,units.csv est_men/
 C_2ASH,,250,,,,,,,,,reported,stated,kirby1:5815,h,'250 strong'; nq=exact,2nd Argylls
 C_2ASH,,250,,,,,,,,,reported,stated,kirby1:6229,h,nq=exact,Argylls
 C_2ASH,,150,,,,,,,,,reported,stated,kirby1:6229,h,nq=exact; sub-unit of C_2ASH,Marines
+C_2ASH,,250,,,,,,,,,after_loss,stated,wig13:624,h,"reorganised, 'only 250 strong'; nq=exact",the Argylls
+C_2ASH,,400,,,,,,,,,reported,stated,wig14:257,h,,the Argylls
+C_2ASH,,150,,,,,,,,,reported,stated,wig14:257,m,sub-unit of C_2ASH,marines
 C_2ASH,1942-01-07,100,,,,,,,,,after_loss,approx,wig10:594,m,'all but about a hundred of them were lost'; nq=approx; loss cat survivors,the Argyll companies on the railway and the estate road
+C_2ASH,1942-01-31,90,,,,,,,,,after_loss,stated,wig13:933,m,'a mere ninety had remained' when withdrawn from the fighting; nq=approx,The Argylls
 C_2ASH,1942-02-09,350,,,,,,,,,reported,stated,perc:3300,h,of which 150 were Royal Marines,the 2 Argyll and Sutherland Highlanders
 C_2ASH,1942-02-09,850,,,,,,,,,after_loss,stated,prasad:6064,m,'only 850 in all'; battalion antecedent from 6064,2 Argyll
+C_2ASH,1942-02-09,400,,,,,,,,,reported,stated,wig15:491,m,'40 0 ... strong including 150 marines' read as 400; page-break garble,the Argylls
+C_2ASH,1942-02-10,400,,,,,,,,,reported,stated,wig16:230,h,"'less than 400 strong, including the administrative personnel'; nq=at_most",The Argylls
 C_2ESURREY,1941-12-14,15,,,,,,,,,after_loss,stated,prasad:3507,m,"""only fifteen men left""; the battalion's only reserve; nq=exact; sub-unit of C_2ESURREY",A Company
 C_2ESURREY,1941-12-16,,10,260,,,,,,,reported,stated,prasad:3626,h,"""ten officers and two hundred and sixty men""",2 East Surrey
 C_2LOYALS,,800,,,,,,,,,establishment,stated,kirby/app10_oob.md (1 Malaya Bde),m,units.csv est_men/est_tanks: sent to Segamat 12 Jan (kirby 5187); parent corrected from C_MALAYA: Kirby App.1,
@@ -48,6 +56,7 @@ C_2MALAY,,800,,,,,,,,,establishment,stated,gold prasad 4656,m,units.csv est_men/
 C_2SEL,,500,,,,,,,,,establishment,stated,gold prasad 4756,m,units.csv est_men/est_tanks: volunteers; parent corrected from C_LOC: FMSVF battalion (prototype: L of C),
 C_2_10BAL,,800,,,,,,,,,establishment,stated,kirby/app10_oob.md,m,units.csv est_men/est_tanks: ,
 C_2_10BAL,1941-12-07,,,,,,2,,,,reported,stated,prasad:2703,m,two reconditioned 18-pounder guns manned by battalion personnel,2 Baluch
+C_2_10FD,1942-02-09,200,,,,,,,,,reported,stated,wig15:191,m,,the 2/10th Field Company
 C_2_12FF,,800,,,,,,,,,establishment,stated,kirby/app10_oob.md,m,units.csv est_men/est_tanks: ,
 C_2_12FF,1942-01-03,40,,,,,,,,,after_loss,stated,kirby1:4709,m,Cumming and forty men fought their way back; remainder left behind; loss cat survivors,the 2/12th
 C_2_12FF,1942-02-06,150,,,,,,,,,after_loss,stated,prasad:5925,h,'only 150 strong',2/12 Frontier Force Regiment
@@ -55,6 +64,8 @@ C_2_16PJB,,800,,,,,,,,,establishment,stated,kirby/app10_oob.md (6 Bde),m,units.c
 C_2_16PJB,1941-12-16,500,,,,,,,,,reported,approx,prasad:3626,h,nq=approx,2/16 Punjab
 C_2_17DOG,,800,,,,,,,,,establishment,stated,kirby/app10_oob.md,m,units.csv est_men/est_tanks: Singapore Fortress,
 C_2_18AIF,1942-02-09,400,,,,,,,,,reported,approx,kirby1:6455,h,nq=approx,2/18th Battalion
+C_2_18AIF,1942-02-09,330,,,,,,,,,reported,approx,wig15:478,m,'about 330 strong'; nq=approx,the 2/18th Battalion
+C_2_18AIF,1942-02-12,,,,250,,,,,,after_loss,stated,wig16:757,h,had been reduced to,The 2/18th Battalion
 C_2_18GARH,,800,,,,,,,,,establishment,stated,kirby/app10_oob.md,m,units.csv est_men/est_tanks: ,
 C_2_18GARH,1941-12-31,300,,,,,,,,,reported,approx,kirby1:4700,l,nq=approx; ids ambiguous: C_2_18GARH;C_5_18GARH,The Garhwalis
 C_2_18GARH,1942-01-17,400,,,,,,,,,reported,approx,kirby1:5270,l,nq=approx; ids ambiguous: C_2_18GARH;C_5_18GARH,the Garhwalis
@@ -66,6 +77,7 @@ C_2_1GR,,800,,,,,,,,,establishment,stated,kirby/app10_oob.md,m,units.csv est_men
 C_2_1GR,,,,,,,,,,reduced to one company,after_loss,stated,kirby1:3759,h,,2/1st Gurkha Rifles
 C_2_1GR,,,,,,,,,,one company,after_loss,stated,wig08:344,h,'reduced to one company',The 2/1st Gurkha
 C_2_1GR,1941-12-16,300,,,,,,,,,after_loss,stated,prasad:3632,h,"""mustered only three hundred men""; nq=exact",2/1 Gurkha Rifles
+C_2_20AIF,1942-02-11,90,,,,,,,,,reported,approx,wig16:610,m,nq=approx,about ninety men under Major Robertson of the 2/20th Battalion
 C_2_26AIF,,900,,,,,,,,,establishment,stated,kirby/app10_oob.md,m,units.csv est_men/est_tanks: ,
 C_2_29AIF,,900,,,,,,,,,establishment,stated,kirby/app10_oob.md,m,units.csv est_men/est_tanks: ,
 C_2_29AIF,,130,,,,,,,,,after_loss,stated,wig12:884,h,only 130 men mustered,the 2/29th Battalion
@@ -77,8 +89,11 @@ C_2_30AIF,,900,,,,,,,,,establishment,stated,kirby/app10_oob.md,m,units.csv est_m
 C_2_30AIF,1942-01-14,38,,,,,,,,,reported,stated,wig11:462,m,the party with Duffy,Duffy
 C_2_4MG,,2000,,,,,,,,,reported,quoted,prasad:5280,m,"'From Australia came a machine-gun battalion and 2,000 reinforcements'; nq=exact","a machine-gun battalion and 2,000 reinforcements"
 C_2_4MG,1942-01-24,,,,942,,,,,,reported,stated,wig13:206,h,arrived 24 January,the 2/4th Australian Machine Gun Battalion
+C_2_4MG,1942-02-12,400,,,,,,,,,reported,stated,wig16:718,m,'including 400 in',the 2/4th Machine Gun Battalion
 C_2_9GR,,800,,,,,,,,,establishment,stated,kirby/app10_oob.md,m,units.csv est_men/est_tanks: ,
 C_2_9GR,1942-01-08,,,,350,,,,,,reported,approx,kirby1:4894,h,approximate strength on the 8th; nq=approx,2/9th Gurkha Rifles
+C_35LAA,,,,,,,,24,,,establishment,stated,kirby1:4414,m,units.csv est_men/est_tanks: 24 guns (kirby1:4414); added round 2,
+C_35LAA,,,,,,,24,,,,reported,stated,kirby1:4414,h,,35th Light Anti-Aircraft Regiment
 C_3CAV,,500,,,,,,,,,establishment,stated,kirby/app10_oob.md,m,units.csv est_men/est_tanks: lorried; to Moir's force 1 Jan (kirby 4719),
 C_3NS,,500,,,,,,,,,establishment,stated,gold prasad 4650,m,units.csv est_men/est_tanks: volunteers; parent corrected from C_LOC: FMSVF battalion (prototype: L of C),
 C_3SEL,,500,,,,,,,,,establishment,stated,gold prasad 4651,m,units.csv est_men/est_tanks: volunteers; parent corrected from C_LOC: FMSVF battalion (prototype: L of C),
@@ -96,7 +111,9 @@ C_3_17DOG,1941-12-07,,,,,,2,,,,reported,stated,prasad:2703,m,two reconditioned 1
 C_44BDE,1942-02-12,,,,1200,,,,,,reported,approx,kirby1:6872,h,nq=approx,44th Brigade
 C_4_19HYD,,800,,,,,,,,,establishment,stated,kirby/app10_oob.md,m,units.csv est_men/est_tanks: ,
 C_4_19HYD,,500,,,,,,,,,reported,approx,kirby1:6229,h,majority semi-trained recruits; nq=approx,4/19th Hyderabad
+C_4_19HYD,,400,,,,,,,,,reported,stated,wig14:257,h,most semi-trained,the 4/19th Hyderabad
 C_4_19HYD,1942-01-08,,3,110,,,,,,,reported,approx,kirby1:4894,h,approximate strength on the 8th; nq=approx,4/19th Hyderabad
+C_4_19HYD,1942-02-09,440,,,,,,,,,reported,stated,wig15:496,m,including many newly-arrived reinforcements,the 4/ 19th Hyderabads
 C_4_9JAT,,800,,,,,,,,,establishment,stated,gold,m,units.csv est_men/est_tanks: ,
 C_4_9JAT,1942-01-19,,,,,,,,,,after_loss,stated,prasad:5060,m,'a few dozen' rejoined; nq=few; loss cat survivors,4/9 Jat
 C_5_11SIKH,,800,,,,,,,,,establishment,stated,kirby/app10_oob.md,m,units.csv est_men/est_tanks: with 15 Bde near Rawang 9-10 Jan (prasad 4696),
@@ -109,6 +126,8 @@ C_5_2PJB,,,,,,,,,50,,reported,quoted,wig10:560,h,"Deakin: withdrawn 176 miles in
 C_5_2PJB,1941-12-12,200,,,,,,,,,after_loss,approx,kirby1:3669,m,"'only some 200 men, including the Brigadier' rejoined the division the following; nq=approx; loss cat survivors",The Punjabis
 C_5_2PJB,1942-01-08,,1,80,,,,,,,reported,approx,kirby1:4894,h,approximate strength on the 8th; nq=approx,5/2nd Punjab
 C_6BDE,1941-12-16,"[200, 900]",,,,,,,,,after_loss,reported,prasad:3611,m,"""strength reduced to a few hundreds""; cut off the previous day; nq=several_hundred",6 Indian Infantry Brigade
+C_6HAA,,,,,,,,16,,,establishment,stated,kirby1:4414,m,units.csv est_men/est_tanks: 16 guns (kirby1:4414); added round 2,
+C_6HAA,,,,,,,16,,,,reported,stated,kirby1:4414,h,,6th Heavy Anti-Aircraft Regiment
 C_6_14PJB,1942-02-11,600,,,,,,,,,reported,stated,prasad:6200,m,'each with six hundred men',6/1 and 6/14 Punjab
 C_7_6RAJ,,800,,,,,,,,,establishment,stated,gold prasad 4804,m,units.csv est_men/est_tanks: ,
 C_7_6RAJ,1942-01-16,,2,120,,,,,,,after_loss,stated,kirby1:5240,h,'all but two officers and one hundred and twenty men'; day's total; loss cat survivors,the Rajputana Rifles
@@ -120,9 +139,11 @@ C_AADEF,,,,,,,150,,,,reported,approx,kirby1:6173,h,'about one hundred and fifty 
 C_ASRB,,440,,,,,,,,,reported,stated,kirby1:6185,h,'440 strong'; three companies; nq=exact,a Special Reserve Battalion
 C_ASRB,,440,,,,,,,,,establishment,stated,reconstructed/oob_1942-02-08.csv,m,"units.csv est_men/est_tanks: Maj A. E. Saggers; formed from reinforcements, completed 8 Feb 1942",
 C_ASRB,1942-02-11,220,,,,,,,,,reported,approx,prasad:6212,h,'some 220 men',the Australian Special Reserve Battalion
+C_ASRB,1942-02-11,220,,,,,,,,,reported,approx,wig16:340,h,nq=approx,the Australian Special Reserve Battalion
 C_BATUPAHAT,,,,,2000,,,,,,reported,approx,perc:2653,h,"'comprising about 2,000 officers and men'; nq=approx; sub-unit of C_BATUPAHAT",The remainder
 C_BRITBN,,800,,,,,,,,,establishment,stated,gold kirby 4733/4736,m,units.csv est_men/est_tanks: amalgamated Dec 1941,
 C_BRITBN,1942-02-11,130,,,,,,,,,reported,stated,prasad:6221,h,on reaching the Reformatory Road,the British Battalion
+C_BRITBN,1942-02-11,400,,,,,,,,,reported,approx,wig16:389,h,nq=approx,the Punjabis and the British Battalion
 C_CMDRESERVE,,,,,,,,,,One Brigade Group,reported,stated,perc:2335,h,,Command Reserve
 C_DALFORCE,,2000,,,,,,,,,establishment,stated,reconstructed/oob_1942-02-08.csv,m,"units.csv est_men/est_tanks: 'initial 2,000 planned'; companies attached to Area commands",
 C_EASTFORCE,,,,,,,,,,One Brigade Group at full strength,reported,approx,perc:2330,h,,Eastforce
@@ -132,6 +153,9 @@ C_INDCOY,,250,,,,,,,,,establishment,stated,gold kirby 4732,m,units.csv est_men/e
 C_JATPJB,,800,,,,,,,,,establishment,stated,gold kirby 4735,m,units.csv est_men/est_tanks: Prasad names it by its 2/9 Jat element; parent corrected from C_LOC: Kirby App.1,
 C_JATPJB,,,15,680,,,,,,,reported,stated,prasad:5923,m,15 British officers,the new Jat battalion
 C_JATPJB,1942-01-19,,6,200,,,,,,,after_loss,approx,wig12:377,l,'six officers and about 200 men' who mustered at Bakri; nq=approx; ids ambiguous: C_JATPJB;C_4_9JAT,the Jats
+C_MALAYA,1942-02-10,100000,,,,,,,,,reported,reported,wig16:175,m,"reported to Cabinet by the C.I.G.S.: 'over 100,000 men'; nq=at_least",Percival
+C_MERRETT,1942-02-10,200,,,,,,,,,reported,approx,wig16:315,h,nq=approx,Merrett Force
+C_MERRETT,1942-02-10,500,,,,,,,,,reported,approx,wig16:68,m,total strength at this stage; nq=approx,the 2/18th and Merrett Force
 C_MUARFORCE,,4000,,,,,,,,,reported,stated,prasad:5092,h,total,the Muar force
 C_PERAKFLOT,,,,,,,,,,only two motor launches,after_loss,stated,kirby1:4743,h,,the Perak Flotilla
 C_RAF,,,,,,,,,,reduced to about a hundred aircraft,after_loss,approx,kirby1:4102,m,including the Dutch reinforcements,Allied air forces
@@ -142,6 +166,7 @@ C_ROSE,,40,,,,,,,,,reported,approx,perc:1675,h,nq=approx,Rose Force
 C_SINGFORT,,,,,,,,,,Two weak Infantry Brigades and the Straits Settlements Volunteer Force,reported,stated,perc:2332,h,,Singapore Fortress
 C_TESTER,1942-01-11,,,,200,,,,,,after_loss,approx,kirby1:5000,h,reduced to some 200 all ranks; nq=approx,Tester’s force
 C_WESTFORCE,,,,,,,,,,The equivalent of one strong division,reported,approx,perc:2331,h,,Westforce
+C_XBN,1942-02-10,200,,,,,,,,,after_loss,approx,wig16:258,h,about 200 Australians mustered by Lieut Colonel Boyes; nq=approx,"""X"" Battalion"
 C_XBN,1942-02-11,,,,,,,,,,after_loss,stated,kirby1:6727,m,'Only a few survivo[rs] succeeded in finding their way back to Reformatory Road'; nq=few; loss cat survivors,‘X’ Battalion
 J_114INF,,3500,,,,,,,,,reported,stated,wig07:307,h,"each regiment 3,500 strong",114th and 124th Regts
 J_114INF,1941-12-08,3525,,,,,,,,,establishment,stated,kirby/app15.md,h,units.csv est_men/est_tanks: not yet in Malaya; parent corrected from J_18DIV: Kirby App.15: 35th Inf Bde (Ka,
@@ -150,6 +175,7 @@ J_11INF,1941-12-08,2600,,,,,,,,,establishment,stated,kirby/app15.md; prasad/appH
 J_14TK,1941-12-08,,,,,,,45,,,establishment,stated,kirby/app15.md note 3,h,units.csv est_men/est_tanks: 45 light tanks; with the Guards Division from Feb 1942,
 J_14TK,1941-12-08,,,,,,,45,,45 light,establishment,stated,kirby/app15.md note 3,h,,
 J_18DIV,1941-12-08,22206,,,,,,,,,establishment,stated,kirby/app15.md,h,"units.csv est_men/est_tanks: Mutaguchi; mostly not yet in Malaya; Kirby App.15: 22,206 men, 5,707 horses",
+J_18DIV,1942-02-08,,,,,,,,,"thirteen infantry battalions, with five in reserve",reported,stated,wig15:261,m,"available for the landings, per Japanese post-war accounts",5th and 18th Divisions
 J_1TK,1941-12-08,,,,,,,57,,,establishment,stated,kirby/app15.md note 4,h,units.csv est_men/est_tanks: 37 medium + 20 light,
 J_1TK,1941-12-08,,,,,,,57,,37 medium + 20 light (3 medium coys of 10 medium+2 light each; 1 light coy of 10; HQ 2M+1L; munition train 5M+3L),establishment,stated,kirby/app15.md notes 3-4,h,,
 J_21INF,1941-12-08,2600,,,,,,,,,establishment,stated,kirby/app15.md,h,units.csv est_men/est_tanks: reached Singora 8 Jan (kirby 4949); not in action this week,
@@ -171,7 +197,7 @@ J_42INF,,2600,,,,,,,,,reported,stated,wig07:305,h,"each regiment 2,600 strong",2
 J_42INF,1941-12-08,2600,,,,,,,,,establishment,stated,kirby/app15.md; prasad/appH,h,units.csv est_men/est_tanks: attached to 9 Bde operations at Slim River,
 J_4GDS,1941-12-08,2600,,,,,,,,,establishment,stated,kirby/app15.md; prasad/appH,h,units.csv est_men/est_tanks: coastal advance,
 J_55INF,1941-12-08,3525,,,,,,,,,establishment,stated,prasad/appH,m,units.csv est_men/est_tanks: landed Kota Bharu 28 Dec; to Kuantan; parent corrected from J_18DIV: Kirby App.1,
-J_56INF,,3500,,,,,,,,,reported,stated,wig07:307,m,"each regiment 3,500 strong",55th and 56th Regts
+J_56INF,,3500,,,,,,,,,reported,stated,wig07:307,h,"each regiment 3,500 strong",55th and 56th Regts
 J_56INF,1941-12-08,3525,,,,,,,,,establishment,stated,prasad/appH,m,units.csv est_men/est_tanks: east coast: Kota Bharu to Kuantan; parent corrected from J_18DIV: Kirby App.15: ,
 J_5DIV,,15300,,,,,,,,,reported,stated,wig07:305,h,total strength,5th Division
 J_5DIV,1941-12-08,15342,,,,,,,,,establishment,stated,kirby/app15.md,h,"units.csv est_men/est_tanks: Matsui; Kirby App.15: 15,342 men, 1,008 vehicles (mechanized)",

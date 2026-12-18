@@ -31,3 +31,9 @@ wgm03
 wgm04
 wgm05
 wgm06
+wgm07
+wgm08
+wgm09
+wgm10
+wgm11
+wgm12
