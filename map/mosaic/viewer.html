@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><title>Malaya 1941-42: HIND 1076 map mosaic</title>
+<meta name="claude:search" content="A map viewer for a seamless mosaic of the 1944-45 Survey of India HIND 1076 quarter-inch topographic sheets of Malaya, georeferenced to WGS84, with a toggle between full-resolution tiles and a single preview image, a modern Natural Earth reference overlay, sheet outlines and an opacity slider.">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.css">
+<script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.js"></script>
+<style>
+ html,body{margin:0;height:100%;font:13px/1.35 system-ui,sans-serif}
+ #map{position:absolute;inset:0;background:#d9e3e6}
+ .town{background:none;border:0;font:11px system-ui,sans-serif;color:#222;white-space:nowrap;text-shadow:0 0 2px #fff,0 0 2px #fff}
+ .sheetlbl{background:none;border:0}
+ .sheetlbl span{display:inline-block;transform:translate(-50%,-50%);font:600 12px system-ui,sans-serif;color:#5b2a86;white-space:nowrap;text-align:center;text-shadow:0 0 3px #fff,0 0 3px #fff}
+ #panel{position:absolute;z-index:1000;top:10px;right:10px;background:#fffffff2;padding:10px 12px;border-radius:6px;
+        box-shadow:0 1px 4px #0004;max-width:300px}
+ #panel h3{margin:0 0 6px;font-size:14px} #panel label{display:block;margin:4px 0}
+ #panel fieldset{border:1px solid #ccc;border-radius:4px;margin:6px 0;padding:4px 8px}
+ #panel legend{font-size:12px;color:#444}
+ .note{color:#555;font-size:12px} .warn{color:#8a4b00}
+</style></head><body>
+<div id="map"></div>
+<div id="panel">
+ <h3>Malaya 1941&ndash;42: HIND 1076 mosaic</h3>
+ <fieldset><legend>Period map</legend>
+  <label><input type="radio" name="src" value="tiles" id="srcT"> Full tile pyramid (25 m sheets, z6&ndash;12)</label>
+  <label><input type="radio" name="src" value="preview" id="srcP" checked> Single preview image</label>
+  <div id="srcnote" class="note"></div>
+ </fieldset>
+ <label>Map opacity <input id="op" type="range" min="0" max="1" step="0.05" value="1"></label>
+ <label><input type="checkbox" id="bm"> Modern reference (Natural Earth: coast, roads red, rail dashed)</label>
+ <label><input type="checkbox" id="sh" checked> Sheet outlines and numbers</label>
+ <div class="note" id="info"></div>
+</div>
+<script>
+// Paths: the preview and basemap sit beside this page when published; in the repo the basemap is in ../viewer/
+// and the tiles in ../../cache/maps/tiles/ (serve the repo root with any static server). ?tiles=<url> overrides.
+const q = new URLSearchParams(location.search);
+const TILE_ROOT = q.get('tiles') || '../../cache/maps/tiles';
+const map = L.map('map', {zoomSnap: 0.5, minZoom: 5, maxZoom: 14}).setView([4.3, 101.8], 7);
+map.attributionControl.addAttribution('Period map: HIND 1076 (Survey of India edn of GSGS 4218, 1944&ndash;45), ANU Map Collection, copyright expired; 2A stand-in: AMS L509 NB 47-3 (1964) | Reference: Natural Earth');
+map.createPane('base'); map.getPane('base').style.zIndex = 450;
+map.createPane('sheets'); map.getPane('sheets').style.zIndex = 460;
+let tiles = null, preview = null, current = null, meta = null;
+const info = document.getElementById('info'), srcnote = document.getElementById('srcnote');
+const opacity = () => +document.getElementById('op').value;
+function useSource(s) {
+  if (current) map.removeLayer(current);
+  current = s === 'tiles' ? tiles : preview;
+  if (current) { current.setOpacity(opacity()); current.addTo(map); }
+  srcnote.textContent = s === 'tiles'
+    ? (tiles ? 'Tiles from ' + TILE_ROOT + ' (overzoomed beyond z12).' : 'Tiles not reachable here.')
+    : (meta ? `Preview: ${meta.size[0]}\u00d7${meta.size[1]} px at ${meta.res} m/px, ${meta.mb} MB.` : '');
+}
+document.querySelectorAll('input[name=src]').forEach(r => r.onchange = e => useSource(e.target.value));
+document.getElementById('op').oninput = () => current && current.setOpacity(opacity());
+
+fetch('preview.json').then(r => r.json()).then(m => {
+  meta = m;
+  preview = L.imageOverlay(m.image, m.bounds_wgs84, {opacity: opacity(), className: 'mosaic'});
+  const sheets = L.layerGroup().addTo(map);
+  m.sheets.forEach(s => {
+    const b = s.bounds_wgs84, st = !!s.standin;
+    L.rectangle(b, {pane: 'sheets', color: st ? '#c05000' : '#5b2a86', weight: 1, fill: false, dashArray: st ? '6 4' : null,
+                    interactive: false}).addTo(sheets);
+    const c = [(b[0][0] + b[1][0]) / 2, (b[0][1] + b[1][1]) / 2];
+    const esc = t => String(t).replace(/[&<>]/g, '');
+    const html = '<span>' + (st ? '2A stand-in<br>AMS L509 (1964)' : esc(s.sheet) + '<br>' + esc(s.place) + ' ' + esc(s.date)) + '</span>';
+    L.marker(c, {pane: 'sheets', interactive: false, icon: L.divIcon({className: 'sheetlbl', html, iconSize: [0, 0], iconAnchor: [0, 0]})}).addTo(sheets);
+  });
+  document.getElementById('sh').onchange = e => e.target.checked ? sheets.addTo(map) : map.removeLayer(sheets);
+  info.innerHTML = `${m.sheets.length} sheets. Sheet 2A (Singora/Hat Yai) is a <span class="warn">post-war 1964 AMS stand-in</span> (dashed). ` +
+    'Accuracy: railways lie a median ~70 m (max ~450 m) across the track from modern station positions; ' +
+    'features join across sheet edges within ~25 m (median), worst seen 330 m. A ~300 m no-data strip separates 2A from 2E (datum difference).';
+  map.fitBounds(m.bounds_wgs84, {padding: [10, 10]});
+  // probe for the tile pyramid; fall back to the preview if absent
+  fetch(TILE_ROOT + '/tiles.json').then(r => { if (!r.ok) throw 0; return r.json(); }).then(t => {
+    tiles = L.tileLayer(TILE_ROOT + '/{z}/{x}/{y}.webp', {minZoom: 5, maxZoom: 14, minNativeZoom: t.zmin, maxNativeZoom: t.zmax,
+                                                         bounds: t.bounds_wgs84, opacity: opacity(), className: 'mosaic'});
+    document.getElementById('srcT').checked = q.get('src') !== 'preview';
+    useSource(document.getElementById('srcT').checked ? 'tiles' : 'preview');
+  }).catch(() => { document.getElementById('srcT').disabled = true; useSource('preview'); });
+});
+
+const base = L.layerGroup();
+document.getElementById('bm').onchange = e => e.target.checked ? base.addTo(map) : map.removeLayer(base);
+const loadBase = u => fetch(u).then(r => { if (!r.ok) throw 0; return r.json(); });
+loadBase('basemap.json').catch(() => loadBase('../viewer/basemap.json')).then(b => {
+  const st = {coast: {color: '#1f5f99', weight: 1.5}, rivers: {color: '#4a90c8', weight: 1}, roads: {color: '#d62020', weight: 1.5},
+              rail: {color: '#111', weight: 1.5, dashArray: '6 3'}};
+  for (const k in st) b[k].forEach(ln => L.polyline(ln, {...st[k], pane: 'base', interactive: false}).addTo(base));
+  b.towns.forEach(([la, lo, n]) => L.marker([la, lo], {pane: 'base', interactive: false,
+    icon: L.divIcon({className: 'town', html: '&#9679; ' + n.replace(/[&<>]/g, ''), iconSize: null, iconAnchor: [4, 7]})}).addTo(base));
+}).catch(() => { document.getElementById('bm').disabled = true; });
+</script></body></html>

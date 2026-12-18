@@ -2,10 +2,16 @@
 import re
 
 
+# Sheets whose printed face is not the full degree square (read off the corner values on the scans):
+# 3F stops at 2 deg 15' N, the combined 3 G & K at 1 deg 45' N, and 3L and 4I at 1 deg 10' N.
+FACE = {"3F": (101, 2.25, 102, 3), "3G&K": (102, 1.75, 103, 3),
+        "3L": (103, 1 + 1 / 6, 104, 2), "4I": (104, 1 + 1 / 6, 105, 2)}
+
+
 def sheet_bbox(sheet):
     s = sheet.replace(" ", "").upper()
-    if s == "3G&K":
-        return (102, 1, 103, 3)
+    if s in FACE:
+        return FACE[s]
     m = re.fullmatch(r"([234])([A-P])", s)
     if not m:
         raise ValueError(sheet)

@@ -1,0 +1,17 @@
+seam,kind,lon,lat,feature,offset_m,note
+2A*/2E,NS,100.465,7.0,Hat Yai - Padang Besar railway; Hat Yai - Sadao road,0,"railway lines up E-W; the sheets do not meet: a ~350 m no-data strip (Indian 1954 vs Kertau 7 N, plus 33 m neatline inset)"
+2E/2I,NS,100.40,6.0,trunk road and railway S of Alor Star,55,"road +35 m, railway +80 m"
+2E/2F,EW,101.0,6.80,Hat Yai - Pattani railway,25,railway; continuous
+2I/2M,NS,100.55,5.0,trunk road and railway near Bagan Serai,,not resolvable: road and railway bend and a station sits at the join
+2I/2J,EW,101.0,5.55,Baling - Grik road,25,road bends at the join; low confidence
+2M/2N,EW,101.0,4.79,river and contours E of Kuala Kangsar (intended: road and railway; not in the crop),0,river and contours only; no road or railway in the crop
+2N/3B,NS,101.31,4.0,trunk road and railway at Sungkai,20,"railway 0 m, trunk road +40 m"
+2G/2K,NS,102.15,6.0,Kota Bharu - Kuala Krai railway,-50,railway
+2O/3C,NS,102.3,4.0,Kuala Lipis - Jerantut railway,25,railway on a curve; low confidence
+3B/3C,EW,102.0,3.45,Bentong - Karak road,100,road bends at the join; low confidence
+3B/3F,NS,101.79,3.0,Kuala Lumpur - Seremban road and railway,20,"railway 0 m, road +40 m"
+3F/3GK,EW,102.0,2.65,Seremban - Tampin railway and road,150,railway on a curve; low confidence
+3GK/3H,EW,103.0,2.42,Segamat - Labis - Kluang railway,0,railway; continuous
+3GK/3L,EW,103.0,1.87,Batu Pahat - Ayer Hitam road,40,"road +40 m, railway ~0, river -40 m"
+3H/3L,NS,103.35,2.0,Kluang - Johore Bahru railway and road,25,railway
+2N/3B,NS,101.53,4.0,jungle track and river near G Lebah (interior),-330,"largest misfit seen; isolated, hill-country detail"

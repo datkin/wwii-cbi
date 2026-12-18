@@ -6,6 +6,9 @@ pixel -> sheet plane: 8-parameter projective (homography) through the 4 corners,
 absorbs scan rotation and differential paper shrinkage.
 sheet plane -> sheet lon/lat: inverse polyconic (Everest 1830 Modified, a=6377304.063).
 sheet lon/lat -> WGS84: datum = "kertau" (EPSG:4245 -> 4326, ~150-190 m shift) or "none".
+Optional frame-JSON keys for other series: "proj" (sheet-plane proj string without the ellipsoid),
+"ellps" (ellipsoid proj params), "datum_epsg" (sheet datum, used when datum="kertau"),
+"clip_wsen" (keep only this graticule box of the face, in the sheet's own datum).
 """
 import json
 import numpy as np
@@ -37,13 +40,18 @@ class Sheet:
         lons = [c[k]["lonlat"][0] for k in c]
         lats = [c[k]["lonlat"][1] for k in c]
         self.bbox = (min(lons), min(lats), max(lons), max(lats))
+        self.clip = tuple(f["clip_wsen"]) if f.get("clip_wsen") else None  # keep only this part of the face
         lon0 = (min(lons) + max(lons)) / 2
-        self.poly = CRS.from_proj4(f"+proj=poly +lat_0={min(lats)} +lon_0={lon0} {EVEREST} +units=m +no_defs")
-        geo = CRS.from_proj4(f"+proj=longlat {EVEREST} +no_defs")
+        # sheet plane: polyconic on Everest 1830 Modified (HIND 1076) unless the frame JSON names another
+        # projection (e.g. AMS L509: UTM zone 47 on Everest 1830) and its geodetic datum (EPSG code)
+        ell = f.get("ellps", EVEREST)
+        proj = f.get("proj") or f"+proj=poly +lat_0={min(lats)} +lon_0={lon0}"
+        self.poly = CRS.from_proj4(f"{proj} {ell} +units=m +no_defs")
+        geo = CRS.from_proj4(f"+proj=longlat {ell} +no_defs")
         self.p2g = Transformer.from_crs(self.poly, geo, always_xy=True)
         self.g2p = Transformer.from_crs(geo, self.poly, always_xy=True)
-        if datum == "kertau":
-            self.d2w = Transformer.from_crs(CRS.from_epsg(4245), CRS.from_epsg(4326), always_xy=True)
+        if datum == "kertau":  # "kertau" = the sheet's own datum -> WGS84 (EPSG:4245 Kertau 1968 by default)
+            self.d2w = Transformer.from_crs(CRS.from_epsg(f.get("datum_epsg", 4245)), CRS.from_epsg(4326), always_xy=True)
         else:
             self.d2w = None
         self.datum = datum
@@ -67,6 +75,13 @@ class Sheet:
         return self._shift(np.asarray(lon), np.asarray(lat), 1)
 
     def outline_wgs(self, n=50):
+        if self.clip:
+            W, S, E, N = self.clip; t = np.linspace(0, 1, n)
+            lon = np.concatenate([W + t * (E - W), np.full(n, E), E - t * (E - W), np.full(n, W)])
+            lat = np.concatenate([np.full(n, N), N - t * (N - S), np.full(n, S), S + t * (N - S)])
+            if self.d2w:
+                lon, lat = self.d2w.transform(lon, lat)
+            return self._shift(np.asarray(lon), np.asarray(lat), 1)
         t = np.linspace(0, 1, n); c = self.f["corners"]; xs, ys = [], []
         for p, q in (("NW", "NE"), ("NE", "SE"), ("SE", "SW"), ("SW", "NW")):
             xs.append(c[p]["px"][0] + t * (c[q]["px"][0] - c[p]["px"][0]))
@@ -74,7 +89,7 @@ class Sheet:
         return self.px_to_wgs(np.concatenate(xs), np.concatenate(ys))
 
     def inside(self, lon, lat):
-        W, S, E, N = self.bbox
+        W, S, E, N = self.clip or self.bbox
         lon, lat = self._shift(np.asarray(lon, float), np.asarray(lat, float), -1)
         if self.d2w:
             lon, lat = self.d2w.transform(lon, lat, direction="INVERSE")

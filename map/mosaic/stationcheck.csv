@@ -1,0 +1,21 @@
+name,sheet,lat,lon,source,dx_px,dy_px,note
+Hat Yai Junction,2A*,7.00388889,100.4675,en.wikipedia.org/wiki/Hat_Yai_Junction_railway_station,1,0,L509 stand-in; rail runs N-S
+Padang Besar,2E,6.6633,100.3205,en.wikipedia.org/wiki/Padang_Besar_railway_station,-0.9,-1.7,station rebuilt for double tracking
+Alor Setar,2E,6.11305556,100.36944444,en.wikipedia.org/wiki/Alor_Setar_railway_station,2.8,0.8,
+Gurun,2I,5.81972222,100.47833333,en.wikipedia.org/wiki/Gurun_railway_station,1.3,0,
+Bukit Mertajam,2I,5.36111111,100.46083333,en.wikipedia.org/wiki/Bukit_Mertajam_railway_station,0,-10,low confidence: two lines near crosshair; station rebuilt 2010s
+Pattani (Khok Pho),2F,6.7289,101.0944,en.wikipedia.org/wiki/Pattani_railway_station,-11,14.2,Wikipedia coordinate given to 4 decimals only
+Yala,2F,6.5606,101.2928,en.wikipedia.org/wiki/Yala_railway_station,-3,1.7,
+Tumpat,2G,6.19888889,102.1675,en.wikipedia.org/wiki/Tumpat_railway_station,,,terminus: no cross-track direction; not used
+Su-ngai Kolok,2K,6.0258,101.9644,en.wikipedia.org/wiki/Su-ngai_Kolok_railway_station,0.35,-0.6,
+Ipoh,2N,4.59722222,101.07333333,en.wikipedia.org/wiki/Ipoh_railway_station,3,0,
+Tapah Road,2N,4.17277778,101.18916667,en.wikipedia.org/wiki/Tapah_Road_railway_station,8,0,
+Kuala Lipis,2O,4.18694444,102.05305556,en.wikipedia.org/wiki/Kuala_Lipis_railway_station,1.2,-1.2,
+Mentakab,3C,3.48444444,102.34333333,en.wikipedia.org/wiki/Mentakab_railway_station,0,0.5,
+Seremban,3F,2.71888889,101.94055556,en.wikipedia.org/wiki/Seremban_railway_station,-2.1,3.8,
+Tampin (Pulau Sebang),3GK,2.4635,102.22625,en.wikipedia.org/wiki/Pulau_Sebang/Tampin_railway_station,1.8,-3.8,
+Gemas,3GK,2.57972222,102.61366667,en.wikipedia.org/wiki/Gemas_railway_station,0,0.5,
+Segamat,3GK,2.50698,102.81412,en.wikipedia.org/wiki/Segamat_railway_station,1.5,-1.8,
+Labis,3GK,2.383139,103.01975,en.wikipedia.org/wiki/Labis_railway_station,8.8,-8.2,low confidence: station rebuilt for double tracking
+Kluang,3H,2.03533333,103.31666667,en.wikipedia.org/wiki/Kluang_railway_station,0.5,0,
+Kulai,3L,1.66430556,103.598,en.wikipedia.org/wiki/Kulai_railway_station,2.8,-5.0,rail and road run side by side

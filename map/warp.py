@@ -2,6 +2,7 @@
 
 Usage: python map/warp.py map/frames/hind1076_3B.json --out cache/maps/warped/hind1076_3B_3857.tif
          [--res 25] [--datum kertau|none] [--shift E N] [--png map/viewer/hind1076_3B.png --png-scale 3]
+         [--compress webp --quality 90] [--meta out.json]
 Writes a GeoTIFF (RGBA, deflate) and optionally a downscaled PNG plus a .json with its
 WGS84 bounds for Leaflet's imageOverlay.
 """
@@ -29,6 +30,9 @@ def main():
     ap.add_argument("--png")
     ap.add_argument("--png-scale", type=int, default=3)
     ap.add_argument("--png-colors", type=int, default=0, help="quantize PNG to N colours (0 = off)")
+    ap.add_argument("--compress", default="deflate", help="GeoTIFF compression: deflate | webp (lossy, see --quality)")
+    ap.add_argument("--quality", type=int, default=90, help="WebP quality for --compress webp")
+    ap.add_argument("--meta", help="also write the bounds/resolution JSON (world file) here")
     a = ap.parse_args()
     sh = load(a.frame, a.datum, tuple(a.shift))
     img = np.asarray(Image.open(sh.f["image"]).convert("RGB"))
@@ -52,7 +56,9 @@ def main():
         out[3, r0:r0 + len(rows)] = inside * 255
     os.makedirs(os.path.dirname(a.out), exist_ok=True)
     prof = dict(driver="GTiff", width=nx, height=ny, count=4, dtype="uint8", crs="EPSG:3857",
-                transform=from_origin(x0, y1, a.res, a.res), compress="deflate", tiled=True, photometric="RGB")
+                transform=from_origin(x0, y1, a.res, a.res), compress=a.compress, tiled=True, photometric="RGB")
+    if a.compress == "webp":
+        prof.update(webp_level=a.quality)
     with rasterio.open(a.out, "w", **prof) as dst:
         dst.write(out)
     lon0, lat1 = to_g.transform(x0, y1)
@@ -60,6 +66,8 @@ def main():
     meta = dict(bounds_wgs84=[[lat0, lon0], [lat1, lon1]], bounds_3857=[x0, y0, x1, y1], res=a.res,
                 datum=a.datum, shift_m=list(a.shift), size=[nx, ny])
     print(json.dumps(meta))
+    if a.meta:
+        json.dump(meta, open(a.meta, "w"), indent=1)
     if a.png:
         im = Image.fromarray(np.moveaxis(out, 0, 2), "RGBA")
         im = im.resize((nx // a.png_scale, ny // a.png_scale), Image.LANCZOS)

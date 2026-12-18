@@ -18,21 +18,40 @@ def dark(g, thr):
     return (g < thr).astype(np.float32)
 
 
-def thick_border(d, axis, frac=0.5):
+def black(rgb, thr):
+    """Black-ink mask: all three channels dark (excludes purple grid figures, red, blue, brown)."""
+    return (rgb.max(axis=2) < thr).astype(np.float32)
+
+
+def thick_border(d, axis, frac=0.5, nseg=8):
     """Return (first, last) index ranges of the outer thick border along an axis.
-    d: dark mask. axis=0 -> rows (horizontal lines), axis=1 -> cols."""
+    d: dark mask. axis=0 -> rows (horizontal lines), axis=1 -> cols.
+    The profile is taken in nseg short segments (so a slightly rotated scan does not smear the
+    border below `frac`), and the median of the per-segment runs is returned."""
     n = d.shape[1 - axis]
-    core = d[:, n // 5: 4 * n // 5] if axis == 0 else d[n // 5: 4 * n // 5, :]
-    prof = core.mean(axis=1 if axis == 0 else 0)
-    strong = np.where(prof > frac)[0]
-    # group consecutive runs; keep runs >= 6 px (thick border is ~10 px)
-    runs, start = [], strong[0]
-    for a, b in zip(strong[:-1], strong[1:]):
-        if b != a + 1:
-            runs.append((start, a)); start = b
-    runs.append((start, strong[-1]))
-    runs = [r for r in runs if r[1] - r[0] >= 6]
-    return runs[0], runs[-1]
+    firsts, lasts = [], []
+    for k in range(1, nseg - 1):
+        a, b = k * n // nseg, (k + 1) * n // nseg
+        core = d[:, a:b] if axis == 0 else d[a:b, :]
+        prof = core.mean(axis=1 if axis == 0 else 0)
+        strong = np.where(prof > frac)[0]
+        if len(strong) == 0:
+            continue
+        # group consecutive runs; keep runs >= 6 px (thick border is ~10 px)
+        runs, start = [], strong[0]
+        for p, q in zip(strong[:-1], strong[1:]):
+            if q != p + 1:
+                runs.append((start, p)); start = q
+        runs.append((start, strong[-1]))
+        L = len(prof)
+        runs = [r for r in runs if r[1] - r[0] >= 6]
+        lo = [r for r in runs if r[1] < 0.25 * L]; hi = [r for r in runs if r[0] > 0.75 * L]
+        if lo:
+            firsts.append(lo[0])
+        if hi:
+            lasts.append(hi[-1])
+    med = lambda rs: tuple(int(np.median([r[i] for r in rs])) for i in (0, 1))
+    return med(firsts), med(lasts)
 
 
 def edge_samples(d, side, inner, band=(40, 320), step=150, width=40, lo=0.1, hi=0.9):
@@ -81,10 +100,15 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("image")
     ap.add_argument("--sheet", required=True, help='e.g. "3 B"')
-    ap.add_argument("--thr", type=int, default=110)
+    ap.add_argument("--thr", type=int, default=140)
+    ap.add_argument("--bbox", type=float, nargs=4, metavar=("W", "S", "E", "N"),
+                    help="graticule values of the neatline corners (default: from the HIND sheet number)")
+    ap.add_argument("--gray", action="store_true", help="use grey level < thr (pilot behaviour) instead of black ink")
     a = ap.parse_args()
-    g = np.asarray(Image.open(a.image).convert("L"))
-    d = dark(g, a.thr)
+    rgb = np.asarray(Image.open(a.image).convert("RGB"))
+    g = rgb[:, :, 1]
+    d = dark(rgb.mean(2), a.thr) if a.gray else black(rgb, a.thr)
+    del rgb
     (t0, t1), (b0, b1) = thick_border(d, 0)
     (l0, l1), (r0, r1) = thick_border(d, 1)
     edges = {}
@@ -98,7 +122,7 @@ def main():
         x = (v["a"] + v["b"] * h["a"]) / (1 - v["b"] * h["b"])
         return [round(x, 2), round(h["a"] + h["b"] * x, 2)]
     from inventory_bbox import sheet_bbox
-    W_, S_, E_, N_ = sheet_bbox(a.sheet)
+    W_, S_, E_, N_ = a.bbox if a.bbox else sheet_bbox(a.sheet)
     out = dict(image=a.image, sheet=a.sheet, size=list(g.shape[::-1]), thick_border=dict(
         top=[int(t0), int(t1)], bottom=[int(b0), int(b1)], left=[int(l0), int(l1)], right=[int(r0), int(r1)]),
         edges=edges,
