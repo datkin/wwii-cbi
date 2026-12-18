@@ -268,3 +268,8 @@ The numbering scheme was checked against the known sheets Penang 2I, Kuala Lipis
 - **TIF:** 12188×15728 at 600 dpi, about 2 m/px, 575 MB raw.
 
 The JPG is enough for terrain classes, roads, milestones and most names. The TIF adds legible rubber hatching, small estate names and tracks. **Policy:** JPGs for the other sheets; the TIF only for a sheet that needs close reading.
+
+**Received 2026-12-18 (2):**
+- **HIND 1035 sheet 3L/12 "Singapore & Johore Bahru", 4th edn 1945.** Full-resolution TIF: 19338×14453 px, about 838 MB, sha256 f3bf5ff1…5f63. Stored as cache/maps/nla_raw/singapore_tif/singapore.tif, rebuilt from two `split` parts. This is an enlarged special sheet, about 103°37′–104°E. It covers the whole island, including the NW landing coast (Sarimbun, Kranji), the Johore Strait and Johore Bahru, with an inset for the southern islands.
+  - **Caveat:** its reliability diagram shows revision from 1945 air photographs and airfield information to March 1945. A few features may be post-February 1942, such as wartime Japanese airfield works. Cross-check against the 1:63,360 Survey Dept sheets from before 1942 where it matters.
+- **NLA nla.obj-257427896: HIND 1035 sheet 3L/11 "Johore: Kangkar Choh" (part of), 2nd edn 1944.** The 1st edition is FMS Surveys to Jan 1928 with partial revision to Dec 1935, copied by the War Office in 1941. The JPG is 3663×5000. It covers SW Johore from the Pontian district to Tanjong Kupang and the western Johore Strait. It is pre-war survey content, so it is a good 1941-state source for the western approach.
