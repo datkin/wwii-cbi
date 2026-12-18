@@ -1,0 +1,120 @@
+unit,parent,commander,area,location,state,strength,src,conf
+HQ Malaya Command,,Lt.-Gen. A. E. Percival,Command,Sime Road (ops); Fort Canning (admin),,"~85,000 all arms incl ~15,000 base/admin",K-fold; P§476/Gaz p.1314; K p.362,h
+A.A. Defences,HQ Malaya Command,,Command,Island-wide; docks priority,,"4 Hy AA regts +1 bty, 2 Lt AA regts -1 bty, ~150 guns, 1 S/L regt",P§462(b)/Gaz p.1312; K p.362,m
+12th Ind. Inf. Bde.,HQ Malaya Command,Brig. A. C. M. Paris,Command Reserve,Tyersall,weak,,"P§465/Gaz p.1313; K p.364; Pr p.309, p.311",h
+2nd A. & S. H.,12th Ind. Inf. Bde.,,Command Reserve,Tyersall,weak,CONFLICT 350 incl 150 RM [P§498] / 250+150 RM [K p.364 fn2] / 400 incl 150 RM 9 Feb [W p.325],P§498/Gaz p.1317; K p.364 fn2; W p.323-325,h
+4/19th Hyderabad,12th Ind. Inf. Bde.,,Command Reserve,Tyersall,semi-trained,CONFLICT ~500 [K p.364 fn2] / 400 [P§498] / 440 9 Feb [W p.325],K p.364 fn2; P§498/Gaz p.1317; Pr p.311,h
+5/2nd Punjab,12th Ind. Inf. Bde.,,Command Reserve,Tyersall,not fit for action,,"K corr. (p.364 fn2, p.376, p.395); Pr p.311",m
+Singapore Fortress (Southern Area),HQ Malaya Command,Maj.-Gen. F. Keith Simmons,Southern,"Changi to R. Jurong; Pengerang, Tekong, Blakang Mati, P. Brani, P. Bukum",,,K-fold; P§465/Gaz p.1313; Pr p.309,h
+1st Malaya Inf. Bde.,Singapore Fortress (Southern Area),Brig. G. G. R. Williams,Southern,Right: west of Singapore Town to Sungei Jurong,,,K-fold; P§477/Gaz p.1314; K p.370,h
+2nd Loyals,1st Malaya Inf. Bde.,,Southern,,weak (inferred: K p.362 'much under strength'),,K-fold; K p.362,h
+1st Malay Regt.,1st Malaya Inf. Bde.,,Southern,,untried,,K-fold; K p.362,h
+2nd Malay Regt. (less one coy.),1st Malaya Inf. Bde.,,Southern,,untried,,K-fold; K p.362,h
+One coy. Dalforce,1st Malaya Inf. Bde.,,Southern,,"irregular, partly armed",,K-fold; P§469/Gaz p.1313,h
+2nd Malaya Inf. Bde.,Singapore Fortress (Southern Area),Brig. F. H. Fraser,Southern,"Left: excl Civil Airport to incl Changi, with Pengerang and Tekong",,,K-fold; P§477/Gaz p.1314; K p.370,h
+1st Manch. M.G. Bn.,2nd Malaya Inf. Bde.,,Southern,,,,K-fold; Pr p.319 (A Coy guns with 2/2 GR: CONFLICT C15),m
+2nd Gordons,2nd Malaya Inf. Bde.,,Southern,,weak (inferred: K p.362),,K-fold,h
+5/11th Sikhs,2nd Malaya Inf. Bde.,,Southern,Changi area,amalgamated with 2/12th F.F. Regt. (6 Feb),2/12 F.F. element 150,K-fold; Pr p.311-312,h
+2/17th Dogras,2nd Malaya Inf. Bde.,,Southern,P. Tekong Besar,full strength; regular; untried,,"K-fold note 1; K p.362, p.370; P§467/Gaz p.1313; Pr p.309",h
+"Mysore Inf., I.S.F.",2nd Malaya Inf. Bde.,,Southern,Pengerang,,,K-fold note 2; Pr p.309; P§467/Gaz p.1313 (unnamed ISF bn),h
+"James Force, F.M.S.V.F.",2nd Malaya Inf. Bde.,,Southern,"(inferred: Blakang Mati and P. Brani, as the FMSV European M.G. unit of P§467)",,,K-fold; P§467/Gaz p.1313,m
+S.S.V.F. Bde.,Singapore Fortress (Southern Area),Col. Grimwood,Southern,Centre: Singapore Town area,static only (except European coys),,K-fold; P§477/Gaz p.1314; K p.362,h
+1st S.S.V.F. Bn.,S.S.V.F. Bde.,,Southern,Singapore Town,static only,,K-fold; K p.362,h
+2nd S.S.V.F. Bn.,S.S.V.F. Bde.,,Southern,Singapore Town,static only,,K-fold; K p.362,h
+4th S.S.V.F. Bn.,S.S.V.F. Bde.,,Southern,Singapore Town,static only,,K-fold; K p.362,h
+122nd Fd. Regt.,Singapore Fortress (Southern Area),,Southern,,,,K-fold (Area Troops); K p.364 (CONFLICT C12),m
+7th Coast Regt.,Singapore Fortress (Southern Area),,Southern,,,,K-fold (Area Troops),h
+9th Coast Regt.,Singapore Fortress (Southern Area),,Southern,,,,K-fold (Area Troops),h
+16th Defence Regt.,Singapore Fortress (Southern Area),,Southern,,,,K-fold (Area Troops),h
+Det. Independent Coy.,Singapore Fortress (Southern Area),,Southern,Pulau Bukum,,,P§467/Gaz p.1313; Pr p.309,h
+III Indian Corps (Northern Area),HQ Malaya Command,Lt.-Gen. Sir Lewis Heath,Northern,Changi (excl) to Causeway (excl),,"5 fd regts + 3 btys, 2 A/Tk regts, 1 mtn regt [K p.364]",K-fold; P§465/Gaz p.1313; Pr p.308,h
+11th Indian Division,III Indian Corps (Northern Area),Maj.-Gen. B. W. Key,Northern,Sungei Seletar to Causeway (~7 mi),absorbed 9th Ind. Div.,,"K-fold; P§463, §477; K p.364 fn1, p.369",h
+3rd Cav. (less one sqn.),11th Indian Division,,Northern,,,,K-fold,h
+100th Lt. Tank Sqn. (less det.),11th Indian Division,,Northern,,,,K-fold,h
+80th A/Tk. Regt. (less two tps.),11th Indian Division,,Northern,,,,K-fold,h
+85th A/Tk. Regt.,11th Indian Division,,Northern,,,,K-fold,h
+9th R. North'd. Fus. M.G. Bn. (less three coys.),11th Indian Division,,Northern,,landed 5 Feb,,K-fold; P§484/Gaz p.1314-1315 (tension C16); W p.289,m
+8th Ind. Inf. Bde.,11th Indian Division,Brig. W. A. Trott,Northern,"Div reserve, Nee Soon-Sembawang",,,"K-fold; P§477, §482/Gaz p.1314; K p.369; Pr p.311",h
+2/10th Baluch,8th Ind. Inf. Bde.,,Northern,Nee Soon-Sembawang,"reorganised, many recruits (inferred: K p.362 'nine battalions')",,K-fold; Pr p.311; W p.296,h
+1/13th F. F. Rifles,8th Ind. Inf. Bde.,,Northern,Nee Soon-Sembawang,,,K-fold; Pr p.311; W p.296,h
+2/18th R. Garhwal Rifles,8th Ind. Inf. Bde.,,Northern,Nee Soon-Sembawang,amalgamated with 5/18th R. Garhwal Rif.,,K-fold; Pr p.311; W p.296,h
+Two coys. Bahawalpur Infantry,8th Ind. Inf. Bde.,,Northern,,,2 coys,W p.296 (CONFLICT C17: not on K-fold),l
+28th Ind. Inf. Bde.,11th Indian Division,Brig. W. R. Selby,Northern,"Left: Naval Base area, up to ~200 yd from Causeway",,,"K-fold; P§477/Gaz p.1314; Pr p.311, p.318-319; W p.298",h
+135th Fd. Regt.,28th Ind. Inf. Bde.,,Northern,,,24 guns,"K-fold; Pr p.318 ('Hertfordshire Yeomanry', identification inferred)",h
+One bty. 22nd Mtn. Regt.,28th Ind. Inf. Bde.,,Northern,,,,K-fold; Pr p.318,h
+One tp. 80th A/Tk. Regt.,28th Ind. Inf. Bde.,,Northern,,,,K-fold,h
+One coy. 9th R. North'd. Fus. M.G. Bn.,28th Ind. Inf. Bde.,,Northern,,,,K-fold,h
+5/14th Punjab,28th Ind. Inf. Bde.,,Northern,Naval Base area (reserve from 3-4 Feb if = Prasad's 1/14th),amalgamated with 1/14th Punjab 31 Jan-7 Feb,,"K-fold; Pr p.311, p.319 fn26 (CONFLICT C1: Prasad names 1/14th Punjab)",m
+2/2nd Gurkha Rifles,28th Ind. Inf. Bde.,,Northern,"Extreme left, near Causeway",,400 all ranks on 8 Jan [K p.281],"K-fold; Pr p.311, p.319",h
+2/9th Gurkha Rifles,28th Ind. Inf. Bde.,,Northern,Right flank of bde from 3-4 Feb,,350 all ranks on 8 Jan [K p.281],"K-fold; Pr p.311, p.319",h
+2/1st Gurkha Rifles (remnant?),28th Ind. Inf. Bde.,,Northern,,nil after Slim River; A Coy mentioned 6-7 Feb,Nil on 8 Jan [K p.281],Pr p.319; K p.281 fn1 (CONFLICT C2: not on K-fold),l
+53rd Inf. Bde.,11th Indian Division,Brig. C. L. B. Duke,Northern,Right of 11th Div sector (relieved 6/15th Bde),re-equipped from rest of 18th Div,,K-fold note 6; P§477/Gaz p.1314; K p.369; Pr p.309,h
+One sec. 137th Fd. Regt.,53rd Inf. Bde.,,Northern,,,1 section,K-fold,h
+155th Fd. Regt.,53rd Inf. Bde.,,Northern,,,,K-fold,h
+22nd Mtn. Regt. (less one bty.),53rd Inf. Bde.,,Northern,,,,K-fold,h
+One tp. 80th A/Tk. Bty.,53rd Inf. Bde.,,Northern,,,1 troop,K-fold,h
+5th R. Norfolk,53rd Inf. Bde.,,Northern,,,,K-fold,h
+6th R. Norfolk,53rd Inf. Bde.,,Northern,,,,K-fold,h
+2nd Camb.,53rd Inf. Bde.,,Northern,,,,K-fold,h
+15th Ind. Inf. Bde. (6/15th),III Indian Corps (Northern Area),"Brig. J. B. Coates (K-fold) / Lt.-Col. Coates (P§477, §482) / Col. (W p.296)",Northern,"Corps reserve, Bidadari",reconstituted; half-trained reinforcements; to Command Reserve 9 Feb,,"K-fold note 4; P§477, §499/Gaz p.1314, 1317; K p.370; Pr p.309, p.311; W p.296",h
+British Bn.,15th Ind. Inf. Bde. (6/15th),,Northern,Bidadari,amalgamated (1st Leicester + 2nd East Surrey),,K-fold; K p.242 fn4; W p.296,h
+2/9th Jats,15th Ind. Inf. Bde. (6/15th),,Northern,Bidadari,amalgamated (2/9th + 4/9th Jat),15 BOs + 680 ORs,K-fold; Pr p.311; W p.296,h
+3/16th Punjab,15th Ind. Inf. Bde. (6/15th),,Northern,Bidadari,,,K-fold; W p.296,h
+1/8th Punjab,III Indian Corps (Northern Area),,Northern,,reforming; not fit for action,,K-fold note 3; Pr p.311-312,h
+3/17th Dogras,III Indian Corps (Northern Area),,Northern,,reforming; not fit for action,,K-fold note 3; Pr p.312,h
+18th British Division,III Indian Corps (Northern Area),Maj.-Gen. M. B. Beckwith-Smith,Northern,Changi to Sungei Seletar (~7 mi),newly landed,,K-fold (name cut); P§477/Gaz p.1314; K p.369; Pr p.308,h
+18th Bn. Recce. Corps (less two coys.),18th British Division,,Northern,,landed 5 Feb; equipment lost,,K-fold (cut); P§484/Gaz p.1314-1315,m
+One sqn. 3rd Cav.,18th British Division,,Northern,,,1 sqn,K-fold (cut; completion inferred),m
+One bty. 1[25th A/Tk. Regt.?],18th British Division,,Northern,,guns lost in Empress of Asia (if 125th),1 bty,K-fold (cut); K p.368 (identification inferred),l
+Det. 100th Lt. Tank Sqn.,18th British Division,,Northern,,,det.,K-fold (cut; completion inferred),m
+Det. F.M.S.V.F.,18th British Division,,Northern,,,det.,K-fold (cut),m
+One coy. I[...],18th British Division,,Northern,,,1 coy,K-fold (cut; unidentified),l
+54th Inf. Bde.,18th British Division,Brig. E. H. W. Backhouse,Northern,Right of 18th Div sector,newly landed,,"K-fold; P§477/Gaz p.1314; K p.362, p.369; Pr p.308",h
+Two coys. 18th Bn. Recce. Corps,54th Inf. Bde.,,Northern,,,2 coys,K-fold,h
+One bty. 88th Fd. Regt.,54th Inf. Bde.,,Northern,,,1 bty,K-fold,h
+148th Fd. Regt.,54th Inf. Bde.,,Northern,,,,K-fold,h
+One coy. R. North'd. Fus. M.G.,54th Inf. Bde.,,Northern,,,1 coy,K-fold,h
+4th R. Norfolk,54th Inf. Bde.,,Northern,,newly landed,,K-fold; K p.362,h
+4th Suffolk,54th Inf. Bde.,,Northern,,newly landed,,K-fold; K p.362,h
+5th Suffolk,54th Inf. Bde.,,Northern,,newly landed,,K-fold; K p.362,h
+55th Inf. Bde.,18th British Division,Brig. T. H. Massy-Beresford,Northern,Left of 18th Div sector,newly landed,,"P§477/Gaz p.1314; K p.362, p.369; Pr p.308 (not on visible K-fold)",h
+5th Bedfordshire and Hertfordshire,55th Inf. Bde.,,Northern,,newly landed,,(inferred: App 21 1957 composition),l
+1/5th Sherwood Foresters,55th Inf. Bde.,,Northern,,newly landed,,(inferred: App 21 1957 composition),l
+1st Cambridgeshire,55th Inf. Bde.,,Northern,,newly landed,,(inferred: App 21 1957 composition),l
+8th Australian Division (Western Area),HQ Malaya Command,Maj.-Gen. H. G. Bennett,Western,Woodlands to R. Jurong (excl); HQ Hillview Estate,reinforced with untrained drafts,3 fd regts + 3 A/Tk btys [K p.364],"K-fold; P§465/Gaz p.1313; K p.362, p.364; W p.297",h
+22nd Aus. Inf. Bde.,8th Australian Division (Western Area),Brig. H. B. Taylor,Western,"NW sector: Sungei Kranji to Sungei Berih (~16,000 yd); HQ S of Ama Keng",no bde reserve,,"K-fold; P§477, §490/Gaz p.1314, 1316; K p.371; W p.297-299",h
+2/15th Fd. Regt.,22nd Aus. Inf. Bde.,,Western,,less one bty (W),~30 guns bearing on bde front (P§490),K-fold; K p.371; W p.297; P§490,h
+15th A/Tk. Bty.,22nd Aus. Inf. Bde.,,Western,,,,K-fold; K p.371; W p.297,h
+D Coy. 2/4th M.G. Bn.,22nd Aus. Inf. Bde.,,Western,Distributed along front,,1 coy,K-fold; K p.371; W p.297-299,h
+2/18th Bn.,22nd Aus. Inf. Bde.,Lt.-Col. Varley,Western,"Centre: Sarimbun to Murai (CONFLICT 4,000 yd P / 3,500 yd K)",,+90 reinforcements,"K-fold; P§490/Gaz p.1316; K p.371; W p.296, p.298",h
+2/19th Bn.,22nd Aus. Inf. Bde.,Maj. Robertson,Western,"Left: Murai to Sungei Berih (CONFLICT 4,000 yd P / 3,500 yd K)",reconstituted,+370 reinforcements,"K-fold; P§490; K p.362, p.371; W p.296, p.303-304",h
+2/20th Bn.,22nd Aus. Inf. Bde.,Lt.-Col. Assheton,Western,"Right: Kranji to Sarimbun (CONFLICT 8,000 yd P,W / 7,000 yd K)",,,K-fold; P§490; K p.371; W p.298,h
+One coy. Dalforce (with 2/20th Bn.),22nd Aus. Inf. Bde.,,Western,With 2/20th Bn.,irregular,1 coy,P§490/Gaz p.1316; K p.371; W p.298,h
+"Jind Infantry, I.S.F.",22nd Aus. Inf. Bde.,,Western,Tengah airfield,,,K p.371; W p.299; Pr p.316; K-fold note 8,h
+2/10th Fd. Coy.,22nd Aus. Inf. Bde.,,Western,,,,W p.297,h
+27th Aus. Inf. Bde.,8th Australian Division (Western Area),Brig. D. S. Maxwell,Western,"Causeway sector: Causeway to Sungei Kranji (~4,000 yd); HQ Singapore Dairy Farm",,,K-fold; P§477/Gaz p.1314; K p.370; W p.297-298,h
+2/10th Fd. Regt.,27th Aus. Inf. Bde.,,Western,20th Bty W of Yew Tee; 60th Bty E of Mandai Rd village,"CONFLICT whole (K-fold) / less one bty (K p.370, W p.297)",,K-fold; K p.370; W p.297-298,m
+13th A/Tk. Bty.,27th Aus. Inf. Bde.,,Western,,,,K-fold; K p.370; W p.297,h
+B Coy. 2/4th M.G. Bn.,27th Aus. Inf. Bde.,,Western,Coastline,,1 coy,K-fold; K p.370; W p.297,h
+2/12th Fd. Coy.,27th Aus. Inf. Bde.,,Western,,,,W p.297,h
+2/26th Bn.,27th Aus. Inf. Bde.,Lt.-Col. Oakes,Western,"Kranji mouth, in depth southwards",,,"K-fold; K p.370; W p.298, p.304",h
+2/29th Bn.,27th Aus. Inf. Bde.,Lt.-Col. Pond,Western,Area/div reserve in Causeway sector,reconstituted; static role only,+500 reinforcements,"K-fold; P§477/Gaz p.1314; K p.362, p.370; W p.296-297, p.309",h
+2/30th Bn.,27th Aus. Inf. Bde.,Lt.-Col. Galleghan,Western,Woodlands to Sungei Mandai; Causeway entrance,,,K-fold; K p.370; W p.298,h
+44th Ind. Inf. Bde.,8th Australian Division (Western Area),Brig. G. C. Ballentine,Western,"SW sector: Sungei Berih to Sungei Jurong (CONFLICT 21,000 yd W / ~15 mi Pr)",semi-trained,,"K-fold (cut); P§477; K p.362, p.371; W p.297, p.299; Pr p.311",h
+5th Fd. Regt.,44th Ind. Inf. Bde.,Lt.-Col. E. W. F. Jephson,Western,,"arrived 6-7 Feb, replacing 2 Aus btys",,K-fold (cut); K p.371; W p.297 fn8,h
+16th A/Tk. Bty.,44th Ind. Inf. Bde.,,Western,,,,K-fold (cut); K p.371; W p.297,h
+C Coy. 2/4th M.G. Bn.,44th Ind. Inf. Bde.,,Western,,,1 coy,K-fold (cut); K p.371; W p.297,h
+Fd. Coy. I.S. & M. (44th Bde.),44th Ind. Inf. Bde.,,Western,,,,W p.297,m
+6/1st Punjab,44th Ind. Inf. Bde.,,Western,Centre,semi-trained,,K-fold (cut); K p.371 fn; W p.299; Pr p.317,h
+7/8th Punjab,44th Ind. Inf. Bde.,,Western,"Left, facing south",semi-trained,,K-fold (cut); K p.371 fn; W p.299,h
+6/14th Punjab,44th Ind. Inf. Bde.,,Western,"Right, next to 2/19th Bn.",semi-trained,,K-fold (cut); K p.371 fn; W p.299; Pr p.316,h
+One coy. Dalforce (with 6/1st Punjab),44th Ind. Inf. Bde.,,Western,"Beach-watchers, B and D Coy areas of 6/1st Punjab (arr. evening 8 Feb)",irregular,1 coy,Pr p.317,m
+Reserve coy. 2/4th M.G. Bn.,8th Australian Division (Western Area),,Western,Area reserve,,1 coy,P§477/Gaz p.1314; K p.376; W p.319,h
+Special Reserve Bn.,8th Australian Division (Western Area),Maj. A. E. Saggers,Western,Area reserve,newly formed (completed 8 Feb),440,"K p.362, p.376 fn1; W p.302, p.304",h
+'X' Bn.,8th Australian Division (Western Area),Lt.-Col. Boyes,Western,,improvised (spare men and reinforcements),,W p.304,m
+Dalforce,HQ Malaya Command,Lt.-Col. J. D. Dalley,Command,Detachments under Area commanders,"irregular, partly armed","initial 2,000 planned",P§469/Gaz p.1313; K p.364 fn3; Pr p.309,h
+Admin units local defence,HQ Malaya Command,Brig. Moir,Command,Own establishments,,,P§468/Gaz p.1313,h
+"Kapurthala Infantry, I.S.F.",HQ Malaya Command,,Command,(task cut on K-fold note 8),,,K-fold note 8,m
+"Hyderabad Infantry, I.S.F.",HQ Malaya Command,,Command,(task cut on K-fold note 8),,,K-fold note 8,m
+"Bahawalpur Infantry, I.S.F.",HQ Malaya Command,,Command,(task cut on K-fold note 8),,,K-fold note 8; W p.296 (2 coys in 8th Bde: CONFLICT C17),m
+7/6th Rajputana Rifles,III Indian Corps (Northern Area),,Northern,,reforming (inferred parent),,Pr p.312 (not on visible K-fold),l
