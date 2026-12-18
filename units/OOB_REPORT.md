@@ -1,10 +1,10 @@
 # OOB and unit-normalisation report
 
-Generated 2026-12-18 from 40 landed batches (bpo01, jma01, jma02, jma03, kir01, kir02, kir03, kir04, kir05, kir06, kir07, kir08, per01, per02, per03, per04, per05, per06, pra01, pra02, pra03, pra04, pra05, pra06, pra07, pra08, wgm01, wgm02, wgm03, wgm04, wgm05, wgm06, wgm07, wgm08, wgm09, wgm10, wgm11, wgm12, jmb01, jmb02); 10564 records; 315 units (207 Commonwealth, 108 Japanese). Rebuild: `python3 units/rebuild.py`.
+Generated 2026-12-18 from 41 landed batches (bpo01, jma01, jma02, jma03, kir01, kir02, kir03, kir04, kir05, kir06, kir07, kir08, per01, per02, per03, per04, per05, per06, pra01, pra02, pra03, pra04, pra05, pra06, pra07, pra08, wgm01, wgm02, wgm03, wgm04, wgm05, wgm06, wgm07, wgm08, wgm09, wgm10, wgm11, wgm12, jmb01, jmb02, supp01); 10578 records; 315 units (207 Commonwealth, 108 Japanese). Rebuild: `python3 units/rebuild.py`.
 
 ## 1. Coverage of unit names
 
-13135 non-empty unit-name occurrences. **Resolved to a unit: 9129 (69.5%)**; generic side-level 880 (6.7%); anaphoric 1088 (8.3%); not a unit 915 (7.0%); unresolved 1123 (8.5%). Of the names that could in principle resolve (resolved + unresolved), **89.0%** do.
+13140 non-empty unit-name occurrences. **Resolved to a unit: 9206 (70.1%)**; generic side-level 843 (6.4%); anaphoric 1059 (8.1%); not a unit 915 (7.0%); unresolved 1117 (8.5%). Of the names that could in principle resolve (resolved + unresolved), **89.2%** do.
 
 By source (occurrences):
 
@@ -12,7 +12,7 @@ By source (occurrences):
 |---|---:|---:|---:|---:|---:|---:|---:|
 | bp | 144 | 47.2% | 16.0% | 6.2% | 26.4% | 4.2% | 91.9% |
 | jm107 | 872 | 67.9% | 0.2% | 1.9% | 29.9% | 0.0% | 100.0% |
-| jm54 | 1435 | 67.9% | 8.6% | 11.4% | 2.6% | 9.5% | 87.8% |
+| jm54 | 1440 | 73.1% | 6.0% | 9.4% | 2.6% | 9.0% | 89.0% |
 | kirby1 | 2907 | 75.4% | 5.2% | 7.0% | 6.5% | 6.0% | 92.6% |
 | perc | 1530 | 61.9% | 9.8% | 11.2% | 9.0% | 8.1% | 88.4% |
 | prasad | 3252 | 73.1% | 8.1% | 8.1% | 3.2% | 7.4% | 90.8% |
@@ -34,7 +34,7 @@ By record type (records whose primary unit names all resolve / records with a pr
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
 | bp | 100.0% (1) | 66.7% (3) | 69.2% (13) | 0.0% (1) | 50.0% (6) | 57.1% (42) | 30.0% (10) | 100.0% (12) | 82.6% (23) | 28.6% (7) | - | 63.6% (118) |
 | jm107 | 100.0% (4) | - | 0.0% (8) | 0.0% (9) | 0.0% (1) | 43.9% (82) | 59.3% (258) | 73.4% (128) | 47.8% (67) | 50.0% (4) | 50.0% (20) | 57.0% (581) |
-| jm54 | 66.7% (3) | 95.5% (22) | 43.5% (69) | 0.0% (2) | 64.0% (25) | 68.6% (207) | 72.8% (228) | 63.8% (271) | 79.4% (136) | 77.8% (27) | 100.0% (4) | 68.7% (994) |
+| jm54 | 66.7% (3) | 95.5% (22) | 56.5% (69) | 0.0% (2) | 64.0% (25) | 76.9% (208) | 72.9% (236) | 63.6% (272) | 87.2% (141) | 77.8% (27) | 100.0% (4) | 72.4% (1009) |
 | kirby1 | 83.9% (31) | 45.7% (35) | 67.0% (182) | 53.3% (30) | 70.1% (67) | 69.1% (314) | 71.4% (304) | 80.2% (529) | 83.2% (369) | 75.9% (79) | 100.0% (18) | 75.1% (1958) |
 | perc | 95.8% (24) | 55.6% (9) | 58.6% (133) | 11.8% (17) | 61.3% (62) | 56.2% (185) | 62.5% (136) | 73.7% (213) | 70.6% (252) | 55.6% (63) | 66.7% (3) | 64.4% (1097) |
 | prasad | 73.1% (26) | 59.3% (27) | 62.9% (267) | 57.1% (7) | 70.0% (110) | 81.6% (511) | 79.9% (269) | 82.8% (471) | 88.6% (678) | 71.9% (64) | 57.1% (7) | 80.3% (2437) |
@@ -49,15 +49,15 @@ By record type (records whose primary unit names all resolve / records with a pr
 | wig15 | 100.0% (3) | 0.0% (1) | 13.8% (29) | 0.0% (5) | 35.7% (28) | 40.7% (27) | 90.0% (10) | 44.7% (47) | 72.9% (48) | 66.7% (12) | 50.0% (8) | 48.2% (218) |
 | wig16 | 40.0% (5) | 0.0% (1) | 40.0% (40) | 60.0% (5) | 57.1% (14) | 48.9% (47) | 73.0% (37) | 72.7% (88) | 68.5% (73) | 72.7% (22) | 100.0% (2) | 63.2% (334) |
 | wig17 | 0.0% (1) | - | 55.6% (9) | - | 38.5% (13) | 50.0% (10) | 100.0% (3) | 66.7% (15) | 66.7% (12) | - | - | 57.1% (63) |
-| **all** | 78.4% (139) | 62.8% (113) | 54.9% (917) | 27.3% (110) | 58.8% (391) | 67.8% (1614) | 70.4% (1498) | 75.3% (2105) | 80.4% (1939) | 66.7% (351) | 68.9% (74) | 70.5% (9251) |
+| **all** | 78.4% (139) | 62.8% (113) | 55.8% (917) | 27.3% (110) | 58.8% (391) | 68.9% (1615) | 70.4% (1506) | 75.3% (2106) | 80.9% (1944) | 66.7% (351) | 68.9% (74) | 70.9% (9266) |
 
 ## 2. Units added this round
 
-23 added to the 292 that existed before (previous round); total now 315. Ids of the prototype are unchanged; 14 prototype parents were corrected to the Dec 1941 charts (units/units_parent_fixes.txt).
+0 added to the 315 that existed before (previous round); total now 315. Ids of the prototype are unchanged; 14 prototype parents were corrected to the Dec 1941 charts (units/units_parent_fixes.txt).
 
 **Commonwealth** (0): 
 
-**Japanese** (23): `J_SOUTHFORCE`, `J_SOUTHMAIN`, `J_MALAYFORCE`, `J_ESCORTGP`, `J_ESCMAIN`, `J_ESC1`, `J_ESC2`, `J_22AIRFLOT`, `J_GENZAN`, `J_MIHORO`, `J_KANOYA`, `J_12SEAPLANE`, `J_CARDIV4`, `J_BASEFORCE9`, `J_SPBASE11`, `J_SUBFORCE`, `J_SUBRON4`, `J_SUBRON5`, `J_MINELAY`, `J_BORNEOBASE`, `J_YOK2SNLF`, `J_UNODET`, `J_33DIV`
+**Japanese** (0): 
 
 ## 3. Top 40 unresolved names (by frequency)
 
@@ -69,10 +69,10 @@ By record type (records whose primary unit names all resolve / records with a pr
 | 10 | one company | kirby1:5723 |
 | 9 | The battalion | kirby1:5335 |
 | 7 | B Company | prasad:3399 |
-| 6 | the main force | jm54:218 |
 | 6 | this party | kirby1:4825 |
 | 6 | the forward troops | perc:1710 |
-| 5 | the detachment | jm54:649 |
+| 5 | the main force | jm54:218 |
+| 5 | The main force | jm54:303 |
 | 5 | two companies | kirby1:3347 |
 | 5 | the station and squadron maintenance staff | kirby1:3376 |
 | 5 | this detachment | kirby1:4838 |
@@ -104,12 +104,15 @@ By record type (records whose primary unit names all resolve / records with a pr
 | 3 | gunners under Lieutenant McLeod | wig12:62 |
 | 3 | A troop of the gunners | wig12:135 |
 
-(859 distinct unresolved names, 1123 occurrences; the full list: `python3 units/resolve.py <batches> --all`.)
+(854 distinct unresolved names, 1117 occurrences; the full list: `python3 units/resolve.py <batches> --all`.)
 
 ## 4. OOB conflicts
 
-26 conflicts in `units/oob_conflicts.csv`: 10 where a dated `oob` record contradicts the parent in force (a real reorganisation or a mis-coded record), 16 where the 8 Feb 1942 reconstruction disagrees with the state built from the records. Examples:
+29 conflicts in `units/oob_conflicts.csv`: 13 where a dated `oob` record contradicts the parent in force (a real reorganisation or a mis-coded record), 16 where the 8 Feb 1942 reconstruction disagrees with the state built from the records. Examples:
 
+- J_15ENG: J_25ARMY (kirby/app15.md) vs J_11INF (jm54:779) on 1941-12-26: oob record changes the Dec-1941 parent
+- J_5FA: J_5DIV (kirby/app15.md) vs J_11INF (jm54:779) on 1941-12-26: oob record changes the Dec-1941 parent
+- J_5RECON: J_5DIV (kirby/app15.md) vs J_11INF (jm54:779) on 1941-12-26: oob record changes the Dec-1941 parent
 - J_42INF: J_21BDE (kirby/app15.md; prasad/appH) vs J_TKBN5 (kirby1:4882) on 1942-01-07: oob record's parent ranks below its member (reversed u/par in the extraction, or an attachment)
 - C_EASTFORCE: C_MALAYA (gold perc 2174) vs C_IIICORPS (wig11:192) on 1942-01-09: oob record changes the Dec-1941 parent
 - C_22AUSBDE: C_8AUSDIV (kirby/app10_oob.md) vs C_IIICORPS (perc:2172) on 1942-01-10: oob record changes the Dec-1941 parent
@@ -119,7 +122,6 @@ By record type (records whose primary unit names all resolve / records with a pr
 - C_3_16PJB: C_15BDE (kirby/app10_oob.md) vs C_53BDE (prasad:5308) on 1942-01-24: oob record changes the Dec-1941 parent
 - C_2_29AIF: C_27AUSBDE (kirby/app10_oob.md) vs C_12BDE (kirby1:6682) on 1942-02-10: oob record changes the Dec-1941 parent
 - C_2_30AIF: C_27AUSBDE (kirby/app10_oob.md) vs C_8AUSDIV (kirby1:6871) on 1942-02-13: oob record changes the Dec-1941 parent
-- C_2GORDON: C_2MALAYABDE (kirby/app10_oob.md) vs C_27AUSBDE (kirby1:7018) on 1942-02-13: oob record changes the Dec-1941 parent
 
 Reference-vs-reference disagreements, found while seeding (not in the CSV):
 
@@ -173,22 +175,22 @@ Criteria: fewer than 5 mentions, no establishment strength, no commander row, no
 | `J_33DIV` | Japanese 33rd Division | 1 mentions; no strength; no commander; no reported strength |
 | `J_38DIV` | Japanese 38th Division | 1 mentions; no strength; no commander; no reported strength |
 | `J_3HFA` | 3rd Heavy Field Artillery Regiment | 1 mentions; no strength; no commander; no reported strength |
-| `J_55DIV` | Japanese 55th Division | 1 mentions; no strength; no commander; no reported strength |
 | `J_ATKCOY` | Independent anti-tank companies/units (numbered) | 1 mentions; no strength; no commander; no reported strength |
 | `J_I_4GDS` | I/4th Guards Battalion | 1 mentions; no commander |
 | `J_18HFA` | 18th Heavy Field Artillery Regiment | 2 mentions; no strength; no commander; no reported strength |
 | `J_21HFA` | 21st Heavy Field Artillery Battalion | 2 mentions; no strength; no commander; no reported strength |
 | `J_26ENG` | 26th Independent Engineer Regiment | 2 mentions; no strength; no commander; no reported strength |
 | `J_3MTNART` | 3rd Independent Mountain Artillery Regiment | 2 mentions; no strength; no commander; no reported strength |
-| `J_5FA` | 5th Field Artillery Regiment | 2 mentions; no strength; no commander; no reported strength |
 | `J_GDSENG` | Guards Engineer Regiment | 2 mentions; no strength; no commander; no reported strength |
 | `J_GDSTRANS` | Guards Transport Regiment | 2 mentions; no strength; no commander; no reported strength |
 | `J_21CAV` | 21st Cavalry Regiment (6th Division) | 3 mentions; no strength; no commander; no reported strength |
 | `J_23ENG` | 23rd Independent Engineer Regiment | 3 mentions; no strength; no commander; no reported strength |
-| `J_5ENGR` | 5th Engineer Regiment | 3 mentions; no strength; no commander; no reported strength |
+| `J_55DIV` | Japanese 55th Division | 3 mentions; no strength; no commander; no reported strength |
+| `J_5FA` | 5th Field Artillery Regiment | 3 mentions; no strength; no commander; no reported strength |
 | `J_GUNINF` | Infantry gun battalion / unit (regimental gun units) | 3 mentions; no strength; no commander; no reported strength |
-| `J_UBIN` | Ubin Island Detachment (Guards: recon regt + mountain arty c | 3 mentions; no strength; no commander; no reported strength |
+| `J_5ENGR` | 5th Engineer Regiment | 4 mentions; no strength; no commander; no reported strength |
 | `J_SOUTHFORCE` | Southern Force (Combined Fleet detachment, V.Adm Kondo; nava | 4 mentions; no strength; no reported strength |
+| `J_UBIN` | Ubin Island Detachment (Guards: recon regt + mountain arty c | 4 mentions; no strength; no commander; no reported strength |
 | `J_UNODET` | Uno Detachment, 15th Army (3 inf bns of 55th Div, 1 arty coy | no strength; no commander; no reported strength |
 | `J_25SIG` | 25th Army Signal Unit | no strength; no commander; no reported strength |
 

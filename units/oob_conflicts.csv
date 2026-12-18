@@ -1,4 +1,7 @@
 unit_id,parent_in_timeline,parent_in_other,src_timeline,src_other,date,what
+J_15ENG,J_25ARMY,J_11INF,kirby/app15.md,jm54:779,1941-12-26,oob record changes the Dec-1941 parent
+J_5FA,J_5DIV,J_11INF,kirby/app15.md,jm54:779,1941-12-26,oob record changes the Dec-1941 parent
+J_5RECON,J_5DIV,J_11INF,kirby/app15.md,jm54:779,1941-12-26,oob record changes the Dec-1941 parent
 J_42INF,J_21BDE,J_TKBN5,kirby/app15.md; prasad/appH,kirby1:4882,1942-01-07,"oob record's parent ranks below its member (reversed u/par in the extraction, or an attachment)"
 C_EASTFORCE,C_MALAYA,C_IIICORPS,gold perc 2174,wig11:192,1942-01-09,oob record changes the Dec-1941 parent
 C_22AUSBDE,C_8AUSDIV,C_IIICORPS,kirby/app10_oob.md,perc:2172,1942-01-10,oob record changes the Dec-1941 parent

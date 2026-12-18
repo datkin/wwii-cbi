@@ -1,7 +1,7 @@
 """Canonical place gazetteer for the whole Malaya extraction.
 
 usage: python3 map/campaign/build_places.py [extract/runs/sonnet-v0.3-full/*.jsonl ...]
-       (default: extract/runs/sonnet-v0.3-full/*.jsonl; unreadable/partial lines are skipped, so it is safe to re-run
+       (default: extract/runs/sonnet-v0.3-full/*.jsonl + the supplementary globs in units/landed_supp.txt (supersession-aware); unreadable/partial lines are skipped, so it is safe to re-run
         while extraction workers are still writing)
 
 inputs (all in map/campaign/):
@@ -546,7 +546,14 @@ def place_strings(r):
 
 
 def main():
-    files = [f for a in sys.argv[1:] for f in sorted(glob.glob(a))] or sorted(glob.glob(os.path.join(HERE, "..", "..", "extract", "runs", "sonnet-v0.3-full", "*.jsonl")))
+    files = [f for a in sys.argv[1:] for f in sorted(glob.glob(a))]
+    if not files:   # default: every extraction file under extract/runs/ (batches + supp-*/), superseded supp lines blanked (units/runs_io.py)
+        sys.path.insert(0, os.path.join(HERE, "..", "..", "units"))
+        import runs_io  # noqa: E402
+        sys.path.remove(os.path.join(HERE, "..", "..", "units"))   # keep map/campaign/report.py, not units/report.py
+        files = sorted(glob.glob(os.path.join(runs_io.RUNS, "sonnet-v0.3-full", "*.jsonl")))
+        files += [f for g in runs_io._list("landed_supp.txt") if g for f in sorted(glob.glob(os.path.join(runs_io.RUNS, g)))]
+        files, _ = runs_io.materialise(files)
     recs, bad = load_records(files)
     R = Resolver()
     cnt = Counter()

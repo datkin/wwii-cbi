@@ -65,6 +65,10 @@ class Resolver:
                 return Res([], "unresolved", "", "context-only alias; no row for this context")
             r = gen[0]
         ids = [i for i in r["ids"].split(";") if i]
+        # date rule: from 1 Feb 1942 a bare "22nd Brigade" is the 22nd Australian Bde (22nd Indian Bde was lost in Johore by 31 Jan)
+        if d and d >= "1942-02-01" and set(ids) <= {"C_22BDE", "C_22AUSBDE"} and ids and "C_22AUSBDE" in ids \
+                and self.BA.re.fullmatch(r"(?:the )?22(?:nd)? brigade|22 brigade", self.BA.norm(nm)):
+            ids = ["C_22AUSBDE"]
         if ids == ["SIDE_GEN"]:
             ids = [side + "_GEN"] if side in ("C", "J") else []
         sub = r.get("subunit") == "1"

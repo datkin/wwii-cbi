@@ -2,7 +2,8 @@
 
 usage: python3 units/rebuild.py [--close-round]    (run from the repo root; --close-round after the last rebuild of a round)
 Order: build_units -> build_aliases -> build_commanders -> build_timeline -> build_strength -> build_landings -> report
-Only batches named in landed_batches.txt are read (a batch still being written is ignored until the coordinator reports it landed).
+Only batches named in landed_batches.txt are read (a batch still being written is ignored until the coordinator reports it landed),
+plus the supplementary files globbed by landed_supp.txt (extract/runs/supp-*/); records they supersede are blanked (runs_io.py).
 """
 import os
 import subprocess
@@ -13,9 +14,16 @@ ROOT = os.path.dirname(HERE)
 RUNS = os.path.join(ROOT, "extract", "runs", "sonnet-v0.3-full")
 
 
+sys.path.insert(0, HERE)
+import runs_io  # noqa: E402
+
+
 def landed():
-    ids = [l.split("#")[0].strip() for l in open(os.path.join(HERE, "landed_batches.txt"))]
-    return [os.path.join(RUNS, i + ".jsonl") for i in ids if i]
+    """batch files + supplementary files (units/landed_supp.txt), with superseded lines blanked (see runs_io.py)"""
+    files, sup = runs_io.materialise(runs_io.landed())
+    if sup:
+        print("superseded lines blanked:", sup)
+    return files
 
 
 def main():

@@ -175,7 +175,6 @@ J_11INF,1941-12-08,2600,,,,,,,,,establishment,stated,kirby/app15.md; prasad/appH
 J_14TK,1941-12-08,,,,,,,45,,,establishment,stated,kirby/app15.md note 3,h,units.csv est_men/est_tanks: 45 light tanks; with the Guards Division from Feb 1942,
 J_14TK,1941-12-08,,,,,,,45,,45 light,establishment,stated,kirby/app15.md note 3,h,,
 J_18DIV,1941-12-08,22206,,,,,,,,,establishment,stated,kirby/app15.md,h,"units.csv est_men/est_tanks: Mutaguchi; mostly not yet in Malaya; Kirby App.15: 22,206 men, 5,707 horses",
-J_18DIV,1942-02-08,,,,,,,,,"thirteen infantry battalions, with five in reserve",reported,stated,wig15:261,m,"available for the landings, per Japanese post-war accounts",5th and 18th Divisions
 J_1TK,1941-12-08,,,,,,,57,,,establishment,stated,kirby/app15.md note 4,h,units.csv est_men/est_tanks: 37 medium + 20 light,
 J_1TK,1941-12-08,,,,,,,57,,37 medium + 20 light (3 medium coys of 10 medium+2 light each; 1 light coy of 10; HQ 2M+1L; munition train 5M+3L),establishment,stated,kirby/app15.md notes 3-4,h,,
 J_21INF,1941-12-08,2600,,,,,,,,,establishment,stated,kirby/app15.md,h,units.csv est_men/est_tanks: reached Singora 8 Jan (kirby 4949); not in action this week,
@@ -201,6 +200,7 @@ J_56INF,,3500,,,,,,,,,reported,stated,wig07:307,h,"each regiment 3,500 strong",5
 J_56INF,1941-12-08,3525,,,,,,,,,establishment,stated,prasad/appH,m,units.csv est_men/est_tanks: east coast: Kota Bharu to Kuantan; parent corrected from J_18DIV: Kirby App.15: ,
 J_5DIV,,15300,,,,,,,,,reported,stated,wig07:305,h,total strength,5th Division
 J_5DIV,1941-12-08,15342,,,,,,,,,establishment,stated,kirby/app15.md,h,"units.csv est_men/est_tanks: Matsui; Kirby App.15: 15,342 men, 1,008 vehicles (mechanized)",
+J_5DIV,1942-02-08,,,,,,,,,"thirteen infantry battalions, with five in reserve",reported,stated,wig15:261,m,"available for the landings, per Japanese post-war accounts; ids ambiguous: J_5DIV;J_18DIV",5th and 18th Divisions
 J_5GDS,1941-12-08,2600,,,,,,,,,establishment,stated,kirby/app15.md,h,units.csv est_men/est_tanks: reached Ipoh 10 Jan (kirby 4950),
 J_6TK,1941-12-08,,,,,,,57,,,establishment,stated,kirby/app15.md note 3,h,units.csv est_men/est_tanks: ,
 J_6TK,1941-12-08,,,,,,,57,,37 medium + 20 light,establishment,stated,kirby/app15.md note 3,h,,

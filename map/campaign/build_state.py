@@ -123,7 +123,8 @@ SECT_ASSIGN = [
 # Units that no longer existed as such on the island in February (lost in Johore, amalgamated, or mainland volunteer
 # columns) and so are not given the area-centroid placement; the area table is otherwise a fallback only for units with
 # no island_dispositions.csv row (see load_dispositions).
-SECT_SKIP = {"C_LAYCOL", "C_KROHCOL", "C_BANCOL", "C_22BDE", "C_6BDE", "C_2ESURREY", "C_3SEL", "C_3NS", "C_ANDERSON"}
+JOHORE_FORCES = {"C_WESTFORCE", "C_EASTFORCE", "C_BATUPAHAT", "C_MUARFORCE", "C_ENDAUF"}   # dissolved on the withdrawal to the island (31 Jan)
+SECT_SKIP = {"C_WESTFORCE", "C_EASTFORCE", "C_BATUPAHAT", "C_MUARFORCE", "C_ENDAUF", "C_LAYCOL", "C_KROHCOL", "C_BANCOL", "C_22BDE", "C_6BDE", "C_2ESURREY", "C_3SEL", "C_3NS", "C_ANDERSON"}
 
 PART = [
     (r"early hours|very early in the morning|before dawn", 4, 0), (r"first light|dawn|daybreak", 6, 30),
@@ -1265,6 +1266,8 @@ class Builder:
             for uid in cand:
                 if uid in placed:
                     continue
+                if uid in JOHORE_FORCES and t >= ISLAND_FROM:
+                    continue
                 typ, ech, side = units[uid]["type"], units[uid]["echelon"], uid[0]
                 o = own_obs(uid, te)
                 anchors = []                       # (anchor time, kind, payload)
@@ -1419,8 +1422,12 @@ def main():
     ap.add_argument("--sents", default=os.path.join(HERE, "sentences.json"))
     a = ap.parse_args()
     AXES_FILE = a.axes
-    pats = a.files or [os.path.join(ROOT, "extract", "runs", "sonnet-v0.3-full", "*.jsonl")]
-    files = [f for g in pats for f in sorted(glob.glob(g))]
+    if a.files:
+        files = [f for g in a.files for f in sorted(glob.glob(g))]
+    else:   # landed batches + supplementary passes, with superseded lines blanked (units/runs_io.py)
+        sys.path.insert(0, os.path.join(ROOT, "units"))
+        import runs_io
+        files, _sup = runs_io.materialise(runs_io.landed())
     recs = load_records(files)
     sents = load_sents(a.seg)
     dstats = Counter()

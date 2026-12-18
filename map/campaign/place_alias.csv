@@ -1,6 +1,6 @@
 # norm_key;place_id;relation;km;conf;note     place_id may be UNRES (reason in note) or ms:perak:<n> / ms:kl:<n>. Keys are normalised (see build_places.norm).
 frontier;UNRES;;;;which frontier (Thai-Malay border in the north, Kelantan, Trengganu/Pahang): needs record context
-the border;UNRES;;;;which border: needs record context
+the border;UNRES;;;;Thai-Malay frontier (jm54 458, Saeni unit 10 Dec) in this source; frontier line, not a point
 terap;UNRES;;;;ambiguous: Padang Terap (Kedah), Terap near Kulim, or other; needs record context
 sungei;UNRES;;;;truncated: 'Sungei' with no name
 cluny estate;ms:perak:73;;;m;Kirby Map 16: Cluny Estate at MS 73 (Slim River sector); a Cluny Road also exists on Singapore Island
@@ -8,3 +8,10 @@ slim river village;ms:perak:76;;;m;HIND 'Slim' village at the Slim River bridge 
 the slim river village area;ms:perak:76;;;m;
 the slim position;ms:perak:72;;;l;Slim River position, MS 68-77 centre
 the railway bridge on the slim;ms:perak:76;;;m;railway bridge over the Slim River near the trunk road bridge
+the kepara-batas airfield;gong_kedah;;;m;JM-54 KEPARA-BATAS airfield (11th Inf Regt 13 Dec) = Kepala Batas aerodrome N of Alor Star (HIND aerodrome label beside Kepala Batas, Kedah)
+the chichipagi-yagu pass;jitra;n_of;1.5;l;JM-54 494: the pass ~1500 m N of Jitra reached by the Saeni unit after Asun on 11 Dec; name not identified, placed 1.5 km N of Jitra
+tanomera airfield;tanah_merah_airfield;;;m;JM-54 647 13 Dec, Kelantan
+the kampar route;kampar;;;m;JM-54 pursuit route
+british malay;malaya;;;l;country-level: JM-54 'BRITISH MALAY(A)' = the whole colony; acc 400 km, unused for positions
+british malaya;malaya;;;l;country-level
+torengata;trengganu;;;l;JM-54 878: Wami Det battalion dispatched from TORENGATA to Kuantan 23 Dec; read as Trengganu (state-level, unverified)

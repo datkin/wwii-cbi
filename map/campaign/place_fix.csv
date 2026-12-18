@@ -26,3 +26,8 @@ asun,6.315,100.438,1500,hind_tile,HIND 'Asun' N of Jitra (typed position was S o
 gong_kedah,6.190,100.385,1500,hind_tile,HIND 'Aerodrome' at Kepala Batas/Anak Bukit N of Alor Star
 kepala_batas,6.210,100.385,1500,hind_tile,HIND 'Kepala Batas' (Kedah)
 jitra,6.264,100.425,1000,hind_tile,HIND 'JITRA'
+kulim,5.372,100.552,1500,hind_tile,HIND 'KULIM' label (z12 read this pass)
+tumpat,6.200,102.170,1000,hind_tile,HIND 'Tumpat' (z12 read this pass)
+nee_soon,1.4005,103.827,1500,hind_tile,HIND 'Nee Soon' label (z12 read this pass); previous 'modern' value was 1.6 km NW
+paya_lebar,1.3558,103.8985,1500,hind_tile,HIND 'Paya Lebar' label (z12 read this pass)
+tanah_merah_airfield,5.824,102.218,1500,hind_tile,HIND 'Airfield' by Kg Labok SE of Tanah Merah (z11 read this pass)
