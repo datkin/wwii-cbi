@@ -34,8 +34,10 @@ Coverage. Precision counts only predictions whose last cited sentence is in a sp
 where the gold is complete (coverage.json "complete"). Recall is reported on all
 gold of the slices that have a prediction file, and also on gold in complete spans.
 
-Leakage: the worked examples in INSTRUCTIONS_v0.md are gold records. Headline scores drop gold
-records and predictions citing any example sentence; scores with them are kept under "with_leaked".
+Leakage: the worked examples in INSTRUCTIONS_v0.md (round 1) are gold records. Headline scores drop
+gold records and predictions citing any example sentence of the --instructions file; scores with them
+are kept under "with_leaked". INSTRUCTIONS_v0.2.md examples come from outside the gold slices, so for
+round 2 (--instructions extract/INSTRUCTIONS_v0.2.md) nothing should be excluded.
 
 Outputs (in the run directory)
   score.md             Markdown report
@@ -682,7 +684,7 @@ def report_md(run: Path, res: dict, info: dict, val: dict, cov: dict) -> str:
     t = res["total"]
     wl = res.get("with_leaked")
     if wl:
-        L += ["**Leak-free.** The worked examples in `INSTRUCTIONS_v0.md` are gold records. Every number below, and the "
+        L += [f"**Leak-free.** The worked examples in `{wl.get('instructions', 'INSTRUCTIONS_v0.md')}` may cite gold sentences. Every number below, and the "
               "review files, exclude gold records and predictions that cite any example sentence "
               f"({wl['excluded_gold']} gold, {wl['excluded_pred']} predictions excluded; sentences "
               + "; ".join(f"{k} {', '.join(map(str, v))}" for k, v in wl["leak_sentences"].items()) + "). "
@@ -752,7 +754,8 @@ def run_dir(run: Path, gold_dir: Path, seg: Path, cov_path: Path, instructions: 
     gold = load_gold(gold_dir, cov)
     preds, info = load_run(run, cov)
     present = {k for k, v in info.items() if v["present"]}
-    leak = leak_sentences(instructions or HERE / "INSTRUCTIONS_v0.md")
+    instructions = instructions or HERE / "INSTRUCTIONS_v0.md"
+    leak = leak_sentences(instructions)
     import copy
     res_all = score(copy.deepcopy(preds), copy.deepcopy(gold), cov, present)
     n_leak = (len(gold) - len(drop_leaked(gold, leak)), len(preds) - len(drop_leaked(preds, leak)))
@@ -760,7 +763,7 @@ def run_dir(run: Path, gold_dir: Path, seg: Path, cov_path: Path, instructions: 
     res = score(preds, gold, cov, present)
     res["with_leaked"] = {"total": res_all["total"], "by_type": res_all["by_type"], "by_slice": res_all["by_slice"],
                           "excluded_gold": n_leak[0], "excluded_pred": n_leak[1],
-                          "leak_sentences": {k: sorted(v) for k, v in leak.items()}}
+                          "leak_sentences": {k: sorted(v) for k, v in leak.items()}, "instructions": instructions.name}
     val = validate(run, cov, seg)
     sents = check.load_sents(seg)
     write_review(run, preds, res["gold"], res["pairs"], sents, res["anytype"])
@@ -778,8 +781,10 @@ def main(argv=None):
     ap.add_argument("--gold", type=Path, default=HERE / "pilot")
     ap.add_argument("--seg", type=Path, default=HERE / "pilot" / "seg")
     ap.add_argument("--coverage", type=Path, default=HERE / "pilot" / "coverage.json")
+    ap.add_argument("--instructions", type=Path, default=HERE / "INSTRUCTIONS_v0.md",
+                    help="instruction file whose worked examples are excluded as leaks (round 2: INSTRUCTIONS_v0.2.md)")
     a = ap.parse_args(argv)
-    s = run_dir(a.run, a.gold, a.seg, a.coverage)
+    s = run_dir(a.run, a.gold, a.seg, a.coverage, a.instructions)
     t = s["total"]
     print(f"{a.run.name}: P={_fmt(t['P'])} ({t['tp_cov']}/{t['pred_cov']})  R={_fmt(t['R'])} ({t['found']}/{t['gold']})  "
           f"R_cov={_fmt(t['R_cov'])}  -> {a.run}/score.md")

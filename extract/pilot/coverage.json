@@ -7,6 +7,7 @@
     "Derivation: the trial note (2026-12-18-trial-extraction.md) gives the slice locations and says Wigmore gold is 'Gemas only'; the JM-54 note says the slice was coded from pp. 071-087 with OOB context from pp. 064-066 and the HQ move on p. 095, and that the totals file holds only the p. 095-096 statistics, the p. 120 table and the p. 034 chart. The span ends below were then set from where gold citations are dense (no uncited run of more than about 12 sentences that contains extractable facts), checked by reading the uncited runs.",
     "Recall is always reported on ALL gold in the slice, and separately on gold in complete spans."
   ],
+  "version": "gold v1 (2026-12-18, round-2 prep): schema v0.2 migration, round-1 fixes and 214 additions by gold_v1.py; spans unchanged",
   "slices": {
     "kirby1":  {"src": "kirby1", "seg": ["kirby1_a", "kirby1_b"], "ranges": [[4715, 5021], [5171, 5203]]},
     "prasad":  {"src": "prasad", "seg": ["prasad_a", "prasad_b"], "ranges": [[4207, 4347], [4554, 4847]]},

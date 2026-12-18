@@ -141,8 +141,8 @@ def test_tolerances():
 def test_oob_inverse_and_date_tolerance():
     gold = [g for g in _gold() if g["_slice"] == "jm54_a"]
     preds = _as_preds(gold)
-    o = next(p for p in preds if p["r"] == "oob" and p.get("rel") == "composed_of" and p.get("par"))
-    o["u"], o["par"], o["rel"] = o["par"], o["u"], "part_of"  # same fact, other direction
+    o = next(p for p in preds if p["r"] == "oob" and p.get("rel") == "part_of" and p.get("par"))
+    o["u"], o["par"], o["rel"] = o["par"], o["u"], "composed_of"  # same fact, other (deprecated) direction
     res = _score(preds, gold)
     assert res["total"]["found"] == len(gold), res["total"]
     assert set(res["fields"]["closed"]["rel"]) == {"agree"}, res["fields"]["closed"]["rel"]

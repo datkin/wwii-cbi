@@ -1,6 +1,6 @@
 # Extraction test: Haiku on the 7–14 January gold slice
 
-Status: **phase 1 pilot, scoring round.** This note follows `2026-12-18-trial-extraction.md` and `2026-12-18-jm54-reconciliation.md`.
+Status: **phase 1 pilot, scoring round.** This note follows `2026-12-18-trial-extraction.md` and `2026-12-18-jm54-reconciliation.md`. §8 records the round-2 preparation (gold v1, schema and instructions v0.2).
 - Run: `extract/runs/haiku-v0/`. Haiku used `INSTRUCTIONS_v0.md` (v0.1) on the pilot chunks. There are six files and 1,642 records. All of them pass `check.py` with no errors; 85 carry soft name-not-in-cited warnings.
 - Scorer: `extract/score.py`. Tests: `extract/test_score.py`, all passing. Coverage map: `extract/pilot/coverage.json`.
 - Outputs, all in the run directory: `score.md` and `score.json`; `unmatched_pred.jsonl` and `missed_gold.jsonl`, with the cited text attached; `adj_sample_ids.json` and `adjudication.jsonl`, which hold the hand labels behind §4.
@@ -238,3 +238,56 @@ The scorer also runs a diagnostic second pass. It pairs leftover gold with lefto
   - Decide the grain and the type conventions in §6.
   - Add the confirmed gold-missed facts from `unmatched_pred.jsonl`. This lowers the adjudication burden of every later run.
   - Move the worked examples in `INSTRUCTIONS` to sentences outside the gold slice.
+
+## 8. Round-2 preparation: gold v1, schema v0.2, instructions v0.2
+
+Done on 2026-12-18, before round 2. Nothing in §1–7 was rescored: the `runs/haiku-v0/` files are the round-1 record against gold v0.
+
+### 8.1 Gold grain (gold v1)
+
+Gold v1 codes the slice at the grain the v0.2 instructions ask for (`INSTRUCTIONS_v0.2.md` §2), so a correct extractor and the gold should agree record for record:
+- Units of company, battery, squadron or troop and above. Smaller parties appear only as an `eng` side, in `loss`/`eq`, or as a commander in `cmd`.
+- **Split:** each item of a compound order (e.g. the five stages of Heath's withdrawal programme, Kirby s4904–05); each unit in a disposition or composition list; each line of a captured-equipment list. Joint names that share one noun ("15th and 28th Brigades") stay one record.
+- **Type conventions** follow the v0.2 decision table: "was to / ordered / planned / decided" is `ord`; narrated moves are `mv`; reached/occupied/captured is `pos` (plus `mv` only with an origin or route); dispositions are `pos`; own stores destroyed are `dem obj:stores`; a counted enemy force is `ud`; aircraft shot down are `eq`.
+- **oob:** member `u` part_of formation `par`; a reinforcement is `u` attached to `par`. Each relation once per file.
+- **Not coded:** background, terrain, assessments, perceptions, proposals and contingent plans, conferences as such, restatements and retrospective summaries, no-change order items, captions, biography/citation footnotes.
+- **`x`** only for the closed kinds (naval, obstacle, comms, intel, supply, command, method, stats, status, other) with a date, number or place.
+- **Dates:** `d` whenever the day is recoverable; `dq` is absent when the day is legible in a cited sentence, `ocr` when it is there but garbled, `ctx` otherwise. Order `d` = issue date.
+
+### 8.2 Migration (`extract/pilot/gold_v1.py`)
+
+The script is idempotent (a second run changes nothing) and rewrites every `gold_*.jsonl` in normalized key order. Steps and counts (gold v0 had 625 records):
+1. oob `composed_of` → u/par swapped, `part_of`: 20 records. Three more `composed_of` records had no `par` and were split instead (step 5).
+2. oob `reinforced_by` → `attached` (u is already the reinforcement): 6. This fixes the Kirby s4990 direction error from §7.
+3. eq items: one `weapon` ("Rifles--about 65,000") → `rifle`; three generic-gun `gun_field` (JM-54 "guns of several types", "Cannons", Percival "a large number of guns") → `gun`.
+4. x kinds mapped to the closed list (20 of 34 changed, e.g. mobility/jp_method → method, railway/bottleneck/sickness → supply, campaign_stats → stats); the one terrain record (JM-54 s927) deleted.
+5. Fixes:
+   - Kirby s4947 oob with no `par` → "15th and 28th Brigades" part_of "11th Indian Division" (§7 error 1).
+   - The other three no-`par` Kirby oobs split into members: 15th Brigade (4, footnote s4736), Brigadier Moir's force (11, s4735), 45th Indian Infantry Brigade (3, s5188).
+   - Prasad s4290 figurative loss ("followed their leaders into oblivion") deleted (§7 error 3).
+   - Kirby air s4971–73 and s4974–78: `lost` now means the attacker's aircraft lost (6 Japanese fighters; none stated for the 13 Jan raid), and `kill` means casualties caused (200 civilians on 13 Jan, none on 12 Jan). The Buffaloes and fighters lost in air combat moved to three new `eq` records.
+   - Kirby s4904–05 withdrawal programme: one `ord` split into its five stages.
+6. dq recomputed on every dated record with `check.day_status`: `ctx` 108 → 454, `ocr` 0 → 35, no `dq` 432 → 211 (of dated records). Gold v0 often left `dq` out for days taken from context.
+7. **Additions:** 214 records, each with `note` "gold v1 addition (round-2 prep)", all with their last cited sentence inside a complete span. They are the facts round 1 found and §4 confirmed as gold misses, plus the rest at the §8.1 grain. By file: kirby 70, prasad 48, jm54 53, jm54_totals 3, percival 32, wigmore 8. By type: ord 61, pos 40, mv 32, oob 32, eng 13, cmd 10, eq 8, dem 5, air 4, ud 3, loss 3, x 3. Notable gaps closed: JM-54 Kuantan (s878–885, previously uncoded), Gemas 15–24 Jan (s954–963), the Prasad Operation Order No. 16 phases (s4770–72), Percival's 10 and 12 Jan orders (s2172–2201).
+
+Gold v1: **846 records**, `check.py` 0 errors, 0 warnings. `coverage.json` carries `"version"`; its spans are unchanged.
+
+Round-1 output rescored against gold v1, as a baseline for round 2 (scratch run, not saved over `runs/haiku-v0/`): P = 0.61 (679/1107), R = 0.83 (702/846). Against gold v0 it was P = 0.44, R = 0.82. Most of the precision gain is gold that round 1 found and gold v0 lacked.
+
+### 8.3 Schema v0.2 (`extract/check.py`)
+
+- `dq` gains `ocr`; `dq` without `d` is an error. New soft check: `dq` against the cited text (`day_status`: a day needs an ordinal suffix, an adjacent month, or a night form, so "11th Division" and "5/14th Punjab" are not days; OCR day tokens such as "roth", "gth", "rath", "i6th", "2oth" are read as garbled days).
+- item `gun`, `rifle`, `rolling_stock`; act `reinforce`; x `kind` is a closed list.
+- `eng` needs `att` or `def`, not both.
+- oob `composed_of`, `reinforced_by` still validate but warn (deprecated). `score.py` still treats `composed_of` as the inverse of `part_of`; `test_score.py` now tests that inverse from the gold's `part_of` side.
+- File-level warnings: a repeated `eng` id; an `e` naming no `eng` id in the file.
+
+### 8.4 Segmentation chunk ids
+
+`seg.py` chunk ids were `<src>-NNN`, so the two files of one source (`prasad_a`, `prasad_b`) both had `prasad-001`, and so on. They are now `<file>-NNN` (e.g. `prasad_b-001`); `src` is unchanged. All 10 pilot segmentations were regenerated with the `test_seg.py` commands: every `*.sents.jsonl` is byte-identical to before, and the chunk files differ only in the `chunk` field. The 42 chunk ids are unique, and `test_seg.py` checks this.
+
+### 8.5 Instructions v0.2 and the run brief
+
+- `extract/INSTRUCTIONS_v0.2.md` (v0.1 kept as `INSTRUCTIONS_v0.md`): type decision table with "not this" column, `x` restricted, grain and exclusions, the `dq` rules, and rulings on the 12 recurring ambiguities from round 1 (one-sided `eng`; OCR days and night dates; Percival's "I"; plan/order vs move; ids and fights across chunk boundaries; claims and `e` links; captions; heading date ranges; equipment lists and items; `n` on `ud` and `pl` on `mv`; captured-equipment lists; `src` vs chunk id).
+- Its 39 worked-example records come from Kirby s5209–5325 (Muar), Prasad s4409, Percival s2422 and s2530, and JM-54 s520–531 (Jitra). These were segmented with `seg.py`, so they carry real sentence numbers. All pass `check.py` with 0 warnings, and none cites a sentence that any gold record cites or that lies in a slice. `score.py --instructions extract/INSTRUCTIONS_v0.2.md` therefore excludes 0 gold and 0 predictions.
+- `extract/runs/BRIEF_v0.2.md`: the template prompt for a run, with placeholders for the model, input files, output file and run name. It covers the blind rules, chunk-at-a-time writing, the `check.py` fix loop and the return format, and it includes the round-2 slice table.
