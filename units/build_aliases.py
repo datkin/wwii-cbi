@@ -286,7 +286,7 @@ def collect(files):
 SUBHEAD = (r"^(?:(?:the|a|an|one|two|three|four|five|six|seven|eight|nine|ten|each|both|all|some|\d+|[a-d]|[a-d] (?:and|or) [a-d]|"
            r"remaining|other|leading|forward|reserve|rear|left|right|small|main|whole|part|first|second|third|fourth|depleted|surviving|advance|advanced|"
            r"\w+-\w+|his|its|their|headquarters|remnants?|survivors?|elements?|balance|rest|remainder|body)\s+)*"
-           r"(?:companies|company|coy|platoons?|squadrons?|troops?|batter(?:y|ies)|sections?|parties|party|elements?|detachments?|remnants?|remainder|rest|"
+           r"(?:companies|company|coy|platoons?|squadrons?|troops?|batter(?:y|ies)|sections?|parties|party|elements?|elms?|detachments?|remnants?|remainder|rest|"
            r"balance|parts?|survivors?|headquarters|main body|main force|main strength|bodies|battalions?|regiments?|column|columns|guns|men|patrol)\b")
 SUBSPLIT = re.compile(SUBHEAD + r"(?:\s*\([^)]*\))?\s*(?:of|from|with|in|/|,|-|:)?\s*(?:the\s+)?(?P<rest>\S.*)$")
 SUBPRE = re.compile(r"^(?P<h>(?:the|a|an|one|two|three|four|\d+|[a-d]|\w+)(?:\s+\w+){0,3}?)\s+(?:company|companies|coy|battery|batteries|squadron|platoon|troop|section)\b[ ,/:-]*(?:of |from )?(?:the )?(?P<rest>.+)$")
@@ -347,7 +347,7 @@ def classify(name, sides, ctxs):
     t0 = re.sub(r"\s*\([^)]*\)\s*$", "", t0).strip() if re.search(r"\([^)]*\)\s*$", t0) and not re.search(r"\(\w\)", t0) else t0
     t = ocr_fix(t0); t = re.sub(r"^the ", "", t) if not re.match(GENERIC_J, t) else t
     for src, lo, hi, rx, ids, conf, note in CONTEXT + X.CONTEXT_EXT:
-        if re.search(rx, t0) or re.search(rx, t):
+        if re.search(rx, t0) or re.search(rx, t) or re.search(rx, norm(name)):   # raw name too: parenthetical chart labels (round 3)
             hits = [c for c in ctxs if c[0] == src and lo <= c[1] <= hi]
             if hits:
                 rows.append((src, lo, hi, ids, "context", conf, note, ""))

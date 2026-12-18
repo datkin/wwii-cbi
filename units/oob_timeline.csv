@@ -542,7 +542,7 @@ C_COASTDEF,C_SINGFORT,part_of,,,perc:2863,l,undated record: not applied to state
 C_COASTDEF,C_SINGFORT,part_of,1941-12-07,,percival/appB_oob.md,h,parent at start (units.csv)
 C_COVERING,C_MALAYA,part_of,,,extract,l,parent at start (units.csv); start = first dated mention
 C_DALFORCE,C_MALAYA,part_of,1942-02-08,,reconstructed/oob_1942-02-08.csv,m,parent at start (units.csv); start = first dated mention
-C_EASTFLEET,C_FEC,part_of,1941-12-10,,bp:914; perc:1229,m,parent at start (units.csv); start = first dated mention
+C_EASTFLEET,C_FEC,part_of,1941-12-03,,bp:914; perc:1229,m,parent at start (units.csv); start = first dated mention
 C_EASTFORCE,C_IIICORPS,under_command,,,prasad:5285,l,undated record: not applied to state
 C_EASTFORCE,C_MALAYA,part_of,1941-12-07,1942-01-09,gold perc 2174,m,parent at start (units.csv)
 C_EASTFORCE,C_IIICORPS,part_of,1942-01-09,,wig11:192,m,CHANGE from C_MALAYA (a REFERENCE row: check)
@@ -661,12 +661,14 @@ J_11INF,J_9BDE,part_of,,,wig07:305,l,undated record: not applied to state
 J_11INF,J_9BDE,part_of,1941-12-08,,kirby/app15.md; prasad/appH,h,parent at start (units.csv)
 J_124INF,J_35BDE,part_of,1941-12-08,,kirby/app15.md,h,parent at start (units.csv)
 J_12ENG,J_18DIV,part_of,1941-12-08,,kirby/app15.md,h,parent at start (units.csv)
+J_12SEAPLANE,J_MALAYFORCE,part_of,,,jm107:111,l,undated record: not applied to state
+J_12SEAPLANE,J_MALAYFORCE,part_of,1941-12-06,,"jm107 (JM-107, Japanese Navy) Chart 1b/3a/4b/5b",m,parent at start (units.csv); start = first dated mention
 J_12TRANS,J_18DIV,part_of,1941-12-08,,kirby/app15.md,h,parent at start (units.csv)
 J_143INF,J_5DIV,part_of,,,kirby1:3184,l,undated record: not applied to state
 J_143INF,J_55DIV,part_of,1941-12-05,,kirby p.3184,m,parent at start (units.csv); start = first dated mention
 J_14ENG,J_25ARMY,part_of,,,jm54:607,l,parent at start (units.csv); start = first dated mention
 J_14TK,J_3TKGP,part_of,1941-12-08,,kirby/app15.md note 3,h,parent at start (units.csv)
-J_15ARMY,J_SOUTHERN,part_of,1941-12-16,,jm54,m,parent at start (units.csv); start = first dated mention
+J_15ARMY,J_SOUTHERN,part_of,1941-11-10,,jm54,m,parent at start (units.csv); start = first dated mention
 J_15ARMY,C_18DIV,attached,1942-01-31,1942-01-31,jm54:1133,m,
 J_15ARMY,J_ARMYXING,part_of,1942-01-31,,jm54:1137,h,overlay: member of a task force/detachment (does not replace the formation parent)
 J_15CAV,J_25ARMY,part_of,,,jm54:1133-1137,l,parent at start (units.csv); start = first dated mention
@@ -714,8 +716,11 @@ J_21HFA,C_18DIV,attached,1942-01-31,,jm54:1133,m,
 J_21INF,J_5DIV,attached,,,prasad:4907,l,undated record: not applied to state
 J_21INF,J_5DIV,part_of,,,kirby1:3174,l,undated record: not applied to state
 J_21INF,J_21BDE,part_of,1941-12-08,,kirby/app15.md,h,parent at start (units.csv)
+J_22AIRFLOT,J_MALAYFORCE,part_of,,,jm107:111,l,undated record: not applied to state
+J_22AIRFLOT,J_MALAYFORCE,part_of,1941-12-08,,"jm107 (JM-107, Japanese Navy) Chart 1b/3a/4b/5b, s515",m,parent at start (units.csv); start = first dated mention
 J_23BDE,J_18DIV,part_of,,,jm54:1039,l,undated record: not applied to state
 J_23BDE,C_18DIV,part_of,,,wig07:307,l,undated record: not applied to state
+J_23BDE,J_18DIV,part_of,,,jm107:184,l,undated record: not applied to state
 J_23BDE,J_18DIV,part_of,1941-12-08,,kirby/app15.md; prasad/appH,h,parent at start (units.csv)
 J_23BDE,J_18DIV,under_command,1942-01-31,,jm54:1063,m,
 J_23ENG,J_25ARMY,part_of,1941-12-08,,kirby/app15.md; app25,h,parent at start (units.csv)
@@ -733,11 +738,13 @@ J_2RLY,J_25ARMY,part_of,,,jm54:269,l,undated record: not applied to state
 J_2RLY,J_25ARMY,part_of,,,wig07:325,l,undated record: not applied to state
 J_2RLY,J_25ARMY,part_of,1941-12-08,,kirby/app15.md,h,parent at start (units.csv)
 J_2TK,J_3TKGP,part_of,1941-12-08,,kirby/app15.md note 3,h,parent at start (units.csv)
+J_33DIV,J_15ARMY,part_of,1941-11-10,,jm107 s121,m,parent at start (units.csv); start = first dated mention
 J_35BDE,C_18DIV,part_of,,,wig07:307,l,undated record: not applied to state
 J_35BDE,J_18DIV,part_of,1941-12-08,,kirby/app15.md; prasad/appH,h,parent at start (units.csv)
 J_35BDE,C_18DIV,detached,1942-01-31,,jm54:1133,m,
 J_38DIV,J_25ARMY,part_of,,,jm54:1402,l,parent at start (units.csv); start = first dated mention
 J_38DIV,J_25ARMY,under_command,,,jm54:1402,l,undated record: not applied to state
+J_3AIR,J_25ARMY,part_of,,,jm107:109,l,undated record: not applied to state
 J_3AIR,J_SOUTHERN,part_of,1941-12-07,,prasad/appH_japanese_units.md,m,parent at start (units.csv); start = first dated mention
 J_3GDS,J_IGD,part_of,1941-12-08,,kirby/app15.md; prasad/appH,h,parent at start (units.csv)
 J_3HFA,J_ARMYART,part_of,1941-12-08,,kirby/app15.md,h,parent at start (units.csv)
@@ -748,6 +755,7 @@ J_3MTNART,J_ARMYART,part_of,1941-12-08,,kirby/app15.md,h,parent at start (units.
 J_3TKGP,J_25ARMY,part_of,,,jm54:268,l,undated record: not applied to state
 J_3TKGP,J_ARMYXING,part_of,,,jm54:755,l,undated record: not applied to state
 J_3TKGP,J_25ARMY,part_of,,,wig07:311,l,undated record: not applied to state
+J_3TKGP,J_25ARMY,attached,1941-11-10,1942-01-31,jm107:118,m,
 J_3TKGP,J_25ARMY,part_of,1941-12-08,,kirby/app15.md,h,parent at start (units.csv)
 J_3TKGP,J_5DIV,attached,1942-01-31,1942-01-31,jm54:1132,h,
 J_3TKGP,J_ARMYXING,part_of,1942-01-31,1942-02-14,jm54:1137,h,overlay: member of a task force/detachment (does not replace the formation parent)
@@ -769,7 +777,7 @@ J_4ENG,J_25ARMY,part_of,1941-12-08,,kirby/app15.md,h,parent at start (units.csv)
 J_4GDS,J_IGD,part_of,,,jm54:968,l,undated record: not applied to state
 J_4GDS,J_IGD,part_of,,,prasad:4969,l,undated record: not applied to state
 J_4GDS,J_IGD,part_of,1941-12-08,,kirby/app15.md; prasad/appH,h,parent at start (units.csv)
-J_55DIV,J_15ARMY,part_of,,,kirby p.3184,l,parent at start (units.csv); start = first dated mention
+J_55DIV,J_15ARMY,part_of,1941-11-10,,kirby p.3184,m,parent at start (units.csv); start = first dated mention
 J_55INF,C_18DIV,part_of,,,kirby1:5699,l,undated record: not applied to state
 J_55INF,J_23BDE,under_command,,,jm54:1042,l,undated record: not applied to state
 J_55INF,J_25ARMY,under_command,,,jm54:1042,l,undated record: not applied to state
@@ -826,6 +834,10 @@ J_ARMYHQ,J_25ARMY,part_of,1941-12-08,,kirby/app15.md,h,parent at start (units.cs
 J_ARMYXING,J_25ARMY,part_of,1942-01-31,,jm54:1137,m,parent at start (units.csv); start = first dated mention
 J_ATKCOY,J_25ARMY,part_of,1941-12-08,,kirby/app15.md,h,parent at start (units.csv)
 J_ATKCOY,J_IGD,attached,1942-01-31,,jm54:1131,h,
+J_BASEFORCE9,J_ESC1,part_of,,,jm107:644,l,undated record: not applied to state
+J_BASEFORCE9,J_MALAYFORCE,part_of,1941-12-26,,"jm107 (JM-107, Japanese Navy) Chart 1b/2b/3a/5c/6",m,parent at start (units.csv); start = first dated mention
+J_BASEFORCE9,J_22AIRFLOT,part_of,1942-01-09,,jm107:548,m,overlay: member of a task force/detachment (does not replace the formation parent)
+J_BORNEOBASE,J_MALAYFORCE,part_of,1941-12-26,,"jm107 (JM-107, Japanese Navy) Chart 2c, 3b",m,parent at start (units.csv); start = first dated mention
 J_BRIDGE,J_25ARMY,part_of,,,jm54:269,l,undated record: not applied to state
 J_BRIDGE,J_25ARMY,part_of,,,jm54:269,l,undated record: not applied to state
 J_BRIDGE,J_ARMYXING,part_of,,,jm54:755,l,undated record: not applied to state
@@ -837,6 +849,35 @@ J_BRIDGE,J_25ARMY,part_of,1941-12-08,,kirby/app15.md,h,parent at start (units.cs
 J_BRIDGE,J_5DIV,attached,1942-01-31,1942-01-31,jm54:1132,h,
 J_BRIDGE,C_18DIV,attached,1942-01-31,1942-01-31,jm54:1133,m,
 J_BRIDGE,J_ARMYXING,part_of,1942-01-31,,jm54:1137,h,overlay: member of a task force/detachment (does not replace the formation parent)
+J_CARDIV4,J_MALAYFORCE,part_of,1942-01-09,,"jm107 (JM-107, Japanese Navy) s529, Chart 5b",m,parent at start (units.csv); start = first dated mention
+J_ESC1,J_MALAYFORCE,part_of,,,jm107:111,l,undated record: not applied to state
+J_ESC1,J_MALAYFORCE,part_of,,,jm107:188,l,undated record: not applied to state
+J_ESC1,J_ESCORTGP,part_of,,,jm107:191,l,undated record: not applied to state
+J_ESC1,J_ESCORTGP,part_of,,,jm107:368,l,undated record: not applied to state
+J_ESC1,J_ESCORTGP,part_of,,,jm107:368,l,undated record: not applied to state
+J_ESC1,J_ESC2,part_of,,,jm107:376,l,undated record: not applied to state
+J_ESC1,J_ESC2,part_of,,,jm107:376,l,undated record: not applied to state
+J_ESC1,J_BASEFORCE9,part_of,,,jm107:387,l,undated record: not applied to state
+J_ESC1,J_BASEFORCE9,part_of,,,jm107:387,l,undated record: not applied to state
+J_ESC1,J_ESC2,part_of,,,jm107:479,l,undated record: not applied to state
+J_ESC1,J_BASEFORCE9,part_of,,,jm107:635,l,undated record: not applied to state
+J_ESC1,J_BASEFORCE9,part_of,,,jm107:635,l,undated record: not applied to state
+J_ESC1,J_BASEFORCE9,part_of,,,jm107:638,l,undated record: not applied to state
+J_ESC1,J_ESCORTGP,part_of,1941-12-04,,"jm107 (JM-107, Japanese Navy) Chart 1a, s191, 368, 439-440",m,parent at start (units.csv); start = first dated mention
+J_ESC1,J_ESC2,part_of,1941-12-11,1941-12-17,jm107:402,m,overlay: member of a task force/detachment (does not replace the formation parent)
+J_ESC1,J_ESC2,attached,1941-12-17,1941-12-26,jm107:401,m,
+J_ESC1,J_ESCORTGP,part_of,1941-12-26,1941-12-26,jm107:449,m,overlay: member of a task force/detachment (does not replace the formation parent)
+J_ESC1,J_ESCMAIN,part_of,1941-12-26,1941-12-26,jm107:449,l,overlay: member of a task force/detachment (does not replace the formation parent)
+J_ESC1,J_ESC2,part_of,1941-12-26,1941-12-31,jm107:449,l,overlay: member of a task force/detachment (does not replace the formation parent)
+J_ESC1,J_ESCMAIN,part_of,1941-12-31,,jm107:496,l,overlay: member of a task force/detachment (does not replace the formation parent)
+J_ESC2,J_ESCORTGP,part_of,1941-12-06,,"jm107 (JM-107, Japanese Navy) Chart 1a, 3a, 4a, s479",m,parent at start (units.csv); start = first dated mention
+J_ESC2,J_ESCORTGP,part_of,1941-12-26,,jm107:449,m,overlay: member of a task force/detachment (does not replace the formation parent)
+J_ESCMAIN,J_MALAYFORCE,part_of,,,jm107:111,l,undated record: not applied to state
+J_ESCMAIN,J_ESCORTGP,part_of,1941-12-04,,"jm107 (JM-107, Japanese Navy) Chart 1a/3a/4a/5a",m,parent at start (units.csv); start = first dated mention
+J_ESCMAIN,J_ESCORTGP,part_of,1941-12-26,1941-12-26,jm107:449,m,overlay: member of a task force/detachment (does not replace the formation parent)
+J_ESCMAIN,J_ESC2,part_of,1941-12-26,1942-01-09,jm107:449,l,overlay: member of a task force/detachment (does not replace the formation parent)
+J_ESCMAIN,J_ESC1,part_of,1942-01-09,,jm107:543,l,overlay: member of a task force/detachment (does not replace the formation parent)
+J_ESCORTGP,J_MALAYFORCE,part_of,1941-12-26,,"jm107 (JM-107, Japanese Navy) Chart 1a/3a/4a/5a",m,parent at start (units.csv); start = first dated mention
 J_GDSART,J_IGD,part_of,1941-12-08,,kirby/app15.md,h,parent at start (units.csv)
 J_GDSENG,J_MASAKI,under_command,,,jm54:583,l,undated record: not applied to state
 J_GDSENG,J_IGD,part_of,1941-12-08,,kirby/app15.md,h,parent at start (units.csv)
@@ -844,6 +885,9 @@ J_GDSINFGP,J_IGD,part_of,1941-12-08,,kirby/app15.md,h,parent at start (units.csv
 J_GDSRECON,J_IGD,part_of,1941-12-08,,kirby/app15.md,h,parent at start (units.csv)
 J_GDSTRANS,J_MASAKI,under_command,,,jm54:583,l,undated record: not applied to state
 J_GDSTRANS,J_IGD,part_of,1941-12-08,,kirby/app15.md,h,parent at start (units.csv)
+J_GENZAN,J_22AIRFLOT,part_of,,,jm107:197,l,undated record: not applied to state
+J_GENZAN,J_22AIRFLOT,part_of,1941-12-10,,jm107 s326-329,m,parent at start (units.csv); start = first dated mention
+J_GENZAN,J_22AIRFLOT,part_of,1941-12-26,,jm107:449,m,overlay: member of a task force/detachment (does not replace the formation parent)
 J_GUNINF,J_25ARMY,part_of,1942-01-29,,extract (kirby/jm54),m,parent at start (units.csv); start = first dated mention
 J_IGD,J_15ARMY,attached,,,kirby1:3175,l,undated record: not applied to state
 J_IGD,J_25ARMY,part_of,,,jm54:178,l,undated record: not applied to state
@@ -861,6 +905,8 @@ J_III_11,J_11INF,part_of,1941-12-08,,gold jm54 845,m,parent at start (units.csv)
 J_III_4GDS,J_4GDS,part_of,1941-12-08,,gold jm54 800,m,parent at start (units.csv)
 J_II_4GDS,J_4GDS,part_of,1941-12-08,,gold jm54 867/872,m,parent at start (units.csv)
 J_I_4GDS,J_4GDS,part_of,1941-12-08,,gold jm54 969,m,parent at start (units.csv)
+J_KANOYA,J_22AIRFLOT,part_of,,,jm107:197,l,undated record: not applied to state
+J_KANOYA,J_22AIRFLOT,part_of,1941-12-10,,"jm107 s197, 335-338",m,parent at start (units.csv); start = first dated mention
 J_LOCTPS,J_25ARMY,part_of,,,jm54:269,l,undated record: not applied to state
 J_LOCTPS,J_25ARMY,part_of,,,jm54:269,l,undated record: not applied to state
 J_LOCTPS,J_25ARMY,part_of,,,jm54:269,l,undated record: not applied to state
@@ -880,8 +926,14 @@ J_LOCTPS,J_23BDE,under_command,,,jm54:607,l,undated record: not applied to state
 J_LOCTPS,J_25ARMY,part_of,1941-12-08,,kirby/app15.md B; jm54:269,h,parent at start (units.csv)
 J_LOCTPS,J_IGD,attached,1942-01-31,1942-01-31,jm54:1131,h,
 J_LOCTPS,C_18DIV,attached,1942-01-31,,jm54:1133,m,
+J_MALAYFORCE,J_SOUTHMAIN,attached,,,jm107:454,l,undated record: not applied to state
+J_MALAYFORCE,J_SOUTHFORCE,part_of,1941-11-10,,"jm107 (JM-107, Japanese Navy) s111-112",m,parent at start (units.csv); start = first dated mention
 J_MASAKI,J_IGD,part_of,1941-12-12,,jm54:582,m,parent at start (units.csv); start = first dated mention
 J_MASAKI,J_25ARMY,under_command,1941-12-12,,jm54:586,m,
+J_MIHORO,J_22AIRFLOT,part_of,,,jm107:197,l,undated record: not applied to state
+J_MIHORO,J_22AIRFLOT,part_of,1941-12-10,,jm107 s330-334,m,parent at start (units.csv); start = first dated mention
+J_MIHORO,J_22AIRFLOT,part_of,1941-12-26,,jm107:449,m,overlay: member of a task force/detachment (does not replace the formation parent)
+J_MINELAY,J_MALAYFORCE,part_of,1941-12-26,,"jm107 (JM-107, Japanese Navy) Chart 1c, s181",m,parent at start (units.csv); start = first dated mention
 J_MORTAR,J_25ARMY,part_of,,,jm54:268,l,undated record: not applied to state
 J_MORTAR,J_25ARMY,part_of,,,jm54:269,l,undated record: not applied to state
 J_MORTAR,J_25ARMY,part_of,,,wig07:314,l,undated record: not applied to state
@@ -897,7 +949,26 @@ J_PENANGDET,J_25ARMY,under_command,1941-12-25,,jm54:745,m,
 J_SAEKI,J_55INF,support,,,jm54:1047,l,undated record: not applied to state
 J_SAEKI,J_5DIV,part_of,1941-12-09,,jm54:458-473,m,parent at start (units.csv); start = first dated mention
 J_SAEKI,J_9BDE,under_command,1941-12-09,,jm54:458,m,at evening
+J_SOUTHFORCE,J_MALAYFORCE,part_of,1941-11-10,,jm107:118,m,overlay: member of a task force/detachment (does not replace the formation parent)
+J_SOUTHMAIN,J_ESC1,attached,,,jm107:376,l,undated record: not applied to state
+J_SOUTHMAIN,J_ESC2,part_of,,,jm107:479,l,undated record: not applied to state
+J_SOUTHMAIN,J_SOUTHFORCE,part_of,1941-12-04,,"jm107 (JM-107, Japanese Navy) s188-189, 240, Chart 1a, 3a",m,parent at start (units.csv); start = first dated mention
+J_SOUTHMAIN,J_ESC1,part_of,1941-12-13,1941-12-26,jm107:399,l,overlay: member of a task force/detachment (does not replace the formation parent)
+J_SOUTHMAIN,J_ESC2,part_of,1941-12-26,,jm107:449,l,overlay: member of a task force/detachment (does not replace the formation parent)
+J_SPBASE11,J_MALAYFORCE,part_of,1941-12-14,,"jm107 (JM-107, Japanese Navy) s415, Chart 3b",m,parent at start (units.csv); start = first dated mention
 J_STRAITSBOAT,J_25ARMY,part_of,,,kirby/app26.md,l,parent at start (units.csv); start = first dated mention
+J_SUBFORCE,J_MALAYFORCE,part_of,,,jm107:111,l,undated record: not applied to state
+J_SUBFORCE,J_MALAYFORCE,part_of,1941-12-15,,"jm107 (JM-107, Japanese Navy) Chart 1b/3b/4b/5c",m,parent at start (units.csv); start = first dated mention
+J_SUBRON4,J_SUBFORCE,part_of,,,jm107:207,l,undated record: not applied to state
+J_SUBRON4,J_SUBFORCE,part_of,,,jm107:569,l,undated record: not applied to state
+J_SUBRON4,J_SUBFORCE,part_of,,,jm107:569,l,undated record: not applied to state
+J_SUBRON4,J_SUBFORCE,part_of,,,jm107:569,l,undated record: not applied to state
+J_SUBRON4,J_SUBFORCE,part_of,,,jm107:569,l,undated record: not applied to state
+J_SUBRON4,J_SUBFORCE,detached,1941-12-15,,jm107:392,m,
+J_SUBRON4,J_SUBFORCE,part_of,1941-12-15,1941-12-15,"jm107 (JM-107, Japanese Navy) Chart 1b, s207",m,parent at start (units.csv); start = first dated mention
+J_SUBRON4,J_SUBFORCE,part_of,1941-12-15,,jm107:403,m,overlay: member of a task force/detachment (does not replace the formation parent)
+J_SUBRON5,J_SUBFORCE,part_of,,,jm107:210,l,undated record: not applied to state
+J_SUBRON5,J_SUBFORCE,part_of,1941-12-05,,"jm107 (JM-107, Japanese Navy) Chart 1b, s210, 254",m,parent at start (units.csv); start = first dated mention
 J_SUGIURA,J_5DIV,part_of,1942-01-25,,jm54:996,m,parent at start (units.csv); start = first dated mention
 J_TKBN5,J_5DIV,attached,,,jm54:563,l,undated record: not applied to state
 J_TKBN5,J_IGD,attached,,,kirby1:6357,l,undated record: not applied to state
@@ -916,3 +987,6 @@ J_TKBN5,J_SAEKI,attached,1941-12-10,1942-01-04,jm54:459,l,at 1400 hours
 J_TKBN5,J_16ARMY,attached,1942-01-04,,jm54:1397,l,
 J_UBIN,J_IGD,part_of,,,jm54:1237,l,parent at start (units.csv); start = first dated mention
 J_UBIN,J_IGD,part_of,,,jm54:1237,l,undated record: not applied to state
+J_UNODET,J_55DIV,part_of,,,"jm107 s185, 242",l,parent at start (units.csv); start = first dated mention
+J_UNODET,J_15ARMY,part_of,,,jm107:185,l,undated record: not applied to state
+J_YOK2SNLF,J_BORNEOBASE,part_of,,,"jm107 (JM-107, Japanese Navy) Chart 2c, 3b",l,parent at start (units.csv); start = first dated mention

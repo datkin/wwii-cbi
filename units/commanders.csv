@@ -112,6 +112,7 @@ C_ASRB,Maj A. E. Saggers,1942-02-08,,in_command,reconstructed/oob_1942-02-08.csv
 C_ASRB,Major Saggers,,,assumed,wig14:541,h,command given; date not given,the Special Reserve Battalion
 C_COASTAL,Brigadier Moorhead,1942-01-05,,assumed,kirby1:4734,m,"unit from CMD_FIX (record's u empty/unresolved); whole coastal area including Kuala Selangor, Batang Berjuntai, Rawang and Kapar",the coastal area
 C_DALFORCE,Lt-Col J. D. Dalley,1942-02-08,,in_command,reconstructed/oob_1942-02-08.csv,h,stated as commanding at the chart date,
+C_EASTFLEET,Admiral Sir Tom Phillips,1941-12-03,1941-12-10,assumed,jm107:89,h,,the Eastern Fleet
 C_EASTFLEET,"The Commander-in-Chief, Eastern Fleet",1941-12-10,1941-12-10,killed,perc:1229,h,'was lost',Eastern Fleet
 C_EASTFLEET,Vice-Admiral Layton,1941-12-10,,assumed,wig08:219,h,,the Eastern Fleet
 C_EASTFLEET,Admiral Sir Tom Phillips,,,assumed,bp:914,h,'was taking over from Sir Geoffrey Layton as Commander-in-Chief'; date not given,Eastern Fleet
@@ -149,13 +150,16 @@ C_XBN,Colonel Boyes,1942-02-11,1942-02-11,killed,kirby1:6727,h,,‘X’ Battalio
 J_114INF,Col Hisashi Kohisa,1941-12-08,,in_command,prasad/appH_japanese_units.md,h,stated as commanding at the chart date,
 J_11INF,Col Watanabe,1941-12-08,,in_command,kirby/app15.md (8 Dec 1941),h,stated as commanding at the chart date,
 J_124INF,Col Meinosuke Oka,1941-12-08,,in_command,prasad/appH_japanese_units.md (Borneo),h,stated as commanding at the chart date,
+J_12SEAPLANE,R.Adm O. Imamura (Cmdr 12th Seaplane Tender Div),1941-12-26,,in_command,"jm107 (JM-107, Japanese Navy) Chart 3a",h,stated as commanding at the chart date,
 J_18DIV,Lt-Gen R. Mutaguchi,1941-12-08,,in_command,kirby/app15.md (8 Dec 1941),h,stated as commanding at the chart date,
 J_21BDE,Maj-Gen E. Sugiura,1941-12-08,,in_command,kirby/app15.md (8 Dec 1941),h,stated as commanding at the chart date,
 J_21INF,Col Harada,1941-12-08,,in_command,kirby/app15.md (8 Dec 1941),h,stated as commanding at the chart date,
+J_22AIRFLOT,R.Adm S. Matsunaga (Cmdr 22d Air Flot),1941-12-26,,in_command,"jm107 (JM-107, Japanese Navy) Chart 3a",h,stated as commanding at the chart date,
 J_23BDE,Maj-Gen H. Takumi,1941-12-08,,in_command,kirby/app15.md (8 Dec 1941),h,stated as commanding at the chart date,
 J_25ARMY,SOSAKU SUZUKI,1941-11-06,,assumed,jm54:176,h,appointed chief of staff; date 1941-11-06,the 25th Army
 J_25ARMY,TOMOYUKI YAMASHITA,1941-11-06,,assumed,jm54:176,h,appointed commander; date 1941-11-06,the 25th Army
 J_25ARMY,Lt-Gen T. Yamashita,1941-12-08,,in_command,kirby/app15.md (8 Dec 1941),h,stated as commanding at the chart date,
+J_25ARMY,Lt. Gen. Tomoyuki Yamashita,,,assumed,jm107:109,m,appointed by General Terauchi to command the force to invade Malaya; date not given,the Army force
 J_35BDE,Maj-Gen K. Kawaguchi,1941-12-08,,in_command,kirby/app15.md (8 Dec 1941) (Borneo),h,stated as commanding at the chart date,
 J_3AIR,Lt-Gen Michio Sugawara,1941-12-08,,in_command,prasad/appH_japanese_units.md,h,stated as commanding at the chart date,
 J_3GDS,Col Yoshio Oinuma,1941-12-08,,in_command,prasad/appH_japanese_units.md (guard duty in French Indo-China),h,stated as commanding at the chart date,
@@ -168,6 +172,16 @@ J_5DIV,Lt-Gen T. Matsui,1941-12-08,,in_command,kirby/app15.md (8 Dec 1941),h,sta
 J_5GDS,Col Iwaguro (Prasad: Iwakuro),1941-12-08,,in_command,kirby/app15.md (8 Dec 1941); prasad/appH_japanese_units.md,h,stated as commanding at the chart date,
 J_9BDE,Maj-Gen S. Kawamura,1941-12-08,,in_command,kirby/app15.md (8 Dec 1941),h,stated as commanding at the chart date,
 J_ARMYXING,The commander of the engineer unit of the tank group,,,assumed,jm54:759,m,unit from CMD_FIX (record's u empty/unresolved); took charge of the river crossing for rear and mobile units; date not given,the engineer unit for the river crossing
+J_BASEFORCE9,R.Adm K. Hiraoka (Cmdr Base Force 9),1941-12-26,,in_command,"jm107 (JM-107, Japanese Navy) Chart 3a; s524 (Anambas Base Invasion Force)",h,stated as commanding at the chart date,
+J_CARDIV4,R.Adm K. Kakuda (Cmdr CarDiv 4),1942-01-09,,in_command,"jm107 (JM-107, Japanese Navy) Chart 5b",h,stated as commanding at the chart date,
+J_ESC1,R.Adm Hashimoto (Cmdr DesRon 3),1941-12-08,,in_command,"jm107 (JM-107, Japanese Navy) s269, 368, 439",h,stated as commanding at the chart date,
+J_ESC2,R.Adm K. Hara (Cmdr DesRon 5),1941-12-31,,in_command,"jm107 (JM-107, Japanese Navy) Chart 4a",h,stated as commanding at the chart date,
+J_ESCMAIN,V.Adm T. Kurita (Cmdr CruDiv 7),1942-01-09,,in_command,"jm107 (JM-107, Japanese Navy) Chart 5a",h,stated as commanding at the chart date,
+J_ESCORTGP,V.Adm T. Kurita,1941-12-04,,in_command,"jm107 (JM-107, Japanese Navy) s237-238, Chart 1a (Cmdr CruDiv 7 and Escort Group)",h,stated as commanding at the chart date,
 J_GDSINFGP,Maj-Gen Takashi Kobayashi,1941-12-08,,in_command,prasad/appH_japanese_units.md,h,stated as commanding at the chart date,
 J_IGD,Lt-Gen T. Nishimura,1941-12-08,,in_command,kirby/app15.md (8 Dec 1941),h,stated as commanding at the chart date,
+J_MALAYFORCE,Vice Admiral Ozawa,,,assumed,jm107:111,m,'was appointed commander'; date not given,the naval force
 J_SOUTHERN,Gen Hisaichi Terauchi,1941-12-08,,in_command,prasad/appH_japanese_units.md,h,stated as commanding at the chart date,
+J_SOUTHFORCE,Vice Admiral Nobutake Kondo,,,assumed,jm107:107,m,'was appointed commander'; naval force for joint operations; date not given,"the ""Southern Force"""
+J_SOUTHMAIN,V.Adm Nobutake Kondo (C in C 2nd Fleet),1941-12-04,,in_command,"jm107 (JM-107, Japanese Navy) s240, Chart 3a",h,stated as commanding at the chart date,
+J_SUBFORCE,R.Adm S. Yoshitomi (Cmdr SubRon 4),1941-12-26,,in_command,"jm107 (JM-107, Japanese Navy) Chart 3b",h,stated as commanding at the chart date,

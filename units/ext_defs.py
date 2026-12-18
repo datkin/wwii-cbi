@@ -430,3 +430,119 @@ ALIAS_EXT += [
 ALIAS_EXT = [a for a in ALIAS_EXT if a[1]]
 DEFS += [("C_3HUSSARS","C","3 Hussars","3rd Hussars (light tanks / carriers, Indian Army)","bn","armour","C_MALAYA","","","extract (prasad/kirby)","",r"(?!x)x"),
          ("C_3MRC","C","3 MRC","3 Mixed Reinforcement Camp","coy","svc","C_MALAYA","","","extract","",r"(?!x)x")]
+
+# =====================================================================================================================
+# Round 3: Japanese Monograph 107 (Japanese NAVY: Malay Force task organisation, convoys, landings). jm107 = batches jmb01, jmb02.
+# Naval treatment: formations that carry, escort or support the landings are units (side J, type naval; echelon fleet/force/grp);
+# destroyer / submarine / minesweeper / subchaser DIVISIONS are folded into the naval parent they served under in the first
+# task-organisation chart that names them (conf l: they moved between parents, see jm107 charts 1a-6); individual ships are nonunit.
+# All naval aliases are CONTEXT rows restricted to src jm107, so they cannot touch the Commonwealth / JM-54 name tables.
+# =====================================================================================================================
+_NIL = r"(?!x)x"
+J3 = "jm107 (JM-107, Japanese Navy)"
+DEFS += [
+("J_SOUTHFORCE","J","Southern Force","Southern Force (Combined Fleet detachment, V.Adm Kondo; naval force for the joint Southern Operations)","fleet","naval","","","",J3+" s107-108","Kondo; 2nd Fleet main body; not under 25th Army (Navy/Army are co-equal commands)",_NIL),
+("J_SOUTHMAIN","J","So Force Main Body","Main Body, Southern Force (4th Cruiser Div, 2nd SubDiv 3rd BatDiv, 4th/6th/8th Destroyer Divs; heavy cover at sea)","force","naval","J_SOUTHFORCE","","",J3+" s188-189, 240, Chart 1a, 3a","V.Adm Kondo (C in C 2nd Fleet); sailed Mako 4 Dec",_NIL),
+("J_MALAYFORCE","J","Malay Force","Malay Force = Southern Expeditionary Fleet (V.Adm Ozawa, flag Chokai)","fleet","naval","J_SOUTHFORCE","","",J3+" s111-112","Naval force of the Malaya operation; same_as 'Malay Force' (s111-112)",_NIL),
+("J_ESCORTGP","J","Escort Group","Escort Group, Malay Force (V.Adm Kurita, C in C Cruiser Div 7)","force","naval","J_MALAYFORCE","","",J3+" Chart 1a/3a/4a/5a","Convoy escort and close cover: Main Force + 1st and 2nd Escort Units",_NIL),
+("J_ESCMAIN","J","Esc Gp Main Force","Main Force of the Escort Group (7th Cruiser Div: Kumano, Suzuya, Mikuma, Mogami; 11th Destroyer Div; later 19th Dest Div)","force","naval","J_ESCORTGP","","",J3+" Chart 1a/3a/4a/5a","Kurita; close cover of the landing convoys; 7th CruDiv",_NIL),
+("J_ESC1","J","1st Escort Unit","1st Escort Unit (3rd Destroyer Squadron: Sendai + 12th/19th/20th Destroyer Divs; R.Adm Hashimoto)","force","naval","J_ESCORTGP","","",J3+" Chart 1a, s191, 368, 439-440","Direct escort of the Phase I/II/III Singora-Patani-Kota Bharu convoys and of the 18th Div convoys (Jan); 14 warships on 13 Dec (s412), 22 planned for Operation S (s523)",_NIL),
+("J_ESC2","J","2nd Escort Unit","2nd Escort Unit (5th Destroyer Squadron: Natori + 5th/8th/22nd Destroyer Divs, Kashii, Shimushu; R.Adm Hara)","force","naval","J_ESCORTGP","","",J3+" Chart 1a, 3a, 4a, s479","Escort of the 56-transport convoy Pescadores-Singora 31 Dec-8 Jan (s488, 493) and of the 15th Army convoy; earlier Uno Det and Borneo convoys",_NIL),
+("J_22AIRFLOT","J","22 Air Flot","22nd Air Flotilla (Navy land-based air; the '1st Air Group/Unit'; R.Adm Matsunaga)","force","naval","J_MALAYFORCE","","",J3+" Chart 1b/3a/4b/5b, s515","about 80 land-based bombers + 20 fighters at Saigon Jan 1942 (s515); Genzan, Mihoro, Kanoya Air Groups; sank Prince of Wales and Repulse 10 Dec",_NIL),
+("J_GENZAN","J","Genzan Air Gp","Genzan Air Group (Navy, 36 medium bombers: 3 squadrons)","grp","naval","J_22AIRFLOT","27","","jm107 s326-329","1st/2d sqn torpedo bombers, 3d sqn 500kg bombs (9+8+9 aircraft on 10 Dec)",_NIL),
+("J_MIHORO","J","Mihoro Air Gp","Mihoro Air Group (Navy, 32 medium bombers: 4 squadrons)","grp","naval","J_22AIRFLOT","","","jm107 s330-334","5th-8th squadrons, 8 aircraft each on 10 Dec",_NIL),
+("J_KANOYA","J","Kanoya Air Gp","Kanoya Air Attack Group (Navy; detachment of 21st Air Flotilla, 27 torpedo bombers)","grp","naval","J_22AIRFLOT","27","","jm107 s197, 335-338","1st-3d squadrons of 9 Type 1 torpedo bombers each",_NIL),
+("J_12SEAPLANE","J","12 Seaplane Div","12th Seaplane Tender Division (the '2d Air Group/Unit'; Kamikawa, Sagara, Sanyo Maru; R.Adm Imamura)","grp","naval","J_MALAYFORCE","","",J3+" Chart 1b/3a/4b/5b","Reconnaissance seaplanes; Anambas seaplane base planned",_NIL),
+("J_CARDIV4","J","4 Carrier Div","4th Carrier Division (Ryujo; the '3d Air Unit'; R.Adm Kakuda), added to Malay Force Jan 1942","grp","naval","J_MALAYFORCE","","",J3+" s529, Chart 5b","Ryujo with 38 planes; Endau/Anambas support",_NIL),
+("J_BASEFORCE9","J","9 Base Force","9th Base Force (R.Adm Hiraoka; port, anchorage and anti-submarine services of the landings; Anambas, Singora, Penang base parties)","force","naval","J_MALAYFORCE","","",J3+" Chart 1b/2b/3a/5c/6","includes AM (minesweeper) Gps, 91st Guard/Comm units, Singora and Penang base forces; Anambas Base Invasion Force (s524)",_NIL),
+("J_SPBASE11","J","11 Sp Base Force","11th Special Base Force (Saigon) and Camranh Bay Base Force","force","naval","J_MALAYFORCE","","",J3+" s415, Chart 3b","anti-submarine patrols 14-15 Dec with 9th Base Force",_NIL),
+("J_SUBFORCE","J","Submarine Force","Submarine Force, Malay Force (R.Adm Yoshitomi; 4th and 5th Submarine Squadrons: SubDivs 13, 18, 19, 21, 29, 30)","force","naval","J_MALAYFORCE","","",J3+" Chart 1b/3b/4b/5c","12 submarines on station South China Sea / east of Malaya at the landings (s231)",_NIL),
+("J_SUBRON4","J","SubRon 4","4th Submarine Squadron (Kinu; SubDivs 13, 18, 19, 21)","grp","naval","J_SUBFORCE","","",J3+" Chart 1b, s207","",_NIL),
+("J_SUBRON5","J","SubRon 5","5th Submarine Squadron (Yura; SubDivs 29, 30)","grp","naval","J_SUBFORCE","","",J3+" Chart 1b, s210, 254","",_NIL),
+("J_MINELAY","J","Minelaying Unit","Minelaying Unit (converted minelayers Tatsumiya Maru, Chosa Maru; CM Div 17)","grp","naval","J_MALAYFORCE","","",J3+" Chart 1c, s181","laid mines off Api Point / east of Tioman 1-3 Dec",_NIL),
+("J_BORNEOBASE","J","Borneo Base Force","Borneo Base Force (Yokosuka 2nd Special Naval Landing Force + 4th Construction Party)","force","naval","J_MALAYFORCE","","",J3+" Chart 2c, 3b","Borneo (Miri, Seria, Kuching) with the Army's Kawaguchi Detachment",_NIL),
+("J_YOK2SNLF","J","Yok 2 SNLF","Yokosuka 2nd Special Naval Landing Force (naval infantry)","bn","naval","J_BORNEOBASE","","",J3+" Chart 2c, 3b","naval landing troops; Borneo, not Malaya",_NIL),
+("J_UNODET","J","Uno Det","Uno Detachment, 15th Army (3 inf bns of 55th Div, 1 arty coy, 1 signal unit)","det","inf","J_55DIV","","","jm107 s185, 242","landed Nakhon, Prachuap, Chumphon, Bandon 8 Dec (Thailand, not Malaya); the 143rd Inf Regt is the 55th Div regiment in Malaya sources (kirby p.3184), identity not stated in JM-107",_NIL),
+("J_33DIV","J","33 Div","Japanese 33rd Division","div","hq","J_15ARMY","","","jm107 s121","assigned to 15th Army (Thailand/Burma) by the Army-Navy Agreement of 10 Nov 1941; not in Malaya",_NIL),
+]
+
+
+def _cx(rx, ids, conf="m", note=""):
+    return ("jm107", 0, 99999, rx, ids, conf, note)
+
+
+def _dd(*ns):   # destroyer / subchaser / minesweeper / submarine / carrier-div number forms
+    return "|".join(rf"(?<![\d])0*{n}(?:st|nd|rd|th|d)? (?:destroyer|dd|sc|subchaser|minesweeper|am|sub(?:marine)?|car(?:rier)?|cru(?:iser)?|bat(?:tleship)?)\.? ?(?:div|division)|(?:desdiv|dd div|crudiv|cardiv|subdiv|amdiv|am div|sc div|batdiv) ?{n}(?!\d)" for n in ns)
+
+
+CONTEXT_EXT += [
+    # --- Army units and detachments named in the Navy's text (round 3)
+    _cx(r"uno det", "J_UNODET", "h", "JM-107: Uno Det, 15th Army (3 inf bns of 55th Div) landed Thailand 8 Dec"),
+    _cx(r"3 inf bns of 55th div", "J_UNODET", "h", "JM-107 s185: part of Uno Det (15th Army)"),
+    _cx(r"^(?:the )?18th div(?:ision)?(?: aboard|$)|18th division$|^(?:the )?main force of the 18th division|main body of the 18th division|^the 18th division", "J_18DIV", "h", "JM-107: Japanese 18th Division (Takumi Det's parent; Kuantan/Endau follow-up convoys)"),
+    _cx(r"^55th division$", "J_55DIV", "h", ""),
+    _cx(r"^33d division$", "J_33DIV", "h", ""),
+    _cx(r"^(?:the )?army force$", "J_25ARMY", "m", "JM-107 s109: 'the Army force' = 25th Army + 3d Air Group under Yamashita"),
+    _cx(r"four \(4\) tank regiments|four tank companies|3 tk cos|1 tk co$", "J_3TKGP", "m", "tank units of the 3rd Tank Group (regiment numbers not given in JM-107)"),
+    _cx(r"hq,? 23d brig", "J_23BDE", "h", "Takumi Det = 23rd Inf Bde"),
+    # --- Naval: parenthetical chart labels and composite names first (first match wins within a name)
+    _cx(r"^the heavy cruiser chokai, 7th cruiser|chokai.*(?:12th destroyer|desdiv 12)|^the 4th car div", "J_MALAYFORCE", "m", "units directly attached to the Malay Force (Chokai + 12th DesDiv) / the whole escort fleet"),
+    _cx(r"submarine force|^sub force|4th and 5th submarine sq|subgp of the so force", "J_SUBFORCE", "m", "Submarine Force, Malay Force (SubRon 4 + 5)"),
+    _cx(r"minelaying unit|minelayer unit|converted cm div 17", "J_MINELAY", "m", ""),
+    _cx(r"1st and 2d escort units", "J_ESC1;J_ESC2", "m", ""),
+    _cx(r"3d battleship div|batdiv 3", "J_SOUTHMAIN", "h", "Main Body, Southern Force (Chart 1a)"),
+    _cx(r"army and navy air forces", "J_3AIR;J_22AIRFLOT", "l", "JM-107 s90: Japanese Army and Navy air forces in French Indo-China"),
+    _cx(r"^unit directly under the cmdr$", "J_MALAYFORCE", "m", "Chart 1a (Chokai, DesDiv 20 directly under C in C)"),
+    _cx(r"chokai \(ca\) and desdiv 12|ff chokai \(ca\), desdiv 12|^unit directly under the cmdr \((?:v\. adm j\. ozawa, )?c in c|^unit directly under the cmdr \(c in c|attached unit", "J_MALAYFORCE", "m", "units directly under C in C, Southern Expeditionary Fleet (Chart 1a/3a/4a/5a)"),
+    _cx(r"unit directly under the cmdr \(cmdr of (?:the )?base force 9\)", "J_BASEFORCE9", "m", "Chart 6/7"),
+    _cx(r"subdiv 1 of crudiv 4|subdiv 1, crudiv 4|subdiv 2, batdiv 3|main body, so force|main body of so force|main body of the southern force|main body of the so force|4th cruiser division|cruiser division 4|crudiv 4", "J_SOUTHMAIN", "h", "Main Body, Southern Force (Chart 1a, 3a; s240)"),
+    _cx(r"^(?:the )?\"?southern force\"?$|^so force$|subgp of the so force|^elements? of 2d and 3d fleets|southern force\b(?! main)", "J_SOUTHFORCE", "m", "Southern Force (Kondo)"),
+    _cx(r"malay force|southern expeditionary fleet|so exped fleet|^(?:the )?naval force$|^(?:the )?naval air fleet$", "J_MALAYFORCE", "m", "Malay Force = Southern Expeditionary Fleet (s111-112)"),
+    _cx(r"escort group: main force|main force of (?:the )?escort g|^main force \(|main force of escort|7th cruiser division|cruiser division 7|crudiv 7", "J_ESCMAIN", "h", "Main Force of the Escort Group = 7th Cruiser Div + 11th DesDiv (Chart 1a)"),
+    _cx(r"2d escort gp|2d escort g[pr]oup: 1st escort unit", "J_ESC2", "m", "Chart 4a: '2d Escort Gp (Cmdr DesRon 5)' = the convoy escort of the 2d wave"),
+    _cx(r"escort group: 1st escort unit|1st escort g[pr]|(?:the )?1st escort unit|desron 3\b|3d destroyer squadron|1st minesweeper div|1st am div|am div 1\b|am unit|support for am unit|direct escort unit|sc div 11\b|11th subchaser|^(?:the )?escort unit$|the minesweepers|minesweepers nos|two minesweepers|^am gp$|11th sc div", "J_ESC1", "m", "1st Escort Unit (Chart 1a/2a/5a); the same unit's AM and SC divisions; 'the Escort Unit' at Patani 8 Dec = 1st (l)"),
+    _cx(r"escort group: 2d escort unit|(?:the )?2d escort unit|(?:the )?newly organized 2d|desron 5\b|5th destroyer squadron", "J_ESC2", "h", "2nd Escort Unit (DesRon 5, Hara)"),
+    _cx(r"^(?:the )?(?:naval )?escort force$|^(?:the )?escort (?:gp|group)$|^escort group \(", "J_ESCORTGP", "m", "Escort Group (Kurita) [or the whole naval escort of the convoys]"),
+    _cx(r"22d air flot|1st air g[pr]|1st air unit|naval land-based air|land-based air units|22d flot|det, 21st air flot|element of 23d air flot|23d air flot|naval air force", "J_22AIRFLOT", "m", "22nd Air Flotilla = Navy 1st Air Group/Unit"),
+    _cx(r"2d air g[pr]|2d air unit|12th seaplane|seaplane units?$|a seaplane unit|av div 12|1st subdiv of 12th|subdiv 1 of 12th", "J_12SEAPLANE", "m", "12th Seaplane Tender Div = 2d Air Group/Unit"),
+    _cx(r"3d air unit|car ?div 4|carrier division|4th car", "J_CARDIV4", "m", "4th Carrier Div (Ryujo) = 3d Air Unit"),
+    _cx(r"genzan air|^genzan", "J_GENZAN", "h", ""), _cx(r"mihoro air|^mihoro", "J_MIHORO", "h", ""), _cx(r"kanoya air|kanoya", "J_KANOYA", "h", ""),
+    _cx(r"borneo base force|yokosuka 2d sp naval landing|yokosuka sp naval landing force 2", "J_BORNEOBASE", "m", "Borneo Base Force = Yokosuka 2d SNLF (s392, Chart 3b)"),
+    _cx(r"11th sp(?:ecial)? base force|sp base force 11|saigon base force|camranh bay base force|sub base unit 11", "J_SPBASE11", "m", ""),
+    _cx(r"base force 9|9th base force|singora base force|penang base force|anambas base force|base force \(r\. adm k\. hiraoka|(?:^|\b)base force$|gd unit 91|comm unit 91|supply unit|sc div 91|am gp [12]|am div 4[14]|41st and 44th minesweeper|^am gp|support for am", "J_BASEFORCE9", "m", "9th Base Force and the units under its commander (Chart 1b, 2b, 5c, 6, 7)"),
+    _cx(r"subron 4|sub sq 4|4th submarine sq", "J_SUBRON4", "m", ""),
+    _cx(r"subron 5|5th submarine sq", "J_SUBRON5", "h", ""),
+    _cx(r"subdiv (?:13|18|19|21)\b|13th submarine div", "J_SUBRON4", "m", "SubDivs 13, 18, 19, 21 = 4th Submarine Sq (Chart 1b)"),
+    _cx(r"subdiv (?:29|30)\b", "J_SUBRON5", "m", "SubDivs 29, 30 = 5th Submarine Sq (Chart 1b)"),
+    _cx(_dd(4, 6, 8) + r"|^(?:the )?4th and 6th destroyer", "J_SOUTHMAIN", "l", "DesDiv 4/6/8: Main Body of Southern Force (Chart 1a); 4th and 8th Div were later attached to the escort units"),
+    _cx(_dd(5, 22), "J_ESC2", "m", "DesDiv 5 and 22 are the 2d Escort Unit's divisions (Chart 3a, 4a)"),
+    _cx(_dd(11), "J_ESCMAIN", "l", "DesDiv 11: Main Force of the Escort Group (Chart 1a); Fubuki of DesDiv 11 served the 2d Unit (3a)"),
+    _cx(_dd(12, 19, 20), "J_ESC1", "l", "DesDiv 12, 19, 20: 3rd Destroyer Sq = 1st Escort Unit (Chart 1a)"),
+    _cx(_dd(3), "J_MALAYFORCE", "l", "DesDiv 3 (Shiokaze): directly under C in C (Chart 3a)"),
+]
+CONTEXT_EXT = [c for c in CONTEXT_EXT if c[4]]
+# individual ships, planes, convoys and anonymous boats: not units
+NONUNIT += [
+    (r"\((?:cl-t|cl|ca|dd|bb|pf|ar|af|cm|ak|xav|xcm|xfg|xyn|xag|xapv|xaov|xpg|xam|xas|xcl|xfn)\)|^ff \w+|^(?:the )?(?:frigate|light cruiser|heavy cruiser|cruiser|destroyer|submarine|training cruiser|minelayer|converted gunboat|supply ship|carrier|battleship|minesweeper|subchaser|converted subchaser)\b|"
+     r"^(?:the )?(?:i-\d+|ro-\d+)|^(?:the )?(?:kashii|shimushu|sendai|yura|kinu|natori|chokai|mogami|mikuma|kumano|suzuya|atago|takao|kongo|ryujo|hatsutaka|hatsutake|fubuki|hakaze|shikinami|uranami|amagiri|asagiri|yugiri|ayanami|isonami|sagiri|hatsuyuki|shirayuki|shirakumo|murakumo|shinonome|asakaze|harukaze|matsukaze|hatakaze|oshio|asashio|arashio|michishio|satsuki|minatsuki|fumitsuki|nagatsuki|shiokaze|arashi|nowaki|hagikaze|maikaze|maya|hibiki|akatsuki)\b",
+     "individual Japanese warship (JM-107): ships are not tracked as units; the division/squadron they belonged to is"),
+    (r"^(?:the )?(?:seven |three |two |four |\d+ )?(?:army )?transports?\b|\bconvoys?$|^planes?$|reconnaissance planes?|^surface units|^one sub$|motor launches|landing barge|picket boats|fishboats|^no\. ?\d+ (?:and no\. ?\d+)?|^sc no\. ?\d|^those ships|^ships? remaining|^(?:the )?invasion fleet|^(?:the )?minesweeper units?$|^(?:the )?minesweepers$|^no\. 7 and no\. 12",
+     "anonymous Japanese vessels / aircraft / convoys (JM-107)"),
+    (r"phase i+ landing force|elements of the invasion force", "convoy / landing group of Army troops embarked in Navy transports (JM-107): contents and dates in units/landings.csv"),
+    (r"^(?:a large number of )?ground troops$|^the enemy main force$|^(?:the )?british air force$", "British forces named in JM-107 (no Commonwealth unit id)"),
+    (r"^\d+ (?:inf bns?|arty btr(?:y|ies)|arty co|sig unit|tk cos?)|^(?:six|three|four|two|one|\d+) (?:inf|arty|tk) |air base unit|^service unit|eleven \(11\) attached|one heavy artillery battalion",
+     "unnamed army contingent given as a count only (JM-107 s184; see units/landings.csv)"),
+]
+
+CONTEXT_EXT += [
+    ("jm107", 326, 329, r"^(?:the )?(?:1st|2d|3d) squadron$", "J_GENZAN", "m", "squadron of the Genzan Air Group (s326-329)"),
+    ("jm107", 330, 334, r"^(?:the )?[5-8]th squadron$", "J_MIHORO", "m", "squadron of the Mihoro Air Group (s330-334)"),
+    ("jm107", 335, 338, r"^(?:the )?(?:1st|2d|3d) squadron$", "J_KANOYA", "m", "squadron of the Kanoya Air Attack Group (s335-338)"),
+    ("jm107", 630, 650, r"^unit directly under the cmdr$", "J_BASEFORCE9", "m", "Chart 6/7: units directly under the commander of Base Force 9"),
+    _cx(r"^an army group$", "J_25ARMY", "l", "JM-107 s135: Army group to land on the east coast (the 25th Army)"),
+    _cx(r"units advancing along the west coast", "J_25ARMY", "m", "main body of the 25th Army on the west coast (s587)"),
+    _cx(r"those along the east coast", "J_23BDE", "l", "east-coast column (Takumi Det) (s587)"),
+    _cx(r"main body of the escort group", "J_ESCMAIN", "m", "s609"),
+    _cx(r"^const party 4", "J_BORNEOBASE", "m", "Chart 2c"),
+]
+NONUNIT += [(r"^one subchaser|seaplane from the sendai|attack planes and search planes", "anonymous vessel / aircraft / formation in JM-107")]

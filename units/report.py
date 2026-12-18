@@ -164,8 +164,34 @@ def main(files):
     L.append("Known data gaps: Japanese battalions below regiment are not separate units (only the III/11, III/4 Gds, I/II/III 4 Gds ids of the prototype); "
              "Japanese tank-regiment company numbers, Guards Division regiment commanders other than Kirby's names, and all brigade/regiment strengths after 8 Dec are not in the sources read; "
              "Japanese engineer, bridging, mortar, anti-tank and L-of-C units are lumped (J_BRIDGE, J_MORTAR, J_ATKCOY, J_LOCTPS) because JM-54 numbers them only in tabulations.\n")
+    # ---- 7. Japanese side (round 3)
+    J = {u: r for u, r in U.items() if r["side"] == "J"}
+    naval = [u for u, r in J.items() if r["type"] == "naval"]
+    army = [u for u in J if u not in naval]
+    land_f = os.path.join(HERE, "landings.csv")
+    land = list(csv.DictReader(open(land_f))) if os.path.exists(land_f) else []
+    landed = Counter(r["unit_id"] for r in land)
+    has_c = [u for u in army if u in comm]
+    has_s = [u for u in army if J[u]["est_men"] or J[u]["est_tanks"] or stren[u]]
+    has_l = [u for u in army if landed[u]]
+    L.append("\n## 7. Japanese side (round 3: JM-107, the Navy's account)\n")
+    L.append(f"{len(J)} Japanese units: {len(army)} Army/Air, {len(naval)} naval (type `naval`: Southern Force, Malay Force = Southern Expeditionary Fleet, Escort Group and its 1st/2nd Escort Units and Main Force, "
+             "22nd Air Flotilla and its Genzan/Mihoro/Kanoya air groups, 12th Seaplane Tender Div, 4th Carrier Div, 9th/11th Base Forces, Submarine Force, Minelaying Unit, Borneo Base Force + Yokosuka 2nd SNLF). Destroyer, submarine, minesweeper and subchaser divisions are folded into the naval formation they served under in the first chart that names them "
+             "(conf l: they moved between formations over the charts); individual ships and anonymous transports are `nonunit`. Naval units carry commanders from the charts (commanders_seed.py) but no strengths.\n")
+    jm = occ.get("jm107", Counter()); jn = sum(jm.values())
+    L.append(f"JM-107 name coverage: {pct(jm['resolved'], jn)} resolved, {pct(jm['nonunit'], jn)} not a unit (ships), {pct(jm['unresolved'], jn)} unresolved (was 7.7% / 28.9% / 58.5% before the naval ids).\n")
+    L.append(f"Army/Air units with: a commander row {len(has_c)}/{len(army)}; an establishment or reported strength {len(has_s)}/{len(army)}; "
+             f"landing data in `landings.csv` {len(has_l)} units ({len(land)} rows: " + ", ".join(f"`{u}`" for u in sorted(has_l)) + "). "
+             "`landings.csv` columns: unit_id, convoy, embark_date, land_date, landing_place, src (jm107 sentence numbers), conf, embark_place, escort, note. "
+             "JM-107 itemises the convoy loads only for 8 Dec (5th Div at Singora and Patani/Thepha, Takumi Det/23 Bde at Kota Bharu, Uno Det in Thailand) and the 18th Div follow-ups "
+             "(2 bns for the suspended Kuantan landing, Operation S aborted, main body at Singora 22 Jan, Endau 26 Jan only air units/supplies); the Phase II and the 43-transport 8 Jan convoys are "
+             "recorded at 25th Army level (contents not itemised), and the Guards Division landing is not in jmb01/jmb02.\n")
+    weakJ = [u for u in army if u in {w[1] for w in weak}]
+    L.append(f"Still weak (Army/Air; {len(weakJ)} units, list in section 5): most have no JM-107 mention at all (engineer, transport, artillery, tank regiments, 55th/56th/38th Div, Guards support units); "
+             "commanders are known only for the units in Kirby/Prasad App.15 and JM-54 detachments; no Japanese unit has a reported strength after 8 Dec except the JM-54 detachment figures. "
+             "Landing places for 55th/56th Inf, Guards regiments and the 21st/41st/11th Inf come from JM-54/Kirby (timeline notes), not from landings.csv.\n")
     L.append("## 6. Files\n")
-    L.append("units.csv (extended), aliases.csv, oob_timeline.csv, commanders.csv, strength_timeline.csv; side files: oob_conflicts.csv, oob_unresolved.csv "
+    L.append("units.csv (extended), aliases.csv, oob_timeline.csv, commanders.csv, strength_timeline.csv, landings.csv (round 3); side files: oob_conflicts.csv, oob_unresolved.csv "
              "(dated `oob` records whose u or par does not resolve), strength_unresolved.csv, commanders_skipped.txt, units_parent_fixes.txt, round_log.csv.")
     open(os.path.join(HERE, "OOB_REPORT.md"), "w").write("\n".join(L) + "\n")
     close = "--close-round" in sys.argv

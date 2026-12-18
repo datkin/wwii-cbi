@@ -204,6 +204,7 @@ J_5DIV,1941-12-08,15342,,,,,,,,,establishment,stated,kirby/app15.md,h,"units.csv
 J_5GDS,1941-12-08,2600,,,,,,,,,establishment,stated,kirby/app15.md,h,units.csv est_men/est_tanks: reached Ipoh 10 Jan (kirby 4950),
 J_6TK,1941-12-08,,,,,,,57,,,establishment,stated,kirby/app15.md note 3,h,units.csv est_men/est_tanks: ,
 J_6TK,1941-12-08,,,,,,,57,,37 medium + 20 light,establishment,stated,kirby/app15.md note 3,h,,
+J_GENZAN,1941-12-08,27,,,,,,,,,establishment,stated,jm107 s326-329,m,"units.csv est_men/est_tanks: 1st/2d sqn torpedo bombers, 3d sqn 500kg bombs (9+8+9 aircraft on 10 Dec)",
 J_IGD,,12600,,,,,,,,,reported,stated,wig07:303,h,total strength,Imperial Guards
 J_IGD,,2600,,,,,,,,,reported,stated,wig07:303,h,"each regiment 2,600 strong","3rd, 4th and 5th Konoye Regts"
 J_IGD,1941-12-08,12649,,,,,,,,,establishment,stated,kirby/app15.md,h,"units.csv est_men/est_tanks: Nishimura; Kirby App.15: 12,649 men, 914 vehicles",
@@ -211,6 +212,7 @@ J_III_11,1941-12-08,867,,,,,,,,,establishment,stated,gold jm54 845,m,units.csv e
 J_III_4GDS,1941-12-08,867,,,,,,,,,establishment,stated,gold jm54 800,m,units.csv est_men/est_tanks: landed Telok Anson 2 Jan,
 J_II_4GDS,1941-12-08,867,,,,,,,,,establishment,stated,gold jm54 867/872,m,units.csv est_men/est_tanks: seaborne battalion landed near Port Swettenham 10 Jan,
 J_I_4GDS,1941-12-08,867,,,,,,,,,establishment,stated,gold jm54 969,m,units.csv est_men/est_tanks: 'the 1st Battalion' of the Kokushi pursuit unit,
+J_KANOYA,1941-12-08,27,,,,,,,,,establishment,stated,"jm107 s197, 335-338",m,units.csv est_men/est_tanks: 1st-3d squadrons of 9 Type 1 torpedo bombers each,
 J_MUKAIDE,1941-12-08,867,,,,,,57,,,establishment,stated,gold kirby 5174; wig11 649-650,m,units.csv est_men/est_tanks: bicycle infantry bn + 1st Tank Regt + arty/eng; JM-54 'KOUDA' read as Mukaide (s,
 J_SAEKI,,581,,,,,,,,,reported,stated,jm54:473,h,,SAINI Unit
 J_SAEKI,,,,,,,2,10,,,reported,quoted,prasad:2995,m,"per Nippon Times: ten medium tanks, two guns",the Saeki Unit

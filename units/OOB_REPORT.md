@@ -1,24 +1,25 @@
 # OOB and unit-normalisation report
 
-Generated 2026-12-18 from 38 landed batches (bpo01, jma01, jma02, jma03, kir01, kir02, kir03, kir04, kir05, kir06, kir07, kir08, per01, per02, per03, per04, per05, per06, pra01, pra02, pra03, pra04, pra05, pra06, pra07, pra08, wgm01, wgm02, wgm03, wgm04, wgm05, wgm06, wgm07, wgm08, wgm09, wgm10, wgm11, wgm12); 9942 records; 292 units (207 Commonwealth, 85 Japanese). Rebuild: `python3 units/rebuild.py`.
+Generated 2026-12-18 from 40 landed batches (bpo01, jma01, jma02, jma03, kir01, kir02, kir03, kir04, kir05, kir06, kir07, kir08, per01, per02, per03, per04, per05, per06, pra01, pra02, pra03, pra04, pra05, pra06, pra07, pra08, wgm01, wgm02, wgm03, wgm04, wgm05, wgm06, wgm07, wgm08, wgm09, wgm10, wgm11, wgm12, jmb01, jmb02); 10564 records; 315 units (207 Commonwealth, 108 Japanese). Rebuild: `python3 units/rebuild.py`.
 
 ## 1. Coverage of unit names
 
-12263 non-empty unit-name occurrences. **Resolved to a unit: 8537 (69.6%)**; generic side-level 878 (7.2%); anaphoric 1071 (8.7%); not a unit 649 (5.3%); unresolved 1128 (9.2%). Of the names that could in principle resolve (resolved + unresolved), **88.3%** do.
+13135 non-empty unit-name occurrences. **Resolved to a unit: 9129 (69.5%)**; generic side-level 880 (6.7%); anaphoric 1088 (8.3%); not a unit 915 (7.0%); unresolved 1123 (8.5%). Of the names that could in principle resolve (resolved + unresolved), **89.0%** do.
 
 By source (occurrences):
 
 | src | names | resolved | generic | anaphoric | not a unit | unresolved | resolved of resolvable |
 |---|---:|---:|---:|---:|---:|---:|---:|
 | bp | 144 | 47.2% | 16.0% | 6.2% | 26.4% | 4.2% | 91.9% |
+| jm107 | 872 | 67.9% | 0.2% | 1.9% | 29.9% | 0.0% | 100.0% |
 | jm54 | 1435 | 67.9% | 8.6% | 11.4% | 2.6% | 9.5% | 87.8% |
 | kirby1 | 2907 | 75.4% | 5.2% | 7.0% | 6.5% | 6.0% | 92.6% |
 | perc | 1530 | 61.9% | 9.8% | 11.2% | 9.0% | 8.1% | 88.4% |
-| prasad | 3252 | 73.1% | 8.1% | 8.1% | 3.1% | 7.5% | 90.7% |
+| prasad | 3252 | 73.1% | 8.1% | 8.1% | 3.2% | 7.4% | 90.8% |
 | wig07 | 172 | 73.3% | 1.2% | 5.2% | 10.5% | 9.9% | 88.1% |
-| wig08 | 200 | 66.5% | 3.5% | 9.5% | 12.0% | 8.5% | 88.7% |
+| wig08 | 200 | 66.5% | 3.5% | 9.5% | 12.5% | 8.0% | 89.3% |
 | wig09 | 213 | 72.3% | 7.5% | 10.8% | 2.8% | 6.6% | 91.7% |
-| wig10 | 202 | 70.3% | 5.0% | 10.9% | 3.5% | 10.4% | 87.1% |
+| wig10 | 202 | 70.3% | 5.0% | 10.9% | 4.0% | 9.9% | 87.7% |
 | wig11 | 226 | 73.9% | 4.0% | 3.5% | 2.7% | 15.9% | 82.3% |
 | wig12 | 389 | 61.2% | 8.0% | 11.1% | 7.2% | 12.6% | 82.9% |
 | wig13 | 478 | 68.0% | 5.6% | 7.7% | 4.2% | 14.4% | 82.5% |
@@ -32,6 +33,7 @@ By record type (records whose primary unit names all resolve / records with a pr
 | src | cmd | dem | eng | eq | loss | mv | oob | ord | pos | ud | x | all |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
 | bp | 100.0% (1) | 66.7% (3) | 69.2% (13) | 0.0% (1) | 50.0% (6) | 57.1% (42) | 30.0% (10) | 100.0% (12) | 82.6% (23) | 28.6% (7) | - | 63.6% (118) |
+| jm107 | 100.0% (4) | - | 0.0% (8) | 0.0% (9) | 0.0% (1) | 43.9% (82) | 59.3% (258) | 73.4% (128) | 47.8% (67) | 50.0% (4) | 50.0% (20) | 57.0% (581) |
 | jm54 | 66.7% (3) | 95.5% (22) | 43.5% (69) | 0.0% (2) | 64.0% (25) | 68.6% (207) | 72.8% (228) | 63.8% (271) | 79.4% (136) | 77.8% (27) | 100.0% (4) | 68.7% (994) |
 | kirby1 | 83.9% (31) | 45.7% (35) | 67.0% (182) | 53.3% (30) | 70.1% (67) | 69.1% (314) | 71.4% (304) | 80.2% (529) | 83.2% (369) | 75.9% (79) | 100.0% (18) | 75.1% (1958) |
 | perc | 95.8% (24) | 55.6% (9) | 58.6% (133) | 11.8% (17) | 61.3% (62) | 56.2% (185) | 62.5% (136) | 73.7% (213) | 70.6% (252) | 55.6% (63) | 66.7% (3) | 64.4% (1097) |
@@ -47,15 +49,15 @@ By record type (records whose primary unit names all resolve / records with a pr
 | wig15 | 100.0% (3) | 0.0% (1) | 13.8% (29) | 0.0% (5) | 35.7% (28) | 40.7% (27) | 90.0% (10) | 44.7% (47) | 72.9% (48) | 66.7% (12) | 50.0% (8) | 48.2% (218) |
 | wig16 | 40.0% (5) | 0.0% (1) | 40.0% (40) | 60.0% (5) | 57.1% (14) | 48.9% (47) | 73.0% (37) | 72.7% (88) | 68.5% (73) | 72.7% (22) | 100.0% (2) | 63.2% (334) |
 | wig17 | 0.0% (1) | - | 55.6% (9) | - | 38.5% (13) | 50.0% (10) | 100.0% (3) | 66.7% (15) | 66.7% (12) | - | - | 57.1% (63) |
-| **all** | 77.8% (135) | 62.8% (113) | 55.3% (909) | 29.7% (101) | 59.0% (390) | 69.1% (1532) | 72.7% (1240) | 75.5% (1977) | 81.5% (1872) | 66.9% (347) | 75.9% (54) | 71.4% (8670) |
+| **all** | 78.4% (139) | 62.8% (113) | 54.9% (917) | 27.3% (110) | 58.8% (391) | 67.8% (1614) | 70.4% (1498) | 75.3% (2105) | 80.4% (1939) | 66.7% (351) | 68.9% (74) | 70.5% (9251) |
 
 ## 2. Units added this round
 
-3 added to the 289 that existed before (previous round); total now 292. Ids of the prototype are unchanged; 14 prototype parents were corrected to the Dec 1941 charts (units/units_parent_fixes.txt).
+23 added to the 292 that existed before (previous round); total now 315. Ids of the prototype are unchanged; 14 prototype parents were corrected to the Dec 1941 charts (units/units_parent_fixes.txt).
 
-**Commonwealth** (3): `C_6HAA`, `C_35LAA`, `C_7MTNBTY`
+**Commonwealth** (0): 
 
-**Japanese** (0): 
+**Japanese** (23): `J_SOUTHFORCE`, `J_SOUTHMAIN`, `J_MALAYFORCE`, `J_ESCORTGP`, `J_ESCMAIN`, `J_ESC1`, `J_ESC2`, `J_22AIRFLOT`, `J_GENZAN`, `J_MIHORO`, `J_KANOYA`, `J_12SEAPLANE`, `J_CARDIV4`, `J_BASEFORCE9`, `J_SPBASE11`, `J_SUBFORCE`, `J_SUBRON4`, `J_SUBRON5`, `J_MINELAY`, `J_BORNEOBASE`, `J_YOK2SNLF`, `J_UNODET`, `J_33DIV`
 
 ## 3. Top 40 unresolved names (by frequency)
 
@@ -102,7 +104,7 @@ By record type (records whose primary unit names all resolve / records with a pr
 | 3 | gunners under Lieutenant McLeod | wig12:62 |
 | 3 | A troop of the gunners | wig12:135 |
 
-(864 distinct unresolved names, 1128 occurrences; the full list: `python3 units/resolve.py <batches> --all`.)
+(859 distinct unresolved names, 1123 occurrences; the full list: `python3 units/resolve.py <batches> --all`.)
 
 ## 4. OOB conflicts
 
@@ -140,7 +142,7 @@ Reference-vs-reference disagreements, found while seeding (not in the CSV):
 
 ## 5. Units with weak data (Japanese first)
 
-Criteria: fewer than 5 mentions, no establishment strength, no commander row, no reported strength; listed when 3+ apply or fewer than 3 mentions. 57 of 85 Japanese units.
+Criteria: fewer than 5 mentions, no establishment strength, no commander row, no reported strength; listed when 3+ apply or fewer than 3 mentions. 66 of 108 Japanese units.
 
 | unit | name | flags |
 |---|---|---|
@@ -155,7 +157,6 @@ Criteria: fewer than 5 mentions, no establishment strength, no commander row, no
 | `J_2TK` | 2nd Tank Regiment | 0 mentions; no strength; no commander; no reported strength |
 | `J_3GDS` | 3rd Guards Infantry Regiment | 0 mentions; no strength; no reported strength |
 | `J_4ENG` | 4th Independent Engineer Regiment | 0 mentions; no strength; no commander; no reported strength |
-| `J_55DIV` | Japanese 55th Division | 0 mentions; no strength; no commander; no reported strength |
 | `J_5INDENG` | 5th Independent Engineer Company/Regiment | 0 mentions; no strength; no commander; no reported strength |
 | `J_5TRANS` | 5th Transport Regiment | 0 mentions; no strength; no commander; no reported strength |
 | `J_9RLY` | 9th Railway Regiment | 0 mentions; no strength; no commander; no reported strength |
@@ -164,12 +165,15 @@ Criteria: fewer than 5 mentions, no establishment strength, no commander row, no
 | `J_GDSINFGP` | Guards Infantry Group Headquarters | 0 mentions; no strength; no reported strength |
 | `J_GDSRECON` | Guards Reconnaissance Regiment | 0 mentions; no strength; no commander; no reported strength |
 | `J_STRAITSBOAT` | Strait of Malacca Boat Column | 0 mentions; no strength; no commander; no reported strength |
+| `J_YOK2SNLF` | Yokosuka 2nd Special Naval Landing Force (naval infantry) | 0 mentions; no strength; no commander; no reported strength |
 | `J_12ENG` | 12th Engineer Regiment | 1 mentions; no strength; no commander; no reported strength |
 | `J_16ARMY` | Japanese 16th Army | 1 mentions; no strength; no commander; no reported strength |
 | `J_18MTNART` | 18th Mountain Artillery Regiment | 1 mentions; no strength; no commander; no reported strength |
 | `J_1AIRBDE` | 1st Air Brigade | 1 mentions; no strength; no commander; no reported strength |
+| `J_33DIV` | Japanese 33rd Division | 1 mentions; no strength; no commander; no reported strength |
 | `J_38DIV` | Japanese 38th Division | 1 mentions; no strength; no commander; no reported strength |
 | `J_3HFA` | 3rd Heavy Field Artillery Regiment | 1 mentions; no strength; no commander; no reported strength |
+| `J_55DIV` | Japanese 55th Division | 1 mentions; no strength; no commander; no reported strength |
 | `J_ATKCOY` | Independent anti-tank companies/units (numbered) | 1 mentions; no strength; no commander; no reported strength |
 | `J_I_4GDS` | I/4th Guards Battalion | 1 mentions; no commander |
 | `J_18HFA` | 18th Heavy Field Artillery Regiment | 2 mentions; no strength; no commander; no reported strength |
@@ -184,16 +188,25 @@ Criteria: fewer than 5 mentions, no establishment strength, no commander row, no
 | `J_5ENGR` | 5th Engineer Regiment | 3 mentions; no strength; no commander; no reported strength |
 | `J_GUNINF` | Infantry gun battalion / unit (regimental gun units) | 3 mentions; no strength; no commander; no reported strength |
 | `J_UBIN` | Ubin Island Detachment (Guards: recon regt + mountain arty c | 3 mentions; no strength; no commander; no reported strength |
-| `J_35BDE` | 35th Infantry Brigade (Kawaguchi Detachment; Borneo) | 4 mentions; no strength; no reported strength |
+| `J_SOUTHFORCE` | Southern Force (Combined Fleet detachment, V.Adm Kondo; nava | 4 mentions; no strength; no reported strength |
+| `J_UNODET` | Uno Detachment, 15th Army (3 inf bns of 55th Div, 1 arty coy | no strength; no commander; no reported strength |
 | `J_25SIG` | 25th Army Signal Unit | no strength; no commander; no reported strength |
-| `J_56DIV` | Japanese 56th Division | no strength; no commander; no reported strength |
-| `J_MORTAR` | Independent mortar / trench mortar battalions (3rd, 5th, 14t | no strength; no commander; no reported strength |
-| `J_PENANGDET` | Penang Detachment (III/41 Inf minus 2 coys + others) | no strength; no commander; no reported strength |
 
 Commonwealth battalion/regiment-level units never named in the landed batches (13): `C_2SSVFBDE`, `C_NORFOLKS`, `C_9NF`, `C_118FD`, `C_148FD`, `C_9COAST`, `C_16DEF`, `C_3AA`, `C_1HAA`, `C_2HAA`, `C_3LAA`, `C_1AAIA`, `C_5SL`
 
 Known data gaps: Japanese battalions below regiment are not separate units (only the III/11, III/4 Gds, I/II/III 4 Gds ids of the prototype); Japanese tank-regiment company numbers, Guards Division regiment commanders other than Kirby's names, and all brigade/regiment strengths after 8 Dec are not in the sources read; Japanese engineer, bridging, mortar, anti-tank and L-of-C units are lumped (J_BRIDGE, J_MORTAR, J_ATKCOY, J_LOCTPS) because JM-54 numbers them only in tabulations.
 
+
+## 7. Japanese side (round 3: JM-107, the Navy's account)
+
+108 Japanese units: 87 Army/Air, 21 naval (type `naval`: Southern Force, Malay Force = Southern Expeditionary Fleet, Escort Group and its 1st/2nd Escort Units and Main Force, 22nd Air Flotilla and its Genzan/Mihoro/Kanoya air groups, 12th Seaplane Tender Div, 4th Carrier Div, 9th/11th Base Forces, Submarine Force, Minelaying Unit, Borneo Base Force + Yokosuka 2nd SNLF). Destroyer, submarine, minesweeper and subchaser divisions are folded into the naval formation they served under in the first chart that names them (conf l: they moved between formations over the charts); individual ships and anonymous transports are `nonunit`. Naval units carry commanders from the charts (commanders_seed.py) but no strengths.
+
+JM-107 name coverage: 67.9% resolved, 29.9% not a unit (ships), 0.0% unresolved (was 7.7% / 28.9% / 58.5% before the naval ids).
+
+Army/Air units with: a commander row 23/87; an establishment or reported strength 26/87; landing data in `landings.csv` 9 units (14 rows: `J_15ARMY`, `J_18DIV`, `J_23BDE`, `J_25ARMY`, `J_35BDE`, `J_3AIR`, `J_42INF`, `J_5DIV`, `J_UNODET`). `landings.csv` columns: unit_id, convoy, embark_date, land_date, landing_place, src (jm107 sentence numbers), conf, embark_place, escort, note. JM-107 itemises the convoy loads only for 8 Dec (5th Div at Singora and Patani/Thepha, Takumi Det/23 Bde at Kota Bharu, Uno Det in Thailand) and the 18th Div follow-ups (2 bns for the suspended Kuantan landing, Operation S aborted, main body at Singora 22 Jan, Endau 26 Jan only air units/supplies); the Phase II and the 43-transport 8 Jan convoys are recorded at 25th Army level (contents not itemised), and the Guards Division landing is not in jmb01/jmb02.
+
+Still weak (Army/Air; 58 units, list in section 5): most have no JM-107 mention at all (engineer, transport, artillery, tank regiments, 55th/56th/38th Div, Guards support units); commanders are known only for the units in Kirby/Prasad App.15 and JM-54 detachments; no Japanese unit has a reported strength after 8 Dec except the JM-54 detachment figures. Landing places for 55th/56th Inf, Guards regiments and the 21st/41st/11th Inf come from JM-54/Kirby (timeline notes), not from landings.csv.
+
 ## 6. Files
 
-units.csv (extended), aliases.csv, oob_timeline.csv, commanders.csv, strength_timeline.csv; side files: oob_conflicts.csv, oob_unresolved.csv (dated `oob` records whose u or par does not resolve), strength_unresolved.csv, commanders_skipped.txt, units_parent_fixes.txt, round_log.csv.
+units.csv (extended), aliases.csv, oob_timeline.csv, commanders.csv, strength_timeline.csv, landings.csv (round 3); side files: oob_conflicts.csv, oob_unresolved.csv (dated `oob` records whose u or par does not resolve), strength_unresolved.csv, commanders_skipped.txt, units_parent_fixes.txt, round_log.csv.

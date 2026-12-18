@@ -1,6 +1,13 @@
 src,s,date,u_raw,rel,par_raw,side_unresolved
+jm107,118,1941-11-10,Eleven (11) attached Artillery Battalions,attached,25th Army (Malaya),u
 jm54,179,1941-11-14,each unit,under_command,the 25th Army,u
 jm54,317,1941-11-23,The second wave unit,under_command,the 6th Tank regiment commander,u
+jm107,237,1941-12-04,the 1st Escort Unit,support,19 transports,par
+jm107,237,1941-12-04,the 7th Cruiser Division,support,19 transports,par
+jm107,237,1941-12-04,the 11th Destroyer Division of the Escort Group,support,19 transports,par
+jm107,252,1941-12-06,the Asaka Maru,attached,the 1st Escort Unit,u
+jm107,252,1941-12-06,the Kansai Maru,attached,the 1st Escort Unit,u
+jm107,269,1941-12-08,part of the 3d Destroyer Squadron,attached,the Kota Bharu-bound escort groups,par
 kirby1,3483,1941-12-08,three destroyer divisions,support,The convoys,u
 kirby1,3483,1941-12-08,Vice-Admiral Kurita’s 7th Crutser Squadron,support,The convoys,u
 prasad,2972,1941-12-08,two companies 1/8 Punjab,part_of,a mechanised column,par
@@ -34,6 +41,7 @@ perc,1435,1941-12-12,i Independent Company,part_of,The garrison,par
 perc,1435,1941-12-12,Detachment of 3 Indian Cavalry,part_of,The garrison,par
 perc,1435,1941-12-12,The 3 (Penang and Province Wellesley) Battalion S.S.V.F.,part_of,The garrison,par
 prasad,3357,1941-12-12,501 Field Battery,support,the 28th Indian Infantry Brigade,u
+jm107,400,1941-12-13,The destroyer Sagiri,part_of,the Main Force of the Escort Group,u
 prasad,3478,1941-12-14,D Company,under_command,1/8 Punjab,u
 prasad,3486,1941-12-14,The 88th Field Regiment,support,the two forward brigades,par
 prasad,3486,1941-12-14,G Battery of the 155th Field Regiment,support,the two forward brigades,par
@@ -53,9 +61,22 @@ kirby1,4165,1941-12-21,a troop of anti-tank guns,support,2/1st Gurkha Rifles,u
 perc,1619,1941-12-21,all troops west of the River Perak,under_command,the Commander ii Indian Division,u
 prasad,3832,1941-12-21,278 Field Battery,support,the battalions on the Grik road,par
 perc,1639,1941-12-23,all combatant troops north of the Rivers Slim and Bernam,under_command,The Commander n Indian Division,u
+jm107,446,1941-12-25,Army transports Ryujo Maru,attached,the 1st Escort Unit,u
+jm107,446,1941-12-25,Asaka Maru,attached,the 1st Escort Unit,u
+jm107,449,1941-12-26,Kashii (CL-T),part_of,Escort Group: 2d Escort Unit,u
+jm107,449,1941-12-26,Shimushu (PF),part_of,Escort Group: 2d Escort Unit,u
+jm107,449,1941-12-26,Fujikawa Maru (XAPV),part_of,"1st Air Gp (R. Adm S. Matsunaga, Cmdr 22d Air Flot)",u
+jm107,449,1941-12-26,Kamikawa Maru (XAV),part_of,"2d Air Gp (R. Adm O. Imamura, Cmdr 12th Seaplane Tender Div)",u
+jm107,449,1941-12-26,Sagara Maru (XAV),part_of,"2d Air Gp (R. Adm O. Imamura, Cmdr 12th Seaplane Tender Div)",u
+jm107,449,1941-12-26,Eiko Maru (XPG),part_of,"Base Force (R. Adm K. Hiraoka, Cmdr of Base Force 9)",u
+jm107,449,1941-12-26,Nojima Maru (AF),part_of,"Base Force (R. Adm K. Hiraoka, Cmdr of Base Force 9)",u
+jm107,451,1941-12-26,FF Kinu (CL),part_of,"Submarine Force (R. Adm S. Yoshitomi, Cmdr SubRon 4)",u
+jm107,451,1941-12-26,Nagoya Maru (XAOV),part_of,"Submarine Force (R. Adm S. Yoshitomi, Cmdr SubRon 4)",u
+jm107,451,1941-12-26,Tatsumiya Maru (XCM),part_of,Minelaying Unit (Captain of Tatsumiya Maru),u
 perc,1717,1941-12-29,The force,under_command,the local Dutch commander,u
 jm54,744,1941-12-30,A part of the force required for the sea operation,under_command,the 5th Division Commander,u
 prasad,4461,1941-12-30,one troop of armoured cars,attached,the Brigade Commander,par
+jm107,498,1941-12-31,Sagara Maru (XAV),part_of,2d Air Gp (Cmdr of 12th Seaplane Tender Div),u
 prasad,3933,1942-01-01,the smaller Fighter Control Headquarters in Singapore,same_as,No. 224(F) Group,u
 jm54,771,1942-01-02,the two units,under_command,Colonel WATANABE,u
 kirby1,4353,1942-01-02,J///4th Guards Battalion,attached,The Japanese force which had landed at Utan Melintang,par
@@ -63,6 +84,12 @@ jm54,793,1942-01-03,the Yoshida Detachment,under_command,this detachment,par
 kirby1,4882,1942-01-07,some engineers,part_of,the spearhead of the Japanese attack,u
 perc,2096,1942-01-07,the Pioneer Battalion,under_command,3 Indian Corps,u
 perc,1882,1942-01-08,the existing labour companies,under_command,a Director of Army Labour,u
+jm107,546,1942-01-09,Rumoi Maru (XAM),part_of,"AM Unit (Cmdr of 1st AM Div, under cmdr of DesDiv 11)",u
+jm107,546,1942-01-09,Otowa Maru (XAM),part_of,"AM Unit (Cmdr of 1st AM Div, under cmdr of DesDiv 11)",u
+jm107,546,1942-01-09,four converted picket boats,part_of,"AM Unit (Cmdr of 1st AM Div, under cmdr of DesDiv 11)",u
+jm107,546,1942-01-09,Fubuki (DD),part_of,Direct Escort Unit (Cmdr of DesDiv 20 under cmdr of DesDiv 11),u
+jm107,552,1942-01-09,Sagara Maru (XAV) (with six recon planes),part_of,2d Air Unit (Cmdr of 12th Seaplane Tender Div),u
+jm107,552,1942-01-09,10 shipboard recon planes dispatched from Chokai (CA) and 7th CruDiv's cruisers,part_of,2d Air Unit (Cmdr of 12th Seaplane Tender Div),u
 wig11,305,1942-01-13,the 29th Field Battery,under_command,The 2/26th Battalion,u
 kirby1,5174,1942-01-14,a battalion of infantry mounted on bicycles,part_of,the Mukatde Detachment,u
 kirby1,5174,1942-01-14,some artillery and engineer units,support,the Mukatde Detachment,u
@@ -77,8 +104,11 @@ kirby1,5342,1942-01-19,an Australian battalion of five companies,part_of,the dep
 kirby1,5342,1942-01-19,a composite Indian battalion,part_of,the depleted brigade,u
 perc,2552,1942-01-19,II Heavy Anti-Aircraft Battery,under_command,the 6/15 Infantry Brigade,u
 wig13,32,1942-01-19,the 2/9th Field Ambulance,part_of,Eastforce,u
+jm107,555,1942-01-20,Hakaze (DD),part_of,"3d Air Unit (R. Adm K. Kakuda, Cmdr of CarDiv 4)",u
+jm107,555,1942-01-20,Shikinami (DD),part_of,"3d Air Unit (R. Adm K. Kakuda, Cmdr of CarDiv 4)",u
 wig12,447,1942-01-20,two companies of Jats,attached,The force,par
 wig12,447,1942-01-20,a composite force of Rajputs and Garhwalis,attached,The force,par
+jm107,540,1942-01-21,Yura (CL),part_of,"Main Force (V. Adm T. Kurita, Cmdr of CruDiv 7)",u
 kirby1,5357,1942-01-21,all troops in the Muar—Yong Peng area,under_command,Westforce,u
 perc,2475,1942-01-21,all troops on the Yong Peng—Muar road,under_command,the Commander Westforce,u
 perc,2520,1942-01-21,All troops in the Mersing and Kahang area,part_of,Eastforce,u

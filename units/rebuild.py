@@ -1,7 +1,7 @@
 """Rebuild the whole units layer for the batches listed in units/landed_batches.txt.
 
 usage: python3 units/rebuild.py [--close-round]    (run from the repo root; --close-round after the last rebuild of a round)
-Order: build_units -> build_aliases -> build_commanders -> build_timeline -> build_strength -> report
+Order: build_units -> build_aliases -> build_commanders -> build_timeline -> build_strength -> build_landings -> report
 Only batches named in landed_batches.txt are read (a batch still being written is ignored until the coordinator reports it landed).
 """
 import os
@@ -25,7 +25,7 @@ def main():
         sys.exit("missing batch files: " + ", ".join(missing))
     py = sys.executable
     steps = [[py, "units/build_units.py"], [py, "units/build_aliases.py", *files, "--out", "units/aliases.csv"]]
-    for extra in ("build_commanders.py", "build_timeline.py", "build_strength.py", "report.py"):
+    for extra in ("build_commanders.py", "build_timeline.py", "build_strength.py", "build_landings.py", "report.py"):
         if os.path.exists(os.path.join(HERE, extra)):
             steps.append([py, "units/" + extra, *files] + (["--close-round"] if extra == "report.py" and "--close-round" in sys.argv else []))
     for s in steps:

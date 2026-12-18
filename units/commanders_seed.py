@@ -189,3 +189,18 @@ CMD_FIX = {
 }
 # cmd records that are not about a ground unit's commander (skipped, counted in the report)
 CMD_SKIP_WHO = ("Shenton Thomas", "Simson", "its commander")
+
+# Round 3: Japanese naval commanders named in the JM-107 task-organisation charts (date = the chart / sentence that first names the man in the post)
+J107 = "jm107 (JM-107, Japanese Navy)"
+SEED += [
+    ("J_ESCORTGP", "V.Adm T. Kurita", "1941-12-04", J107 + " s237-238, Chart 1a (Cmdr CruDiv 7 and Escort Group)"),
+    ("J_ESCMAIN", "V.Adm T. Kurita (Cmdr CruDiv 7)", "1942-01-09", J107 + " Chart 5a"),
+    ("J_ESC1", "R.Adm Hashimoto (Cmdr DesRon 3)", "1941-12-08", J107 + " s269, 368, 439"),
+    ("J_ESC2", "R.Adm K. Hara (Cmdr DesRon 5)", "1941-12-31", J107 + " Chart 4a"),
+    ("J_22AIRFLOT", "R.Adm S. Matsunaga (Cmdr 22d Air Flot)", "1941-12-26", J107 + " Chart 3a"),
+    ("J_12SEAPLANE", "R.Adm O. Imamura (Cmdr 12th Seaplane Tender Div)", "1941-12-26", J107 + " Chart 3a"),
+    ("J_CARDIV4", "R.Adm K. Kakuda (Cmdr CarDiv 4)", "1942-01-09", J107 + " Chart 5b"),
+    ("J_BASEFORCE9", "R.Adm K. Hiraoka (Cmdr Base Force 9)", "1941-12-26", J107 + " Chart 3a; s524 (Anambas Base Invasion Force)"),
+    ("J_SUBFORCE", "R.Adm S. Yoshitomi (Cmdr SubRon 4)", "1941-12-26", J107 + " Chart 3b"),
+    ("J_SOUTHMAIN", "V.Adm Nobutake Kondo (C in C 2nd Fleet)", "1941-12-04", J107 + " s240, Chart 3a"),
+]
