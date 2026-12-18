@@ -1,0 +1,186 @@
+{"r":"x","src":"wig11","s":[7],"d":"1941-12-19","kind":"intel","u":"General Bennett","sd":"C","pl":"the line from Gemas to Muar","txt":"series of reconnaissances along the Gemas to Muar line instituted by Bennett","b":"stated","c":"h"}
+{"r":"ord","src":"wig11","s":[17,19],"d":"1942-01-05","dq":"ctx","by":"Percival","to":"A .I .F.","act":"hold","pl":"the east of the State","b":"stated","c":"h"}
+{"r":"ord","src":"wig11","s":[17,19],"d":"1942-01-05","dq":"ctx","by":"Percival","to":"III Indian Corps","act":"hold","pl":"the west of the State","b":"stated","c":"h"}
+{"r":"ord","src":"wig11","s":[19],"d":"1942-01-05","dq":"ctx","by":"Percival","act":"hold","pl":"the line Endau 2 -Batu Anam-Muar","b":"stated","c":"h","note":"no withdrawal south of this line without his permission"}
+{"r":"x","src":"wig11","s":[59],"d":"1942-01-24","kind":"command","sd":"C","pl":"the portion of Australia north of a line from the south-eastern corner of the Gulf of Carpentaria to Onslow","txt":"A .B .D .A . area extended to include northern Australia after representations by Wavell","b":"stated","c":"h"}
+{"r":"cmd","src":"wig11","s":[59,60,75],"d":"1941-12-29","u":"A .B .D .A . area","sd":"C","who":"Wavell","ev":"assumed","b":"stated","c":"h"}
+{"r":"ord","src":"wig11","s":[62,76,80],"d":"1942-01-03","by":"ABDA Governments","to":"Wavell","act":"hold","pl":"line Malay Peninsula, Sumatra, Java, North Australia","b":"stated","c":"m","note":"'hold Malaya barrier defined as line'; first directive dated 3rd January"}
+{"r":"ord","src":"wig11","s":[62,80],"d":"1942-01-03","by":"ABDA Governments","to":"Wavell","act":"hold","pl":"Burma","b":"stated","c":"m","note":"essential support position"}
+{"r":"ord","src":"wig11","s":[62,80],"d":"1942-01-03","by":"ABDA Governments","to":"Wavell","act":"hold","pl":"Australia","b":"stated","c":"m","note":"essential support position"}
+{"r":"x","src":"wig11","s":[62,80],"d":"1942-01-03","kind":"comms","pl":"Luzon","txt":"re-establish communications through Dutch East Indies with Luzon to support Philippines garrison","b":"stated","c":"m"}
+{"r":"ord","src":"wig11","s":[89],"d":"1942-01-08","by":"Wavell","to":"III Corps","act":"withdraw","pl":"Johore","b":"stated","c":"h","note":"for rest and reorganisation before again facing a major encounter"}
+{"r":"ord","src":"wig11","s":[97,102],"d":"1942-01-09","dq":"ctx","by":"Wavell","to":"III Indian Corps","act":"delay","pl":"north of Kuala Lumpur","b":"stated","c":"m","note":"for as long as possible; leaving mobile rearguards"}
+{"r":"ord","src":"wig11","s":[97,102],"d":"1942-01-09","dq":"ctx","by":"Wavell","to":"III Indian Corps","act":"withdraw","pl":"Johore","via":"rail and road","b":"stated","c":"m"}
+{"r":"ord","src":"wig11","s":[97,103],"d":"1942-01-09","dq":"ctx","by":"Wavell","to":"8th Australian Division","act":"move","pl":"the north-western frontier of Johore","t":"forthwith","b":"stated","c":"m"}
+{"r":"ord","src":"wig11","s":[97,103],"d":"1942-01-09","dq":"ctx","by":"Wavell","to":"8th Australian Division","act":"hold","pl":"the general line Segamat-Mount Ophir-mouth of Muar River","b":"stated","c":"m","note":"to prepare to fight a decisive battle there"}
+{"r":"ord","src":"wig11","s":[97,103],"d":"1942-01-09","dq":"ctx","by":"Wavell","to":"22nd Brigade Group","act":"hold","pl":"the Mersing area","b":"stated","c":"m","note":"leaving its 22nd Brigade Group in the Mersing area"}
+{"r":"ord","src":"wig11","s":[97,104],"d":"1942-01-09","dq":"ctx","by":"Wavell","to":"22nd Brigade Group","act":"move","until":"as soon as it could be relieved by troops from Singapore Island","b":"stated","c":"m","note":"to join the remainder of the Australian division"}
+{"r":"oob","src":"wig11","s":[97,104],"d":"1942-01-09","dq":"ctx","u":"9th Indian Division","sd":"C","par":"General Bennett","rel":"under_command","b":"stated","c":"m","note":"planned: to be placed under General Bennett for the southern portion of the position"}
+{"r":"ord","src":"wig11","s":[97,105],"d":"1942-01-09","dq":"ctx","by":"Wavell","to":"The Australian division","act":"relieve","pl":"the rearguards of III Indian Corps","b":"stated","c":"m","note":"by mobile detachments sent forward"}
+{"r":"ord","src":"wig11","s":[97,105],"d":"1942-01-09","dq":"ctx","by":"Wavell","to":"The Australian division","act":"delay","b":"stated","c":"m","note":"harass the enemy and delay him by demolitions"}
+{"r":"ord","src":"wig11","s":[97,106],"d":"1942-01-09","dq":"ctx","by":"Wavell","to":"III Indian Corps","act":"hold","pl":"the east and west coasts of Johore south of the road Mersing-Kluang-Batu Pahat","b":"stated","c":"m","note":"on withdrawal"}
+{"r":"ord","src":"wig11","s":[97,107],"d":"1942-01-09","dq":"ctx","by":"Wavell","to":"11th Indian Division","act":"rest","b":"stated","c":"m"}
+{"r":"ord","src":"wig11","s":[97,107],"d":"1942-01-09","dq":"ctx","by":"Wavell","to":"11th Indian Division","act":"repair","b":"stated","c":"m","note":"refit"}
+{"r":"ord","src":"wig11","s":[97,107],"d":"1942-01-09","dq":"ctx","by":"Wavell","to":"The Indian Corps","act":"form","b":"stated","c":"m","note":"a general reserve from reinforcements as they arrived"}
+{"r":"x","src":"wig11","s":[112],"kind":"other","pl":"the north side of Singapore Island","txt":"Wavell ordered that work be begun on defences on the north side of Singapore Island","b":"stated","c":"m"}
+{"r":"x","src":"wig11","s":[116],"d":"1942-01-10","kind":"command","pl":"Singapore","txt":"Far Eastern War Council resumed as War Council, Singapore, limited to Malaya Command area","b":"stated","c":"h"}
+{"r":"cmd","src":"wig11","s":[122],"u":"small British naval force remaining at Singapore","sd":"C","who":"Rear-Admiral Spooner","ev":"assumed","b":"stated","c":"h","note":"Admiral Layton transferred to Batavia, leaving Spooner in local command"}
+{"r":"x","src":"wig11","s":[209],"d":"1942-01-15","dq":"ocr","t":"midday GMT","kind":"command","txt":"official time and date of the opening of the A .B .D .A . Command","ocr":1,"raw":"1 5 January 1942","b":"stated","c":"h"}
+{"r":"cmd","src":"wig11","s":[167],"u":"Allied air forces","who":"Major-General Brereton","ev":"assumed","b":"stated","c":"h","note":"pending the arrival of Air Marshal Sir Richard Peirse"}
+{"r":"cmd","src":"wig11","s":[174,173],"u":"Java","who":"Lieut-General H . ter Poorten","ev":"assumed","b":"stated","c":"m","note":"Allied land forces under Wavell commanded by the following officers"}
+{"r":"cmd","src":"wig11","s":[174,175,176],"u":"Burma","who":"Lieut-General T . J . Hutton","ev":"assumed","b":"stated","c":"m"}
+{"r":"cmd","src":"wig11","s":[176,177],"u":"Malaya","who":"Lieut-General A . E. Percival","ev":"assumed","b":"stated","c":"m"}
+{"r":"cmd","src":"wig11","s":[177,178],"u":"Philippines","who":"General D . MacArthur","ev":"assumed","b":"stated","c":"m"}
+{"r":"cmd","src":"wig11","s":[178,179,180,181],"u":"Darwin","who":"Major-General D . V . J . Blakey","ev":"assumed","b":"stated","c":"m"}
+{"r":"ord","src":"wig11","s":[188,189,190],"d":"1942-01-10","by":"Percival","to":"Bennett","act":"form","pl":"Johore","b":"stated","c":"h","note":"troops in Johore divided into two forces; force under Bennett to be known as Westforce"}
+{"r":"ord","src":"wig11","s":[189,191],"d":"1942-01-10","by":"Percival","to":"Westforce","act":"hold","pl":"north-west Johore, principally along the line Batu Anam-Muar","b":"stated","c":"m"}
+{"r":"oob","src":"wig11","s":[189,190],"d":"1942-01-10","u":"9th Indian Division","sd":"C","par":"Westforce","rel":"part_of","b":"stated","c":"m","note":"Westforce would comprise (ordered)"}
+{"r":"oob","src":"wig11","s":[190],"d":"1942-01-10","dq":"ctx","u":"A .I .F.","sd":"C","par":"Westforce","rel":"part_of","b":"stated","c":"m","note":"less 22nd Brigade"}
+{"r":"oob","src":"wig11","s":[190],"d":"1942-01-10","dq":"ctx","u":"45th Indian Brigade Group","sd":"C","par":"Westforce","rel":"part_of","b":"stated","c":"m"}
+{"r":"oob","src":"wig11","s":[190],"d":"1942-01-10","dq":"ctx","u":"2/Loyal Regiment","sd":"C","par":"Westforce","rel":"part_of","b":"stated","c":"m","note":"from Singapore Fortress, less one company"}
+{"r":"oob","src":"wig11","s":[190],"d":"1942-01-10","dq":"ctx","u":"Artillery, engineer, and administrative units not included in formations","sd":"C","par":"Westforce","rel":"part_of","b":"stated","c":"m"}
+{"r":"oob","src":"wig11","s":[190],"d":"1942-01-10","dq":"ctx","u":"An Indian pioneer battalion","sd":"C","par":"Westforce","rel":"part_of","b":"stated","c":"m"}
+{"r":"eq","src":"wig11","s":[217],"u":"","sd":"J","item":"tank","n":9,"nq":"exact","how":"destroyed","by":"the forward and rear guns","b":"stated","c":"m","note":"from this position"}
+{"r":"ord","src":"wig11","s":[222],"to":"The III Indian Corps","act":"hold","pl":"the remainder of Johore upto and including the line Endau (on the east coast) through Kluangto Batu Pahat","b":"stated","c":"m"}
+{"r":"oob","src":"wig11","s":[221],"u":"11th Indian Division","sd":"C","par":"Eastforce","rel":"part_of","b":"stated","c":"m","note":"force under Brigadier Taylor"}
+{"r":"oob","src":"wig11","s":[221],"u":"22nd Australian Brigade Group","sd":"C","par":"Eastforce","rel":"part_of","b":"stated","c":"m"}
+{"r":"oob","src":"wig11","s":[221],"u":"2/17th Dogr a Battalion","sd":"C","par":"Eastforce","rel":"attached","ocr":1,"raw":"Dogr a","b":"stated","c":"m","note":"from Singapore Fortress"}
+{"r":"ord","src":"wig11","s":[223],"to":"11th Indian Division","act":"rest","b":"stated","c":"m","note":"placed in areas where it could be rested and reorganised"}
+{"r":"ord","src":"wig11","s":[223],"to":"12th Indian Infantry Brigade","act":"withdraw","pl":"Singapore","b":"stated","c":"m","note":"direct to Singapore"}
+{"r":"ord","src":"wig11","s":[227],"by":"Percival","to":"Bennett","act":"hold","pl":"the new position","b":"stated","c":"m"}
+{"r":"ud","src":"wig11","s":[228],"u":"1 1 th Division","sd":"C","cond":"weak","ocr":1,"raw":"1 1 th Division","b":"stated","c":"h"}
+{"r":"cmd","src":"wig11","s":[225],"u":"11th Division","sd":"C","who":"Brigadier Key","ev":"assumed","b":"stated","c":"h","note":"in place of Major-General Paris"}
+{"r":"cmd","src":"wig11","s":[225],"u":"11th Division","sd":"C","who":"Major-General Paris","ev":"relieved","b":"stated","c":"h"}
+{"r":"cmd","src":"wig11","s":[226],"u":"8th Indian Infantry Brigade","sd":"C","who":"Brigadier Lay","ev":"assumed","b":"stated","c":"h","note":"9th Division; having returned to duty"}
+{"r":"cmd","src":"wig11","s":[226],"u":"15th Brigade","sd":"C","who":"Colonel Challen","ev":"assumed","b":"stated","c":"h","note":"11th Division; replaced Brigadier Moorhead"}
+{"r":"cmd","src":"wig11","s":[226],"u":"15th Brigade","sd":"C","who":"Brigadier Moorhead","ev":"relieved","b":"stated","c":"h"}
+{"r":"pos","src":"wig11","s":[234],"d":"1942-01-08","u":"21st Regiment of the 5th Division","sd":"J","pl":"Singora","rel":"at","b":"stated","c":"h","note":"landed"}
+{"r":"pos","src":"wig11","s":[234],"u":"5th Regiment","pu":"Guards Division","sd":"J","pl":"Ipoh","rel":"at","b":"stated","c":"h"}
+{"r":"mv","src":"wig11","s":[236,237],"d":"1942-01-09","t":"night 9th-10th January","u":"4th Guards Regiment","sd":"J","fr":"Sungei Selangor","to":"Kiang","kind":"advance","b":"stated","c":"h","note":"main body crossed unopposed"}
+{"r":"eng","src":"wig11","s":[236,237,238],"id":"w1","d":"1942-01-11","t":"1 a .m .","att":["Japanese 4th Guards Regiment"],"def":["Jat-Punjab Battalion of the 15th Brigade"],"pl":"the bridge over the Sungei Kiang","rel":"at","out":"withdrew","tac":["river"],"b":"stated","c":"m"}
+{"r":"ud","src":"wig11","s":[238,239],"d":"1942-01-11","u":"Jat-Punjab Battalion","sd":"C","all":200,"nq":"approx","b":"approx","c":"h","note":"reduced to about 200 all ranks"}
+{"r":"mv","src":"wig11","s":[238,239],"u":"Jat-Punjab Battalion","sd":"C","via":"Kajang","mode":"mt","kind":"withdraw","b":"stated","c":"h","note":"embussed and moved southward on the trunk road"}
+{"r":"mv","src":"wig11","s":[245],"d":"1942-01-10","t":"afternoon","u":"II/4th Battalion of the Guards Division","sd":"J","to":"near Port Swettenham","mode":"sea","kind":"advance","b":"stated","c":"h","note":"landed unopposed"}
+{"r":"mv","src":"wig11","s":[245,246],"u":"II/4th Battalion of the Guards Division","sd":"J","to":"Kajang","kind":"advance","b":"stated","c":"m","note":"set out for Kajang"}
+{"r":"mv","src":"wig11","s":[257],"d":"1942-01-11","t":"4 .30 a .m .","u":"British Battalion","sd":"C","fr":"Kuala Lumpur","kind":"withdraw","b":"stated","c":"h","note":"acting as rearguard of the 11th Division"}
+{"r":"dem","src":"wig11","s":[258],"obj":"stores","pl":"Kuala Lumpur","sd":"C","b":"stated","c":"m","note":"smoke from stores which could not be moved; burnt"}
+{"r":"pos","src":"wig11","s":[273],"d":"1942-01-11","t":"8 p .m .","u":"Enemy troops","sd":"J","pl":"Kuala Lumpur","rel":"at","b":"stated","c":"h"}
+{"r":"mv","src":"wig11","s":[274],"u":"11th Division","sd":"C","to":"Johore","kind":"withdraw","b":"stated","c":"m","note":"without further fighting, to successive positions"}
+{"r":"mv","src":"wig11","s":[275],"u":"9th Indian Division","sd":"C","via":"Bentong and Bahau","kind":"withdraw","b":"stated","c":"h","note":"southward; trunk road at Kuala Kubu no longer usable"}
+{"r":"pos","src":"wig11","s":[275],"d":"1942-01-13","u":"9th Indian Division","sd":"C","pl":"Segamat area","rel":"in_area","b":"stated","c":"h"}
+{"r":"oob","src":"wig11","s":[275],"d":"1942-01-13","u":"9th Indian Division","sd":"C","par":"Bennett","rel":"under_command","b":"stated","c":"h"}
+{"r":"ord","src":"wig11","s":[292],"act":"hold","pl":"the crossings over the Sungei Muar and Sungei Segamat in the vicinity of Segamat","b":"stated","c":"m","note":"approved in principle by Percival; to be secured strongly"}
+{"r":"ord","src":"wig11","s":[293],"by":"Bennett","act":"hold","pl":"focal points","b":"stated","c":"m","note":"with striking forces to prevent enemy moving around the flanks"}
+{"r":"ord","src":"wig11","s":[294],"act":"ambush","pl":"the main road west of Gemas","b":"stated","c":"m","note":"ambush force"}
+{"r":"ord","src":"wig11","s":[294],"act":"block","pl":"the main road west of Gemas","b":"stated","c":"m","note":"road-block"}
+{"r":"ord","src":"wig11","s":[296],"to":"45th Indian Brigade Group","act":"hold","pl":"the main coast road at Muar, south of the river","b":"stated","c":"m","note":"detachments and patrols along the river to Lenga"}
+{"r":"ord","src":"wig11","s":[297,298,299],"by":"Bennett","to":"General Barstow","act":"hold","b":"stated","c":"m","note":"told definitely there would be no withdrawal"}
+{"r":"ord","src":"wig11","s":[303,304],"to":"2/30th Australian Battalion","act":"hold","pl":"the trunk road three miles west of Gemas","b":"stated","c":"m","note":"shock-absorber at first contact; inflict casualties; hold at least 24 hours before falling back"}
+{"r":"pos","src":"wig11","s":[303],"d":"1942-01-13","u":"27th Brigade","sd":"C","pl":"Segamat sector","rel":"in_area","b":"stated","c":"h"}
+{"r":"pos","src":"wig11","s":[303],"d":"1942-01-13","u":"2/30th Australian Battalion","sd":"C","pl":"Gemas","rel":"west_of","dist":"three miles","post":"outpost","b":"stated","c":"h","note":"foremost position on the trunk road"}
+{"r":"oob","src":"wig11","s":[303],"d":"1942-01-13","u":"4 battery","pu":"2/15th Field Regiment","sd":"C","par":"2/30th Australian Battalion","rel":"under_command","b":"stated","c":"m","note":"Major Ball's battery"}
+{"r":"oob","src":"wig11","s":[303],"d":"1942-01-13","u":"16th Anti-Tank Battery","sd":"C","par":"2/30th Australian Battalion","rel":"under_command","b":"stated","c":"m","note":"less a troop"}
+{"r":"pos","src":"wig11","s":[305],"u":"2/26th Battalion","sd":"C","pl":"Paya Lang Estate","rel":"at","b":"stated","c":"h","note":"north of the trunk road, between Gemas and Batu Anam"}
+{"r":"oob","src":"wig11","s":[305],"u":"29th Field Battery","sd":"C","par":"2/26th Battalion","rel":"under_command","b":"stated","c":"h"}
+{"r":"pos","src":"wig11","s":[326],"u":"2/29th Battalion","sd":"C","pl":"Buloh Kasap","rel":"at","b":"stated","c":"h","note":"between Batu Anam and Segamat"}
+{"r":"pos","src":"wig11","s":[327],"u":"Headquarters of the 27th Australian Brigade","sd":"C","pl":"Segamat","rel":"near","b":"stated","c":"h"}
+{"r":"pos","src":"wig11","s":[327],"u":"advanced headquarters of Westforce","sd":"C","pl":"Labis","rel":"at","b":"stated","c":"h","note":"south-east of Segamat"}
+{"r":"pos","src":"wig11","s":[328],"u":"Units of the 9th Indian Division","sd":"C","pl":"Segamat to Batu Anam","rel":"between","post":"defend","b":"stated","c":"m","note":"allotted responsibilities; westward of main road to guard approaches through Jementah"}
+{"r":"pos","src":"wig11","s":[329],"u":"1/13th Frontier Force Rifles","pu":"8th Indian Brigade","sd":"C","b":"stated","c":"m","note":"disposition list; place not given in the sentence"}
+{"r":"pos","src":"wig11","s":[356],"u":"5/11th Sikhs","pu":"22nd Indian Brigade","sd":"C","pl":"bridge over Sungei Muar","rel":"near","dist":"four miles","b":"stated","c":"h","note":"four miles west of Segamat on the road to Jementah"}
+{"r":"pos","src":"wig11","s":[356],"u":"2/ 18th Garhwals","pu":"22nd Indian Brigade","sd":"C","pl":"the junction of the roads Batu Anam to Jementah and Segamat to Jementah","rel":"at","b":"stated","c":"h"}
+{"r":"pos","src":"wig11","s":[356],"u":"2/12th Frontier Force Regiment","pu":"22nd Indian Brigade","sd":"C","rel":"between","b":"stated","c":"m","note":"between the Garhwals and the Sikhs"}
+{"r":"pos","src":"wig11","s":[357],"u":"2/Loyals","sd":"C","pl":"Segamat","rel":"at","post":"reserve","b":"stated","c":"h","note":"responsible for local defence of Segamat"}
+{"r":"pos","src":"wig11","s":[358],"u":"29th Australian Field Battery","sd":"C","pl":"the area occupied by the 1/13th Frontier Force Rifles","rel":"in_area","b":"stated","c":"h"}
+{"r":"eng","src":"wig11","s":[303,428,429,430],"d":"1942-01-14","t":"shortly before 4 p .m .","id":"w2","att":["2/30th Australian Battalion"],"def":["Japanese push cyclists"],"pl":"the Gemencheh bridge","rel":"at","tac":["ambush","surprise"],"b":"stated","c":"m","note":"ambush about seven miles west of Gemas; cyclists crossing the bridge"}
+{"r":"ud","src":"wig11","s":[430,434],"d":"1942-01-14","dq":"ctx","u":"Japanese push cyclists","sd":"J","men":[200,300],"b":"approx","c":"m","note":"let through the ambush; rest to be dealt with by troops in rear"}
+{"r":"ord","src":"wig11","s":[378],"d":"1942-01-13","to":"B Company","act":"ambush","pl":"the Gemencheh ambush","b":"stated","c":"m","note":"entrusted with the task"}
+{"r":"pos","src":"wig11","s":[378],"d":"1942-01-13","u":"B Company","pu":"2/30th Battalion","sd":"C","pl":"the Gemencheh ambush","rel":"at","dist":"three miles","b":"stated","c":"h","note":"three miles ahead of the battalion; teeming rain"}
+{"r":"pos","src":"wig11","s":[374,377],"u":"C Company","pu":"2/30th Battalion","sd":"C","pl":"north of the road to the railway line","rel":"in_area","b":"stated","c":"m","note":"Captain Lamacraft"}
+{"r":"ord","src":"wig11","s":[377],"to":"C Company","act":"block","pl":"ahead of its positions","b":"stated","c":"m","note":"road-block"}
+{"r":"pos","src":"wig11","s":[377],"u":"A Company","pu":"2/30th Battalion","sd":"C","pl":"the centre","rel":"in_area","b":"stated","c":"m","note":"Major Anderson"}
+{"r":"pos","src":"wig11","s":[377],"u":"D Company","pu":"2/30th Battalion","sd":"C","pl":"the left","rel":"in_area","b":"stated","c":"m","note":"Captain Melville"}
+{"r":"dem","src":"wig11","s":[370,391],"obj":"bridge","pl":"a wooden bridge over a small river","by":"Engineers of the 2/ 12th Field Company","sd":"C","eff":"prepared","b":"stated","c":"h"}
+{"r":"mv","src":"wig11","s":[425],"d":"1942-01-13","t":"night 13th14th January","u":"III Indian Corps","sd":"C","kind":"withdraw","b":"stated","c":"h","note":"withdrawal completed","dq":"ctx"}
+{"r":"cmd","src":"wig11","s":[428],"d":"1942-01-14","t":"soon after 10 a .m .","u":"the front","sd":"C","who":"Heath","ev":"relieved","b":"stated","c":"m","note":"control of the front passed from Heath to Bennett"}
+{"r":"cmd","src":"wig11","s":[428],"d":"1942-01-14","t":"soon after 10 a .m .","u":"the front","sd":"C","who":"Bennett","ev":"assumed","b":"stated","c":"m","note":"control of the front passed from Heath to Bennett"}
+{"r":"dem","src":"wig11","s":[429,436,437],"d":"1942-01-14","dq":"ctx","obj":"bridge","pl":"the Gemencheh bridge","by":"Duffy","sd":"C","eff":"blown","b":"stated","c":"h"}
+{"r":"eq","src":"wig11","s":[437],"e":"w2","d":"1942-01-14","dq":"ctx","u":"","sd":"J","item":"vehicle","how":"destroyed","b":"stated","c":"m","note":"bicycles hurled skyward by the blast"}
+{"r":"loss","src":"wig11","s":[430,438,454],"e":"w2","d":"1942-01-14","dq":"ctx","u":"Japanese push cyclists","sd":"J","cat":"casualties","nq":"many","b":"quoted","c":"m","note":"Duffy: entire 300 yards of road thickly covered with dead and dying"}
+{"r":"ord","src":"wig11","s":[439],"d":"1942-01-14","dq":"ctx","by":"Duffy","to":"artillery","act":"support","b":"stated","c":"m","note":"artillery fire on the ambush"}
+{"r":"loss","src":"wig11","s":[379,457,458],"e":"w2","d":"1942-01-14","dq":"ctx","u":"Lieutenant Head","sd":"C","cat":"wounded","n":1,"nq":"exact","b":"stated","c":"h"}
+{"r":"loss","src":"wig11","s":[380,459],"e":"w2","d":"1942-01-14","dq":"ctx","u":"Geikie","sd":"C","cat":"wounded","n":1,"nq":"exact","b":"stated","c":"h","note":"wounded, but not badly"}
+{"r":"loss","src":"wig11","s":[468],"e":"w2","d":"1942-01-14","dq":"ctx","u":"Lance-Sergeant Nagle","sd":"C","cat":"killed","n":1,"nq":"exact","b":"stated","c":"h"}
+{"r":"loss","src":"wig11","s":[468],"e":"w2","d":"1942-01-14","dq":"ctx","u":"","sd":"C","cat":"wounded","n":1,"nq":"exact","b":"stated","c":"h","note":"one man wounded by the fire"}
+{"r":"ord","src":"wig11","s":[456,541],"d":"1942-01-14","dq":"ctx","by":"Duffy","to":"Duffy's company","act":"withdraw","b":"stated","c":"h"}
+{"r":"mv","src":"wig11","s":[378,462],"d":"1942-01-14","dq":"ctx","u":"B Company","sd":"C","mode":"foot","kind":"redeploy","b":"stated","c":"m","note":"single file through jungle to move round the enemy flank"}
+{"r":"ud","src":"wig11","s":[464],"d":"1942-01-14","dq":"ctx","u":"Duffy","sd":"C","men":38,"b":"stated","c":"h","note":"party of thirty-eight with Duffy"}
+{"r":"mv","src":"wig11","s":[466],"d":"1942-01-14","dq":"ctx","u":"Duffy","sd":"C","to":"the railway line","kind":"withdraw","b":"stated","c":"h","note":"headed south"}
+{"r":"eng","src":"wig11","s":[490,492],"d":"1942-01-15","dq":"ctx","id":"w3","att":["parties of Japanese"],"def":["two sections of Jones' platoon"],"out":"held","b":"stated","c":"m","note":"two attacks beaten off by the rearguard"}
+{"r":"loss","src":"wig11","s":[493],"e":"w3","d":"1942-01-15","dq":"ctx","u":"the column","sd":"C","cat":"missing","n":6,"nq":"exact","b":"stated","c":"m","note":"six missing when the column reached the battalion perimeter"}
+{"r":"eng","src":"wig11","s":[495,496],"id":"w4","att":["Japanese patrol"],"def":["Garner's patrol"],"out":"held","b":"stated","c":"m","note":"Noble killed three with machine-gun; date not stated"}
+{"r":"loss","src":"wig11","s":[496],"e":"w4","u":"Japanese patrol","sd":"J","cat":"killed","n":3,"nq":"exact","b":"stated","c":"h"}
+{"r":"loss","src":"wig11","s":[495,497],"u":"Lance-Corporal Hann","sd":"C","cat":"captured","n":1,"nq":"exact","b":"stated","c":"h"}
+{"r":"pos","src":"wig11","s":[495,497],"d":"1942-01-16","u":"Garner's patrol","sd":"C","pl":"brigade headquarters","rel":"at","b":"stated","c":"m","note":"Garner and Noble reached brigade headquarters"}
+{"r":"mv","src":"wig11","s":[464,487],"d":"1942-01-16","t":"noon","u":"Duffy","sd":"C","to":"battalion headquarters","b":"stated","c":"m","note":"reported to battalion headquarters, except Garner's patrol"}
+{"r":"pos","src":"wig11","s":[503],"u":"the Japanese","sd":"J","pl":"the Gemencheh ambush area","rel":"at","b":"stated","c":"h"}
+{"r":"dem","src":"wig11","s":[429,503,522,540],"obj":"bridge","pl":"Gemencheh bridge","by":"the Japanese","sd":"J","eff":"repaired","t":"within six hours","b":"stated","c":"h","note":"open to traffic within six hours of being blown; ready-cut timber from a sawmill"}
+{"r":"eng","src":"wig11","s":[523,524,525,526,527,528,531],"d":"1942-01-15","id":"w5","t":"soon after 9 a .m .","att":["Japanese infantry"],"def":["Lamacraft's company"],"pl":"road-block in front of Lamacraft's company","rel":"at","out":"held","tac":["frontal","at"],"b":"stated","c":"m","note":"tanks and infantry along the road; assault over within an hour"}
+{"r":"eq","src":"wig11","s":[525],"e":"w5","d":"1942-01-15","dq":"ctx","u":"","sd":"J","item":"tank","n":1,"nq":"exact","how":"destroyed","b":"stated","c":"m","note":"first tank set ablaze"}
+{"r":"eq","src":"wig11","s":[525],"e":"w5","d":"1942-01-15","dq":"ctx","u":"","sd":"J","item":"tank","n":1,"nq":"exact","how":"disabled","b":"stated","c":"m","note":"second tank disabled; third towed it away"}
+{"r":"eq","src":"wig11","s":[528],"e":"w5","d":"1942-01-15","dq":"ctx","u":"","sd":"J","item":"tank","n":1,"nq":"exact","how":"damaged","by":"Australian mortar and anti-tank fire","b":"stated","c":"m","note":"first of the four tanks hit"}
+{"r":"eq","src":"wig11","s":[528],"e":"w5","d":"1942-01-15","dq":"ctx","u":"","sd":"J","item":"tank","n":1,"nq":"exact","how":"disabled","by":"Australian mortar and anti-tank fire","b":"stated","c":"m","note":"second of the four tanks"}
+{"r":"eq","src":"wig11","s":[528],"e":"w5","d":"1942-01-15","dq":"ctx","u":"","sd":"J","item":"tank","n":1,"nq":"exact","how":"destroyed","by":"Australian mortar and anti-tank fire","b":"stated","c":"m","note":"third of the four tanks set on fire"}
+{"r":"eq","src":"wig11","s":[528],"e":"w5","d":"1942-01-15","dq":"ctx","u":"","sd":"J","item":"tank","n":1,"nq":"exact","how":"destroyed","by":"Australian mortar","b":"stated","c":"m","note":"fourth tank wrecked by a mortar bomb in its turret"}
+{"r":"loss","src":"wig11","s":[531],"e":"w5","d":"1942-01-15","dq":"ctx","u":"","sd":"J","cat":"casualties","nq":"many","b":"stated","c":"m","note":"'at heavy cost to the enemy'"}
+{"r":"ord","src":"wig11","s":[533,534],"d":"1942-01-15","dq":"ctx","by":"Galleghan","to":"Melville's company","act":"attack","pl":"a hill occupied by the Japanese","b":"stated","c":"m","note":"about 1,00 0 yards from company position; hold if possible till dusk, then return","ocr":1,"raw":"1,00 0"}
+{"r":"ord","src":"wig11","s":[537],"d":"1942-01-15","dq":"ctx","to":"the battalion","act":"withdraw","pl":"behind the Sungei Gemas","t":"that evening","b":"stated","c":"m"}
+{"r":"air","src":"wig11","s":[538,539],"d":"1942-01-15","dq":"ctx","sd":"J","tgt":"2/30th Battalion headquarters","pl":"Gemas","eff":"damage","b":"stated","c":"m","note":"dive bombers pounded battalion headquarters; no trenches dug"}
+{"r":"eq","src":"wig11","s":[540],"d":"1942-01-15","dq":"ctx","u":"divisional signals wireless truck","sd":"C","item":"vehicle","n":1,"nq":"exact","how":"destroyed","b":"stated","c":"m","note":"attached to the battalion"}
+{"r":"air","src":"wig11","s":[545],"d":"1942-01-15","dq":"ctx","sd":"J","tgt":"anti-tank guns and 25-pounders","pl":"area held by Anderson's company","eff":"none_stated","b":"stated","c":"h","note":"without success"}
+{"r":"eng","src":"wig11","s":[534,545,549,550,551],"d":"1942-01-15","dq":"ctx","id":"w6","t":"fifteen minutes to oneo'clock","att":["\"Don\" Company"],"def":["the Japanese"],"pl":"a hill occupied by the Japanese","rel":"at","out":"withdrew","tac":["frontal","arty"],"b":"stated","c":"m","note":"Melville's company advancing on the hill; Japanese pushed back"}
+{"r":"loss","src":"wig11","s":[377,552],"e":"w6","d":"1942-01-15","dq":"ctx","u":"Melville","sd":"C","cat":"wounded","n":1,"nq":"exact","b":"stated","c":"h"}
+{"r":"cmd","src":"wig11","s":[545,552],"d":"1942-01-15","dq":"ctx","u":"\"Don\" Company","sd":"C","who":"Captain Morrison","ev":"assumed","b":"stated","c":"h","note":"after Melville was wounded"}
+{"r":"loss","src":"wig11","s":[551],"e":"w6","d":"1942-01-15","dq":"ctx","u":"","sd":"J","cat":"casualties","nq":"many","b":"stated","c":"m","note":"'inflicted heavy casualties on them'"}
+{"r":"eq","src":"wig11","s":[554],"e":"w6","d":"1942-01-15","dq":"ctx","u":"","sd":"J","item":"gun","n":2,"nq":"exact","how":"captured","by":"Privates Dever, Hilton ? and Williams $","ocr":1,"raw":"Hilton ? and Williams $","b":"stated","c":"h","note":"two Japanese guns captured by bayonets and grenades"}
+{"r":"loss","src":"wig11","s":[554],"e":"w6","d":"1942-01-15","dq":"ctx","u":"","sd":"J","cat":"killed","b":"stated","c":"m","note":"crews of the two guns"}
+{"r":"loss","src":"wig11","s":[555],"e":"w6","d":"1942-01-15","dq":"ctx","u":"Private Beattie","sd":"C","cat":"killed","n":1,"nq":"exact","b":"stated","c":"h","note":"killed within twenty yards of a Japanese machine gun"}
+{"r":"ord","src":"wig11","s":[545,557],"d":"1942-01-15","dq":"ctx","by":"Morrison","to":"\"Don\" Company","act":"withdraw","pl":"its former position","b":"stated","c":"h"}
+{"r":"loss","src":"wig11","s":[559,640],"d":"1942-01-15","dq":"ctx","u":"Lieutenant Booth","sd":"C","cat":"wounded","n":1,"nq":"exact","b":"stated","c":"m"}
+{"r":"loss","src":"wig11","s":[640],"d":"1942-01-15","dq":"ctx","u":"","sd":"C","cat":"wounded","n":3,"nq":"exact","b":"stated","c":"m","note":"three others, wounded, with Melville and Booth"}
+{"r":"loss","src":"wig11","s":[599,600],"e":"w6","d":"1942-01-15","dq":"ctx","u":"four men of Don Company","sd":"C","cat":"wounded","n":3,"nq":"exact","b":"stated","c":"m","note":"four men caught on the fence; three of them wounded"}
+{"r":"ord","src":"wig11","s":[603],"d":"1942-01-15","dq":"ctx","by":"Major Ball","to":"a troop of guns of the 30th Battery","act":"support","pl":"forward of Anderson's company","b":"stated","c":"m","note":"fired over open sights during the withdrawals"}
+{"r":"loss","src":"wig11","s":[605],"d":"1942-01-15","dq":"ctx","u":"Corporal Abbotts","sd":"C","cat":"wounded","n":1,"nq":"exact","b":"stated","c":"h","note":"badly wounded in the chest attacking a machine-gun post"}
+{"r":"air","src":"wig11","s":[606],"d":"1942-01-15","dq":"ctx","t":"during the morning","sd":"J","tgt":"battalion headquarters and company areas","b":"stated","c":"h"}
+{"r":"eng","src":"wig11","s":[523,607,608,610],"d":"1942-01-15","id":"w7","t":"early in the afternoon","att":["Japanese tanks"],"def":["Lamacraft's company"],"out":"held","tac":["mortar","at"],"b":"stated","c":"m","note":"tanks protected by trees from anti-tank guns; attacked with grenades; tanks withdrew"}
+{"r":"loss","src":"wig11","s":[609],"e":"w7","d":"1942-01-15","dq":"ctx","u":"Lieutenant Clemens","sd":"C","cat":"killed","n":1,"nq":"exact","b":"stated","c":"m","note":"shot through the heart; first battalion officer killed in the campaign"}
+{"r":"mv","src":"wig11","s":[634],"d":"1942-01-15","dq":"ctx","t":"mid-afternoon","u":"the battalion","sd":"C","kind":"withdraw","b":"stated","c":"h"}
+{"r":"mv","src":"wig11","s":[635,636],"d":"1942-01-15","dq":"ctx","u":"Bren carriers under Captain Tompson","sd":"C","to":"Gemas","kind":"withdraw","b":"stated","c":"m"}
+{"r":"eq","src":"wig11","s":[637],"d":"1942-01-15","dq":"ctx","u":"","sd":"C","item":"gun_at","how":"abandoned","b":"stated","c":"m","note":"anti-tank guns bogged in mud"}
+{"r":"eq","src":"wig11","s":[637],"d":"1942-01-15","dq":"ctx","u":"","sd":"C","item":"gun_field","how":"abandoned","b":"stated","c":"m","note":"field guns bogged; only one 25-pounder saved"}
+{"r":"loss","src":"wig11","s":[639],"d":"1942-01-15","dq":"ctx","u":"Driver Pearce","sd":"C","cat":"killed","n":1,"nq":"exact","b":"stated","c":"h","note":"cannon shell hit his truck"}
+{"r":"mv","src":"wig11","s":[636,640],"d":"1942-01-15","dq":"ctx","u":"Lamacraft's company","sd":"C","kind":"withdraw","b":"stated","c":"m","note":"last company out"}
+{"r":"loss","src":"wig11","s":[643],"u":"the battalion","sd":"C","cat":"killed","off":1,"ors":16,"b":"stated","c":"h","note":"two days' action; battalion totals, no e"}
+{"r":"loss","src":"wig11","s":[643],"u":"the battalion","sd":"C","cat":"missing","n":9,"nq":"exact","b":"stated","c":"h","note":"two days' action; battalion totals, no e"}
+{"r":"loss","src":"wig11","s":[643],"u":"the battalion","sd":"C","cat":"wounded","off":4,"ors":51,"b":"stated","c":"h","note":"two days' action; battalion totals, no e"}
+{"r":"ord","src":"wig11","s":[648],"to":"The 5th Division","act":"rest","b":"stated","c":"m","note":"given a few days' rest"}
+{"r":"ord","src":"wig11","s":[649],"to":"the Mukaide Force","act":"move","pl":"the trunk road","b":"stated","c":"m","note":"organised to come forward as spearhead of the advance"}
+{"r":"oob","src":"wig11","s":[650],"u":"1st Tank Regiment","sd":"J","par":"the Mukaide Force","rel":"part_of","b":"stated","c":"h"}
+{"r":"oob","src":"wig11","s":[650],"u":"an infantry battalion","sd":"J","par":"the Mukaide Force","rel":"part_of","b":"stated","c":"m"}
+{"r":"oob","src":"wig11","s":[650],"u":"machine-gun and artillery support","sd":"J","par":"the Mukaide Force","rel":"support","b":"stated","c":"m"}
+{"r":"oob","src":"wig11","s":[649,651],"d":"1942-01-15","u":"the Mukaide Force","sd":"J","par":"the 9th Brigade","rel":"under_command","b":"stated","c":"h"}
+{"r":"loss","src":"wig11","s":[649,651],"d":"1942-01-15","u":"the Mukaide Force","sd":"J","cat":"casualties","nq":"many","b":"stated","c":"m","note":"'having suffered heavy casualties'; no e, several fights"}
+{"r":"oob","src":"wig11","s":[652],"u":"21st and 42nd Regiments","sd":"J","par":"the 21st Brigade","rel":"part_of","b":"stated","c":"m","note":"sentence truncated in the text"}
+{"r":"air","src":"wig11","s":[676],"d":"1942-01-07","sd":"C","tgt":"railway yards and shipping","pl":"Singora","b":"stated","c":"h","note":"raid by defending aircraft"}
+{"r":"air","src":"wig11","s":[676],"sd":"C","tgt":"airfield","pl":"Ipoh","b":"stated","c":"m","note":"attack on airfield in Japanese possession"}
+{"r":"air","src":"wig11","s":[676],"sd":"C","tgt":"airfield","pl":"Sungei Patani","b":"stated","c":"m","note":"attack on airfield in Japanese possession"}
+{"r":"air","src":"wig11","s":[676],"sd":"C","tgt":"airfield","pl":"Kuantan","b":"stated","c":"m","note":"attack on airfield in Japanese possession"}
+{"r":"pos","src":"wig11","s":[677,678],"d":"1942-01-13","u":"53rd British Infantry Brigade Group","pu":"18th British Division","sd":"C","pl":"Singapore","rel":"near","b":"stated","c":"m","note":"convoy arrival; convoy neared Singapore"}
+{"r":"pos","src":"wig11","s":[677,678],"d":"1942-01-13","u":"85th British Anti-tank Regiment","sd":"C","pl":"Singapore","rel":"near","b":"stated","c":"m","note":"convoy arrival"}
+{"r":"pos","src":"wig11","s":[677,678],"d":"1942-01-13","u":"6th Heavy and 35th Light Anti-aircraft Regiments","sd":"C","pl":"Singapore","rel":"near","b":"stated","c":"m","note":"convoy arrival"}
+{"r":"x","src":"wig11","s":[677,678],"d":"1942-01-13","kind":"supply","sd":"C","pl":"Singapore","txt":"fifty-one Hurricane fighter aircraft arrived in the convoy","b":"stated","c":"m"}
+{"r":"oob","src":"wig11","s":[679],"u":"2/Cambridgeshire","sd":"C","par":"53rd British Infantry Brigade Group","rel":"part_of","b":"stated","c":"h"}
+{"r":"oob","src":"wig11","s":[679],"u":"5/Norfolk","sd":"C","par":"53rd British Infantry Brigade Group","rel":"part_of","b":"stated","c":"h"}
+{"r":"oob","src":"wig11","s":[679],"u":"6/Norfolk","sd":"C","par":"53rd British Infantry Brigade Group","rel":"part_of","b":"stated","c":"h"}
+{"r":"oob","src":"wig11","s":[679],"u":"135th Field Regiment","sd":"C","par":"53rd British Infantry Brigade Group","rel":"part_of","b":"stated","c":"h"}
+{"r":"oob","src":"wig11","s":[679],"u":"287th Field Company","sd":"C","par":"53rd British Infantry Brigade Group","rel":"part_of","b":"stated","c":"h"}

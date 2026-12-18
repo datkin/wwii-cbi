@@ -1,0 +1,60 @@
+{"r":"x","src":"jm54","s":[1346],"t":"1950","kind":"status","u":"PERCIVAL","sd":"C","txt":"accepted unconditional surrender and signed the Terms of Surrender","b":"stated","c":"h"}
+{"r":"ord","src":"jm54","s":[1348,1350],"t":"soon after 1950","by":"the Army","to":"Every division and unit","act":"hold","b":"stated","c":"h","note":"cease fighting and pass the night in present condition"}
+{"r":"ord","src":"jm54","s":[1351],"t":"tomorrow at daybreak","by":"the Army","act":"move","b":"stated","c":"m","note":"movements for Administering of Enemy Surrender to be prepared"}
+{"r":"loss","src":"jm54","s":[1353],"u":"","sd":"J","cat":"killed","n":1714,"nq":"exact","of":"men","b":"stated","c":"h"}
+{"r":"loss","src":"jm54","s":[1353],"u":"","sd":"J","cat":"wounded","n":3378,"nq":"exact","b":"stated","c":"h"}
+{"r":"loss","src":"jm54","s":[1353],"u":"","sd":"C","cat":"captured","n":100000,"nq":"approx","of":"men","b":"claimed","c":"h","note":"captured enemy soldiers, about 100,000 men"}
+{"r":"loss","src":"jm54","s":[1353],"u":"white soldiers","sd":"C","cat":"captured","n":50000,"nq":"approx","of":"men","b":"claimed","c":"h","note":"included in the 100,000 captured"}
+{"r":"eq","src":"jm54","s":[1353],"u":"","sd":"C","item":"gun","n":740,"nq":"approx","how":"captured","b":"claimed","c":"h","note":"'Cannons--about 740 pieces'"}
+{"r":"eq","src":"jm54","s":[1353],"u":"","sd":"C","item":"mmg","n":2500,"nq":"at_least","how":"captured","b":"claimed","c":"h","note":"'Heavy and light machine guns--over 2500'"}
+{"r":"eq","src":"jm54","s":[1353],"u":"","sd":"C","item":"rifle","n":65000,"nq":"approx","how":"captured","b":"claimed","c":"h","note":"'Rifles--about 65,000'"}
+{"r":"eq","src":"jm54","s":[1353],"u":"","sd":"C","item":"rolling_stock","n":1000,"nq":"approx","how":"captured","b":"claimed","c":"h","note":"'Locomotives and cars--about 1000'"}
+{"r":"eq","src":"jm54","s":[1353],"u":"","sd":"C","item":"vehicle","n":10000,"nq":"approx","how":"captured","b":"claimed","c":"h","note":"'Motor cars--about 10,000'"}
+{"r":"eq","src":"jm54","s":[1353],"u":"","sd":"C","item":"vehicle","n":200,"nq":"approx","how":"captured","b":"claimed","c":"m","note":"'Tanks and armored cars--about 200'; mixed kinds, broader item"}
+{"r":"eq","src":"jm54","s":[1353],"u":"","sd":"C","item":"aircraft","n":10,"nq":"exact","how":"captured","b":"claimed","c":"h","note":"'Airplanes--10'"}
+{"r":"mv","src":"jm54","s":[1356],"u":"the entire army","sd":"J","to":"SINGAPORE","kind":"advance","b":"stated","c":"h"}
+{"r":"pos","src":"jm54","s":[1356],"u":"each unit","sd":"J","pl":"the outskirts of the city","rel":"at","b":"stated","c":"h","note":"halted on outskirts of Singapore"}
+{"r":"oob","src":"jm54","s":[1358],"u":"a military police unit","sd":"J","par":"The SINGAPORE garrison","rel":"part_of","b":"stated","c":"h"}
+{"r":"oob","src":"jm54","s":[1358],"u":"auxiliary military police battalions","sd":"J","par":"The SINGAPORE garrison","rel":"part_of","b":"stated","c":"h","note":"selected from each division"}
+{"r":"mv","src":"jm54","s":[1358],"u":"The SINGAPORE garrison","sd":"J","to":"the city","kind":"advance","b":"stated","c":"h","note":"to establish public order and peace"}
+{"r":"ud","src":"jm54","s":[395],"u":"","sd":"C","men":5000,"loc":"ALOR STAR","b":"reported","c":"m"}
+{"r":"ud","src":"jm54","s":[395],"u":"","sd":"C","men":3000,"loc":"SUNGEI PATANI","ocr":1,"raw":"[?]","b":"reported","c":"m"}
+{"r":"ud","src":"jm54","s":[395],"u":"","sd":"C","men":3000,"loc":"KARAMAN","ocr":1,"raw":"[?]","b":"reported","c":"m"}
+{"r":"ud","src":"jm54","s":[395],"u":"","sd":"C","men":2000,"loc":"PENANG","b":"reported","c":"m","note":"'2 OR 3 SQUADRONS' not recorded here"}
+{"r":"ud","src":"jm54","s":[395],"u":"","sd":"C","men":6000,"loc":"BUTTERWORTH","ocr":1,"raw":"[?]","b":"reported","c":"m"}
+{"r":"ud","src":"jm54","s":[395],"u":"","sd":"C","men":5000,"loc":"KOTA BHARU","ocr":1,"raw":"[?]","b":"reported","c":"m"}
+{"r":"ud","src":"jm54","s":[395],"u":"","sd":"C","men":100,"loc":"KEMAMAN","ocr":1,"raw":"[?]","b":"reported","c":"m"}
+{"r":"ud","src":"jm54","s":[395],"u":"","sd":"C","men":2000,"loc":"KUANTAN","b":"reported","c":"m","note":"Indian troops; 'one squadron' not recorded here"}
+{"r":"ud","src":"jm54","s":[395],"u":"","sd":"C","men":1000,"loc":"TAIPING","b":"reported","c":"m"}
+{"r":"ud","src":"jm54","s":[395],"u":"","sd":"C","men":5000,"loc":"IPOH","b":"reported","c":"m","note":"Indian troops"}
+{"r":"ud","src":"jm54","s":[395],"u":"","sd":"C","men":300,"loc":"TELOK ANSON","b":"reported","c":"m"}
+{"r":"ud","src":"jm54","s":[395],"u":"","sd":"C","men":2000,"loc":"T. MALIM / RAWANG","b":"reported","c":"m"}
+{"r":"ud","src":"jm54","s":[395],"u":"","sd":"C","men":2000,"loc":"KUALA LUMPUR","b":"reported","c":"m","note":"Australian troops"}
+{"r":"ud","src":"jm54","s":[395],"u":"","sd":"C","men":1000,"loc":"SEREMBAN","b":"reported","c":"m","note":"Indian troops"}
+{"r":"ud","src":"jm54","s":[395],"u":"","sd":"C","men":10000,"nq":"approx","loc":"south Johore","b":"reported","c":"m","note":"'APPROX. 10,000 TROOPS'"}
+{"r":"ud","src":"jm54","s":[395],"u":"","sd":"C","men":5000,"nq":"approx","loc":"south Johore","b":"reported","c":"m","note":"Indian troops, part of the 10,000"}
+{"r":"ud","src":"jm54","s":[395],"u":"","sd":"C","men":13000,"loc":"SINGAPORE","b":"reported","c":"m","note":"mainly white with some Indian troops"}
+{"r":"ud","src":"jm54","s":[396],"u":"","sd":"C","men":30000,"nq":"approx","b":"reported","c":"m","note":"Indian troops, about 1 division; no place given"}
+{"r":"cmd","src":"jm54","s":[396],"u":"NORTHERN MALAYAN ARMY","sd":"C","who":"MAJOR GENERAL MULARION","ev":"assumed","ocr":1,"raw":"MULARION","b":"reported","c":"m"}
+{"r":"cmd","src":"jm54","s":[396],"u":"AUSTRALIAN-MALAYAN GARRISON ARMY","sd":"C","who":"MAJOR GENERAL BOOTON BENNET","ev":"assumed","ocr":1,"raw":"(TN-?)","b":"reported","c":"m"}
+{"r":"ud","src":"jm54","s":[396],"u":"","sd":"C","men":10000,"nq":"approx","loc":"Selangor/Pahang area","b":"reported","c":"m"}
+{"r":"cmd","src":"jm54","s":[396],"u":"","sd":"C","who":"GEN. POPHAM","ev":"assumed","ocr":1,"raw":"(TN-?)","b":"reported","c":"m","note":"British Far-Eastern general commander"}
+{"r":"cmd","src":"jm54","s":[396],"u":"MALAYAN ARMY","sd":"C","who":"LT. GEN. PERCIVAL","ev":"assumed","ocr":1,"raw":"(TN-?)","b":"reported","c":"m"}
+{"r":"cmd","src":"jm54","s":[396],"u":"SINGAPORE FORTRESS","sd":"C","who":"MAJ. GEN. SIMMONS","ev":"assumed","ocr":1,"raw":"(TN-?)","b":"reported","c":"m"}
+{"r":"x","src":"jm54","s":[398],"kind":"stats","u":"AIR FORCE","sd":"C","txt":"APPROX. 280 PLANES: 10 FIGHTER SQUADRONS","b":"reported","c":"m"}
+{"r":"x","src":"jm54","s":[398],"kind":"stats","u":"BUFFALO","sd":"C","txt":"6 squadrons (fighter, about 100 planes in total)","b":"reported","c":"m"}
+{"r":"x","src":"jm54","s":[398],"kind":"stats","u":"HURRICANE","sd":"C","txt":"[1?] squadron (fighter)","ocr":1,"raw":"[1?]","b":"reported","c":"m"}
+{"r":"x","src":"jm54","s":[398],"kind":"stats","u":"SPITFIRE","sd":"C","txt":"1 squadron (fighter)","b":"reported","c":"m"}
+{"r":"x","src":"jm54","s":[398],"kind":"stats","u":"GLOUCESTER","sd":"C","txt":"1 squadron (fighter)","b":"reported","c":"m"}
+{"r":"x","src":"jm54","s":[398],"kind":"stats","u":"CURTISS P-40","sd":"C","txt":"1 squadron (fighter)","b":"reported","c":"m"}
+{"r":"x","src":"jm54","s":[399],"kind":"stats","u":"BOMBERS","sd":"C","txt":"about 130 planes","b":"reported","c":"m"}
+{"r":"x","src":"jm54","s":[399],"kind":"stats","u":"BLENHEIM","sd":"C","txt":"5-6 squadrons","b":"reported","c":"m"}
+{"r":"x","src":"jm54","s":[399],"kind":"stats","u":"FAIREY BUFFALO","sd":"C","txt":"3-4 squadrons","b":"reported","c":"m"}
+{"r":"x","src":"jm54","s":[399],"kind":"stats","u":"SWORD FISH / TORPEDO PLANES","sd":"C","txt":"3-4 squadrons","b":"reported","c":"m"}
+{"r":"x","src":"jm54","s":[400],"kind":"stats","u":"RECONNAISSANCE","sd":"C","txt":"4 squadrons","b":"reported","c":"m"}
+{"r":"ud","src":"jm54","s":[401],"u":"REGULAR ARMY","sd":"C","men":[70000,80000],"nq":"approx","ocr":1,"raw":"80,000 TO 70,000 [?]","b":"reported","c":"m"}
+{"r":"ud","src":"jm54","s":[401],"u":"BRITISH","sd":"C","men":10700,"nq":"approx","b":"reported","c":"m"}
+{"r":"ud","src":"jm54","s":[401],"u":"INDIAN","sd":"C","men":[30000,35000],"nq":"approx","b":"reported","c":"m"}
+{"r":"ud","src":"jm54","s":[401],"u":"AUSTRALIAN","sd":"C","men":[20000,25000],"nq":"approx","b":"reported","c":"m"}
+{"r":"ud","src":"jm54","s":[401],"u":"MALAYAN","sd":"C","nq":"few","b":"reported","c":"m"}
+{"r":"ud","src":"jm54","s":[402],"u":"VOLUNTEERS","sd":"C","men":20000,"nq":"approx","b":"reported","c":"m"}

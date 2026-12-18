@@ -1,0 +1,1682 @@
+{
+ "total": {
+  "pred": 1124,
+  "pred_cov": 886,
+  "tp_cov": 572,
+  "gold": 712,
+  "found": 581,
+  "gold_cov": 703,
+  "found_cov": 572,
+  "P": 0.646,
+  "R": 0.816,
+  "R_cov": 0.814,
+  "F1": 0.721,
+  "found_other_type": 71,
+  "R_any_type": 0.916
+ },
+ "by_type": {
+  "air": {
+   "pred": 25,
+   "pred_cov": 20,
+   "tp_cov": 9,
+   "gold": 10,
+   "found": 9,
+   "gold_cov": 10,
+   "found_cov": 9,
+   "P": 0.45,
+   "R": 0.9,
+   "R_cov": 0.9,
+   "F1": 0.6
+  },
+  "cmd": {
+   "pred": 12,
+   "pred_cov": 12,
+   "tp_cov": 9,
+   "gold": 10,
+   "found": 9,
+   "gold_cov": 10,
+   "found_cov": 9,
+   "P": 0.75,
+   "R": 0.9,
+   "R_cov": 0.9,
+   "F1": 0.818
+  },
+  "dem": {
+   "pred": 45,
+   "pred_cov": 39,
+   "tp_cov": 25,
+   "gold": 29,
+   "found": 25,
+   "gold_cov": 29,
+   "found_cov": 25,
+   "P": 0.641,
+   "R": 0.862,
+   "R_cov": 0.862,
+   "F1": 0.735
+  },
+  "eng": {
+   "pred": 104,
+   "pred_cov": 78,
+   "tp_cov": 61,
+   "gold": 65,
+   "found": 61,
+   "gold_cov": 65,
+   "found_cov": 61,
+   "P": 0.782,
+   "R": 0.938,
+   "R_cov": 0.938,
+   "F1": 0.853
+  },
+  "eq": {
+   "pred": 35,
+   "pred_cov": 30,
+   "tp_cov": 28,
+   "gold": 32,
+   "found": 28,
+   "gold_cov": 32,
+   "found_cov": 28,
+   "P": 0.933,
+   "R": 0.875,
+   "R_cov": 0.875,
+   "F1": 0.903
+  },
+  "loss": {
+   "pred": 37,
+   "pred_cov": 33,
+   "tp_cov": 29,
+   "gold": 36,
+   "found": 29,
+   "gold_cov": 36,
+   "found_cov": 29,
+   "P": 0.879,
+   "R": 0.806,
+   "R_cov": 0.806,
+   "F1": 0.841
+  },
+  "mv": {
+   "pred": 229,
+   "pred_cov": 150,
+   "tp_cov": 90,
+   "gold": 115,
+   "found": 91,
+   "gold_cov": 114,
+   "found_cov": 90,
+   "P": 0.6,
+   "R": 0.791,
+   "R_cov": 0.789,
+   "F1": 0.682
+  },
+  "oob": {
+   "pred": 139,
+   "pred_cov": 96,
+   "tp_cov": 71,
+   "gold": 99,
+   "found": 79,
+   "gold_cov": 91,
+   "found_cov": 71,
+   "P": 0.74,
+   "R": 0.798,
+   "R_cov": 0.78,
+   "F1": 0.768
+  },
+  "ord": {
+   "pred": 224,
+   "pred_cov": 198,
+   "tp_cov": 113,
+   "gold": 116,
+   "found": 113,
+   "gold_cov": 116,
+   "found_cov": 113,
+   "P": 0.571,
+   "R": 0.974,
+   "R_cov": 0.974,
+   "F1": 0.72
+  },
+  "pos": {
+   "pred": 224,
+   "pred_cov": 182,
+   "tp_cov": 107,
+   "gold": 131,
+   "found": 107,
+   "gold_cov": 131,
+   "found_cov": 107,
+   "P": 0.588,
+   "R": 0.817,
+   "R_cov": 0.817,
+   "F1": 0.684
+  },
+  "ud": {
+   "pred": 28,
+   "pred_cov": 26,
+   "tp_cov": 20,
+   "gold": 37,
+   "found": 20,
+   "gold_cov": 37,
+   "found_cov": 20,
+   "P": 0.769,
+   "R": 0.541,
+   "R_cov": 0.541,
+   "F1": 0.635
+  },
+  "x": {
+   "pred": 22,
+   "pred_cov": 22,
+   "tp_cov": 10,
+   "gold": 32,
+   "found": 10,
+   "gold_cov": 32,
+   "found_cov": 10,
+   "P": 0.455,
+   "R": 0.312,
+   "R_cov": 0.312,
+   "F1": 0.37
+  }
+ },
+ "by_slice": {
+  "jm54_a": {
+   "pred": 384,
+   "pred_cov": 206,
+   "tp_cov": 148,
+   "gold": 196,
+   "found": 157,
+   "gold_cov": 187,
+   "found_cov": 148,
+   "P": 0.718,
+   "R": 0.801,
+   "R_cov": 0.791,
+   "F1": 0.757
+  },
+  "kirby1": {
+   "pred": 327,
+   "pred_cov": 327,
+   "tp_cov": 204,
+   "gold": 253,
+   "found": 204,
+   "gold_cov": 253,
+   "found_cov": 204,
+   "P": 0.624,
+   "R": 0.806,
+   "R_cov": 0.806,
+   "F1": 0.703
+  },
+  "prasad": {
+   "pred": 413,
+   "pred_cov": 353,
+   "tp_cov": 220,
+   "gold": 263,
+   "found": 220,
+   "gold_cov": 263,
+   "found_cov": 220,
+   "P": 0.623,
+   "R": 0.837,
+   "R_cov": 0.837,
+   "F1": 0.714
+  }
+ },
+ "fields": {
+  "closed": {
+   "b": {
+    "agree": 554,
+    "disagree": 27
+   },
+   "c": {
+    "agree": 448,
+    "disagree": 133
+   },
+   "act": {
+    "agree": 102,
+    "disagree": 11
+   },
+   "sd": {
+    "agree": 389,
+    "extra": 17,
+    "disagree": 1
+   },
+   "dq": {
+    "agree": 231,
+    "missing": 85,
+    "extra": 9,
+    "disagree": 8
+   },
+   "rel": {
+    "agree": 180,
+    "disagree": 21,
+    "extra": 40
+   },
+   "ocr": {
+    "extra": 22,
+    "agree": 31,
+    "missing": 10
+   },
+   "out": {
+    "agree": 40,
+    "disagree": 20,
+    "missing": 1
+   },
+   "tac": {
+    "agree": 18,
+    "missing": 17,
+    "disagree": 13,
+    "extra": 2
+   },
+   "kind": {
+    "agree": 62,
+    "disagree": 10,
+    "missing": 16,
+    "extra": 1
+   },
+   "ev": {
+    "agree": 8,
+    "disagree": 1
+   },
+   "obj": {
+    "agree": 23,
+    "disagree": 2
+   },
+   "eff": {
+    "agree": 30,
+    "disagree": 3,
+    "missing": 1
+   },
+   "post": {
+    "agree": 30,
+    "disagree": 3,
+    "missing": 8,
+    "extra": 5
+   },
+   "cat": {
+    "agree": 26,
+    "disagree": 3
+   },
+   "nq": {
+    "agree": 52,
+    "extra": 14,
+    "missing": 5
+   },
+   "item": {
+    "agree": 26,
+    "disagree": 2
+   },
+   "how": {
+    "agree": 26,
+    "disagree": 2
+   },
+   "mode": {
+    "extra": 3,
+    "missing": 9,
+    "agree": 10
+   },
+   "of": {
+    "extra": 1,
+    "agree": 1
+   }
+  },
+  "confusion": {
+   "ocr": [
+    [
+     "-",
+     "1",
+     22
+    ],
+    [
+     "1",
+     "-",
+     10
+    ]
+   ],
+   "act": [
+    [
+     "hold",
+     "occupy",
+     2
+    ],
+    [
+     "attack",
+     "occupy",
+     1
+    ],
+    [
+     "move",
+     "occupy",
+     1
+    ],
+    [
+     "delay",
+     "hold",
+     1
+    ],
+    [
+     "reinforce",
+     "move",
+     1
+    ],
+    [
+     "withdraw",
+     "hold",
+     1
+    ],
+    [
+     "rest",
+     "hold",
+     1
+    ],
+    [
+     "pursue",
+     "move",
+     1
+    ],
+    [
+     "block",
+     "attack",
+     1
+    ],
+    [
+     "repair",
+     "occupy",
+     1
+    ]
+   ],
+   "c": [
+    [
+     "h",
+     "m",
+     105
+    ],
+    [
+     "m",
+     "h",
+     23
+    ],
+    [
+     "m",
+     "l",
+     4
+    ],
+    [
+     "h",
+     "l",
+     1
+    ]
+   ],
+   "rel": [
+    [
+     "-",
+     "at",
+     13
+    ],
+    [
+     "-",
+     "in_area",
+     8
+    ],
+    [
+     "-",
+     "along",
+     7
+    ],
+    [
+     "-",
+     "near",
+     5
+    ],
+    [
+     "-",
+     "toward",
+     3
+    ],
+    [
+     "-",
+     "north_of",
+     2
+    ],
+    [
+     "at",
+     "along",
+     2
+    ],
+    [
+     "-",
+     "east_of",
+     2
+    ],
+    [
+     "in_area",
+     "at",
+     2
+    ],
+    [
+     "part_of",
+     "composed_of",
+     2
+    ],
+    [
+     "north_of",
+     "along",
+     1
+    ],
+    [
+     "at",
+     "north_of",
+     1
+    ],
+    [
+     "at",
+     "east_of",
+     1
+    ],
+    [
+     "attached",
+     "part_of",
+     1
+    ],
+    [
+     "under_command",
+     "part_of",
+     1
+    ],
+    [
+     "at",
+     "near",
+     1
+    ],
+    [
+     "at",
+     "west_of",
+     1
+    ],
+    [
+     "support",
+     "attached",
+     1
+    ],
+    [
+     "at",
+     "in_area",
+     1
+    ],
+    [
+     "between",
+     "in_area",
+     1
+    ],
+    [
+     "west_of",
+     "along",
+     1
+    ],
+    [
+     "near",
+     "at",
+     1
+    ],
+    [
+     "same_as",
+     "under_command",
+     1
+    ],
+    [
+     "toward",
+     "at",
+     1
+    ],
+    [
+     "near",
+     "in_area",
+     1
+    ]
+   ],
+   "dq": [
+    [
+     "ctx",
+     "-",
+     80
+    ],
+    [
+     "-",
+     "ctx",
+     9
+    ],
+    [
+     "ctx",
+     "ocr",
+     5
+    ],
+    [
+     "ocr",
+     "-",
+     5
+    ],
+    [
+     "ocr",
+     "ctx",
+     3
+    ]
+   ],
+   "sd": [
+    [
+     "-",
+     "C",
+     17
+    ],
+    [
+     "C",
+     "J",
+     1
+    ]
+   ],
+   "post": [
+    [
+     "rearguard",
+     "-",
+     3
+    ],
+    [
+     "-",
+     "cover",
+     3
+    ],
+    [
+     "defend",
+     "cover",
+     2
+    ],
+    [
+     "cover",
+     "-",
+     1
+    ],
+    [
+     "defend",
+     "-",
+     1
+    ],
+    [
+     "attack",
+     "-",
+     1
+    ],
+    [
+     "reserve",
+     "-",
+     1
+    ],
+    [
+     "outpost",
+     "defend",
+     1
+    ],
+    [
+     "-",
+     "garrison",
+     1
+    ],
+    [
+     "harbour",
+     "-",
+     1
+    ],
+    [
+     "-",
+     "defend",
+     1
+    ]
+   ],
+   "eff": [
+    [
+     "morale",
+     "damage",
+     1
+    ],
+    [
+     "intact",
+     "captured_intact",
+     1
+    ],
+    [
+     "blown",
+     "repaired",
+     1
+    ],
+    [
+     "none_stated",
+     "-",
+     1
+    ]
+   ],
+   "tac": [
+    [
+     "pursuit",
+     "-",
+     6
+    ],
+    [
+     "tank",
+     "-",
+     5
+    ],
+    [
+     "close",
+     "-",
+     4
+    ],
+    [
+     "env",
+     "-",
+     3
+    ],
+    [
+     "arty",
+     "-",
+     3
+    ],
+    [
+     "surprise",
+     "-",
+     2
+    ],
+    [
+     "inf_follow",
+     "-",
+     2
+    ],
+    [
+     "-",
+     "frontal",
+     2
+    ],
+    [
+     "at",
+     "-",
+     1
+    ],
+    [
+     "demo_fail",
+     "-",
+     1
+    ],
+    [
+     "-",
+     "inf_follow",
+     1
+    ],
+    [
+     "night,pursuit",
+     "-",
+     1
+    ],
+    [
+     "comms_fail",
+     "-",
+     1
+    ],
+    [
+     "-",
+     "ambush",
+     1
+    ],
+    [
+     "infil",
+     "-",
+     1
+    ],
+    [
+     "-",
+     "mortar",
+     1
+    ],
+    [
+     "-",
+     "arty",
+     1
+    ],
+    [
+     "demo",
+     "-",
+     1
+    ],
+    [
+     "infil,env,counterattack,close",
+     "-",
+     1
+    ],
+    [
+     "counterattack",
+     "-",
+     1
+    ],
+    [
+     "-",
+     "env",
+     1
+    ],
+    [
+     "tank,env",
+     "-",
+     1
+    ],
+    [
+     "-",
+     "tank",
+     1
+    ],
+    [
+     "ambush,demo,tank,air",
+     "-",
+     1
+    ]
+   ],
+   "out": [
+    [
+     "halted",
+     "held",
+     2
+    ],
+    [
+     "withdrew",
+     "overrun",
+     2
+    ],
+    [
+     "withdrew",
+     "dispersed",
+     2
+    ],
+    [
+     "overrun",
+     "halted",
+     1
+    ],
+    [
+     "held",
+     "withdrew",
+     1
+    ],
+    [
+     "dispersed",
+     "overrun",
+     1
+    ],
+    [
+     "overrun",
+     "unclear",
+     1
+    ],
+    [
+     "overrun",
+     "dispersed",
+     1
+    ],
+    [
+     "withdrew",
+     "unclear",
+     1
+    ],
+    [
+     "broke_contact",
+     "held",
+     1
+    ],
+    [
+     "unclear",
+     "overrun",
+     1
+    ],
+    [
+     "withdrew",
+     "surrounded",
+     1
+    ],
+    [
+     "withdrew",
+     "held",
+     1
+    ],
+    [
+     "held",
+     "surrounded",
+     1
+    ],
+    [
+     "held",
+     "att_withdrew",
+     1
+    ],
+    [
+     "overrun",
+     "surrounded",
+     1
+    ],
+    [
+     "unclear",
+     "-",
+     1
+    ],
+    [
+     "att_ambushed",
+     "unclear",
+     1
+    ]
+   ],
+   "nq": [
+    [
+     "-",
+     "exact",
+     14
+    ],
+    [
+     "all",
+     "-",
+     3
+    ],
+    [
+     "at_least",
+     "-",
+     1
+    ],
+    [
+     "most",
+     "-",
+     1
+    ]
+   ],
+   "how": [
+    [
+     "damaged",
+     "disabled",
+     1
+    ],
+    [
+     "knocked_out",
+     "disabled",
+     1
+    ]
+   ],
+   "mode": [
+    [
+     "foot",
+     "-",
+     4
+    ],
+    [
+     "-",
+     "foot",
+     2
+    ],
+    [
+     "sea",
+     "-",
+     2
+    ],
+    [
+     "mt",
+     "-",
+     2
+    ],
+    [
+     "-",
+     "bicycle",
+     1
+    ],
+    [
+     "boat",
+     "-",
+     1
+    ]
+   ],
+   "item": [
+    [
+     "gun_field",
+     "gun",
+     1
+    ],
+    [
+     "stores",
+     "weapon",
+     1
+    ]
+   ],
+   "b": [
+    [
+     "estimated",
+     "stated",
+     11
+    ],
+    [
+     "stated",
+     "approx",
+     7
+    ],
+    [
+     "quoted",
+     "stated",
+     3
+    ],
+    [
+     "stated",
+     "quoted",
+     2
+    ],
+    [
+     "stated",
+     "claimed",
+     2
+    ],
+    [
+     "claimed",
+     "approx",
+     1
+    ],
+    [
+     "estimated",
+     "approx",
+     1
+    ]
+   ],
+   "kind": [
+    [
+     "advance",
+     "-",
+     13
+    ],
+    [
+     "withdraw",
+     "redeploy",
+     5
+    ],
+    [
+     "pursue",
+     "advance",
+     4
+    ],
+    [
+     "reinforce",
+     "landing",
+     1
+    ],
+    [
+     "landing",
+     "-",
+     1
+    ],
+    [
+     "reinforce",
+     "-",
+     1
+    ],
+    [
+     "-",
+     "redeploy",
+     1
+    ],
+    [
+     "pursue",
+     "-",
+     1
+    ]
+   ],
+   "obj": [
+    [
+     "stores",
+     "airfield",
+     1
+    ],
+    [
+     "stores",
+     "installation",
+     1
+    ]
+   ],
+   "of": [
+    [
+     "-",
+     "men",
+     1
+    ]
+   ],
+   "cat": [
+    [
+     "killed",
+     "dead_or_ineffective",
+     1
+    ],
+    [
+     "destroyed",
+     "casualties",
+     1
+    ],
+    [
+     "missing",
+     "dead_or_ineffective",
+     1
+    ]
+   ],
+   "ev": [
+    [
+     "assumed",
+     "relieved",
+     1
+    ]
+   ]
+  },
+  "tac_jaccard": 0.782,
+  "numbers": {
+   "n": {
+    "exact": 31
+   },
+   "tanks": {
+    "exact": 3
+   },
+   "off": {
+    "exact": 2,
+    "missing": 2
+   },
+   "ors": {
+    "exact": 3,
+    "missing": 1
+   },
+   "all": {
+    "exact": 3,
+    "missing": 2
+   },
+   "lost": {
+    "missing": 1
+   },
+   "ac": {
+    "wrong": 2,
+    "extra": 1
+   },
+   "men": {
+    "exact": 2,
+    "extra": 2
+   },
+   "guns": {
+    "exact": 1
+   }
+  },
+  "names": {
+   "pl": {
+    "exact": 197,
+    "fuzzy": 48,
+    "extra": 29,
+    "missing": 5,
+    "wrong": 20
+   },
+   "to": {
+    "exact": 144,
+    "wrong": 14,
+    "fuzzy": 16,
+    "missing": 7,
+    "extra": 5
+   },
+   "by": {
+    "exact": 92,
+    "extra": 10,
+    "wrong": 1,
+    "missing": 7,
+    "fuzzy": 7
+   },
+   "until": {
+    "exact": 18,
+    "missing": 2,
+    "fuzzy": 1,
+    "extra": 3
+   },
+   "u": {
+    "exact": 296,
+    "wrong": 32,
+    "fuzzy": 37,
+    "extra": 3
+   },
+   "par": {
+    "fuzzy": 8,
+    "exact": 63,
+    "wrong": 8
+   },
+   "t": {
+    "exact": 57,
+    "fuzzy": 35,
+    "extra": 17,
+    "missing": 17,
+    "wrong": 4
+   },
+   "via": {
+    "extra": 19,
+    "fuzzy": 4,
+    "exact": 18,
+    "wrong": 1,
+    "missing": 3
+   },
+   "att": {
+    "exact": 44,
+    "fuzzy": 10,
+    "wrong": 3,
+    "missing": 4
+   },
+   "def": {
+    "exact": 41,
+    "extra": 1,
+    "fuzzy": 9,
+    "wrong": 8,
+    "missing": 1
+   },
+   "fr": {
+    "exact": 16,
+    "missing": 8,
+    "extra": 3
+   },
+   "who": {
+    "exact": 8,
+    "fuzzy": 1
+   },
+   "pu": {
+    "extra": 23,
+    "missing": 10,
+    "exact": 14,
+    "fuzzy": 1
+   },
+   "tgt": {
+    "exact": 8,
+    "fuzzy": 1
+   },
+   "kind": {
+    "wrong": 2,
+    "exact": 8
+   },
+   "strw": {
+    "fuzzy": 2,
+    "missing": 7
+   },
+   "t_end": {
+    "missing": 6,
+    "fuzzy": 1
+   },
+   "dist": {
+    "exact": 3,
+    "missing": 3
+   },
+   "arr": {
+    "exact": 1,
+    "missing": 7
+   },
+   "loc": {
+    "missing": 3
+   },
+   "grid": {
+    "exact": 1
+   }
+  },
+  "other": {
+   "d": {
+    "exact": 402,
+    "missing": 74,
+    "extra": 3,
+    "wrong": 2
+   },
+   "e_link": {
+    "exact": 19,
+    "wrong": 3,
+    "extra": 3,
+    "missing": 5
+   }
+  },
+  "s_jaccard": 0.837
+ },
+ "with_leaked": {
+  "total": {
+   "pred": 1124,
+   "pred_cov": 886,
+   "tp_cov": 572,
+   "gold": 712,
+   "found": 581,
+   "gold_cov": 703,
+   "found_cov": 572,
+   "P": 0.646,
+   "R": 0.816,
+   "R_cov": 0.814,
+   "F1": 0.721,
+   "found_other_type": 71,
+   "R_any_type": 0.916
+  },
+  "by_type": {
+   "air": {
+    "pred": 25,
+    "pred_cov": 20,
+    "tp_cov": 9,
+    "gold": 10,
+    "found": 9,
+    "gold_cov": 10,
+    "found_cov": 9,
+    "P": 0.45,
+    "R": 0.9,
+    "R_cov": 0.9,
+    "F1": 0.6
+   },
+   "cmd": {
+    "pred": 12,
+    "pred_cov": 12,
+    "tp_cov": 9,
+    "gold": 10,
+    "found": 9,
+    "gold_cov": 10,
+    "found_cov": 9,
+    "P": 0.75,
+    "R": 0.9,
+    "R_cov": 0.9,
+    "F1": 0.818
+   },
+   "dem": {
+    "pred": 45,
+    "pred_cov": 39,
+    "tp_cov": 25,
+    "gold": 29,
+    "found": 25,
+    "gold_cov": 29,
+    "found_cov": 25,
+    "P": 0.641,
+    "R": 0.862,
+    "R_cov": 0.862,
+    "F1": 0.735
+   },
+   "eng": {
+    "pred": 104,
+    "pred_cov": 78,
+    "tp_cov": 61,
+    "gold": 65,
+    "found": 61,
+    "gold_cov": 65,
+    "found_cov": 61,
+    "P": 0.782,
+    "R": 0.938,
+    "R_cov": 0.938,
+    "F1": 0.853
+   },
+   "eq": {
+    "pred": 35,
+    "pred_cov": 30,
+    "tp_cov": 28,
+    "gold": 32,
+    "found": 28,
+    "gold_cov": 32,
+    "found_cov": 28,
+    "P": 0.933,
+    "R": 0.875,
+    "R_cov": 0.875,
+    "F1": 0.903
+   },
+   "loss": {
+    "pred": 37,
+    "pred_cov": 33,
+    "tp_cov": 29,
+    "gold": 36,
+    "found": 29,
+    "gold_cov": 36,
+    "found_cov": 29,
+    "P": 0.879,
+    "R": 0.806,
+    "R_cov": 0.806,
+    "F1": 0.841
+   },
+   "mv": {
+    "pred": 229,
+    "pred_cov": 150,
+    "tp_cov": 90,
+    "gold": 115,
+    "found": 91,
+    "gold_cov": 114,
+    "found_cov": 90,
+    "P": 0.6,
+    "R": 0.791,
+    "R_cov": 0.789,
+    "F1": 0.682
+   },
+   "oob": {
+    "pred": 139,
+    "pred_cov": 96,
+    "tp_cov": 71,
+    "gold": 99,
+    "found": 79,
+    "gold_cov": 91,
+    "found_cov": 71,
+    "P": 0.74,
+    "R": 0.798,
+    "R_cov": 0.78,
+    "F1": 0.768
+   },
+   "ord": {
+    "pred": 224,
+    "pred_cov": 198,
+    "tp_cov": 113,
+    "gold": 116,
+    "found": 113,
+    "gold_cov": 116,
+    "found_cov": 113,
+    "P": 0.571,
+    "R": 0.974,
+    "R_cov": 0.974,
+    "F1": 0.72
+   },
+   "pos": {
+    "pred": 224,
+    "pred_cov": 182,
+    "tp_cov": 107,
+    "gold": 131,
+    "found": 107,
+    "gold_cov": 131,
+    "found_cov": 107,
+    "P": 0.588,
+    "R": 0.817,
+    "R_cov": 0.817,
+    "F1": 0.684
+   },
+   "ud": {
+    "pred": 28,
+    "pred_cov": 26,
+    "tp_cov": 20,
+    "gold": 37,
+    "found": 20,
+    "gold_cov": 37,
+    "found_cov": 20,
+    "P": 0.769,
+    "R": 0.541,
+    "R_cov": 0.541,
+    "F1": 0.635
+   },
+   "x": {
+    "pred": 22,
+    "pred_cov": 22,
+    "tp_cov": 10,
+    "gold": 32,
+    "found": 10,
+    "gold_cov": 32,
+    "found_cov": 10,
+    "P": 0.455,
+    "R": 0.312,
+    "R_cov": 0.312,
+    "F1": 0.37
+   }
+  },
+  "by_slice": {
+   "jm54_a": {
+    "pred": 384,
+    "pred_cov": 206,
+    "tp_cov": 148,
+    "gold": 196,
+    "found": 157,
+    "gold_cov": 187,
+    "found_cov": 148,
+    "P": 0.718,
+    "R": 0.801,
+    "R_cov": 0.791,
+    "F1": 0.757
+   },
+   "kirby1": {
+    "pred": 327,
+    "pred_cov": 327,
+    "tp_cov": 204,
+    "gold": 253,
+    "found": 204,
+    "gold_cov": 253,
+    "found_cov": 204,
+    "P": 0.624,
+    "R": 0.806,
+    "R_cov": 0.806,
+    "F1": 0.703
+   },
+   "prasad": {
+    "pred": 413,
+    "pred_cov": 353,
+    "tp_cov": 220,
+    "gold": 263,
+    "found": 220,
+    "gold_cov": 263,
+    "found_cov": 220,
+    "P": 0.623,
+    "R": 0.837,
+    "R_cov": 0.837,
+    "F1": 0.714
+   }
+  },
+  "excluded_gold": 0,
+  "excluded_pred": 0,
+  "leak_sentences": {
+   "kirby1": [
+    5209,
+    5210,
+    5211,
+    5212,
+    5213,
+    5218,
+    5220,
+    5228,
+    5229,
+    5231,
+    5240,
+    5252,
+    5260,
+    5263,
+    5264,
+    5270,
+    5271,
+    5279,
+    5280,
+    5308,
+    5312,
+    5325
+   ],
+   "prasad": [
+    4409
+   ],
+   "perc": [
+    2422,
+    2530
+   ],
+   "jm54": [
+    520,
+    521,
+    522,
+    525,
+    526,
+    527,
+    528,
+    531
+   ]
+  },
+  "instructions": "INSTRUCTIONS_v0.2.md"
+ },
+ "type_confusion": [
+  [
+   "mv",
+   "pos",
+   14
+  ],
+  [
+   "pos",
+   "ord",
+   10
+  ],
+  [
+   "oob",
+   "ord",
+   8
+  ],
+  [
+   "mv",
+   "ord",
+   6
+  ],
+  [
+   "pos",
+   "mv",
+   3
+  ],
+  [
+   "pos",
+   "cmd",
+   2
+  ],
+  [
+   "ud",
+   "oob",
+   2
+  ],
+  [
+   "x",
+   "pos",
+   2
+  ],
+  [
+   "loss",
+   "eng",
+   2
+  ],
+  [
+   "x",
+   "mv",
+   2
+  ],
+  [
+   "x",
+   "dem",
+   2
+  ],
+  [
+   "ud",
+   "pos",
+   2
+  ],
+  [
+   "x",
+   "ud",
+   1
+  ],
+  [
+   "loss",
+   "pos",
+   1
+  ],
+  [
+   "pos",
+   "eng",
+   1
+  ],
+  [
+   "loss",
+   "ud",
+   1
+  ],
+  [
+   "eng",
+   "mv",
+   1
+  ],
+  [
+   "eq",
+   "ord",
+   1
+  ],
+  [
+   "x",
+   "loss",
+   1
+  ],
+  [
+   "oob",
+   "x",
+   1
+  ],
+  [
+   "oob",
+   "pos",
+   1
+  ],
+  [
+   "eng",
+   "pos",
+   1
+  ],
+  [
+   "x",
+   "oob",
+   1
+  ],
+  [
+   "x",
+   "ord",
+   1
+  ],
+  [
+   "ud",
+   "eng",
+   1
+  ],
+  [
+   "dem",
+   "pos",
+   1
+  ],
+  [
+   "ord",
+   "mv",
+   1
+  ],
+  [
+   "eng",
+   "loss",
+   1
+  ]
+ ],
+ "run": "sonnet-v0.2",
+ "files": {
+  "kirby1": {
+   "present": true,
+   "records": 327,
+   "unparsable": 0
+  },
+  "prasad": {
+   "present": true,
+   "records": 413,
+   "unparsable": 0
+  },
+  "perc": {
+   "present": false
+  },
+  "wig11": {
+   "present": false
+  },
+  "jm54_a": {
+   "present": true,
+   "records": 384,
+   "unparsable": 0
+  },
+  "jm54_bc": {
+   "present": false
+  }
+ },
+ "validation": {
+  "kirby1": {
+   "records": 327,
+   "errors": 0,
+   "warnings": 4,
+   "kinds": {
+    "WARN json": 4
+   }
+  },
+  "prasad": {
+   "records": 413,
+   "errors": 0,
+   "warnings": 0,
+   "kinds": {}
+  },
+  "jm54_a": {
+   "records": 384,
+   "errors": 0,
+   "warnings": 0,
+   "kinds": {}
+  }
+ },
+ "params": {
+  "SENT_TOL": 2,
+  "NAME_GATE": 0.35,
+  "NAME_FUZZY": 0.6
+ }
+}

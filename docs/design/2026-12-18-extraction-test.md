@@ -291,3 +291,72 @@ Round-1 output rescored against gold v1, as a baseline for round 2 (scratch run,
 - `extract/INSTRUCTIONS_v0.2.md` (v0.1 kept as `INSTRUCTIONS_v0.md`): type decision table with "not this" column, `x` restricted, grain and exclusions, the `dq` rules, and rulings on the 12 recurring ambiguities from round 1 (one-sided `eng`; OCR days and night dates; Percival's "I"; plan/order vs move; ids and fights across chunk boundaries; claims and `e` links; captions; heading date ranges; equipment lists and items; `n` on `ud` and `pl` on `mv`; captured-equipment lists; `src` vs chunk id).
 - Its 39 worked-example records come from Kirby s5209–5325 (Muar), Prasad s4409, Percival s2422 and s2530, and JM-54 s520–531 (Jitra). These were segmented with `seg.py`, so they carry real sentence numbers. All pass `check.py` with 0 warnings, and none cites a sentence that any gold record cites or that lies in a slice. `score.py --instructions extract/INSTRUCTIONS_v0.2.md` therefore excludes 0 gold and 0 predictions.
 - `extract/runs/BRIEF_v0.2.md`: the template prompt for a run, with placeholders for the model, input files, output file and run name. It covers the blind rules, chunk-at-a-time writing, the `check.py` fix loop and the return format, and it includes the round-2 slice table.
+
+## 9. Round 2: Haiku vs Sonnet on instructions v0.2
+
+**Runs.**
+- `runs/haiku-v0.2/`: all six slices.
+- `runs/sonnet-v0.2/`: kirby1, prasad and jm54_a.
+- `runs/haiku-v0.2-same3/`: Haiku rescored on Sonnet's three slices only.
+
+All scores are against gold v1 (846 records), with no example leaks.
+The blind adjudication is in `runs/compare-v0.2/`: 40 unmatched predictions and 25 missed gold records per run, labelled without knowing the run.
+
+### Headline, same three slices
+
+| | Haiku | Sonnet |
+|---|---|---|
+| raw P / R | 0.64 / 0.82 | 0.65 / 0.82 |
+| adjudicated P (±≈0.05) | ≈0.77 | ≈0.81 |
+| adjudicated P, counting type-convention disputes as correct | ≈0.85 | ≈0.86 |
+| hallucinated facts in sample | 0 / 40 | 0 / 40 |
+| unmatched: true facts the gold lacks | 11 / 40 | 17 / 40 |
+| unmatched: wrong type | 17 / 40 | 8 / 40 |
+| unmatched: duplicates | 6 / 40 | 9 / 40 |
+| check.py warnings left (kirby1) | 45 (paraphrased names) | 4 (checker false positives) |
+| subagent tokens, 3 slices | ≈0.88 M | ≈0.50 M |
+| wall time per slice | 10–16 min | 6–7 min |
+
+Haiku on all six slices: P 0.65, R 0.81.
+
+### Field accuracy on matched pairs (581 pairs each, same slices)
+
+| field | Haiku | Sonnet |
+|---|---|---|
+| d | 0.76 | 0.84 |
+| dq | 0.68 | 0.71 |
+| rel | 0.80 | 0.90 |
+| act | 0.80 | 0.90 |
+| out | 0.47 | 0.66 |
+| post | 0.52 | 0.73 |
+| tac | 0.26 | 0.38 |
+| pu | 0.42 | 0.60 |
+| pl | 0.86 | 0.91 |
+| c | 0.85 | 0.77 |
+| e_link | 0.84 | 0.70 |
+
+The adjudication sample gives the opposite signal. It tags field slips on correct records at 2 of 14 for Haiku and 6 of 19 for Sonnet: unsupported `by` values, and one invented "assumed command" event. That sample is small, while the scorer's comparison covers 581 pairs, so the scorer's comparison is the stronger evidence.
+
+### Reading
+
+- **Fact finding is a tie.** Both models find the same facts at the same rate, and neither invents core facts. True recall is about 0.9 for both: about 40% of "missed" gold turns up under another type.
+- **Sonnet types and fills fields better.** It has half as many type errors. It is more accurate on dates, outcomes, order kinds and posture, and it copies names verbatim.
+- **Haiku is a little more cautious.** It has fewer duplicates and slightly fewer unsupported slot fills. It sets `c` closer to the gold.
+- **Cost.** Sonnet used about 0.57× Haiku's tokens and ran about 2× faster. At a per-token price ratio of about 3×, a Sonnet run costs about 1.7× a Haiku run. For the whole corpus (about 450 chunks), that is about 9–10 M Sonnet tokens against about 16 M Haiku tokens.
+
+### Recommendation
+
+**Use Sonnet with instructions v0.2 for the full-corpus extraction.**
+
+The deciding factor is downstream cost. The game data needs correct dates, outcomes and verbatim unit names: `resolve.py` links facts to units through those names, and the calibration uses the dates and outcomes. Haiku's paraphrased names and its field accuracy, 8–20 points lower, would have to be repaired by hand or by a second pass. Either repair costs more than the price difference.
+
+**Before the full run:**
+1. **Gold conventions.** Make gold v1 follow the v0.2 §4 type table for "arrived/reached" (`pos`) and "was to" (`ord`). Fix the 5 gold errors found here: gold 407, 756, 666 and 778, and the Key `cmd` date.
+2. **check.py false positives.**
+   - Unit-name detection reads "15th Gemas" as a unit.
+   - The OCR-day detection fires on "lost" and on the spaced "1 5 January".
+3. **Instructions v0.3.**
+   - A rule against duplicates: one record per fact, even when a list is restated.
+   - Slot rules: `by` must be named in the cited sentences, and no event may be inferred.
+   - A list ruling to match the gold: split lists into one record per item.
+4. **Spot-check during the full run.** Adjudicate a 40-record sample from every 100 chunks.

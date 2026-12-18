@@ -1,0 +1,436 @@
+{"r":"pos","src":"jm54","s":[751],"u":"combined 5th Division and the ANDO ( ) Detachment","sd":"J","pl":"KUALA KANGSAR","rel":"at","b":"stated","c":"h"}
+{"r":"pos","src":"jm54","s":[751],"u":"main force","pu":"combined 5th Division and the ANDO ( ) Detachment","sd":"J","pl":"BLANGIA vicinity","rel":"in_area","b":"stated","c":"h"}
+{"r":"mv","src":"jm54","s":[751,752],"d":"1941-12-26","t":"2000","u":"a part of the force","pu":"combined 5th Division and the ANDO ( ) Detachment","sd":"J","via":"PERAK River","kind":"advance","b":"stated","c":"h"}
+{"r":"eng","src":"jm54","s":[752],"id":"j1","d":"1941-12-26","t":"2000","att":["a part of the force"],"def":["the remaining enemy force"],"pl":"PERAK River","rel":"at","out":"dispersed","tac":["river"],"b":"stated","c":"h"}
+{"r":"mv","src":"jm54","s":[753],"d":"1941-12-26","dq":"ctx","u":"1st River Crossing Unit of the KAWAMURA Unit","sd":"J","via":"PERAK River","kind":"advance","b":"stated","c":"h","note":"crossing order item a"}
+{"r":"mv","src":"jm54","s":[753,754],"d":"1941-12-26","dq":"ctx","u":"A Heavy Field Artillery Company","sd":"J","via":"PERAK River","kind":"advance","b":"stated","c":"h","note":"crossing order item b"}
+{"r":"mv","src":"jm54","s":[753,754],"d":"1941-12-26","dq":"ctx","u":"1st River Crossing Unit of the 1st Echelon","sd":"J","via":"PERAK River","kind":"advance","b":"stated","c":"h","note":"crossing order item c"}
+{"r":"mv","src":"jm54","s":[753,755],"d":"1941-12-26","dq":"ctx","u":"Headquarters of the Division","sd":"J","via":"PERAK River","kind":"advance","b":"stated","c":"h","note":"crossing order item d; including the signal unit"}
+{"r":"mv","src":"jm54","s":[753,755],"d":"1941-12-26","dq":"ctx","u":"The 2nd River Crossing Unit of the KAWAMURA Unit","sd":"J","via":"PERAK River","kind":"advance","b":"stated","c":"h","note":"crossing order item e"}
+{"r":"mv","src":"jm54","s":[753,755],"d":"1941-12-26","dq":"ctx","u":"Engineer Unit","sd":"J","via":"PERAK River","kind":"advance","b":"stated","c":"h","note":"crossing order item f"}
+{"r":"mv","src":"jm54","s":[753,755],"d":"1941-12-26","dq":"ctx","u":"Artillery Unit","sd":"J","via":"PERAK River","kind":"advance","b":"stated","c":"h","note":"crossing order item g"}
+{"r":"mv","src":"jm54","s":[753,755],"d":"1941-12-26","dq":"ctx","u":"Main force of Medical Unit","sd":"J","via":"PERAK River","kind":"advance","b":"stated","c":"h","note":"crossing order item h"}
+{"r":"mv","src":"jm54","s":[753,755],"d":"1941-12-26","dq":"ctx","u":"2nd Echelon","sd":"J","via":"PERAK River","kind":"advance","b":"stated","c":"h","note":"crossing order item i"}
+{"r":"mv","src":"jm54","s":[753,755],"d":"1941-12-26","dq":"ctx","u":"Engineer Unit for crossing the river","sd":"J","via":"PERAK River","kind":"advance","b":"stated","c":"h","note":"crossing order item j"}
+{"r":"oob","src":"jm54","s":[753,754],"u":"9th Infantry Brigade","sd":"J","par":"1st River Crossing Unit of the KAWAMURA Unit","rel":"part_of","b":"stated","c":"h"}
+{"r":"oob","src":"jm54","s":[753,754],"u":"41st Infantry","sd":"J","par":"1st River Crossing Unit of the KAWAMURA Unit","rel":"part_of","b":"stated","c":"h","note":"printed as 41st Infantry (-III (-10), I (-1company))"}
+{"r":"oob","src":"jm54","s":[753,754],"u":"11th Infantry","sd":"J","par":"1st River Crossing Unit of the KAWAMURA Unit","rel":"part_of","b":"stated","c":"h"}
+{"r":"oob","src":"jm54","s":[753,754],"u":"1st Independent Anti-tank Gun Unit","sd":"J","par":"1st River Crossing Unit of the KAWAMURA Unit","rel":"part_of","b":"stated","c":"h"}
+{"r":"oob","src":"jm54","s":[753,754],"u":"4/5 Cavalry","sd":"J","par":"1st River Crossing Unit of the KAWAMURA Unit","rel":"part_of","b":"stated","c":"h"}
+{"r":"oob","src":"jm54","s":[753,754],"u":"5th Engineer","sd":"J","par":"1st River Crossing Unit of the KAWAMURA Unit","rel":"part_of","b":"stated","c":"h","note":"1 (-2/4 Platoon)"}
+{"r":"oob","src":"jm54","s":[753,754],"u":"Division Signal Unit","sd":"J","par":"1st River Crossing Unit of the KAWAMURA Unit","rel":"part_of","b":"stated","c":"h"}
+{"r":"oob","src":"jm54","s":[753,754],"u":"A part of the March Casualties Collecting Unit","sd":"J","par":"1st River Crossing Unit of the KAWAMURA Unit","rel":"part_of","b":"stated","c":"h"}
+{"r":"oob","src":"jm54","s":[753,754],"u":"A part of the Water Supply and Purification Unit","sd":"J","par":"1st River Crossing Unit of the KAWAMURA Unit","rel":"part_of","b":"stated","c":"h"}
+{"r":"oob","src":"jm54","s":[754,755],"u":"42nd Infantry","sd":"J","par":"1st River Crossing Unit of the 1st Echelon","rel":"part_of","b":"stated","c":"h"}
+{"r":"oob","src":"jm54","s":[754,755],"u":"5th Independent Anti-tank Gun Unit","sd":"J","par":"1st River Crossing Unit of the 1st Echelon","rel":"part_of","b":"stated","c":"h"}
+{"r":"oob","src":"jm54","s":[754,755],"u":"1st Tank Regiment","sd":"J","par":"1st River Crossing Unit of the 1st Echelon","rel":"part_of","b":"stated","c":"h","note":"1 company"}
+{"r":"oob","src":"jm54","s":[754,755],"u":"Division Signal Unit","sd":"J","par":"1st River Crossing Unit of the 1st Echelon","rel":"part_of","b":"stated","c":"h","note":"1 company"}
+{"r":"oob","src":"jm54","s":[754,755],"u":"A part of the March Casualties Collecting Unit","sd":"J","par":"1st River Crossing Unit of the 1st Echelon","rel":"part_of","b":"stated","c":"h"}
+{"r":"oob","src":"jm54","s":[754,755],"u":"A part of the Water Supply and Purification Unit","sd":"J","par":"1st River Crossing Unit of the 1st Echelon","rel":"part_of","b":"stated","c":"h"}
+{"r":"oob","src":"jm54","s":[755],"u":"4 h Independent Anti-tank Gun Unit","sd":"J","par":"Artillery Unit","rel":"part_of","ocr":1,"raw":"4 h","b":"stated","c":"m","note":"printed 4 h Independent Anti-tank Gun Unit 5th Army"}
+{"r":"oob","src":"jm54","s":[755],"u":"3rd Medium Artillery","sd":"J","par":"Artillery Unit","rel":"part_of","b":"stated","c":"h","note":"a part of II (-1 company)"}
+{"r":"oob","src":"jm54","s":[755],"u":"5th Cavalry","sd":"J","par":"2nd Echelon","rel":"part_of","b":"stated","c":"h","note":"-4"}
+{"r":"oob","src":"jm54","s":[755],"u":"6th Tank Regt","sd":"J","par":"2nd Echelon","rel":"part_of","b":"stated","c":"h","note":"1 company"}
+{"r":"oob","src":"jm54","s":[755],"u":"5th Engineer","sd":"J","par":"Engineer Unit for crossing the river","rel":"part_of","b":"stated","c":"h","note":"-2 companies (-2 platoons each)"}
+{"r":"oob","src":"jm54","s":[755],"u":"3rd Engineer/Tank Brigade","sd":"J","par":"Engineer Unit for crossing the river","rel":"part_of","b":"stated","c":"h"}
+{"r":"oob","src":"jm54","s":[755],"u":"23rd Independent Engineers","sd":"J","par":"Engineer Unit for crossing the river","rel":"part_of","b":"stated","c":"h","note":"1 company"}
+{"r":"oob","src":"jm54","s":[755],"u":"21st River Crossing Material company/6th Division","sd":"J","par":"Engineer Unit for crossing the river","rel":"part_of","b":"stated","c":"h"}
+{"r":"pos","src":"jm54","s":[756],"d":"1941-12-27","t":"day break","u":"first advance battalion","sd":"J","pl":"eastern part of BLANGIA","rel":"at","b":"stated","c":"h","note":"without heavy resistance"}
+{"r":"mv","src":"jm54","s":[751,757],"d":"1941-12-27","dq":"ctx","t":"early dawn","u":"combined 5th Division","sd":"J","via":"PERAK River","kind":"advance","b":"stated","c":"h","note":"most line units crossed; most vehicles excluded"}
+{"r":"mv","src":"jm54","s":[751,758],"d":"1941-12-28","u":"division engineering unit","sd":"J","kind":"advance","b":"stated","c":"h","note":"followed the division"}
+{"r":"cmd","src":"jm54","s":[759],"d":"1941-12-28","dq":"ctx","u":"engineer unit of the tank group","sd":"J","who":"commander of the engineer unit of the tank group","ev":"assumed","b":"stated","c":"h","note":"took charge of the river crossing"}
+{"r":"mv","src":"jm54","s":[751,760],"u":"main force of the division","pu":"combined 5th Division","sd":"J","via":"SEWLU, GOVEL, KAMPAR, and TAPAR routes","kind":"pursue","b":"stated","c":"h"}
+{"r":"mv","src":"jm54","s":[762],"u":"KAWAMURA Unit","sd":"J","via":"BATU GAJAH, SEWLU, and KAMPAR routes","kind":"pursue","b":"stated","c":"h"}
+{"r":"eng","src":"jm54","s":[762,763],"id":"j2","d":"1941-12-28","att":["KAWAMURA Unit","a part of the first echelon"],"def":["a powerful enemy with guns"],"pl":"southern part of GOPENG","rel":"in_area","out":"unclear","tac":["env"],"b":"stated","c":"h","note":"first echelon attacked from rear on left side"}
+{"r":"ord","src":"jm54","s":[763],"d":"1941-12-28","dq":"ctx","t":"immediately","by":"The division commander","to":"KAWAMURA Unit","act":"attack","b":"stated","c":"h"}
+{"r":"eng","src":"jm54","s":[764],"id":"j3","d":"1941-12-31","att":["KAWAMURA Unit"],"def":["the enemy"],"out":"held","tac":["frontal"],"b":"stated","c":"h","note":"continual assaults on the 31st; no development"}
+{"r":"ord","src":"jm54","s":[765],"d":"1941-12-31","dq":"ctx","by":"the division commander","to":"one battalion","act":"move","pl":"the KINTA River area","b":"stated","c":"h","note":"one battalion each; purpose: attack the left rear of the enemy"}
+{"r":"ord","src":"jm54","s":[765],"d":"1941-12-31","dq":"ctx","by":"the division commander","to":"one battalion","act":"move","pl":"the woods of the eastern mountain","b":"stated","c":"h","note":"one battalion each; purpose: attack the left rear of the enemy"}
+{"r":"pos","src":"jm54","s":[751,767],"pu":"combined 5th Division","u":"tank unit","sd":"J","pl":"the front line","rel":"at","ocr":1,"raw":"January 1[?]","b":"stated","c":"m","note":"day garbled, so no d"}
+{"r":"eng","src":"jm54","s":[751,767,768,772],"id":"j4","att":["combined 5th Division"],"def":["the enemy"],"out":"withdrew","tac":["tank","arty"],"b":"stated","c":"m","ocr":1,"raw":"January 1[?]","note":"continued attacks through early January until enemy withdrew on night of the 2nd"}
+{"r":"pos","src":"jm54","s":[769],"u":"amphibious unit","sd":"J","pl":"TELOK ANSON","rel":"at","b":"stated","c":"h","note":"consisting mainly of 11th Infantry Regiment"}
+{"r":"oob","src":"jm54","s":[769],"u":"11th Infantry Regiment","sd":"J","par":"amphibious unit","rel":"part_of","b":"stated","c":"h","note":"mainly"}
+{"r":"mv","src":"jm54","s":[770],"u":"one battalion of the Imperial Guard Division","sd":"J","via":"KINTA River","to":"TELOK ANSON","mode":"boat","kind":"advance","b":"stated","c":"h"}
+{"r":"pos","src":"jm54","s":[769,771],"d":"1942-01-02","t":"dawn","u":"amphibious unit","sd":"J","pl":"TELOK ANSON","rel":"at","b":"stated","c":"h"}
+{"r":"pos","src":"jm54","s":[770,771],"d":"1942-01-02","t":"dawn","u":"one battalion of the Imperial Guard Division","sd":"J","pl":"TELOK ANSON","rel":"at","b":"stated","c":"h"}
+{"r":"mv","src":"jm54","s":[769,771],"d":"1942-01-02","u":"amphibious unit","sd":"J","to":"SUNGEI","kind":"advance","b":"stated","c":"h"}
+{"r":"mv","src":"jm54","s":[770,771],"d":"1942-01-02","u":"one battalion of the Imperial Guard Division","sd":"J","to":"SUNGEI","kind":"advance","b":"stated","c":"h"}
+{"r":"oob","src":"jm54","s":[769,771],"u":"amphibious unit","sd":"J","par":"Colonel WATANABE","rel":"under_command","b":"stated","c":"h"}
+{"r":"oob","src":"jm54","s":[770,771],"u":"one battalion of the Imperial Guard Division","sd":"J","par":"Colonel WATANABE","rel":"under_command","b":"stated","c":"h"}
+{"r":"mv","src":"jm54","s":[772],"d":"1942-01-02","t":"night of the 2nd","u":"the enemy","sd":"C","kind":"withdraw","b":"stated","c":"h","note":"under cover of darkness after several days of assaults"}
+{"r":"ord","src":"jm54","s":[773],"d":"1942-01-02","by":"The division","to":"ANDO Unit (1st echelon)","act":"relieve","b":"stated","c":"h","note":"replace the KAWAMURA Unit"}
+{"r":"ord","src":"jm54","s":[773],"d":"1942-01-02","by":"The division","to":"ANDO Unit (1st echelon)","act":"pursue","b":"stated","c":"h","note":"pursue the defeated enemy"}
+{"r":"pos","src":"jm54","s":[773],"d":"1942-01-02","u":"ANDO Unit (1st echelon)","sd":"J","pl":"the 2nd line","rel":"in_area","post":"reserve","b":"stated","c":"h"}
+{"r":"ord","src":"jm54","s":[778],"d":"1941-12-25","to":"5th division","act":"block","pl":"the enemy retreating route","b":"stated","c":"h","note":"part of division transported by sea; orderer not named"}
+{"r":"pos","src":"jm54","s":[779],"d":"1941-12-26","u":"Watanabe Unit","sd":"J","pl":"LUMUT Harbor on the right bank of lower PERAK River","rel":"at","b":"stated","c":"h","note":"concentrated slowly"}
+{"r":"oob","src":"jm54","s":[780,781],"u":"11th Infantry Regiment","sd":"J","par":"Watanabe Unit","rel":"part_of","b":"stated","c":"h","note":"1st Battalion minus the 1st Company; commander: commander of the 11th Infantry Regiment"}
+{"r":"oob","src":"jm54","s":[781],"u":"8th and 11th Companies, 2nd Battalion","sd":"J","par":"Watanabe Unit","rel":"part_of","b":"stated","c":"h","note":"2nd Battalion minus one machine gun platoon"}
+{"r":"oob","src":"jm54","s":[782],"u":"2nd Independent Anti-tank Gun Company","sd":"J","par":"Watanabe Unit","rel":"part_of","b":"stated","c":"h"}
+{"r":"oob","src":"jm54","s":[782],"u":"9th Company of the 5th Field Artillery Regiment","sd":"J","par":"Watanabe Unit","rel":"part_of","b":"stated","c":"h"}
+{"r":"oob","src":"jm54","s":[782],"u":"5th Engineer Regiment","sd":"J","par":"Watanabe Unit","rel":"part_of","b":"stated","c":"h","note":"one company (minus two platoons) (A)"}
+{"r":"oob","src":"jm54","s":[782],"u":"26th Independent Engineer Regiment","sd":"J","par":"Watanabe Unit","rel":"part_of","b":"stated","c":"h","note":"one company"}
+{"r":"mv","src":"jm54","s":[779,783],"u":"Watanabe Unit","sd":"J","to":"western coast","kind":"redeploy","b":"stated","c":"h"}
+{"r":"mv","src":"jm54","s":[779,784],"d":"1941-12-31","t":"night of December 31st","u":"Watanabe Unit","sd":"J","fr":"LUMUT","to":"KUALA SELANGOR","mode":"boat","kind":"landing","b":"stated","c":"h","note":"then sailed south along the coast"}
+{"r":"mv","src":"jm54","s":[779,785],"d":"1942-01-01","u":"Watanabe Unit","sd":"J","kind":"advance","b":"stated","c":"h","note":"continued to move south"}
+{"r":"air","src":"jm54","s":[779,785,787],"d":"1942-01-01","sd":"C","tgt":"Watanabe Unit","eff":"casualties","b":"stated","c":"h","note":"enemy planes machine-gunned the boats"}
+{"r":"eng","src":"jm54","s":[779,785,786],"id":"j5","d":"1942-01-01","att":["Watanabe Unit"],"def":["enemy planes"],"out":"unclear","b":"stated","c":"h","note":"counterattacked from the boats"}
+{"r":"eq","src":"jm54","s":[787],"e":"j5","d":"1942-01-01","dq":"ctx","u":"","sd":"C","item":"aircraft","n":1,"nq":"exact","how":"destroyed","b":"claimed","c":"h","note":"One enemy plane was shot down"}
+{"r":"loss","src":"jm54","s":[787],"e":"j5","d":"1942-01-01","dq":"ctx","u":"our force","sd":"J","cat":"casualties","b":"stated","c":"h"}
+{"r":"ord","src":"jm54","s":[779,788],"by":"detachment commander","to":"Watanabe Unit","act":"move","pl":"MENINTAM at the mouth of PERUANIGA (TN-?)","ocr":1,"raw":"PERUANIGA (TN-?)","b":"stated","c":"h","note":"decided to land at MENINTAM and wait for further orders from the division"}
+{"r":"eng","src":"jm54","s":[760,789],"id":"j6","d":"1942-01-01","dq":"ctx","t":"at that time","att":["main force of the division"],"def":["the enemy"],"pl":"KAMPAR position","rel":"at","out":"held","b":"stated","c":"h","note":"stubborn enemy resistance"}
+{"r":"ord","src":"jm54","s":[779,790],"by":"the headquarters of the army","to":"Watanabe Unit","act":"move","pl":"SUNGKEI","via":"TELOK ANSON","b":"stated","c":"h","note":"to advance and cut off the retreating enemy"}
+{"r":"mv","src":"jm54","s":[779,791],"u":"Watanabe Unit","sd":"J","to":"TELOK ANSON","kind":"advance","b":"stated","c":"h","note":"upon receiving divisional order"}
+{"r":"pos","src":"jm54","s":[792],"d":"1942-01-02","t":"dawn","u":"Yoshida Detachment","pu":"Imperial Guard Division","sd":"J","pl":"TELOK ANSON","rel":"at","b":"stated","c":"h","note":"entered and secured by surprise attack"}
+{"r":"eng","src":"jm54","s":[792],"id":"j7","d":"1942-01-02","t":"dawn","att":["Yoshida Detachment"],"pl":"TELOK ANSON","rel":"at","tac":["surprise"],"b":"stated","c":"h"}
+{"r":"oob","src":"jm54","s":[793],"d":"1942-01-03","u":"Yoshida Detachment","sd":"J","par":"Watanabe Unit","rel":"under_command","b":"stated","c":"h","note":"this detachment = Watanabe Unit"}
+{"r":"pos","src":"jm54","s":[779,793,794],"d":"1942-01-04","t":"1700","u":"Watanabe Unit","sd":"J","pl":"SUNGKEI","rel":"at","b":"stated","c":"h","note":"advanced into SUNGKEI after bad roads"}
+{"r":"oob","src":"jm54","s":[795],"u":"ICHIKAWA Battalion","sd":"J","par":"Watanabe Detachment","rel":"part_of","b":"stated","c":"h","note":"'a part of the detachment'"}
+{"r":"mv","src":"jm54","s":[795],"u":"ICHIKAWA Battalion","sd":"J","via":"SELANGOR","kind":"advance","b":"stated","c":"h","note":"to intercept the retreating enemy"}
+{"r":"mv","src":"jm54","s":[798],"d":"1941-12-26","t":"0940","u":"spearhead of the 4th Regiment of the Imperial Guard Division","sd":"J","via":"PERAK River","kind":"advance","b":"stated","c":"h","note":"keeping pace with the 5th Division; KUALA KANGSAR vicinity"}
+{"r":"pos","src":"jm54","s":[798],"d":"1941-12-28","u":"4th Regiment of the Imperial Guard Division","sd":"J","pl":"IPOH","rel":"at","b":"stated","c":"h"}
+{"r":"eng","src":"jm54","s":[798],"id":"j8","d":"1941-12-28","att":["4th Regiment of the Imperial Guard Division"],"def":["a part of the enemy force"],"pl":"IPOH","rel":"at","out":"dispersed","b":"claimed","c":"h"}
+{"r":"dem","src":"jm54","s":[799],"d":"1941-12-28","dq":"ctx","obj":"airfield","by":"4th Regiment of the Imperial Guard Division","sd":"J","eff":"repaired","b":"stated","c":"h","note":"equipping and maintenance of the airfield; place not stated"}
+{"r":"oob","src":"jm54","s":[800],"u":"Yoshida Detachment","sd":"J","par":"Imperial Guard Division","rel":"formed","b":"stated","c":"h","note":"3rd Battalion of the 4th Infantry Regiment of the Imperial Guard"}
+{"r":"mv","src":"jm54","s":[800],"d":"1942-01-01","u":"Yoshida Detachment","sd":"J","fr":"IPOH","kind":"advance","b":"stated","c":"h","note":"started from IPOH to cooperate with 5th Division"}
+{"r":"mv","src":"jm54","s":[800,801],"d":"1942-01-02","u":"main force of the WATANABE Detachment","sd":"J","to":"TELOK ANSON","kind":"advance","b":"stated","c":"h","note":"followed the detachment"}
+{"r":"oob","src":"jm54","s":[802],"d":"1942-01-03","u":"main force of the detachment","sd":"J","par":"Watanabe Detachment Commander","rel":"under_command","b":"stated","c":"h"}
+{"r":"pos","src":"jm54","s":[802],"d":"1942-01-03","u":"main force of the detachment","sd":"J","pl":"SUNGKEI","rel":"at","b":"stated","c":"h","note":"entered by breaking through enemy retreating routes"}
+{"r":"mv","src":"jm54","s":[802,803],"d":"1942-01-06","u":"Watanabe Detachment","sd":"J","kind":"redeploy","b":"stated","c":"h","note":"returned to its former disposition"}
+{"r":"pos","src":"jm54","s":[809],"d":"1942-01-04","t":"1900","u":"Ando Unit","sd":"J","pl":"SUNGKEI","rel":"at","b":"stated","c":"h"}
+{"r":"mv","src":"jm54","s":[809],"d":"1942-01-04","u":"Ando Unit","sd":"J","via":"TAPAR and BIDOR","kind":"advance","b":"stated","c":"h"}
+{"r":"dem","src":"jm54","s":[809],"d":"1942-01-04","obj":"road","pl":"various places","by":"Ando Unit","sd":"J","eff":"repaired","b":"stated","c":"h"}
+{"r":"dem","src":"jm54","s":[809],"d":"1942-01-04","obj":"bridge","pl":"various places","by":"Ando Unit","sd":"J","eff":"repaired","b":"stated","c":"h"}
+{"r":"pos","src":"jm54","s":[810],"d":"1942-01-04","dq":"ctx","t":"1700","u":"Watanabe Detachment","sd":"J","pl":"western side of the area","rel":"at","b":"stated","c":"h"}
+{"r":"eng","src":"jm54","s":[810],"id":"j9","d":"1942-01-04","dq":"ctx","t":"1700","att":["Watanabe Detachment","Ando Unit"],"def":["the enemy"],"pl":"western side of the area","rel":"in_area","out":"dispersed","b":"claimed","c":"h","note":"joint cooperation"}
+{"r":"pos","src":"jm54","s":[811],"d":"1942-01-05","u":"Ando Unit","sd":"J","pl":"southern side of SUNGKEI River","rel":"at","b":"stated","c":"h"}
+{"r":"pos","src":"jm54","s":[812],"d":"1942-01-05","dq":"ctx","u":"the enemy","sd":"C","pl":"SUNGKEI","rel":"in_area","dist":"10 kilometers","b":"stated","c":"h","note":"positions extended up to 10 km from SUNGKEI"}
+{"r":"mv","src":"jm54","s":[813],"d":"1942-01-05","dq":"ctx","u":"1st line units","sd":"J","mode":"bicycle","kind":"advance","b":"stated","c":"h","note":"all personnel; ignored damaged bridges"}
+{"r":"pos","src":"jm54","s":[815],"d":"1942-01-04","t":"evening","u":"15th Independent Engineer Regiment","sd":"J","pl":"the battle field","rel":"at","b":"stated","c":"h"}
+{"r":"dem","src":"jm54","s":[815],"d":"1942-01-06","t":"1230","obj":"bridge","pl":"up to SUNGKEI","by":"15th Independent Engineer Regiment","sd":"J","eff":"repaired","b":"stated","c":"h","note":"all bridges up to SUNGKEI"}
+{"r":"ud","src":"jm54","s":[818],"d":"1942-01-06","u":"the powerful enemy","sd":"C","guns":10,"nq":"at_least","b":"stated","c":"h","note":"more than ten cannons; stubborn in established positions"}
+{"r":"ord","src":"jm54","s":[810,818],"d":"1942-01-06","t":"evening","by":"detachment commander","to":"Watanabe Detachment","act":"attack","b":"stated","c":"h","note":"prepare for attack"}
+{"r":"ord","src":"jm54","s":[810,818,819],"d":"1942-01-06","t":"tomorrow morning, the 7th, at 0500","by":"detachment commander","to":"Watanabe Detachment","act":"attack","pl":"the present position","until":"7th at 0500","b":"stated","c":"h","note":"sunrise 0730"}
+{"r":"ord","src":"jm54","s":[810,818,820],"d":"1942-01-06","by":"detachment commander","to":"Watanabe Detachment","act":"attack","via":"surprise assault","b":"stated","c":"h","note":"encircle both flanks and destroy the enemy"}
+{"r":"ord","src":"jm54","s":[810,821],"d":"1942-01-06","dq":"ctx","by":"detachment commander","to":"Watanabe Detachment","act":"move","pl":"TANJONG MALIM","b":"stated","c":"h","note":"continue advance"}
+{"r":"ord","src":"jm54","s":[822],"d":"1942-01-06","dq":"ctx","by":"detachment commander","to":"each battalion","act":"attack","pl":"the woods on both sides of the road","b":"stated","c":"h","note":"encircle one flank of the enemy"}
+{"r":"ord","src":"jm54","s":[823],"d":"1942-01-06","dq":"ctx","by":"detachment commander","to":"one infantry battalion and one tank battalion","act":"attack","pl":"TANJONG MALIM","until":"7th at 0500","b":"stated","c":"h","note":"penetrate by surprise attacks in joint action"}
+{"r":"ord","src":"jm54","s":[824],"d":"1942-01-06","dq":"ctx","by":"detachment commander","to":"artillery unit","act":"support","b":"stated","c":"h","note":"less one battalion of field guns and one of 15 cm howitzers; cooperate with infantry and tanks"}
+{"r":"x","src":"jm54","s":[826],"kind":"intel","sd":"C","u":"12th Infantry Brigade","txt":"enemy estimate after battle: 12th Infantry Brigade, 28th Brigade, three artillery regiments, mixed white and Indian units","b":"estimated","c":"m"}
+{"r":"eng","src":"jm54","s":[828],"id":"j10","d":"1942-01-07","dq":"ctx","t":"within three hours from 0500","att":["infantry, tank and engineer units"],"def":["the enemy"],"pl":"the center of the enemy","rel":"at","out":"overrun","tac":["tank","arty"],"b":"claimed","c":"h","note":"penetrated 7 enemy lines to depth of about 6 km"}
+{"r":"pos","src":"jm54","s":[828,829],"d":"1942-01-07","dq":"ctx","t":"0800","u":"infantry, tank and engineer units","sd":"J","pl":"TROLAK","rel":"at","b":"stated","c":"h"}
+{"r":"mv","src":"jm54","s":[830],"d":"1942-01-07","dq":"ctx","u":"flanking battalion","sd":"J","to":"TROLAK","kind":"advance","b":"stated","c":"h","note":"on both sides; almost simultaneously"}
+{"r":"mv","src":"jm54","s":[831],"d":"1942-01-07","dq":"ctx","u":"tank company","sd":"J","via":"SLIM RIVER","to":"SLIM","kind":"advance","b":"stated","c":"h"}
+{"r":"dem","src":"jm54","s":[832],"d":"1942-01-07","dq":"ctx","t":"1330","obj":"bridge","pl":"SLIM RIVER","by":"tank company","sd":"J","eff":"captured_intact","b":"stated","c":"h","note":"secured the bridge"}
+{"r":"eng","src":"jm54","s":[833],"id":"j11","d":"1942-01-07","dq":"ctx","att":["tank company","main force of the detachment"],"def":["the enemy who were cut off from their retreating route"],"out":"surrounded","b":"claimed","c":"h"}
+{"r":"eng","src":"jm54","s":[828,835],"id":"j12","d":"1942-01-07","dq":"ctx","t":"by evening","att":["infantry, tank and engineer units"],"def":["main force of the enemy"],"out":"dispersed","b":"claimed","c":"h","note":"annihilated the main force of the enemy"}
+{"r":"loss","src":"jm54","s":[835],"e":"j12","d":"1942-01-07","dq":"ctx","u":"main force of the enemy","sd":"C","cat":"destroyed","b":"claimed","c":"h"}
+{"r":"eq","src":"jm54","s":[835],"d":"1942-01-07","dq":"ctx","u":"","sd":"C","item":"stores","nq":"many","how":"captured","b":"claimed","c":"h","note":"many war prizes"}
+{"r":"ord","src":"jm54","s":[836],"d":"1942-01-07","t":"evening","by":"the division commander","to":"11th Infantry Regiment","act":"relieve","b":"stated","c":"h","note":"overtake and replace the Ando Detachment"}
+{"r":"ord","src":"jm54","s":[836],"d":"1942-01-07","t":"evening","by":"the division commander","to":"11th Infantry Regiment","act":"pursue","pl":"SLIM RIVER and KUALA KUBU","b":"stated","c":"h","note":"to give the enemy no time to hold TANJONG MALIM positions"}
+{"r":"mv","src":"jm54","s":[839],"d":"1942-01-08","t":"evening","u":"11th Infantry Regiment","sd":"J","kind":"pursue","b":"stated","c":"h","note":"overtook and relieved the Ando Detachment in SLIM vicinity"}
+{"r":"dem","src":"jm54","s":[840],"d":"1942-01-08","obj":"bridge","pl":"southern TANJONG MALIM","sd":"C","eff":"blown","b":"stated","c":"h","note":"found destroyed by the Army"}
+{"r":"pos","src":"jm54","s":[841],"d":"1942-01-08","t":"1600","u":"spearhead of the 11th Regiment","sd":"J","pl":"TANJONG MALIM","rel":"at","b":"stated","c":"h"}
+{"r":"eng","src":"jm54","s":[841,842],"id":"j13","d":"1942-01-08","att":["spearhead of the 11th Regiment"],"def":["a part of the enemy"],"out":"dispersed","b":"claimed","c":"h","note":"defeated part of the enemy who attempted to resist"}
+{"r":"eng","src":"jm54","s":[841,842,843],"id":"j14","d":"1942-01-09","t":"11:15","att":["11th Regiment"],"pl":"KUALA KUBU BALU","rel":"at","b":"stated","c":"m","note":"tabulated fighting locations and times"}
+{"r":"eng","src":"jm54","s":[841,842,843],"id":"j15","d":"1942-01-09","t":"1400","att":["11th Regiment"],"pl":"RASA","rel":"at","b":"stated","c":"m","note":"tabulated fighting locations and times"}
+{"r":"eng","src":"jm54","s":[841,842,843],"id":"j16","d":"1942-01-09","t":"1500","att":["11th Regiment"],"pl":"BATANIKARI","rel":"at","ocr":1,"raw":"BATANIKARI [sic?]","b":"stated","c":"m","note":"tabulated fighting locations and times"}
+{"r":"eng","src":"jm54","s":[841,842,843],"id":"j17","d":"1942-01-09","t":"1500","att":["11th Regiment"],"pl":"WILLIAM","rel":"at","ocr":1,"raw":"WILLIAM [sic?]","b":"stated","c":"m","note":"tabulated fighting locations and times"}
+{"r":"eng","src":"jm54","s":[841,842,843],"id":"j18","d":"1942-01-09","t":"1500","att":["11th Regiment"],"pl":"SEREMDAN","rel":"in_area","ocr":1,"raw":"SEREMDAN [sic?]","b":"stated","c":"m","note":"junction of the southern railroads"}
+{"r":"eng","src":"jm54","s":[841,842,844],"id":"j19","d":"1942-01-09","t":"night of the 9th until the evening of 10th","att":["11th Regiment"],"pl":"RAWANG","rel":"at","b":"stated","c":"m"}
+{"r":"oob","src":"jm54","s":[845],"u":"Ichikawa Detachment","sd":"J","par":"11th Infantry Regiment","rel":"part_of","b":"stated","c":"h","note":"3rd Battalion"}
+{"r":"oob","src":"jm54","s":[845],"u":"Ichikawa Detachment","sd":"J","par":"Watanabe Detachment","rel":"detached","b":"stated","c":"h","note":"separated from the main force"}
+{"r":"mv","src":"jm54","s":[845],"d":"1942-01-11","t":"0600","u":"Ichikawa Detachment","sd":"J","to":"MENINTAM","kind":"landing","b":"stated","c":"h"}
+{"r":"mv","src":"jm54","s":[845],"d":"1942-01-11","u":"Ichikawa Detachment","sd":"J","to":"SELANGOR","kind":"advance","b":"stated","c":"h","note":"to cut off the enemy retreating route"}
+{"r":"pos","src":"jm54","s":[795,846],"d":"1942-01-05","u":"spearhead of the detachment","pu":"Watanabe Detachment","sd":"J","pl":"BANTANG BERJUNTAI","rel":"at","b":"stated","c":"h","note":"about 15 km east of SELANGOR"}
+{"r":"mv","src":"jm54","s":[846],"d":"1942-01-07","t":"evening","u":"spearhead of the detachment","pu":"Watanabe Detachment","sd":"J","via":"SELANGOR River","kind":"advance","b":"stated","c":"h"}
+{"r":"mv","src":"jm54","s":[841,847],"d":"1942-01-10","u":"11th Regiment","sd":"J","via":"RAWANG River","kind":"advance","b":"stated","c":"h","note":"crossed RAWANG River on the evening of the 10th"}
+{"r":"pos","src":"jm54","s":[841,847],"d":"1942-01-10","u":"11th Regiment","sd":"J","pl":"RAWANG","rel":"south_of","dist":"7km","b":"stated","c":"h"}
+{"r":"pos","src":"jm54","s":[841,847],"d":"1942-01-11","t":"1500","u":"11th Regiment","sd":"J","pl":"RAWANG","rel":"at","b":"stated","c":"h"}
+{"r":"pos","src":"jm54","s":[848],"d":"1942-01-11","t":"2000","u":"our army","sd":"J","pl":"KUALA LUMPUR","rel":"at","b":"stated","c":"h","note":"without encountering enemy resistance"}
+{"r":"dem","src":"jm54","s":[849],"d":"1942-01-11","dq":"ctx","obj":"bridge","pl":"KLANG River","sd":"C","eff":"blown","b":"stated","c":"m","note":"bridges of the KLANG River totally destroyed by bombs; actor not named"}
+{"r":"mv","src":"jm54","s":[850],"d":"1942-01-11","dq":"ctx","u":"a part of the army","pu":"our army","sd":"J","kind":"pursue","b":"stated","c":"h","note":"pursued the enemy southward"}
+{"r":"dem","src":"jm54","s":[850],"d":"1942-01-11","dq":"ctx","obj":"bridge","by":"a part of the army","sd":"J","eff":"repaired","b":"stated","c":"h"}
+{"r":"eng","src":"jm54","s":[849,851],"id":"j20","d":"1942-01-11","dq":"ctx","att":["main force"],"def":["the enemy in the city"],"pl":"KUALA LUMPUR","rel":"in_area","out":"dispersed","b":"stated","c":"m","note":"mopped up the enemy in the city"}
+{"r":"mv","src":"jm54","s":[852],"d":"1942-01-07","u":"headquarters of the division","pu":"5th Division","sd":"J","to":"TROLAK","kind":"advance","b":"stated","c":"h"}
+{"r":"mv","src":"jm54","s":[852],"d":"1942-01-08","u":"headquarters of the division","pu":"5th Division","sd":"J","to":"SLIM","kind":"advance","b":"stated","c":"h"}
+{"r":"mv","src":"jm54","s":[852],"d":"1942-01-09","u":"headquarters of the division","pu":"5th Division","sd":"J","to":"TANJONG MALIM","kind":"advance","b":"stated","c":"h"}
+{"r":"mv","src":"jm54","s":[852],"d":"1942-01-10","u":"headquarters of the division","pu":"5th Division","sd":"J","to":"RASA","kind":"advance","b":"stated","c":"h"}
+{"r":"mv","src":"jm54","s":[852],"d":"1942-01-11","u":"headquarters of the division","pu":"5th Division","sd":"J","to":"RAWANG","kind":"advance","b":"stated","c":"h"}
+{"r":"pos","src":"jm54","s":[852],"d":"1942-01-12","t":"morning","u":"headquarters of the division","pu":"5th Division","sd":"J","pl":"KUALA LUMPUR","rel":"at","b":"stated","c":"h"}
+{"r":"pos","src":"jm54","s":[852],"d":"1942-01-12","u":"other forces of the division","pu":"5th Division","sd":"J","pl":"KUALA LUMPUR","rel":"at","b":"stated","c":"h","note":"entered soon after the headquarters"}
+{"r":"eng","src":"jm54","s":[854],"id":"j21","att":["Imperial Guard Division"],"def":["the enemy"],"pl":"narrow pass south of the TROLAK vicinity","rel":"in_area","out":"held","b":"stated","c":"m","note":"enemy stubbornly resisting"}
+{"r":"ord","src":"jm54","s":[856],"by":"The Army","to":"a part of the Imperial Guard Division","act":"occupy","pl":"KUALA LUMPUR","b":"stated","c":"h","note":"to facilitate the next pursuit"}
+{"r":"ord","src":"jm54","s":[857,859],"d":"1942-01-06","by":"The Army","to":"The Army","act":"occupy","pl":"KUALA LUMPUR","b":"stated","c":"h"}
+{"r":"ord","src":"jm54","s":[857,861],"d":"1942-01-06","by":"Imperial Guard Division","to":"their unit","act":"move","pl":"KAJIAN area","via":"SELANGOR and KLANG","b":"stated","c":"h","note":"unit mainly one infantry regiment lacking about one battalion; to cut off retreating route of main enemy force"}
+{"r":"ord","src":"jm54","s":[857,862],"d":"1942-01-06","by":"The Army","to":"remaining force of the division","act":"follow","b":"stated","c":"h","note":"prepared to cooperate with the 5th Division"}
+{"r":"oob","src":"jm54","s":[863],"u":"4th Infantry Regiment of the Imperial Guard Division","sd":"J","par":"KOKUSHI Detachment","rel":"part_of","b":"stated","c":"h","note":"consisting mainly of"}
+{"r":"mv","src":"jm54","s":[863],"d":"1942-01-07","t":"0300","u":"KOKUSHI Detachment","sd":"J","fr":"IPOH","via":"BIDOR and SELANGOR Road","kind":"advance","b":"stated","c":"h"}
+{"r":"pos","src":"jm54","s":[863],"d":"1942-01-07","u":"KOKUSHI Detachment","sd":"J","pl":"SELANGOR","rel":"at","b":"stated","c":"h"}
+{"r":"mv","src":"jm54","s":[865],"d":"1942-01-09","u":"heavy weapon unit","pu":"KOKUSHI Detachment","sd":"J","fr":"MENINTAM","to":"SELANGOR","mode":"boat","kind":"advance","b":"stated","c":"h","note":"arrived on the same day (9th); boats left by Watanabe Detachment"}
+{"r":"ord","src":"jm54","s":[866],"d":"1942-01-09","by":"the KOKUSHI Detachment","to":"a part of the detachment","act":"occupy","pl":"KLANG","via":"sea","b":"stated","c":"h"}
+{"r":"ord","src":"jm54","s":[866],"d":"1942-01-09","by":"the KOKUSHI Detachment","to":"main force","act":"occupy","pl":"KLANG","via":"land","b":"stated","c":"h"}
+{"r":"mv","src":"jm54","s":[867],"d":"1942-01-09","dq":"ctx","t":"1530","u":"22nd Battalion","sd":"J","fr":"SELANGOR","mode":"boat","kind":"advance","b":"stated","c":"h","note":"lacking 2 companies; embarked on ships"}
+{"r":"mv","src":"jm54","s":[868],"d":"1942-01-09","dq":"ctx","u":"main force of the detachment","pu":"KOKUSHI Detachment","sd":"J","via":"coastal road","kind":"advance","b":"stated","c":"h","note":"went south after crossing SELANGOR River"}
+{"r":"eng","src":"jm54","s":[868,869],"id":"j25","d":"1942-01-11","att":["main force of the detachment"],"def":["the enemy"],"pl":"KLANG","rel":"at","out":"dispersed","b":"claimed","c":"h","note":"crushed the enemy equipped with guns and tanks"}
+{"r":"pos","src":"jm54","s":[868,869],"d":"1942-01-11","t":"1200","u":"main force of the detachment","pu":"KOKUSHI Detachment","sd":"J","pl":"KLANG","rel":"at","b":"stated","c":"h"}
+{"r":"mv","src":"jm54","s":[872],"d":"1942-01-10","t":"1730","u":"2nd Battalion","sd":"J","via":"front of PORT SWETTENHAM","mode":"boat","kind":"landing","b":"stated","c":"h","note":"used the sea route; earlier than scheduled; no enemy resistance"}
+{"r":"pos","src":"jm54","s":[872,873],"d":"1942-01-11","t":"2100","u":"2nd Battalion","sd":"J","pl":"KAJIAN","rel":"at","b":"stated","c":"h","note":"strategic point on main road south of KUALA LUMPUR"}
+{"r":"mv","src":"jm54","s":[878],"d":"1941-12-23","u":"one infantry battalion","pu":"WAMI Detachment","sd":"J","fr":"TORENGATA","to":"KUANTAN","kind":"advance","b":"stated","c":"h","note":"advance unit to occupy KUANTAN"}
+{"r":"mv","src":"jm54","s":[878,879],"u":"one infantry battalion","pu":"WAMI Detachment","sd":"J","to":"KEMAMAN","kind":"advance","b":"stated","c":"h"}
+{"r":"mv","src":"jm54","s":[878,879],"u":"one infantry battalion","pu":"WAMI Detachment","sd":"J","to":"northern area of KUANTAN","kind":"advance","b":"stated","c":"h","note":"to prepare for attack on the enemy"}
+{"r":"eng","src":"jm54","s":[878,880],"id":"j22","d":"1941-12-29","att":["WAMI Detachment"],"def":["the enemy"],"tac":["env"],"b":"stated","c":"h","note":"main force committed; assault on left rear of enemy"}
+{"r":"pos","src":"jm54","s":[878,880,881],"d":"1941-12-31","t":"early morning","u":"WAMI Detachment","sd":"J","pl":"KUANTAN","rel":"at","b":"stated","c":"h","note":"captured KUANTAN"}
+{"r":"eng","src":"jm54","s":[881],"id":"j23","d":"1941-12-31","t":"night","att":["main force of the 56th Infantry Regiment"],"def":["the enemy"],"out":"dispersed","tac":["night"],"b":"claimed","c":"h","note":"night assault despite stubborn resistance"}
+{"r":"loss","src":"jm54","s":[881],"e":"j23","d":"1942-01-03","u":"the enemy","sd":"C","cat":"destroyed","b":"claimed","c":"h","note":"annihilated on 3 January"}
+{"r":"pos","src":"jm54","s":[882],"t":"2130","u":"","sd":"J","pl":"KUANTAN Airfield","rel":"at","b":"stated","c":"h","note":"occupier not named"}
+{"r":"oob","src":"jm54","s":[883],"u":"main force of the 55th Infantry Regiment","sd":"J","par":"KINIWA Detachment","rel":"part_of","ocr":1,"raw":"KINIWA [sic]","b":"stated","c":"h"}
+{"r":"oob","src":"jm54","s":[883],"u":"55th Infantry Regiment","sd":"J","par":"18th Division","rel":"part_of","b":"stated","c":"h"}
+{"r":"ord","src":"jm54","s":[883],"until":"X+23 (December 30th)","to":"KINIWA [sic] Detachment","act":"move","pl":"KUANTAN area","b":"stated","c":"h","note":"to land; joint action with the navy","ocr":1,"raw":"KINIWA [sic]"}
+{"r":"ord","src":"jm54","s":[883],"until":"X+23 (December 30th)","to":"KINIWA [sic] Detachment","act":"occupy","pl":"airfield","b":"stated","c":"h","note":"joint action with the navy","ocr":1,"raw":"KINIWA [sic]"}
+{"r":"mv","src":"jm54","s":[883,884],"d":"1941-12-28","u":"KINIWA [sic] Detachment","sd":"J","to":"KOTA BHARU","kind":"landing","b":"stated","c":"h"}
+{"r":"mv","src":"jm54","s":[883,884],"u":"KINIWA [sic] Detachment","sd":"J","to":"KUANTAN","kind":"advance","b":"stated","c":"h","note":"rushed overland"}
+{"r":"oob","src":"jm54","s":[883,884,885],"t":"early part of January","u":"KINIWA [sic] Detachment","sd":"J","par":"WAMI Detachment Commander","rel":"under_command","b":"stated","c":"h","ocr":1,"raw":"KINIWA [sic]"}
+{"r":"ord","src":"jm54","s":[889],"by":"the South Area Army Commander","to":"railway unit of the South Area Army","act":"form","b":"stated","c":"h","note":"using a greater part of the existing railway unit"}
+{"r":"oob","src":"jm54","s":[889],"u":"9th Railway Regiment","sd":"J","par":"25th Army","rel":"attached","b":"stated","c":"h"}
+{"r":"ord","src":"jm54","s":[890],"until":"January 10th","to":"railway unit of the South Area Army","act":"relieve","b":"stated","c":"h","note":"responsibilities transferred; rear area assigned totally to it"}
+{"r":"dem","src":"jm54","s":[892],"obj":"installation","pl":"the area","by":"railway unit","sd":"J","eff":"repaired","b":"stated","c":"h","note":"railway factories; commenced repairing railway equipment"}
+{"r":"mv","src":"jm54","s":[894],"u":"3rd Air Group","sd":"J","to":"KEDAH Airfields","kind":"advance","b":"stated","c":"h"}
+{"r":"air","src":"jm54","s":[894],"sd":"J","tgt":"enemy forces","pl":"IPOH","b":"stated","c":"h","note":"3rd Air Group"}
+{"r":"air","src":"jm54","s":[894],"sd":"J","tgt":"enemy forces","pl":"KUALA LUMPUR","b":"stated","c":"h","note":"3rd Air Group"}
+{"r":"air","src":"jm54","s":[894],"sd":"J","tgt":"enemy forces","pl":"KANTANG","b":"stated","c":"h","note":"3rd Air Group"}
+{"r":"air","src":"jm54","s":[894],"sd":"J","tgt":"enemy forces","pl":"MEDAN","b":"stated","c":"h","note":"3rd Air Group"}
+{"r":"eng","src":"jm54","s":[895],"id":"j24","att":["3rd Air Group"],"def":["enemy air unit"],"out":"dispersed","tac":["air"],"b":"claimed","c":"h"}
+{"r":"dem","src":"jm54","s":[895],"obj":"airfield","pl":"KEDAH","by":"3rd Air Group","sd":"J","eff":"repaired","b":"stated","c":"h","note":"airfields at KEDAH"}
+{"r":"mv","src":"jm54","s":[896],"d":"1941-12-25","u":"3rd Air Group Headquarters","sd":"J","to":"SUNGEI PATANI","kind":"redeploy","b":"stated","c":"h","note":"to keep up with the Army operation"}
+{"r":"air","src":"jm54","s":[897],"sd":"J","tgt":"enemy air force","pl":"SINGAPORE","b":"stated","c":"h","note":"a part of the 3rd Air Group"}
+{"r":"air","src":"jm54","s":[898],"sd":"J","tgt":"enemy vessels","pl":"strait of MALACCA","b":"stated","c":"h","note":"3rd Air Group; interfering with our amphibious units"}
+{"r":"air","src":"jm54","s":[898],"sd":"J","tgt":"rear combat","b":"stated","c":"h","note":"3rd Air Group bombed rear combat"}
+{"r":"mv","src":"jm54","s":[900],"d":"1942-01-06","u":"Army Command Post","sd":"J","fr":"TAIPING","to":"IPOH","kind":"redeploy","b":"stated","c":"h"}
+{"r":"mv","src":"jm54","s":[900,902],"d":"1942-01-22","u":"Army Command Post","sd":"J","fr":"IPOH","to":"KUALA LUMPUR","kind":"redeploy","b":"stated","c":"h"}
+{"r":"dem","src":"jm54","s":[905],"d":"1942-01-10","obj":"airfield","pl":"KUALA LUMPUR","by":"our forces","sd":"J","eff":"blown","b":"stated","c":"h","note":"destroyed after enemy resistance smashed"}
+{"r":"dem","src":"jm54","s":[905],"d":"1942-01-10","obj":"installation","pl":"KUALA LUMPUR","by":"our forces","sd":"J","eff":"blown","b":"stated","c":"h","note":"railway station; destroyed"}
+{"r":"mv","src":"jm54","s":[906],"d":"1942-01-11","u":"the enemy","sd":"C","fr":"KUALA LUMPUR","kind":"withdraw","b":"estimated","c":"h","note":"it was believed"}
+{"r":"eng","src":"jm54","s":[907],"id":"j26","def":["the enemy force"],"pl":"SURIMU","ocr":1,"raw":"SURIMU (TN-?)","out":"dispersed","b":"claimed","c":"m","note":"annihilation of the enemy force; [hw: SLIM]"}
+{"r":"loss","src":"jm54","s":[907],"e":"j26","u":"the enemy force","sd":"C","cat":"destroyed","b":"claimed","c":"m"}
+{"r":"eng","src":"jm54","s":[908],"id":"j27","def":["Indian Army 11th Division","6/15 Brigade","28th Brigade","12th Brigade"],"pl":"LURIMU (TN-?)","ocr":1,"raw":"LURIMU (TN-?)","out":"unclear","b":"claimed","c":"m","note":"great loss to 11th Division and 6/15 and 28th Brigades; 12th Brigade annihilated"}
+{"r":"loss","src":"jm54","s":[908],"e":"j27","u":"12th Brigade","sd":"C","cat":"destroyed","b":"claimed","c":"h"}
+{"r":"loss","src":"jm54","s":[908],"e":"j27","u":"Indian Army 11th Division","sd":"C","cat":"casualties","b":"claimed","c":"h","note":"suffered a great loss; no number"}
+{"r":"mv","src":"jm54","s":[909],"u":"remaining force of the 6/15 Brigade","sd":"C","to":"MALACCA","kind":"withdraw","b":"reported","c":"h"}
+{"r":"mv","src":"jm54","s":[909],"u":"remainder of the 28th Brigade","sd":"C","to":"JOHORE","kind":"withdraw","b":"reported","c":"h"}
+{"r":"pos","src":"jm54","s":[910],"t":"latter part of December","u":"6/15 Brigade","sd":"C","pl":"MALACCA","rel":"at","b":"reported","c":"h"}
+{"r":"pos","src":"jm54","s":[910],"t":"latter part of December","u":"45th Independent Brigade","sd":"C","pl":"MUAR","rel":"at","b":"reported","c":"h"}
+{"r":"pos","src":"jm54","s":[911],"u":"Advance Unit (55th Brigade)","pu":"English Army's 18th Division","sd":"C","pl":"BATU PAHAT","rel":"at","b":"reported","c":"h"}
+{"r":"oob","src":"jm54","s":[911],"u":"55th Brigade","sd":"C","par":"English Army's 18th Division","rel":"part_of","b":"reported","c":"h"}
+{"r":"pos","src":"jm54","s":[912],"u":"22nd Brigade","pu":"8th Division of the Australian Army","sd":"C","pl":"MERSING","rel":"at","b":"reported","c":"h"}
+{"r":"pos","src":"jm54","s":[912],"u":"27th Brigade","pu":"8th Division of the Australian Army","sd":"C","pl":"KLUANG and GEMAS","rel":"at","b":"reported","c":"h"}
+{"r":"oob","src":"jm54","s":[912],"u":"22nd Brigade","sd":"C","par":"8th Division of the Australian Army","rel":"part_of","b":"reported","c":"h"}
+{"r":"oob","src":"jm54","s":[912],"u":"27th Brigade","sd":"C","par":"8th Division of the Australian Army","rel":"part_of","b":"reported","c":"h"}
+{"r":"mv","src":"jm54","s":[913],"u":"Indian Army 9th Division","sd":"C","to":"JOHORE","kind":"withdraw","b":"reported","c":"h","note":"defeated on the eastern coast"}
+{"r":"oob","src":"jm54","s":[913],"u":"8th Brigade","sd":"C","par":"Indian Army 9th Division","rel":"part_of","b":"reported","c":"h"}
+{"r":"oob","src":"jm54","s":[913],"u":"22nd Brigade","sd":"C","par":"Indian Army 9th Division","rel":"part_of","b":"reported","c":"h"}
+{"r":"pos","src":"jm54","s":[915],"u":"the enemy","sd":"C","pl":"MALACCA, MUAR and GEMAS","rel":"along","post":"defend","b":"reported","c":"h","note":"main line of resistance"}
+{"r":"ud","src":"jm54","s":[917],"d":"1942-01-15","t":"morning","u":"an enemy force","sd":"C","men":1600,"nq":"exact","b":"reported","c":"h","note":"arrived in SINGAPORE"}
+{"r":"pos","src":"jm54","s":[917],"d":"1942-01-15","t":"morning","u":"an enemy force","sd":"C","pl":"SINGAPORE","rel":"at","b":"reported","c":"h"}
+{"r":"pos","src":"jm54","s":[917],"d":"1942-01-16","u":"reinforcement troops","sd":"C","pl":"SINGAPORE","rel":"at","b":"reported","c":"h"}
+{"r":"x","src":"jm54","s":[918],"kind":"intel","sd":"C","pl":"SINGAPORE","txt":"Fifty P-40 type planes arrived in Singapore","b":"reported","c":"h"}
+{"r":"x","src":"jm54","s":[919],"kind":"intel","sd":"C","pl":"SINGAPORE","txt":"Boeing B-17 Bombers arrived in Singapore","b":"reported","c":"h"}
+{"r":"x","src":"jm54","s":[920],"kind":"intel","sd":"C","u":"1 INDIAN Brigade","pl":"MALACCA","txt":"broadcast: 1 INDIAN Brigade added to force ordered to intercept Japanese Army from south","b":"reported","c":"m"}
+{"r":"loss","src":"jm54","s":[924],"u":"5th Division","sd":"J","cat":"casualties","nq":"few","b":"stated","c":"h","note":"few losses in the landing operation"}
+{"r":"ud","src":"jm54","s":[924],"u":"5th Division","sd":"J","cond":"exhausted by 35 days of marching and fighting","b":"stated","c":"h"}
+{"r":"mv","src":"jm54","s":[925],"u":"KONOYE Division","sd":"J","fr":"THAILAND","kind":"advance","b":"stated","c":"h","note":"excluding 1 Infantry Regiment and 1 Field Artillery Battalion"}
+{"r":"oob","src":"jm54","s":[929],"u":"1 tank Regiment","sd":"J","par":"KOUDA Detachment","rel":"part_of","b":"stated","c":"h","note":"nucleus being 1 tank Regiment"}
+{"r":"ord","src":"jm54","s":[930,931],"d":"1942-01-10","by":"the Army","to":"the Army","act":"pursue","pl":"SINGAPORE","b":"stated","c":"h"}
+{"r":"ord","src":"jm54","s":[930,932],"d":"1942-01-10","by":"the Army","to":"KONOYE Division","act":"move","pl":"south of RAWANG","b":"stated","c":"h","note":"overtake a part of the 5th Division"}
+{"r":"ord","src":"jm54","s":[930,932],"d":"1942-01-10","by":"the Army","to":"KONOYE Division","act":"pursue","pl":"SINGAPORE","via":"coast road thru the vicinity of MALACCA","b":"stated","c":"h"}
+{"r":"ord","src":"jm54","s":[930,933],"d":"1942-01-10","by":"the Army","to":"5th Division","act":"repair","pl":"KUALA LUMPUR","b":"stated","c":"h","note":"assist 3rd Air Group in repairing the airfield after occupying KUALA LUMPUR"}
+{"r":"ord","src":"jm54","s":[930,933],"d":"1942-01-10","by":"the Army","to":"5th Division","act":"pursue","pl":"SINGAPORE","via":"main road thru TUNGPIN, GEMAS and KLUNG","b":"stated","c":"h"}
+{"r":"ord","src":"jm54","s":[930,935],"d":"1942-01-10","by":"the Army","to":"5th Division","act":"support","pl":"RAWANG","b":"stated","c":"h","note":"assist KONOYE Division in its advance southward"}
+{"r":"oob","src":"jm54","s":[937],"u":"KOUDA Detachment","sd":"J","par":"the Army","rel":"under_command","b":"stated","c":"h"}
+{"r":"ord","src":"jm54","s":[930,938],"d":"1942-01-10","by":"the Army","to":"KOUDA Detachment","act":"move","pl":"KUALA LUMPUR","b":"stated","c":"h","note":"overtake the 5th Division; following behind KONOYE Division"}
+{"r":"ord","src":"jm54","s":[930,938],"d":"1942-01-10","by":"the Army","to":"KOUDA Detachment","act":"pursue","pl":"GEMAS","via":"KAJANG, SEREMBAN and FUNGPIN","b":"stated","c":"h"}
+{"r":"oob","src":"jm54","s":[940],"u":"1st Tank Regiment","sd":"J","par":"KOUDA Detachment","rel":"part_of","b":"stated","c":"h"}
+{"r":"oob","src":"jm54","s":[940],"u":"3rd Tank Group of the Engineer Unit","sd":"J","par":"KOUDA Detachment","rel":"part_of","b":"stated","c":"h","note":"minus a part"}
+{"r":"oob","src":"jm54","s":[940],"u":"1 Infantry Battalion of the 5th Division","sd":"J","par":"KOUDA Detachment","rel":"part_of","b":"stated","c":"h"}
+{"r":"oob","src":"jm54","s":[940],"u":"1 Field Artillery Company of the 5th Division","sd":"J","par":"KOUDA Detachment","rel":"part_of","b":"stated","c":"h"}
+{"r":"oob","src":"jm54","s":[940],"u":"1 Independent Rapid Firing Gun Company of the 5th Division","sd":"J","par":"KOUDA Detachment","rel":"part_of","b":"stated","c":"h"}
+{"r":"oob","src":"jm54","s":[940],"u":"1 Company of the 15th Regiment of the Independent Engineer","sd":"J","par":"KOUDA Detachment","rel":"part_of","b":"stated","c":"h"}
+{"r":"pos","src":"jm54","s":[942],"d":"1942-01-12","t":"noon","u":"a part of the 5th Division","pu":"5th Division","sd":"J","pl":"KUALAPAR and CHERAS","rel":"in_area","b":"stated","c":"h","note":"continued to pursue the enemy southward after KL occupation"}
+{"r":"pos","src":"jm54","s":[943],"d":"1942-01-12","t":"1300 hours","u":"KOUDA Detachment","sd":"J","pl":"CHERAS","rel":"at","b":"stated","c":"h","note":"overtook the 5th Division"}
+{"r":"pos","src":"jm54","s":[944],"u":"main body of the Division","pu":"5th Division","sd":"J","pl":"KUALA LUMPUR","rel":"in_area","b":"stated","c":"h"}
+{"r":"dem","src":"jm54","s":[944],"obj":"airfield","by":"5th Division","sd":"J","eff":"repaired","pl":"KUALA LUMPUR","b":"stated","c":"h","note":"assisted in repairing"}
+{"r":"pos","src":"jm54","s":[945],"u":"5th Division","sd":"J","post":"rest","pl":"","b":"stated","c":"h","note":"rested for several days"}
+{"r":"dem","src":"jm54","s":[947],"d":"1942-01-12","dq":"ctx","obj":"bridge","by":"KOUDA Detachment","sd":"J","eff":"repaired","b":"stated","c":"h","note":"repaired destroyed bridges"}
+{"r":"pos","src":"jm54","s":[947],"d":"1942-01-13","t":"1200 hour","u":"KOUDA Detachment","sd":"J","pl":"SEREMBAN","rel":"at","b":"stated","c":"h"}
+{"r":"pos","src":"jm54","s":[947],"d":"1942-01-14","t":"1300 hours","u":"KOUDA Detachment","sd":"J","pl":"TUNGPIN","rel":"at","b":"stated","c":"h"}
+{"r":"pos","src":"jm54","s":[947],"d":"1942-01-14","t":"1530 hours","u":"KOUDA Detachment","sd":"J","pl":"GEMAS","rel":"west_of","dist":"15KM","b":"stated","c":"h"}
+{"r":"mv","src":"jm54","s":[948],"d":"1942-01-14","dq":"ctx","u":"2 Infantry Companies of the KOURA [sic] Detachment","sd":"J","via":"bridge over THEKA BESAR River","kind":"advance","b":"stated","c":"h","ocr":1,"raw":"KOURA [sic]","note":"at a point 10 km west of GEMAS"}
+{"r":"dem","src":"jm54","s":[948],"d":"1942-01-14","dq":"ctx","obj":"bridge","pl":"THEKA BESAR River","by":"the enemy","sd":"C","eff":"blown","b":"stated","c":"h","note":"10 km west of GEMAS"}
+{"r":"eng","src":"jm54","s":[948],"id":"j28","d":"1942-01-14","dq":"ctx","att":["2 Infantry Companies of the KOURA [sic] Detachment"],"def":["the enemy"],"pl":"THEKA BESAR River","rel":"at","out":"unclear","b":"stated","c":"h","note":"volume of fire received from within the jungle","ocr":1,"raw":"KOURA [sic]"}
+{"r":"loss","src":"jm54","s":[950],"e":"j28","u":"our forces","sd":"J","cat":"casualties","nq":"many","b":"stated","c":"h"}
+{"r":"air","src":"jm54","s":[950],"sd":"C","tgt":"our forces","eff":"casualties","b":"stated","c":"h","note":"air attacks by the enemy"}
+{"r":"x","src":"jm54","s":[950],"kind":"intel","sd":"C","u":"8th Division of the AUSTRALIAN Army","txt":"enemy force found to be skilled fighters; identified as 8th Division","b":"reported","c":"m"}
+{"r":"eng","src":"jm54","s":[951,954],"id":"j29","d":"1942-01-15","att":["KOUDA Detachment","KAWAMURA Unit"],"def":["the strong enemy force"],"pl":"GEMAS","rel":"at","out":"held","b":"stated","c":"h","note":"attacked from the area of the main road; no progress on 15th"}
+{"r":"ord","src":"jm54","s":[952],"d":"1942-01-15","dq":"ctx","by":"the Army","to":"5th Division","act":"support","b":"stated","c":"h","note":"to aid the KOUDA Detachment"}
+{"r":"oob","src":"jm54","s":[954],"d":"1942-01-15","u":"KOUDA Detachment","sd":"J","par":"5th Division","rel":"under_command","b":"stated","c":"h"}
+{"r":"oob","src":"jm54","s":[954],"d":"1942-01-15","u":"KAWAMURA Unit","sd":"J","par":"5th Division","rel":"under_command","b":"stated","c":"h"}
+{"r":"eng","src":"jm54","s":[955],"id":"j30","d":"1942-01-16","att":["5th Division"],"def":["the enemy force"],"out":"held","b":"stated","c":"h","note":"continued attack in vain after reinforcement"}
+{"r":"ord","src":"jm54","s":[956],"d":"1942-01-16","dq":"ctx","by":"the Division Commander","to":"main bodies of the 41st and the 42nd Regiment","act":"move","pl":"the south area","b":"stated","c":"h","note":"to skirt the south area"}
+{"r":"eng","src":"jm54","s":[958],"id":"j31","d":"1942-01-19","t":"dawn","att":["5th Division"],"def":["the enemy"],"pl":"GEMAS","rel":"at","out":"overrun","b":"claimed","c":"h","note":"crushed the enemy front"}
+{"r":"pos","src":"jm54","s":[959],"d":"1942-01-19","dq":"ctx","t":"1300 hours","u":"42nd Regiment","sd":"J","pl":"SEGAMA","rel":"west_of","ocr":1,"raw":"SEGAMA (TN-?)","b":"stated","c":"h","note":"advanced to a fork in a road west of SEGAMA"}
+{"r":"pos","src":"jm54","s":[959,960],"d":"1942-01-19","dq":"ctx","u":"41st Regiment","sd":"J","pl":"BATU ANAM","rel":"south_of","dist":"6KM","b":"stated","c":"h","note":"southwest of BATU ANAM"}
+{"r":"mv","src":"jm54","s":[961],"d":"1942-01-19","t":"night of the 19th","u":"the enemy","sd":"C","fr":"GEMAS","kind":"withdraw","b":"stated","c":"h"}
+{"r":"oob","src":"jm54","s":[962],"u":"21st Infantry Regiment","sd":"J","par":"21st Infantry Group","rel":"part_of","b":"stated","c":"h"}
+{"r":"ord","src":"jm54","s":[962],"d":"1942-01-20","by":"the 5th Division Commander","to":"21st Infantry Group","act":"relieve","pl":"the front lines","b":"stated","c":"h","note":"relieve the KAWAMURA Unit"}
+{"r":"pos","src":"jm54","s":[962,963],"d":"1942-01-21","t":"1800 hours","u":"21st Infantry Regiment","sd":"J","pl":"LABIS","rel":"at","b":"stated","c":"h"}
+{"r":"eng","src":"jm54","s":[962,963],"id":"j32","d":"1942-01-21","att":["21st Infantry Regiment"],"def":["an enemy force"],"pl":"between LABIS and YONPEN","rel":"between","out":"dispersed","b":"claimed","c":"h"}
+{"r":"pos","src":"jm54","s":[962,963],"d":"1942-01-24","t":"0830 hours","u":"21st Infantry Regiment","sd":"J","pl":"YONPEN","rel":"at","ocr":1,"raw":"YONPEN (TN-?)","b":"stated","c":"h"}
+{"r":"mv","src":"jm54","s":[965,966],"u":"KONOYE Division","sd":"J","via":"BATAGACHIYA JINKERU (TN-?) road","to":"SEBAN River","kind":"advance","b":"stated","c":"h","note":"overtook the 5th Division south of RAWANG"}
+{"r":"oob","src":"jm54","s":[968],"u":"KOKUSHI Pursuit Unit","sd":"J","par":"KONOYE Division","rel":"part_of","b":"stated","c":"h","note":"nucleus 4 GI"}
+{"r":"oob","src":"jm54","s":[968],"u":"IWASE Pursuit Unit","sd":"J","par":"KONOYE Division","rel":"part_of","b":"stated","c":"h","note":"nucleus 5 GI"}
+{"r":"mv","src":"jm54","s":[968],"u":"KOKUSHI Pursuit Unit","sd":"J","via":"Coast Road","to":"MUAR River","kind":"pursue","b":"stated","c":"h","note":"pursued enemy through northwest area of MALACCA"}
+{"r":"mv","src":"jm54","s":[968],"u":"IWASE Pursuit Unit","sd":"J","fr":"SEPAN","via":"northwest area of MALACCA","to":"MUAR River","kind":"pursue","ocr":1,"raw":"SEPAN (TN-?)","b":"stated","c":"h"}
+{"r":"mv","src":"jm54","s":[968,969],"d":"1942-01-12","u":"1st Battalion of the unit","sd":"J","fr":"PORT SWETTENHAM","mode":"boat","kind":"advance","b":"stated","c":"h","note":"by motor boat"}
+{"r":"mv","src":"jm54","s":[968,969],"d":"1942-01-12","u":"main body","sd":"J","fr":"PORT SWETTENHAM","mode":"foot","kind":"advance","b":"stated","c":"h"}
+{"r":"pos","src":"jm54","s":[969,970],"d":"1942-01-13","u":"KOKUSHI Pursuit Unit","sd":"J","pl":"PORT DICKSON","rel":"at","b":"stated","c":"h","note":"both parts arrived"}
+{"r":"mv","src":"jm54","s":[969,970],"d":"1942-01-14","t":"night of the 14th","u":"KOKUSHI Pursuit Unit","sd":"J","to":"MALACCA","kind":"advance","b":"stated","c":"h"}
+{"r":"mv","src":"jm54","s":[968,969,971],"d":"1942-01-15","t":"1800 hours","u":"1st Battalion of the unit","sd":"J","fr":"MALACCA","to":"area south of BATU PAHAT","mode":"boat","kind":"advance","b":"stated","c":"h"}
+{"r":"pos","src":"jm54","s":[968,969,972],"d":"1942-01-15","t":"night of the 15th","u":"main body","sd":"J","pl":"MUAR River","rel":"at","b":"stated","c":"h"}
+{"r":"mv","src":"jm54","s":[973],"d":"1942-01-14","t":"0800 hours","u":"IWASE Pursuit Unit","sd":"J","fr":"SEPAN","to":"RANSU","kind":"advance","ocr":1,"raw":"SEPAN (TN-?)","b":"stated","c":"h"}
+{"r":"ud","src":"jm54","s":[973],"d":"1942-01-15","u":"an enemy force","sd":"C","men":600,"nq":"approx","b":"approx","c":"h","note":"encountered in the vicinity of MACHI"}
+{"r":"eng","src":"jm54","s":[973],"id":"j33","d":"1942-01-15","t":"1100 hours","att":["IWASE Pursuit Unit"],"def":["an enemy force"],"pl":"MACHI","rel":"in_area","ocr":1,"raw":"MACHI (TN-?)","out":"dispersed","b":"claimed","c":"h"}
+{"r":"pos","src":"jm54","s":[975],"d":"1942-01-15","t":"1600","u":"Headquarters of the KONOYE Division","sd":"J","pl":"MALACCA","rel":"at","b":"stated","c":"h"}
+{"r":"mv","src":"jm54","s":[977],"d":"1942-01-16","t":"dawn","u":"KONOYE Division","sd":"J","via":"MUAR River","kind":"advance","b":"stated","c":"h"}
+{"r":"mv","src":"jm54","s":[977],"d":"1942-01-16","t":"dawn","u":"KOKUSHI Pursuit Unit","sd":"J","via":"MUAR River","kind":"advance","b":"stated","c":"h"}
+{"r":"mv","src":"jm54","s":[977],"d":"1942-01-16","t":"dawn","u":"IWASE Unit","sd":"J","via":"MUAR River","kind":"advance","b":"stated","c":"h"}
+{"r":"eng","src":"jm54","s":[977],"id":"j34","d":"1942-01-16","t":"dawn","att":["KONOYE Division","KOKUSHI Pursuit Unit","IWASE Unit"],"def":["an enemy force"],"pl":"MUAR and MACHI","rel":"at","ocr":1,"raw":"MACHI (TN-?)","out":"dispersed","b":"claimed","c":"h"}
+{"r":"mv","src":"jm54","s":[978],"d":"1942-01-16","t":"0800","u":"1st Battalion of the 4th Infantry Regiment of the KONOYE Division","sd":"J","fr":"MALACCA","to":"a point southeast of BATU PAHAT","mode":"boat","kind":"landing","b":"stated","c":"h"}
+{"r":"ord","src":"jm54","s":[979,980],"d":"1942-01-17","by":"the Division Commander","to":"IWASE Pursuit UNIT","act":"move","pl":"the JOHORE Road","via":"PARIT SULONG and URIPEN (TN-?)","ocr":1,"raw":"URIPEN (TN-?)","b":"stated","c":"h","note":"from MUAR"}
+{"r":"ord","src":"jm54","s":[979,980],"d":"1942-01-17","by":"the Division Commander","to":"KOKUSHI Pursuit Unit","act":"move","pl":"BATU PAHAT","via":"PARIT SULONG","ocr":1,"raw":"MUARU","b":"stated","c":"h","note":"from MUARU (printed)"}
+{"r":"oob","src":"jm54","s":[981],"u":"3rd Tank Group","sd":"J","par":"KONOYE Division","rel":"under_command","b":"stated","c":"h","note":"in vicinity of MUAR"}
+{"r":"eng","src":"jm54","s":[982],"id":"j35","d":"1942-01-18","t":"early morning","att":["Advance Guard of the KOKUSHI Pursuit Unit"],"def":["enemy force"],"pl":"BAKURI","rel":"west_of","ocr":1,"raw":"BAKURI (TN-?)","out":"unclear","b":"stated","c":"h","note":"enemy force guns several"}
+{"r":"ud","src":"jm54","s":[982],"d":"1942-01-18","t":"early morning","u":"enemy force","sd":"C","men":1000,"nq":"approx","b":"approx","c":"h","note":"equipped with several guns"}
+{"r":"mv","src":"jm54","s":[983],"t":"eve of the 18th","u":"IWASE Pursuit Unit","sd":"J","to":"vicinity of BAKURI","kind":"advance","ocr":1,"raw":"BAKURI (TN-?)","b":"stated","c":"h","note":"deployed on left flank of KOKUSHI Pursuit Unit"}
+{"r":"eng","src":"jm54","s":[984],"id":"j36","d":"1942-01-20","att":["2nd Battalion of the 5th Infantry Regiment of the KONOYE Division"],"def":["the enemy"],"pl":"BAKURI","rel":"east_of","ocr":1,"raw":"BAKURI (TN-?)","out":"unclear","b":"stated","c":"h","note":"cut off the enemy retreat; dist 5Km"}
+{"r":"eng","src":"jm54","s":[985],"id":"j37","d":"1942-01-18","att":["main body of the KOKUSHI Pursuit Unit"],"def":["enemy force"],"out":"withdrew","tac":["arty","tank"],"b":"stated","c":"h","note":"with support of an Artillery Regiment and a Tank Company"}
+{"r":"mv","src":"jm54","s":[985],"d":"1942-01-20","t":"night of the 20th","u":"enemy force","sd":"C","kind":"withdraw","b":"stated","c":"h"}
+{"r":"ord","src":"jm54","s":[986],"d":"1942-01-19","by":"the Division Commander","to":"KOKUSHI Pursuit Unit","act":"move","pl":"area northeast of BATU PAHAT","via":"coast road","b":"stated","c":"h"}
+{"r":"ord","src":"jm54","s":[986,987],"d":"1942-01-19","by":"the Division Commander","to":"a part of the Unit","act":"attack","pl":"BATU PAHAT","b":"stated","c":"h"}
+{"r":"ord","src":"jm54","s":[985,987],"d":"1942-01-19","dq":"ctx","by":"the Division Commander","to":"main body of the KOKUSHI Pursuit Unit","act":"move","pl":"AYER HITAM","b":"stated","c":"h"}
+{"r":"mv","src":"jm54","s":[988],"u":"One Battalion of the KOKUSHI Pursuit Unit","sd":"J","via":"coast road","kind":"advance","b":"stated","c":"h","note":"detoured"}
+{"r":"pos","src":"jm54","s":[988],"d":"1942-01-20","t":"dawn","u":"One Battalion of the KOKUSHI Pursuit Unit","sd":"J","pl":"saddle of a hill east of BERANHOK","rel":"east_of","ocr":1,"raw":"BERANHOK (TN-?)","b":"stated","c":"h"}
+{"r":"pos","src":"jm54","s":[988],"d":"1942-01-20","t":"1600 hour","u":"One Battalion of the KOKUSHI Pursuit Unit","sd":"J","pl":"PARIT SULONG Bridge","rel":"at","b":"stated","c":"h"}
+{"r":"eng","src":"jm54","s":[990],"id":"j38","d":"1942-01-22","att":["IWASE Pursuit Unit","Air Unit of the Artillery Regiment"],"def":["enemy force which escaped from BAKURI"],"pl":"PARIT SULONG Bridge","rel":"at","out":"dispersed","b":"claimed","c":"h"}
+{"r":"loss","src":"jm54","s":[990],"e":"j38","d":"1942-01-22","u":"enemy force which escaped from BAKURI","sd":"C","cat":"destroyed","b":"claimed","c":"h","note":"completely annihilated"}
+{"r":"x","src":"jm54","s":[990,991],"kind":"intel","sd":"C","u":"45th INDIAN Independent Infantry Brigade","pl":"PARIT SULONG","txt":"enemy force annihilated at PARIT SULONG identified as the 45th INDIAN Independent Infantry Brigade","b":"stated","c":"h"}
+{"r":"ord","src":"jm54","s":[994],"d":"1942-01-22","by":"the 5th Division Commander","to":"KAWAMURA Unit","act":"pursue","pl":"KLUANG","via":"LABIS and PEKUKKU (TN-?)","ocr":1,"raw":"PEKUKKU (TN-?)","b":"stated","c":"h","note":"following 5km behind the SUGIURA Unit"}
+{"r":"eng","src":"jm54","s":[995],"id":"j39","att":["KAWAMURA Unit"],"def":["the enemy forces"],"pl":"PARO (TN-?) and NIYOR","rel":"in_area","ocr":1,"raw":"PARO (TN-?)","out":"dispersed","b":"claimed","c":"h"}
+{"r":"pos","src":"jm54","s":[994,995],"d":"1942-01-25","t":"1900 hours","u":"a part of the unit","sd":"J","pl":"airfield at KLUANG","rel":"at","b":"stated","c":"h","pu":"KAWAMURA Unit"}
+{"r":"pos","src":"jm54","s":[994,995],"d":"1942-01-25","t":"2315 hours","u":"main body of the unit","sd":"J","pl":"KLUANG","rel":"at","b":"stated","c":"h","pu":"KAWAMURA Unit"}
+{"r":"mv","src":"jm54","s":[994,995],"d":"1942-01-25","u":"main body of the unit","sd":"J","via":"east and south","kind":"advance","b":"stated","c":"h","note":"skirted from the east to the south","pu":"KAWAMURA Unit"}
+{"r":"pos","src":"jm54","s":[996],"d":"1942-01-25","u":"SUGIURA Unit","sd":"J","pl":"AYER HITAM","rel":"at","b":"stated","c":"h"}
+{"r":"dem","src":"jm54","s":[997],"obj":"bridge","pl":"the state of JOHORE","by":"the enemy","sd":"C","eff":"blown","b":"stated","c":"h","note":"learned by 5th Division on arrival in Johore"}
+{"r":"dem","src":"jm54","s":[997],"obj":"road","pl":"the state of JOHORE","by":"the enemy","sd":"C","eff":"blown","b":"stated","c":"h","note":"learned by 5th Division on arrival in Johore"}
+{"r":"eng","src":"jm54","s":[1000],"id":"j40","d":"1942-01-26","t":"1030","att":["main body of the Division"],"def":["an enemy force equipped with guns"],"pl":"several positions south of RENGAMU","rel":"south_of","ocr":1,"raw":"RENGAMU (TN-?)","out":"dispersed","tac":["arty"],"b":"claimed","c":"h","note":"with support of Infantry and Artillery Units"}
+{"r":"pos","src":"jm54","s":[1000],"d":"1942-01-27","t":"1615 hours","u":"main body of the Division","pu":"5th Division","sd":"J","pl":"RENGAMU","rel":"at","ocr":1,"raw":"RENGAMU (TN-?)","b":"stated","c":"h"}
+{"r":"eng","src":"jm54","s":[1001],"id":"j41","d":"1942-01-27","dq":"ctx","t":"2130","att":["SUGIURA Unit"],"def":["the enemy"],"pl":"the area of the main road","rel":"in_area","out":"dispersed","b":"claimed","c":"h"}
+{"r":"pos","src":"jm54","s":[1001],"d":"1942-01-27","dq":"ctx","t":"2130","u":"SUGIURA Unit","sd":"J","pl":"SHINIPARENGAMU","rel":"at","ocr":1,"raw":"SHINIPARENGAMU (TN-?)","b":"stated","c":"h"}
+{"r":"mv","src":"jm54","s":[1002],"u":"5th Division","sd":"J","to":"SINGAPORE","via":"main road","kind":"advance","b":"stated","c":"h"}
+{"r":"eng","src":"jm54","s":[1003],"id":"j42","d":"1942-01-28","att":["KAWAMURA Unit"],"def":["an enemy force"],"pl":"RAYAN RASEN","rel":"at","out":"dispersed","b":"claimed","c":"h"}
+{"r":"eng","src":"jm54","s":[1003],"id":"j43","d":"1942-01-29","att":["KAWAMURA Unit"],"def":["an enemy force"],"pl":"TAKUWAHEN","rel":"at","ocr":1,"raw":"TAKUWAHEN (TN-?)","out":"dispersed","b":"claimed","c":"h"}
+{"r":"pos","src":"jm54","s":[1003],"d":"1942-01-29","u":"KAWAMURA Unit","sd":"J","pl":"north side of SEMEI","rel":"north_of","ocr":1,"raw":"SEMEI (TN-?)","b":"stated","c":"h"}
+{"r":"dem","src":"jm54","s":[1004],"d":"1942-01-30","obj":"bridge","by":"SUGIURA Unit","sd":"J","eff":"repaired","b":"stated","c":"h"}
+{"r":"dem","src":"jm54","s":[1004],"d":"1942-01-30","obj":"road","by":"SUGIURA Unit","sd":"J","eff":"repaired","b":"stated","c":"h"}
+{"r":"pos","src":"jm54","s":[1004],"d":"1942-01-30","u":"SUGIURA Unit","sd":"J","pl":"AIERUBAN","rel":"at","ocr":1,"raw":"AIERUBAN (TN-?)","b":"stated","c":"h"}
+{"r":"pos","src":"jm54","s":[1004],"u":"SUGIURA Unit","sd":"J","pl":"KURAI","rel":"at","ocr":1,"raw":"KURAI (TN-?)","b":"stated","c":"h","note":"joined the KAWAMURA Unit; no day given"}
+{"r":"eng","src":"jm54","s":[1005],"id":"j44","att":["a part of the Division"],"def":["main body of the 22nd Brigade of the 9th INDIES Devision"],"pl":"TSUEROKKU","rel":"at","ocr":1,"raw":"TSUEROKKU (TN-?)","out":"surrendered","b":"claimed","c":"h","note":"enemy force retreating"}
+{"r":"loss","src":"jm54","s":[1005],"e":"j44","u":"main body of the 22nd Brigade of the 9th INDIES Devision","sd":"C","cat":"captured","n":1500,"nq":"approx","ocr":1,"raw":"Devision","b":"claimed","c":"h"}
+{"r":"pos","src":"jm54","s":[1002,1006],"d":"1942-01-31","t":"1530 hours","u":"5th Division","sd":"J","pl":"JOHORE BARU","rel":"at","b":"stated","c":"h"}
+{"r":"mv","src":"jm54","s":[934,1007],"u":"main body of the 5th Division","sd":"J","to":"JOHORE BARU","kind":"advance","b":"stated","c":"h"}
+{"r":"pos","src":"jm54","s":[1002,1009],"d":"1942-01-22","u":"5th Division","sd":"J","pl":"north side of YONPEN","rel":"at","ocr":1,"raw":"YONPEN (TN-?)","b":"stated","c":"h"}
+{"r":"ord","src":"jm54","s":[1011],"to":"main force of the Army","act":"attack","pl":"area of the coast road","b":"stated","c":"h","note":"plan-form order; no date or issuer given"}
+{"r":"eng","src":"jm54","s":[1012],"id":"j45","att":["main body of the KONOYE Division"],"def":["an enemy force"],"pl":"vicinity of BATU PAHAT","rel":"in_area","out":"unclear","b":"stated","c":"h","note":"nucleus 4th Regiment"}
+{"r":"oob","src":"jm54","s":[1012],"u":"4th Regiment","sd":"J","par":"main body of the KONOYE Division","rel":"part_of","b":"stated","c":"h","note":"nucleus"}
+{"r":"mv","src":"jm54","s":[1014],"t":"0800 hours","u":"2nd Battalion","sd":"J","to":"vicinity of SENGGARANG","mode":"boat","kind":"landing","b":"stated","c":"h","note":"approximately 15km southeast of BATU PAHAT; 16th"}
+{"r":"mv","src":"jm54","s":[1016,1018],"u":"53rd Infantry Brigade of the 18th Division of the ENGLISH Army","sd":"C","fr":"BATU PAHAT","kind":"withdraw","b":"stated","c":"h","note":"retreated because attacked from 2 flanks"}
+{"r":"mv","src":"jm54","s":[1016,1018],"u":"reminder of the 6/15 Infantry Brigade of the 11 Divison of the INDIES Army","sd":"C","fr":"BATU PAHAT","kind":"withdraw","b":"stated","c":"h","ocr":1,"raw":"Divison"}
+{"r":"pos","src":"jm54","s":[1017],"t":"eve of the 25th","u":"our forces","sd":"J","pl":"BATU PAHAT","rel":"at","b":"stated","c":"h"}
+{"r":"mv","src":"jm54","s":[1018],"u":"IWASE Pursuit Unit","sd":"J","fr":"SURIGATEN","to":"SENGGARANG","kind":"advance","ocr":1,"raw":"SURIGATEN (TN-?)","b":"stated","c":"h","note":"to cut off their line of retreat"}
+{"r":"mv","src":"jm54","s":[1017,1018,1019],"u":"53rd Infantry Brigade of the 18th Division of the ENGLISH Army","sd":"C","fr":"BATU PAHAT","via":"coast road","mode":"foot","kind":"withdraw","b":"stated","c":"h","note":"abandoned vehicles"}
+{"r":"eng","src":"jm54","s":[1018,1020],"id":"j46","t":"eve of the 26th","att":["IWASE Pursuit Unit"],"def":["this enemy force"],"out":"dispersed","b":"claimed","c":"h"}
+{"r":"loss","src":"jm54","s":[1018,1020],"e":"j46","u":"53rd Infantry Brigade of the 18th Division of the ENGLISH Army","sd":"C","cat":"destroyed","b":"claimed","c":"h","note":"almost completely annihilated"}
+{"r":"mv","src":"jm54","s":[1022,1024],"d":"1942-01-27","dq":"ctx","u":"IWASE Unit","sd":"J","to":"RENGITTO","kind":"advance","ocr":1,"raw":"RENGITTO (TN-?)","b":"stated","c":"h"}
+{"r":"mv","src":"jm54","s":[1022,1025],"d":"1942-01-28","dq":"ctx","u":"IWASE Unit","sd":"J","to":"BESUTO","kind":"advance","ocr":1,"raw":"BESUTO (TN-?)","b":"stated","c":"h"}
+{"r":"mv","src":"jm54","s":[1022,1026],"d":"1942-01-29","dq":"ctx","u":"IWASE Unit","sd":"J","to":"KANPONABIABI","kind":"advance","ocr":1,"raw":"KANPONABIABI (TN-?)","b":"stated","c":"h"}
+{"r":"mv","src":"jm54","s":[1022,1027,1028],"d":"1942-01-30","t":"dawn","u":"IWASE Unit","sd":"J","via":"PONCHIYANBESSARU River","kind":"advance","ocr":1,"raw":"PONCHIYANBESSARU (TN-?)","b":"stated","c":"h"}
+{"r":"eng","src":"jm54","s":[1022,1028],"id":"j47","d":"1942-01-30","dq":"ctx","t":"dawn","att":["IWASE Unit"],"def":["an enemy force"],"pl":"western foot of a hill","rel":"at","out":"dispersed","b":"claimed","c":"h"}
+{"r":"pos","src":"jm54","s":[1022,1028],"t":"eve of the 31st","u":"IWASE Unit","sd":"J","pl":"straits of JOHORE","rel":"at","b":"stated","c":"h"}
+{"r":"mv","src":"jm54","s":[1029],"u":"a part of the 2nd Division","sd":"J","to":"eastern part of JOHORE","kind":"advance","b":"stated","c":"h"}
+{"r":"mv","src":"jm54","s":[1029],"u":"main body","pu":"KONOYE Division","sd":"J","to":"western part of SUKUDAI","kind":"advance","ocr":1,"raw":"SUKUDAI (TN-?)","b":"stated","c":"h","note":"prepared for invasion of SINGAPORE"}
+{"r":"ord","src":"jm54","s":[1031],"by":"the Army","to":"WABIMI Detachment","act":"move","b":"stated","c":"h","note":"to join the main force of the Army; was assisting airfield repair near KUANTAN"}
+{"r":"dem","src":"jm54","s":[1031],"obj":"airfield","pl":"KUANTAN","by":"WABIMI Detachment","sd":"J","eff":"repaired","b":"stated","c":"h","note":"assisting in repair"}
+{"r":"pos","src":"jm54","s":[1031,1032],"u":"WABIMI Detachment","sd":"J","pl":"MARAN","rel":"at","ocr":1,"raw":"MARAN (TN-?)","b":"stated","c":"h","note":"assembled for MENTAKAB on foot"}
+{"r":"mv","src":"jm54","s":[1031,1032],"u":"WABIMI Detachment","sd":"J","via":"KUALA LUMPUR","to":"MENTAKAB","mode":"foot","kind":"advance","b":"stated","c":"h"}
+{"r":"mv","src":"jm54","s":[1031,1035],"u":"WABIMI Detachment","sd":"J","via":"PAHANG River","mode":"boat","kind":"advance","b":"stated","c":"h","note":"native boats"}
+{"r":"pos","src":"jm54","s":[1031,1037],"d":"1942-01-16","u":"WABIMI Detachment","sd":"J","pl":"MENTAKAB","rel":"at","b":"stated","c":"h","note":"passed through"}
+{"r":"pos","src":"jm54","s":[1031,1037],"d":"1942-01-18","u":"WABIMI Detachment","sd":"J","pl":"KARAK","rel":"at","ocr":1,"raw":"KARAK (TN-?)","b":"stated","c":"h"}
+{"r":"dem","src":"jm54","s":[1038],"obj":"bridge","by":"WABIMI Detachment","sd":"J","eff":"repaired","pl":"KARAK","b":"stated","c":"h","note":"bridges and roads in very poor condition"}
+{"r":"pos","src":"jm54","s":[1031,1038],"d":"1942-01-24","u":"WABIMI Detachment","sd":"J","pl":"KUALA LUMPUR","rel":"at","b":"stated","c":"h"}
+{"r":"pos","src":"jm54","s":[1039,1040],"d":"1942-01-29","u":"18th Division Headquarter","sd":"J","pl":"KLUANG","rel":"at","b":"stated","c":"h"}
+{"r":"oob","src":"jm54","s":[1042],"u":"KIBA Detachment","sd":"J","par":"WABIMI Detachment Commander","rel":"under_command","b":"stated","c":"h","note":"temporary command at KUANTAN"}
+{"r":"oob","src":"jm54","s":[1042],"u":"KIBA Detachment","sd":"J","par":"the Army","rel":"under_command","b":"stated","c":"h","note":"direct command"}
+{"r":"eng","src":"jm54","s":[1042,1043],"id":"j48","att":["KIBA Detachment"],"def":["enemy forces"],"pl":"ENDAU and MERSING","rel":"at","out":"dispersed","b":"claimed","c":"h"}
+{"r":"mv","src":"jm54","s":[1044],"d":"1942-01-11","dq":"ctx","u":"KIBA Detachment","sd":"J","fr":"KUANTAN","kind":"advance","b":"stated","c":"h","note":"overcame bad roads and rivers"}
+{"r":"eng","src":"jm54","s":[1044],"id":"j49","d":"1942-01-18","att":["KIBA Detachment"],"def":["a part of an enemy force"],"pl":"ENDAU","rel":"north_of","out":"dispersed","b":"claimed","c":"h"}
+{"r":"mv","src":"jm54","s":[1044,1045],"d":"1942-01-20","dq":"ctx","t":"1200 hours","u":"main body of the Detachment","sd":"J","via":"ENDAU River","to":"MERSING","kind":"advance","b":"stated","c":"h","pu":"KIBA Detachment"}
+{"r":"eng","src":"jm54","s":[1044,1046],"id":"j50","att":["KIBA Detachment"],"def":["enemy force (22nd Brigade of the AUSTRALIAN Army)"],"pl":"MERSING","rel":"at","b":"stated","c":"h"}
+{"r":"pos","src":"jm54","s":[1044,1046],"d":"1942-01-26","u":"KIBA Detachment","sd":"J","pl":"MERSING","rel":"at","b":"stated","c":"h","note":"entered the city"}
+{"r":"eng","src":"jm54","s":[1044,1047],"id":"j51","att":["KIBA Detachment","SAHEKI Detachment"],"def":["enemy force"],"pl":"6km north of ZERAMAN","rel":"north_of","ocr":1,"raw":"ZERAMAN (TN-?)","out":"unclear","b":"stated","c":"h","note":"SAHEKI came to their aid from KLUANG; dist 6km"}
+{"r":"mv","src":"jm54","s":[1048],"d":"1942-01-27","dq":"ctx","t":"night of the 27th","u":"KIBA Detachment","sd":"J","kind":"advance","b":"stated","c":"h","note":"penetrated this enemy position"}
+{"r":"pos","src":"jm54","s":[1048],"d":"1942-01-28","t":"1900 hours","u":"KIBA Detachment","sd":"J","pl":"3 km north of ZERAMAN","rel":"north_of","dist":"3km","ocr":1,"raw":"ZERAMAN (TN-?)","b":"stated","c":"h","note":"met the SAHEKI Detachment"}
+{"r":"pos","src":"jm54","s":[1048],"d":"1942-01-28","t":"1900 hours","u":"SAHEKI Detachment","sd":"J","pl":"3 km north of ZERAMAN","rel":"north_of","dist":"3km","ocr":1,"raw":"ZERAMAN (TN-?)","b":"stated","c":"h","note":"met the KIBA Detachment"}
+{"r":"pos","src":"jm54","s":[1049],"d":"1942-02-01","u":"KIBA Detachment","sd":"J","pl":"KLUANG","rel":"at","ocr":1,"raw":"[illeg: smudged] 1st of FEBRUARY [partly smudged]","b":"stated","c":"m","note":"via ZERARAN (TN-?) and KLUANG Road"}
+{"r":"pos","src":"jm54","s":[1049],"d":"1942-02-01","u":"SAHEKI Detachment","sd":"J","pl":"KLUANG","rel":"at","ocr":1,"raw":"[illeg: smudged] 1st of FEBRUARY [partly smudged]","b":"stated","c":"m"}
+{"r":"mv","src":"jm54","s":[1051],"u":"KIBA Detachment","sd":"J","to":"KLUANG","kind":"advance","b":"stated","c":"h","note":"rough terrain and stubborn resistance delayed the advance"}
+{"r":"pos","src":"jm54","s":[1051,1052],"u":"main force of the Army","sd":"J","pl":"KLUANG","rel":"at","b":"stated","c":"h"}
+{"r":"ord","src":"jm54","s":[1053],"by":"the Army","to":"KIBA Detachment","act":"withdraw","pl":"KLUANG","b":"stated","c":"h","note":"to keep it from great loss at MERSING"}
+{"r":"ord","src":"jm54","s":[1053],"by":"the Army","to":"KIBA Detachment","act":"repair","pl":"KAHAN (TN-?) airfield","ocr":1,"raw":"KAHAN (TN-?)","b":"stated","c":"h","note":"assist repairing airfield"}
+{"r":"oob","src":"jm54","s":[1054],"u":"1 Infantry Battalion","sd":"J","par":"SAHEKI Detachment","rel":"attached","b":"stated","c":"h"}
+{"r":"oob","src":"jm54","s":[1054],"u":"1 Artillery","sd":"J","par":"SAHEKI Detachment","rel":"attached","b":"stated","c":"h"}
+{"r":"oob","src":"jm54","s":[1054],"u":"1 Engineer Companies","sd":"J","par":"SAHEKI Detachment","rel":"attached","b":"stated","c":"h"}
+{"r":"mv","src":"jm54","s":[1054],"t":"eve of the 27th","u":"SAHEKI Detachment","sd":"J","to":"KLUANG","kind":"advance","b":"stated","c":"h"}
+{"r":"pos","src":"jm54","s":[1054,1055],"d":"1942-01-28","u":"SAHEKI Detachment","sd":"J","pl":"KAHAN (TN-?) airfield","rel":"at","ocr":1,"raw":"KAHAN (TN-?)","b":"stated","c":"h"}
+{"r":"pos","src":"jm54","s":[1054,1055],"d":"1942-01-28","t":"1900 hours","u":"SAHEKI Detachment","sd":"J","pl":"3km north of ZEMARAN","rel":"north_of","dist":"3km","ocr":1,"raw":"ZEMARAN (TN-?)","b":"stated","c":"h","note":"met the KIBA Detachment"}
+{"r":"mv","src":"jm54","s":[1055,1056],"d":"1942-02-02","u":"KIBA Detachment","sd":"J","to":"KLUANG","kind":"redeploy","b":"stated","c":"h","note":"reassigned to former units"}
+{"r":"mv","src":"jm54","s":[1054,1056],"d":"1942-02-02","u":"SAHEKI Detachment","sd":"J","to":"KLUANG","kind":"redeploy","b":"stated","c":"h","note":"reassigned to former units"}
+{"r":"oob","src":"jm54","s":[1058],"u":"KAWAGUCHI","sd":"J","par":"18th Division","rel":"detached","b":"stated","c":"h","note":"main body of the 18th Division minus KAWAGUCHI, KIBA and WABIMI Detachments"}
+{"r":"mv","src":"jm54","s":[1058],"d":"1942-01-08","u":"Main body of the 18th Division","sd":"J","fr":"KUANTAN","mode":"boat","kind":"redeploy","b":"stated","c":"h","note":"sailed from KUANTAN; cooperated with the Navy"}
+{"r":"mv","src":"jm54","s":[1058],"u":"Main body of the 18th Division","sd":"J","to":"vicinity of ENDAU","kind":"landing","b":"stated","c":"h"}
+{"r":"pos","src":"jm54","s":[1058],"u":"Main body of the 18th Division","sd":"J","pl":"Gulf of CAM-RAN","rel":"in_area","b":"stated","c":"h","note":"assembled"}
+{"r":"mv","src":"jm54","s":[1062],"d":"1942-01-20","u":"main body of the 18th Division","sd":"J","fr":"Gulf of CAM-RAN","to":"vicinity of SHINGORA","mode":"boat","kind":"landing","ocr":1,"raw":"SHINGORA (TN-?)","b":"stated","c":"h"}
+{"r":"pos","src":"jm54","s":[1063],"d":"1942-01-31","u":"main body of the 18th Division","sd":"J","pl":"vicinity of KLUANG","rel":"in_area","b":"stated","c":"h","note":"assembled after advancing southward with vehicles from SHINGORA"}
+{"r":"oob","src":"jm54","s":[1058,1063],"u":"WABIMI Detachment","sd":"J","par":"main body of the 18th Division","rel":"under_command","b":"stated","c":"h","note":"'commanded' the WABIMI and KIBA Detachments which arrived from the eastern coast"}
+{"r":"oob","src":"jm54","s":[1063],"u":"KIBA Detachment","sd":"J","par":"main body of the 18th Division","rel":"under_command","b":"stated","c":"h"}
+{"r":"mv","src":"jm54","s":[1058,1064],"d":"1942-02-02","u":"18th Division","sd":"J","to":"SUKUDAI","ocr":1,"raw":"SUKUDAI (TN-?)","kind":"advance","b":"stated","c":"h","note":"prepared for invasion of SINGAPORE"}
+{"r":"mv","src":"jm54","s":[1066],"u":"main body of the 3rd Air Group","sd":"J","to":"KLUANG","kind":"advance","b":"stated","c":"h","note":"later part of the operation"}
+{"r":"mv","src":"jm54","s":[1066],"u":"main body of the 3rd Air Group","sd":"J","to":"KAHAN","kind":"advance","ocr":1,"raw":"KAHAN (TN-?)","b":"stated","c":"h","note":"later part of the operation"}
+{"r":"mv","src":"jm54","s":[1066],"u":"main body of the 3rd Air Group","sd":"J","to":"KUANTAN","kind":"advance","b":"stated","c":"h","note":"later part of the operation"}
+{"r":"mv","src":"jm54","s":[1066],"u":"main body of the 3rd Air Group","sd":"J","to":"KUALA LUMPUR","kind":"advance","b":"stated","c":"h","note":"later part of the operation"}
+{"r":"mv","src":"jm54","s":[1067,1068],"d":"1942-01-12","t":"morning","u":"Army Headquarters","sd":"J","fr":"IPOH","to":"KUALA-LUMPUR","kind":"redeploy","b":"stated","c":"h"}
+{"r":"mv","src":"jm54","s":[1068],"d":"1942-01-12","t":"morning","u":"5th Division","sd":"J","fr":"IPOH","to":"KUALA-LUMPUR","kind":"redeploy","b":"stated","c":"h"}
+{"r":"pos","src":"jm54","s":[1067,1068],"d":"1942-01-12","t":"afternoon","u":"Army Headquarters","sd":"J","pl":"KUALA-LUMPUR","rel":"at","b":"stated","c":"h"}
+{"r":"pos","src":"jm54","s":[900,1068,1069],"d":"1942-01-12","u":"Army Command Post","sd":"J","pl":"KUALA-LUMPUR","rel":"at","b":"stated","c":"h"}
+{"r":"mv","src":"jm54","s":[900,1071],"d":"1942-01-19","u":"Army Command Post","sd":"J","to":"GEMAS","kind":"redeploy","b":"stated","c":"h"}
+{"r":"mv","src":"jm54","s":[900,1071],"d":"1942-01-28","u":"Army Command Post","sd":"J","to":"KLUANG","kind":"redeploy","b":"stated","c":"h"}
+{"r":"x","src":"jm54","s":[1076],"kind":"stats","sd":"J","txt":"Length of operation 55 days; distance covered 1100 km","b":"stated","c":"h"}
+{"r":"x","src":"jm54","s":[1077],"kind":"stats","sd":"J","txt":"No. of engagements 95; bridges repaired 250; distance covered on water 650 km","b":"stated","c":"h"}
+{"r":"ud","src":"jm54","s":[1081],"u":"our forces","sd":"J","men":35000,"nq":"approx","b":"approx","c":"h"}
+{"r":"ud","src":"jm54","s":[1081],"u":"enemy forces","sd":"C","men":80000,"nq":"approx","b":"approx","c":"h"}
+{"r":"loss","src":"jm54","s":[1081],"u":"the enemy","sd":"C","cat":"casualties","n":25000,"nq":"approx","b":"claimed","c":"h","note":"or 5 Brigades; brigade equivalent not recorded"}
+{"r":"eq","src":"jm54","s":[1082],"u":"","sd":"C","item":"aircraft","n":13,"nq":"exact","how":"captured","b":"claimed","c":"m","note":"'Captured Equipments of Importance-13 planes'"}
+{"r":"eq","src":"jm54","s":[1082],"u":"","sd":"C","item":"gun","n":550,"nq":"approx","how":"captured","b":"claimed","c":"h","note":"'guns of several types approximately 550'"}
+{"r":"eq","src":"jm54","s":[1082],"u":"","sd":"C","item":"mmg","n":50,"nq":"approx","how":"captured","b":"claimed","c":"h","note":"'heavy and light machine guns approximately 50'"}
+{"r":"eq","src":"jm54","s":[1082],"u":"","sd":"C","item":"vehicle","n":3600,"nq":"approx","how":"captured","b":"claimed","c":"m","note":"'tanks and armored cars approximately 3600' (mixed line takes broader item)"}
+{"r":"eq","src":"jm54","s":[1082],"u":"","sd":"C","item":"vehicle","n":800,"nq":"approx","how":"captured","b":"claimed","c":"h","note":"'vehicles approximately 800'"}
+{"r":"eq","src":"jm54","s":[1082],"u":"","sd":"C","item":"rolling_stock","how":"captured","b":"claimed","c":"h","note":"'locomotives and cars', no number"}
+{"r":"loss","src":"jm54","s":[1017,1083],"u":"our forces","sd":"J","cat":"killed","n":1793,"nq":"exact","b":"stated","c":"h"}
+{"r":"loss","src":"jm54","s":[1017,1083],"u":"our forces","sd":"J","cat":"wounded","n":2772,"nq":"exact","b":"stated","c":"h"}
