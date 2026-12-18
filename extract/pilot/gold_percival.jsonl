@@ -1,0 +1,54 @@
+{"r":"ud","src":"perc","s":[2100,2101],"d":"1942-01-04","u":"No battalion","sd":"C","strw":"no more than the equivalent in men of three poorly armed companies; no more than two anti-tank rifles","b":"stated","c":"h","note":"applies to 12 and 28 Brigade Groups"}
+{"r":"eng","src":"perc","s":[2109],"d":"1942-01-05","t":"afternoon","att":["an enemy.attack"],"def":[""],"pl":".down the railway","out":"held","ocr":1,"b":"stated","c":"h","note":"'repulsed with heavy loss'"}
+{"r":"air","src":"perc","s":[2108],"d":"1942-01-04","sd":"J","tgt":"the road","eff":"delay","b":"stated","c":"h","note":"constant presence of enemy aircraft; work on defences only at night"}
+{"r":"eng","src":"perc","s":[2110,2111,2112,2113,2114],"id":"p1","d":"1942-01-07","t":"0345","att":["the enemy"],"def":["the forward troops"],"out":"overrun","tac":["tank","inf_follow","frontal","night","mine","roadblock"],"b":"stated","c":"h","note":"frontal in bright moonlight; held up some two hours in second sub-sector"}
+{"r":"ud","src":"perc","s":[2110,2111],"d":"1942-01-07","u":"the enemy","sd":"J","tanks":15,"strw":"15 tanks followed by infantry","b":"stated","c":"h"}
+{"r":"ud","src":"perc","s":[2110,2111,2112],"d":"1942-01-07","u":"the enemy","sd":"J","tanks":30,"nq":"approx","strw":"some 30 tanks piled up behind it","b":"stated","c":"h"}
+{"r":"eq","src":"perc","s":[2110,2111,2112,2113],"e":"p1","d":"1942-01-07","u":"the enemy","sd":"J","item":"tank","n":7,"nq":"exact","how":"destroyed","b":"stated","c":"h"}
+{"r":"eng","src":"perc","s":[2115,2116,2117],"d":"1942-01-07","att":["the tanks"],"def":["Two battalions","Artillery units"],"pl":"the road","out":"overrun","tac":["tank","surprise","comms_fail"],"b":"stated","c":"h","note":"overtaken while marching to occupy their position; 'badly cut up'"}
+{"r":"eng","src":"perc","s":[2118],"d":"1942-01-07","att":["the tanks"],"def":["155 Field Regt."],"pl":"a point two miles south of Slim","out":"halted","tac":["tank","arty"],"b":"stated","c":"h","note":"15 miles from their starting point; by a 4.5-in. howitzer"}
+{"r":"pos","src":"perc","s":[2119],"d":"1942-01-07","u":"The enemy tanks","sd":"J","pl":"the bridge at Slim","rel":"at","b":"stated","c":"h","note":"all wheeled transport on the further side"}
+{"r":"ord","src":"perc","s":[2121],"d":"1942-01-07","t":"afternoon","by":"the brigade commanders","act":"withdraw","pl":"Tanjong Malim","via":"down the railway line","b":"stated","c":"h","note":"17 miles away"}
+{"r":"ud","src":"perc","s":[2123],"d":"1942-01-07","u":"The three battalions of the 12 Brigade","sd":"C","strw":"only the equivalent of about a company each","b":"stated","c":"h"}
+{"r":"loss","src":"perc","s":[2124],"d":"1942-01-07","u":"One battalion of the 28 Brigade","sd":"C","cat":"destroyed","nq":"all","b":"stated","c":"h","note":"'obliterated'"}
+{"r":"ud","src":"perc","s":[2124],"d":"1942-01-07","u":"the remaining two","pu":"28 Brigade","sd":"C","strw":"a total strength of less than one battalion","b":"stated","c":"h"}
+{"r":"eq","src":"perc","s":[2126],"d":"1942-01-07","u":"","sd":"C","item":"gun_field","nq":"many","how":"lost","b":"stated","c":"h","note":"'A large number of guns and wheeled vehicles had been lost'"}
+{"r":"ud","src":"perc","s":[2127],"d":"1942-01-07","u":"The n Indian Division","sd":"C","strw":"temporarily ceased to exist as an effective fighting formation","ocr":1,"b":"stated","c":"h"}
+{"r":"air","src":"perc","s":[2138,2139,2140,2141],"d":"1942-01-04","sd":"J","tgt":"his troops in the forward areas","eff":"none_stated","b":"stated","c":"h","note":"continuous enemy close support; attacks on Kluang aerodrome; own forward troops entirely without air support"}
+{"r":"ord","src":"perc","s":[2144,2146,2147,2148,2149,2150],"d":"1942-01-09","by":"Percival","to":"3 Indian Corps","act":"withdraw","pl":"Johore","ocr":1,"b":"stated","c":"h","note":"by rail and M.T., covered by rearguards on demolitions; Op Instr No. 33 (Appendix E)"}
+{"r":"oob","src":"perc","s":[2147],"d":"1942-01-09","u":"45 Indian Brigade Group","sd":"C","par":"A.I.F. Malaya","rel":"under_command","b":"stated","c":"h"}
+{"r":"ord","src":"perc","s":[2157,2161],"d":"1942-01-10","t":"1100","by":"Percival","act":"form","ocr":1,"b":"stated","c":"h","note":"troops in Johore reorganised as Westforce (Gordon Bennett) and 3 Indian Corps (Heath)"}
+{"r":"oob","src":"perc","s":[2163,2164],"d":"1942-01-10","u":"9 Indian Division","sd":"C","par":"Westforce","rel":"part_of","b":"stated","c":"h"}
+{"r":"oob","src":"perc","s":[2163,2165],"d":"1942-01-10","u":"A.I.F. less 22 Australian Brigade Group","sd":"C","par":"Westforce","rel":"part_of","b":"stated","c":"h"}
+{"r":"oob","src":"perc","s":[2163,2166],"d":"1942-01-10","u":"45 Indian Brigade Group","sd":"C","par":"Westforce","rel":"part_of","b":"stated","c":"h"}
+{"r":"oob","src":"perc","s":[2163,2167],"d":"1942-01-10","u":"2 Battalion The Loyal Regt. less one company","sd":"C","par":"Westforce","rel":"part_of","b":"stated","c":"h","note":"from Singapore Fortress"}
+{"r":"oob","src":"perc","s":[2163,2169],"d":"1942-01-10","u":"The Indian Pioneer Battalion","sd":"C","par":"Westforce","rel":"part_of","b":"stated","c":"h"}
+{"r":"ord","src":"perc","s":[2170,2171],"d":"1942-01-10","to":"Westforce","act":"hold","pl":"Batu Anam -Muar","b":"stated","c":"h","note":"no withdrawal behind Segamat-Muar without Percival's permission"}
+{"r":"oob","src":"perc","s":[2172,2174],"d":"1942-01-10","u":"22 Australian Brigade Group","sd":"C","par":"3 Indian Corps","rel":"part_of","b":"stated","c":"h","note":"with 2/17 Dogra Battalion from Singapore Fortress, to be known as Eastforce (Brigadier Taylor)"}
+{"r":"ord","src":"perc","s":[2177,2178],"d":"1942-01-10","to":"The 12 Indian Infantry Brigade","act":"move","pl":"Singapore","b":"stated","c":"h"}
+{"r":"ord","src":"perc","s":[2180],"d":"1942-01-10","by":"Percival","act":"ambush","pl":"the road west of Gemas","b":"stated","c":"h","note":"approved plan for a major ambush"}
+{"r":"cmd","src":"perc","s":[2188],"u":"the n Indian Division","sd":"C","who":"Brigadier Key","ev":"assumed","ocr":1,"b":"stated","c":"h","note":"in place of Major-General Paris"}
+{"r":"cmd","src":"perc","s":[2190],"u":"the 8 Indian Infantry Brigade","sd":"C","who":"Brigadier Lay","ev":"assumed","b":"stated","c":"h"}
+{"r":"cmd","src":"perc","s":[2190],"u":"the 6/15 Indian Infantry Brigade","sd":"C","who":"Col. Challen","ev":"assumed","b":"stated","c":"h","note":"in lieu of Brigadier Moorhead"}
+{"r":"eng","src":"perc","s":[2191],"id":"p2","d":"1942-01-09","t":"0600","att":[""],"def":["the 1/14 Punjab Regiment"],"pl":"the Batang Berjunlai position","out":"unclear","tac":["surprise"],"ocr":1,"b":"stated","c":"h","note":"'suddenly attacked and suffered considerable losses'"}
+{"r":"loss","src":"perc","s":[2191],"e":"p2","d":"1942-01-09","u":"the 1/14 Punjab Regiment","sd":"C","cat":"casualties","nq":"many","b":"stated","c":"h"}
+{"r":"mv","src":"perc","s":[2192],"d":"1942-01-09","t":"afternoon","u":"the 6/15 Brigade Group","sd":"C","to":"the Batu Arang area","kind":"withdraw","b":"stated","c":"h"}
+{"r":"mv","src":"perc","s":[2193],"d":"1942-01-09","u":"our troops","sd":"C","to":"a position about three miles north of Klang","kind":"withdraw","b":"stated","c":"h","note":"West Coast road; after some skirmishing"}
+{"r":"pos","src":"perc","s":[2194],"d":"1942-01-09","u":"the 28 Brigade Group","sd":"C","pl":"Serendah","rel":"at","post":"defend","b":"stated","c":"h","note":"without being pressed"}
+{"r":"eng","src":"perc","s":[2202,2203,2204],"d":"1942-01-10","t":"soon after dawn","att":["the enemy"],"def":["the 28 Brigade Group"],"pl":"Serendah","out":"withdrew","tac":["env"],"ocr":1,"b":"stated","c":"h","note":"enveloped both flanks; Sungei Choh found in possession of enemy force from the West; forced way through with severe losses; embussed for Tampin late afternoon"}
+{"r":"loss","src":"perc","s":[2202,2203,2204],"d":"1942-01-10","u":"the 28 Brigade Group","sd":"C","cat":"casualties","nq":"many","b":"stated","c":"h","note":"'severe losses'"}
+{"r":"dem","src":"perc","s":[2206],"d":"1942-01-11","t":"0430","obj":"bridge","pl":"the Federal Capital","eff":"blown","ocr":1,"b":"stated","c":"h","note":"last bridge in KL; 6/15 Bde moved to Labu area west of Seremban"}
+{"r":"ud","src":"perc","s":[2207],"d":"1942-01-11","u":"The 12 Indian Infantry Brigade","sd":"C","men":[600,700],"nq":"approx","loc":"the Mantin (Setul) Pass","b":"approx","c":"h"}
+{"r":"mv","src":"perc","s":[2208],"d":"1942-01-11","u":"A battalion of the newly arrived 45 Indian Infantry Brigade","sd":"C","to":"the Sepang area","mode":"mt","kind":"redeploy","b":"stated","c":"h","note":"requisitioned transport"}
+{"r":"dem","src":"perc","s":[2209],"d":"1942-01-10","t":"2030","obj":"bridge","pl":"Klang","eff":"partial","b":"stated","c":"h","note":"'rather ineffectively blown'; Port Swettenham evacuated in the afternoon"}
+{"r":"mv","src":"perc","s":[2210],"d":"1942-01-10","t":"night 10/11","u":"all troops","sd":"C","to":"positions covering Port Dickson","kind":"withdraw","b":"stated","c":"h"}
+{"r":"air","src":"perc","s":[2211],"d":"1942-01-11","sd":"J","tgt":"","eff":"none_stated","b":"stated","c":"h","note":"11th and 12th: no contact on front; aircraft active reconnoitring and bombing"}
+{"r":"mv","src":"perc","s":[2212],"d":"1942-01-12","t":"night 12/13","u":"the 6/15 Brigade","sd":"C","to":"the Alor Gajah area","kind":"withdraw","b":"stated","c":"h"}
+{"r":"mv","src":"perc","s":[2212],"d":"1942-01-12","t":"night 12/13","u":"the remnants of the 12 Brigade","sd":"C","fr":"Gemas","to":"Singapore","mode":"rail","kind":"redeploy","b":"stated","c":"h"}
+{"r":"mv","src":"perc","s":[2213],"d":"1942-01-12","t":"night 12/13","u":"the L of C. troops","sd":"C","to":"a position covering Malacca","kind":"withdraw","b":"stated","c":"h"}
+{"r":"x","src":"perc","s":[2216],"d":"1942-01-13","kind":"bottleneck","pl":"Segamat","txt":"only a ferry at Muar, so all wheeled transport through Segamat","b":"stated","c":"h"}
+{"r":"oob","src":"perc","s":[2217,2218,2219],"d":"1942-01-14","t":"2000","u":"all troops of 3 Indian Corps","sd":"C","par":"Comdr. Westforce","rel":"passed_through","b":"stated","c":"h","note":"command of forward area passed to Westforce; 3 Corps took South Johore at 2000 hrs 14th"}
+{"r":"pos","src":"perc","s":[2222,2224],"d":"1942-01-14","u":"Headquarters n Indian Division","sd":"C","pl":"Rengam","rel":"at","ocr":1,"b":"stated","c":"h"}
+{"r":"pos","src":"perc","s":[2222,2225],"d":"1942-01-14","u":"6/15 Indian Infantry Brigade and n Divisional Artillery","sd":"C","pl":"Kluang","rel":"at","ocr":1,"b":"stated","c":"h"}
+{"r":"pos","src":"perc","s":[2222,2226],"d":"1942-01-14","u":"28 Indian Infantry Brigade","sd":"C","pl":"Pontian Kechil","rel":"at","b":"stated","c":"h"}
+{"r":"pos","src":"perc","s":[2222,2227],"d":"1942-01-14","u":"3 Indian Cavalry, Independent Companyand one Company Malay Regiment","sd":"C","pl":"Bara Pahat","rel":"at","ocr":1,"b":"stated","c":"h"}
