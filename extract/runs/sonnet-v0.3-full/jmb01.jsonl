@@ -1,0 +1,338 @@
+{"r":"pos","src":"jm107","s":[88],"d":"1941-12-02","u":"the Repulse","sd":"C","pl":"Singapore","rel":"at","b":"stated","c":"h","note":"berthed"}
+{"r":"pos","src":"jm107","s":[88],"d":"1941-12-02","u":"the powerful new battleship the Prince of Wales","sd":"C","pl":"Singapore","rel":"at","b":"stated","c":"h","note":"berthed"}
+{"r":"cmd","src":"jm107","s":[89],"d":"1941-12-03","dq":"ctx","u":"the Eastern Fleet","sd":"C","who":"Admiral Sir Tom Phillips","ev":"assumed","b":"stated","c":"h"}
+{"r":"pos","src":"jm107","s":[90],"u":"The main Pacific strength of the British Air Force","sd":"C","pl":"Singapore","rel":"at","b":"stated","c":"m","note":"state at outbreak of war, no day"}
+{"r":"ud","src":"jm107","s":[92],"u":"A large number of ground troops","sd":"C","men":9000,"nq":"approx","loc":"the vicinity of Kota Bharu","b":"reported","c":"m","note":"'a force of approximately 9,000'"}
+{"r":"ud","src":"jm107","s":[92],"u":"A large number of ground troops","sd":"C","men":20000,"nq":"approx","loc":"the district around Kangar","b":"reported","c":"m","note":"'20,000'"}
+{"r":"cmd","src":"jm107","s":[107,108],"u":"the \"Southern Force\"","sd":"J","who":"Vice Admiral Nobutake Kondo","ev":"assumed","b":"stated","c":"m","note":"'was appointed commander'; naval force for joint operations"}
+{"r":"cmd","src":"jm107","s":[109],"u":"the Army force","sd":"J","who":"Lt. Gen. Tomoyuki Yamashita","ev":"assumed","b":"stated","c":"m","note":"appointed by General Terauchi to command the force to invade Malaya"}
+{"r":"oob","src":"jm107","s":[109],"u":"the 25th Army","sd":"J","par":"the Army force","rel":"part_of","b":"stated","c":"h"}
+{"r":"oob","src":"jm107","s":[109],"u":"3d Air Group","sd":"J","par":"the Army force","rel":"part_of","b":"stated","c":"h"}
+{"r":"ord","src":"jm107","s":[106,110],"by":"General Count Juichi Terauchi","to":"the 15th Army","act":"hold","pl":"Thailand","b":"stated","c":"m","note":"maintain law and order in Thailand; 'he' = General Terauchi"}
+{"r":"ord","src":"jm107","s":[106,110],"by":"General Count Juichi Terauchi","to":"the 15th Army","act":"support","b":"stated","c":"m","note":"assist in the Malay Operation when required"}
+{"r":"cmd","src":"jm107","s":[111],"u":"the naval force","sd":"J","who":"Vice Admiral Ozawa","ev":"assumed","b":"stated","c":"m","note":"'was appointed commander'"}
+{"r":"oob","src":"jm107","s":[111],"u":"the 7th Cruiser Division","sd":"J","par":"the naval force","rel":"part_of","b":"stated","c":"h"}
+{"r":"oob","src":"jm107","s":[111],"u":"3d Destroyer Squadron","sd":"J","par":"the naval force","rel":"part_of","b":"stated","c":"h"}
+{"r":"oob","src":"jm107","s":[111],"u":"4th and 5th Submarine Squadrons","sd":"J","par":"the naval force","rel":"part_of","b":"stated","c":"h"}
+{"r":"oob","src":"jm107","s":[111],"u":"22d Air Flotilla","sd":"J","par":"the naval force","rel":"part_of","b":"stated","c":"h"}
+{"r":"oob","src":"jm107","s":[111],"u":"12th Seaplane Tender Division","sd":"J","par":"the naval force","rel":"part_of","b":"stated","c":"h"}
+{"r":"oob","src":"jm107","s":[111],"u":"elements of the Southern Expeditionary Fleet","sd":"J","par":"the naval force","rel":"part_of","b":"stated","c":"h"}
+{"r":"oob","src":"jm107","s":[111,112],"u":"the naval force","sd":"J","par":"\"Malay Force\"","rel":"same_as","b":"stated","c":"h","note":"'designated the \"Malay Force\"'"}
+{"r":"ord","src":"jm107","s":[111,112],"to":"\"Malay Force\"","act":"support","b":"stated","c":"m","note":"conduct joint operations with the 15th and 25th Armies"}
+{"r":"ord","src":"jm107","s":[113],"to":"part of the 25th Army's Advance Force","act":"attack","pl":"the northern coast of Malaya","b":"stated","c":"m","note":"surprise landing on X-Day, escorted by a Navy force"}
+{"r":"ord","src":"jm107","s":[113],"to":"elements of the 15th Army","act":"attack","pl":"southern Thailand","b":"stated","c":"m","note":"surprise landing on X-Day, escorted by a Navy force"}
+{"r":"ord","src":"jm107","s":[114],"to":"the Army and Navy Air Forces stationed at bases in French Indo-China","act":"attack","pl":"Malaya","b":"stated","c":"m","note":"destroy the British Air Force in Malaya"}
+{"r":"ord","src":"jm107","s":[115],"to":"The remainder of the Advance Force","act":"move","pl":"Singapore","b":"stated","c":"m","note":"land, then advance southward on Singapore down both sides of the peninsula"}
+{"r":"ord","src":"jm107","s":[116],"to":"elements of the invasion force","act":"move","pl":"the enemy's flanks","b":"stated","c":"m","note":"to be landed on the flanks"}
+{"r":"ord","src":"jm107","s":[117],"to":"the Malay Force","act":"attack","pl":"the British Pacific Fleet","b":"stated","c":"m","note":"contact and destroy it at an opportune time"}
+{"r":"oob","src":"jm107","s":[118,120],"d":"1941-11-10","u":"Imperial Guard Division","sd":"J","par":"25th Army (Malaya)","rel":"part_of","b":"stated","c":"m","note":"Army-Navy Agreement of 10 November 1941, assigned strength"}
+{"r":"oob","src":"jm107","s":[118,120],"d":"1941-11-10","u":"5th Division","sd":"J","par":"25th Army (Malaya)","rel":"part_of","b":"stated","c":"m","note":"Army-Navy Agreement of 10 November 1941, assigned strength"}
+{"r":"oob","src":"jm107","s":[118,120],"d":"1941-11-10","u":"18th Division","sd":"J","par":"25th Army (Malaya)","rel":"part_of","b":"stated","c":"m","note":"Army-Navy Agreement of 10 November 1941, assigned strength"}
+{"r":"oob","src":"jm107","s":[118,120],"d":"1941-11-10","u":"Four (4) Tank Regiments","sd":"J","par":"25th Army (Malaya)","rel":"attached","b":"stated","c":"m","note":"Army-Navy Agreement of 10 November 1941, assigned strength"}
+{"r":"oob","src":"jm107","s":[118,120],"d":"1941-11-10","u":"Eleven (11) attached Artillery Battalions","sd":"J","par":"25th Army (Malaya)","rel":"attached","b":"stated","c":"m","note":"Army-Navy Agreement of 10 November 1941, assigned strength"}
+{"r":"oob","src":"jm107","s":[118,121],"d":"1941-11-10","u":"33d Division","sd":"J","par":"15th Army (Thailand, Burma)","rel":"part_of","b":"stated","c":"m","note":"Army-Navy Agreement of 10 November 1941, assigned strength"}
+{"r":"oob","src":"jm107","s":[118,121],"d":"1941-11-10","u":"55th Division","sd":"J","par":"15th Army (Thailand, Burma)","rel":"part_of","b":"stated","c":"m","note":"Army-Navy Agreement of 10 November 1941, assigned strength"}
+{"r":"oob","src":"jm107","s":[118,122],"d":"1941-11-10","u":"Elements of 2d and 3d Fleets","sd":"J","par":"Malay Force","rel":"part_of","b":"stated","c":"m","note":"Army-Navy Agreement of 10 November 1941, assigned strength"}
+{"r":"ord","src":"jm107","s":[128],"to":"The Advance Force","act":"occupy","pl":"Bandon","b":"stated","c":"m","note":"Plan A: surprise landing, secure beachheads"}
+{"r":"ord","src":"jm107","s":[128],"to":"The Advance Force","act":"occupy","pl":"Nakhon","b":"stated","c":"m","note":"Plan A: surprise landing, secure beachheads"}
+{"r":"ord","src":"jm107","s":[128],"to":"The Advance Force","act":"occupy","pl":"Singora","b":"stated","c":"m","note":"Plan A: surprise landing, secure beachheads"}
+{"r":"ord","src":"jm107","s":[128],"to":"The Advance Force","act":"occupy","pl":"Patani","b":"stated","c":"m","note":"Plan A: surprise landing, secure beachheads"}
+{"r":"ord","src":"jm107","s":[129],"to":"Army and Navy Air Units","act":"attack","b":"stated","c":"m","note":"initial air attacks on enemy air and sea strength from southern French Indo-China bases"}
+{"r":"ord","src":"jm107","s":[132],"to":"a force","act":"attack","pl":"Kota Bharu","b":"stated","c":"m","note":"to land at Kota Bharu after the Advance Force landing"}
+{"r":"ord","src":"jm107","s":[134],"to":"the main body of the 25th Army","act":"move","pl":"Singapore","b":"stated","c":"m","note":"move from southern Thailand and advance toward Singapore"}
+{"r":"ord","src":"jm107","s":[135],"to":"An Army Group","act":"move","pl":"the east coast of Malaya","b":"stated","c":"m","note":"to be put ashore as far south as possible"}
+{"r":"x","src":"jm107","s":[138,139],"kind":"stats","u":"3d Air Group","sd":"J","txt":"assigned strength: reconnaissance planes 72","b":"stated","c":"m"}
+{"r":"x","src":"jm107","s":[138,139],"kind":"stats","u":"3d Air Group","sd":"J","txt":"assigned strength: fighters 168","b":"stated","c":"m"}
+{"r":"x","src":"jm107","s":[138,139],"kind":"stats","u":"3d Air Group","sd":"J","txt":"assigned strength: light bombers 108","b":"stated","c":"m"}
+{"r":"x","src":"jm107","s":[138,139],"kind":"stats","u":"3d Air Group","sd":"J","txt":"assigned strength: heavy bombers 99","b":"stated","c":"m"}
+{"r":"x","src":"jm107","s":[138,140],"kind":"stats","u":"22d Air Flotilla","sd":"J","txt":"assigned strength: land-based reconnaissance planes 9","b":"stated","c":"m"}
+{"r":"x","src":"jm107","s":[138,140],"kind":"stats","u":"22d Air Flotilla","sd":"J","txt":"assigned strength: Zero fighters 36","b":"stated","c":"m"}
+{"r":"x","src":"jm107","s":[138,140],"kind":"stats","u":"22d Air Flotilla","sd":"J","txt":"assigned strength: land-based attack planes 72","b":"stated","c":"m"}
+{"r":"x","src":"jm107","s":[138,141],"kind":"stats","u":"Southern Expeditionary Fleet","sd":"J","txt":"reconnaissance seaplanes: initial stage approx. 20, later approx. 7","b":"stated","c":"m"}
+{"r":"ord","src":"jm107","s":[142],"to":"The 5th Air Group","act":"support","b":"stated","c":"m","note":"to be committed upon completion of the Philippines Operation"}
+{"r":"ord","src":"jm107","s":[149],"to":"the Advance Force","act":"attack","pl":"the east coast of northern Malaya","b":"stated","c":"m","note":"simultaneous surprise landings"}
+{"r":"ord","src":"jm107","s":[149],"to":"the Advance Force","act":"attack","pl":"southern Thailand","b":"stated","c":"m","note":"simultaneous surprise landings"}
+{"r":"ord","src":"jm107","s":[151],"act":"occupy","pl":"Nearby air fields","b":"stated","c":"m","note":"to cover landings of the main units"}
+{"r":"ord","src":"jm107","s":[152],"to":"the Minelayer Unit","act":"block","pl":"the waters southeast of Malaya","b":"stated","c":"m","note":"lay mines"}
+{"r":"ord","src":"jm107","s":[152],"to":"the Minelayer Unit","act":"block","pl":"Api Passage","b":"stated","c":"m","note":"lay mines"}
+{"r":"ord","src":"jm107","s":[152],"to":"an element of the Submarine Unit","act":"block","pl":"the waters southeast of Malaya","b":"stated","c":"m","note":"lay mines"}
+{"r":"ord","src":"jm107","s":[152],"to":"an element of the Submarine Unit","act":"block","pl":"Api Passage","b":"stated","c":"m","note":"lay mines"}
+{"r":"ord","src":"jm107","s":[152],"to":"part of the Submarine Unit","act":"deny","pl":"the waters east of Malaya","b":"stated","c":"m","note":"deployed to guard against northward movement of the British Fleet"}
+{"r":"ord","src":"jm107","s":[153],"to":"land-based air units","act":"move","pl":"the air fields in southern French Indo-China","b":"stated","c":"m"}
+{"r":"ord","src":"jm107","s":[153,154],"to":"land-based air units","act":"attack","pl":"the Singapore area","b":"stated","c":"m","note":"destroy main British air strength at outbreak of hostilities"}
+{"r":"ord","src":"jm107","s":[155],"to":"A force, composed mainly of the 3d Destroyer Squadron","act":"support","pl":"Kota Bharu","b":"stated","c":"m","note":"escort first-wave convoy of 25th Army Advance Force from Samah"}
+{"r":"ord","src":"jm107","s":[155],"to":"A force, composed mainly of the 3d Destroyer Squadron","act":"support","pl":"Patani","b":"stated","c":"m","note":"escort first-wave convoy of 25th Army Advance Force from Samah"}
+{"r":"ord","src":"jm107","s":[155],"to":"A force, composed mainly of the 3d Destroyer Squadron","act":"support","pl":"Thepha","b":"stated","c":"m","note":"escort first-wave convoy of 25th Army Advance Force from Samah"}
+{"r":"ord","src":"jm107","s":[155],"to":"A force, composed mainly of the 3d Destroyer Squadron","act":"support","pl":"Singora","b":"stated","c":"m","note":"escort first-wave convoy of 25th Army Advance Force from Samah"}
+{"r":"ord","src":"jm107","s":[155,156],"to":"the training cruiser Kashii","act":"support","pl":"Nakhon","b":"stated","c":"m","note":"escort convoy of 15th Army elements from Saint Jacques and Phuquoc Island"}
+{"r":"ord","src":"jm107","s":[155,156],"to":"the training cruiser Kashii","act":"support","pl":"Bandon","b":"stated","c":"m","note":"escort convoy of 15th Army elements from Saint Jacques and Phuquoc Island"}
+{"r":"ord","src":"jm107","s":[155,156],"to":"the training cruiser Kashii","act":"support","pl":"Chumphon","b":"stated","c":"m","note":"escort convoy of 15th Army elements from Saint Jacques and Phuquoc Island"}
+{"r":"ord","src":"jm107","s":[155,156],"to":"the training cruiser Kashii","act":"support","pl":"Prachuap","b":"stated","c":"m","note":"escort convoy of 15th Army elements from Saint Jacques and Phuquoc Island"}
+{"r":"ord","src":"jm107","s":[155,156],"to":"the frigate Shimushu","act":"support","pl":"Nakhon","b":"stated","c":"m","note":"escort convoy of 15th Army elements from Saint Jacques and Phuquoc Island"}
+{"r":"ord","src":"jm107","s":[155,156],"to":"the frigate Shimushu","act":"support","pl":"Bandon","b":"stated","c":"m","note":"escort convoy of 15th Army elements from Saint Jacques and Phuquoc Island"}
+{"r":"ord","src":"jm107","s":[155,156],"to":"the frigate Shimushu","act":"support","pl":"Chumphon","b":"stated","c":"m","note":"escort convoy of 15th Army elements from Saint Jacques and Phuquoc Island"}
+{"r":"ord","src":"jm107","s":[155,156],"to":"the frigate Shimushu","act":"support","pl":"Prachuap","b":"stated","c":"m","note":"escort convoy of 15th Army elements from Saint Jacques and Phuquoc Island"}
+{"r":"ord","src":"jm107","s":[157],"to":"The 7th Cruiser Division","act":"support","b":"stated","c":"m","note":"support the two convoys against the British Fleet"}
+{"r":"ord","src":"jm107","s":[159],"to":"the 9th Base Force","act":"move","pl":"Singora","b":"stated","c":"m","note":"to protect the landings, after landings completed"}
+{"r":"ord","src":"jm107","s":[160],"to":"a seaplane unit","act":"support","b":"stated","c":"m","note":"fly cover over the convoys until landings completed"}
+{"r":"ord","src":"jm107","s":[160,161],"to":"a seaplane unit","act":"occupy","pl":"near Singora","b":"stated","c":"m","note":"establish a base and assist in guarding the anchorage"}
+{"r":"ord","src":"jm107","s":[178],"to":"The transports","act":"withdraw","pl":"Patani","b":"stated","c":"m","note":"retire just before dawn"}
+{"r":"ord","src":"jm107","s":[178],"to":"The transports","act":"move","pl":"the anchorage just off Kota Bharu","b":"stated","c":"m","note":"return the second night to complete unloading"}
+{"r":"x","src":"jm107","s":[179],"kind":"stats","u":"the Phase I Landing Force","sd":"J","txt":"Twenty-six (26) transports scheduled to be used","b":"stated","c":"m"}
+{"r":"pos","src":"jm107","s":[181],"d":"1941-11-26","u":"the greater part of the Malay Force","sd":"J","pl":"Samah on Hainan Island","rel":"at","b":"stated","c":"m","note":"concentrated by 26 November"}
+{"r":"mv","src":"jm107","s":[181],"d":"1941-12-01","t":"evening","u":"the Chosa Maru","sd":"J","to":"the waters off Api Point","b":"stated","c":"h","note":"left to lay mines; Api Point on western extremity of Borneo"}
+{"r":"mv","src":"jm107","s":[181],"d":"1941-12-03","t":"noon","u":"the Tatsumiya Maru","sd":"J","to":"east of Tioman Island","b":"stated","c":"h","note":"left to lay mines"}
+{"r":"mv","src":"jm107","s":[182],"u":"Naval land-based air units","sd":"J","to":"Saigon","kind":"redeploy","b":"stated","c":"m","note":"completed advance to bases in southern French Indo-China"}
+{"r":"mv","src":"jm107","s":[182],"u":"Naval land-based air units","sd":"J","to":"Thudomot","kind":"redeploy","b":"stated","c":"m","note":"completed advance to bases in southern French Indo-China"}
+{"r":"mv","src":"jm107","s":[182],"u":"Naval land-based air units","sd":"J","to":"Saktrang","kind":"redeploy","b":"stated","c":"m","note":"completed advance to bases in southern French Indo-China"}
+{"r":"pos","src":"jm107","s":[183],"d":"1941-12-06","u":"seaplane units","sd":"J","pl":"the coast of French Indo-China","rel":"along","b":"stated","c":"m"}
+{"r":"oob","src":"jm107","s":[179,184],"u":"Hq, 5th Div","sd":"J","par":"the Phase I Landing Force","rel":"part_of","b":"stated","c":"m","note":"\"This force comprised\"; to land at Singora (5th Div, 25th Army)"}
+{"r":"oob","src":"jm107","s":[179,184],"u":"6 inf bns","sd":"J","par":"the Phase I Landing Force","rel":"part_of","b":"stated","c":"m","note":"\"This force comprised\"; to land at Singora (5th Div, 25th Army)"}
+{"r":"oob","src":"jm107","s":[179,184],"u":"4 arty btries","sd":"J","par":"the Phase I Landing Force","rel":"part_of","b":"stated","c":"m","note":"\"This force comprised\"; to land at Singora (5th Div, 25th Army)"}
+{"r":"oob","src":"jm107","s":[179,184],"u":"3 tk cos","sd":"J","par":"the Phase I Landing Force","rel":"part_of","b":"stated","c":"m","note":"\"This force comprised\"; to land at Singora (5th Div, 25th Army)"}
+{"r":"oob","src":"jm107","s":[179,184],"u":"air base unit","sd":"J","par":"the Phase I Landing Force","rel":"part_of","b":"stated","c":"m","note":"\"This force comprised\"; to land at Singora (5th Div, 25th Army)"}
+{"r":"oob","src":"jm107","s":[179,184],"u":"service units of the 5th Div","sd":"J","par":"the Phase I Landing Force","rel":"part_of","b":"stated","c":"m","note":"\"This force comprised\"; to land at Singora (5th Div, 25th Army)"}
+{"r":"oob","src":"jm107","s":[179,184],"u":"3 inf bns","sd":"J","par":"the Phase I Landing Force","rel":"part_of","b":"stated","c":"m","note":"\"This force comprised\"; to land at Patani and Thepha (5th Div, 25th Army)"}
+{"r":"oob","src":"jm107","s":[179,184],"u":"2 arty btries","sd":"J","par":"the Phase I Landing Force","rel":"part_of","b":"stated","c":"m","note":"\"This force comprised\"; to land at Patani and Thepha (5th Div, 25th Army)"}
+{"r":"oob","src":"jm107","s":[179,184],"u":"1 tk co","sd":"J","par":"the Phase I Landing Force","rel":"part_of","b":"stated","c":"m","note":"\"This force comprised\"; to land at Patani and Thepha (5th Div, 25th Army)"}
+{"r":"oob","src":"jm107","s":[179,184],"u":"air base unit","sd":"J","par":"the Phase I Landing Force","rel":"part_of","b":"stated","c":"m","note":"\"This force comprised\"; to land at Patani and Thepha (5th Div, 25th Army)"}
+{"r":"oob","src":"jm107","s":[179,184],"u":"service units of 5th Div","sd":"J","par":"the Phase I Landing Force","rel":"part_of","b":"stated","c":"m","note":"\"This force comprised\"; to land at Patani and Thepha (5th Div, 25th Army)"}
+{"r":"oob","src":"jm107","s":[179,184],"u":"Hq, 23d Brig","sd":"J","par":"the Phase I Landing Force","rel":"part_of","b":"stated","c":"m","note":"\"This force comprised\"; to land at Kota Bharu (Takumi Det, 18th Div, 25th Army)"}
+{"r":"oob","src":"jm107","s":[179,184],"u":"3 inf bns","sd":"J","par":"the Phase I Landing Force","rel":"part_of","b":"stated","c":"m","note":"\"This force comprised\"; to land at Kota Bharu (Takumi Det, 18th Div, 25th Army)"}
+{"r":"oob","src":"jm107","s":[179,184],"u":"1 arty btry","sd":"J","par":"the Phase I Landing Force","rel":"part_of","b":"stated","c":"m","note":"\"This force comprised\"; to land at Kota Bharu (Takumi Det, 18th Div, 25th Army)"}
+{"r":"oob","src":"jm107","s":[179,184],"u":"air base unit","sd":"J","par":"the Phase I Landing Force","rel":"part_of","b":"stated","c":"m","note":"\"This force comprised\"; to land at Kota Bharu (Takumi Det, 18th Div, 25th Army)"}
+{"r":"oob","src":"jm107","s":[179,184],"u":"service unit of the Takumi Det (18th Div)","sd":"J","par":"the Phase I Landing Force","rel":"part_of","b":"stated","c":"m","note":"\"This force comprised\"; to land at Kota Bharu (Takumi Det, 18th Div, 25th Army)"}
+{"r":"oob","src":"jm107","s":[184],"u":"Takumi Det","sd":"J","par":"18th Div","rel":"part_of","b":"stated","c":"m"}
+{"r":"oob","src":"jm107","s":[185],"u":"3 inf bns of 55th Div","sd":"J","par":"Uno Det","rel":"part_of","b":"stated","c":"m","note":"to land at Nakhon, Prachuap, Chumphon and Bandon; Uno Det, 15th Army"}
+{"r":"oob","src":"jm107","s":[185],"u":"1 arty co","sd":"J","par":"Uno Det","rel":"part_of","b":"stated","c":"m","note":"to land at Nakhon, Prachuap, Chumphon and Bandon"}
+{"r":"oob","src":"jm107","s":[185],"u":"1 sig unit","sd":"J","par":"Uno Det","rel":"part_of","b":"stated","c":"m","note":"to land at Nakhon, Prachuap, Chumphon and Bandon"}
+{"r":"oob","src":"jm107","s":[185],"u":"Uno Det","sd":"J","par":"15th Army","rel":"part_of","b":"stated","c":"m"}
+{"r":"oob","src":"jm107","s":[188,189],"u":"SubDiv 1, CruDiv 4","sd":"J","par":"Main Body of So Force","rel":"part_of","b":"stated","c":"m","note":"Chart No. 1a, first task organization 20 Nov to 8 Dec 1941"}
+{"r":"oob","src":"jm107","s":[188,189],"u":"SubDiv 2, BatDiv 3","sd":"J","par":"Main Body of So Force","rel":"part_of","b":"stated","c":"m","note":"Chart No. 1a, first task organization 20 Nov to 8 Dec 1941"}
+{"r":"oob","src":"jm107","s":[188,189],"u":"DesDiv 4","sd":"J","par":"Main Body of So Force","rel":"part_of","b":"stated","c":"m","note":"Chart No. 1a, first task organization 20 Nov to 8 Dec 1941"}
+{"r":"oob","src":"jm107","s":[188,189],"u":"DesDiv 6","sd":"J","par":"Main Body of So Force","rel":"part_of","b":"stated","c":"m","note":"Chart No. 1a, first task organization 20 Nov to 8 Dec 1941"}
+{"r":"oob","src":"jm107","s":[188,189],"u":"DesDiv 8","sd":"J","par":"Main Body of So Force","rel":"part_of","b":"stated","c":"m","note":"Chart No. 1a, first task organization 20 Nov to 8 Dec 1941"}
+{"r":"ord","src":"jm107","s":[188,189],"to":"Main Body of So Force","act":"support","b":"stated","c":"m","note":"Chart No. 1a principal mission \"Support\""}
+{"r":"oob","src":"jm107","s":[188,189],"u":"FF Chokai (CA)","sd":"J","par":"Unit directly under the cmdr","rel":"part_of","b":"stated","c":"m","note":"Chart No. 1a"}
+{"r":"oob","src":"jm107","s":[188,189],"u":"DesDiv 20","sd":"J","par":"Unit directly under the cmdr","rel":"part_of","b":"stated","c":"m","note":"Chart No. 1a"}
+{"r":"ord","src":"jm107","s":[188,189],"to":"Unit directly under the cmdr","act":"support","b":"stated","c":"m","note":"Chart No. 1a mission \"Support overall operations\""}
+{"r":"oob","src":"jm107","s":[188,189],"u":"CruDiv 7","sd":"J","par":"Main Force","rel":"part_of","b":"stated","c":"m","note":"Chart No. 1a, Escort Gp (V. Adm T. Kurita)"}
+{"r":"oob","src":"jm107","s":[188,189],"u":"DesDiv 11","sd":"J","par":"Main Force","rel":"part_of","b":"stated","c":"m","note":"Chart No. 1a, Escort Gp (V. Adm T. Kurita)"}
+{"r":"ord","src":"jm107","s":[190,191],"to":"Escort Gp","act":"attack","b":"stated","c":"m","note":"Main Force mission \"Destroy enemy surface force\"; chart layout, pairing unclear"}
+{"r":"ord","src":"jm107","s":[190,191],"to":"Escort Gp","act":"support","b":"stated","c":"m","note":"Main Force mission \"Support and escort convoys\"; chart layout, pairing unclear"}
+{"r":"oob","src":"jm107","s":[191],"u":"1st Escort Unit","sd":"J","par":"Escort Gp","rel":"part_of","b":"stated","c":"m"}
+{"r":"oob","src":"jm107","s":[191],"u":"DesRon 3","sd":"J","par":"1st Escort Unit","rel":"part_of","b":"stated","c":"m","note":"Chart No. 1a"}
+{"r":"oob","src":"jm107","s":[191],"u":"AM Div 1","sd":"J","par":"1st Escort Unit","rel":"part_of","b":"stated","c":"m","note":"Chart No. 1a"}
+{"r":"oob","src":"jm107","s":[191],"u":"SC Div 11","sd":"J","par":"1st Escort Unit","rel":"part_of","b":"stated","c":"m","note":"Chart No. 1a"}
+{"r":"oob","src":"jm107","s":[191],"u":"Sendai (CL)","sd":"J","par":"DesRon 3","rel":"part_of","b":"stated","c":"m","note":"Chart No. 1a"}
+{"r":"oob","src":"jm107","s":[191],"u":"DesDiv 12","sd":"J","par":"DesRon 3","rel":"part_of","b":"stated","c":"m","note":"Chart No. 1a"}
+{"r":"oob","src":"jm107","s":[191],"u":"DesDiv 19","sd":"J","par":"DesRon 3","rel":"part_of","b":"stated","c":"m","note":"Chart No. 1a"}
+{"r":"oob","src":"jm107","s":[191],"u":"DesDiv 20","sd":"J","par":"DesRon 3","rel":"part_of","b":"stated","c":"m","note":"Chart No. 1a"}
+{"r":"ord","src":"jm107","s":[191,192,193],"to":"1st Escort Unit","act":"support","b":"stated","c":"m","note":"direct escort of convoys carrying Phase I Landing Force; support landing at Singora, Thepha and Patani (and elms at Kota Bharu)"}
+{"r":"ord","src":"jm107","s":[191,194],"to":"1st Escort Unit","act":"attack","b":"stated","c":"m","note":"\"Destroy enemy surface force\"; chart layout"}
+{"r":"oob","src":"jm107","s":[194],"u":"Kashii (CL-T)","sd":"J","par":"2d Escort Unit","rel":"part_of","b":"stated","c":"m","note":"Chart No. 1a"}
+{"r":"oob","src":"jm107","s":[194],"u":"Shimushu (PF)","sd":"J","par":"2d Escort Unit","rel":"part_of","b":"stated","c":"m","note":"Chart No. 1a"}
+{"r":"ord","src":"jm107","s":[194,195],"to":"2d Escort Unit","act":"support","b":"stated","c":"m","note":"direct escort of convoy carrying elms of 15th Army; support landings at Nakhon, Bandon, Chumphon and Prachuap"}
+{"r":"oob","src":"jm107","s":[197],"u":"22d Flot","sd":"J","par":"1st Air Gp","rel":"part_of","b":"stated","c":"m","note":"Chart No. 1b"}
+{"r":"oob","src":"jm107","s":[197],"u":"Mihoro Air Gp","sd":"J","par":"22d Flot","rel":"part_of","b":"stated","c":"m","note":"Chart No. 1b"}
+{"r":"oob","src":"jm107","s":[197],"u":"Genzan Air Gp","sd":"J","par":"22d Flot","rel":"part_of","b":"stated","c":"m","note":"Chart No. 1b"}
+{"r":"oob","src":"jm107","s":[197],"u":"Hakaze (DD)","sd":"J","par":"22d Flot","rel":"part_of","b":"stated","c":"m","note":"Chart No. 1b"}
+{"r":"oob","src":"jm107","s":[197],"u":"Fujikawa Maru (AK)","sd":"J","par":"22d Flot","rel":"part_of","b":"stated","c":"m","note":"Chart No. 1b"}
+{"r":"oob","src":"jm107","s":[197],"u":"Det, 21st Air Flot","sd":"J","par":"1st Air Gp","rel":"part_of","b":"stated","c":"m","note":"Chart No. 1b"}
+{"r":"oob","src":"jm107","s":[197],"u":"Main body of Kanoya Air Gp","sd":"J","par":"Det, 21st Air Flot","rel":"part_of","b":"stated","c":"m","note":"with 27 land-based atk planes"}
+{"r":"ord","src":"jm107","s":[197,198],"to":"1st Air Gp","act":"attack","b":"stated","c":"m","note":"\"Attack hostile aircraft and vessels\""}
+{"r":"ord","src":"jm107","s":[197,200],"to":"1st Air Gp","act":"hold","pl":"Singora","b":"stated","c":"m","note":"protect anchorages from enemy air raids"}
+{"r":"ord","src":"jm107","s":[197,200],"to":"1st Air Gp","act":"hold","pl":"Patani","b":"stated","c":"m","note":"protect anchorages from enemy air raids"}
+{"r":"ord","src":"jm107","s":[197,201],"to":"1st Air Gp","act":"support","b":"stated","c":"m","note":"provide air cover for convoys on high sea"}
+{"r":"ord","src":"jm107","s":[197,202],"to":"1st Air Gp","act":"hold","pl":"air bases","b":"stated","c":"m","note":"air patrol over air bases against enemy air raids"}
+{"r":"oob","src":"jm107","s":[202],"u":"AV Div 12","sd":"J","par":"2d Air Gp","rel":"part_of","b":"stated","c":"m","note":"Chart No. 1b"}
+{"r":"oob","src":"jm107","s":[202],"u":"Kamikawa Maru (XAV)","sd":"J","par":"AV Div 12","rel":"part_of","b":"stated","c":"m","note":"Chart No. 1b"}
+{"r":"oob","src":"jm107","s":[202],"u":"Sagara Maru (XAV)","sd":"J","par":"AV Div 12","rel":"part_of","b":"stated","c":"m","note":"Chart No. 1b"}
+{"r":"oob","src":"jm107","s":[202],"u":"Sanyo Maru (XAV)","sd":"J","par":"AV Div 12","rel":"part_of","b":"stated","c":"m","note":"Chart No. 1b"}
+{"r":"x","src":"jm107","s":[202],"kind":"stats","u":"Sanyo Maru (XAV)","sd":"J","txt":"18 Ohsa-planes and five 0-type recon seaplanes","ocr":1,"raw":"Ohsa-planes [sic?]","b":"stated","c":"m"}
+{"r":"ord","src":"jm107","s":[202,203],"to":"2d Air Gp","act":"support","b":"stated","c":"m","note":"provide air cover for convoys"}
+{"r":"ord","src":"jm107","s":[202,204],"to":"2d Air Gp","act":"hold","pl":"Singora","b":"stated","c":"m","note":"protect anchorages from enemy air raids"}
+{"r":"ord","src":"jm107","s":[202,204],"to":"2d Air Gp","act":"hold","pl":"Patani","b":"stated","c":"m","note":"protect anchorages from enemy air raids"}
+{"r":"ord","src":"jm107","s":[202,205],"to":"2d Air Gp","act":"occupy","pl":"Singora","b":"stated","c":"m","note":"establish a seaplane base"}
+{"r":"oob","src":"jm107","s":[205],"u":"Gd Unit 91 (less 1 1/2 land def plat)","sd":"J","par":"Base Force 9","rel":"part_of","b":"stated","c":"m","note":"Chart No. 1b"}
+{"r":"oob","src":"jm107","s":[205],"u":"Comm Unit 91","sd":"J","par":"Base Force 9","rel":"part_of","b":"stated","c":"m","note":"Chart No. 1b"}
+{"r":"oob","src":"jm107","s":[205],"u":"Hatsutaka (CM)","sd":"J","par":"Base Force 9","rel":"part_of","b":"stated","c":"m","note":"Chart No. 1b"}
+{"r":"oob","src":"jm107","s":[205],"u":"Nojima Maru (AF)","sd":"J","par":"Base Force 9","rel":"part_of","b":"stated","c":"m","note":"Chart No. 1b"}
+{"r":"oob","src":"jm107","s":[205],"u":"Eiko Maru (XFG)","sd":"J","par":"Base Force 9","rel":"part_of","b":"stated","c":"m","note":"Chart No. 1b"}
+{"r":"oob","src":"jm107","s":[205],"u":"SC Div 91","sd":"J","par":"Base Force 9","rel":"part_of","b":"stated","c":"m","note":"Chart No. 1b"}
+{"r":"oob","src":"jm107","s":[205],"u":"Choko Maru","sd":"J","par":"SC Div 91","rel":"part_of","b":"stated","c":"m","note":"Chart No. 1b"}
+{"r":"oob","src":"jm107","s":[205],"u":"Shohan Maru (XYN)","sd":"J","par":"SC Div 91","rel":"part_of","b":"stated","c":"m","note":"Chart No. 1b"}
+{"r":"oob","src":"jm107","s":[205],"u":"No. 7 and No. 12 [illeg]","sd":"J","par":"Base Force 9","rel":"part_of","ocr":1,"raw":"[illeg]","b":"stated","c":"l","note":"names garbled"}
+{"r":"ord","src":"jm107","s":[205,206],"to":"Base Force (R. Adm K. Hiraoka, Cmdr of 9th Base Force)","act":"support","b":"stated","c":"m","note":"indirect escort of convoys"}
+{"r":"ord","src":"jm107","s":[205,207],"to":"Base Force (R. Adm K. Hiraoka, Cmdr of 9th Base Force)","act":"occupy","pl":"Singora","b":"stated","c":"m","note":"establish beachhead; supplementary beachhead at Patani if desirable"}
+{"r":"ord","src":"jm107","s":[205,207],"to":"Base Force (R. Adm K. Hiraoka, Cmdr of 9th Base Force)","act":"support","pl":"Singora","b":"stated","c":"m","note":"aid in establishing seaplane base"}
+{"r":"oob","src":"jm107","s":[207],"u":"SubRon 4","sd":"J","par":"Submarine Force","rel":"part_of","b":"stated","c":"m","note":"4th Submarine Sq"}
+{"r":"oob","src":"jm107","s":[207],"u":"FF Kinu (CL)","sd":"J","par":"SubRon 4","rel":"part_of","b":"stated","c":"m","note":"Chart No. 1b"}
+{"r":"oob","src":"jm107","s":[207],"u":"SubDiv 18 (I-53, 54 and 55)","sd":"J","par":"SubRon 4","rel":"part_of","b":"stated","c":"m","note":"Chart No. 1b"}
+{"r":"oob","src":"jm107","s":[207],"u":"SubDiv 19 (I-56, 57 and 58)","sd":"J","par":"SubRon 4","rel":"part_of","b":"stated","c":"m","note":"Chart No. 1b"}
+{"r":"oob","src":"jm107","s":[207],"u":"SubDiv 21 (RO-33 and 34)","sd":"J","par":"SubRon 4","rel":"part_of","b":"stated","c":"m","note":"Chart No. 1b"}
+{"r":"oob","src":"jm107","s":[207],"u":"Nagoya Maru","sd":"J","par":"SubRon 4","rel":"part_of","b":"stated","c":"m","note":"Chart No. 1b"}
+{"r":"oob","src":"jm107","s":[207],"u":"SubDiv 13 (I-121 and 122)","sd":"J","par":"SubRon 4","rel":"part_of","b":"stated","c":"m","note":"Chart No. 1b"}
+{"r":"ord","src":"jm107","s":[207,208],"to":"Submarine Force","act":"attack","pl":"Singapore area","b":"stated","c":"m","note":"attack enemy warships coming northward"}
+{"r":"ord","src":"jm107","s":[207,209],"to":"Submarine Force","act":"block","pl":"Singapore Strait","b":"stated","c":"m","note":"lay mines"}
+{"r":"oob","src":"jm107","s":[210],"u":"FF Yura (CL)","sd":"J","par":"SubRon 5","rel":"part_of","b":"stated","c":"m","note":"Chart No. 1b"}
+{"r":"oob","src":"jm107","s":[210],"u":"SubDiv 29 (I-64 and 62)","sd":"J","par":"SubRon 5","rel":"part_of","b":"stated","c":"m","note":"Chart No. 1b"}
+{"r":"oob","src":"jm107","s":[210],"u":"SubDiv 30 (I-65 and 66)","sd":"J","par":"SubRon 5","rel":"part_of","b":"stated","c":"m","note":"Chart No. 1b"}
+{"r":"oob","src":"jm107","s":[210],"u":"Rio De Janeiro Maru (XAS)","sd":"J","par":"SubRon 5","rel":"part_of","b":"stated","c":"m","note":"Chart No. 1b"}
+{"r":"oob","src":"jm107","s":[210],"u":"SubRon 5","sd":"J","par":"Submarine Force","rel":"part_of","b":"stated","c":"m","note":"5th Submarine Sq"}
+{"r":"oob","src":"jm107","s":[212],"u":"SubDiv 2 of Converted CM Div 17","sd":"J","par":"Minelaying Unit","rel":"part_of","b":"stated","c":"m","note":"Chart No. 1c"}
+{"r":"oob","src":"jm107","s":[212],"u":"Tatsumiya Maru (XCM)","sd":"J","par":"SubDiv 2 of Converted CM Div 17","rel":"part_of","b":"stated","c":"m","note":"Chart No. 1c"}
+{"r":"oob","src":"jm107","s":[212],"u":"Chosa Maru (XCM)","sd":"J","par":"SubDiv 2 of Converted CM Div 17","rel":"part_of","b":"stated","c":"m","note":"Chart No. 1c"}
+{"r":"x","src":"jm107","s":[223],"kind":"stats","sd":"J","txt":"99 land-based attack planes in position to assist in the operation","b":"stated","c":"m"}
+{"r":"x","src":"jm107","s":[223],"kind":"stats","sd":"J","txt":"6 reconnaissance planes in position to assist in the operation","b":"stated","c":"m"}
+{"r":"x","src":"jm107","s":[223],"kind":"stats","sd":"J","txt":"39 fighter planes in position to assist in the operation","b":"stated","c":"m"}
+{"r":"x","src":"jm107","s":[223],"kind":"stats","sd":"J","txt":"20 seaplanes in position to assist in the operation","b":"stated","c":"m"}
+{"r":"x","src":"jm107","s":[224],"d":"1941-12-02","kind":"command","sd":"J","txt":"word received that hostilities would be commenced on the 8th","b":"stated","c":"h"}
+{"r":"pos","src":"jm107","s":[224,225],"d":"1941-12-02","u":"Seven transports","sd":"J","pl":"Saint Jacques","rel":"at","b":"stated","c":"m","note":"awaited final orders"}
+{"r":"pos","src":"jm107","s":[224,225],"d":"1941-12-02","u":"the training cruiser Kashii","sd":"J","pl":"Saint Jacques","rel":"at","b":"stated","c":"m","note":"awaited final orders"}
+{"r":"pos","src":"jm107","s":[224,225],"d":"1941-12-02","u":"three transports","sd":"J","pl":"Phuquoc Island","rel":"at","b":"stated","c":"m","note":"awaited final orders"}
+{"r":"pos","src":"jm107","s":[224,225],"d":"1941-12-02","u":"the frigate Shimushu","sd":"J","pl":"Phuquoc Island","rel":"at","b":"stated","c":"m","note":"awaited final orders"}
+{"r":"pos","src":"jm107","s":[224,225],"d":"1941-12-02","u":"those ships remaining at Samah","sd":"J","pl":"Samah","rel":"at","b":"stated","c":"m","note":"awaited final orders"}
+{"r":"mv","src":"jm107","s":[227],"d":"1941-12-06","dq":"ctx","u":"the Chosa Maru","sd":"J","to":"Camranh Bay","kind":"withdraw","b":"stated","c":"h","note":"turned back; followed by British planes"}
+{"r":"x","src":"jm107","s":[228],"d":"1941-12-06","dq":"ctx","t":"after nightfall","kind":"obstacle","u":"the Tatsumiya Maru","sd":"J","pl":"half way between Djemedja Island and Tioman Island","txt":"laid 456 mines","b":"stated","c":"h"}
+{"r":"mv","src":"jm107","s":[228,229],"d":"1941-12-07","t":"about daybreak","u":"The Tatsumiya Maru","sd":"J","to":"Camranh Bay","b":"stated","c":"h","note":"returned safely"}
+{"r":"pos","src":"jm107","s":[231],"u":"Twelve submarines","sd":"J","pl":"the South China Sea and in the waters east of Malaya","rel":"in_area","b":"stated","c":"m"}
+{"r":"pos","src":"jm107","s":[232],"d":"1941-12-07","t":"daybreak","u":"the submarine I-56","sd":"J","pl":"Kota Bharu","rel":"near","b":"stated","c":"m","note":"conducted weather observations off Kota Bharu"}
+{"r":"x","src":"jm107","s":[232],"d":"1941-12-07","t":"daybreak","kind":"intel","u":"the submarine I-56","sd":"J","pl":"Kota Bharu","txt":"reported \"weather suitable for landing operations\"","b":"stated","c":"h"}
+{"r":"x","src":"jm107","s":[233],"d":"1941-12-07","dq":"ctx","t":"night","kind":"intel","u":"submarine I-122","sd":"J","pl":"the Singapore area","txt":"special weather report received, facilitating next morning air attacks","b":"stated","c":"h"}
+{"r":"mv","src":"jm107","s":[237],"d":"1941-12-04","t":"morning","u":"19 transports","sd":"J","fr":"Samah","b":"stated","c":"h","note":"carrying the first-wave troops of the 25th Army"}
+{"r":"oob","src":"jm107","s":[237,238],"u":"the 1st Escort Unit","sd":"J","par":"19 transports","rel":"support","d":"1941-12-04","b":"stated","c":"m","note":"escort of the convoy; the latter two provided close cover"}
+{"r":"oob","src":"jm107","s":[237,238],"u":"the 7th Cruiser Division","sd":"J","par":"19 transports","rel":"support","d":"1941-12-04","b":"stated","c":"m","note":"escort of the convoy; the latter two provided close cover"}
+{"r":"oob","src":"jm107","s":[237,238],"u":"the 11th Destroyer Division of the Escort Group","sd":"J","par":"19 transports","rel":"support","d":"1941-12-04","b":"stated","c":"m","note":"escort of the convoy; the latter two provided close cover"}
+{"r":"mv","src":"jm107","s":[240],"d":"1941-12-04","t":"About noon","u":"the main body of the Southern Force","sd":"J","fr":"Mako (Pescadores)","b":"stated","c":"h","note":"proceeded southward"}
+{"r":"oob","src":"jm107","s":[240],"u":"the 4th Cruiser Division (less 2d Subdivision)","sd":"J","par":"the main body of the Southern Force","rel":"part_of","b":"stated","c":"m"}
+{"r":"oob","src":"jm107","s":[240],"u":"2d Subdivision of the 3d Battleship Division","sd":"J","par":"the main body of the Southern Force","rel":"part_of","b":"stated","c":"m"}
+{"r":"oob","src":"jm107","s":[240],"u":"the 4th and 6th Destroyer Divisions","sd":"J","par":"the main body of the Southern Force","rel":"part_of","b":"stated","c":"m"}
+{"r":"ord","src":"jm107","s":[240,241],"to":"the main body of the Southern Force","act":"move","pl":"southeast of Poulo Condore","b":"stated","c":"m","note":"to be there early on the morning of 8 December, scheduled day of landing"}
+{"r":"mv","src":"jm107","s":[242],"d":"1941-12-05","u":"the training cruiser Kashii","sd":"J","fr":"Saigon","b":"stated","c":"h"}
+{"r":"mv","src":"jm107","s":[242],"d":"1941-12-05","t":"same evening","u":"the training cruiser Kashii","sd":"J","fr":"Saint Jacques","b":"stated","c":"h","note":"escorting the convoy carrying the Uno Detachment of the 15th Army"}
+{"r":"mv","src":"jm107","s":[243],"d":"1941-12-07","t":"dawn","u":"The frigate Shimushu","sd":"J","fr":"its anchorage at Phuquoc Island","b":"stated","c":"h","note":"escorting a convoy of three transports carrying an element of the 15th Army"}
+{"r":"mv","src":"jm107","s":[252],"d":"1941-12-03","t":"night","u":"the Asaka Maru","sd":"J","fr":"Samah","b":"stated","c":"h","note":"escorted by the minelayer Hatsutaka; \"because of their slower speed\""}
+{"r":"oob","src":"jm107","s":[252],"d":"1941-12-06","t":"morning","u":"the Asaka Maru","sd":"J","par":"the 1st Escort Unit","rel":"attached","b":"stated","c":"h","note":"joined without incident"}
+{"r":"mv","src":"jm107","s":[252],"d":"1941-12-03","t":"night","u":"the Kansai Maru","sd":"J","fr":"Samah","b":"stated","c":"h","note":"escorted by the minelayer Hatsutaka; \"because of their slower speed\""}
+{"r":"oob","src":"jm107","s":[252],"d":"1941-12-06","t":"morning","u":"the Kansai Maru","sd":"J","par":"the 1st Escort Unit","rel":"attached","b":"stated","c":"h","note":"joined without incident"}
+{"r":"x","src":"jm107","s":[253],"d":"1941-12-06","dq":"ctx","t":"afternoon","kind":"intel","u":"the 1st and 2d Escort Units and the convoys","sd":"J","pl":"the south of Pt Camau","txt":"spotted by a large British aircraft while sailing westward","b":"stated","c":"h"}
+{"r":"ord","src":"jm107","s":[253,254],"d":"1941-12-06","dq":"ctx","by":"Vice Admiral Ozawa","to":"planes of the 22d Air Flotilla","act":"attack","b":"stated","c":"h","note":"shoot down the British plane"}
+{"r":"ord","src":"jm107","s":[254],"d":"1941-12-06","dq":"ctx","by":"Vice Admiral Ozawa","to":"the 5th Submarine Squadron","act":"move","pl":"a point 100 nautical miles south of Pt Camau","b":"stated","c":"h","note":"speed by surface cruising, to intercept the enemy fleet"}
+{"r":"mv","src":"jm107","s":[254],"d":"1941-12-05","t":"evening","u":"the 5th Submarine Squadron","sd":"J","fr":"Samah","b":"stated","c":"h","note":"proceeding southward to its assigned position"}
+{"r":"pos","src":"jm107","s":[255],"d":"1941-12-07","t":"About 1035","u":"the invasion fleet","sd":"J","pl":"the rendezvous in the Gulf of Thailand, lat 9 deg 25' N, long 102 deg 20' E","rel":"at","b":"stated","c":"h"}
+{"r":"mv","src":"jm107","s":[255,256],"d":"1941-12-07","t":"About 1035","u":"the cruiser Chokai","sd":"J","to":"the waters south of the Gulf of Thailand","kind":"redeploy","b":"stated","c":"h","note":"left the escort group; to guard against an enemy fleet coming north"}
+{"r":"mv","src":"jm107","s":[255,256],"d":"1941-12-07","t":"About 1035","u":"the destroyer Sagiri","sd":"J","to":"the waters south of the Gulf of Thailand","kind":"redeploy","b":"stated","c":"h","note":"left the escort group; to guard against an enemy fleet coming north"}
+{"r":"mv","src":"jm107","s":[259],"d":"1941-12-08","t":"by 0400","u":"The convoys","sd":"J","to":"Singora","kind":"landing","b":"stated","c":"h","note":"surprise landings; anchorages reached about 0001; directly escorted by the 1st and 2d Escort Units"}
+{"r":"mv","src":"jm107","s":[259],"d":"1941-12-08","t":"by 0400","u":"The convoys","sd":"J","to":"Thepha","kind":"landing","b":"stated","c":"h","note":"surprise landings; anchorages reached about 0001; directly escorted by the 1st and 2d Escort Units"}
+{"r":"mv","src":"jm107","s":[259],"d":"1941-12-08","t":"by 0400","u":"The convoys","sd":"J","to":"Patani","kind":"landing","b":"stated","c":"h","note":"surprise landings; anchorages reached about 0001; directly escorted by the 1st and 2d Escort Units"}
+{"r":"mv","src":"jm107","s":[259,260],"d":"1941-12-08","t":"about 1000","u":"The convoys","sd":"J","to":"Nakhon","kind":"landing","b":"stated","c":"h","note":"successful landings"}
+{"r":"mv","src":"jm107","s":[259,260],"d":"1941-12-08","t":"about 1000","u":"The convoys","sd":"J","to":"Bandon","kind":"landing","b":"stated","c":"h","note":"successful landings"}
+{"r":"mv","src":"jm107","s":[259,260],"d":"1941-12-08","t":"about 1000","u":"The convoys","sd":"J","to":"Chumphon","kind":"landing","b":"stated","c":"h","note":"successful landings"}
+{"r":"mv","src":"jm107","s":[259,260],"d":"1941-12-08","t":"about 1000","u":"The convoys","sd":"J","to":"Prachuap","kind":"landing","b":"stated","c":"h","note":"successful landings"}
+{"r":"eng","src":"jm107","s":[261],"id":"n1","d":"1941-12-08","dq":"ctx","t":"0130","att":["three transports","the light cruiser Sendai","the 19th Destroyer Division","two minesweepers","one subchaser"],"pl":"the Kota Bharu area","rel":"in_area","tac":["seaborne"],"b":"stated","c":"h","note":"started landing troops \"in the face of strong enemy opposition\""}
+{"r":"air","src":"jm107","s":[261,262],"d":"1941-12-08","dq":"ctx","t":"between 0330 and 0930","sd":"C","tgt":"the transports","pl":"the Kota Bharu area","ac":"three or four enemy planes","eff":"damage","b":"stated","c":"h","note":"repeatedly attacked"}
+{"r":"eq","src":"jm107","s":[263],"e":"n1","d":"1941-12-08","dq":"ctx","u":"The Awajisan Maru","sd":"J","item":"boat","n":1,"nq":"exact","how":"damaged","b":"stated","c":"h","note":"set on fire"}
+{"r":"eq","src":"jm107","s":[263,264],"e":"n1","d":"1941-12-09","dq":"ctx","u":"The Awajisan Maru","sd":"J","item":"boat","n":1,"nq":"exact","how":"destroyed","b":"stated","c":"h","note":"sank the next day"}
+{"r":"eq","src":"jm107","s":[265],"e":"n1","d":"1941-12-08","dq":"ctx","u":"The Ayato Maru","sd":"J","item":"boat","n":1,"nq":"exact","how":"damaged","b":"stated","c":"h","note":"badly damaged"}
+{"r":"eq","src":"jm107","s":[265],"e":"n1","d":"1941-12-08","dq":"ctx","u":"the Sakura Maru","sd":"J","item":"boat","n":1,"nq":"exact","how":"damaged","b":"stated","c":"h","note":"badly damaged"}
+{"r":"mv","src":"jm107","s":[267],"d":"1941-12-08","dq":"ctx","t":"morning","u":"the Escort Unit","sd":"J","to":"the Patani area","kind":"withdraw","b":"stated","c":"h","note":"guiding the Ayato Maru and the Sakura Maru"}
+{"r":"air","src":"jm107","s":[268],"d":"1941-12-08","dq":"ctx","sd":"C","tgt":"The destroyer Ayanami","ac":"enemy torpedo planes","eff":"none_stated","b":"stated","c":"h","note":"evaded; no damage"}
+{"r":"oob","src":"jm107","s":[269],"d":"1941-12-08","t":"After sunset","u":"part of the 3d Destroyer Squadron","sd":"J","par":"the Kota Bharu-bound escort groups","rel":"attached","b":"stated","c":"h","note":"reinforced by Rear Admiral Hashimoto; had been in the Singora and Patani area"}
+{"r":"mv","src":"jm107","s":[269],"d":"1941-12-08","t":"After sunset","u":"his entire force","sd":"J","to":"the anchorage at Kota Bharu","b":"stated","c":"h","note":"Rear Admiral Hashimoto escorting the Ayato Maru and the Sakura Maru"}
+{"r":"x","src":"jm107","s":[269,270],"d":"1941-12-09","t":"dawn","kind":"other","sd":"J","pl":"Kota Bharu","txt":"landing resumed at dawn on the 9th after mustering scattered landing craft","b":"stated","c":"h"}
+{"r":"air","src":"jm107","s":[271],"d":"1941-12-09","dq":"ctx","t":"after sunrise","sd":"C","tgt":"the landings","eff":"none_stated","b":"stated","c":"m","note":"repeated enemy air attacks"}
+{"r":"x","src":"jm107","s":[271],"d":"1941-12-09","dq":"ctx","t":"by evening","kind":"other","sd":"J","txt":"unloading completed","b":"stated","c":"h"}
+{"r":"mv","src":"jm107","s":[272],"d":"1941-12-09","dq":"ctx","t":"afternoon","u":"the cruiser Chokai","sd":"J","to":"Camranh Bay","b":"stated","c":"h","note":"joined the 7th Cruiser Division and moved toward Camranh Bay"}
+{"r":"mv","src":"jm107","s":[272],"d":"1941-12-09","dq":"ctx","t":"afternoon","u":"the destroyer Sagiri","sd":"J","to":"Camranh Bay","b":"stated","c":"h","note":"joined the 7th Cruiser Division and moved toward Camranh Bay"}
+{"r":"mv","src":"jm107","s":[273,274],"d":"1941-12-09","dq":"ctx","t":"that night","u":"The 3d Destroyer Squadron","sd":"J","fr":"the anchorage","to":"Camranh Bay","b":"stated","c":"h","note":"left the anchorage; moved toward Camranh Bay"}
+{"r":"x","src":"jm107","s":[277],"d":"1941-12-08","t":"afternoon","kind":"intel","u":"A plane of the 22d Air Flotilla","sd":"J","pl":"Singapore","txt":"reported two battleships (believed Prince of Wales and Repulse), two cruisers and four destroyers in port","b":"reported","c":"h"}
+{"r":"x","src":"jm107","s":[277,278],"d":"1941-12-09","dq":"ctx","t":"afternoon","kind":"intel","u":"planes","sd":"J","pl":"Singapore","txt":"reported two battleships, four cruisers and four destroyers at anchor","b":"reported","c":"m"}
+{"r":"x","src":"jm107","s":[279,280],"d":"1941-12-09","t":"1710","kind":"intel","u":"the commander of the 30th Submarine Division","sd":"J","pl":"225 nautical miles from Paulo Condore Island","txt":"from I-65: two battleships of the Repulse class sighted, course 310 deg, speed 14 knots, bearing 196 deg","b":"reported","c":"h"}
+{"r":"ord","src":"jm107","s":[281],"d":"1941-12-09","dq":"ctx","to":"The entire naval force","act":"attack","b":"stated","c":"h","note":"ordered to intercept the two battleships; planes carried by the cruisers to search"}
+{"r":"ord","src":"jm107","s":[282],"d":"1941-12-09","dq":"ctx","to":"transports and other vessels","act":"withdraw","pl":"the Gulf of Thailand","b":"stated","c":"m"}
+{"r":"ord","src":"jm107","s":[283],"d":"1941-12-09","dq":"ctx","by":"the Commander in Chief of the Malay Force","to":"the naval air force","act":"attack","b":"stated","c":"h","note":"at dawn with entire strength; confirmed by C in C Southern Force"}
+{"r":"ord","src":"jm107","s":[284],"d":"1941-12-09","dq":"ctx","to":"Surface units","act":"support","b":"stated","c":"h","note":"coordinate actions with the air force attack"}
+{"r":"x","src":"jm107","s":[285],"d":"1941-12-09","t":"night","kind":"intel","u":"planes from the cruisers Kinu and Kumano","sd":"J","txt":"sighted the enemy fleet; lost contact at dawn (low clouds, rain)","b":"stated","c":"h"}
+{"r":"pos","src":"jm107","s":[287],"d":"1941-12-10","t":"About 0400","u":"the main body of the Southern Force","sd":"J","pl":"a point 50 nautical miles southeast of Poulo Condore","rel":"at","b":"stated","c":"h","note":"met the Malay Force and escort groups; took a southward course"}
+{"r":"pos","src":"jm107","s":[287],"d":"1941-12-10","t":"About 0400","u":"the main strength of the Malay Force and escort groups","sd":"J","pl":"a point 50 nautical miles southeast of Poulo Condore","rel":"at","b":"stated","c":"h"}
+{"r":"eng","src":"jm107","s":[288],"id":"n2","d":"1941-12-10","dq":"ctx","t":"0340","att":["the submarine I-58"],"def":["the main enemy force"],"out":"unclear","b":"stated","c":"h","note":"five torpedoes fired, all missed"}
+{"r":"mv","src":"jm107","s":[289],"d":"1941-12-10","dq":"ctx","t":"lost contact at 0435","u":"The submarine","sd":"J","kind":"pursue","b":"stated","c":"h","note":"I-58 surfaced and pursued at 16 knots"}
+{"r":"x","src":"jm107","s":[290],"d":"1941-12-10","dq":"ctx","t":"0815","kind":"command","u":"Admiral Kondo","sd":"J","txt":"abandoned pursuit, his ships having no hope of interception","b":"stated","c":"h"}
+{"r":"ord","src":"jm107","s":[291],"d":"1941-12-10","dq":"ctx","t":"0815","to":"the naval air fleet","act":"attack","b":"stated","c":"h","note":"attack and destroy the enemy"}
+{"r":"ord","src":"jm107","s":[291],"d":"1941-12-10","dq":"ctx","t":"0815","to":"submarines","act":"attack","b":"stated","c":"h","note":"attack and destroy the enemy"}
+{"r":"pos","src":"jm107","s":[292],"d":"1941-12-10","dq":"ctx","u":"the cruisers Mikuma","sd":"J","pl":"the waters east of Malaya","rel":"in_area","post":"cover","b":"stated","c":"m","note":"left behind for screening purposes"}
+{"r":"pos","src":"jm107","s":[292],"d":"1941-12-10","dq":"ctx","u":"Mogami","sd":"J","pl":"the waters east of Malaya","rel":"in_area","post":"cover","b":"stated","c":"m","note":"left behind for screening purposes"}
+{"r":"pos","src":"jm107","s":[292],"d":"1941-12-10","dq":"ctx","u":"the destroyers Hatsuyuki","sd":"J","pl":"the waters east of Malaya","rel":"in_area","post":"cover","b":"stated","c":"m","note":"left behind for screening purposes"}
+{"r":"pos","src":"jm107","s":[292],"d":"1941-12-10","dq":"ctx","u":"Shirayuki","sd":"J","pl":"the waters east of Malaya","rel":"in_area","post":"cover","b":"stated","c":"m","note":"left behind for screening purposes"}
+{"r":"pos","src":"jm107","s":[293],"d":"1941-12-10","dq":"ctx","t":"By 0800","u":"the enemy main force","sd":"C","pl":"the picket line of the 18th Submarine Division","rel":"at","b":"stated","c":"m","note":"penetrated the Japanese southernmost patrol"}
+{"r":"air","src":"jm107","s":[295,296],"d":"1941-12-08","sd":"J","tgt":"Singapore","pl":"Singapore","ac":"32 land-based planes of the Genzan and Mihoro Air Groups","eff":"damage","lost":0,"b":"stated","c":"h","note":"bad weather turned about half back; the remainder (Mihoro) delivered the initial blow to air units and installations; all returned safely"}
+{"r":"air","src":"jm107","s":[297,321],"d":"1941-12-09","sd":"J","tgt":"the airfield at Kuantan","pl":"Kuantan","eff":"none_stated","b":"stated","c":"h","note":"in the face of fierce antiaircraft fire"}
+{"r":"mv","src":"jm107","s":[324],"d":"1941-12-10","dq":"ctx","t":"0625","u":"9 reconnaissance planes under Lt. Makino","sd":"J","fr":"Saigon","b":"stated","c":"h","note":"took off to cover the sector 160 to 216 deg, 600 nautical miles"}
+{"r":"oob","src":"jm107","s":[326,327],"u":"1st Squadron","sd":"J","par":"Genzan Air Attack Group","rel":"part_of","b":"stated","c":"h","note":"9 torpedo attack medium bombers"}
+{"r":"oob","src":"jm107","s":[326,328],"u":"2d Squadron","sd":"J","par":"Genzan Air Attack Group","rel":"part_of","b":"stated","c":"h","note":"8 torpedo attack medium bombers"}
+{"r":"oob","src":"jm107","s":[326,329],"u":"3d Squadron","sd":"J","par":"Genzan Air Attack Group","rel":"part_of","b":"stated","c":"h","note":"9 medium bombers with 500 kg bombs"}
+{"r":"oob","src":"jm107","s":[330,331],"u":"5th Squadron","sd":"J","par":"Mihoro Air Group","rel":"part_of","b":"stated","c":"h","note":"8 medium bombers with two 250 kg bombs each"}
+{"r":"oob","src":"jm107","s":[330,332],"u":"6th Squadron","sd":"J","par":"Mihoro Air Group","rel":"part_of","b":"stated","c":"h","note":"8 medium bombers with 500 kg bombs"}
+{"r":"oob","src":"jm107","s":[330,333],"u":"7th Squadron","sd":"J","par":"Mihoro Air Group","rel":"part_of","b":"stated","c":"h","note":"8 medium bombers with 500 kg bombs"}
+{"r":"oob","src":"jm107","s":[330,334],"u":"8th Squadron","sd":"J","par":"Mihoro Air Group","rel":"part_of","b":"stated","c":"h","note":"8 torpedo attack medium bombers"}
+{"r":"oob","src":"jm107","s":[335,336],"u":"1st Squadron","sd":"J","par":"Kanoya Air Attack Group","rel":"part_of","b":"stated","c":"h","note":"9 torpedo attack medium bombers Type 1"}
+{"r":"oob","src":"jm107","s":[335,337],"u":"2d Squadron","sd":"J","par":"Kanoya Air Attack Group","rel":"part_of","b":"stated","c":"h","note":"9 torpedo attack medium bombers Type 1"}
+{"r":"oob","src":"jm107","s":[335,338],"u":"3d Squadron","sd":"J","par":"Kanoya Air Attack Group","rel":"part_of","b":"stated","c":"h","note":"9 torpedo attack medium bombers Type 1"}
+{"r":"mv","src":"jm107","s":[325,326,339],"d":"1941-12-10","dq":"ctx","t":"0730","u":"Genzan Air Attack Group","sd":"J","fr":"Saigon Base","b":"stated","c":"h","note":"took off"}
+{"r":"mv","src":"jm107","s":[325,330,339],"d":"1941-12-10","dq":"ctx","t":"0730","u":"Mihoro Air Group","sd":"J","fr":"Thudomot","b":"stated","c":"h","note":"took off"}
+{"r":"mv","src":"jm107","s":[325,335,339],"d":"1941-12-10","dq":"ctx","t":"0730","u":"Kanoya Air Attack Group","sd":"J","fr":"Thudomot","b":"stated","c":"h","note":"took off"}
+{"r":"air","src":"jm107","s":[341,342],"d":"1941-12-10","dq":"ctx","t":"1150","sd":"J","tgt":"a destroyer","ac":"Kanoya Air Attack Group","eff":"none_stated","b":"stated","c":"h","note":"some planes bombed it"}
+{"r":"x","src":"jm107","s":[343],"d":"1941-12-10","dq":"ctx","t":"1145","kind":"intel","u":"No. 3 reconnaissance plane","sd":"J","pl":"4 deg 0' N and 103 deg 55' E","txt":"located enemy BBs, course 60 deg","b":"reported","c":"h"}
+{"r":"air","src":"jm107","s":[344],"d":"1941-12-10","dq":"ctx","t":"1245","sd":"J","tgt":"Repulse","ac":"Mihoro 5th Squadron","eff":"damage","b":"stated","c":"h","note":"bombed from 3000 m; 250 kg bomb hit 4th turret, setting it afire"}
+{"r":"eq","src":"jm107","s":[345],"d":"1941-12-10","dq":"ctx","u":"","sd":"J","item":"aircraft","n":5,"nq":"exact","how":"damaged","b":"stated","c":"h","note":"five bombers damaged by enemy antiaircraft fire"}
+{"r":"air","src":"jm107","s":[346],"d":"1941-12-10","dq":"ctx","t":"1314-1316","sd":"J","tgt":"Prince of Wales","ac":"Genzan torpedo planes","typ":"torpedo","eff":"damage","b":"stated","c":"h","note":"three torpedo hits"}
+{"r":"air","src":"jm107","s":[346],"d":"1941-12-10","dq":"ctx","t":"1314-1316","sd":"J","tgt":"Repulse","ac":"Genzan torpedo planes","typ":"torpedo","eff":"damage","b":"stated","c":"h","note":"four torpedo hits"}
+{"r":"air","src":"jm107","s":[347],"d":"1941-12-10","dq":"ctx","t":"1327-1328","sd":"J","tgt":"Repulse","ac":"Mihoro 8th Squadron","typ":"torpedo","eff":"damage","b":"stated","c":"h","note":"scored four hits"}
+{"r":"air","src":"jm107","s":[348],"d":"1941-12-10","dq":"ctx","t":"1350-1354","sd":"J","tgt":"Prince of Wales","ac":"Kanoya Group","typ":"torpedo","eff":"damage","b":"stated","c":"h","note":"five torpedo hits"}
+{"r":"air","src":"jm107","s":[348],"d":"1941-12-10","dq":"ctx","t":"1350-1354","sd":"J","tgt":"Repulse","ac":"Kanoya Group","typ":"torpedo","eff":"damage","b":"stated","c":"h","note":"seven torpedo hits"}
+{"r":"eq","src":"jm107","s":[351],"d":"1941-12-10","dq":"ctx","t":"1403","u":"Repulse","sd":"C","item":"boat","n":1,"nq":"exact","how":"destroyed","b":"stated","c":"h","note":"sank after capsizing at 3 deg 40' N and 104 deg 11' E"}
+{"r":"air","src":"jm107","s":[352],"d":"1941-12-10","dq":"ctx","t":"1403","sd":"J","tgt":"Prince of Wales","ac":"Mihoro 7th Squadron","eff":"none_stated","b":"stated","c":"h","note":"bombed from 3000 m; no hits"}
+{"r":"air","src":"jm107","s":[353,354],"d":"1941-12-10","dq":"ctx","t":"1413","sd":"J","tgt":"Prince of Wales","ac":"Mihoro 6th Squadron","eff":"damage","b":"stated","c":"h","note":"bombed from 3000 m; one direct hit and several near misses"}
+{"r":"eq","src":"jm107","s":[356],"d":"1941-12-10","dq":"ctx","t":"1450","u":"Prince of Wales","sd":"C","item":"boat","n":1,"nq":"exact","how":"destroyed","b":"stated","c":"h","note":"capsized and sank at 3 deg 34.7' N, 104 deg 25.5' E"}
+{"r":"eq","src":"jm107","s":[357],"d":"1941-12-10","dq":"ctx","u":"","sd":"J","item":"aircraft","n":3,"nq":"exact","how":"lost","b":"stated","c":"h","note":"Japanese losses during this engagement"}
+{"r":"loss","src":"jm107","s":[357],"d":"1941-12-10","dq":"ctx","u":"","sd":"J","cat":"casualties","n":21,"nq":"exact","of":"men","b":"stated","c":"h","note":"Japanese losses during this engagement"}
+{"r":"mv","src":"jm107","s":[358],"d":"1941-12-10","dq":"ctx","t":"before evening","u":"Most of the attack planes and search planes","sd":"J","to":"their bases","b":"stated","c":"h"}
+{"r":"ord","src":"jm107","s":[367],"to":"one heavy artillery battalion","act":"reinforce","pl":"Malaya","b":"stated","c":"m","note":"of the 5th Division, 25th Army; Phase II, aboard 41 transports"}
+{"r":"ord","src":"jm107","s":[367],"to":"four tank companies","act":"reinforce","pl":"Malaya","b":"stated","c":"m","note":"of the 5th Division, 25th Army; Phase II, aboard 41 transports"}
+{"r":"oob","src":"jm107","s":[368],"u":"the light cruiser Sendai","sd":"J","par":"The Naval Escort Force","rel":"part_of","b":"stated","c":"h","note":"commanded by Rear Admiral Hashimoto"}
+{"r":"oob","src":"jm107","s":[368],"u":"19th Destroyer Division","sd":"J","par":"The Naval Escort Force","rel":"part_of","b":"stated","c":"h","note":"commanded by Rear Admiral Hashimoto"}
+{"r":"oob","src":"jm107","s":[368],"u":"20th Destroyer Division","sd":"J","par":"The Naval Escort Force","rel":"part_of","b":"stated","c":"h","note":"commanded by Rear Admiral Hashimoto"}
+{"r":"oob","src":"jm107","s":[368],"u":"the training cruiser Kashii","sd":"J","par":"The Naval Escort Force","rel":"part_of","b":"stated","c":"h","note":"commanded by Rear Admiral Hashimoto"}
+{"r":"oob","src":"jm107","s":[368],"u":"the frigate Shimushu","sd":"J","par":"The Naval Escort Force","rel":"part_of","b":"stated","c":"h","note":"commanded by Rear Admiral Hashimoto"}
+{"r":"ord","src":"jm107","s":[369],"to":"The main force of the 5th Division","act":"attack","pl":"Singora","b":"stated","c":"m","note":"to land near Singora"}
+{"r":"ord","src":"jm107","s":[370],"to":"The entire Malay Force","act":"support","b":"stated","c":"m","note":"to participate in Phase II, except 12th Destroyer Division, Subchaser No. 7 and 1st Minesweeper Division"}
+{"r":"ord","src":"jm107","s":[370],"to":"the Army's Kawaguchi Detachment","act":"attack","pl":"Miri","b":"stated","c":"m","note":"scheduled to land"}
+{"r":"ord","src":"jm107","s":[370],"to":"the Army's Kawaguchi Detachment","act":"attack","pl":"Seria","b":"stated","c":"m","note":"scheduled to land"}
+{"r":"ord","src":"jm107","s":[370],"to":"the Army's Kawaguchi Detachment","act":"attack","pl":"Kuching","b":"stated","c":"m","note":"scheduled to land"}
+{"r":"ord","src":"jm107","s":[372],"to":"The Borneo Base Force","act":"hold","pl":"Miri","b":"stated","c":"m","note":"safeguard and maintain air bases"}
+{"r":"ord","src":"jm107","s":[372],"to":"The Borneo Base Force","act":"hold","pl":"Kuching","b":"stated","c":"m","note":"safeguard and maintain air bases"}
+{"r":"oob","src":"jm107","s":[376],"u":"DesDiv 4","sd":"J","par":"1st Escort Unit","rel":"attached","b":"stated","c":"m","note":"\"transferred ... between 13 and 19 Dec\"; Chart No. 2a"}
+{"r":"oob","src":"jm107","s":[376],"u":"Kashii (CL-T)","sd":"J","par":"1st Escort Unit","rel":"part_of","b":"stated","c":"h","note":"Chart No. 2a, Task Organization 9 Dec - 16 Dec 1941"}
+{"r":"oob","src":"jm107","s":[376],"u":"Shimushu (PF)","sd":"J","par":"1st Escort Unit","rel":"part_of","b":"stated","c":"h","note":"Chart No. 2a, Task Organization 9 Dec - 16 Dec 1941"}
+{"r":"ord","src":"jm107","s":[376,377],"to":"1st Escort Unit","act":"support","b":"stated","c":"m","note":"direct escort of the convoy carrying the 2d Landing Force of the Adv Force of 25th Army"}
+{"r":"ord","src":"jm107","s":[376,378],"to":"1st Escort Unit","act":"support","pl":"Singora","b":"stated","c":"m","note":"support landing near Singora, and at Kota Bharu if required"}
+{"r":"oob","src":"jm107","s":[376,379],"u":"DesDiv 12 (Shirakumo, Shinonome and Murakumo)","sd":"J","par":"2d Escort Unit","rel":"part_of","b":"stated","c":"h","note":"Chart No. 2a"}
+{"r":"oob","src":"jm107","s":[376,379],"u":"SC No. 7","sd":"J","par":"2d Escort Unit","rel":"part_of","b":"stated","c":"h","note":"Chart No. 2a"}
+{"r":"oob","src":"jm107","s":[376,379],"u":"AM Div 1 (AMs Nos. 3 and 6 after the 17th)","sd":"J","par":"2d Escort Unit","rel":"part_of","b":"stated","c":"h","note":"Chart No. 2a"}
+{"r":"ord","src":"jm107","s":[379],"to":"2d Escort Unit","act":"support","b":"stated","c":"m","note":"direct escort of the convoy carrying the Kawaguchi Detachment and the Borneo Base Force"}
+{"r":"ord","src":"jm107","s":[379,380],"to":"2d Escort Unit","act":"support","pl":"Miri","b":"stated","c":"m","note":"support landings"}
+{"r":"ord","src":"jm107","s":[379,380],"to":"2d Escort Unit","act":"support","pl":"Seria","b":"stated","c":"m","note":"support landings"}
+{"r":"ord","src":"jm107","s":[379,380],"to":"2d Escort Unit","act":"support","pl":"Kuching","b":"stated","c":"m","note":"support landings"}
+{"r":"ord","src":"jm107","s":[382,386],"to":"1st Air Gp","act":"support","pl":"Miri","b":"stated","c":"m","note":"aid the landing operations of the Borneo Occupation Force"}
+{"r":"ord","src":"jm107","s":[382,386],"to":"1st Air Gp","act":"support","pl":"Seria","b":"stated","c":"m","note":"aid the landing operations of the Borneo Occupation Force"}
+{"r":"ord","src":"jm107","s":[382,386],"to":"1st Air Gp","act":"support","pl":"Kuching","b":"stated","c":"m","note":"aid the landing operations of the Borneo Occupation Force"}
+{"r":"ord","src":"jm107","s":[387],"to":"2d Air Gp","act":"support","b":"stated","c":"m","note":"aid the landing of the Borneo Occupation Force"}
+{"r":"oob","src":"jm107","s":[387],"u":"SC Div 11 (SC Nos. 7, 8 and 9)","sd":"J","par":"Base Force 9","rel":"part_of","b":"stated","c":"h","note":"Chart No. 2b"}
+{"r":"oob","src":"jm107","s":[387],"u":"AM Div 1 (AM Nos. 1, 2, 3, 4, 5, 6, of which Nos. 3 and 6 remained in the Div until 16 Dec)","sd":"J","par":"Base Force 9","rel":"part_of","b":"stated","c":"h","note":"Chart No. 2b"}
+{"r":"ord","src":"jm107","s":[387,389],"to":"Base Force","act":"support","pl":"Bandon","b":"stated","c":"m","note":"with elms of the force, cooperate in establishing and improving the airfields"}
+{"r":"ord","src":"jm107","s":[387,390],"to":"Base Force","act":"hold","pl":"anchorages","b":"stated","c":"m","note":"protect anchorages from attack by enemy warships"}
+{"r":"oob","src":"jm107","s":[392],"u":"SubDiv 13","sd":"J","par":"the SubGp of the So Force","rel":"detached","d":"1941-12-15","b":"stated","c":"m","note":"remained on duty until the 15th and then returned"}
+{"r":"ord","src":"jm107","s":[392],"to":"Minelaying Unit","act":"block","pl":"the Natuna and Koti Passages","b":"stated","c":"m"}
+{"r":"oob","src":"jm107","s":[392],"u":"Yokosuka Sp Naval Landing Force 2","sd":"J","par":"Borneo Base Force","rel":"part_of","b":"stated","c":"h","note":"Chart No. 2c"}
+{"r":"oob","src":"jm107","s":[392],"u":"Const Party 4","sd":"J","par":"Borneo Base Force","rel":"part_of","b":"stated","c":"h","note":"Chart No. 2c"}

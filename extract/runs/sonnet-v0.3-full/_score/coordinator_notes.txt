@@ -1,0 +1,8 @@
+- pra06: Milestone "414/404/303" likely OCR of 41½/40½/30½ - resolve against milestones.csv. Barstow (9 Div) disappearance 28 Jan s5531/s5538 not coded - add cmd manually.
+- pra03: "9/14 Punjab" probably 5/14; Prasad text 26 Dec vs war diary 25 Dec (s3998).
+- pra07: 'cancelled' orders/counter-attacks lack an act (s6214, s2557) - consider act 'cancel' in v0.4.
+- pra08: relative positions ('left of 4 Norfolk') coded pos with pl=unit, c l - resolve should place relative to that unit.
+- per05/pra06: contingent plans (Singapore perimeter 9/10 Feb s3318-22, Wavell withdrawal discretion) skipped by design; ord act list lacks reconnoitre/patrol/cancel - v0.4.
+- per06: FRONT-LINE place lists not extracted: Perc s3406-3407 (front line by places) and s3688-3689 (foremost positions at cessation 15 Feb). Add manually as front-line anchors. Scorched-earth LVII s3707-3730 undated.
+- wgm05: 8 cmd records u='' (Robertson, Olliff, Williams, Maher, Duncan; Muar/Bakri 17-22 Jan) - fill units in resolve (Robertson/Olliff=2/29 Bn AIF; Duncan=45 Ind Bde; check Maher, Williams). Spot-check dq in first 3 records.
+- wgm09: cmd Assheton killed u='' -> 2/20th Bn AIF (9 Feb). Argylls strength read 400 (OCR '40 0').
