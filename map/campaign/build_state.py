@@ -1,30 +1,37 @@
-"""Build the campaign state (unit tracks, fronts, moves, sectors, modelled force ratios) for the Leaflet viewer.
+"""Build the campaign state of the 1941-42 Malaya campaign (8 Dec 1941 - 15 Feb 1942) for the Leaflet viewer.
 
-    python3 map/campaign/build_state.py extract/pilot/gold_*.jsonl [--seg extract/pilot/seg] [--out map/campaign/campaign.json]
+    python3 map/campaign/build_state.py [extract/runs/sonnet-v0.3-full/*.jsonl] [--seg extract/full/seg]
+                                        [--out map/campaign/campaign.json] [--sents map/campaign/sentences.json]
 
-Input-agnostic: any set of extraction .jsonl files in the v0.2 record schema. Unit names resolve through
-units/resolve.py (units/aliases.csv), place strings through map/campaign/gazetteer.csv (rebuild both from the same
-inputs: units/build_aliases.py, map/campaign/build_gazetteer.py). Sentence texts come from the seg/*.sents.jsonl files.
+Re-runnable: it reads the extraction records, map/campaign/place_map.csv + places.csv (build_places.py; fallback
+gazetteer.csv), units/units.csv + aliases.csv (via units/resolve.py), units/oob_timeline.csv (date-aware parents) and
+units/strength_timeline.csv. Nothing under extract/ or units/ is written.
 
-What is stated and what is not (every element carries a 'k' kind and the sentence ids it rests on):
-  observations  k=stated    a pos/mv/eng/dem/ud record puts the unit at a place at a date (and time where given)
-                k=order     an ord record (hold/occupy/move/withdraw...) puts it there: INFERRED from the order
-                tq          time quality: clock | part (part of day, mapped to a default hour) | none (12:00 default)
-                            | ctx_date (date inherited from a nearby dated record in the same source)
-  fronts        DERIVED: J front = furthest point down the axis any Japanese observation has reached so far;
-                C front = most forward Commonwealth position (<= 3 days old) not behind the J front
-  moves         mv records (k=stated; start = 'fr' or the unit's previous observation: from_prev) and ord records
-                (k=order, dashed)
-  sectors       HAND-DRAWN schematic polygons, each citing the sentences that define it
-  force         MODELLED: establishment estimates with low/high bands, adjusted by stated strengths
-JM-54 clock times are taken as Tokyo time (UTC+9) and shifted -1h30 to Malayan time (UTC+7:30): an ASSUMPTION.
+What is stated and what is not (every element carries a 'k' kind and the record / sentence ids it rests on):
+  observations  k=stated   pos/mv/eng/dem/ud record puts the unit at a place at a date (and time where given)
+                k=order    an ord record (hold/occupy/...) puts it there: INFERRED from the order
+                k=rel      the place slot names another unit ("left of 4 Norfolk"): INFERRED, placed at that unit
+                tq         time quality: clock | clock_jm_shifted (low confidence) | part | none (12:00) | ctx_date
+                fl         flags: jump (contradicts the unit's chronology), g_fixed (Kirby OCR day), ...
+  fronts        DERIVED per axis: J front = furthest point along the axis any Japanese observation has reached so
+                far; C front = most forward Commonwealth position (<= 3 days old) not behind the J front.
+                Axes are traced roads where available (Tapah - Labis) and straight segments between towns elsewhere.
+  moves         mv records (stated; start = 'fr' or the unit's previous observation) and ord records (dashed)
+  sectors       DERIVED per day: hull of the located units that belong to a formation on that day (oob_timeline)
+  force         MODELLED: stated strengths (strength_timeline) else establishment, low/high bands
+  loc           line of communication: road distance along an axis from its landing point (J) / to Singapore (C)
+JM-54 / JM-107 clock times are taken as Tokyo time (UTC+9) and shifted -1h30 to Malayan time: an ASSUMPTION,
+low confidence.
 """
 import argparse
+import bisect
 import csv
 import glob
 import json
+import math
 import os
 import re
+import statistics
 import sys
 from collections import Counter, defaultdict
 from datetime import datetime, timedelta
@@ -36,62 +43,103 @@ sys.path.insert(0, os.path.join(ROOT, "units"))
 from geo import KL_ANCHORS, PERAK_ANCHORS, Line, MilestoneCount, hav, load_roads, offset  # noqa: E402
 from resolve import Resolver  # noqa: E402
 
-T0 = datetime(1942, 1, 6, 12, 0)          # slider start
-T1 = datetime(1942, 1, 15, 0, 0)          # slider end
-SEED0 = datetime(1942, 1, 1)              # records from here on seed positions
-DAYS = [datetime(1942, 1, d) for d in range(7, 15)]
+T0 = datetime(1941, 12, 8, 0, 0)          # slider start
+T1 = datetime(1942, 2, 16, 0, 0)          # slider end (end of 15 Feb)
+SEED0 = datetime(1941, 12, 1)             # records from here on seed positions
+DAYS = [T0 + timedelta(days=i) for i in range((T1 - T0).days)]
 MAX_ACC = 10000                           # metres: places vaguer than this are not used as positions
+FRONT_ACC = 5000                          # metres: places vaguer than this do not set fronts
 STALE = timedelta(days=3)
 AXIS_DIST = 15000                         # metres: an observation belongs to an axis within this distance
 WINDOW = 40000                            # metres either side of the contact point for local force ratio
 JM_SHIFT = timedelta(hours=-1, minutes=-30)
-MAX_ARROW = {"stated": 250000, "from_prev": 60000, "order": 40000}  # metres; longer inferred arrows are dropped
+MAX_ARROW = {"stated": 250000, "from_prev": 60000, "order": 40000}
 UNDATED_GAP = 12                          # sentences: undated record inherits a preceding date this close
+JUMP_KM_DAY = 80.0                        # chronology check: a unit cannot move further than this per day
+ORD_REACH = 40000
+POS_ACTS = {"hold", "occupy", "relieve", "block", "delay", "rest", "deny", "form"}
+ARROW_ACTS = {"move", "withdraw", "pursue", "relieve", "reinforce", "follow"}
+COMBAT_TYPES = {"inf", "recce", "mixed"}
+COMBAT_ECH = {"bn", "regt", "det", "force", "coy"}
+EST_LO = 0.6
+FIX_BAND = 0.15
+DEFAULT_EST = {("C", "bn"): 700, ("J", "bn"): 850, ("C", "coy"): 120, ("J", "coy"): 150, ("C", "regt"): 1500,
+               ("J", "regt"): 2600, ("C", "det"): 400, ("J", "det"): 800, ("C", "force"): 600, ("J", "force"): 800}
+SECT_ECH = {"corps": 1, "div": 2, "fortress": 2, "grp": 3, "group": 3, "force": 3, "bde": 3}
+SECT_STALE = timedelta(hours=36)         # sectors use only positions this fresh
+SECT_TRIM = 40000                         # metres: members further than this from the median position are left out of the hull
+SECT_MAXSPAN = 90000                      # metres: a hull wider than this is not a coherent sector and is not drawn
+POSITION_TYPES = {"pos", "mv", "eng", "dem", "ud", "ord"}
+FRONT_EXCL_TYPES = {"air", "naval", "svc", "coast", "med", "sigs", "sig"}
+FRONT_EXCL_ECH = {"command", "army", "army_group", "fortress", "hq"}
+J_KM_DAY = 45.0                           # fastest plausible advance of the Japanese front (km/day)
+C_NEAR = 150000                           # the C front must lie within this distance ahead of the J front
+ENTRY = {"trunk": 130000, "kroh": 150000, "kelantan": 40000, "pahang": 40000, "east_coast": 40000, "coast": 60000,
+         "kluang": 60000, "singapore": 10 ** 9}
 
-PART = [  # (regex, hour, minute) for parts of the day
+PART = [
     (r"early hours|very early in the morning|before dawn", 4, 0), (r"first light|dawn|daybreak", 6, 30),
     (r"early morning", 6, 0), (r"late afternoon", 17, 0), (r"afternoon", 15, 0), (r"noon|midday", 12, 0),
     (r"morning", 9, 0), (r"dusk|evening|nightfall", 18, 30), (r"midnight", 23, 59), (r"night", 22, 0),
 ]
-POS_ACTS = {"hold", "occupy", "relieve", "block", "delay", "rest", "deny", "form"}   # orders that put a unit somewhere
-ORD_REACH = 40000   # metres: an order places a unit only this close to its last stated position
-ARROW_ACTS = {"move", "withdraw", "pursue", "relieve", "reinforce", "follow"}
-COMBAT_TYPES = {"inf", "recce", "mixed"}
-COMBAT_ECH = {"bn", "regt", "det", "force", "coy"}
-TANK_UNITS = ["J_TKBN5", "J_1TK", "J_6TK", "J_MUKAIDE"]
-EST_LO = 0.6                              # low bound as a share of establishment (units a month into the campaign)
-FIX_BAND = 0.15                           # +- around a stated strength
 
-# Qualitative strength statements turned into a share of establishment (MODELLED, cited)
-QUAL = [
-    ("kirby1", 4881, "C_12BDE", 0.15, "'virtually ceased to exist'"),
-    ("kirby1", 4881, "C_28BDE", 0.33, "'reduced to a third of its original strength'"),
-    ("perc", 2123, "C_12BDE", 0.2, "'only the equivalent of about a company each'"),
-    ("prasad", 4639, "C_28BDE", 0.33, "'the strength of only one battalion'"),
-    ("kirby1", 4888, "C_11DIV", None, "'ceased to be an effective fighting force' (no number applied)"),
-]
-
-AXES = {
-    "trunk": {"name": "West-coast trunk road (Tapah - Kuala Lumpur - Tampin)", "from": None},
-    "johore": {"name": "Johore road net (Tampin - Gemas - Segamat - Labis)", "from": datetime(1942, 1, 11)},
-    "coast": {"name": "West coast road (Kuala Selangor - Klang - Port Dickson - Muar - Batu Pahat), schematic",
-              "from": None},
-    "east": {"name": "Pahang / east (Kuantan - Temerloh - Bentong), schematic", "from": None},
-}
-COAST = [(3.340, 101.252), (3.219, 101.329), (3.137, 101.360), (3.044, 101.446), (2.820, 101.500), (2.753, 101.443),
-         (2.690, 101.745), (2.522, 101.796), (2.196, 102.248), (2.045, 102.568), (1.850, 102.930)]
-EAST = [(3.810, 103.330), (3.586, 102.770), (3.450, 102.420), (3.480, 102.350), (3.420, 102.040), (3.520, 101.910)]
-TAMPIN = (2.478, 102.235)
-TOWNS = [("Sungkai", 3.995, 101.311), ("Trolak", 3.8918, 101.3781), ("Kg Slim", 3.8319, 101.4097),
+# Qualitative strength statements are no longer hard-coded: strength_timeline.csv (units/) carries them.
+TOWNS = [("Sadao", 6.64, 100.42), ("Jitra", 6.264, 100.425), ("Alor Star", 6.118, 100.369), ("Gurun", 5.820, 100.477),
+         ("Sungei Patani", 5.65, 100.50), ("Butterworth", 5.394, 100.366), ("Taiping", 4.85, 100.74),
+         ("Kuala Kangsar", 4.767, 100.933), ("Ipoh", 4.597, 101.09), ("Kampar", 4.313, 101.153), ("Tapah", 4.197, 101.262),
+         ("Sungkai", 3.995, 101.311), ("Trolak", 3.8918, 101.3781), ("Kg Slim", 3.8319, 101.4097),
          ("Slim River Bridge", 3.8508, 101.4800), ("Tanjong Malim", 3.686, 101.520), ("Kuala Kubu Road", 3.567, 101.635),
          ("Serendah", 3.373, 101.610), ("Rawang", 3.322, 101.577), ("Kuala Lumpur", 3.1478, 101.6953),
          ("Kajang", 2.993, 101.789), ("Seremban", 2.733, 101.945), ("Tampin", 2.478, 102.235),
          ("Gemencheh", 2.536, 102.403), ("Gemas", 2.580, 102.600), ("Batu Anam", 2.580, 102.706),
-         ("Segamat", 2.5084, 102.8124), ("Labis", 2.393, 103.036), ("Kuala Selangor", 3.340, 101.252),
+         ("Segamat", 2.5084, 102.8124), ("Labis", 2.393, 103.036), ("Yong Peng", 2.01, 103.06),
+         ("Ayer Hitam", 1.917, 103.192), ("Kulai", 1.667, 103.60), ("Johore Bahru", 1.46, 103.76),
+         ("Bukit Timah", 1.329, 103.802), ("Singapore", 1.29, 103.85), ("Kuala Selangor", 3.340, 101.252),
          ("Kapar", 3.137, 101.360), ("Klang", 3.044, 101.446), ("Morib", 2.753, 101.443), ("Port Dickson", 2.522, 101.796),
-         ("Malacca", 2.196, 102.248), ("Muar", 2.045, 102.568), ("Batu Pahat", 1.850, 102.930), ("Kuantan", 3.810, 103.330),
-         ("Temerloh", 3.450, 102.420), ("Bentong", 3.520, 101.910), ("Batang Berjuntai", 3.365, 101.410),
-         ("Batu Arang", 3.324, 101.465), ("Kuang", 3.262, 101.553)]
+         ("Malacca", 2.196, 102.248), ("Muar", 2.045, 102.568), ("Batu Pahat", 1.832, 102.945), ("Pontian", 1.487, 103.389),
+         ("Kuantan", 3.810, 103.330), ("Temerloh", 3.450, 102.420), ("Bentong", 3.520, 101.910), ("Maran", 3.583, 102.767),
+         ("Pekan", 3.5, 103.417), ("Endau", 2.65, 103.62), ("Mersing", 2.43, 103.84), ("Jemaluang", 2.283, 103.867),
+         ("Kluang", 2.03, 103.32), ("Kota Bharu", 6.13, 102.24), ("Tanah Merah", 5.81, 102.15), ("Kuala Krai", 5.533, 102.2),
+         ("Gua Musang", 4.88, 101.97), ("Kuala Lipis", 4.184, 102.054), ("Jerantut", 3.94, 102.36), ("Patani", 6.87, 101.25),
+         ("Yala", 6.54, 101.28), ("Betong", 5.773, 101.071), ("Kroh", 5.712, 100.993), ("Grik", 5.417, 101.133),
+         ("Lenggong", 5.068, 100.972), ("Kranji", 1.4228, 103.7504), ("Tengah", 1.3875, 103.708), ("Jurong", 1.349, 103.719),
+         ("Batang Berjuntai", 3.365, 101.410), ("Batu Arang", 3.324, 101.465), ("Kuang", 3.262, 101.553),
+         ("Rengam", 1.88, 103.39), ("Paloh", 2.2, 103.22), ("Bakri", 2.013, 102.68), ("Parit Sulong", 1.97, 102.87)]
+
+AX_TRUNK_N = [(7.20, 100.60), (6.64, 100.42), (6.51, 100.42), (6.264, 100.425), (6.118, 100.369), (5.820, 100.477),
+              (5.65, 100.50), (5.394, 100.366), (5.17, 100.479), (5.12, 100.49), (5.01, 100.53), (4.85, 100.74),
+              (4.767, 100.933), (4.597, 101.09), (4.313, 101.153)]          # then the traced road from Tapah
+AX_TRUNK_S = [(2.01, 103.06), (1.917, 103.192), (1.667, 103.60), (1.53, 103.66), (1.46, 103.76), (1.436, 103.787),
+              (1.329, 103.802), (1.29, 103.85)]                              # after Labis
+AXES_DEF = {   # name, waypoints (None = built from the traced road), direction of the Japanese advance, from-date, loc mode
+    "trunk": ("West-coast trunk road and railway: Sadao - Jitra - Gurun - Ipoh - Slim River - Kuala Lumpur - Gemas - Labis - "
+              "Johore Bahru - Singapore (Tapah-Labis traced on the HIND tiles; rest straight segments between towns)", None),
+    "kroh": ("Patani - Kroh - Grik - Lenggong - Kuala Kangsar (Kroh road, straight segments)",
+             [(6.87, 101.25), (6.54, 101.28), (5.773, 101.071), (5.712, 100.993), (5.417, 101.133), (5.068, 100.972),
+              (4.767, 100.933)]),
+    "kelantan": ("Kota Bharu - Tanah Merah - Kuala Krai - Gua Musang - Kuala Lipis - Jerantut - Temerloh (straight segments)",
+                 [(6.13, 102.24), (5.81, 102.15), (5.533, 102.2), (4.88, 101.97), (4.184, 102.054), (3.94, 102.36),
+                  (3.45, 102.42)]),
+    "pahang": ("Kuantan - Maran - Temerloh - Bentong (straight segments)",
+               [(3.81, 103.33), (3.583, 102.767), (3.45, 102.42), (3.52, 101.91)]),
+    "east_coast": ("Kuantan - Pekan - Endau - Mersing - Jemaluang - Kluang (straight segments)",
+                   [(3.81, 103.33), (3.5, 103.417), (2.65, 103.62), (2.43, 103.84), (2.283, 103.867), (2.03, 103.32)]),
+    "coast": ("West coast road: Kuala Selangor - Klang - Port Dickson - Malacca - Muar - Batu Pahat - Pontian - Johore Bahru "
+              "(straight segments)", [(3.340, 101.252), (3.219, 101.329), (3.137, 101.360), (3.044, 101.446), (2.820, 101.500),
+                                      (2.753, 101.443), (2.690, 101.745), (2.522, 101.796), (2.196, 102.248), (2.045, 102.568),
+                                      (2.013, 102.680), (1.97, 102.87), (1.832, 102.945), (1.748, 103.071), (1.487, 103.389),
+                                      (1.53, 103.66), (1.46, 103.76)]),
+    "kluang": ("Labis - Paloh - Kluang - Rengam - Kulai (Johore railway and road, straight segments)",
+               [(2.393, 103.036), (2.20, 103.22), (2.03, 103.32), (1.88, 103.39), (1.667, 103.60)]),
+    "singapore": ("Singapore Island: Tanjong Murai - Bulim - Bukit Timah - Singapore (straight segments)",
+                  [(1.42, 103.64), (1.40, 103.69), (1.36, 103.74), (1.329, 103.802), (1.31, 103.83), (1.29, 103.85)]),
+}
+
+
+def is_candidate(r):
+    """Records that could place a unit: position-bearing types (ud only with a loc, ord only with a placing/moving act)."""
+    return r["r"] in POSITION_TYPES and not (r["r"] == "ud" and not r.get("loc")) \
+        and not (r["r"] == "ord" and r.get("act") not in POS_ACTS | ARROW_ACTS)
 
 
 # ----------------------------------------------------------------------------------------------------------- inputs
@@ -100,7 +148,10 @@ def load_records(files):
     for f in files:
         for i, ln in enumerate(open(f)):
             if ln.strip():
-                r = json.loads(ln)
+                try:
+                    r = json.loads(ln)
+                except ValueError:
+                    continue
                 r["_id"] = f"{os.path.basename(f)}:{i + 1}"
                 recs.append(r)
     return recs
@@ -117,10 +168,13 @@ def load_sents(segdir):
 
 
 class Gazetteer:
+    """Old prototype gazetteer.csv: fallback for strings missing from place_map.csv."""
+
     def __init__(self, path=os.path.join(HERE, "gazetteer.csv")):
         self.rows = defaultdict(list)
-        for r in csv.DictReader(open(path)):
-            self.rows[r["place"]].append(r)
+        if os.path.exists(path):
+            for r in csv.DictReader(open(path)):
+                self.rows[r["place"]].append(r)
 
     def get(self, place, src, s):
         rows = self.rows.get(place)
@@ -131,22 +185,134 @@ class Gazetteer:
         if not r or not r["lat"]:
             return None
         return {"ll": [float(r["lat"]), float(r["lon"])], "acc": int(float(r["acc_m"] or 99999)),
-                "method": r["method"], "ms": r["ms"], "note": r["note"]}
+                "gm": "gazetteer:" + r["method"].replace("context:", "")}
+
+
+GENERIC_NOTE = ("generic feature", "which frontier")
+STOPNAMES = {"ledge", "thomson", "alexandra", "dairy farm", "racecourse", "naval base", "jabor", "kedah", "perak"}
+POINT_KINDS = {"town", "kampong", "airfield", "rail_station", "bridge", "hill", "river"}
+GENERIC_RIVER = re.compile(r"river|ferry|bridge|crossing", re.I)
+
+
+class Places:
+    """Raw place string -> point, via place_map.csv (build_places.py), generic-place context, milestone rules."""
+
+    def __init__(self, builder):
+        self.B = builder
+        self.map = {r["raw"]: r for r in csv.DictReader(open(os.path.join(HERE, "place_map.csv")))}
+        self.pl = {r["id"]: r for r in csv.DictReader(open(os.path.join(HERE, "places.csv")))}
+        self.gaz = Gazetteer()
+        names = {}
+        for pid, r in self.pl.items():
+            if r["kind"] not in POINT_KINDS or int(float(r["acc_m"] or 99999)) > 3000:
+                continue
+            for nm in [r["name"]] + [a for a in (r["alt"] or "").split("|") if a]:
+                if len(nm) >= 5 and nm.lower() not in STOPNAMES and not nm.lower().startswith(("the ", "kg.", "road")):
+                    names.setdefault(nm.lower(), pid)
+        self.names = names
+        self.rx = re.compile(r"\b(" + "|".join(re.escape(n) for n in sorted(names, key=lambda x: -len(x))) + r")\b", re.I)
+        self.ctx_ok = 0
+        self.ctx_fail = 0
+
+    def sent(self, src, n):
+        return self.B.sents.get(f"{src}:{n}", "")
+
+    def context_place(self, rec, raw):
+        """Generic place ('the bridge', 'the town'): the nearest named place in the cited sentences, else in the
+        three sentences before them. Accuracy is widened to 2.5 km: this is a reading of the text, not a gazetteer row."""
+        src, s = rec["src"], sorted(rec["s"])
+        want_river = bool(GENERIC_RIVER.search(raw))
+        cands = []
+        for back, n in [(0, k) for k in s] + [(i, s[0] - i) for i in (1, 2, 3)]:
+            txt = self.sent(src, n)
+            low = raw.lower()
+            at = txt.lower().find(low)
+            for m in self.rx.finditer(txt):
+                pid = self.names[m.group(1).lower()]
+                kind = self.pl[pid]["kind"]
+                pen = 0 if (kind == "river") == want_river else 40
+                dist = abs(m.start() - at) if at >= 0 else 60
+                cands.append((back * 100 + pen + dist, pid, n))
+            if cands and back == 0:
+                pass
+        if not cands:
+            return None
+        cands.sort()
+        _, pid, n = cands[0]
+        p = self.pl[pid]
+        return {"ll": [float(p["lat"]), float(p["lon"])], "acc": max(int(float(p["acc_m"])), 2500), "name": f"{raw} [= {p['name']}]",
+                "gm": "context:" + pid, "ctx_s": f"{src}:{n}", "conf": "l"}
+
+    def milestone(self, rec, raw, rel):
+        m = re.match(r"ms:(\d+)@(\w+)", rel)
+        if not m:
+            return None
+        n, kind = int(m.group(1)), m.group(2)
+        half = 0.5 if kind == "ocr" and re.search(r"(\d{2})[34]\b", raw) else 0
+        n += half
+        day = rec["_day"]
+        if 55 <= n <= 91:
+            ll, how = self.B.perak.point(n), "ms_perak"
+        elif n < 55 and day is not None and datetime(1942, 1, 8) <= day <= datetime(1942, 1, 12) and n <= 52:
+            ll, how = self.B.kl.point(n), "ms_kl_by_date"
+        else:
+            return None
+        return {"ll": [round(ll[0], 5), round(ll[1], 5)], "acc": 2500, "name": raw, "gm": how + (" (OCR half)" if half else ""),
+                "conf": "l"}
+
+    def get(self, raw, rec, depth=0):
+        """-> (place dict, None) or (None, reason)."""
+        r = self.map.get(raw)
+        if r is None:
+            g = self.gaz.get(raw, rec["src"], rec["s"][-1])
+            if g:
+                g["name"] = raw
+                return (g, None) if g["acc"] <= MAX_ACC else (None, "place too vague")
+            return None, "place not in place_map"
+        if r["lat"]:
+            acc = int(float(r["acc_m"] or 99999))
+            if acc > MAX_ACC:
+                return None, "place too vague"
+            pm = self.pl.get(r["place_id"].split("|")[0])
+            return {"ll": [float(r["lat"]), float(r["lon"])], "acc": acc, "name": raw, "gm": (pm["method"] if pm else r["resolver"]),
+                    "conf": r["confidence"], "rel": r["relation"]}, None
+        note = r["note"]
+        if r["relation"].startswith("ms:"):
+            g = self.milestone(rec, raw, r["relation"])
+            return (g, None) if g else (None, "milestone not on a traced road")
+        if any(k in note for k in GENERIC_NOTE) or raw.lower().strip() in ("the town", "the village", "the road"):
+            g = self.context_place(rec, raw)
+            if g:
+                self.ctx_ok += 1
+                return g, None
+            self.ctx_fail += 1
+            return None, "generic place, no context"
+        if "unit/force name" in note:
+            return None, "unit name in place slot"
+        if "no place named" in note or "vague" in note:
+            return None, "vague or no place named"
+        if "milestone" in note:
+            return None, "milestone not on a traced road"
+        if "numbered hill" in note:
+            return None, "numbered hill without a reference"
+        if "unknown place" in note:
+            return None, "place not in gazetteer"
+        return None, "place unresolved"
 
 
 # ------------------------------------------------------------------------------------------------------------ times
 def parse_time(rec, day):
-    """-> (datetime, quality). JM-54 clock times are shifted from Tokyo to Malayan time."""
+    """-> (datetime, quality). JM clock times are shifted from Tokyo to Malayan time and marked low confidence."""
     t = (rec.get("t") or "").strip()
     low = t.lower().replace("i a.m", "1 a.m").replace("l a.m", "1 a.m")
     m = re.match(r"^(?:about |at |by |from |until |nearly |shortly before |after )?(\d{2}):?(\d{2})(?:\s*hours|\s*hrs)?$", low) \
         or re.search(r"about (\d{2})(\d{2}) hours", low)
     hm = None
-    if m and int(m.group(1)) < 24:
+    if m and int(m.group(1)) < 24 and int(m.group(2)) < 60:
         hm = (int(m.group(1)), int(m.group(2)))
     else:
         m = re.search(r"(\d{1,2})(?:[.:](\d{2}))?\s*([ap])\.?\s*m\b", low)
-        if m:
+        if m and int(m.group(1)) <= 12:
             h = int(m.group(1)) % 12 + (12 if m.group(3) == "p" else 0)
             hm = (h, int(m.group(2) or 0))
     if hm:
@@ -159,27 +325,82 @@ def parse_time(rec, day):
         a, b = int(m.group(1)), int(m.group(2))
         if day.day == b:
             return day.replace(hour=1), "part"
-        return day.replace(day=a).replace(hour=22) if 1 <= a <= 31 else day.replace(hour=22), "part"
+        return day.replace(hour=22), "part"
     for rx, h, mi in PART:
         if re.search(rx, low):
             return day.replace(hour=h, minute=mi), "part"
     return day.replace(hour=12), "none"
 
 
-def assign_dates(recs):
-    """Date each record: its own d, or (marked ctx_date) the nearest preceding dated record in the same source."""
+GDAY = re.compile(r"^(?:[\d]{0,2}(?:roth|rath)?\s*[/;]\s*)?(g)(th|rd|nd|st|oth|ist)$|^(g)(th|rd|oth|ist)\s*[/;]|[/;]\s*(g)(th|rd|oth|ist)$",
+                  re.I)
+
+
+def g_candidates(raw):
+    """Day-of-month candidates for a Kirby OCR day token with a garbled leading digit ('gth' = 9th or 4th; 'g' = 3, 4 or 9)."""
+    m = re.search(r"(?<![\w/])g(th|rd|nd|st|oth|ist)(?![\w])", raw.lower())
+    if not m or re.search(r"\b(?:div|brigade|battalion|regiment|infantry|jat|guards|field|company)", raw.lower()):
+        return None
+    suf = m.group(1)
+    if suf == "oth":
+        return [30, 9, 4, 3]
+    if suf == "ist":
+        return [31]
+    if suf == "rd":
+        return [3]
+    return [9, 4, 3]
+
+
+def assign_dates(recs, stats):
+    """Date each record: its own d, or (marked ctx_date) the nearest preceding dated record in the same source.
+    Kirby 'g' OCR days are re-read against the neighbouring dated records."""
     by_src = defaultdict(list)
     for r in recs:
         by_src[r["src"]].append(r)
     for src, rs in by_src.items():
         rs.sort(key=lambda r: (min(r["s"]), r["_id"]))
+        # neighbours for the g-day check: dated records with no garbled-day raw
+        clean = [(min(r["s"]), datetime.strptime(r["d"], "%Y-%m-%d").toordinal()) for r in rs
+                 if r.get("d") and re.match(r"^\d{4}-\d{2}-\d{2}$", r["d"]) and not r.get("raw") and r.get("dq") != "ctx"]
+        keys = [c[0] for c in clean]
         last = None
         for r in rs:
-            if r.get("d") and re.match(r"^\d{4}-\d{2}-\d{2}$", r["d"]):
+            r["_dflag"] = []
+            ok = r.get("d") and re.match(r"^\d{4}-\d{2}-\d{2}$", r["d"])
+            if ok:
+                try:
+                    day = datetime.strptime(r["d"], "%Y-%m-%d")
+                except ValueError:
+                    ok = False
+            if ok:
+                cands = g_candidates(r["raw"]) if r.get("raw") and r.get("dq") in ("ocr", "ctx") else None
+                if cands:
+                    i = bisect.bisect_left(keys, min(r["s"]))
+                    near = [o for k, o in clean[max(0, i - 8):i + 8] if abs(k - min(r["s"])) <= 40]
+                    if near:
+                        med = statistics.median(near)
+                        opts = []
+                        for dd in cands:
+                            for mo in (day.month, ):
+                                try:
+                                    opts.append(datetime(day.year, mo, dd))
+                                except ValueError:
+                                    pass
+                        if opts:
+                            best = min(opts, key=lambda x: abs(x.toordinal() - med))
+                            cur = abs(day.toordinal() - med)
+                            if best != day and (day.day not in cands or cur - abs(best.toordinal() - med) >= 3):
+                                r["_dflag"].append(f"g_fixed {day:%d %b}->{best:%d %b} (raw '{r['raw']}')")
+                                day = best
+                                stats["g_fixed"] += 1
+                            elif day.day in cands:
+                                stats["g_checked"] += 1
                 last = r
-                r["_day"] = datetime.strptime(r["d"], "%Y-%m-%d"); r["_dq"] = "stated" if r.get("dq") != "ctx" else "ctx"
+                r["_day"] = day
+                r["_dq"] = "stated" if r.get("dq") != "ctx" else "ctx"
             elif last and min(r["s"]) - max(last["s"]) <= UNDATED_GAP:
-                r["_day"] = last["_day"]; r["_dq"] = "inherited"
+                r["_day"] = last["_day"]
+                r["_dq"] = "inherited"
             else:
                 r["_day"] = None
         for r in rs:
@@ -187,11 +408,11 @@ def assign_dates(recs):
                 r["_t"], r["_tq"] = parse_time(r, r["_day"])
                 if r["_dq"] == "inherited":
                     r["_tq"] = "ctx_date"
+                    r["_dflag"].append("date inherited")
 
 
 # -------------------------------------------------------------------------------------------------------- geometry
 def hull(pts):
-    """Convex hull (monotone chain) of (lat, lon) points."""
     P = sorted(set(pts), key=lambda p: (p[1], p[0]))
     if len(P) < 3:
         return P
@@ -208,48 +429,165 @@ def hull(pts):
     return lo[:-1] + up[:-1]
 
 
-def buffer(pts, w):
-    """Schematic sector outline: convex hull of points w metres either side of a road stretch (resampled)."""
-    L = Line(pts)
-    n = max(2, int(L.length / 300))
-    samp = [L.at(L.length * i / n) for i in range(n + 1)]
-    ring = []
-    for p in samp:
-        for b in range(0, 360, 30):
-            ring.append(offset(p, b, w))
-    return [[round(a, 5), round(b, 5)] for a, b in hull(ring)]
+def blob(pts, w=3000):
+    ring = [offset(p, b, w) for p in pts for b in range(0, 360, 45)]
+    return [[round(a, 4), round(b, 4)] for a, b in hull(ring)]
 
 
-def thin(pts, step=8):
-    return [[round(p[0], 5), round(p[1], 5)] for p in pts[::step]] + [[round(pts[-1][0], 5), round(pts[-1][1], 5)]]
+def thin(pts, step=1):
+    out = [[round(p[0], 5), round(p[1], 5)] for p in pts[::step]]
+    last = [round(pts[-1][0], 5), round(pts[-1][1], 5)]
+    return out if out[-1] == last else out + [last]
 
 
 def nearest_town(ll):
     best = min(TOWNS, key=lambda t: hav(ll, (t[1], t[2])))
     d = hav(ll, (best[1], best[2]))
-    return best[0] if d < 1500 else f"{d / 1000:.0f} km from {best[0]}"
+    return best[0] if d < 2500 else f"{d / 1000:.0f} km from {best[0]}"
+
+
+# ------------------------------------------------------------------------------------------- organisation / strength
+class Org:
+    """Date-aware parents from units/oob_timeline.csv (undated rows are not applied; the units.csv parent is the base)."""
+
+    def __init__(self, R):
+        self.R = R
+        self.rows = defaultdict(list)
+        rank = {"h": 3, "m": 2, "l": 1}
+        for r in csv.DictReader(open(os.path.join(ROOT, "units", "oob_timeline.csv"))):
+            if "not applied" in r["note"] or r["rel"] in ("support", "detached"):
+                continue
+            self.rows[r["unit_id"]].append((r["from_date"] or "0000", r["to_date"] or "9999", rank.get(r["conf"], 1), r["parent_id"], r["rel"]))
+        self.cache = {}
+
+    def parent(self, uid, day):
+        k = (uid, day)
+        if k in self.cache:
+            return self.cache[k]
+        best = None
+        for f, t, c, p, rel in self.rows.get(uid, []):
+            if f <= day <= t and p in self.R.units and (best is None or (f, c) >= best[0]):
+                best = ((f, c), p)
+        res = best[1] if best else (self.R.units.get(uid, {}).get("parent") or None)
+        self.cache[k] = res
+        return res
+
+    def chain(self, uid, day):
+        out, cur = [], uid
+        while cur and len(out) < 8:
+            cur = self.parent(cur, day)
+            if not cur or cur in out or cur == uid:
+                break
+            out.append(cur)
+        return out
+
+
+class Strength:
+    """Stated strengths (strength_timeline.csv) with fallback to establishment (units.csv est_men, then echelon defaults)."""
+
+    def __init__(self, R):
+        self.R = R
+        self.st = defaultdict(list)
+        self.estrow = {}
+        for r in csv.DictReader(open(os.path.join(ROOT, "units", "strength_timeline.csv"))):
+            uid = r["unit_id"]
+            if uid not in R.units:
+                continue
+            if r["kind"] == "establishment":
+                if r["men"]:
+                    try:
+                        self.estrow[uid] = float(r["men"])
+                    except ValueError:
+                        pass
+                continue
+            d = r["date"]
+            if not d:
+                continue
+            val = None
+            num = lambda x: (sum(json.loads(x)) / 2 if x.strip().startswith("[") else float(x))
+            try:
+                if r["men"]:
+                    val = num(r["men"])
+                elif r["all"]:
+                    val = num(r["all"])
+                elif r["ors"]:
+                    val = num(r["ors"]) + num(r["off"] or "0")
+                elif r["pct"]:
+                    val = ("pct", num(r["pct"]) / 100)
+            except ValueError:
+                val = None
+            if val is None:
+                continue
+            self.st[uid].append((d, val, r["kind"], r["basis"], r["src"], r["note"][:80]))
+        for k in self.st:
+            self.st[k].sort(key=lambda p: p[0])
+
+    def is_combat(self, uid):
+        u = self.R.units.get(uid)
+        return bool(u and u["type"] in COMBAT_TYPES and u["echelon"] in COMBAT_ECH)
+
+    def est(self, uid):
+        u = self.R.units[uid]
+        e = self.estrow.get(uid)
+        if e is None and u["est_men"]:
+            e = float(u["est_men"])
+        basis = "establishment"
+        if e is None:
+            e = DEFAULT_EST.get((u["side"], u["echelon"]), 600)
+            basis = "default for the echelon (no establishment on file)"
+        for k, v in self.R.units.items():   # a regiment whose battalions are carried separately counts only the rest
+            if v["parent"] == uid and self.is_combat(k) and v["est_men"] and u["echelon"] in ("regt", "force"):
+                e -= float(v["est_men"])
+        return max(e, 0.0), basis
+
+    def band(self, uid, t):
+        """-> (lo, hi, basis text, src). Latest stated value on or before t within +-15%, else establishment (60-100%)."""
+        e, ebasis = self.est(uid)
+        day = t.strftime("%Y-%m-%d")
+        fix = [p for p in self.st.get(uid, []) if p[0] <= day]
+        if fix:
+            d, v, kind, basis, src, note = fix[-1]
+            val = v[1] * e if isinstance(v, tuple) else v
+            if val < e * 1.6:   # a stated value far above the establishment is probably the parent's total
+                lo, hi = val * (1 - FIX_BAND), min(max(e, val), val * (1 + FIX_BAND))
+                return min(lo, hi), hi, f"stated {val:.0f} ({d}, {basis}) {note}", src
+        return EST_LO * e, e, f"{ebasis} {e:.0f} (low {EST_LO:.0%})", ""
 
 
 # ------------------------------------------------------------------------------------------------------------ build
 class Builder:
     def __init__(self, recs, sents):
         self.R = Resolver()
-        self.G = Gazetteer()
+        self.org = Org(self.R)
+        self.str = Strength(self.R)
         self.L = load_roads()
         self.perak = MilestoneCount(self.L["trunk_perak"], PERAK_ANCHORS)
         self.kl = MilestoneCount(self.L["kl_north"], KL_ANCHORS)
-        trunk = self.L["trunk"]
-        ctampin = trunk.project(TAMPIN)[1]
-        self.axes = {"trunk": Line(trunk.sub(0, ctampin)), "johore": Line(trunk.sub(ctampin, trunk.length)),
-                     "coast": Line(COAST), "east": Line(EAST)}
         self.recs, self.sents = recs, sents
+        self.P = Places(self)
         self.cited = set()
         self.used = Counter()
         self.unplaced = Counter()
-        self.obs = defaultdict(list)      # unit id -> observations
-        self.generic = []                 # J_GEN / C_GEN / multi-unit observations (fronts only)
+        self.obs = defaultdict(list)
+        self.generic = []
         self.moves = []
         self.long_moves = 0
+        self.axes = {}
+        self.axdef = {}
+        self.build_axes()
+
+    # -- axes
+    def build_axes(self):
+        tr = self.L["trunk"]
+        tpts = [p for p in tr.pts[::3]] + [tr.pts[-1]]
+        full = AX_TRUNK_N + [tuple(p) for p in tpts] + AX_TRUNK_S
+        defs = {"trunk": full}
+        for k, (nm, pts) in AXES_DEF.items():
+            if pts:
+                defs[k] = pts
+        for k, pts in defs.items():
+            self.axes[k] = Line(pts)
+            self.axdef[k] = AXES_DEF[k][0]
 
     # -- helpers
     def sid(self, r):
@@ -259,104 +597,201 @@ class Builder:
 
     def place(self, r, key):
         v = r.get(key)
-        if not isinstance(v, str) or not v:
+        if not isinstance(v, str) or not v.strip():
+            r["_why"] = r.get("_why") or "no place named"
             return None
-        g = self.G.get(v, r["src"], r["s"][-1])
-        if g is None or g["acc"] > MAX_ACC:
-            self.unplaced[v] += 1
+        g, why = self.P.get(v.strip(), r)
+        if g is None:
+            r["_why"] = r.get("_why") or why
+            self.unplaced[f"{v} [{why}]"] += 1
             return None
-        g["name"] = v
+        g["name"] = g.get("name") or v
+        g.setdefault("conf", "m")
         return g
 
     def units(self, r, role):
         out = []
         for nm, res in self.R.record(r, role):
+            if nm == "":
+                continue
             for i in res.ids:
                 if i in self.R.units or i.endswith("_GEN"):
-                    out.append((i, nm, res.method, res.conf, len(res.ids)))
+                    out.append((i, nm, res.method, res.conf, len(res.ids), res.sub))
         return out
 
-    def add_obs(self, r, role, g, k, rtype=None):
+    def add_obs(self, r, role, g, k, rtype=None, ll_override=None):
         n = 0
-        for uid, nm, meth, conf, nids in self.units(r, role):
+        for uid, nm, meth, conf, nids, sub in self.units(r, role):
             ob = {"t": r["_t"].strftime("%Y-%m-%dT%H:%M"), "ll": g["ll"], "acc": g["acc"], "pl": g["name"],
-                  "gm": g["method"], "k": k, "r": rtype or r["r"], "tq": r["_tq"], "s": self.sid(r), "as": nm,
+                  "gm": g["gm"], "k": k, "r": rtype or r["r"], "tq": r["_tq"], "s": self.sid(r), "as": nm,
                   "um": meth, "rel": r.get("rel", ""), "sd": uid[0], "id": r["_id"]}
+            if g.get("ctx_s"):
+                ob["ctx_s"] = g["ctx_s"]
+                self.cited.add(g["ctx_s"])
             if r.get("note"):
-                ob["note"] = r["note"][:200]
+                ob["note"] = r["note"][:120]
+            fl = list(r.get("_dflag", []))
+            if r["_tq"] == "clock_jm_shifted":
+                fl.append("JM clock time (Tokyo time shifted -1h30): low confidence")
+            if g.get("conf") == "l":
+                fl.append("low-confidence place")
+            if fl:
+                ob["fl"] = fl
+            if sub:
+                ob["sub"] = 1
+            if nids > 1:
+                ob["multi"] = 1
             if uid.endswith("_GEN") or nids > 1 and self.R.units.get(uid, {}).get("echelon") in ("army", "army_group"):
                 self.generic.append(dict(ob, u=uid))
             else:
                 self.obs[uid].append(ob)
-                if nids > 1:
-                    ob["multi"] = 1
                 self.generic.append(dict(ob, u=uid))
             n += 1
         return n
 
     # -- observations and moves
     def observations(self):
-        recs = [r for r in self.recs if r.get("_day") is not None and SEED0 <= r["_t"] < T1]
-        # orders last, so they can be checked against stated positions
+        recs = [r for r in self.recs if r.get("_day") is not None and SEED0 <= r["_t"] < T1 and is_candidate(r)]
+        deferred = []
         for r in sorted(recs, key=lambda r: r["r"] == "ord"):
             used = 0
             t = r["r"]
             if t == "pos":
+                nm = r.get("pl", "")
                 g = self.place(r, "pl")
-                if g:
+                if g is None and r.get("_why") == "unit name in place slot":
+                    deferred.append(r)
+                elif g:
                     used += self.add_obs(r, "u", g, "stated")
             elif t == "mv":
-                to, fr = self.place(r, "to"), self.place(r, "fr")
+                if not r.get("to"):
+                    r["_why"] = "mv without destination"
+                to, fr = self.place(r, "to") if r.get("to") else None, None
+                if r.get("fr"):
+                    why0 = r.get("_why")
+                    fr = self.place(r, "fr")
+                    r["_why"] = why0
                 if fr and to:
                     r0 = dict(r, _t=r["_t"] - timedelta(minutes=1))
                     used += self.add_obs(r0, "u", fr, "stated", "mv_from")
                 if to:
                     used += self.add_obs(r, "u", to, "stated")
-                    for uid, nm, meth, conf, nids in self.units(r, "u"):
+                    us = self.units(r, "u")
+                    for uid, nm, meth, conf, nids, sub in us:
                         self.moves.append({"r": r, "u": uid, "as": nm, "fr": fr, "to": to, "k": "stated"})
-                    if not self.units(r, "u"):
-                        self.unplaced["(mv unit unresolved) " + str(r.get("u"))] += 1
             elif t == "eng":
                 g = self.place(r, "pl")
                 if g:
-                    used += self.add_obs(r, "att", g, "stated") + self.add_obs(r, "def", g, "stated")
+                    remote = bool(set(r.get("tac") or []) & {"arty", "air", "mortar"})   # bombardment: attacker is not at the target
+                    used += (0 if remote else self.add_obs(r, "att", g, "stated")) + self.add_obs(r, "def", g, "stated")
             elif t == "dem":
                 g = self.place(r, "pl")
                 if g:
                     used += self.add_obs(r, "by", g, "stated")
             elif t == "ud":
-                g = self.place(r, "loc")
-                if g:
-                    used += self.add_obs(r, "u", g, "stated")
-            elif t == "ord" and r.get("act") in POS_ACTS | ARROW_ACTS:
+                if r.get("loc"):
+                    g = self.place(r, "loc")
+                    if g:
+                        used += self.add_obs(r, "u", g, "stated")
+                else:
+                    continue
+            elif t == "ord":
+                if r.get("act") not in POS_ACTS | ARROW_ACTS:
+                    continue
                 g = self.place(r, "pl")
                 if g:
                     if r["act"] in POS_ACTS:
                         ts = r["_t"].strftime("%Y-%m-%dT%H:%M")
-                        for uid, nm, meth, conf, nids in self.units(r, "to"):
+                        far = False
+                        for uid, *_ in self.units(r, "to"):
                             last = self.last_obs(uid, ts, stated_only=True)
                             if last and hav(last["ll"], g["ll"]) > ORD_REACH:
-                                self.unplaced["(order destination too far from last stated position)"] += 1
+                                far = True
                                 break
+                        if far:
+                            r["_why"] = "order destination too far from last stated position"
+                            self.unplaced["(order destination too far from last stated position)"] += 1
                         else:
                             used += self.add_obs(r, "to", g, "order")
                     if r["act"] in ARROW_ACTS:
-                        for uid, nm, meth, conf, nids in self.units(r, "to"):
+                        for uid, nm, meth, conf, nids, sub in self.units(r, "to"):
                             self.moves.append({"r": r, "u": uid, "as": nm, "fr": None, "to": g, "k": "order"})
                             used += 1
             if used:
                 self.used[t] += 1
                 r["_used"] = True
+            else:
+                roles = {"eng": ("att", "def"), "dem": ("by",), "ord": ("to",)}.get(t, ("u",))
+                if not any(self.units(r, ro) for ro in roles):
+                    r["_why"] = r.get("_why") or "no unit resolved"
+                    if r.get("_why") not in ("no unit resolved",) and not r.get("_why_unit"):
+                        r["_why_unit"] = 1
+                r["_why"] = r.get("_why") or "no placement"
         for u in self.obs:
             self.obs[u].sort(key=lambda o: (o["t"], o["k"] != "stated"))
         self.generic.sort(key=lambda o: o["t"])
+        self.relative(deferred)
 
-    def last_obs(self, uid, t, stated_only=False):
+    def relative(self, deferred):
+        """pos records whose place slot names another unit ('left of 4 Norfolk'): placed at that unit's position that day."""
+        n_ok = 0
+        for r in sorted(deferred, key=lambda r: r["_t"]):
+            raw = r["pl"]
+            ts = r["_t"].strftime("%Y-%m-%dT%H:%M")
+            lim = (r["_t"] - STALE).strftime("%Y-%m-%dT%H:%M")
+            ref = None
+            for nm, res in self.R.record(dict(r, u=raw, r="pos"), "u"):
+                for i in res.ids:
+                    if i in self.R.units and not i.endswith("_GEN"):
+                        o = self.last_obs(i, ts, stated_only=False, skip_sub=True)
+                        if o and o["t"] >= lim:
+                            ref = (i, o)
+                            break
+            if not ref:
+                r["_why"] = "relative to a unit with no recent position"
+                self.unplaced[f"{raw} [relative to a unit with no recent position]"] += 1
+                continue
+            i, o = ref
+            g = {"ll": o["ll"], "acc": max(o["acc"], 1500) + 1000, "name": f"{raw} [= near {o['pl']}]", "gm": "relative:" + i, "conf": "l"}
+            k = self.add_obs(r, "u", g, "rel")
+            if k:
+                r["_used"] = True
+                self.used["pos(relative)"] += 1
+                n_ok += 1
+        for u in self.obs:
+            self.obs[u].sort(key=lambda o: (o["t"], o["k"] != "stated"))
+        self.generic.sort(key=lambda o: o["t"])
+        self.rel_ok = n_ok
+
+    def last_obs(self, uid, t, stated_only=False, skip_sub=False):
         best = None
-        for o in self.obs.get(uid, []):   # lists are sorted only once observations() is done: scan all
-            if o["t"] <= t and not (stated_only and o["k"] != "stated") and (best is None or o["t"] >= best["t"]):
+        for o in self.obs.get(uid, []):
+            if o["t"] <= t and not (stated_only and o["k"] != "stated") and not (skip_sub and o.get("sub")) \
+                    and (best is None or o["t"] >= best["t"]):
                 best = o
         return best
+
+    # -- chronology check
+    def flag_jumps(self):
+        n = 0
+        for uid, obs in self.obs.items():
+            st = [o for o in obs if o["k"] in ("stated", "rel") and not o.get("sub") and o["r"] != "mv_from"]
+            for i, o in enumerate(st):
+                if i == 0:
+                    continue
+                p = st[i - 1]
+                dt = max((datetime.strptime(o["t"], "%Y-%m-%dT%H:%M") - datetime.strptime(p["t"], "%Y-%m-%dT%H:%M")).total_seconds() / 86400, 0.5)
+                d = hav(p["ll"], o["ll"]) / 1000
+                if d - (o["acc"] + p["acc"]) / 1000 > JUMP_KM_DAY * dt:
+                    nxt = st[i + 1] if i + 1 < len(st) else None
+                    dtn = max((datetime.strptime(nxt["t"], "%Y-%m-%dT%H:%M") - datetime.strptime(o["t"], "%Y-%m-%dT%H:%M")).total_seconds() / 86400, 0.5) if nxt else 0
+                    back_ok = nxt and hav(p["ll"], nxt["ll"]) / 1000 <= JUMP_KM_DAY * (dt + dtn)
+                    tgt = o if not back_ok or hav(o["ll"], nxt["ll"]) / 1000 > JUMP_KM_DAY * dtn else o
+                    # a lone outlier between two consistent neighbours is the outlier; otherwise the later one is flagged
+                    tgt.setdefault("fl", []).append(f"jump: {d:.0f} km from '{p['pl']}' in {dt:.1f} d (more than {JUMP_KM_DAY:.0f} km/day): contradicts the unit's chronology")
+                    tgt["jump"] = 1
+                    n += 1
+        self.n_jump = n
 
     def build_moves(self):
         out = []
@@ -369,7 +804,7 @@ class Builder:
                 for o in self.obs.get(m["u"], []):
                     if o["t"] >= t:
                         break
-                    if o["pl"] != m["to"]["name"] and o["k"] == "stated":
+                    if o["pl"] != m["to"]["name"] and o["k"] == "stated" and not o.get("sub"):
                         prev = o
                 if prev and datetime.strptime(t, "%Y-%m-%dT%H:%M") - datetime.strptime(prev["t"], "%Y-%m-%dT%H:%M") <= STALE:
                     fr, how = prev["ll"], "from_prev"
@@ -381,25 +816,42 @@ class Builder:
                 continue
             u = self.R.units.get(m["u"], {})
             out.append({"t": t, "u": m["u"], "lbl": u.get("short") or m["as"], "as": m["as"], "sd": m["u"][0],
-                        "fr": fr, "to": m["to"]["ll"], "frn": how, "ton": m["to"]["name"], "k": m["k"],
-                        "kind": r.get("kind") or r.get("act"), "mode": r.get("mode", ""), "tq": r["_tq"],
-                        "s": self.sid(r), "id": r["_id"]})
+                        "fr": [round(fr[0], 5), round(fr[1], 5)], "to": [round(m["to"]["ll"][0], 5), round(m["to"]["ll"][1], 5)],
+                        "frn": how, "ton": m["to"]["name"], "k": m["k"], "kind": r.get("kind") or r.get("act"),
+                        "mode": r.get("mode", ""), "tq": r["_tq"], "s": self.sid(r), "id": r["_id"]})
         out.sort(key=lambda x: x["t"])
-        # one arrow per (unit, time, destination)
         seen, ded = set(), []
         for a in out:
             key = (a["u"], a["t"], tuple(a["to"]))
             if key not in seen:
-                seen.add(key); ded.append(a)
+                seen.add(key)
+                ded.append(a)
         return ded
 
-    # -- fronts
-    def steps(self, hours=1):
-        t = T0
-        while t <= T1:
-            yield t
-            t += timedelta(hours=hours)
+    # -- positions
+    def position(self, uid, t, parent_fallback=True, stale=STALE):
+        """Latest observation <= STALE old for the unit (non-part observations preferred), else for its nearest
+        located parent that day. -> (obs, via)"""
+        ts, lim = t.strftime("%Y-%m-%dT%H:%M"), (t - stale).strftime("%Y-%m-%dT%H:%M")
+        day = t.strftime("%Y-%m-%d")
+        cur, via, hops = uid, None, 0
+        while cur and hops < 4:
+            o = self.last_obs(cur, ts, skip_sub=True)
+            if not (o and o["t"] >= lim):
+                o = self.last_obs(cur, ts)
+                if not (o and o["t"] >= lim):
+                    o = None
+            if o:
+                return o, via
+            if not parent_fallback:
+                break
+            p = self.org.parent(cur, day)
+            if not p or self.R.units[p]["echelon"] in ("div", "corps", "army", "command", "army_group"):
+                return None, None
+            cur, via, hops = p, p, hops + 1
+        return None, None
 
+    # -- fronts
     def axis_of(self, ll):
         best = None
         for a, L in self.axes.items():
@@ -417,155 +869,154 @@ class Builder:
             return f"MS {self.kl.ms_of(c):.1f} (KL count)"
         return ""
 
+    def steps(self, hours=2):
+        t = T0
+        while t <= T1:
+            yield t
+            t += timedelta(hours=hours)
+
+    def bar(self, L, c, w=2500):
+        a, b = L.at(max(0, c - 1500)), L.at(min(L.length, c + 1500))
+        brg = math.degrees(math.atan2((b[1] - a[1]) * math.cos(math.radians(a[0])), b[0] - a[0]))
+        p = L.at(c)
+        return [[round(x, 5) for x in offset(p, brg - 90, w)], [round(x, 5) for x in offset(p, brg + 90, w)]]
+
+    def front_ok(self, o):
+        """Observations that may set a front: field units (not air, naval, service, area commands, HQ above division)."""
+        if o["acc"] > FRONT_ACC or o.get("jump") or o["r"] == "mv_from":
+            return False
+        u = self.R.units.get(o["u"])
+        if u is None:
+            return o["u"].endswith("_GEN")
+        return u["type"] not in FRONT_EXCL_TYPES and u["echelon"] not in FRONT_EXCL_ECH and o["u"] not in ("C_LOC", "C_SARAWAK")
+
     def fronts(self):
-        # project every observation once
-        proj = []
+        proj = defaultdict(list)
         for o in self.generic:
-            ax = self.axis_of(o["ll"])
-            if ax:
-                proj.append((o, ax[0], ax[2]))
+            if not self.front_ok(o):
+                continue
+            for a, L in self.axes.items():
+                d, c = L.project(o["ll"])
+                if d <= AXIS_DIST:
+                    proj[a].append((o, c))
         res = {}
+        self.j_rejected = Counter()
         for a, L in self.axes.items():
-            keys, prev = [], None
-            jmax = None
-            pa = [(o, c) for o, ax, c in proj if ax == a]
+            keys, prev, jmax = [], None, None
+            pa = proj[a]
+            ptr, cur = 0, {}
             for t in self.steps():
                 ts = t.strftime("%Y-%m-%dT%H:%M")
-                if AXES[a]["from"] and t < AXES[a]["from"]:
-                    continue
-                for o, c in pa:
-                    if o["sd"] == "J" and o["k"] == "stated" and o["t"] <= ts and (jmax is None or c > jmax[0]):
-                        jmax = (c, o)
-                # current C positions (latest per unit, <= STALE)
-                cur = {}
-                for o, c in pa:
-                    if o["sd"] == "C" and o["t"] <= ts:
+                while ptr < len(pa) and pa[ptr][0]["t"] <= ts:
+                    o, c = pa[ptr]
+                    ptr += 1
+                    if o["sd"] == "J" and o["k"] == "stated":
+                        ot = datetime.strptime(o["t"], "%Y-%m-%dT%H:%M")
+                        if jmax is None:
+                            ok = c <= ENTRY.get(a, 60000)
+                        else:   # speed limit: the front cannot jump further than 45 km/day (min 25 km) beyond the last accepted one
+                            dtd = max((ot - jmax[2]).total_seconds() / 86400, 0)
+                            ok = c <= jmax[0] + max(25000, J_KM_DAY * 1000 * dtd)
+                        if not ok:
+                            self.j_rejected[a] += 1
+                        elif jmax is None or c > jmax[0]:
+                            jmax = (c, o, ot)
+                    if o["sd"] == "C":
                         cur[o["u"] if not o["u"].endswith("_GEN") else o["id"]] = (c, o)
                 limit = (t - STALE).strftime("%Y-%m-%dT%H:%M")
-                cand = [(c, o) for c, o in cur.values() if o["t"] >= limit and (jmax is None or c >= jmax[0] - 500)]
+                cand = [(c, o) for c, o in cur.values() if jmax is not None and o["t"] >= limit and jmax[0] - 500 <= c <= jmax[0] + C_NEAR]
                 cfront = min(cand, key=lambda x: x[0]) if cand else None
                 state = (jmax[0] if jmax else None, cfront[0] if cfront else None)
                 if state == prev:
                     continue
                 prev = state
                 k = {"t": ts}
-                if jmax:
-                    p = L.at(jmax[0])
-                    k["j"] = {"ch": round(jmax[0]), "ll": [round(p[0], 5), round(p[1], 5)], "at": nearest_town(p),
-                              "ms": self.ms_label(p), "by": jmax[1]["u"], "pl": jmax[1]["pl"], "ot": jmax[1]["t"],
-                              "s": jmax[1]["s"], "bar": self.bar(L, jmax[0])}
-                    k["held"] = thin(L.sub(0, jmax[0]), 6)
-                if cfront:
-                    p = L.at(cfront[0])
-                    k["c"] = {"ch": round(cfront[0]), "ll": [round(p[0], 5), round(p[1], 5)], "at": nearest_town(p),
-                              "ms": self.ms_label(p), "by": cfront[1]["u"], "pl": cfront[1]["pl"], "ot": cfront[1]["t"],
-                              "s": cfront[1]["s"], "bar": self.bar(L, cfront[0])}
+                for side, f in (("j", jmax), ("c", cfront)):
+                    if f:
+                        p = L.at(f[0])
+                        k[side] = {"ch": round(f[0]), "ll": [round(p[0], 5), round(p[1], 5)], "at": nearest_town(p),
+                                   "ms": self.ms_label(p), "by": f[1]["u"], "pl": f[1]["pl"], "ot": f[1]["t"], "s": f[1]["s"],
+                                   "bar": self.bar(L, f[0])}
                 if jmax and cfront and cfront[0] > jmax[0]:
                     k["gap_km"] = round((cfront[0] - jmax[0]) / 1000, 1)
-                    k["zone"] = thin(L.sub(jmax[0], cfront[0]), 3)
                 keys.append(k)
-            res[a] = {"name": AXES[a]["name"], "line": thin(L.pts, 4), "keys": keys}
+            cum = [round(c) for c in L.ch]
+            res[a] = {"name": self.axdef[a], "line": [[round(p[0], 5), round(p[1], 5)] for p in L.pts], "cum": cum,
+                      "len_km": round(L.length / 1000), "keys": keys, "straight": a != "trunk"}
         return res
 
-    def bar(self, L, c, w=2500):
-        import math
-        a, b = L.at(max(0, c - 1500)), L.at(min(L.length, c + 1500))
-        brg = math.degrees(math.atan2((b[1] - a[1]) * math.cos(math.radians(a[0])), b[0] - a[0]))
-        p = L.at(c)
-        return [list(map(lambda x: round(x, 5), offset(p, brg - 90, w))), list(map(lambda x: round(x, 5), offset(p, brg + 90, w)))]
+    # -- anchors: stated front lines
+    def anchors(self):
+        out = []
+        p = os.path.join(HERE, "front_anchors.csv")
+        if not os.path.exists(p):
+            return out
+        grp = defaultdict(list)
+        for r in csv.DictReader(open(p)):
+            grp[(r["id"], r["date"], r["side"], r["label"], r["src"])].append(r)
+        for (id_, date, side, label, src), rows in grp.items():
+            rows.sort(key=lambda r: int(r["order"]))
+            ids = [x.strip() for x in src.split() if x.strip()]
+            self.cited.update(ids)
+            out.append({"id": id_, "from": f"{date}T{rows[0]['t0'] or '00:00'}", "to": f"{date}T{rows[0]['t1'] or '23:59'}",
+                        "sd": side, "label": label, "s": ids, "note": rows[0]["note"],
+                        "pts": [{"pl": r["place"], "ll": [float(r["lat"]), float(r["lon"])], "acc": int(r["acc_m"])} for r in rows]})
+        return out
 
-    # -- strength model
-    def strength_points(self):
-        """Stated strengths per unit: list of (time, value or share, kind, sentence ids)."""
-        pts = defaultdict(list)
+    # -- formations (sectors): hull of the located units of each formation, per day
+    def sectors(self):
         units = self.R.units
-
-        def kids(uid):
-            return [k for k, v in units.items() if v["parent"] == uid and self.is_combat(k)]
-
-        for r in self.recs:
-            if r.get("_day") is None or not (SEED0 <= r["_t"] < T1):
-                continue
-            if r["r"] == "ud":
-                val = None
-                if isinstance(r.get("all"), (int, float)):
-                    val = r["all"]
-                elif isinstance(r.get("men"), (int, float)):
-                    val = r["men"]
-                elif isinstance(r.get("men"), list):
-                    val = sum(r["men"]) / 2
-                elif r.get("ors") is not None:
-                    val = (r.get("off") or 0) + r["ors"]
-                if val is None:
+        forms = [u for u, v in units.items() if v["echelon"] in SECT_ECH and u[0] in "CJ" and not u.endswith("_GEN")]
+        out = []
+        self.sect_wide = 0
+        for day in DAYS:
+            t = day.replace(hour=12)
+            d = day.strftime("%Y-%m-%d")
+            located = {}
+            for uid in self.obs:
+                o, via = self.position(uid, t, parent_fallback=False, stale=SECT_STALE)
+                if o and o["acc"] <= 5000 and not o.get("jump"):
+                    located[uid] = o
+            members = defaultdict(list)
+            for uid, o in located.items():
+                for anc in self.org.chain(uid, d):
+                    members[anc].append(uid)
+            for f in forms:
+                ms = members.get(f, [])
+                if f in located and f not in ms:
+                    ms = ms + [f]
+                pts = [located[m]["ll"] for m in ms]
+                if len({tuple(p) for p in pts}) < 2:
                     continue
-                for uid, nm, meth, conf, n in self.units(r, "u"):
-                    if uid.endswith("_GEN") or meth in ("subunit",):
-                        continue
-                    tgt = [uid] if self.is_combat(uid) else kids(uid)
-                    est = sum(self.est(k) for k in tgt) or 1
-                    for k in tgt:
-                        pts[k].append((r["_t"], val * self.est(k) / est, "stated", self.sid(r), f"{nm}: {val:g} all ranks"))
-                    r["_used"] = True; self.used["ud(strength)"] += 1
-            elif r["r"] == "loss" and r.get("cat") == "destroyed" and r.get("nq") in ("all", "most"):
-                for uid, nm, meth, conf, n in self.units(r, "u"):
-                    if meth in ("subunit", "subunit_of") or uid.endswith("_GEN") or not self.is_combat(uid):
-                        continue
-                    pts[uid].append((r["_t"], 0.1 * self.est(uid) if r["nq"] == "most" else 0, "stated", self.sid(r),
-                                     f"{nm}: destroyed ({r['nq']})"))
-                    r["_used"] = True; self.used["loss(destroyed)"] += 1
-        byid = {}
-        for r in self.recs:
-            for n in r["s"]:
-                byid.setdefault((r["src"], n), r)
-        for src, s, uid, share, why in QUAL:
-            r = byid.get((src, s))
-            if share is None or r is None or r.get("_day") is None:
-                continue
-            for k in kids(uid):
-                pts[k].append((r["_t"], share * self.est(k), "qualitative", [f"{src}:{s}"], why))
-            self.cited.add(f"{src}:{s}")
-        for k in pts:
-            pts[k].sort(key=lambda x: x[0])
-        return pts
+                if len(pts) >= 3:
+                    med = (statistics.median(p[0] for p in pts), statistics.median(p[1] for p in pts))
+                    ms = [m for m in ms if hav(located[m]["ll"], med) <= SECT_TRIM]
+                    pts = [located[m]["ll"] for m in ms]
+                if len({tuple(p) for p in pts}) < 2:
+                    continue
+                if max(hav(a, b) for a in pts for b in pts) > SECT_MAXSPAN:
+                    self.sect_wide += 1
+                    continue
+                u = units[f]
+                mem = []
+                for m in sorted(ms)[:14]:
+                    mem.append([m, located[m]["pl"], located[m]["t"][5:16], located[m]["s"][:2]])
+                    self.cited.update(located[m]["s"][:2])
+                out.append({"d": d, "u": f, "name": u["short"], "sd": u["side"], "ech": u["echelon"], "lvl": SECT_ECH[u["echelon"]],
+                            "n": len(ms), "poly": blob(pts, 2500), "mem": mem})
+        return out
 
-    def is_combat(self, uid):
-        u = self.R.units.get(uid)
-        return bool(u and u["type"] in COMBAT_TYPES and u["echelon"] in COMBAT_ECH and u["est_men"])
-
-    def est(self, uid):
-        u = self.R.units[uid]
-        e = float(u["est_men"] or 0)
-        # a regiment whose battalion is carried separately counts only the rest
-        for k, v in self.R.units.items():
-            if v["parent"] == uid and self.is_combat(k):
-                e -= float(v["est_men"])
-        return max(e, 0)
-
-    def position(self, uid, t):
-        """Latest stated-or-order observation <= STALE old for the unit, else for its nearest located parent."""
-        ts, lim = t.strftime("%Y-%m-%dT%H:%M"), (t - STALE).strftime("%Y-%m-%dT%H:%M")
-        cur, via = uid, None
-        while cur:
-            o = self.last_obs(cur, ts)
-            if o and o["t"] >= lim:
-                return o, via
-            p = self.R.units.get(cur, {}).get("parent")
-            if not p or self.R.units[p]["echelon"] in ("div", "corps", "army", "command", "army_group"):
-                return None, None
-            cur, via = p, p
-        return None, None
-
-    def force(self):
-        spts = self.strength_points()
-        combat = [u for u in self.R.units if self.is_combat(u)]
+    # -- force ratio per front segment (axis)
+    def force(self, front_keys):
+        combat = [u for u in self.R.units if self.str.is_combat(u)]
+        tanks = [u for u, v in self.R.units.items() if v["est_tanks"] and v["echelon"] != "bde" and u not in combat]
         out = []
         for day in DAYS:
             t = day.replace(hour=18)
+            d = day.strftime("%Y-%m-%d")
             for a, L in self.axes.items():
-                if AXES[a]["from"] and t < AXES[a]["from"]:
-                    continue
                 key = None
-                for k in self.front_keys[a]:
+                for k in front_keys[a]:
                     if k["t"] <= t.strftime("%Y-%m-%dT%H:%M"):
                         key = k
                 if not key or not ("j" in key or "c" in key):
@@ -575,33 +1026,27 @@ class Builder:
                 cutoff = []
                 jf = key["j"]["ch"] if "j" in key else None
                 located = set()
-                for uid in combat + [x for x in TANK_UNITS if x not in combat]:
+                for uid in combat + tanks:
                     o, via = self.position(uid, t)
-                    if not o:
+                    if not o or o["acc"] > FRONT_ACC or o.get("jump"):
                         continue
-                    d, c = L.project(o["ll"])
-                    if d > AXIS_DIST or abs(c - contact) > WINDOW:
+                    dd, c = L.project(o["ll"])
+                    if dd > AXIS_DIST or abs(c - contact) > WINDOW:
                         continue
                     sd = uid[0]
                     if sd == "C" and jf is not None and c < jf - 2000:
-                        cutoff.append({"u": uid, "lbl": self.R.units[uid]["short"], "pos": o["pl"], "ot": o["t"],
-                                       "km": round((c - contact) / 1000, 1)})
+                        cutoff.append({"u": uid, "lbl": self.R.units[uid]["short"], "pos": o["pl"], "ot": o["t"], "km": round((c - contact) / 1000, 1)})
                         continue
                     located.add(uid)
                     ent = {"u": uid, "lbl": self.R.units[uid]["short"], "pos": o["pl"], "ot": o["t"], "via": via or "",
-                           "s": o["s"], "k": o["k"], "km": round((c - contact) / 1000, 1)}
-                    if self.is_combat(uid):
-                        e = self.est(uid)
-                        lo, hi, basis = EST_LO * e, e, f"establishment {e:.0f} (low {EST_LO:.0%})"
-                        fix = [p for p in spts.get(uid, []) if p[0] <= t]
-                        if fix:
-                            f = fix[-1]
-                            lo, hi = f[1] * (1 - FIX_BAND), min(e, f[1] * (1 + FIX_BAND)) if f[1] else 0
-                            lo = min(lo, hi)
-                            basis = f"{f[2]}: {f[4]} ({f[0]:%d %b %H:%M})"
-                            ent["fs"] = f[3]
+                           "s": o["s"][:2], "k": o["k"], "km": round((c - contact) / 1000, 1)}
+                    if self.str.is_combat(uid):
+                        lo, hi, basis, src = self.str.band(uid, t)
                         ent.update(lo=round(lo), hi=round(hi), basis=basis)
-                        sides[sd]["lo"] += lo; sides[sd]["hi"] += hi
+                        if src:
+                            ent["fs"] = [src]
+                        sides[sd]["lo"] += lo
+                        sides[sd]["hi"] += hi
                     tk = int(float(self.R.units[uid]["est_tanks"] or 0))
                     if tk and not (uid == "J_1TK" and "J_MUKAIDE" in located):
                         ent["tanks"] = tk
@@ -612,163 +1057,126 @@ class Builder:
                 J, C = sides["J"], sides["C"]
                 for s in (J, C):
                     s["lo"], s["hi"] = round(s["lo"]), round(s["hi"])
+                    s["units"] = s["units"][:24]
                 rlo = J["lo"] / C["hi"] if C["hi"] and J["hi"] else None
                 rhi = J["hi"] / C["lo"] if C["lo"] and J["hi"] else None
                 gap = "no Japanese infantry located near the contact point" if not J["hi"] else \
                       "no Commonwealth infantry located near the contact point" if not C["hi"] else ""
-                out.append({"axis": a, "date": day.strftime("%Y-%m-%d"), "t": t.strftime("%Y-%m-%dT%H:%M"),
+                for e in J["units"] + C["units"]:
+                    self.cited.update(e.get("s", []))
+                out.append({"axis": a, "date": d, "t": t.strftime("%Y-%m-%dT%H:%M"),
                             "contact": key.get("j", key.get("c"))["at"], "J": J, "C": C,
-                            "ratio_lo": None if rlo is None else round(rlo, 2),
-                            "ratio_hi": None if rhi is None else round(rhi, 2), "modelled": True, "gap": gap,
-                            "cutoff": cutoff})
+                            "ratio_lo": None if rlo is None else round(rlo, 2), "ratio_hi": None if rhi is None else round(rhi, 2),
+                            "modelled": True, "gap": gap, "cutoff": cutoff[:10]})
         return out
-
-    # -- sectors (hand-drawn)
-    def sectors(self):
-        P, K = self.perak, self.kl
-        tp = self.L["trunk_perak"]; ts = self.L["kl_north"]; bu = self.L["buloh_road"]; cs = Line(COAST)
-        S = []
-
-        def add(id_, name, side, poly, t0, t1, cites, note):
-            for c in cites:
-                self.cited.add(c)
-            S.append({"id": id_, "name": name, "sd": side, "poly": poly, "from": t0, "to": t1, "s": cites, "note": note})
-
-        add("trolak", "Trolak sector - 12th Bde (+5/14 Punjab, 1 sqn 3 Cav)", "C",
-            buffer(tp.sub(P.chainage(59.5), P.chainage(65)), 2500), "1942-01-04T06:00", "1942-01-07T10:00",
-            ["kirby1:4747", "kirby1:4759", "kirby1:4760", "kirby1:4761", "perc:2099"],
-            "Outpost 4/19 Hyd about MS 60, main position 5/2 Punjab MS 61-62, Argylls behind, check position MS 65. "
-            "Width schematic.")
-        add("slim", "Slim River sector - 28th Bde", "C",
-            buffer(tp.sub(P.chainage(65), P.chainage(77)), 2500), "1942-01-04T06:00", "1942-01-07T10:00",
-            ["kirby1:4747", "kirby1:4762", "kirby1:4763", "prasad:4236"],
-            "Positions reconnoitred near Kampong Slim and the Cluny Estate but not occupied; brigade in bivouac at "
-            "Kampong Slim. Southern limit at the Slim River bridge (MS 76) is assumed.")
-        add("kl_trunk", "Trunk road sector - 28th Bde (+3/17 Dogra less 2 coys)", "C",
-            buffer(ts.sub(K.chainage(14), K.chainage(32)), 3000), "1942-01-08T18:00", "1942-01-11T06:00",
-            ["kirby1:4990", "perc:2194", "prasad:4645"], "Rawang - Serendah. Extent schematic.")
-        add("kl_central", "Central sector - 15th Bde (+5/11 Sikh)", "C",
-            buffer(bu.sub(bu.length * 0.45, bu.length), 4000), "1942-01-08T18:00", "1942-01-11T06:00",
-            ["kirby1:4990", "perc:2192", "prasad:4642", "prasad:4643", "prasad:4644"],
-            "Batang Berjuntai - Batu Arang - Kuang (the Batang Berjuntai-Rawang road). Extent schematic.")
-        add("kl_coast", "Coastal sector - Moir (Jat/Punjab Bn, 3rd Cav)", "C",
-            buffer(cs.sub(0, cs.project((3.0, 101.392))[1] + 3000), 5000), "1942-01-08T18:00", "1942-01-11T06:00",
-            ["kirby1:4990", "perc:2193", "prasad:4647", "prasad:4648", "prasad:4650"],
-            "Kuala Selangor - Jeram - Kapar - Klang. Extent schematic.")
-        add("westforce", "Westforce (Gordon Bennett): 8 Aus Div less 22 Bde, 9 Ind Div, 45 Bde", "C",
-            [[2.62, 102.36], [2.67, 102.62], [2.63, 102.90], [2.40, 103.08], [1.80, 103.00], [1.98, 102.50],
-             [2.30, 102.36]], "1942-01-13T00:00", "1942-01-15T00:00",
-            ["perc:2161", "prasad:4796", "kirby1:5176", "kirby1:5178"],
-            "Forward area from the Gemencheh/Gemas front back to the Segamat - Mount Ophir - Muar line. Command of the "
-            "forward area passed to Gordon Bennett on 14 Jan (prasad 4796). Outline schematic.")
-        jt = self.L["trunk"]
-        cg = jt.project((2.536, 102.403))[1]; cgm = jt.project((2.580, 102.600))[1]
-        cba = jt.project((2.580, 102.706))[1]; cse = jt.project((2.5084, 102.8124))[1]
-        add("wf_27aus", "27th Aus Bde astride the trunk road near Gemas (forward troops ~7 mi W)", "C",
-            buffer(jt.sub(cg - 2000, cgm + 3000), 3500), "1942-01-13T00:00", "1942-01-15T00:00",
-            ["kirby1:5176"], "Extent schematic.")
-        add("wf_9div", "9th Ind Div: 8 Bde near Batu Anam, 22 Bde astride the Segamat - Malacca road (Jementah)", "C",
-            buffer(jt.sub(cba - 3000, cse + 2000), 4000) , "1942-01-13T00:00", "1942-01-15T00:00",
-            ["kirby1:5176"], "Jementah forward troops lie south of this band. Extent schematic.")
-        add("wf_45", "45th Ind Bde - coastal sector, line of the Sungei Muar", "C",
-[list(p) for p in hull([(2.10, 102.50), (2.30, 102.62), (2.42, 102.75), (2.36, 102.80), (2.22, 102.68),
-                                    (2.02, 102.60), (1.98, 102.52)])], "1942-01-13T00:00", "1942-01-15T00:00",
-            ["kirby1:5178"], "Muar river line from the coast upstream. Outline schematic.")
-        add("eastforce", "Eastforce (22nd Aus Bde, Brig. Taylor) - Mersing / Endau", "C",
-            [[2.70, 103.70], [2.70, 103.95], [2.30, 103.95], [2.30, 103.70]], "1942-01-13T00:00", "1942-01-15T00:00",
-            ["perc:2174"], "Placement on the east coast from general knowledge of the 22 Aus Bde area: box only.")
-        return S
 
 
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument("files", nargs="+")
-    ap.add_argument("--seg", default=os.path.join(ROOT, "extract", "pilot", "seg"))
+    ap.add_argument("files", nargs="*")
+    ap.add_argument("--seg", default=os.path.join(ROOT, "extract", "full", "seg"))
     ap.add_argument("--out", default=os.path.join(HERE, "campaign.json"))
+    ap.add_argument("--sents", default=os.path.join(HERE, "sentences.json"))
     a = ap.parse_args()
-    files = [f for g in a.files for f in sorted(glob.glob(g))]
+    pats = a.files or [os.path.join(ROOT, "extract", "runs", "sonnet-v0.3-full", "*.jsonl")]
+    files = [f for g in pats for f in sorted(glob.glob(g))]
     recs = load_records(files)
     sents = load_sents(a.seg)
-    assign_dates(recs)
+    dstats = Counter()
+    assign_dates(recs, dstats)
     B = Builder(recs, sents)
     B.observations()
+    B.flag_jumps()
     moves = B.build_moves()
     fr = B.fronts()
-    B.front_keys = {k: v["keys"] for k, v in fr.items()}
-    force = B.force()
+    fkeys = {k: v["keys"] for k, v in fr.items()}
+    force = B.force(fkeys)
     sectors = B.sectors()
+    anchors = B.anchors()
 
-    # units
     U = {}
     for uid, obs in B.obs.items():
         u = B.R.units[uid]
+        keep = [o for o in obs if o["r"] != "mv_from" or True]
         U[uid] = {"sd": u["side"], "short": u["short"], "name": u["name"], "ech": u["echelon"], "type": u["type"],
-                  "parent": u["parent"], "obs": obs}
-    # coverage
+                  "parent": u["parent"], "obs": keep}
+
+    # coverage per day: records dated that day (position-bearing types), used / dropped by reason; units placed at 18:00
     per_day = {}
+    window = [r for r in recs if r.get("_day") is not None and SEED0 <= r["_t"] < T1]
     for day in DAYS:
         d = day.strftime("%Y-%m-%d")
-        on = {u for u, ob in B.obs.items() if any(o["t"].startswith(d) for o in ob)}
-        st = {u for u, ob in B.obs.items() if any(o["t"].startswith(d) and o["k"] == "stated" for o in ob)}
+        rs = [r for r in recs if r.get("_day") is not None and r["_day"].strftime("%Y-%m-%d") == d and is_candidate(r)]
+        used = [r for r in rs if r.get("_used")]
+        why = Counter(r.get("_why", "no placement") for r in rs if not r.get("_used"))
         t = day.replace(hour=18)
-        cur = {u for u in B.obs if B.position(u, t)[0] and B.position(u, t)[1] is None}
-        per_day[d] = {"units_observed": len(on), "units_stated": len(st), "units_current_1800": len(cur),
-                      "C": len({u for u in on if u[0] == "C"}), "J": len({u for u in on if u[0] == "J"})}
-    window = [r for r in recs if r.get("_day") and SEED0 <= r["_t"] < T1]
+        cur = {"C": 0, "J": 0}
+        curs = {"C": 0, "J": 0}
+        for u in B.obs:
+            o, via = B.position(u, t, parent_fallback=False)
+            if o:
+                cur[u[0]] += 1
+                if o["t"][:10] == d:
+                    curs[u[0]] += 1
+        per_day[d] = {"placed_C": cur["C"], "placed_J": cur["J"], "today_C": curs["C"], "today_J": curs["J"],
+                      "records": len(rs), "used": len(used), "dropped": len(rs) - len(used),
+                      "why": dict(why.most_common(5)),
+                      "undated": 0}
+    undated = [r for r in recs if r.get("_day") is None and is_candidate(r)]
     acc = Counter()
     for ob in [o for v in B.obs.values() for o in v]:
         acc["<=500 m" if ob["acc"] <= 500 else "<=1.5 km" if ob["acc"] <= 1500 else "<=3 km" if ob["acc"] <= 3000 else "<=10 km"] += 1
-    gaz = Counter()
-    for rows in B.G.rows.values():
-        for r in rows:
-            m = r["method"].replace("context:", "")
-            gaz[m] += 1
+    srcs = Counter()
+    for r in window:
+        if r.get("_used"):
+            srcs[r["src"][:3] if r["src"].startswith("wig") else r["src"]] += 1
     cov = {
-        "inputs": [os.path.relpath(f, ROOT) for f in files], "records": len(recs),
-        "records_in_window": len(window), "records_undated_excluded": sum(1 for r in recs if r.get("_day") is None),
-        "records_date_inherited": sum(1 for r in window if r["_dq"] == "inherited"),
+        "inputs": len(files), "records": len(recs), "records_in_window": len(window),
+        "position_records_in_window": sum(1 for r in window if is_candidate(r)),
+        "records_undated_excluded": len(undated), "records_date_inherited": sum(1 for r in window if r["_dq"] == "inherited"),
         "records_used": sum(1 for r in recs if r.get("_used")), "used_by_type": dict(B.used),
-        "in_window_by_type": dict(Counter(r["r"] for r in window)),
-        "units_with_positions": len(B.obs), "observations": sum(len(v) for v in B.obs.values()),
+        "dropped_by_reason": dict(Counter(r.get("_why", "no placement") for r in window if is_candidate(r) and not r.get("_used")).most_common()),
+        "generic_places_resolved_from_context": B.P.ctx_ok, "generic_places_dropped": B.P.ctx_fail,
+        "relative_unit_places_resolved": B.rel_ok, "g_day_fixed": dstats["g_fixed"], "g_day_checked": dstats["g_checked"],
+        "jump_flags": B.n_jump, "sector_hulls_skipped_too_wide": B.sect_wide, "j_front_obs_rejected_speed_limit": dict(B.j_rejected), "units_with_positions": len(B.obs), "observations": sum(len(v) for v in B.obs.values()),
         "observations_stated": sum(1 for v in B.obs.values() for o in v if o["k"] == "stated"),
         "observations_order": sum(1 for v in B.obs.values() for o in v if o["k"] == "order"),
-        "time_quality": dict(Counter(o["tq"] for v in B.obs.values() for o in v)),
-        "obs_place_accuracy": dict(acc), "gazetteer_methods": dict(gaz), "per_day": per_day,
-        "moves": len(moves), "moves_dropped_too_long": B.long_moves, "moves_by_kind": dict(Counter(m["k"] for m in moves)),
+        "observations_relative": sum(1 for v in B.obs.values() for o in v if o["k"] == "rel"),
+        "time_quality": dict(Counter(o["tq"] for v in B.obs.values() for o in v)), "obs_place_accuracy": dict(acc),
+        "used_by_source": dict(srcs), "per_day": per_day, "moves": len(moves), "moves_dropped_too_long": B.long_moves,
         "unplaced_strings": B.unplaced.most_common(40),
     }
     out = {
-        "meta": {"title": "Malaya 7-14 January 1942: Slim River - Kuala Lumpur - Gemas",
+        "meta": {"title": "Malaya 8 December 1941 - 15 February 1942: campaign state",
                  "t0": T0.strftime("%Y-%m-%dT%H:%M"), "t1": T1.strftime("%Y-%m-%dT%H:%M"),
                  "built": datetime.now().strftime("%Y-%m-%d %H:%M"), "doc": __doc__,
                  "assumptions": [
-                     "JM-54 clock times read as Tokyo time (UTC+9) and shifted -1h30 to Malayan time (UTC+7:30).",
-                     "Untimed records placed at 12:00; parts of the day at default hours (dawn 06:30, morning 09:00, "
-                     "afternoon 15:00, evening 18:30, night 22:00, early hours 04:00).",
-                     "Undated records inherit the date of the preceding dated record in the same source if within "
-                     f"{UNDATED_GAP} sentences (tq=ctx_date); otherwise they are left out.",
-                     f"Places vaguer than {MAX_ACC // 1000} km are not used as positions.",
-                     "Fronts are derived, not stated: see the 'fronts' doc.",
-                     "Force ratios are MODELLED from establishment estimates (units/units.csv est_men), low bound "
-                     f"{EST_LO:.0%} of establishment, stated strengths +-{FIX_BAND:.0%}.",
+                     "Positions come from model-extracted records (sonnet-v0.3-full), not hand-checked: expect errors. Every dot cites its record id and source sentences.",
+                     "JM-54 / JM-107 clock times read as Tokyo time (UTC+9) and shifted -1h30 to Malayan time: unverified, marked low confidence.",
+                     "Untimed records placed at 12:00; parts of the day at default hours (dawn 06:30, morning 09:00, afternoon 15:00, evening 18:30, night 22:00).",
+                     f"Undated records inherit the date of the preceding dated record in the same source if within {UNDATED_GAP} sentences; otherwise they are left out.",
+                     "Kirby OCR days with a garbled digit ('gth': 3, 4 or 9) are re-read against the neighbouring dated records; changed ones are flagged g_fixed.",
+                     f"Places vaguer than {MAX_ACC // 1000} km are not used; fronts and force windows use only places within {FRONT_ACC // 1000} km. 'The bridge', 'the town' etc. are read from the cited sentences (accuracy 2.5 km) or dropped.",
+                     f"A position that implies more than {JUMP_KM_DAY:.0f} km/day against the unit's other positions is flagged (orange ring) and kept out of fronts and force windows, not deleted.",
+                     "Fronts are derived, not stated; axes are straight segments between towns except Tapah-Labis (traced road).",
+                     "Command sectors are hulls of the located units of a formation on that day (parents by date from oob_timeline.csv); they are not stated boundaries.",
+                     "Force ratios are MODELLED: stated strengths (+-15%) from strength_timeline.csv, else establishment (60-100%).",
                  ]},
-        "units": U, "moves": moves, "fronts": fr, "sectors": sectors, "force": force,
-        "force_doc": "MODELLED. Units within %d km of an axis and %d km of the contact point (J front, else C front) at "
-                     "18:00 each day, using each unit's latest position up to 3 days old (or its brigade's/regiment's). "
-                     "Infantry, cavalry, armoured-car and mixed detachments only; tanks counted separately. Commonwealth units whose last position is more than 2 km behind the Japanese front are listed as cut off "
-                     "and not counted. Ratio "
-                     "band = J low / C high .. J high / C low." % (AXIS_DIST // 1000, WINDOW // 1000),
-        "milestones": [r for r in csv.DictReader(open(os.path.join(HERE, "milestones.csv")))],
+        "units": U, "moves": moves, "fronts": fr, "anchors": anchors, "sectors": sectors, "force": force,
+        "force_doc": "MODELLED. Units within %d km of an axis and %d km of the contact point (J front, else C front) at 18:00 "
+                     "each day, using each unit's latest position up to 3 days old (or its parent's that day). Infantry, cavalry, "
+                     "armoured-car and mixed detachments only; tanks counted separately. Commonwealth units more than 2 km behind "
+                     "the Japanese front are listed as cut off and not counted. Strength: latest stated value (+-15%%), else "
+                     "establishment (60-100%%). Ratio band = J low / C high .. J high / C low." % (AXIS_DIST // 1000, WINDOW // 1000),
         "coverage": cov,
-        "sents": {k: B.sents.get(k, "") for k in sorted(B.cited)},
     }
-    for m in out["milestones"]:
-        m["lat"], m["lon"] = float(m["lat"]), float(m["lon"])
+    cites = {k: (B.sents.get(k, "")[:420]) for k in sorted(B.cited)}
     json.dump(out, open(a.out, "w"), separators=(",", ":"))
+    json.dump(cites, open(a.sents, "w"), separators=(",", ":"))
     print(f"wrote {a.out}: {len(U)} units, {cov['observations']} obs, {len(moves)} moves, "
-          f"{sum(len(v['keys']) for v in fr.values())} front keys, {len(sectors)} sectors, {len(force)} force rows, "
-          f"{len(out['sents'])} sentences, {os.path.getsize(a.out) // 1024} KB")
-    print(json.dumps({k: v for k, v in cov.items() if k not in ("unplaced_strings", "inputs")}, indent=1))
+          f"{sum(len(v['keys']) for v in fr.values())} front keys, {len(sectors)} sector-days, {len(force)} force rows, "
+          f"{os.path.getsize(a.out) // 1024} KB; {a.sents}: {len(cites)} sentences, {os.path.getsize(a.sents) // 1024} KB")
+    print(json.dumps({k: v for k, v in cov.items() if k not in ("unplaced_strings", "per_day")}, indent=1))
 
 
 if __name__ == "__main__":

@@ -1,0 +1,15 @@
+id,date,t0,t1,side,label,order,place,lat,lon,acc_m,src,note
+perc3407,1942-02-11,12:00,23:59,C,Commonwealth front line at mid-day 11 Feb (Percival),1,hills east of the Bukit Timah rifle range,1.3570,103.7900,3000,perc:3407,"Hand-read front-line list; coordinates typed from memory of the modern map (about 3 km), not checked on HIND."
+perc3407,1942-02-11,12:00,23:59,C,Commonwealth front line at mid-day 11 Feb (Percival),2,the line of the railway (Bukit Timah),1.3370,103.7770,3000,perc:3407,
+perc3407,1942-02-11,12:00,23:59,C,Commonwealth front line at mid-day 11 Feb (Percival),3,junction of Ulu Pandan and Reformatory roads,1.3250,103.7600,3000,perc:3407,
+perc3407,1942-02-11,12:00,23:59,C,Commonwealth front line at mid-day 11 Feb (Percival),4,coast north of Pasir Panjang village,1.2960,103.7700,3000,perc:3407,
+perc3689,1942-02-15,00:00,23:59,C,Foremost Commonwealth positions at the cessation of hostilities (Percival),1,Kallang aerodrome,1.3108,103.8700,2500,perc:3688 perc:3689,"Hand-read list 'from right to left' (right = east); coordinates typed from memory of the modern map (about 2-3 km), not checked on HIND."
+perc3689,1942-02-15,00:00,23:59,C,Foremost Commonwealth positions at the cessation of hostilities (Percival),2,Tarlat air strip,1.3230,103.8700,3000,perc:3688 perc:3689,
+perc3689,1942-02-15,00:00,23:59,C,Foremost Commonwealth positions at the cessation of hostilities (Percival),3,junction of Serangoon and Braddell roads,1.3390,103.8600,2500,perc:3688 perc:3689,
+perc3689,1942-02-15,00:00,23:59,C,Foremost Commonwealth positions at the cessation of hostilities (Percival),4,junction of Braddell and Thomson roads,1.3430,103.8400,2500,perc:3688 perc:3689,
+perc3689,1942-02-15,00:00,23:59,C,Foremost Commonwealth positions at the cessation of hostilities (Percival),5,Bukit Brown,1.3400,103.8400,1500,perc:3688 perc:3689,
+perc3689,1942-02-15,00:00,23:59,C,Foremost Commonwealth positions at the cessation of hostilities (Percival),6,Adam Road,1.3270,103.8140,1500,perc:3688 perc:3689,
+perc3689,1942-02-15,00:00,23:59,C,Foremost Commonwealth positions at the cessation of hostilities (Percival),7,Tyersall area,1.3150,103.8130,1500,perc:3688 perc:3689,
+perc3689,1942-02-15,00:00,23:59,C,Foremost Commonwealth positions at the cessation of hostilities (Percival),8,Tanglin area,1.3050,103.8150,1500,perc:3688 perc:3689,
+perc3689,1942-02-15,00:00,23:59,C,Foremost Commonwealth positions at the cessation of hostilities (Percival),9,Mount Washington,1.2860,103.8090,2500,perc:3688 perc:3689,
+perc3689,1942-02-15,00:00,23:59,C,Foremost Commonwealth positions at the cessation of hostilities (Percival),10,eastern end of the Keppel golf links,1.2700,103.8200,2500,perc:3688 perc:3689,
