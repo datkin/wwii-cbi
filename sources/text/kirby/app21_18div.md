@@ -3,8 +3,16 @@
 Source: Kirby, *The War Against Japan*, vol. I (HMSO 1957), p. 534 (PDF p. 647 of `cache/kirby/kirby_vol1.pdf`).
 Checked against a photo of the page that the user supplied on 2026-12-18. Text as printed.
 
-Appendix 21 also has a fold-out chart, "Malaya Command, Skeleton Order of Battle, 8th February 1942" (PDF pp. 648–649).
-The scan caught only its left two panels, and their right edges are cut. Not transcribed yet: a complete image is wanted.
+**Two versions of Appendix 21.** The 1957 printing's contents list App. 21 as "Order of Battle, 18th British Division" (p. 534, this page).
+An HMSO corrigenda slip issued in 1961 (PDF front matter, just before the title page) has three instructions:
+- "Substitute the new Appendix 21 issued herewith" for p. 534.
+- Retitle App. 21 "Malaya Command, Skeleton Order of Battle, 8th February 1942".
+- Delete the p. 324 cross-reference, and add a p. 369 footnote, "For order of battle on the 8th February see Appendix 21".
+
+The scanned copy kept the old p. 534 and also tipped in the new fold-out (PDF pp. 648–649). The scan caught only its left two panels, and their right edges are cut.
+Copies without the corrigenda have only the 18th Division page.
+The other corrigenda bear on the game. They say the 5/2nd Punjab was not fit for action, and they flag it on pp. 364, 376 and 395.
+The fold-out is not transcribed yet; a complete image is wanted.
 
 - **18th British Division**: Major-General M. B. Beckwith-Smith
   - 118th Field Regiment, R.A.

@@ -30,6 +30,7 @@ Source kinds
 Output (JSON Lines)
   <out>.sents.jsonl  one record per sentence: {n, t, line, page, para, fn}
   <out>.chunks.jsonl one record per chunk: {src, chunk, s:[first,last],
+                     (chunk = "<out file name>-NNN", unique across outputs of one source)
                      line:[a,b], page:[a,b], para:[a,b], words, text}
                      where text is "[n] sentence" lines, ready for a model.
 
@@ -443,7 +444,11 @@ def _in_range(v, rng):
     return rng[0] <= x <= rng[1]
 
 
-def chunk(sents: list[Sent], src: str, target: int, hard: int, version: str = SEG_VERSION) -> list[dict]:
+def chunk(sents: list[Sent], src: str, target: int, hard: int, version: str = SEG_VERSION,
+          cid: str | None = None) -> list[dict]:
+    """cid: chunk-id prefix (default src). main() passes the output file name, so ids are unique across
+    the several outputs of one source (prasad_a-001, prasad_b-001); `src` stays the source id records cite."""
+    cid = cid or src
     chunks, cur, words = [], [], 0
     def flush():
         nonlocal cur, words
@@ -451,7 +456,7 @@ def chunk(sents: list[Sent], src: str, target: int, hard: int, version: str = SE
             pages = [s.page for s in cur if s.page]
             paras = [s.para for s in cur if s.para]
             chunks.append({
-                "src": src, "chunk": f"{src}-{len(chunks) + 1:03d}", "seg": version,
+                "src": src, "chunk": f"{cid}-{len(chunks) + 1:03d}", "seg": version,
                 "s": [cur[0].n, cur[-1].n], "line": [cur[0].line, cur[-1].line_end],
                 "page": [pages[0], pages[-1]] if pages else None,
                 "para": [paras[0], paras[-1]] if paras else None,
@@ -514,7 +519,7 @@ def main(argv=None):
             if s.cap:
                 rec["cap"] = 1
             f.write(json.dumps(rec, ensure_ascii=False) + "\n")
-    chunks = chunk(keep, a.src, a.target, a.hard, JM_SEG_VERSION if a.kind == "jm" else SEG_VERSION)
+    chunks = chunk(keep, a.src, a.target, a.hard, JM_SEG_VERSION if a.kind == "jm" else SEG_VERSION, cid=a.out.name)
     with open(f"{a.out}.chunks.jsonl", "w") as f:
         for c in chunks:
             f.write(json.dumps(c, ensure_ascii=False) + "\n")

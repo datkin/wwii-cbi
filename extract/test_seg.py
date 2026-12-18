@@ -4,6 +4,7 @@
 1. The sources re-segment to the pilot files (extract/pilot/seg/, git-ignored) byte for byte, so the
    jm changes did not move any sentence number the gold set cites.
    (Skipped for a source whose cache/ file is absent.)
+   Chunk ids are "<output name>-NNN" (seg.py since round 2), so they are unique across the pilot files.
 2. The jm reader drops duplicate scans, keeps page pointers, rejoins text across
    page breaks and map sheets, and pins the sentence numbers gold_jm54 cites.
 """
@@ -55,6 +56,17 @@ def test_pilot_segmentation_is_reproducible():
                            capture_output=True)
             for ext in (".sents.jsonl", ".chunks.jsonl"):
                 assert (Path(f"{out}{ext}")).read_bytes() == (PILOT / f"{prefix}{ext}").read_bytes(), prefix + ext
+
+
+def test_chunk_ids_unique():
+    ids = [json.loads(line)["chunk"] for f in sorted(PILOT.glob("*.chunks.jsonl")) for line in f.open()]
+    assert ids and len(ids) == len(set(ids)), "chunk ids repeat across pilot files"
+    for f in PILOT.glob("*.chunks.jsonl"):
+        prefix = f.name.split(".")[0]
+        assert all(json.loads(line)["chunk"].startswith(prefix + "-") for line in f.open()), f.name
+    # the id prefix does not leak into the source id that records cite
+    c = seg.chunk([seg.Sent(1, "One.", 1, "1", None, False, 1)], "prasad", 1200, 2000, cid="prasad_b")
+    assert c[0]["chunk"] == "prasad_b-001" and c[0]["src"] == "prasad"
 
 
 def test_jm_duplicates_dropped():
