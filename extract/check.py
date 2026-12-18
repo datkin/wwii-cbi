@@ -14,7 +14,7 @@ v0.2 (2026-12-18, round 2; see extract/INSTRUCTIONS_v0.2.md):
     eng ids repeated in a file.
 
 Checks: JSON parses; `r` is a known record type; required keys present; no
-unknown keys; closed-list values legal; dates ISO 1941-12..1942-02; cited
+unknown keys; closed-list values legal; dates ISO 1941-09..1942-03 (planning orders from Sep 1941; post-surrender reports to Mar 1942); cited
 sentences exist in the segmentation for that source; and (soft) that every
 unit / place string appears in the text of the cited sentences, which catches
 wrong sentence numbers and paraphrased names.
@@ -245,7 +245,7 @@ def check(path: Path, sents: dict, normalize: bool) -> tuple[int, int, int]:
         if typ == "air" and r.get("eff") and r["eff"] not in AIR_EFF:
             print(f"ERR {where} air eff={r['eff']!r}")
             errs += 1
-        if "d" in r and not re.fullmatch(r"194(1-12|2-0[12])-\d\d", str(r["d"])):
+        if "d" in r and not re.fullmatch(r"194(1-(09|1[012])|2-0[123])-\d\d", str(r["d"])):
             print(f"ERR {where} bad date {r['d']!r}")
             errs += 1
         src = sents.get(r.get("src"), {})
