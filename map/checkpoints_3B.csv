@@ -1,0 +1,15 @@
+name,kind,lat,lon,px,py,tx,ty,coord_source,note
+Slim River station,point,3.82694,101.402,2410,1627,,,en.wikipedia.org/wiki/Slim_River_railway_station,station box symbol beside track
+Behrang station,point,3.7454592,101.4495403,2655,2052,,,en.wikipedia.org/wiki/Behrang_railway_station,station box symbol
+Kuang station,point,3.25805556,101.555,3176,4537,,,en.wikipedia.org/wiki/Kuang_Komuter_station,station building symbol
+Bukit Kutu summit,point,3.54288889,101.72016667,4062.5,3070.5,,,en.wikipedia.org/wiki/Bukit_Kutu,trig triangle 4454 ft
+Bukit Malawati (Kuala Selangor),point,3.34194444,101.24611111,1561,4089,,,en.wikipedia.org/wiki/Bukit_Malawati,trig triangle on hill; WP coord is fort/lighthouse
+Fraser's Hill,point,3.71194444,101.73638889,4138.5,2208,,,en.wikipedia.org/wiki/Fraser%27s_Hill,road junction at town centre (WP coord ~town centre)
+Port Swettenham (Port Klang) terminus,point,2.99916667,101.39166667,2339.5,5850,,,en.wikipedia.org/wiki/Port_Klang_Komuter_station,end of railway at wharf
+Batang Kali station,track,3.46833333,101.63805556,3617.5,3461,0,1,en.wikipedia.org/wiki/Batang_Kali_railway_station,cross-track only (nearest track point)
+Rawang station,track,3.31888889,101.575,3284,4224,0.1,1,en.wikipedia.org/wiki/Rawang_railway_station,cross-track only
+Serendah station,track,3.37583333,101.61472222,3503,3934,1,-0.7,en.wikipedia.org/wiki/Serendah_Komuter_station,cross-track only
+Sungai Buloh station,track,3.20611111,101.58027778,3323,4800,1,0.35,en.wikipedia.org/wiki/Sungai_Buloh_station,cross-track only
+Tanjong Malim station,track,3.68444,101.518,3006,2361,1,0.8,en.wikipedia.org/wiki/Tanjung_Malim_railway_station,cross-track only
+Klang station,track,3.04305556,101.45,2646,5631,1,0.4,en.wikipedia.org/wiki/Klang_Komuter_station,cross-track only
+Kuala Kubu Road station,track,3.553007,101.640006,3612,3031,0,1,en.wikipedia.org/wiki/Kuala_Kubu_Bharu_railway_station,cross-track; modern station may be relocated (2007 double-tracking) - excluded from stats

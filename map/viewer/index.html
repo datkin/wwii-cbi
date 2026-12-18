@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><title>Malaya 1942 map pilot</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+<style>
+ html,body{margin:0;height:100%;font:13px/1.35 system-ui,sans-serif}
+ #map{position:absolute;inset:0}
+ #panel{position:absolute;z-index:1000;top:10px;right:10px;background:#fffffff0;padding:10px 12px;border-radius:6px;
+        box-shadow:0 1px 4px #0004;max-width:330px}
+ #panel h3{margin:0 0 6px;font-size:14px} #panel label{display:block;margin:4px 0}
+ .note{color:#555;font-size:12px}
+</style></head><body>
+<div id="map"></div>
+<div id="panel">
+ <h3>Malaya 1942: georeferencing pilot</h3>
+ <div id="layers"></div>
+ <label>Sheet opacity <input id="op" type="range" min="0" max="1" step="0.05" value="0.75"></label>
+ <label>Residual vectors &times; <select id="ex"><option>1</option><option>5</option><option selected>10</option><option>20</option></select></label>
+ <div class="note">Green dot = true (modern WGS84) position. Line points to where the warped sheet puts the
+ feature (scaled). Dashed = railway station, cross-track component only. Click for numbers.</div>
+ <div id="stats" class="note"></div>
+</div>
+<script>
+const LAYERS = [{"png": "hind1076_3B.png", "label": "HIND 1076 sheet 3B Kuala Lumpur (1945, 1:253,440)", "bounds": [[2.999675512029266, 100.99848570884191], [4.000088630041235, 101.99853519888798]], "stats": {"n_point": 7, "mean_de": -62.1, "mean_dn": 78.7, "rms_point": 344.6, "rms_point_after_mean_removed": 329.7, "max_point": 673.6, "n_track": 6, "median_track_d": 31.1}, "points": [{"name": "Slim River station", "kind": "point", "true": [3.82694, 101.402], "map": [3.826621572457969, 101.40358784090307], "de": 176.4, "dn": -35.2, "d": 179.8, "used": true}, {"name": "Behrang station", "kind": "point", "true": [3.7454592, 101.4495403], "map": [3.7436508602763037, 101.45087188111212], "de": 147.9, "dn": -200.0, "d": 248.7, "used": true}, {"name": "Kuang station", "kind": "point", "true": [3.25805556, 101.555], "map": [3.2576136551236186, 101.55187420763077], "de": -347.4, "dn": -48.9, "d": 350.8, "used": true}, {"name": "Bukit Kutu summit", "kind": "point", "true": [3.54288889, 101.72016667], "map": [3.544985131337967, 101.72223215145478], "de": 229.5, "dn": 231.8, "d": 326.2, "used": true}, {"name": "Bukit Malawati (Kuala Selangor)", "kind": "point", "true": [3.34194444, 101.24611111], "map": [3.344706701496493, 101.24070848823472], "de": -600.4, "dn": 305.4, "d": 673.6, "used": true}, {"name": "Fraser's Hill", "kind": "point", "true": [3.71194444, 101.73638889], "map": [3.7137196918792466, 101.7366202951129], "de": 25.7, "dn": 196.3, "d": 198.0, "used": true}, {"name": "Port Swettenham (Port Klang) terminus", "kind": "point", "true": [2.99916667, 101.39166667], "map": [3.000082763129197, 101.39107156518354], "de": -66.2, "dn": 101.3, "d": 121.0, "used": true}, {"name": "Batang Kali station", "kind": "track", "true": [3.46833333, 101.63805556], "map": [3.4684171268917328, 101.63662339748662], "de": -159.1, "dn": -0.0, "d": 159.1, "used": true}, {"name": "Rawang station", "kind": "track", "true": [3.31888889, 101.575], "map": [3.318942211368153, 101.5725934162013], "de": -264.2, "dn": -26.4, "d": 265.5, "used": true}, {"name": "Serendah station", "kind": "track", "true": [3.37583333, 101.61472222], "map": [3.3757951989514083, 101.61470001492295], "de": 1.2, "dn": -1.7, "d": 2.0, "used": true}, {"name": "Sungai Buloh station", "kind": "track", "true": [3.20611111, 101.58027778], "map": [3.2061546200273225, 101.58026508646002], "de": 1.3, "dn": 3.8, "d": 4.1, "used": true}, {"name": "Tanjong Malim station", "kind": "track", "true": [3.68444, 101.518], "map": [3.6833765689171165, 101.5185450054075], "de": -33.7, "dn": -42.2, "d": 54.0, "used": true}, {"name": "Klang station", "kind": "track", "true": [3.04305556, 101.45], "map": [3.0431104522348473, 101.45006260449166], "de": 3.1, "dn": 7.6, "d": 8.2, "used": true}, {"name": "Kuala Kubu Road station", "kind": "track", "true": [3.553007, 101.640006], "map": [3.552555417852609, 101.63544289468025], "de": -507.0, "dn": -0.0, "d": 507.0, "used": false}]}, {"png": "gsgs4253_pahang1.png", "label": "GSGS 4253 Pahang sheet 1 (War Office reprint Jan 1942 of FMS 1928)", "bounds": [[3.6685460658022846, 101.25648185844103], [4.826767754381679, 102.57574768469897]], "stats": {"n_point": 3, "mean_de": 46.4, "mean_dn": 55.1, "rms_point": 141.1, "rms_point_after_mean_removed": 121.4, "max_point": 219.1, "n_track": 6, "median_track_d": 94.0}, "points": [{"name": "Gunung Tahan summit", "kind": "point", "true": [4.6325, 102.23416667], "map": [4.633591761566421, 102.23581444346799], "de": 182.8, "dn": 120.7, "d": 219.1, "used": true}, {"name": "Gunung Benom summit", "kind": "point", "true": [3.82333333, 102.09416667], "map": [3.823043189104978, 102.09436698255548], "de": 22.2, "dn": -32.1, "d": 39.0, "used": true}, {"name": "Fraser's Hill", "kind": "point", "true": [3.71194444, 101.73638889], "map": [3.7126388256542224, 101.73579604330496], "de": -65.9, "dn": 76.8, "d": 101.2, "used": true}, {"name": "Slim River station", "kind": "track", "true": [3.82694, 101.402], "map": [3.8259953370725297, 101.4006458993983], "de": -148.1, "dn": -107.6, "d": 183.1, "used": true}, {"name": "Tanjong Malim station", "kind": "track", "true": [3.68444, 101.518], "map": [3.6832948783238533, 101.5170882581351], "de": -101.3, "dn": -126.6, "d": 162.2, "used": true}, {"name": "Kuala Lipis station", "kind": "track", "true": [4.18694444, 102.05305556], "map": [4.187759432863232, 102.0523625711276], "de": 15.6, "dn": 20.7, "d": 25.9, "used": true}, {"name": "Jerantut station", "kind": "track", "true": [3.93722222, 102.35777778], "map": [3.937181041386936, 102.35764655832516], "de": -13.8, "dn": -6.2, "d": 15.2, "used": true}, {"name": "Merapoh station", "kind": "track", "true": [4.69305556, 102.00277778], "map": [4.6932460330606816, 102.00108611249684], "de": -183.7, "dn": -18.4, "d": 184.7, "used": true}, {"name": "Padang Tengku station", "kind": "track", "true": [4.23372, 101.98883], "map": [4.2337163857972815, 101.98874273084276], "de": -2.4, "dn": -4.4, "d": 5.0, "used": true}]}];
+const map = L.map('map').setView([3.6, 101.6], 9);
+L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', {maxZoom: 18,
+  attribution: '&copy; OpenStreetMap contributors | sheets: ANU Map Collection (HIND 1076, copyright expired), UT PCL (GSGS 4253, AMS reprint)'}).addTo(map);
+const overlays = [], vecs = L.layerGroup().addTo(map);
+const box = document.getElementById('layers');
+LAYERS.forEach((ly, i) => {
+  const o = L.imageOverlay(ly.png, ly.bounds, {opacity: 0.75});
+  if (i === 0) o.addTo(map);
+  overlays.push(o);
+  const id = 'ly' + i;
+  box.insertAdjacentHTML('beforeend', `<label><input type="checkbox" id="${id}" ${i === 0 ? 'checked' : ''}> ${ly.label}</label>`);
+  document.getElementById(id).onchange = e => { e.target.checked ? o.addTo(map) : map.removeLayer(o); draw(); };
+});
+document.getElementById('op').oninput = e => overlays.forEach(o => o.setOpacity(+e.target.value));
+document.getElementById('ex').onchange = draw;
+function draw() {
+  vecs.clearLayers();
+  const k = +document.getElementById('ex').value; let s = '';
+  LAYERS.forEach((ly, i) => {
+    if (!map.hasLayer(overlays[i])) return;
+    const st = ly.stats;
+    s += `<p><b>${ly.png}</b>: ${st.n_point} point features RMS ${st.rms_point} m (max ${st.max_point} m, mean shift E ${st.mean_de} / N ${st.mean_dn} m); ` +
+         `${st.n_track} stations, median cross-track ${st.median_track_d} m.</p>`;
+    ly.points.forEach(p => {
+      const t = p.true, dlat = p.dn / 110574 * k, dlon = p.de / (111320 * Math.cos(t[0] * Math.PI / 180)) * k;
+      const col = !p.used ? '#999' : (p.d < 150 ? '#1a9641' : p.d < 350 ? '#e6a700' : '#d7191c');
+      const pop = `<b>${p.name}</b><br>${p.kind === 'track' ? 'cross-track ' : ''}residual ${p.d.toFixed(0)} m ` +
+                  `(E ${p.de.toFixed(0)}, N ${p.dn.toFixed(0)})${p.used ? '' : '<br>excluded from stats'}`;
+      L.circleMarker(t, {radius: 4, color: '#063', fillColor: '#2c2', fillOpacity: 1, weight: 1}).bindPopup(pop).addTo(vecs);
+      L.polyline([t, [t[0] + dlat, t[1] + dlon]], {color: col, weight: 3, dashArray: p.kind === 'track' ? '4 4' : null})
+        .bindPopup(pop).addTo(vecs);
+    });
+  });
+  document.getElementById('stats').innerHTML = s;
+}
+draw();
+</script></body></html>
