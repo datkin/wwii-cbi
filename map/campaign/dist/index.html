@@ -40,6 +40,9 @@
  .pop ul{margin:2px 0;padding-left:16px}
  .sw{display:inline-block;width:18px;height:0;border-top:3px solid;vertical-align:middle;margin-right:4px}
  .dot{display:inline-block;width:10px;height:10px;border-radius:50%;vertical-align:middle;margin-right:4px}
+.badge.inf{background:#fde7e9;color:#c0182b;border:1px solid #c0182b}
+.ulbl.infE{font-style:italic}
+.flagInf{color:#c0182b;font-size:11px}
 </style></head><body>
 <div id="map"></div>
 <div id="covbox" class="box"><span id="covtxt">loading...</span></div>
@@ -52,6 +55,7 @@
  <fieldset><legend>Layers</legend>
   <label><input type="checkbox" id="lyUnits" checked> Units (latest position, no older than <select id="maxAge"><option value="3" selected>3 days</option><option value="7">7 days</option><option value="14">14 days</option></select>)</label>
   <label style="margin-left:18px"><input type="checkbox" id="lyOrd" checked> incl. positions inferred from orders / relative places</label>
+  <label style="margin-left:18px"><input type="checkbox" id="lyInfE" checked> <span class="badge inf">INFERRED ENEMY</span> generic "the enemy / the Japanese" attributed to a formation by date and place (red hollow dots, "?")</label>
   <label style="margin-left:18px"><input type="checkbox" id="lyMod" checked> <span class="badge mod">MODELLED</span> last known / assigned positions where nothing is stated (hollow dotted rings, "~")</label>
   <label style="margin-left:18px"><input type="checkbox" id="lyLbl" checked> labels (declutter by echelon and zoom)</label>
   <label style="margin-left:18px"><input type="checkbox" id="lyTrk"> tracks (last 3 days)</label>
@@ -66,6 +70,7 @@
  <fieldset><legend>Key</legend>
   <div><span class="dot" style="background:#1f4fbf"></span>Commonwealth &nbsp; <span class="dot" style="background:#c0182b"></span>Japanese</div>
   <div><span class="dot" style="border:2px dashed #1f4fbf;width:7px;height:7px"></span>position inferred (order / relative place)</div>
+  <div><span class="dot" style="border:2px solid #c0182b;background:#fff;width:7px;height:7px"></span>INFERRED ENEMY: the source says "the enemy" / "the Japanese"; the formation is inferred from date and place (red hollow, label "?", never stated)</div>
   <div><span class="dot" style="border:2px dotted #666;width:7px;height:7px"></span>MODELLED: last known / assigned / advanced position, no observation in the last 3 days (grey "~" label)</div>
   <div><span class="dot" style="border:2px solid #e08a00;width:7px;height:7px"></span>contradicts the unit's chronology (&gt; 80 km/day)</div>
   <div><span class="sw" style="border-color:#c0182b"></span>J front bar &nbsp;<span class="sw" style="border-color:#1f4fbf"></span>C front bar</div>
@@ -149,6 +154,7 @@ const quotes = ids => ids.map(i => `<q>${esc(SENT[i] || '(sentence text loading 
 
 function unitPopup(id, o) {
   const u = D.units[id], hist = u.obs.filter(x => x.t <= T && x !== o).slice(-5).reverse();
+  if (o.k === 'inferred_enemy') return infPopup(id, u, o, hist);
   const kind = o.k === 'order' ? '<span class="inf">INFERRED from an order</span>' : o.k === 'rel' ? '<span class="inf">INFERRED: place is relative to another unit</span>' : 'stated';
   return `<div class="pop"><h4>${esc(u.name)}</h4><div class="meta">${esc(id)} &middot; ${esc(u.ech)} ${esc(u.type)}${u.parent ? ' &middot; base parent ' + esc(u.parent) : ''}</div>
   <div><b>${esc(o.pl)}</b> at ${fmt(o.t)} &middot; ${kind} (${esc(o.r)} record <span class="sid">${esc(o.id)}</span>)</div>
@@ -156,6 +162,16 @@ function unitPopup(id, o) {
   ${(o.fl || []).map(f => `<div class="inf">&#9873; ${esc(f)}</div>`).join('')}
   ${o.note ? `<div class="meta">note: ${esc(o.note)}</div>` : ''}${quotes(o.ctx_s ? o.s.concat([o.ctx_s]) : o.s)}
   <div class="meta"><b>Earlier observations</b><ul>${hist.map(x => `<li>${fmt(x.t)} ${esc(x.pl)} ${x.k !== 'stated' ? '(' + x.k + ')' : ''} <span class="sid">${esc(x.s.join(' '))}</span></li>`).join('')}</ul></div></div>`;
+}
+
+function infPopup(id, u, o, hist) {
+  const a = o.inf, ALT = (a.alts || '').split(';').filter(Boolean).map(x => (D.units[x] || {}).short || x).join(', ');
+  return `<div class="pop"><h4>${esc(u.name)}? <span class="badge inf">INFERRED ENEMY</span></h4><div class="meta">${esc(id)} &middot; ${esc(u.ech)} ${esc(u.type)}</div>
+  <div class="inf"><b>INFERRED:</b> the source says &lsquo;${esc(a.surface)}&rsquo;; attributed to <b>${esc(u.short)}</b> (${esc(a.level)} level, confidence ${esc(a.conf)}) because ${esc(a.basis)}.</div>
+  <div class="meta">Not stated by any source. Record date and place &rarr; ${esc(AXN[a.axis] || a.axis)} axis &rarr; the Japanese formation(s) operating there that day (units/j_axis_formations.csv; method enemy_inference)${ALT ? '; alternatives: ' + esc(ALT) : ''}.</div>
+  <div><b>${esc(o.pl)}</b> at ${fmt(o.t)} (${esc(o.r)} record <span class="sid">${esc(o.id)}</span>); time: ${esc(tqTxt[o.tq] || o.tq)}; place: ${esc(o.gm)}, &plusmn;${(o.acc / 1000).toFixed(1)} km</div>
+  ${(o.fl || []).map(f => `<div class="inf">&#9873; ${esc(f)}</div>`).join('')}${quotes(o.ctx_s ? o.s.concat([o.ctx_s]) : o.s)}
+  <div class="meta"><b>Earlier observations</b><ul>${hist.map(x => `<li>${fmt(x.t)} ${esc(x.pl)} ${x.k !== 'stated' ? '(' + x.k + ')' : ''}</li>`).join('')}</ul></div></div>`;
 }
 
 const modKind = {carry: 'carried forward from its last stated position', sector: 'assigned to an area / sector', disposition: 'placed at its recorded sector / position (Singapore island dispositions)', parent: 're-anchored to its parent formation (the parent moved on)',
@@ -210,10 +226,10 @@ function render() {
   // sectors: one hull per formation per day
   if ($('lySect').checked) D.sectors.filter(s => s.d === day && s.lvl <= +$('sectLvl').value).forEach(s =>
     L.polygon(s.poly, {pane: 'sectors', color: sideCol[s.sd], weight: 1.5, dashArray: '5 4', fillOpacity: .07})
-      .bindTooltip(esc(s.name) + ` (${s.n} units)`, {sticky: true})
+      .bindTooltip(esc(s.name) + ` (${s.n} units)` + (s.inf ? ' - includes inferred enemy attribution' : ''), {sticky: true})
       .bindPopup(`<div class="pop"><h4>${esc(s.name)} &mdash; area on ${fmtD(s.d)}</h4><div class="inf">DERIVED outline: hull of the located units that belonged to this formation that day (parents by date from oob_timeline.csv), 2.5 km margin. Not a stated boundary.</div>
-        <div class="meta">${esc(s.ech)} &middot; ${s.n} located units${s.mem.length < s.n ? ' (first ' + s.mem.length + ' listed)' : ''}</div>
-        <ul>${s.mem.map(m => `<li>${esc((D.units[m[0]] || {}).short || m[0])}: ${esc(m[1])} <span class="sid">${esc(m[2])} ${esc(m[3].join(' '))}</span></li>`).join('')}</ul>${quotes(s.mem.flatMap(m => m[3]).slice(0, 4))}</div>`, {maxWidth: 420})
+        ${s.inf ? '<div class="flagInf">&#9873; includes inferred enemy attribution (a member unit is placed only by an INFERRED observation, marked ?)</div>' : ''}<div class="meta">${esc(s.ech)} &middot; ${s.n} located units${s.mem.length < s.n ? ' (first ' + s.mem.length + ' listed)' : ''}</div>
+        <ul>${s.mem.map(m => `<li>${esc((D.units[m[0]] || {}).short || m[0])}${m[4] ? '?' : ''}: ${esc(m[1])} <span class="sid">${esc(m[2])} ${esc(m[3].join(' '))}</span></li>`).join('')}</ul>${quotes(s.mem.flatMap(m => m[3]).slice(0, 4))}</div>`, {maxWidth: 420})
       .addTo(L_sect));
   // fronts
   if ($('lyFront').checked) {
@@ -221,7 +237,7 @@ function render() {
       const k = ax.keys.filter(x => x.t <= T).pop(); if (!k) continue;
       const pop = side => { const f = k[side];
         return `<div class="pop"><h4>${side === 'j' ? 'Japanese' : 'Commonwealth'} front, ${esc(AXN[a] || a)}</h4><div class="meta">${esc(ax.name)}${ax.straight ? '<br><span class="inf">straight segments between towns, not a traced road</span>' : ''}</div><div class="inf">Derived: ${side === 'j' ? 'furthest point along the axis any Japanese observation has reached so far (advance limited to 45 km/day between observations)' : 'most forward Commonwealth position (&le; 3 days old) not behind the Japanese front'}.</div>
-          <div><b>${esc(f.at)}</b> ${esc(f.ms)}</div><div class="meta">set by ${esc(f.by)} at "${esc(f.pl)}", ${fmt(f.ot)}</div>${quotes(f.s)}${k.gap_km != null ? `<div class="meta">gap between fronts ${k.gap_km} km</div>` : ''}</div>`; };
+          ${f.inf ? '<div class="flagInf">&#9873; includes inferred enemy attribution (set by an INFERRED observation, conf h)</div>' : ''}<div><b>${esc(f.at)}</b> ${esc(f.ms)}</div><div class="meta">set by ${esc(f.by)} at "${esc(f.pl)}", ${fmt(f.ot)}</div>${quotes(f.s)}${k.gap_km != null ? `<div class="meta">gap between fronts ${k.gap_km} km</div>` : ''}</div>`; };
       if (k.j) L.polyline(sliceAx(ax, 0, k.j.ch), {pane: 'fronts', color: '#c0182b', weight: 5, opacity: .25, interactive: false}).addTo(L_front);
       if (k.j && k.c && k.c.ch > k.j.ch) L.polyline(sliceAx(ax, k.j.ch, k.c.ch), {pane: 'fronts', color: '#e08a00', weight: 4, opacity: .85, dashArray: '6 5'}).bindTooltip(`${esc(AXN[a])}: gap ${k.gap_km} km`).addTo(L_front);
       if (k.j) L.polyline(k.j.bar, {pane: 'fronts', color: '#c0182b', weight: 6, opacity: .9}).bindTooltip(`J front (${esc(AXN[a])}): ${esc(k.j.at)} ${esc(k.j.ms)}`).bindPopup(pop('j'), {maxWidth: 400}).addTo(L_front);
@@ -258,7 +274,7 @@ function render() {
     const shown = [];
     for (const [id, u] of Object.entries(D.units)) {
       let o = null, osub = null;
-      for (const x of u.obs) { if (x.t > T) break; if (x.k !== 'stated' && !$('lyOrd').checked) continue; if (x.sub) osub = x; else o = x; }
+      for (const x of u.obs) { if (x.t > T) break; if (x.k === 'inferred_enemy') { if (!$('lyInfE').checked) continue; } else if (x.k !== 'stated' && !$('lyOrd').checked) continue; if (x.sub) osub = x; else o = x; }
       if (!o || tm - toMs(o.t) > STALEH()) o = osub;      // a sub-unit's position only when the unit has none of its own
       if (!o || tm - toMs(o.t) > STALEH()) continue;
       shown.push([id, u, o]);
@@ -273,21 +289,23 @@ function render() {
       const r = 0.0045 * Math.sqrt(i - 1) * (z >= 10 ? 0.4 : 1), th = (i - 1) * 2.4;
       const ll = [o.ll[0] + r * Math.sin(th), o.ll[1] + r * Math.cos(th)];
       const age = (tm - toMs(o.t)) / H, op = age < 12 ? 1 : age < 36 ? .7 : .4;
-      const inf = o.k !== 'stated', jump = !!o.jump;
-      const m = L.circleMarker(ll, {pane: 'units', radius: Math.min(echR[u.ech] || 6, z < 8 ? 6 : 12), color: jump ? '#e08a00' : inf ? sideCol[u.sd] : '#fff', weight: jump ? 3 : inf ? 2 : 1.5,
-        dashArray: inf && !jump ? '3 3' : null, fillColor: sideCol[u.sd], fillOpacity: inf ? .15 : .85 * op, opacity: op})
+      const infE = o.k === 'inferred_enemy', inf = o.k !== 'stated' && !infE, jump = !!o.jump;
+      const m = L.circleMarker(ll, {pane: 'units', radius: Math.min(echR[u.ech] || 6, z < 8 ? 6 : 12), color: jump ? '#e08a00' : (inf || infE) ? sideCol[u.sd] : '#fff', weight: jump ? 3 : infE ? 2.5 : inf ? 2 : 1.5,
+        dashArray: inf && !jump ? '3 3' : null, fillColor: infE ? '#fff' : sideCol[u.sd], fillOpacity: infE ? .25 : inf ? .15 : .85 * op, opacity: op})
         .bindPopup(() => unitPopup(id, o), {maxWidth: 400}).addTo(L_unit);
       if ($('lyLbl').checked && rk >= lblMin) {
-        const txt = esc(u.short) + (age >= 24 ? ` (${Math.round(age / 24)}d)` : '') + (o.tq === 'clock_jm_shifted' ? ' ~' : '') + (o.sub ? ' (pt)' : '');
+        const txt = esc(u.short) + (age >= 24 ? ` (${Math.round(age / 24)}d)` : '') + (o.tq === 'clock_jm_shifted' ? ' ~' : '') + (o.sub ? ' (pt)' : '') + (infE ? ' ?' : '');
         const p = map.latLngToContainerPoint(ll), w = 5.6 * txt.length + 14, h = 12, bx = [p.x + 6, p.y - h / 2, p.x + 6 + w, p.y + h / 2];
         if (!boxes.some(b => bx[0] < b[2] && bx[2] > b[0] && bx[1] < b[3] && bx[3] > b[1])) {
           boxes.push(bx);
-          m.bindTooltip(txt, {permanent: true, direction: 'right', offset: [6, 0], className: `ulbl ${u.sd}${inf ? ' inf' : ''}`});
+          m.bindTooltip(txt, {permanent: true, direction: 'right', offset: [6, 0], className: `ulbl ${u.sd}${inf ? ' inf' : ''}${infE ? ' infE' : ''}`});
         }
       }
       if ($('lyTrk').checked) {
-        const tr = u.obs.filter(x => x.t <= T && tm - toMs(x.t) <= STALEH() && ($('lyOrd').checked || x.k === 'stated') && !x.jump).map(x => x.ll);
-        if (tr.length > 1) L.polyline(tr, {pane: 'moves', color: sideCol[u.sd], weight: 1.5, opacity: .5, interactive: false}).addTo(L_trk);
+        const tro = u.obs.filter(x => x.t <= T && tm - toMs(x.t) <= STALEH() && (x.k === 'inferred_enemy' ? $('lyInfE').checked : ($('lyOrd').checked || x.k === 'stated')) && !x.jump), tr = tro.map(x => x.ll);
+        if (tr.length > 1) { const withInf = tro.some(x => x.k === 'inferred_enemy');
+          const pl = L.polyline(tr, {pane: 'moves', color: sideCol[u.sd], weight: 1.5, opacity: .5, dashArray: withInf ? '2 4' : null, interactive: withInf}).addTo(L_trk);
+          if (withInf) pl.bindTooltip(esc(u.short) + ' track: includes inferred enemy attribution'); }
       }
     }
     if ($('lyMod').checked && D.mod) {
@@ -323,8 +341,8 @@ function renderCov(day) {
   const c = D.coverage.per_day[day];
   if (!c) { $('covtxt').textContent = ''; return; }
   const why = Object.entries(c.why || {}).slice(0, 3).map(([k, v]) => `${esc(k)} ${v}`).join(', ');
-  $('covtxt').innerHTML = `<b>${fmtD(day)}</b> &middot; units at 18:00 (stated / inferred / <i>modelled</i>) &middot;
-    <b style="color:#1f4fbf">C ${c.stated_C} / ${c.inferred_C} / <i>${c.modelled_C}</i></b>${c.island_disposition_C ? ` <span class="dim">(of which ${c.island_disposition_C} island dispositions, ${c.island_area_C} area centres)</span>` : ''} &middot; <b style="color:#c0182b">J ${c.stated_J} / ${c.inferred_J} / <i>${c.modelled_J}</i></b>
+  $('covtxt').innerHTML = `<b>${fmtD(day)}</b> &middot; units at 18:00 (stated / inferred from orders / <i>modelled</i>) &middot;
+    <b style="color:#1f4fbf">C ${c.stated_C} / ${c.inferred_C} / <i>${c.modelled_C}</i></b>${c.island_disposition_C ? ` <span class="dim">(of which ${c.island_disposition_C} island dispositions, ${c.island_area_C} area centres)</span>` : ''} &middot; <b style="color:#c0182b">J ${c.stated_J} / ${c.inferred_J} / <i>${c.modelled_J}</i></b> &middot; inferred enemy (separate): <b style="color:#c0182b">J ${c.inf_enemy_J}</b> <span class="dim">C ${c.inf_enemy_C}</span>
     <span class="dim">(stated &le; 3 d old; observed that day C ${c.today_C} / J ${c.today_J})</span><br>
     <span class="dim">position records dated that day: ${c.records}; used ${c.used}, dropped ${c.dropped}${why ? ' (' + why + ')' : ''}</span>`;
 }
@@ -335,11 +353,11 @@ function renderForce() {
   const k = n => (n / 1000).toFixed(1) + 'k';
   if (!rows.length) { $('ftab').innerHTML = '<tr><td class="note">No axis has located forces on both sides this day.</td></tr>'; $('fdet').innerHTML = ''; return; }
   $('ftab').innerHTML = '<tr><th>front (contact)</th><th>J inf</th><th>J tanks</th><th>C inf</th><th>J:C</th></tr>' + rows.map((f, i) =>
-    `<tr class="ax" data-i="${i}" title="click for the units counted"><td>${esc(AXN[f.axis] || f.axis)} <span class="note">(${esc(f.contact)})</span></td><td>${k(f.J.lo)}&ndash;${k(f.J.hi)}</td><td>${f.J.tanks || 0}</td><td>${k(f.C.lo)}&ndash;${k(f.C.hi)}</td><td><b>${band(f.ratio_lo, f.ratio_hi)}</b>${f.gap ? ' <span class="warn" title="' + esc(f.gap) + '">!</span>' : ''}</td></tr>`).join('');
+    `<tr class="ax" data-i="${i}" title="click for the units counted"><td>${esc(AXN[f.axis] || f.axis)} <span class="note">(${esc(f.contact)})</span>${f.inf ? ' <span class="flagInf" title="includes inferred enemy attribution">&#9873;inf</span>' : ''}</td><td>${k(f.J.lo)}&ndash;${k(f.J.hi)}</td><td>${f.J.tanks || 0}</td><td>${k(f.C.lo)}&ndash;${k(f.C.hi)}</td><td><b>${band(f.ratio_lo, f.ratio_hi)}</b>${f.gap ? ' <span class="warn" title="' + esc(f.gap) + '">!</span>' : ''}</td></tr>`).join('');
   $('ftab').querySelectorAll('tr.ax').forEach(tr => tr.onclick = () => {
     const f = rows[+tr.dataset.i];
-    const li = s => s.units.map(u => `<li>${esc(u.lbl)}: ${u.lo != null ? u.lo + '&ndash;' + u.hi : ''}${u.tanks ? ' ' + u.tanks + ' tanks' : ''} <span class="note">at ${esc(u.pos)} (${fmt(u.ot)}${u.via ? ', via ' + esc(u.via) : ''}${u.k !== 'stated' ? ', ' + u.k : ''}; ${u.km > 0 ? '+' : ''}${u.km} km); ${esc(u.basis || '')} ${esc((u.s || []).join(' '))}</span></li>`).join('');
-    $('fdet').innerHTML = `<b>${esc(AXN[f.axis] || f.axis)}</b>${f.gap ? ' <span class="warn">' + esc(f.gap) + '</span>' : ''}<div><b>J</b><ul style="margin:0;padding-left:16px">${li(f.J)}</ul><b>C</b><ul style="margin:0;padding-left:16px">${li(f.C)}</ul>${f.cutoff && f.cutoff.length ? '<b>C behind the J front (cut off, not counted)</b>: ' + f.cutoff.map(u => esc(u.lbl) + ' <span class="note">(' + esc(u.pos) + ')</span>').join(', ') : ''}</div><div>${esc(D.force_doc)}</div>`;
+    const li = s => s.units.map(u => `<li>${esc(u.lbl)}: ${u.lo != null ? u.lo + '&ndash;' + u.hi : ''}${u.tanks ? ' ' + u.tanks + ' tanks' : ''} <span class="note">at ${esc(u.pos)} (${fmt(u.ot)}${u.via ? ', via ' + esc(u.via) : ''}${u.k !== 'stated' ? ', ' + u.k : ''}${u.inf ? ' <span class=\"flagInf\">INFERRED ENEMY</span>' : ''}; ${u.km > 0 ? '+' : ''}${u.km} km); ${esc(u.basis || '')} ${esc((u.s || []).join(' '))}</span></li>`).join('');
+    $('fdet').innerHTML = `<b>${esc(AXN[f.axis] || f.axis)}</b>${f.inf ? ' <span class="flagInf">&#9873; includes inferred enemy attribution</span>' : ''}${f.gap ? ' <span class="warn">' + esc(f.gap) + '</span>' : ''}<div><b>J</b><ul style="margin:0;padding-left:16px">${li(f.J)}</ul><b>C</b><ul style="margin:0;padding-left:16px">${li(f.C)}</ul>${f.cutoff && f.cutoff.length ? '<b>C behind the J front (cut off, not counted)</b>: ' + f.cutoff.map(u => esc(u.lbl) + ' <span class="note">(' + esc(u.pos) + ')</span>').join(', ') : ''}</div><div>${esc(D.force_doc)}</div>`;
   });
 }
 
@@ -355,7 +373,7 @@ $('play').onclick = () => {
   $('play').innerHTML = '&#10074;&#10074;';
   timer = setInterval(() => { if (T >= D.meta.t1) { $('play').click(); return; } step(1); }, +$('speed').value);
 };
-['lyUnits', 'maxAge', 'lyOrd', 'lyMod', 'lyLbl', 'lyTrk', 'lyFront', 'lyMove', 'lySect', 'sectLvl', 'lyLoc'].forEach(i => $(i).onchange = () => D && render());
+['lyUnits', 'maxAge', 'lyOrd', 'lyInfE', 'lyMod', 'lyLbl', 'lyTrk', 'lyFront', 'lyMove', 'lySect', 'sectLvl', 'lyLoc'].forEach(i => $(i).onchange = () => D && render());
 $('lyAxis').onchange = e => e.target.checked ? L_axis.addTo(map) : map.removeLayer(L_axis);
 $('lyLoc').addEventListener('change', e => e.target.checked ? L_loc.addTo(map) : map.removeLayer(L_loc));
 let zt = null; map.on('zoomend', () => { clearTimeout(zt); zt = setTimeout(() => D && render(), 60); });

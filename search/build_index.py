@@ -18,7 +18,7 @@ from datetime import date, timedelta
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, HERE)
-from common import DB, ROOT, SEG, hav, is_heading, iso, parse_dates, tokens  # noqa: E402
+from common import DB, ROOT, SEG, WIN_HI, WIN_LO, has_month, hav, is_heading, iso, parse_dates, tokens  # noqa: E402
 
 sys.path.insert(0, os.path.join(ROOT, "units"))
 import runs_io  # noqa: E402
@@ -77,7 +77,29 @@ def src_of(fname):
     return b.rsplit("_", 1)[0] if "_" in b else b
 
 
+def cited_dates():
+    """{(src, n): set of date} from the dates of the live records citing each sentence (extraction read the sentence in context, so its day
+    is more reliable than the bare-day heuristic of common.parse_dates)."""
+    out = defaultdict(set)
+    for x in read_records():
+        r = x["rec"]
+        d = r.get("d")
+        if x["sup"] or r.get("x_drop") or not d or not re.match(r"^\d{4}-\d\d-\d\d$", d):
+            continue
+        try:
+            dd = date.fromisoformat(d)
+        except ValueError:
+            continue
+        for n in r.get("s") or []:
+            out[(r.get("src"), n)].add(dd)
+    return out
+
+
+DATE_FIXED = []   # (src, n, parsed, record-informed) bare-day sentences whose month was taken from the citing records
+
+
 def load_sentences():
+    cited = cited_dates()
     by = defaultdict(list)
     chunks = defaultdict(list)
     for f in sorted(glob.glob(os.path.join(SEG, "*.sents.jsonl"))):
@@ -107,6 +129,12 @@ def load_sentences():
             hd = is_heading(t)
             ref = (last[0], last[1]) if last and n - last[2] <= CARRY_N else hrange
             ds = parse_dates(t, ref)
+            if ds and not has_month(t) and (src, n) in cited:     # bare "the 28th": the month the parser guessed vs the month the records citing it use
+                days = {d.day for d in ds}
+                alt = sorted(d for d in cited[(src, n)] if d.day in days and WIN_LO <= d <= WIN_HI)
+                if alt and set(alt) != set(ds) and {d.day for d in alt} == days:
+                    DATE_FIXED.append((src, n, [str(d) for d in ds], [str(d) for d in alt]))
+                    ds = alt
             if hd:
                 head = t.strip()[:120]
                 if re.match(r"^(chapter|part)\b", t.strip(), re.I) or not ds:
@@ -386,7 +414,7 @@ def main():
     con.executemany("INSERT INTO sentences VALUES (?,?,?,?,?,?,?,?,?,?)", srows)
     con.execute("CREATE VIRTUAL TABLE sentences_fts USING fts5(text, content='sentences', content_rowid='rowid', tokenize='trigram')")
     con.execute("INSERT INTO sentences_fts(rowid, text) SELECT rowid, text FROM sentences")
-    log(f"sentences {len(srows)}")
+    log(f"sentences {len(srows)} ({len(DATE_FIXED)} bare-day sentences re-dated from the records citing them)")
     sdate = {(r[0], r[1]): (r[6], r[7], r[8]) for r in srows}
 
     # --- units / places / dispositions tables

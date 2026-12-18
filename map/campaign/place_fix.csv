@@ -31,3 +31,5 @@ tumpat,6.200,102.170,1000,hind_tile,HIND 'Tumpat' (z12 read this pass)
 nee_soon,1.4005,103.827,1500,hind_tile,HIND 'Nee Soon' label (z12 read this pass); previous 'modern' value was 1.6 km NW
 paya_lebar,1.3558,103.8985,1500,hind_tile,HIND 'Paya Lebar' label (z12 read this pass)
 tanah_merah_airfield,5.824,102.218,1500,hind_tile,HIND 'Airfield' by Kg Labok SE of Tanah Merah (z11 read this pass)
+nithsdale_estate,2.400,103.860,3000,text_offset,Johore Nithsdale Estate: "ten miles north of Jemaluang village" on the Mersing-Jemaluang road (Kirby 5691; Wigmore 53-54; Perc 2615 "between Mersing and Jemaluang"); 10 road-miles x 0.85 N of Jemaluang. Was typed at Serangoon (Singapore) = 120 km out
+kati,4.900,100.970,4000,text_offset,Kati = M.S. 8 on the Kuala Kangsar-Grik road (Prasad 3764: Brigade HQ at Kati (M.S. 8); Kg Sauk M.S. 13, Durian Causeway M.S. 18/19): ~8 road-miles N of Kuala Kangsar. Was typed at 4.40 N (Sungkai/Bidor latitude) = 55 km S of the true position

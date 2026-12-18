@@ -1,0 +1,627 @@
+rid,src,s,date,place_id,axis,inferred_unit_id,alternatives,level,conf,basis,method,role,surface,place,km,reason
+bpo01.jsonl:1,bp,848,1941-12-08,kota_bharu,kelantan,J_56INF,J_18DIV,det,h,"only J formation on the axis on kelantan axis km 0, 12-08..12-27 (j_axis_formations row 1); support: stated obs within 24 h/15 km",enemy_inference,u,the Japanese,Kota Bharu,0,
+bpo01.jsonl:2,bp,850,1941-12-08,singora,,,,,,,enemy_inference,u,the Japanese,Singora,,place is more than 15 km from every front axis
+bpo01.jsonl:3,bp,850,1941-12-08,patani,kroh,J_42INF,J_5DIV,det,m,"only J formation on the axis on kroh axis km 0, 12-08..12-26 (j_axis_formations row 9); support: stated obs within 24 h/15 km",enemy_inference,u,the Japanese,Patani,0,
+bpo01.jsonl:14,bp,863;864,1941-12-08,,,,,,,,enemy_inference,att,the enemy,,,no usable place: no place named
+bpo01.jsonl:16,bp,863,1941-12-08,,,,,,,,enemy_inference,u,the enemy,,,record does not place a unit
+bpo01.jsonl:21,bp,867,1941-12-08,kota_bharu,kelantan,J_56INF,J_18DIV,det,h,"only J formation on the axis on kelantan axis km 0, 12-08..12-27 (j_axis_formations row 1); support: stated obs within 24 h/15 km",enemy_inference,att,the enemy,Kota Bharu,0,
+bpo01.jsonl:46,bp,890;891;892,1941-12-09,kota_bharu,kelantan,J_56INF,J_18DIV,det,h,"only J formation on the axis on kelantan axis km 0, 12-08..12-27 (j_axis_formations row 1); support: stated obs within 24 h/15 km",enemy_inference,att,The enemy,Kota Bharu,0,
+bpo01.jsonl:54,bp,897,1941-12-09,beserah,east_coast,,,,,,enemy_inference,u,the Japanese,Beserah,0,"no formation evidence for this axis, km and date (j_axis_formations)"
+bpo01.jsonl:55,bp,897;898,1941-12-09,beserah,east_coast,,,,,,enemy_inference,att,the Japanese,Beserah,0,"no formation evidence for this axis, km and date (j_axis_formations)"
+bpo01.jsonl:60,bp,906,1941-12-11,changlun,trunk,J_5DIV,,div,m,"division-level evidence on the axis on trunk axis km 24, 12-08..12-16 (j_axis_formations row 12); support: stated obs within 24 h/15 km; weakened x1 (inherited date / coarse place)",enemy_inference,u,enemy,the Chaglun area,24,
+bpo01.jsonl:64,bp,911;912,1941-12-11,,,,,,,,enemy_inference,u,the Japanese,,,record does not place a unit
+bpo01.jsonl:108,bp,997,1941-12-16,,,,,,,,enemy_inference,att,the enemy,,,no usable place: no place named
+bpo01.jsonl:109,bp,997,1941-12-16,,,,,,,,enemy_inference,def,the enemy,,,no usable place: no place named
+bpo01.jsonl:119,bp,1016,1941-12-16,,,,,,,,enemy_inference,u,the enemy,,,no usable place: place not in gazetteer
+bpo01.jsonl:120,bp,1016,1941-12-16,grik,kroh,J_42INF,J_5DIV,det,l,"only J formation on the axis on kroh axis km 196, 12-08..12-26 (j_axis_formations row 9); support: stated obs within 24 h/15 km; weakened x1 (inherited date / coarse place)",enemy_inference,att,the enemy,the Grik area,196,
+bpo01.jsonl:124,bp,1020,1941-12-16,,kroh,,,,,,enemy_inference,att,the enemy,the river,288,"no formation evidence for this axis, km and date (j_axis_formations)"
+bpo01.jsonl:150,bp,1067,1941-12-21,,,,,,,,enemy_inference,u,The Japanese,,,no usable place: mv without destination
+bpo01.jsonl:163,bp,1076,1941-12-23,dungun,,,,,,,enemy_inference,u,The enemy,Dungun,,place is more than 15 km from every front axis
+jma01.jsonl:328,jm54,572,1941-12-08,,,,,,,,enemy_inference,u,the main force,,,no usable place: place too vague
+jma01.jsonl:346,jm54,588,1941-12-18,butterworth,trunk,J_5DIV,,div,m,"division-level evidence on the axis on trunk axis km 165, 12-14..12-26 (j_axis_formations row 13); support: stated obs within 24 h/15 km; weakened x1 (inherited date / coarse place)",enemy_inference,to,The Detachment,Butterworth,165,
+jma01.jsonl:347,jm54,588,1941-12-19,kuala_ketil,,,,,,,enemy_inference,u,The Detachment,KETIL,,place is more than 15 km from every front axis
+jma02.jsonl:18,jm54,641,1941-12-08,,,,,,,,enemy_inference,u,the main force,,,no usable place: mv without destination
+jma02.jsonl:19,jm54,641;642,1941-12-08,,,,,,,,enemy_inference,u,the Detachment,,,no usable place: vague or no place named
+jma02.jsonl:35,jm54,652,1941-12-16,kuantan,east_coast,,,,,,enemy_inference,u,the detachment,KUANTAN (TN-?),0,"no formation evidence for this axis, km and date (j_axis_formations)"
+jma02.jsonl:181,jm54,803,1942-01-06,,,,,,,,enemy_inference,u,the detachment,,,no usable place: mv without destination
+jma02.jsonl:226,jm54,850,1942-01-11,,,,,,,,enemy_inference,by,a part of the army,,,no usable place: no place named
+jma02.jsonl:227,jm54,850,1942-01-11,,,,,,,,enemy_inference,u,a part of the army,,,no usable place: mv without destination
+jma02.jsonl:240,jm54,865,1942-01-09,,,,,,,,enemy_inference,u,the heavy weapon unit,,,no usable place: place too vague
+jma02.jsonl:257,jm54,884,1941-12-28,kuantan,east_coast,J_56INF,J_18DIV,det,h,"only J formation on the axis on east_coast axis km 0, 12-22..01-03 (j_axis_formations row 46); support: stated obs within 24 h/15 km",enemy_inference,u,the detachment,KUANTAN,0,
+jma02.jsonl:271,jm54,905,1942-01-10,kuala_lumpur,pahang,,J_5DIV;J_IGD,,,,enemy_inference,by,our forces,KUALA LUMPUR,256,"ambiguous: 2 divisions share this axis/date (rows 43,44)"
+jma02.jsonl:272,jm54,905,1942-01-10,kuala_lumpur,pahang,,J_5DIV;J_IGD,,,,enemy_inference,by,our forces,KUALA LUMPUR,256,"ambiguous: 2 divisions share this axis/date (rows 43,44)"
+jma02.jsonl:343,jm54,969,1942-01-12,,,,,,,,enemy_inference,u,the main body,,,no usable place: mv without destination
+jma03.jsonl:13,jm54,1029,1942-01-30,skudai,coast,J_IGD,,div,l,"division-level evidence on the axis on coast axis km 436, 01-22..02-10 (j_axis_formations row 39); support: stated obs within 24 h/15 km; weakened x1 (inherited date / coarse place)",enemy_inference,u,the main body,the western part of SUKUDAI,436,
+jma03.jsonl:40,jm54,1054;1055,1942-01-28,kahang,east_coast,J_55INF,J_18DIV,det,m,"only J formation on the axis on east_coast axis km 237, 01-11..02-01 (j_axis_formations row 5)",enemy_inference,u,the Detachment,the KAHAN (TN-?) airfield,237,
+jma03.jsonl:41,jm54,1054;1055,1942-01-28,,,,,,,,enemy_inference,u,the Detachment,,,no usable place: place not in gazetteer
+jma03.jsonl:57,jm54,1080;1081,1942-01-28,,,,,,,,enemy_inference,u,Our forces,,,record does not place a unit
+kir01.jsonl:64,kirby1,3246;3247,1941-12-08,kota_bharu,kelantan,J_56INF,J_18DIV,det,h,"only J formation on the axis on kelantan axis km 0, 12-08..12-27 (j_axis_formations row 1); support: stated obs within 24 h/15 km",enemy_inference,att,Japanese troops,Kota Bharu,0,
+kir01.jsonl:97,kirby1,3326;3327;3328,1941-12-10,ledge,kroh,,,,,,enemy_inference,def,the enemy,the Ledge position,132,no tank formation on file for this axis/date
+kir01.jsonl:108,kirby1,3336,1941-12-11,,kroh,J_42INF,J_5DIV,det,l,"only J formation on the axis on kroh axis km 142, 12-08..12-26 (j_axis_formations row 9); weakened x1 (inherited date / coarse place)",enemy_inference,att,the enemy,the road,142,
+kir01.jsonl:110,kirby1,3339,1941-12-12,,kroh,J_42INF,J_5DIV,det,l,"only J formation on the axis on kroh axis km 0, 12-08..12-26 (j_axis_formations row 9); weakened x1 (inherited date / coarse place)",enemy_inference,att,the enemy,the road,0,
+kir01.jsonl:168,kirby1,3391,1941-12-09,,,,,,,,enemy_inference,att,the enemy,,,remote fire (arty/air/mortar): the firer is not at the target
+kir01.jsonl:261,kirby1,3599,1941-12-09,,,,,,,,enemy_inference,u,the Japanese,,,record does not place a unit
+kir02.jsonl:12,kirby1,3653,1941-12-10,,,,,,,,enemy_inference,att,the Japanese,,,"no usable place: generic place, no context"
+kir02.jsonl:25,kirby1,3656;3659;3660,1941-12-11,changlun,trunk,J_5DIV,,div,h,"division-level evidence on the axis on trunk axis km 24, 12-08..12-16 (j_axis_formations row 12); support: stated obs within 24 h/15 km",enemy_inference,att,enemy infantry,Changlun,24,
+kir02.jsonl:49,kirby1,3685,1941-12-11,,,,,,,,enemy_inference,att,enemy infantry,,,no usable place: no place named
+kir02.jsonl:58,kirby1,3695,1941-12-12,,trunk,J_5DIV,,div,m,"division-level evidence on the axis on trunk axis km 42, 12-08..12-16 (j_axis_formations row 12); support: stated obs within 24 h/15 km; weakened x1 (inherited date / coarse place)",enemy_inference,att,the Japanese,the trunk road,42,
+kir02.jsonl:71,kirby1,3713;3714;3715,1941-12-12,,,,,,,,enemy_inference,att,the Japanese,,,no usable place: place too vague
+kir02.jsonl:87,kirby1,3753,1941-12-13,,,,,,,,enemy_inference,att,the Japanese,,,no usable place: place too vague
+kir02.jsonl:102,kirby1,3817,1941-12-12,,,,,,,,enemy_inference,att,the enemy,,,no usable place: no place named
+kir02.jsonl:126,kirby1,3839;3840,1941-12-13,,,,,,,,enemy_inference,att,the Japanese,,,no usable place: vague or no place named
+kir02.jsonl:142,kirby1,3857,1941-12-14,,,,,,,,enemy_inference,att,the enemy infantry,,,no usable place: unit name in place slot
+kir02.jsonl:147,kirby1,3870;3871,1941-12-15,,,,,,,,enemy_inference,att,the Japanese,,,remote fire (arty/air/mortar): the firer is not at the target
+kir02.jsonl:153,kirby1,3874,1941-12-15,gurun,trunk,J_5DIV,,div,h,"division-level evidence on the axis on trunk axis km 98, 12-08..12-16, 12-14..12-26 (j_axis_formations row 12,13); support: stated obs within 24 h/15 km",enemy_inference,att,the enemy,Gurun,98,
+kir02.jsonl:160,kirby1,3879;3883,1941-12-12,machang,kelantan,J_56INF,J_18DIV,det,m,"only J formation on the axis on kelantan axis km 61, 12-08..12-27 (j_axis_formations row 1)",enemy_inference,att,The enemy,the Machang position,61,
+kir02.jsonl:161,kirby1,3879;3883,1941-12-13,machang,kelantan,J_56INF,J_18DIV,det,m,"only J formation on the axis on kelantan axis km 61, 12-08..12-27 (j_axis_formations row 1)",enemy_inference,att,The enemy,the Machang position,61,
+kir02.jsonl:213,kirby1,4065;4070;4071,1941-12-16,batu_pekaka,,,,,,,enemy_inference,att,the Japanese,the Batu Pekaka bridge,,place is more than 15 km from every front axis
+kir02.jsonl:218,kirby1,4072;4073,1941-12-17,titi_karangan,,,,,,,enemy_inference,att,the Japanese,Titi Karangan,,place is more than 15 km from every front axis
+kir02.jsonl:252,kirby1,4148,1941-12-20,selama,,,,,,,enemy_inference,u,the enemy,Selama,,place is more than 15 km from every front axis
+kir02.jsonl:253,kirby1,4148;4149,1941-12-20,,,,,,,,enemy_inference,att,the enemy,,,no usable place: no place named
+kir02.jsonl:265,kirby1,4156,1941-12-20,,,,,,,,enemy_inference,att,the Japanese,,,no usable place: no place named
+kir02.jsonl:266,kirby1,4156;4157,1941-12-20,kota_tampan,kroh,J_42INF,J_5DIV,det,m,"only J formation on the axis on kroh axis km 247, 12-08..12-26 (j_axis_formations row 9)",enemy_inference,att,the Japanese,Kota Tampan,247,
+kir03.jsonl:11,kirby1,4189,1941-12-19,,,,,,,,enemy_inference,by,the Japanese,,,no usable place: no place named
+kir03.jsonl:12,kirby1,4191,1941-12-20,,,,,,,,enemy_inference,u,the Japanese,,,no usable place: place too vague
+kir03.jsonl:50,kirby1,4260,1941-12-26,,,,,,,,enemy_inference,u,The Japanese,,,no usable place: mv without destination
+kir03.jsonl:64,kirby1,4282;4283;4284,1941-12-28,,,,,,,,enemy_inference,att,The Japanese,,,remote fire (arty/air/mortar): the firer is not at the target
+kir03.jsonl:68,kirby1,4286;4287,1941-12-29,,,,,,,,enemy_inference,att,the Japanese,,,no usable place: no place named
+kir03.jsonl:104,kirby1,4319,1941-12-31,lumut,,,,,,,enemy_inference,u,enemy troops,Lumut,,place is more than 15 km from every front axis
+kir03.jsonl:105,kirby1,4319,1941-12-31,,,,,,,,enemy_inference,u,enemy troops,,,no usable place: place not in gazetteer
+kir03.jsonl:112,kirby1,4324;4325,1942-01-01,,,,,,,,enemy_inference,att,the Japanese,,,remote fire (arty/air/mortar): the firer is not at the target
+kir03.jsonl:113,kirby1,4326;4328,1942-01-01,thomson,trunk,,,,,,enemy_inference,u,the Japanese,the northern edge of Thompsons Ridge,954,"no formation evidence for this axis, km and date (j_axis_formations)"
+kir03.jsonl:118,kirby1,4334;4335,1942-01-01,hutan_melintang,,,,,,,enemy_inference,att,the enemy,Utan Melintang,,place is more than 15 km from every front axis
+kir03.jsonl:119,kirby1,4334;4335,1942-01-01,,,,,,,,enemy_inference,u,the enemy,the village,,place is more than 15 km from every front axis
+kir03.jsonl:120,kirby1,4335,1942-01-01,,,,,,,,enemy_inference,u,the enemy,,,no usable place: vague or no place named
+kir03.jsonl:124,kirby1,4343;4346,1942-01-02,thomson,singapore,,,,,,enemy_inference,att,the Japanese,Thompsons Ridge,25,"no formation evidence for this axis, km and date (j_axis_formations)"
+kir03.jsonl:141,kirby1,4360,1942-01-03,,,,,,,,enemy_inference,att,the enemy,,,no usable place: place too vague
+kir03.jsonl:157,kirby1,4419;4420,1941-12-15,victoria_point,,,,,,,enemy_inference,u,the Japanese,the airfield at Victoria Point,,place is more than 15 km from every front axis
+kir03.jsonl:217,kirby1,4688;4689,1941-12-30,jabor,east_coast,J_56INF,J_18DIV,det,h,"only J formation on the axis on east_coast axis km 0, 12-22..01-03 (j_axis_formations row 46); support: stated obs within 24 h/15 km",enemy_inference,att,the Japanese,the Jabor valley,0,
+kir03.jsonl:226,kirby1,4703,1942-01-01,,,,,,,,enemy_inference,u,The Japanese,,,"no usable place: generic place, no context"
+kir04.jsonl:1,kirby1,4709;4711;4712,1942-01-03,,kelantan,,,,,,enemy_inference,att,the Japanese,the airfield,348,"no formation evidence for this axis, km and date (j_axis_formations)"
+kir04.jsonl:20,kirby1,4729,1942-01-02,,,,,,,,enemy_inference,att,enemy,,,remote fire (arty/air/mortar): the firer is not at the target
+kir04.jsonl:23,kirby1,4730;4731,1942-01-04,kuala_selangor,coast,J_11INF,J_5DIV,regt,m,"only J formation on the axis on coast axis km 0, 12-30..01-08 (j_axis_formations row 34)",enemy_inference,att,The Japanese in battalion strength,the coastal track some eight miles north of Kuala Selangor,0,
+kir04.jsonl:24,kirby1,4731,1942-01-04,batang_berjuntai,,,,,,,enemy_inference,u,The Japanese,the Batang Berjuntai area,,place is more than 15 km from every front axis
+kir04.jsonl:25,kirby1,4731;4732,1942-01-05,batang_berjuntai,,,,,,,enemy_inference,att,The Japanese,the bridges over the river in the Batang Berjuntai area,,place is more than 15 km from every front axis
+kir04.jsonl:35,kirby1,4738;4739,1942-01-05,g_the_road_junction_north_of_the_river,coast,J_11INF,J_5DIV,regt,m,"only J formation on the axis on coast axis km 0, 12-30..01-08 (j_axis_formations row 34)",enemy_inference,def,the enemy,the road junction north of the river,0,
+kir04.jsonl:69,kirby1,4785;4786,1942-01-05,,,,,,,,enemy_inference,att,enemy infantry,,,"no usable place: generic place, no context"
+kir04.jsonl:71,kirby1,4787;4788,1942-01-06,,,,,,,,enemy_inference,u,Japanese,,,no usable place: mv without destination
+kir04.jsonl:75,kirby1,4792,1942-01-06,,,,,,,,enemy_inference,att,enemy infantry,,,no usable place: vague or no place named
+kir04.jsonl:76,kirby1,4793;4794,1942-01-07,,,,,,,,enemy_inference,att,"a column of tanks, with infantry in lorries",,,remote fire (arty/air/mortar): the firer is not at the target
+kir04.jsonl:85,kirby1,4810;4811,1942-01-07,,,,,,,,enemy_inference,att,The enemy,,,no usable place: vague or no place named
+kir04.jsonl:141,kirby1,4876,1942-01-07,,trunk,J_5DIV,,div,m,"division-level evidence on the axis on trunk axis km 471, 01-04..01-09 (j_axis_formations row 18); support: stated obs within 24 h/15 km; weakened x1 (inherited date / coarse place)",enemy_inference,att,Enemy infantry,the railway,471,
+kir04.jsonl:231,kirby1,4994,1942-01-08,,coast,J_11INF,J_5DIV,regt,l,"only J formation on the axis on coast axis km 44, 12-30..01-08 (j_axis_formations row 34); weakened x2 (inherited date / coarse place)",enemy_inference,att,enemy,the trunk road,44,
+kir04.jsonl:238,kirby1,4996,1942-01-09,,,,,,,,enemy_inference,u,the Japanese,,,no usable place: mv without destination
+kir04.jsonl:244,kirby1,5000,1942-01-10,,,,,,,,enemy_inference,att,The enemy,,,no usable place: no place named
+kir04.jsonl:253,kirby1,5009,1942-01-11,kuala_lumpur,pahang,J_5DIV,J_IGD,div,l,"stated J_5DIV observation within 24 h and 6 km; division-level evidence on the axis on pahang axis km 256, 01-08..01-13 (j_axis_formations row 43); support: stated obs within 24 h/15 km",enemy_inference,u,The Japanese troops,Kuala Lumpur,256,
+kir04.jsonl:308,kirby1,5191;5192,1942-01-15,,,,,,,,enemy_inference,att,enemy troops,,,no usable place: vague or no place named
+kir04.jsonl:313,kirby1,5195,1942-01-17,,,,,,,,enemy_inference,att,the enemy,,,no usable place: vague or no place named
+kir04.jsonl:340,kirby1,5218,1942-01-15,,,,,,,,enemy_inference,att,the enemy,,,no usable place: place not in gazetteer
+kir04.jsonl:341,kirby1,5220,1942-01-15,,,,,,,,enemy_inference,att,the enemy,,,remote fire (arty/air/mortar): the firer is not at the target
+kir04.jsonl:344,kirby1,5225;5226,1942-01-16,,,,,,,,enemy_inference,att,the Japanese,,,no usable place: no place named
+kir04.jsonl:345,kirby1,5225;5227,1942-01-16,muar,coast,J_IGD,,div,h,"division-level evidence on the axis on coast axis km 269, 01-14..01-31 (j_axis_formations row 38); support: stated obs within 24 h/15 km",enemy_inference,u,the Japanese,Muar town,269,
+kir04.jsonl:346,kirby1,5225;5227,1942-01-16,simpang_jeram,coast,J_IGD,,div,h,"division-level evidence on the axis on coast axis km 279, 01-14..01-31 (j_axis_formations row 38); support: stated obs within 24 h/15 km",enemy_inference,att,the Japanese,Simpang Jeram,279,
+kir04.jsonl:347,kirby1,5225;5227,1942-01-16,muar,coast,J_IGD,,div,h,"division-level evidence on the axis on coast axis km 269, 01-14..01-31 (j_axis_formations row 38); support: stated obs within 24 h/15 km",enemy_inference,att,the Japanese,Muar,269,
+kir04.jsonl:351,kirby1,5225;5231,1942-01-16,simpang_jeram,coast,J_IGD,,div,h,"division-level evidence on the axis on coast axis km 279, 01-14..01-31 (j_axis_formations row 38); support: stated obs within 24 h/15 km",enemy_inference,att,the Japanese,Simpang Jeram,279,
+kir04.jsonl:356,kirby1,5233,1942-01-16,,coast,J_IGD,,div,m,"division-level evidence on the axis on coast axis km 283, 01-14..01-31 (j_axis_formations row 38); support: stated obs within 24 h/15 km; weakened x1 (inherited date / coarse place)",enemy_inference,att,the enemy,the town,283,
+kir04.jsonl:368,kirby1,5244,1942-01-16,batu_pahat,coast,J_IGD,,div,h,"division-level evidence on the axis on coast axis km 335, 01-14..01-31 (j_axis_formations row 38); support: stated obs within 24 h/15 km",enemy_inference,u,enemy troops,near the lighthouse five miles southwest of Batu Pahat town,335,
+kir05.jsonl:52,kirby1,5279;5280,1942-01-18,muar,coast,,,,,,enemy_inference,att,the Japanese,the Muar- Bakri road,276,no tank formation on file for this axis/date
+kir05.jsonl:54,kirby1,5281,1942-01-18,,,,,,,,enemy_inference,u,parties of Japanese infantry,,,no usable place: relative to a unit with no recent position
+kir05.jsonl:90,kirby1,5311,1942-01-20,,,,,,,,enemy_inference,att,the enemy,,,no usable place: vague or no place named
+kir05.jsonl:93,kirby1,5307;5313,1942-01-20,bukit_pelandok,coast,J_IGD,,div,h,"division-level evidence on the axis on coast axis km 310, 01-14..01-31 (j_axis_formations row 38); support: stated obs within 24 h/15 km",enemy_inference,def,the enemy,Bukit Pelandok,310,
+kir05.jsonl:137,kirby1,5353,1942-01-20,,,,,,,,enemy_inference,u,The Japanese,,,no usable place: vague or no place named
+kir05.jsonl:163,kirby1,5397;5398;5399,1942-01-22,,coast,J_IGD,,div,m,"division-level evidence on the axis on coast axis km 308, 01-14..01-31 (j_axis_formations row 38); support: stated obs within 24 h/15 km; weakened x1 (inherited date / coarse place)",enemy_inference,def,the enemy,the bridge,308,
+kir05.jsonl:192,kirby1,5468;5469,1942-01-21,batu_pahat,coast,J_IGD,,div,m,"division-level evidence on the axis on coast axis km 325, 01-14..01-31 (j_axis_formations row 38); support: stated obs within 24 h/15 km; weakened x1 (inherited date / coarse place)",enemy_inference,u,the Japanese,the Ayer Hitam road near Milestone 72,325,
+kir05.jsonl:194,kirby1,5471;5472,1942-01-22,batu_pahat,coast,J_IGD,,div,h,"division-level evidence on the axis on coast axis km 335, 01-14..01-31, 01-22..02-10 (j_axis_formations row 38,39); support: stated obs within 24 h/15 km",enemy_inference,att,the enemy,the Pontian Kechil road south of Batu Pahat,335,
+kir05.jsonl:207,kirby1,5483,1942-01-23,bukit_pelandok,coast,,,,,,enemy_inference,att,the enemy,Bukit Pelandok,310,no tank formation on file for this axis/date
+kir05.jsonl:282,kirby1,5590,1942-01-23,,,,,,,,enemy_inference,att,enemy,,,no usable place: vague or no place named
+kir05.jsonl:287,kirby1,5600,1942-01-25,senggarang,coast,J_IGD,,div,h,"division-level evidence on the axis on coast axis km 350, 01-14..01-31, 01-22..02-10 (j_axis_formations row 38,39); support: stated obs within 24 h/15 km",enemy_inference,u,an enemy force,a rubber plantation north of Senggarang,350,
+kir05.jsonl:300,kirby1,5604;5606,1942-01-25,,,,,,,,enemy_inference,u,The enemy,,,no usable place: vague or no place named
+kir05.jsonl:301,kirby1,5606,1942-01-25,senggarang,coast,J_IGD,,div,m,"division-level evidence on the axis on coast axis km 357, 01-14..01-31, 01-22..02-10 (j_axis_formations row 38,39); support: stated obs within 24 h/15 km; weakened x1 (inherited date / coarse place)",enemy_inference,u,The enemy,between Senggarang and Rengit,357,
+kir05.jsonl:311,kirby1,5620;5622,1942-01-26,senggarang,coast,J_IGD,,div,h,"division-level evidence on the axis on coast axis km 352, 01-14..01-31, 01-22..02-10 (j_axis_formations row 38,39); support: stated obs within 24 h/15 km",enemy_inference,def,the enemy,Senggarang,352,
+kir05.jsonl:312,kirby1,5623,1942-01-26,rengit,coast,J_IGD,,div,h,"division-level evidence on the axis on coast axis km 362, 01-14..01-31, 01-22..02-10 (j_axis_formations row 38,39); support: stated obs within 24 h/15 km",enemy_inference,u,the enemy,Rengit,362,
+kir05.jsonl:335,kirby1,5656;5657,1942-01-21,,east_coast,J_55INF,J_18DIV,det,l,"only J formation on the axis on east_coast axis km 139, 01-11..02-01 (j_axis_formations row 5); weakened x1 (inherited date / coarse place)",enemy_inference,u,the Japanese,the town,139,
+kir06.jsonl:19,kirby1,5691;5693;5694;5695,1942-01-26,,,,,,,,enemy_inference,att,The Japanese,,,remote fire (arty/air/mortar): the firer is not at the target
+kir06.jsonl:74,kirby1,5735,1942-01-27,,,,,,,,enemy_inference,att,the enemy,,,no usable place: no place named
+kir06.jsonl:77,kirby1,5736,1942-01-27,,,,,,,,enemy_inference,att,enemy,,,no usable place: milestone not on a traced road
+kir06.jsonl:87,kirby1,5750,1942-01-28,,,,,,,,enemy_inference,u,the enemy,,,no usable place: relative to a unit with no recent position
+kir06.jsonl:94,kirby1,5766;5768;5770,1942-01-28,,,,,,,,enemy_inference,def,the enemy,,,no usable place: vague or no place named
+kir06.jsonl:97,kirby1,5774;5775,1942-01-28,,,,,,,,enemy_inference,att,enemy,,,remote fire (arty/air/mortar): the firer is not at the target
+kir06.jsonl:103,kirby1,5785;5786,1942-01-28,layang_layang,kluang,,J_18DIV;J_5DIV,,,,enemy_inference,def,the enemy,Layang Layang station,122,"ambiguous: 2 divisions share this axis/date (rows 7,8)"
+kir06.jsonl:124,kirby1,5823;5824,1942-01-29,,,,,,,,enemy_inference,att,the enemy,,,no usable place: milestone not on a traced road
+kir07.jsonl:70,kirby1,6365,1942-02-01,,,,,,,,enemy_inference,att,the Japanese,,,remote fire (arty/air/mortar): the firer is not at the target
+kir07.jsonl:71,kirby1,6365;6366,1942-02-05,,,,,,,,enemy_inference,att,the Japanese,,,remote fire (arty/air/mortar): the firer is not at the target
+kir07.jsonl:77,kirby1,6380,1942-02-07,pulau_ubin,,,,,,,enemy_inference,u,A small party of enemy troops,Pulau Ubin,,place is more than 15 km from every front axis
+kir07.jsonl:80,kirby1,6388;6389;6390,1942-02-08,,,,,,,,enemy_inference,att,the enemy,,,remote fire (arty/air/mortar): the firer is not at the target
+kir07.jsonl:81,kirby1,6395,1942-02-08,,,,,,,,enemy_inference,att,the enemy,,,remote fire (arty/air/mortar): the firer is not at the target
+kir07.jsonl:106,kirby1,6431;6433,1942-02-09,ama_keng,singapore,J_5DIV,J_18DIV,div,l,"stated J_5DIV observation within 24 h and 6 km; division-level evidence on the axis on singapore axis km 0, 02-08..02-09 (j_axis_formations row 30); support: stated obs within 24 h/15 km",enemy_inference,att,the enemy,Ama Keng,0,
+kir07.jsonl:108,kirby1,6434;6435,1942-02-09,,,,,,,,enemy_inference,att,the enemy,,,no usable place: vague or no place named
+kir07.jsonl:164,kirby1,6516,1942-02-09,,,,,,,,enemy_inference,att,the Japanese,,,remote fire (arty/air/mortar): the firer is not at the target
+kir07.jsonl:191,kirby1,6561;6562,1942-02-10,,singapore,J_18DIV,,div,l,"division-level evidence on the axis on singapore axis km 7, 02-08..02-12 (j_axis_formations row 31); support: stated obs within 24 h/15 km; weakened x1 (inherited date / coarse place)",enemy_inference,def,two companies of enemy infantry,the main road,7,
+kir07.jsonl:204,kirby1,6578,1942-02-10,,,,,,,,enemy_inference,att,the Japanese,,,remote fire (arty/air/mortar): the firer is not at the target
+kir08.jsonl:22,kirby1,6694,1942-02-10,,,,,,,,enemy_inference,att,enemy infantry,,,no usable place: no place named
+kir08.jsonl:53,kirby1,6729,1942-02-11,,,,,,,,enemy_inference,att,the enemy,,,no usable place: no place named
+kir08.jsonl:60,kirby1,6737,1942-02-11,jurong,singapore,J_18DIV,,div,m,"division-level evidence on the axis on singapore axis km 8, 02-08..02-12 (j_axis_formations row 31); support: stated obs within 24 h/15 km",enemy_inference,att,the enemy,the Jurong Road,8,
+kir08.jsonl:61,kirby1,6738,1942-02-11,,,,,,,,enemy_inference,def,the enemy,,,no usable place: no place named
+kir08.jsonl:69,kirby1,6745,1942-02-11,reformatory_road,singapore,J_18DIV,,div,m,"division-level evidence on the axis on singapore axis km 18, 02-08..02-12 (j_axis_formations row 31); support: stated obs within 24 h/15 km",enemy_inference,def,It,Reformatory Road,18,
+kir08.jsonl:147,kirby1,6830,1942-02-12,bukit_timah,trunk,,J_18DIV;J_5DIV;J_IGD,,,,enemy_inference,att,the Japanese,the Bukit Timah Road,950,"ambiguous: 3 divisions share this axis/date (rows 26,27,28)"
+kir08.jsonl:152,kirby1,6838;6841;6842,1942-02-12,,,,,,,,enemy_inference,att,the Japanese,,,no usable place: no place named
+kir08.jsonl:166,kirby1,6849;6850,1942-02-12,,trunk,J_TKBN5,,bn,l,"the only Japanese armour on file for this axis on trunk axis km 938, 02-10..02-15 (j_axis_formations row 41); support: stated obs within 24 h/15 km; weakened x1 (inherited date / coarse place)",enemy_inference,att,the Japanese,the road junction,938,
+kir08.jsonl:235,kirby1,7028,1942-02-14,,,,,,,,enemy_inference,att,the enemy,,,remote fire (arty/air/mortar): the firer is not at the target
+kir08.jsonl:238,kirby1,7028;7030,1942-02-14,,,,,,,,enemy_inference,att,the enemy,,,no usable place: vague or no place named
+kir08.jsonl:241,kirby1,7035,1942-02-14,,,,,,,,enemy_inference,att,the enemy,,,no usable place: numbered hill without a reference
+kir08.jsonl:243,kirby1,7037,1942-02-14,,,,,,,,enemy_inference,att,the enemy,,,remote fire (arty/air/mortar): the firer is not at the target
+kir08.jsonl:244,kirby1,7037;7038,1942-02-14,sime_road,trunk,J_TKBN5,,bn,m,"the only Japanese armour on file for this axis on trunk axis km 953, 02-10..02-15 (j_axis_formations row 41); support: stated obs within 24 h/15 km",enemy_inference,att,the enemy,Sime Road,953,
+kir08.jsonl:245,kirby1,7041;7042;7043,1942-02-14,paya_lebar,singapore,J_IGD,J_18DIV;J_5DIV,div,l,"stated J_IGD observation within 24 h and 6 km; division-level evidence on the axis on singapore axis km 25, 02-13..02-15 (j_axis_formations row 45); support: stated obs within 24 h/15 km; weakened x1 (inherited date / coarse place)",enemy_inference,att,the enemy,the satellite strip for fighter aircraft at Paya Lebar,25,
+kir08.jsonl:250,kirby1,7056,1942-02-13,,,,,,,,enemy_inference,u,the enemy,,,no usable place: vague or no place named
+kir08.jsonl:262,kirby1,7084,1942-02-15,alexandra,singapore,,J_18DIV;J_5DIV;J_IGD,,,,enemy_inference,u,The Japanese,the Alexandra Military Hospital,22,"ambiguous: 3 divisions share this axis/date (rows 32,33,45)"
+per01.jsonl:75,perc,1089,1941-12-08,kota_bharu,kelantan,J_56INF,J_18DIV,det,m,"only J formation on the axis on kelantan axis km 0, 12-08..12-27 (j_axis_formations row 1); support: stated obs within 24 h/15 km; weakened x1 (inherited date / coarse place)",enemy_inference,u,the Japanese,between the be/ach posts in the Kota Bharu area,0,
+per01.jsonl:125,perc,1153,1941-12-11,changlun,trunk,J_5DIV,,div,h,"division-level evidence on the axis on trunk axis km 24, 12-08..12-16 (j_axis_formations row 12); support: stated obs within 24 h/15 km",enemy_inference,att,the enemy,the Changlun position,24,
+per01.jsonl:149,perc,1176;1177;1178;1179,1941-12-10,ledge,kroh,,,,,,enemy_inference,att,Japanese troops,Ledge position,132,no tank formation on file for this axis/date
+per01.jsonl:157,perc,1184,1941-12-11,,,,,,,,enemy_inference,att,the enemy,,,no usable place: no place named
+per01.jsonl:160,perc,1184;1186,1941-12-11,,,,,,,,enemy_inference,u,the enemy,,,record does not place a unit
+per01.jsonl:163,perc,1197,1941-12-09,,,,,,,,enemy_inference,att,the Japanese,,,no usable place: vague or no place named
+per01.jsonl:206,perc,1271,,,,,,,,,enemy_inference,u,The enemy,,,undated record
+per01.jsonl:223,perc,1318,1941-12-12,,,,,,,,enemy_inference,att,the enemy,,,no usable place: no place named
+per01.jsonl:225,perc,1319,1941-12-13,,,,,,,,enemy_inference,att,the enemy,,,no usable place: no place named
+per01.jsonl:239,perc,1333,1941-12-12,singora,,,,,,,enemy_inference,att,the Japanese,the Singora road,,place is more than 15 km from every front axis
+per01.jsonl:240,perc,1333;1334,1941-12-12,,,,,,,,enemy_inference,att,the Japanese,,,no usable place: no place named
+per01.jsonl:241,perc,1333;1335,1941-12-12,,,,,,,,enemy_inference,att,the enemy,,,no usable place: no place named
+per01.jsonl:247,perc,1345,1941-12-12,,,,,,,,enemy_inference,att,the enemy infantry,,,no usable place: place too vague
+per01.jsonl:252,perc,1355,1941-12-12,,,,,,,,enemy_inference,u,Japanese,,,record does not place a unit
+per01.jsonl:267,perc,1392,1941-12-12,,,,,,,,enemy_inference,att,the enemy,,,no usable place: no place named
+per01.jsonl:291,perc,1407;1408,1941-12-13,,,,,,,,enemy_inference,att,The enemy,,,no usable place: place not in gazetteer
+per01.jsonl:296,perc,1413;1414,1941-12-14,,,,,,,,enemy_inference,att,the enemy,,,remote fire (arty/air/mortar): the firer is not at the target
+per01.jsonl:297,perc,1414;1415,1941-12-15,,,,,,,,enemy_inference,att,the enemy,,,no usable place: no place named
+per02.jsonl:7,perc,1485;1486,1941-12-16,batu_pekaka,,,,,,,enemy_inference,att,enemy troops,the Batu Pekaka Bridge,,place is more than 15 km from every front axis
+per02.jsonl:57,perc,1610,1941-12-20,kota_tampan,kroh,J_42INF,J_5DIV,det,m,"only J formation on the axis on kroh axis km 247, 12-08..12-26 (j_axis_formations row 9)",enemy_inference,att,an enemy force,Kota Tampan,247,
+per02.jsonl:87,perc,1653,1941-12-26,chemor,trunk,,J_5DIV;J_IGD,,,,enemy_inference,att,the enemy,north of Chemor,315,"ambiguous: 2 divisions share this axis/date (rows 14,15)"
+per02.jsonl:119,perc,1701,1941-12-16,seria,,,,,,,enemy_inference,u,Japanese troops,Seria,,place is more than 15 km from every front axis
+per02.jsonl:127,perc,1709,1941-12-23,kuching,,,,,,,enemy_inference,u,The Japanese troops,Kuching,,place is more than 15 km from every front axis
+per02.jsonl:128,perc,1709;1710,1941-12-23,,,,,,,,enemy_inference,att,The Japanese troops,,,no usable place: place not in gazetteer
+per02.jsonl:139,perc,1719;1720,1942-01-07,,,,,,,,enemy_inference,att,the Japanese,,,no usable place: place too vague
+per02.jsonl:150,perc,1735,1942-01-03,,,,,,,,enemy_inference,u,a small detachment from the Japanese force which had landed at Labuari,,,no usable place: place not in gazetteer
+per02.jsonl:151,perc,1735,1942-01-03,,,,,,,,enemy_inference,u,a small detachment from the Japanese force which had landed at Labuari,,,no usable place: place not in gazetteer
+per02.jsonl:152,perc,1735;1736,1942-01-03,beaufort,,,,,,,enemy_inference,u,the detachment,Beaufort,,place is more than 15 km from every front axis
+per02.jsonl:162,perc,1743,1942-01-24,tawau,,,,,,,enemy_inference,u,the Japanese,Tawau,,place is more than 15 km from every front axis
+per02.jsonl:163,perc,1743;1744,1942-01-26,lahad_datu,,,,,,,enemy_inference,u,the Japanese,Lahad Datu,,place is more than 15 km from every front axis
+per02.jsonl:164,perc,1743;1745,1942-02-01,kudat,,,,,,,enemy_inference,u,the Japanese,Kudat,,place is more than 15 km from every front axis
+per03.jsonl:5,perc,1945,1942-01-01,bernam_river,,,,,,,enemy_inference,u,an enemy force,Uhi Melintang near the mouth of the River Bernam,,place is more than 15 km from every front axis
+per03.jsonl:11,perc,1978,1941-12-09,,,,,,,,enemy_inference,u,Japanese troops,,,no usable place: mv without destination
+per03.jsonl:12,perc,1979,1941-12-27,,,,,,,,enemy_inference,def,the enemy,,,no usable place: place not in gazetteer
+per03.jsonl:15,perc,1985,1941-12-30,,,,,,,,enemy_inference,u,the Japanese,,,no usable place: mv without destination
+per03.jsonl:16,perc,1985;1986,1941-12-30,,,,,,,,enemy_inference,att,the Japanese,,,remote fire (arty/air/mortar): the firer is not at the target
+per03.jsonl:18,perc,1988,1941-12-31,,,,,,,,enemy_inference,att,the enemy,,,"no usable place: generic place, no context"
+per03.jsonl:22,perc,1993;1994,1942-01-03,,kelantan,,,,,,enemy_inference,att,the enemy,the aerodrome,348,"no formation evidence for this axis, km and date (j_axis_formations)"
+per03.jsonl:34,perc,2021,1941-12-31,,,,,,,,enemy_inference,att,the Japanese,,,no usable place: no place named
+per03.jsonl:37,perc,2023;2024;2025,1942-01-01,kampar_position,trunk,J_5DIV,,div,h,"division-level evidence on the axis on trunk axis km 371, 12-28..01-06 (j_axis_formations row 17); support: stated obs within 24 h/15 km",enemy_inference,att,the enemy,the Kampar position,371,
+per03.jsonl:38,perc,2026;2027,1942-01-02,,trunk,J_5DIV,,div,m,"division-level evidence on the axis on trunk axis km 370, 12-28..01-06 (j_axis_formations row 17); weakened x1 (inherited date / coarse place)",enemy_inference,att,the enemy,the main road,370,
+per03.jsonl:39,perc,2028,1942-01-02,,,,,,,,enemy_inference,def,the enemy,,,no usable place: no place named
+per03.jsonl:46,perc,2037,1941-12-28,lumut,,,,,,,enemy_inference,u,Japanese troops,Lumut,,place is more than 15 km from every front axis
+per03.jsonl:47,perc,2037,1941-12-28,sitiawan,,,,,,,enemy_inference,u,Japanese troops,Sitiawan,,place is more than 15 km from every front axis
+per03.jsonl:52,perc,2047;2048,1942-01-02,telok_anson,,,,,,,enemy_inference,u,an enemy force,Telok Anson,,place is more than 15 km from every front axis
+per03.jsonl:53,perc,2047,1942-01-02,,,,,,,,enemy_inference,u,an enemy force,,,record does not place a unit
+per03.jsonl:58,perc,2047;2049;2050,1942-01-02,,,,,,,,enemy_inference,att,an enemy force,,,no usable place: vague or no place named
+per03.jsonl:61,perc,2050;2051,1942-01-02,,,,,,,,enemy_inference,att,The enemy,,,no usable place: no place named
+per03.jsonl:62,perc,2054,1942-01-03,,,,,,,,enemy_inference,att,the enemy,,,remote fire (arty/air/mortar): the firer is not at the target
+per03.jsonl:76,perc,2064;2065,1942-01-04,,,,,,,,enemy_inference,att,an enemy force,,,no usable place: place not in gazetteer
+per03.jsonl:100,perc,2109,1942-01-05,,,,,,,,enemy_inference,att,an enemy.attack,,,"no usable place: generic place, no context"
+per03.jsonl:101,perc,2110;2111,1942-01-07,,,,,,,,enemy_inference,att,the enemy,,,no usable place: no place named
+per03.jsonl:160,perc,2202,1942-01-10,serendah,trunk,J_5DIV,J_IGD,div,l,"stated J_5DIV observation within 24 h and 6 km; division-level evidence on the axis on trunk axis km 515, 01-08..01-13 (j_axis_formations row 19); support: stated obs within 24 h/15 km",enemy_inference,att,the enemy,Serendah,515,
+per03.jsonl:162,perc,2203;2204,1942-01-10,s_choh,trunk,J_5DIV,J_IGD,div,l,"stated J_5DIV observation within 24 h and 6 km; division-level evidence on the axis on trunk axis km 518, 01-08..01-13 (j_axis_formations row 19); support: stated obs within 24 h/15 km",enemy_inference,att,an enemy force,Sungei Choh Village,518,
+per03.jsonl:207,perc,2325,,,,,,,,,enemy_inference,u,the enemy,,,undated record
+per03.jsonl:208,perc,2325;2326,,,,,,,,,enemy_inference,u,the enemy,,,undated record
+per03.jsonl:209,perc,2327,,,,,,,,,enemy_inference,u,the enemy,,,undated record
+per03.jsonl:210,perc,2328,,,,,,,,,enemy_inference,u,the enemy,,,undated record
+per03.jsonl:233,perc,2399,1942-01-15,,,,,,,,enemy_inference,att,the enemy,,,no usable place: no place named
+per03.jsonl:247,perc,2418,1942-01-15,,,,,,,,enemy_inference,u,the enemy,,,no usable place: vague or no place named
+per03.jsonl:267,perc,2438,1942-01-18,bakri,coast,J_IGD,,div,h,"division-level evidence on the axis on coast axis km 283, 01-14..01-31 (j_axis_formations row 38); support: stated obs within 24 h/15 km",enemy_inference,att,the enemy,Bakri,283,
+per03.jsonl:270,perc,2438;2441,1942-01-18,,,,,,,,enemy_inference,att,the Japanese,,,no usable place: no place named
+per04.jsonl:3,perc,2453;2454,1942-01-19,bakri,coast,J_IGD,,div,h,"division-level evidence on the axis on coast axis km 283, 01-14..01-31 (j_axis_formations row 38); support: stated obs within 24 h/15 km",enemy_inference,att,The enemy,the Bakri area,283,
+per04.jsonl:15,perc,2465,1942-01-19,bukit_payong,coast,J_IGD,,div,h,"division-level evidence on the axis on coast axis km 310, 01-14..01-31 (j_axis_formations row 38); support: stated obs within 24 h/15 km",enemy_inference,att,an enemy force,the defile east of Bukit Payong,310,
+per04.jsonl:16,perc,2465,1942-01-19,parit_sulong,coast,J_IGD,,div,h,"division-level evidence on the axis on coast axis km 308, 01-14..01-31 (j_axis_formations row 38); support: stated obs within 24 h/15 km",enemy_inference,u,an enemy force,the bridge at Parit Sulong,308,
+per04.jsonl:41,perc,2503,1942-01-18,batu_anam,trunk,J_TKBN5,,bn,m,"the only Japanese armour on file for this axis on trunk axis km 732, 12-11..01-31 (j_axis_formations row 40)",enemy_inference,att,the enemy,the main road north of Batu Anam,732,
+per04.jsonl:54,perc,2512;2513,1942-01-22,labis,kluang,J_5DIV,,div,m,"division-level evidence on the axis on kluang axis km 32, 01-20..01-27 (j_axis_formations row 6); support: stated obs within 24 h/15 km",enemy_inference,att,the enemy,Labis,32,
+per04.jsonl:91,perc,2565,1942-01-25,,coast,J_IGD,,div,m,"division-level evidence on the axis on coast axis km 332, 01-14..01-31, 01-22..02-10 (j_axis_formations row 38,39); support: stated obs within 24 h/15 km; weakened x1 (inherited date / coarse place)",enemy_inference,att,the enemy,the town,332,
+per04.jsonl:97,perc,2569,1942-01-25,,coast,J_IGD,,div,m,"division-level evidence on the axis on coast axis km 332, 01-14..01-31, 01-22..02-10 (j_axis_formations row 38,39); support: stated obs within 24 h/15 km; weakened x1 (inherited date / coarse place)",enemy_inference,u,enemy troops,the road,332,
+per04.jsonl:99,perc,2570,1942-01-25,senggarang,coast,J_IGD,,div,m,"division-level evidence on the axis on coast axis km 357, 01-14..01-31, 01-22..02-10 (j_axis_formations row 38,39); support: stated obs within 24 h/15 km; weakened x1 (inherited date / coarse place)",enemy_inference,u,the enemy,the road between Senggarang and Rengit,357,
+per04.jsonl:119,perc,2594;2595,1942-01-25,ayer_hitam,trunk,J_5DIV,,div,h,"division-level evidence on the axis on trunk axis km 839, 01-15..01-27 (j_axis_formations row 22); support: stated obs within 24 h/15 km",enemy_inference,att,the enemy,the front north of Ayer Hitam,839,
+per04.jsonl:134,perc,2610;2611,1942-01-14,pontian_kechil,coast,,,,,,enemy_inference,att,an enemy force,Pontian north of the River Endau,401,"no formation evidence for this axis, km and date (j_axis_formations)"
+per04.jsonl:138,perc,2613,1942-01-21,mersing,east_coast,J_55INF,J_18DIV,det,m,"only J formation on the axis on east_coast axis km 175, 01-11..02-01 (j_axis_formations row 5)",enemy_inference,def,an enemy force,Mersing,175,
+per04.jsonl:140,perc,2614,1942-01-22,mersing,east_coast,J_55INF,J_18DIV,det,m,"only J formation on the axis on east_coast axis km 175, 01-11..02-01 (j_axis_formations row 5)",enemy_inference,att,Japanese,Mersing,175,
+per04.jsonl:177,perc,2656,1942-01-28,benut,coast,J_IGD,,div,h,"division-level evidence on the axis on coast axis km 377, 01-14..01-31, 01-22..02-10 (j_axis_formations row 38,39); support: stated obs within 24 h/15 km",enemy_inference,u,the enemy,Benut,377,
+per04.jsonl:179,perc,2660,1942-01-30,,,,,,,,enemy_inference,att,the enemy,,,no usable place: vague or no place named
+per04.jsonl:181,perc,2665,1942-01-30,,,,,,,,enemy_inference,att,the enemy,,,"no usable place: generic place, no context"
+per04.jsonl:185,perc,2667;2668,1942-01-28,layang_layang,kluang,,J_18DIV;J_5DIV,,,,enemy_inference,u,enemy troops,the Layang Layang area,122,"ambiguous: 2 divisions share this axis/date (rows 7,8)"
+per04.jsonl:188,perc,2672,1942-01-28,,,,,,,,enemy_inference,def,Some parties of the enemy,,,no usable place: no place named
+per04.jsonl:232,perc,2777,,,,,,,,,enemy_inference,by,the Japanese,,,undated record
+per05.jsonl:12,perc,2968,1942-01-27,gunong_pulai,kluang,J_5DIV,,div,m,"division-level evidence on the axis on kluang axis km 152, 01-25..02-02 (j_axis_formations row 7)",enemy_inference,u,the Japanese,Gunong Pulai,152,
+per05.jsonl:14,perc,3017;3018;3019,,,,,,,,,enemy_inference,u,the Japanese,,,undated record
+per05.jsonl:94,perc,3234,1942-02-08,pulau_ubin,,,,,,,enemy_inference,u,enemy troops,Pulau Ubin,,place is more than 15 km from every front axis
+per05.jsonl:120,perc,3279,1942-02-09,ama_keng,singapore,J_5DIV,J_18DIV,div,l,"stated J_5DIV observation within 24 h and 6 km; division-level evidence on the axis on singapore axis km 0, 02-08..02-09 (j_axis_formations row 30); support: stated obs within 24 h/15 km",enemy_inference,u,the enemy,Ama Keng Village,0,
+per05.jsonl:125,perc,3295,1942-02-09,tengah,singapore,J_5DIV,J_18DIV,div,l,"stated J_5DIV observation within 24 h and 6 km; division-level evidence on the axis on singapore axis km 5, 02-08..02-09 (j_axis_formations row 30); support: stated obs within 24 h/15 km",enemy_inference,att,The enemy,the Tengah aerodrome,5,
+per05.jsonl:145,perc,3324;3325;3326,1942-02-09,,,,,,,,enemy_inference,att,the enemy,,,remote fire (arty/air/mortar): the firer is not at the target
+per05.jsonl:147,perc,3329;3330,1942-02-09,the_causeway,coast,J_IGD,,div,m,"division-level evidence on the axis on coast axis km 453, 01-22..02-10 (j_axis_formations row 39); support: stated obs within 24 h/15 km",enemy_inference,u,The enemy,the Causeway,453,
+per05.jsonl:160,perc,3350,1942-02-10,the_causeway,trunk,J_IGD,,div,h,"division-level evidence on the axis on trunk axis km 934, 02-08..02-15 (j_axis_formations row 26); support: stated obs within 24 h/15 km",enemy_inference,u,The enemy,the hill south of the Causeway,934,
+per06.jsonl:41,perc,3404;3405,1942-02-11,jurong,singapore,J_18DIV,,div,m,"division-level evidence on the axis on singapore axis km 8, 02-08..02-12 (j_axis_formations row 31); support: stated obs within 24 h/15 km",enemy_inference,att,the enemy,the Jurong Road front,8,
+per06.jsonl:60,perc,3426;3427,1942-02-11,buona_vista,singapore,J_18DIV,,div,m,"division-level evidence on the axis on singapore axis km 21, 02-08..02-12 (j_axis_formations row 31); support: stated obs within 24 h/15 km",enemy_inference,att,the enemy,the Buona Vista 15 in. Battery,21,
+per06.jsonl:67,perc,3434,1942-02-11,nee_soon,trunk,J_IGD,,div,h,"division-level evidence on the axis on trunk axis km 938, 02-08..02-15 (j_axis_formations row 26); support: stated obs within 24 h/15 km",enemy_inference,att,enemy troops,Nee Soon Village,938,
+per06.jsonl:74,perc,3451;3453,1942-02-12,bukit_timah,trunk,J_TKBN5,,bn,m,"the only Japanese armour on file for this axis on trunk axis km 950, 02-10..02-15 (j_axis_formations row 41); support: stated obs within 24 h/15 km",enemy_inference,att,the enemy,the Bukit Timah road front,950,
+per06.jsonl:85,perc,3470;3472,1942-02-12,pandan,singapore,J_5DIV,J_18DIV,div,l,"stated J_5DIV observation within 24 h and 6 km; division-level evidence on the axis on singapore axis km 17, 02-12..02-15 (j_axis_formations row 32); support: stated obs within 24 h/15 km",enemy_inference,att,the enemy,the Pandan area,17,
+per06.jsonl:87,perc,3475,1942-02-12,,,,,,,,enemy_inference,att,the enemy,,,no usable place: no place named
+per06.jsonl:128,perc,3567;3568;3569,1942-02-14,southern_area,singapore,J_18DIV,J_5DIV;J_IGD,div,l,"stated J_18DIV observation within 24 h and 6 km; division-level evidence on the axis on singapore axis km 22, 02-12..02-15 (j_axis_formations row 33); support: stated obs within 24 h/15 km; weakened x1 (inherited date / coarse place)",enemy_inference,att,the Japanese,the western front of the Southern Area,22,
+per06.jsonl:130,perc,3571,1942-02-14,alexandra,singapore,J_18DIV,J_5DIV;J_IGD,div,l,"stated J_18DIV observation within 24 h and 6 km; division-level evidence on the axis on singapore axis km 22, 02-12..02-15 (j_axis_formations row 33); support: stated obs within 24 h/15 km",enemy_inference,att,the enemy,the Alexandra Hospital area,22,
+per06.jsonl:133,perc,3575,1942-02-14,,,,,,,,enemy_inference,def,some bodies of the enemy moving down the railway,,,no usable place: place not in gazetteer
+per06.jsonl:135,perc,3576;3577,1942-02-14,,,,,,,,enemy_inference,att,the enemy,,,remote fire (arty/air/mortar): the firer is not at the target
+per06.jsonl:136,perc,3579,1942-02-14,braddell_road,trunk,J_IGD,J_18DIV;J_5DIV,div,l,"stated J_IGD observation within 24 h and 6 km; division-level evidence on the axis on trunk axis km 954, 02-08..02-15, 02-13..02-15 (j_axis_formations row 26,29); support: stated obs within 24 h/15 km; weakened x1 (inherited date / coarse place)",enemy_inference,att,the enemy,the junction of Braddell and Thomson roads east of the MacRitchie Reservoir,954,
+per06.jsonl:138,perc,3581,1942-02-14,serangoon,singapore,J_IGD,J_18DIV;J_5DIV,div,l,"stated J_IGD observation within 24 h and 6 km; division-level evidence on the axis on singapore axis km 25, 02-13..02-15 (j_axis_formations row 45); support: stated obs within 24 h/15 km",enemy_inference,att,the enemy,the Serangoon road front,25,
+per06.jsonl:144,perc,3623,1942-02-14,mount_pleasant,trunk,J_IGD,J_18DIV;J_5DIV,div,l,"stated J_IGD observation within 24 h and 6 km; division-level evidence on the axis on trunk axis km 954, 02-08..02-15, 02-13..02-15 (j_axis_formations row 26,29); support: stated obs within 24 h/15 km",enemy_inference,att,enemy infantry,the Mount Pleasant Ridge,954,
+per06.jsonl:145,perc,3626,1942-02-15,,,,,,,,enemy_inference,att,the enemy,,,no usable place: vague or no place named
+per06.jsonl:171,perc,3691,1942-02-16,,,,,,,,enemy_inference,u,Japanese troops,,,outside the campaign window
+per06.jsonl:172,perc,3691;3692,1942-02-16,,,,,,,,enemy_inference,u,Japanese troops,,,outside the campaign window
+pra01.jsonl:7,prasad,2581;2582;2583,1941-12-08,,,,,,,,enemy_inference,u,the Japanese,,,no usable place: vague or no place named
+pra01.jsonl:12,prasad,2592,1941-12-08,singora,,,,,,,enemy_inference,u,the Japanese,Singora,,place is more than 15 km from every front axis
+pra01.jsonl:13,prasad,2592,1941-12-08,patani,kroh,J_42INF,J_5DIV,det,m,"only J formation on the axis on kroh axis km 0, 12-08..12-26 (j_axis_formations row 9); support: stated obs within 24 h/15 km",enemy_inference,u,the Japanese,Patani,0,
+pra01.jsonl:14,prasad,2592;2594,1941-12-08,,,,,,,,enemy_inference,att,the Japanese,,,no usable place: place too vague
+pra01.jsonl:62,prasad,2728;2731;2732,1941-12-08,,,,,,,,enemy_inference,att,the Japanese,,,no usable place: vague or no place named
+pra01.jsonl:65,prasad,2731,1941-12-08,,,,,,,,enemy_inference,u,the Japanese,,,no usable place: place not in gazetteer
+pra01.jsonl:66,prasad,2733,1941-12-08,,,,,,,,enemy_inference,u,the Japanese,,,no usable place: mv without destination
+pra01.jsonl:78,prasad,2747,1941-12-08,sungei_kolok,,,,,,,enemy_inference,u,the Japanese,Sungei Kolok railway station,,place is more than 15 km from every front axis
+pra01.jsonl:83,prasad,2753;2754;2755;2756,1941-12-08,,,,,,,,enemy_inference,def,Japanese,,,no usable place: numbered hill without a reference
+pra01.jsonl:84,prasad,2757;2758,1941-12-08,,,,,,,,enemy_inference,def,Japanese,,,no usable place: numbered hill without a reference
+pra01.jsonl:85,prasad,2758;2759;2760,1941-12-08,,,,,,,,enemy_inference,def,Japanese,,,no usable place: numbered hill without a reference
+pra01.jsonl:117,prasad,2799,1941-12-08,,kelantan,J_56INF,J_18DIV,det,m,"only J formation on the axis on kelantan axis km 0, 12-08..12-27 (j_axis_formations row 1); support: stated obs within 24 h/15 km; weakened x1 (inherited date / coarse place)",enemy_inference,u,the Japanese,the aerodrome,0,
+pra01.jsonl:118,prasad,2798;2799;2800,1941-12-08,kota_bharu,kelantan,J_56INF,J_18DIV,det,m,"only J formation on the axis on kelantan axis km 0, 12-08..12-27 (j_axis_formations row 1); support: stated obs within 24 h/15 km; weakened x1 (inherited date / coarse place)",enemy_inference,att,the Japanese,the Kota Bharu air-field,0,
+pra01.jsonl:132,prasad,2820,1941-12-09,,,,,,,,enemy_inference,u,the Japanese,,,no usable place: mv without destination
+pra01.jsonl:133,prasad,2820,1941-12-09,,,,,,,,enemy_inference,u,the Japanese,,,no usable place: mv without destination
+pra01.jsonl:148,prasad,2841,1941-12-09,kubang_krian,kelantan,J_56INF,J_18DIV,det,h,"only J formation on the axis on kelantan axis km 2, 12-08..12-27 (j_axis_formations row 1); support: stated obs within 24 h/15 km",enemy_inference,att,the Japanese,Kubang Krian,2,
+pra01.jsonl:154,prasad,2843,1941-12-09,,,,,,,,enemy_inference,u,the Japanese,,,no usable place: place too vague
+pra01.jsonl:295,prasad,3003,1941-12-09,beserah,east_coast,,,,,,enemy_inference,att,the Japanese,Beserah,0,"no formation evidence for this axis, km and date (j_axis_formations)"
+pra01.jsonl:305,prasad,3013;3014,1941-12-09,,,,,,,,enemy_inference,att,the Japanese,,,no usable place: milestone not on a traced road
+pra01.jsonl:317,prasad,3030;3031,1941-12-10,ledge,kroh,,,,,,enemy_inference,att,the Japanese,the ‘‘ Ledge ”,132,no tank formation on file for this axis/date
+pra01.jsonl:322,prasad,3038;3039;3040;3041,1941-12-11,,,,,,,,enemy_inference,att,Japanese,,,remote fire (arty/air/mortar): the firer is not at the target
+pra01.jsonl:324,prasad,3043;3044,1941-12-11,changlun,trunk,J_TKBN5,,bn,m,"the only Japanese armour on file for this axis on trunk axis km 24, 12-11..01-31 (j_axis_formations row 40); support: stated obs within 24 h/15 km",enemy_inference,att,the Japanese,the Changlun position,24,
+pra02.jsonl:30,prasad,3147;3148;3149;3152,1941-12-10,ledge,kroh,J_42INF,J_5DIV,det,l,"only J formation on the axis on kroh axis km 135, 12-08..12-26 (j_axis_formations row 9); weakened x1 (inherited date / coarse place)",enemy_inference,att,the Japanese,three and a half miles south of the ‘‘ Ledge’,135,
+pra02.jsonl:31,prasad,3149,1941-12-10,,,,,,,,enemy_inference,u,the Japanese,,,no usable place: mv without destination
+pra02.jsonl:32,prasad,3154;3155;3156;3157,1941-12-10,,,,,,,,enemy_inference,def,the Japanese,,,no usable place: place not in gazetteer
+pra02.jsonl:47,prasad,3175;3179;3180,1941-12-11,,,,,,,,enemy_inference,att,the Japanese,,,no usable place: no place named
+pra02.jsonl:49,prasad,3175;3179;3180,1941-12-11,,,,,,,,enemy_inference,att,the Japanese,,,no usable place: no place named
+pra02.jsonl:50,prasad,3175;3181;3182;3184,1941-12-11,,,,,,,,enemy_inference,att,the Japanese,,,remote fire (arty/air/mortar): the firer is not at the target
+pra02.jsonl:59,prasad,3190;3191,1941-12-12,,,,,,,,enemy_inference,att,the Japanese,,,no usable place: vague or no place named
+pra02.jsonl:60,prasad,3190;3191;3192;3194,1941-12-12,,,,,,,,enemy_inference,att,the Japanese,,,no usable place: no place named
+pra02.jsonl:92,prasad,3238;3239,1941-12-12,,,,,,,,enemy_inference,att,the Japanese,,,no usable place: milestone not on a traced road
+pra02.jsonl:94,prasad,3243;3245;3246;3247;3248,1941-12-12,,,,,,,,enemy_inference,att,the Japanese,,,no usable place: place not in gazetteer
+pra02.jsonl:105,prasad,3271;3272,1941-12-12,,,,,,,,enemy_inference,def,the Japanese,,,no usable place: place not in gazetteer
+pra02.jsonl:113,prasad,3287;3293;3297;3298,1941-12-12,,,,,,,,enemy_inference,def,the Japanese,,,no usable place: place not in gazetteer
+pra02.jsonl:116,prasad,3299;3302;3305;3306,1941-12-12,,,,,,,,enemy_inference,att,The Japanese,,,remote fire (arty/air/mortar): the firer is not at the target
+pra02.jsonl:119,prasad,3301,1941-12-12,,,,,,,,enemy_inference,u,The Japanese,,,no usable place: place not in gazetteer
+pra02.jsonl:122,prasad,3320;3321;3322,1941-12-12,,,,,,,,enemy_inference,att,The Japanese,,,no usable place: vague or no place named
+pra02.jsonl:123,prasad,3324;3325,1941-12-12,sungei_jitra,trunk,J_5DIV,,div,h,"division-level evidence on the axis on trunk axis km 42, 12-08..12-16 (j_axis_formations row 12); support: stated obs within 24 h/15 km",enemy_inference,att,the Japanese,the S. Jitra,42,
+pra02.jsonl:135,prasad,3339;3340;3341;3342,1941-12-12,,,,,,,,enemy_inference,att,The Japanese,,,remote fire (arty/air/mortar): the firer is not at the target
+pra02.jsonl:158,prasad,3365,1941-12-13,,,,,,,,enemy_inference,u,the Japanese,,,no usable place: place not in gazetteer
+pra02.jsonl:180,prasad,3402;3404;3405;3413;3416;3417,1941-12-13,,,,,,,,enemy_inference,att,the Japanese,,,no usable place: vague or no place named
+pra02.jsonl:198,prasad,3445;3446,1941-12-13,,,,,,,,enemy_inference,att,the Japanese,,,"no usable place: generic place, no context"
+pra02.jsonl:238,prasad,3527;3528,1941-12-15,,,,,,,,enemy_inference,att,the Japanese,,,no usable place: no place named
+pra02.jsonl:242,prasad,3541;3542;3543,1941-12-15,gurun,trunk,J_5DIV,,div,h,"division-level evidence on the axis on trunk axis km 98, 12-08..12-16, 12-14..12-26 (j_axis_formations row 12,13); support: stated obs within 24 h/15 km",enemy_inference,def,the Japanese,west of the south-end of Gurun,98,
+pra02.jsonl:251,prasad,3557,1941-12-15,,,,,,,,enemy_inference,att,the Japanese,,,no usable place: no place named
+pra02.jsonl:254,prasad,3566,1941-12-15,,,,,,,,enemy_inference,u,The Japanese,,,no usable place: relative to a unit with no recent position
+pra02.jsonl:321,prasad,3648,1941-12-16,,,,,,,,enemy_inference,u,the Japanese,,,no usable place: mv without destination
+pra02.jsonl:327,prasad,3657,1941-12-16,,,,,,,,enemy_inference,att,the Japanese,,,no usable place: vague or no place named
+pra02.jsonl:334,prasad,3662,1941-12-17,merbau_pulas,,,,,,,enemy_inference,att,The Japanese,the Merbau Pulas bridge,,place is more than 15 km from every front axis
+pra02.jsonl:336,prasad,3663,1941-12-17,grik,kroh,J_42INF,J_5DIV;J_IGD,det,l,"stated J_5DIV observation within 24 h and 6 km; only J formation on the axis on kroh axis km 196, 12-08..12-26 (j_axis_formations row 9); support: stated obs within 24 h/15 km",enemy_inference,att,the Japanese,Grik,196,
+pra02.jsonl:343,prasad,3671;3672;3673,1941-12-17,,,,,,,,enemy_inference,att,the Japanese,,,no usable place: no place named
+pra03.jsonl:24,prasad,3691,1941-12-19,,,,,,,,enemy_inference,u,the Japanese,,,no usable place: place too vague
+pra03.jsonl:54,prasad,3730,1941-12-20,,,,,,,,enemy_inference,u,Japanese,,,no usable place: place not in gazetteer
+pra03.jsonl:80,prasad,3752,1941-12-22,kati,kroh,J_5DIV,,div,m,"division-level evidence on the axis on kroh axis km 274, 12-22..12-30 (j_axis_formations row 11); support: stated obs within 24 h/15 km",enemy_inference,att,Japanese troops,Kati,274,
+pra03.jsonl:112,prasad,3777,1941-12-13,betong,kroh,J_42INF,J_5DIV,det,l,"only J formation on the axis on kroh axis km 142, 12-08..12-26 (j_axis_formations row 9); weakened x1 (inherited date / coarse place)",enemy_inference,att,the Japanese,the Grik road positions,142,
+pra03.jsonl:135,prasad,3809,1941-12-15,,,,,,,,enemy_inference,u,The Japanese,,,no usable place: mv without destination
+pra03.jsonl:166,prasad,3836,1941-12-21,,,,,,,,enemy_inference,att,the Japanese,,,no usable place: no place named
+pra03.jsonl:170,prasad,3839;3840,1941-12-22,lenggong,kroh,J_5DIV,,div,l,"division-level evidence on the axis on kroh axis km 250, 12-08..12-26, 12-22..12-30 (j_axis_formations row 9,11); support: stated obs within 24 h/15 km; weakened x1 (inherited date / coarse place)",enemy_inference,att,the Japanese,the Grik road,250,
+pra03.jsonl:177,prasad,3853,1941-12-22,,,,,,,,enemy_inference,u,the Japanese,,,no usable place: place not in gazetteer
+pra03.jsonl:198,prasad,3949,1941-12-29,ipoh,trunk,J_4GDS,J_IGD;J_5DIV,regt,l,"stated J_IGD observation within 24 h and 6 km; only J formation on the axis on trunk axis km 334, 12-23..01-07 (j_axis_formations row 15); support: stated obs within 24 h/15 km",enemy_inference,u,the Japanese,Ipoh,334,
+pra03.jsonl:230,prasad,3997;3998;4007;4008;4009,1941-12-26,,,,,,,,enemy_inference,att,the enemy,,,no usable place: no place named
+pra03.jsonl:241,prasad,4015,1941-12-27,,,,,,,,enemy_inference,att,The Japanese,,,"no usable place: generic place, no context"
+pra03.jsonl:242,prasad,4015;4016;4017,1941-12-27,,,,,,,,enemy_inference,att,The Japanese,,,no usable place: no place named
+pra03.jsonl:247,prasad,4026,1941-12-27,blanja,,,,,,,enemy_inference,att,The Japanese,Blanja front,,place is more than 15 km from every front axis
+pra03.jsonl:300,prasad,4104,1941-12-28,,,,,,,,enemy_inference,u,Japanese,,,record does not place a unit
+pra03.jsonl:301,prasad,4104,1941-12-28,batu_gajah,trunk,,J_5DIV;J_IGD,,,,enemy_inference,u,Japanese,Pusing and Batu Gajah,306,"ambiguous: 2 divisions share this axis/date (rows 14,15)"
+pra03.jsonl:304,prasad,4105;4106;4107;4108,1941-12-28,,,,,,,,enemy_inference,att,Japanese,,,remote fire (arty/air/mortar): the firer is not at the target
+pra03.jsonl:318,prasad,4138,1941-12-30,,,,,,,,enemy_inference,def,the Japanese,,,no usable place: place not in gazetteer
+pra03.jsonl:325,prasad,4153,1941-12-31,telok_anson,,,,,,,enemy_inference,u,The Japanese,Telok Anson,,place is more than 15 km from every front axis
+pra03.jsonl:334,prasad,4158,1942-01-01,thomson,singapore,,,,,,enemy_inference,def,the Japanese,Thompson Ridge,25,"no formation evidence for this axis, km and date (j_axis_formations)"
+pra04.jsonl:16,prasad,4192,1942-01-03,,,,,,,,enemy_inference,u,the Japanese,,,no usable place: mv without destination
+pra04.jsonl:60,prasad,4270,1942-01-07,,,,,,,,enemy_inference,u,the Japanese,,,no usable place: relative to a unit with no recent position
+pra04.jsonl:61,prasad,4271,1942-01-07,,,,,,,,enemy_inference,u,the Japanese,,,no usable place: place not in gazetteer
+pra04.jsonl:62,prasad,4274;4275,1942-01-07,,,,,,,,enemy_inference,att,the Japanese,,,no usable place: no place named
+pra04.jsonl:75,prasad,4292,1942-01-07,g_slim_river_area,trunk,J_5DIV,,div,h,"division-level evidence on the axis on trunk axis km 442, 01-04..01-09 (j_axis_formations row 18); support: stated obs within 24 h/15 km",enemy_inference,u,the Japanese,the Slim river area,442,
+pra04.jsonl:76,prasad,4294,1942-01-07,ms_perak_79,trunk,J_5DIV,,div,h,"division-level evidence on the axis on trunk axis km 454, 01-04..01-09 (j_axis_formations row 18); support: stated obs within 24 h/15 km",enemy_inference,u,The Japanese,the main road up to Milestone 79,454,
+pra04.jsonl:77,prasad,4296;4297,1942-01-07,,,,,,,,enemy_inference,att,The Japanese,,,no usable place: place not in gazetteer
+pra04.jsonl:82,prasad,4313,1942-01-07,,,,,,,,enemy_inference,att,the Japanese,,,no usable place: no place named
+pra04.jsonl:83,prasad,4313,1942-01-07,,,,,,,,enemy_inference,att,the Japanese,,,no usable place: vague or no place named
+pra04.jsonl:89,prasad,4319,1942-01-07,,trunk,J_5DIV,,div,m,"division-level evidence on the axis on trunk axis km 471, 01-04..01-09 (j_axis_formations row 18); weakened x1 (inherited date / coarse place)",enemy_inference,att,the Japanese,the bridge,471,
+pra04.jsonl:90,prasad,4320,1942-01-07,,trunk,J_5DIV,,div,m,"division-level evidence on the axis on trunk axis km 471, 01-04..01-09 (j_axis_formations row 18); weakened x1 (inherited date / coarse place)",enemy_inference,att,the Japanese,the bridge,471,
+pra04.jsonl:91,prasad,4321;4323,1942-01-07,,,,,,,,enemy_inference,att,the Japanese,,,remote fire (arty/air/mortar): the firer is not at the target
+pra04.jsonl:141,prasad,4429,1941-12-21,kerteh,,,,,,,enemy_inference,att,Japanese troops,Kerteh,,place is more than 15 km from every front axis
+pra04.jsonl:149,prasad,4434,1941-12-25,kemaman,,,,,,,enemy_inference,u,the Japanese,Kemaman,,place is more than 15 km from every front axis
+pra04.jsonl:150,prasad,4435;4437,1941-12-25,chukai,,,,,,,enemy_inference,u,the Japanese,north of Chukai,,place is more than 15 km from every front axis
+pra04.jsonl:153,prasad,4438;4439,1941-12-26,,,,,,,,enemy_inference,u,The Japanese,,,no usable place: place not in gazetteer
+pra04.jsonl:154,prasad,4440;4441;4442;4443;4444,1941-12-26,,,,,,,,enemy_inference,att,Enemy troops,,,remote fire (arty/air/mortar): the firer is not at the target
+pra04.jsonl:157,prasad,4446,1941-12-27,,,,,,,,enemy_inference,att,the Japanese troops,,,remote fire (arty/air/mortar): the firer is not at the target
+pra04.jsonl:160,prasad,4449;4458,1941-12-28,sungei_balok,,,,,,,enemy_inference,u,the Japanese,S. Balok position,,place is more than 15 km from every front axis
+pra04.jsonl:161,prasad,4449;4450,1941-12-28,,,,,,,,enemy_inference,att,the Japanese,,,remote fire (arty/air/mortar): the firer is not at the target
+pra04.jsonl:167,prasad,4463;4464;4465,1941-12-30,jabor,east_coast,J_56INF,J_18DIV,det,m,"only J formation on the axis on east_coast axis km 0, 12-22..01-03 (j_axis_formations row 46); support: stated obs within 24 h/15 km; weakened x1 (inherited date / coarse place)",enemy_inference,att,The Japanese,Kg. Jabor Ulu to Semambu Estate,0,
+pra04.jsonl:168,prasad,4465,1941-12-30,jabor,east_coast,J_56INF,J_18DIV,det,h,"only J formation on the axis on east_coast axis km 0, 12-22..01-03 (j_axis_formations row 46); support: stated obs within 24 h/15 km",enemy_inference,u,The Japanese,Jabor valley,0,
+pra04.jsonl:192,prasad,4489,1941-12-31,,,,,,,,enemy_inference,u,the Japanese,,,no usable place: place not in gazetteer
+pra04.jsonl:215,prasad,4519;4520,1942-01-02,,,,,,,,enemy_inference,att,The Japanese,,,no usable place: place not in gazetteer
+pra04.jsonl:221,prasad,4533;4534;4535;4536,1942-01-03,,,,,,,,enemy_inference,att,the Japanese,,,no usable place: place not in gazetteer
+pra04.jsonl:224,prasad,4540;4541,1942-01-03,,,,,,,,enemy_inference,att,the Japanese,,,no usable place: vague or no place named
+pra04.jsonl:225,prasad,4545,1942-01-03,,,,,,,,enemy_inference,u,the Japanese,,,"no usable place: generic place, no context"
+pra04.jsonl:278,prasad,4623,1942-01-04,kuala_selangor,coast,J_11INF,J_5DIV,regt,m,"only J formation on the axis on coast axis km 0, 12-30..01-08 (j_axis_formations row 34)",enemy_inference,u,Japanese troops,Kuala Selangor area,0,
+pra04.jsonl:371,prasad,4692,1942-01-09,,,,,,,,enemy_inference,att,the forward elements of the Japanese,,,remote fire (arty/air/mortar): the firer is not at the target
+pra05.jsonl:8,prasad,4707;4709,1942-01-10,,,,,,,,enemy_inference,att,the Japanese,,,remote fire (arty/air/mortar): the firer is not at the target
+pra05.jsonl:13,prasad,4710,1942-01-10,,,,,,,,enemy_inference,att,the Japanese,,,remote fire (arty/air/mortar): the firer is not at the target
+pra05.jsonl:15,prasad,4712;4713,1942-01-10,serendah,trunk,J_5DIV,J_IGD,div,l,"stated J_5DIV observation within 24 h and 6 km; division-level evidence on the axis on trunk axis km 515, 01-08..01-13 (j_axis_formations row 19); support: stated obs within 24 h/15 km",enemy_inference,att,the Japanese,the main Serendah position,515,
+pra05.jsonl:21,prasad,4717,1942-01-10,g_s_ghoh,trunk,J_5DIV,J_IGD,div,l,"stated J_5DIV observation within 24 h and 6 km; division-level evidence on the axis on trunk axis km 518, 01-08..01-13 (j_axis_formations row 19); support: stated obs within 24 h/15 km",enemy_inference,u,the Japanese,S. Ghoh,518,
+pra05.jsonl:23,prasad,4719,1942-01-10,,,,,,,,enemy_inference,att,the Japanese,,,no usable place: no place named
+pra05.jsonl:25,prasad,4721;4722;4723;4724,1942-01-10,,,,,,,,enemy_inference,att,the Japanese,,,"no usable place: generic place, no context"
+pra05.jsonl:44,prasad,4743,1942-01-10,rantau,coast,J_IGD,,div,m,"division-level evidence on the axis on coast axis km 160, 01-10..01-16 (j_axis_formations row 37)",enemy_inference,att,the Japanese,Bt. Rantau,160,
+pra05.jsonl:66,prasad,4758;4759;4760,1942-01-10,,,,,,,,enemy_inference,att,the Japanese,,,no usable place: vague or no place named
+pra05.jsonl:68,prasad,4765;4766,1942-01-10,,,,,,,,enemy_inference,att,about 120 enemy,,,remote fire (arty/air/mortar): the firer is not at the target
+pra05.jsonl:70,prasad,4767,1942-01-10,,,,,,,,enemy_inference,att,the enemy,,,no usable place: vague or no place named
+pra05.jsonl:81,prasad,4779;4780,1942-01-10,,trunk,J_5DIV,J_IGD,div,l,"stated J_5DIV observation within 24 h and 6 km; division-level evidence on the axis on trunk axis km 520, 01-08..01-13 (j_axis_formations row 19); support: stated obs within 24 h/15 km; weakened x1 (inherited date / coarse place)",enemy_inference,att,the Japanese,Milestone 20,520,
+pra05.jsonl:111,prasad,4812,1942-01-12,kajang,trunk,J_4GDS,J_IGD;J_5DIV,regt,l,"stated J_IGD observation within 24 h and 6 km; only J formation on the axis on trunk axis km 577, 01-10..01-14 (j_axis_formations row 20); support: stated obs within 24 h/15 km",enemy_inference,u,the Japanese,Kajang,577,
+pra05.jsonl:255,prasad,4981,1942-01-15,,,,,,,,enemy_inference,att,the Japanese,,,remote fire (arty/air/mortar): the firer is not at the target
+pra05.jsonl:256,prasad,4982,1942-01-15,,coast,J_IGD,,div,m,"division-level evidence on the axis on coast axis km 278, 01-14..01-31 (j_axis_formations row 38); support: stated obs within 24 h/15 km; weakened x1 (inherited date / coarse place)",enemy_inference,def,the Japanese,the ferry,278,
+pra05.jsonl:258,prasad,4985;4986,1942-01-15,,,,,,,,enemy_inference,att,The Japanese,,,no usable place: no place named
+pra05.jsonl:261,prasad,4988,1942-01-16,batu_pahat,coast,J_IGD,,div,m,"division-level evidence on the axis on coast axis km 341, 01-14..01-31 (j_axis_formations row 38); support: stated obs within 24 h/15 km; weakened x1 (inherited date / coarse place)",enemy_inference,u,Japanese troops,between Batu Pahat and Senggarang,341,
+pra05.jsonl:264,prasad,4995;4996;4997,1942-01-16,simpang_jeram,coast,J_IGD,,div,h,"division-level evidence on the axis on coast axis km 279, 01-14..01-31 (j_axis_formations row 38); support: stated obs within 24 h/15 km",enemy_inference,att,the Japanese,Simpang Jeram,279,
+pra05.jsonl:270,prasad,5003,1942-01-16,,,,,,,,enemy_inference,u,a small party of the Japanese,,,no usable place: place not in gazetteer
+pra05.jsonl:271,prasad,5003;5004,1942-01-16,,,,,,,,enemy_inference,att,a small party of the Japanese,,,no usable place: place not in gazetteer
+pra05.jsonl:276,prasad,5007;5008,1942-01-16,,,,,,,,enemy_inference,def,the Japanese,,,no usable place: milestone not on a traced road
+pra05.jsonl:297,prasad,5029;5030,1942-01-17,bakri,coast,J_IGD,,div,h,"division-level evidence on the axis on coast axis km 283, 01-14..01-31 (j_axis_formations row 38); support: stated obs within 24 h/15 km",enemy_inference,att,the Japanese,Bakri,283,
+pra05.jsonl:302,prasad,5036;5037,1942-01-17,bakri,coast,J_IGD,,div,h,"division-level evidence on the axis on coast axis km 283, 01-14..01-31 (j_axis_formations row 38); support: stated obs within 24 h/15 km",enemy_inference,att,the Japanese,Bakri,283,
+pra05.jsonl:309,prasad,5048,1942-01-18,,,,,,,,enemy_inference,att,The Japanese,,,no usable place: unit name in place slot
+pra05.jsonl:310,prasad,5049;5050;5051,1942-01-19,,,,,,,,enemy_inference,att,the Japanese,,,remote fire (arty/air/mortar): the firer is not at the target
+pra05.jsonl:315,prasad,5054,1942-01-19,bakri,coast,J_IGD,,div,h,"division-level evidence on the axis on coast axis km 284, 01-14..01-31 (j_axis_formations row 38); support: stated obs within 24 h/15 km",enemy_inference,att,the Japanese,south of Bakri,284,
+pra05.jsonl:317,prasad,5057;5059;5060,1942-01-19,bakri,coast,J_IGD,,div,h,"division-level evidence on the axis on coast axis km 283, 01-14..01-31 (j_axis_formations row 38); support: stated obs within 24 h/15 km",enemy_inference,att,The Japanese,the Bakri-Muar road,283,
+pra05.jsonl:322,prasad,5068;5069;5070,1942-01-20,,,,,,,,enemy_inference,att,The Japanese,,,remote fire (arty/air/mortar): the firer is not at the target
+pra05.jsonl:326,prasad,5075,1942-01-21,parit_sulong,coast,J_IGD,,div,h,"division-level evidence on the axis on coast axis km 308, 01-14..01-31 (j_axis_formations row 38); support: stated obs within 24 h/15 km",enemy_inference,u,the Japanese,Parit Sulong,308,
+pra05.jsonl:327,prasad,5076;5083,1942-01-21,parit_sulong,coast,J_IGD,,div,h,"division-level evidence on the axis on coast axis km 308, 01-14..01-31 (j_axis_formations row 38); support: stated obs within 24 h/15 km",enemy_inference,att,the Japanese,Parit Sulong,308,
+pra05.jsonl:331,prasad,5080;5081,1942-01-21,,,,,,,,enemy_inference,def,the Japanese,,,"no usable place: generic place, no context"
+pra05.jsonl:343,prasad,5099,1942-01-23,,,,,,,,enemy_inference,u,It,,,no usable place: mv without destination
+pra05.jsonl:348,prasad,5110,1942-01-19,bukit_pelandok,coast,J_IGD,,div,h,"division-level evidence on the axis on coast axis km 310, 01-14..01-31 (j_axis_formations row 38); support: stated obs within 24 h/15 km",enemy_inference,att,the Japanese,Bukit Pelandok,310,
+pra05.jsonl:349,prasad,5111,1942-01-19,,,,,,,,enemy_inference,u,The Japanese,,,no usable place: place not in gazetteer
+pra05.jsonl:350,prasad,5112,1942-01-19,,,,,,,,enemy_inference,def,the Japanese,,,no usable place: place not in gazetteer
+pra05.jsonl:353,prasad,5114;5115;5116,1942-01-20,,,,,,,,enemy_inference,att,the Japanese,,,no usable place: no place named
+pra05.jsonl:367,prasad,5134,1942-01-15,,,,,,,,enemy_inference,by,the Japanese,,,no usable place: no place named
+pra05.jsonl:368,prasad,5134;5135,1942-01-15,gemas,trunk,J_TKBN5,,bn,m,"the only Japanese armour on file for this axis on trunk axis km 718, 12-11..01-31 (j_axis_formations row 40)",enemy_inference,att,the Japanese,Gemas,718,
+pra05.jsonl:377,prasad,5146,1942-01-18,,,,,,,,enemy_inference,att,the Japanese,,,no usable place: no place named
+pra05.jsonl:408,prasad,5190;5191,1942-01-21,,,,,,,,enemy_inference,att,the Japanese,,,no usable place: milestone not on a traced road
+pra05.jsonl:411,prasad,5192,1942-01-21,paloh,kluang,J_5DIV,,div,m,"division-level evidence on the axis on kluang axis km 71, 01-20..01-27 (j_axis_formations row 6); support: stated obs within 24 h/15 km",enemy_inference,att,Japanese,Paloh,71,
+pra05.jsonl:415,prasad,5195,1942-01-22,,,,,,,,enemy_inference,att,the Japanese,,,no usable place: place not in gazetteer
+pra05.jsonl:432,prasad,5212,1942-01-19,,,,,,,,enemy_inference,att,small parties of Japanese troops,,,no usable place: no place named
+pra05.jsonl:439,prasad,5218,1942-01-22,,,,,,,,enemy_inference,att,the Japanese,,,no usable place: vague or no place named
+pra05.jsonl:452,prasad,5236,1942-01-18,mersing,east_coast,J_55INF,J_18DIV,det,m,"only J formation on the axis on east_coast axis km 175, 01-11..02-01 (j_axis_formations row 5)",enemy_inference,u,the Japanese,Mersing,175,
+pra06.jsonl:30,prasad,5312;5317,1942-01-24,,,,,,,,enemy_inference,att,the Japanese,,,no usable place: no place named
+pra06.jsonl:47,prasad,5344;5351,1942-01-26,,,,,,,,enemy_inference,att,The Japanese,,,no usable place: vague or no place named
+pra06.jsonl:48,prasad,5353;5354;5355,1942-01-25,,,,,,,,enemy_inference,att,the Japanese,,,remote fire (arty/air/mortar): the firer is not at the target
+pra06.jsonl:64,prasad,5373;5374,1942-01-25,,kluang,J_5DIV,,div,l,"division-level evidence on the axis on kluang axis km 114, 01-25..02-02 (j_axis_formations row 7); weakened x1 (inherited date / coarse place)",enemy_inference,att,the Japanese,the aerodrome,114,
+pra06.jsonl:87,prasad,5404,1942-01-26,,,,,,,,enemy_inference,def,the Japanese,,,no usable place: no place named
+pra06.jsonl:110,prasad,5426,1942-01-27,,,,,,,,enemy_inference,def,the enemy,,,no usable place: no place named
+pra06.jsonl:115,prasad,5427;5428;5429,1942-01-27,,,,,,,,enemy_inference,att,the Japanese,,,remote fire (arty/air/mortar): the firer is not at the target
+pra06.jsonl:121,prasad,5450;5452,1942-01-26,,,,,,,,enemy_inference,u,the Japanese,,,no usable place: vague or no place named
+pra06.jsonl:124,prasad,5461,1942-01-27,endau,east_coast,J_55INF,J_18DIV,det,m,"only J formation on the axis on east_coast axis km 139, 01-11..02-01 (j_axis_formations row 5)",enemy_inference,u,The Japanese,Endau,139,
+pra06.jsonl:135,prasad,5479;5480,1942-01-27,,,,,,,,enemy_inference,att,The Japanese,,,no usable place: no place named
+pra06.jsonl:148,prasad,5500;5501,1942-01-27,,,,,,,,enemy_inference,att,the Japanese,,,remote fire (arty/air/mortar): the firer is not at the target
+pra06.jsonl:150,prasad,5506,1942-01-27,layang_layang,kluang,J_5DIV,,div,m,"division-level evidence on the axis on kluang axis km 122, 01-25..02-02 (j_axis_formations row 7); support: stated obs within 24 h/15 km",enemy_inference,u,the enemy,Layang Layang,122,
+pra06.jsonl:151,prasad,5506;5507,1942-01-27,,,,,,,,enemy_inference,att,the Japanese,,,no usable place: no place named
+pra06.jsonl:187,prasad,5567,1942-01-28,,,,,,,,enemy_inference,att,The Japanese,,,no usable place: milestone not on a traced road
+pra06.jsonl:188,prasad,5567,1942-01-28,,,,,,,,enemy_inference,att,The Japanese,,,no usable place: no place named
+pra06.jsonl:189,prasad,5567;5568,1942-01-28,,,,,,,,enemy_inference,att,The Japanese,,,no usable place: milestone not on a traced road
+pra06.jsonl:191,prasad,5571;5578,1942-01-28,,,,,,,,enemy_inference,att,the Japanese,,,no usable place: vague or no place named
+pra06.jsonl:194,prasad,5578;5580,1942-01-28,,,,,,,,enemy_inference,att,the Japanese,,,no usable place: no place named
+pra06.jsonl:207,prasad,5599,1942-01-29,,,,,,,,enemy_inference,u,The Japanese,,,no usable place: place not in gazetteer
+pra06.jsonl:209,prasad,5600;5601;5604;5605,1942-01-29,,,,,,,,enemy_inference,att,The Japanese,,,remote fire (arty/air/mortar): the firer is not at the target
+pra06.jsonl:221,prasad,5614;5615,1942-01-29,,,,,,,,enemy_inference,def,the Japanese,,,no usable place: vague or no place named
+pra06.jsonl:222,prasad,5616;5620;5621;5622;5625,1942-01-29,,,,,,,,enemy_inference,att,the Japanese,,,remote fire (arty/air/mortar): the firer is not at the target
+pra06.jsonl:235,prasad,5631,1942-01-29,,,,,,,,enemy_inference,att,the Japanese,,,remote fire (arty/air/mortar): the firer is not at the target
+pra06.jsonl:236,prasad,5632;5633,1942-01-29,,,,,,,,enemy_inference,att,the Japanese,,,no usable place: no place named
+pra06.jsonl:244,prasad,5640,1942-01-29,,,,,,,,enemy_inference,att,the Japanese,,,no usable place: no place named
+pra06.jsonl:246,prasad,5641,1942-01-29,,,,,,,,enemy_inference,att,the Japanese,,,"no usable place: generic place, no context"
+pra06.jsonl:259,prasad,5657,1942-01-29,,,,,,,,enemy_inference,u,the Japanese,,,no usable place: place not in gazetteer
+pra06.jsonl:260,prasad,5666,1942-01-30,,,,,,,,enemy_inference,att,small parties of Japanese troops,,,remote fire (arty/air/mortar): the firer is not at the target
+pra06.jsonl:268,prasad,5677,1942-01-30,,,,,,,,enemy_inference,def,a party of the Japanese,,,no usable place: milestone not on a traced road
+pra06.jsonl:285,prasad,5698;5699;5700,1942-01-30,kulai,kluang,J_5DIV,J_18DIV,div,l,"stated J_5DIV observation within 24 h and 6 km; division-level evidence on the axis on kluang axis km 159, 01-25..02-02 (j_axis_formations row 7); support: stated obs within 24 h/15 km",enemy_inference,def,the Japanese,Kulai village,159,
+pra07.jsonl:85,prasad,5977,1942-02-07,pulau_ubin,,,,,,,enemy_inference,att,the Japanese,Pulau Lubin,,place is more than 15 km from every front axis
+pra07.jsonl:86,prasad,5978,1942-02-07,,,,,,,,enemy_inference,u,Japanese troops,,,record does not place a unit
+pra07.jsonl:87,prasad,5980;5981,1942-02-08,,,,,,,,enemy_inference,u,The Japanese,,,no usable place: place not in gazetteer
+pra07.jsonl:89,prasad,5984;5985;5994,1942-02-08,singapore,trunk,J_IGD,,div,m,"division-level evidence on the axis on trunk axis km 955, 02-08..02-15 (j_axis_formations row 26)",enemy_inference,att,the Japanese,the north-west sector of the Singapore defences,955,
+pra07.jsonl:94,prasad,5995;5996,1942-02-09,,,,,,,,enemy_inference,def,the Japanese,,,no usable place: no place named
+pra07.jsonl:110,prasad,6026,1942-02-09,choa_chu_kang,singapore,J_5DIV,J_18DIV,div,l,"stated J_5DIV observation within 24 h and 6 km; division-level evidence on the axis on singapore axis km 11, 02-08..02-09 (j_axis_formations row 30); support: stated obs within 24 h/15 km",enemy_inference,att,the Japanese,Choa Chu Kang village,11,
+pra07.jsonl:124,prasad,6053,1942-02-04,,,,,,,,enemy_inference,att,the Japanese,,,remote fire (arty/air/mortar): the firer is not at the target
+pra07.jsonl:125,prasad,6056,1942-02-06,,,,,,,,enemy_inference,att,the Japanese,,,remote fire (arty/air/mortar): the firer is not at the target
+pra07.jsonl:126,prasad,6061;6062,1942-02-09,,,,,,,,enemy_inference,att,the Japanese,,,remote fire (arty/air/mortar): the firer is not at the target
+pra07.jsonl:131,prasad,6069,1942-02-09,the_causeway,trunk,J_IGD,,div,h,"division-level evidence on the axis on trunk axis km 933, 02-08..02-15 (j_axis_formations row 26); support: stated obs within 24 h/15 km",enemy_inference,att,the Japanese,a front between the Causeway and the Kranji,933,
+pra07.jsonl:152,prasad,6093;6095;6096;6097,1942-02-10,,,,,,,,enemy_inference,att,the Japanese,,,remote fire (arty/air/mortar): the firer is not at the target
+pra07.jsonl:166,prasad,6110,1942-02-10,,,,,,,,enemy_inference,att,Japanese,,,remote fire (arty/air/mortar): the firer is not at the target
+pra07.jsonl:167,prasad,6112,1942-02-10,,,,,,,,enemy_inference,att,the Japanese,,,no usable place: no place named
+pra07.jsonl:179,prasad,6119,1942-02-10,the_causeway,coast,J_IGD,,div,m,"division-level evidence on the axis on coast axis km 453, 01-22..02-10 (j_axis_formations row 39); support: stated obs within 24 h/15 km",enemy_inference,by,the Japanese,the Causeway,453,
+pra07.jsonl:191,prasad,6140,1942-02-10,sembawang,trunk,J_IGD,,div,m,"division-level evidence on the axis on trunk axis km 936, 02-08..02-15 (j_axis_formations row 26); support: stated obs within 24 h/15 km; weakened x1 (inherited date / coarse place)",enemy_inference,att,the Japanese,the Han Kow and Bt. Sembawang Estates,936,
+pra07.jsonl:199,prasad,6153;6154,1942-02-10,,,,,,,,enemy_inference,att,the Japanese,,,no usable place: unit name in place slot
+pra07.jsonl:211,prasad,6173;6174,1942-02-10,bukit_panjang,trunk,J_TKBN5,,bn,m,"the only Japanese armour on file for this axis on trunk axis km 942, 02-10..02-15 (j_axis_formations row 41); support: stated obs within 24 h/15 km",enemy_inference,att,the Japanese,Bukit Panjang village,942,
+pra07.jsonl:217,prasad,6187,1942-02-10,bukit_panjang,trunk,,J_18DIV;J_5DIV;J_IGD,,,,enemy_inference,att,The Japanese troops,the Bukit Panjang village road junction,942,"ambiguous: 3 divisions share this axis/date (rows 26,27,28)"
+pra07.jsonl:218,prasad,6188;6190,1942-02-10,choa_chu_kang,singapore,J_TKBN5,,bn,m,"the only Japanese armour on file for this axis on singapore axis km 11, 02-10..02-15 (j_axis_formations row 42); support: stated obs within 24 h/15 km",enemy_inference,att,the Japanese,the Choa Chu Kang Road,11,
+pra07.jsonl:243,prasad,6215;6218;6238,1942-02-11,,,,,,,,enemy_inference,att,the Japanese,,,no usable place: no place named
+pra07.jsonl:253,prasad,6240,1942-02-11,reformatory_road,trunk,,J_18DIV;J_5DIV;J_IGD,,,,enemy_inference,att,enemy,the junction of the Reformatory and Pandan roads,947,"ambiguous: 3 divisions share this axis/date (rows 26,27,28)"
+pra07.jsonl:254,prasad,6251,1942-02-11,,,,,,,,enemy_inference,def,the Japanese,,,no usable place: no place named
+pra08.jsonl:13,prasad,6262,1942-02-12,,,,,,,,enemy_inference,att,the Japanese,,,remote fire (arty/air/mortar): the firer is not at the target
+pra08.jsonl:15,prasad,6262,1942-02-12,buona_vista,singapore,,J_18DIV;J_5DIV,,,,enemy_inference,u,the Japanese,Buona Vista,21,"ambiguous: 2 divisions share this axis/date (rows 31,32,33)"
+pra08.jsonl:18,prasad,6267,1942-02-12,racecourse,trunk,,J_18DIV;J_5DIV;J_IGD,,,,enemy_inference,by,Japanese,east of the Race Course,951,"ambiguous: 3 divisions share this axis/date (rows 26,27,28)"
+pra08.jsonl:73,prasad,6320,1942-02-12,bukit_timah,trunk,J_TKBN5,,bn,m,"the only Japanese armour on file for this axis on trunk axis km 950, 02-10..02-15 (j_axis_formations row 41); support: stated obs within 24 h/15 km",enemy_inference,att,the Japanese,the Bukit Timah road,950,
+pra08.jsonl:85,prasad,6354,1942-02-12,loyang,,,,,,,enemy_inference,u,Japanese,Loyang,,place is more than 15 km from every front axis
+pra08.jsonl:88,prasad,6365,1942-02-12,,,,,,,,enemy_inference,def,a party of the Japanese,,,no usable place: milestone not on a traced road
+pra08.jsonl:91,prasad,6366;6367;6369,1942-02-12,,,,,,,,enemy_inference,def,the Japanese,,,no usable place: unit name in place slot
+pra08.jsonl:125,prasad,6412;6413,1942-02-12,,,,,,,,enemy_inference,att,the Japanese,,,no usable place: place not in gazetteer
+pra08.jsonl:138,prasad,6427,1942-02-12,pandan,singapore,J_18DIV,J_5DIV,div,l,"stated J_18DIV observation within 24 h and 6 km; division-level evidence on the axis on singapore axis km 17, 02-08..02-12, 02-12..02-15 (j_axis_formations row 31,33); support: stated obs within 24 h/15 km",enemy_inference,att,the Japanese,Pandan IV area,17,
+pra08.jsonl:144,prasad,6435,1942-02-12,,,,,,,,enemy_inference,att,the Japanese,,,remote fire (arty/air/mortar): the firer is not at the target
+pra08.jsonl:147,prasad,6438,1942-02-12,,,,,,,,enemy_inference,u,the Japanese,,,no usable place: mv without destination
+pra08.jsonl:172,prasad,6481,1942-02-13,,,,,,,,enemy_inference,att,the Japanese,,,no usable place: numbered hill without a reference
+pra08.jsonl:200,prasad,6548,1942-02-14,macritchie_reservoir,singapore,J_IGD,J_18DIV;J_5DIV,div,l,"stated J_IGD observation within 24 h and 6 km; division-level evidence on the axis on singapore axis km 25, 02-13..02-15 (j_axis_formations row 45); support: stated obs within 24 h/15 km",enemy_inference,att,The Japanese,the east end of MacRitchie Reservoir,25,
+pra08.jsonl:206,prasad,6551,1942-02-14,,,,,,,,enemy_inference,att,the Japanese,,,no usable place: numbered hill without a reference
+pra08.jsonl:223,prasad,6569;6570,1942-02-14,,,,,,,,enemy_inference,att,the Japanese,,,no usable place: unit name in place slot
+pra08.jsonl:224,prasad,6571,1942-02-14,,,,,,,,enemy_inference,att,the Japanese,,,no usable place: no place named
+pra08.jsonl:235,prasad,6586;6587;6588;6589,1942-02-14,southern_area,singapore,J_18DIV,J_5DIV;J_IGD,div,l,"stated J_18DIV observation within 24 h and 6 km; division-level evidence on the axis on singapore axis km 22, 02-12..02-15 (j_axis_formations row 33); support: stated obs within 24 h/15 km; weakened x1 (inherited date / coarse place)",enemy_inference,att,The Japanese,the western front of the Southern area,22,
+pra08.jsonl:237,prasad,6586;6590,1942-02-14,alexandra,singapore,J_18DIV,J_5DIV;J_IGD,div,l,"stated J_18DIV observation within 24 h and 6 km; division-level evidence on the axis on singapore axis km 22, 02-12..02-15 (j_axis_formations row 33); support: stated obs within 24 h/15 km",enemy_inference,att,the Japanese,the Alexandra Hospital area,22,
+pra08.jsonl:239,prasad,6586;6592,1942-02-14,,,,,,,,enemy_inference,att,the Japanese,,,remote fire (arty/air/mortar): the firer is not at the target
+pra08.jsonl:243,prasad,6586;6595,1942-02-14,mount_pleasant,trunk,,J_18DIV;J_5DIV;J_IGD,,,,enemy_inference,def,parties of the Japanese,Mount Pleasant Road,954,"ambiguous: 3 divisions share this axis/date (rows 26,27,28,29)"
+pra08.jsonl:258,prasad,6620,1942-02-15,,,,,,,,enemy_inference,att,The Japanese,,,remote fire (arty/air/mortar): the firer is not at the target
+pra08.jsonl:259,prasad,6621,1942-02-15,,,,,,,,enemy_inference,u,the Japanese,,,no usable place: place not in gazetteer
+pra08.jsonl:265,prasad,6625,1942-02-15,,,,,,,,enemy_inference,att,The Japanese,,,no usable place: no place named
+pra08.jsonl:278,prasad,6676,1942-02-15,kampong_eunos,singapore,J_IGD,J_18DIV;J_5DIV,div,l,"stated J_IGD observation within 24 h and 6 km; division-level evidence on the axis on singapore axis km 25, 02-13..02-15 (j_axis_formations row 45); support: stated obs within 24 h/15 km",enemy_inference,u,the Japanese,Kampong Eunos,25,
+wgm01.jsonl:43,wig07,97;102;103,1941-12-08,,,,,,,,enemy_inference,att,Japanese troops,,,remote fire (arty/air/mortar): the firer is not at the target
+wgm01.jsonl:44,wig07,102;103,1941-12-08,,,,,,,,enemy_inference,u,Japanese troops,,,no usable place: vague or no place named
+wgm01.jsonl:153,wig08,33;45,1941-12-08,,,,,,,,enemy_inference,u,enemy,,,"no usable place: generic place, no context"
+wgm01.jsonl:194,wig08,125;129;130,1941-12-09,,,,,,,,enemy_inference,att,the enemy,,,no usable place: vague or no place named
+wgm01.jsonl:225,wig08,230,1941-12-10,,,,,,,,enemy_inference,u,the Japanese,,,no usable place: mv without destination
+wgm01.jsonl:257,wig08,272,1941-12-11,changlun,trunk,J_5DIV,,div,h,"division-level evidence on the axis on trunk axis km 24, 12-08..12-16 (j_axis_formations row 12); support: stated obs within 24 h/15 km",enemy_inference,att,the Japanese,Changlun,24,
+wgm01.jsonl:275,wig08,299;301,1941-12-12,,trunk,J_5DIV,,div,m,"division-level evidence on the axis on trunk axis km 62, 12-08..12-16 (j_axis_formations row 12); weakened x1 (inherited date / coarse place)",enemy_inference,att,the Japanese,the main road,62,
+wgm01.jsonl:277,wig08,304;305,1941-12-11,ledge,kroh,J_42INF,J_5DIV,det,l,"only J formation on the axis on kroh axis km 132, 12-08..12-26 (j_axis_formations row 9); weakened x1 (inherited date / coarse place)",enemy_inference,att,the Japanese,The Ledge,132,
+wgm02.jsonl:14,wig09,9;10,1941-12-12,machang,kelantan,J_56INF,J_18DIV,det,m,"only J formation on the axis on kelantan axis km 61, 12-08..12-27 (j_axis_formations row 1)",enemy_inference,att,The Japanese,Machang,61,
+wgm02.jsonl:26,wig09,76,1941-12-12,kroh,kroh,J_42INF,J_5DIV,det,m,"only J formation on the axis on kroh axis km 154, 12-08..12-26 (j_axis_formations row 9)",enemy_inference,att,the Japanese,the Kroh front,154,
+wgm02.jsonl:27,wig09,76;77,1941-12-12,,,,,,,,enemy_inference,att,the Japanese,,,remote fire (arty/air/mortar): the firer is not at the target
+wgm02.jsonl:54,wig09,114,1941-12-13,,,,,,,,enemy_inference,att,Japanese troops,,,no usable place: vague or no place named
+wgm02.jsonl:72,wig09,144;145,1941-12-15,,,,,,,,enemy_inference,att,the Japanese,,,no usable place: unit name in place slot
+wgm02.jsonl:75,wig09,148;149,1941-12-15,,,,,,,,enemy_inference,att,The enemy,,,no usable place: no place named
+wgm02.jsonl:95,wig09,183;184;185,1941-12-16,batu_pekaka,,,,,,,enemy_inference,att,the enemy,the Batu Pekaka bridge,,place is more than 15 km from every front axis
+wgm02.jsonl:100,wig09,187;191;192;193;194;195,1941-12-17,,,,,,,,enemy_inference,att,the Japanese,,,remote fire (arty/air/mortar): the firer is not at the target
+wgm02.jsonl:128,wig09,278;279,1941-12-20,,,,,,,,enemy_inference,att,Japanese,,,no usable place: vague or no place named
+wgm02.jsonl:129,wig09,279,1941-12-20,,,,,,,,enemy_inference,att,the Japanese,,,no usable place: no place named
+wgm02.jsonl:131,wig09,281;282,1941-12-20,,,,,,,,enemy_inference,att,the Japanese,,,no usable place: no place named
+wgm02.jsonl:135,wig09,284,1941-12-21,,,,,,,,enemy_inference,att,the enemy,,,no usable place: no place named
+wgm02.jsonl:137,wig09,284;286;287,1941-12-21,,,,,,,,enemy_inference,att,the enemy,,,no usable place: no place named
+wgm02.jsonl:141,wig09,297,1941-12-20,selama,,,,,,,enemy_inference,att,Japanese,Selama,,place is more than 15 km from every front axis
+wgm02.jsonl:170,wig09,376,1941-12-15,victoria_point,,,,,,,enemy_inference,u,Japanese troops,the airfield at Victoria Point,,place is more than 15 km from every front axis
+wgm03.jsonl:1,wig10,352;353,1941-12-26,chemor,trunk,,J_5DIV;J_IGD,,,,enemy_inference,att,The Japanese,Chemor,318,"ambiguous: 2 divisions share this axis/date (rows 14,15)"
+wgm03.jsonl:34,wig10,443;444;445,1942-01-01,,,,,,,,enemy_inference,att,The Japanese,,,remote fire (arty/air/mortar): the firer is not at the target
+wgm03.jsonl:47,wig10,457,1942-01-02,kampar_position,trunk,J_5DIV,,div,m,"division-level evidence on the axis on trunk axis km 371, 12-28..01-06 (j_axis_formations row 17)",enemy_inference,att,The Japanese,the Kampar position,371,
+wgm03.jsonl:65,wig10,527,1941-12-30,kuantan,east_coast,J_56INF,J_18DIV,det,h,"only J formation on the axis on east_coast axis km 0, 12-22..01-03 (j_axis_formations row 46); support: stated obs within 24 h/15 km",enemy_inference,u,The Japanese,Kuantan,0,
+wgm03.jsonl:66,wig10,527,1941-12-30,,,,,,,,enemy_inference,att,The Japanese,,,remote fire (arty/air/mortar): the firer is not at the target
+wgm03.jsonl:72,wig10,531,1941-12-31,,trunk,J_5DIV,,div,l,"division-level evidence on the axis on trunk axis km 370, 12-28..01-06 (j_axis_formations row 17); support: stated obs within 24 h/15 km; weakened x2 (inherited date / coarse place)",enemy_inference,att,The Japanese,the airfield,370,
+wgm03.jsonl:90,wig10,552,1942-01-04,sungei_selangor,,,,,,,enemy_inference,u,Japanese troops,the north bank of the Sungei Selangor,,place is more than 15 km from every front axis
+wgm03.jsonl:118,wig10,583,1942-01-06,ms_perak_61,trunk,J_TKBN5,,bn,m,"the only Japanese armour on file for this axis on trunk axis km 428, 12-11..01-31 (j_axis_formations row 40); support: stated obs within 24 h/15 km",enemy_inference,att,The column,Milestone 61,428,
+wgm03.jsonl:133,wig10,604;605,1942-01-07,,,,,,,,enemy_inference,att,the column,,,no usable place: vague or no place named
+wgm03.jsonl:135,wig10,607,1942-01-07,,,,,,,,enemy_inference,u,the Japanese,,,"no usable place: generic place, no context"
+wgm04.jsonl:28,wig11,245;246,1942-01-10,kajang,trunk,J_4GDS,J_IGD;J_5DIV,regt,l,"context: J_II_4GDS named in wig11:245; only J formation on the axis on trunk axis km 577, 01-10..01-14 (j_axis_formations row 20)",enemy_inference,u,It,Kajang,577,
+wgm04.jsonl:31,wig11,273,1942-01-11,kuala_lumpur,pahang,J_5DIV,J_IGD,div,l,"stated J_5DIV observation within 24 h and 6 km; division-level evidence on the axis on pahang axis km 256, 01-08..01-13 (j_axis_formations row 43); support: stated obs within 24 h/15 km",enemy_inference,u,Enemy troops,Kuala Lumpur,256,
+wgm04.jsonl:81,wig11,429;430,1942-01-14,gemencheh,trunk,J_5DIV,,div,m,"division-level evidence on the axis on trunk axis km 708, 01-12..01-19 (j_axis_formations row 21); support: stated obs within 24 h/15 km",enemy_inference,u,a column of blithely chattering Japanese push cyclists,the Gemencheh bridge,708,
+wgm04.jsonl:90,wig11,492,1942-01-16,,,,,,,,enemy_inference,att,parties of Japanese,,,no usable place: no place named
+wgm04.jsonl:92,wig11,503;522,1942-01-14,,trunk,J_5DIV,,div,l,"division-level evidence on the axis on trunk axis km 708, 01-12..01-19 (j_axis_formations row 21); support: stated obs within 24 h/15 km; weakened x1 (inherited date / coarse place)",enemy_inference,by,the Japanese,bridge,708,
+wgm04.jsonl:108,wig11,545;549;550;551,1942-01-15,,,,,,,,enemy_inference,def,the Japanese,,,no usable place: no place named
+wgm04.jsonl:164,wig12,30,1942-01-15,,,,,,,,enemy_inference,u,Japanese troops,,,no usable place: vague or no place named
+wgm04.jsonl:165,wig12,30;31,1942-01-15,,,,,,,,enemy_inference,def,Japanese troops,,,no usable place: vague or no place named
+wgm04.jsonl:168,wig12,37,1942-01-16,,,,,,,,enemy_inference,u,enemy troops,,,no usable place: mv without destination
+wgm04.jsonl:169,wig12,32;58,1942-01-16,muar,coast,J_IGD,,div,h,"division-level evidence on the axis on coast axis km 272, 01-14..01-31 (j_axis_formations row 38); support: stated obs within 24 h/15 km",enemy_inference,att,Japanese,east of Muar,272,
+wgm04.jsonl:171,wig12,33;58,1942-01-16,,,,,,,,enemy_inference,att,a company of Japanese,,,no usable place: vague or no place named
+wgm04.jsonl:192,wig12,88,1942-01-16,batu_pahat,coast,J_IGD,,div,h,"division-level evidence on the axis on coast axis km 334, 01-14..01-31 (j_axis_formations row 38); support: stated obs within 24 h/15 km",enemy_inference,u,Japanese,south-west of the town of Batu Pahat,334,
+wgm05.jsonl:10,wig12,112;113;114;115;116,1942-01-17,,,,,,,,enemy_inference,att,Japanese,,,remote fire (arty/air/mortar): the firer is not at the target
+wgm05.jsonl:20,wig12,149;150;151,1942-01-18,,,,,,,,enemy_inference,att,Japanese,,,no usable place: no place named
+wgm05.jsonl:50,wig12,238;239,1942-01-16,,,,,,,,enemy_inference,by,The Japanese,,,no usable place: vague or no place named
+wgm05.jsonl:51,wig12,238;239,1942-01-16,,trunk,J_5DIV,,div,m,"division-level evidence on the axis on trunk axis km 718, 01-12..01-19, 01-15..01-27 (j_axis_formations row 21,22); support: stated obs within 24 h/15 km; weakened x1 (inherited date / coarse place)",enemy_inference,by,The Japanese,the trunk road,718,
+wgm05.jsonl:52,wig12,239;240,1942-01-17,,,,,,,,enemy_inference,att,the Japanese,,,no usable place: vague or no place named
+wgm05.jsonl:83,wig12,344,1942-01-19,,,,,,,,enemy_inference,u,Japanese,,,record does not place a unit
+wgm05.jsonl:90,wig12,361,1942-01-19,,,,,,,,enemy_inference,att,the Japanese,,,remote fire (arty/air/mortar): the firer is not at the target
+wgm05.jsonl:91,wig12,363,1942-01-18,,,,,,,,enemy_inference,def,Japanese,,,no usable place: vague or no place named
+wgm05.jsonl:100,wig12,384,1942-01-19,,,,,,,,enemy_inference,att,the enemy,,,no usable place: vague or no place named
+wgm05.jsonl:114,wig12,415,1942-01-19,bukit_pelandok,coast,J_IGD,,div,h,"division-level evidence on the axis on coast axis km 310, 01-14..01-31 (j_axis_formations row 38); support: stated obs within 24 h/15 km",enemy_inference,att,Japanese,the Bukit Pelandok defile,310,
+wgm05.jsonl:117,wig12,420;421,1942-01-19,buloh_kasap,trunk,J_5DIV,,div,h,"division-level evidence on the axis on trunk axis km 740, 01-12..01-19, 01-15..01-27 (j_axis_formations row 21,22); support: stated obs within 24 h/15 km",enemy_inference,att,a party of Japanese,the Sungei Muar at Buloh Kasap,740,
+wgm05.jsonl:128,wig12,428,1942-01-20,,,,,,,,enemy_inference,att,Japanese,,,no usable place: vague or no place named
+wgm05.jsonl:145,wig12,454;467;468,1942-01-20,,,,,,,,enemy_inference,att,Japanese,,,no usable place: vague or no place named
+wgm05.jsonl:147,wig12,481;484,1942-01-20,,,,,,,,enemy_inference,def,the Japanese,,,no usable place: no place named
+wgm05.jsonl:149,wig12,486,1942-01-20,,,,,,,,enemy_inference,def,the Japanese,,,no usable place: no place named
+wgm05.jsonl:155,wig12,512;513,1942-01-20,,,,,,,,enemy_inference,att,the Japanese,,,no usable place: vague or no place named
+wgm05.jsonl:165,wig12,553;560,1942-01-20,,,,,,,,enemy_inference,def,the Japanese,,,no usable place: no place named
+wgm05.jsonl:169,wig12,591,1942-01-20,parit_sulong,coast,J_IGD,,div,h,"division-level evidence on the axis on coast axis km 308, 01-14..01-31 (j_axis_formations row 38); support: stated obs within 24 h/15 km",enemy_inference,u,Japanese,Parit Sulong,308,
+wgm05.jsonl:193,wig12,662;664,1942-01-21,,,,,,,,enemy_inference,def,Japanese,,,no usable place: place not in gazetteer
+wgm05.jsonl:207,wig12,724,1942-01-22,,,,,,,,enemy_inference,att,Japanese,,,remote fire (arty/air/mortar): the firer is not at the target
+wgm06.jsonl:20,wig13,16;22,1942-01-15,endau,east_coast,J_55INF,J_18DIV,det,m,"only J formation on the axis on east_coast axis km 128, 01-11..02-01 (j_axis_formations row 5); support: stated obs within 24 h/15 km",enemy_inference,def,a party of Japanese riding bicycles,eight miles north of the Sungei Endau,128,
+wgm06.jsonl:39,wig13,37;38;39;46,1942-01-21,sungei_mersing,east_coast,J_55INF,J_18DIV,det,m,"only J formation on the axis on east_coast axis km 172, 01-11..02-01 (j_axis_formations row 5); support: stated obs within 24 h/15 km",enemy_inference,def,a party of Japanese,the north bank of the Sungei Mersing,172,
+wgm06.jsonl:42,wig13,48;49;50;51,1942-01-22,,,,,,,,enemy_inference,att,a company of Japanese,,,remote fire (arty/air/mortar): the firer is not at the target
+wgm06.jsonl:43,wig13,51,1942-01-22,,,,,,,,enemy_inference,u,the rest of the enemy force,,,no usable place: mv without destination
+wgm06.jsonl:74,wig13,191,1942-01-23,,trunk,J_5DIV,,div,m,"division-level evidence on the axis on trunk axis km 822, 01-15..01-27 (j_axis_formations row 22); support: stated obs within 24 h/15 km; weakened x1 (inherited date / coarse place)",enemy_inference,att,the enemy,the main road,822,
+wgm06.jsonl:127,wig13,283,1942-01-25,senggarang,coast,J_IGD,,div,h,"division-level evidence on the axis on coast axis km 352, 01-14..01-31, 01-22..02-10 (j_axis_formations row 38,39); support: stated obs within 24 h/15 km",enemy_inference,u,an enemy force (presumably Nishimura 's I/4th Battalion),Senggarang,352,
+wgm06.jsonl:166,wig13,316;317;318,1942-01-25,,,,,,,,enemy_inference,def,the Japanese,,,no usable place: no place named
+wgm06.jsonl:180,wig13,368,1942-01-25,,,,,,,,enemy_inference,att,the Japanese,,,no usable place: vague or no place named
+wgm06.jsonl:183,wig13,370;371,1942-01-25,,,,,,,,enemy_inference,att,the enemy,,,no usable place: vague or no place named
+wgm06.jsonl:185,wig13,383;385,1942-01-25,,,,,,,,enemy_inference,att,Japanese,,,remote fire (arty/air/mortar): the firer is not at the target
+wgm07.jsonl:8,wig13,397,1942-01-26,,,,,,,,enemy_inference,u,the enemy,,,no usable place: vague or no place named
+wgm07.jsonl:18,wig13,424,1942-01-26,rengit,coast,J_IGD,,div,h,"division-level evidence on the axis on coast axis km 362, 01-14..01-31, 01-22..02-10 (j_axis_formations row 38,39); support: stated obs within 24 h/15 km",enemy_inference,u,the Japanese,Rengit,362,
+wgm07.jsonl:57,wig13,505,1942-01-27,,,,,,,,enemy_inference,att,the enemy,,,no usable place: no place named
+wgm07.jsonl:67,wig13,525,1942-01-29,jemaluang,east_coast,J_55INF,J_18DIV,det,m,"only J formation on the axis on east_coast axis km 193, 01-11..02-01 (j_axis_formations row 5)",enemy_inference,u,the Japanese,Jemaluang,193,
+wgm07.jsonl:116,wig13,648,1942-01-28,,,,,,,,enemy_inference,u,enemy troops,,,no usable place: relative to a unit with no recent position
+wgm07.jsonl:121,wig13,663,1942-01-28,,,,,,,,enemy_inference,u,the enemy,,,no usable place: vague or no place named
+wgm07.jsonl:125,wig13,671,1942-01-28,layang_layang,kluang,,J_18DIV;J_5DIV,,,,enemy_inference,def,Japanese troops,Layang Layang station,122,"ambiguous: 2 divisions share this axis/date (rows 7,8)"
+wgm07.jsonl:131,wig13,686;687;692;693,1942-01-28,,,,,,,,enemy_inference,att,the Japanese,,,remote fire (arty/air/mortar): the firer is not at the target
+wgm07.jsonl:135,wig13,698;710;711;712;715,1942-01-28,,,,,,,,enemy_inference,def,Japanese troops,,,no usable place: vague or no place named
+wgm07.jsonl:141,wig13,720;721;722;723,1942-01-28,,,,,,,,enemy_inference,def,the Japanese,,,no usable place: vague or no place named
+wgm07.jsonl:152,wig13,752;754;755;756;757;771,1942-01-29,,,,,,,,enemy_inference,att,The Japanese,,,remote fire (arty/air/mortar): the firer is not at the target
+wgm07.jsonl:154,wig13,758;767,1942-01-29,,,,,,,,enemy_inference,u,Japanese,,,record does not place a unit
+wgm07.jsonl:166,wig13,812,1942-01-30,,,,,,,,enemy_inference,def,a party of Japanese,,,no usable place: unit name in place slot
+wgm07.jsonl:197,wig14,3,1942-01-31,,,,,,,,enemy_inference,u,the enemy,,,no usable place: place not in gazetteer
+wgm08.jsonl:150,wig14,528,1942-02-05,,,,,,,,enemy_inference,att,the Japanese,,,remote fire (arty/air/mortar): the firer is not at the target
+wgm08.jsonl:151,wig14,528;529,1942-02-05,,,,,,,,enemy_inference,att,the Japanese,,,remote fire (arty/air/mortar): the firer is not at the target
+wgm08.jsonl:164,wig14,562,1942-02-07,pulau_ubin,,,,,,,enemy_inference,u,Japanese troops,Ubin Island,,place is more than 15 km from every front axis
+wgm08.jsonl:165,wig14,564;565,1942-02-07,,,,,,,,enemy_inference,u,Japanese troops,,,no usable place: vague or no place named
+wgm09.jsonl:25,wig15,43,1942-02-08,,,,,,,,enemy_inference,u,the enemy,,,record does not place a unit
+wgm09.jsonl:27,wig15,111;112;113,1942-02-08,sungei_sarimbun,singapore,J_5DIV,J_18DIV,div,l,"stated J_5DIV observation within 24 h and 6 km; division-level evidence on the axis on singapore axis km 2, 02-08..02-09 (j_axis_formations row 30); support: stated obs within 24 h/15 km",enemy_inference,att,Japanese,the Sungei Sarimbun,2,
+wgm09.jsonl:35,wig15,146;148;149;150,1942-02-08,,,,,,,,enemy_inference,att,Japanese,,,remote fire (arty/air/mortar): the firer is not at the target
+wgm09.jsonl:41,wig15,160,1942-02-09,,,,,,,,enemy_inference,u,Japanese,,,record does not place a unit
+wgm09.jsonl:43,wig15,163;181;182;183,1942-02-08,,,,,,,,enemy_inference,att,the Japanese,,,no usable place: vague or no place named
+wgm09.jsonl:52,wig15,192;193,1942-02-09,,,,,,,,enemy_inference,att,The Japanese,,,no usable place: no place named
+wgm09.jsonl:70,wig15,247;250;251,1942-02-09,,,,,,,,enemy_inference,att,the Japanese,,,no usable place: vague or no place named
+wgm09.jsonl:75,wig15,256;257,1942-02-09,,,,,,,,enemy_inference,att,The Japanese,,,no usable place: no place named
+wgm09.jsonl:92,wig15,311;312,1942-02-08,,,,,,,,enemy_inference,att,the Japanese,,,remote fire (arty/air/mortar): the firer is not at the target
+wgm09.jsonl:104,wig15,347;348,1942-02-09,,,,,,,,enemy_inference,att,the Japanese,,,no usable place: no place named
+wgm09.jsonl:116,wig15,372,1942-02-09,,,,,,,,enemy_inference,att,the Japanese,,,no usable place: vague or no place named
+wgm09.jsonl:119,wig15,377;378,1942-02-09,,,,,,,,enemy_inference,def,the Japanese,,,no usable place: vague or no place named
+wgm09.jsonl:127,wig15,402;403,1942-02-09,,,,,,,,enemy_inference,def,the Japanese,,,no usable place: vague or no place named
+wgm09.jsonl:137,wig15,412;423;424;425;426;427,1942-02-09,,,,,,,,enemy_inference,def,the enemy,,,no usable place: vague or no place named
+wgm09.jsonl:198,wig15,544,1942-02-09,,,,,,,,enemy_inference,u,the Japanese,,,record does not place a unit
+wgm10.jsonl:35,wig15,644,1942-02-09,,,,,,,,enemy_inference,u,Japanese,,,no usable place: vague or no place named
+wgm10.jsonl:95,wig16,108,1942-02-10,choa_chu_kang,singapore,J_18DIV,,div,m,"division-level evidence on the axis on singapore axis km 11, 02-08..02-12 (j_axis_formations row 31); support: stated obs within 24 h/15 km",enemy_inference,att,the Japanese,the Choa Chu Kang road,11,
+wgm10.jsonl:165,wig16,271,1942-02-10,,,,,,,,enemy_inference,u,enemy troops,,,record does not place a unit
+wgm10.jsonl:179,wig16,300,1942-02-10,bukit_timah,trunk,,J_18DIV;J_5DIV;J_IGD,,,,enemy_inference,u,the enemy,Bukit Timah,950,"ambiguous: 3 divisions share this axis/date (rows 26,27,28)"
+wgm11.jsonl:5,wig16,355,1942-02-11,,,,,,,,enemy_inference,att,Japanese troops,,,no usable place: no place named
+wgm11.jsonl:16,wig16,391;392,1942-02-11,,,,,,,,enemy_inference,att,Japanese,,,no usable place: place not in gazetteer
+wgm11.jsonl:19,wig16,395,1942-02-11,reformatory_road,singapore,J_18DIV,,div,m,"division-level evidence on the axis on singapore axis km 18, 02-08..02-12 (j_axis_formations row 31); support: stated obs within 24 h/15 km",enemy_inference,def,the enemy,Reformatory road,18,
+wgm11.jsonl:20,wig16,399,1942-02-11,reformatory_road,singapore,J_18DIV,,div,m,"division-level evidence on the axis on singapore axis km 18, 02-08..02-12 (j_axis_formations row 31); support: stated obs within 24 h/15 km",enemy_inference,def,The Japanese,Reformatory road,18,
+wgm11.jsonl:42,wig16,439,1942-02-11,,,,,,,,enemy_inference,att,Japanese,,,no usable place: no place named
+wgm11.jsonl:70,wig16,530;531,1942-02-11,,,,,,,,enemy_inference,att,Japanese troops,,,no usable place: no place named
+wgm11.jsonl:71,wig16,532,1942-02-11,,,,,,,,enemy_inference,att,the Japanese,,,remote fire (arty/air/mortar): the firer is not at the target
+wgm11.jsonl:90,wig16,569;580;582,1942-02-11,,,,,,,,enemy_inference,att,Japanese troops,,,no usable place: place not in gazetteer
+wgm11.jsonl:139,wig16,675,1942-02-12,,,,,,,,enemy_inference,att,Japanese,,,no usable place: no place named
+wgm11.jsonl:166,wig16,743,1942-02-12,holland_road,singapore,,J_18DIV;J_5DIV,,,,enemy_inference,def,enemy troops,Holland road just south of Racecourse village,21,"ambiguous: 2 divisions share this axis/date (rows 31,32,33)"
+wgm11.jsonl:170,wig16,751,1942-02-12,,,,,,,,enemy_inference,def,the enemy,,,no usable place: vague or no place named
+wgm11.jsonl:172,wig16,752;753,1942-02-12,ulu_pandan,trunk,,J_18DIV;J_5DIV;J_IGD,,,,enemy_inference,att,Japanese,a height between the road and Ulu Pandan IV,947,"ambiguous: 3 divisions share this axis/date (rows 26,27,28)"
+wgm11.jsonl:173,wig16,754;758;769,1942-02-12,,,,,,,,enemy_inference,att,Japanese,,,no usable place: no place named
+wgm11.jsonl:222,wig17,38,1942-02-13,pasir_panjang,trunk,J_18DIV,J_5DIV;J_IGD,div,l,"stated J_18DIV observation within 24 h and 6 km; division-level evidence on the axis on trunk axis km 951, 02-10..02-15 (j_axis_formations row 28); support: stated obs within 24 h/15 km; weakened x1 (inherited date / coarse place)",enemy_inference,u,The Japanese,Pasir Panjang III,951,
+wgm11.jsonl:223,wig17,38,1942-02-13,buona_vista,singapore,J_18DIV,J_5DIV;J_IGD,div,l,"stated J_18DIV observation within 24 h and 6 km; division-level evidence on the axis on singapore axis km 21, 02-12..02-15 (j_axis_formations row 33); support: stated obs within 24 h/15 km",enemy_inference,u,The Japanese,Buona Vista hill,21,
+wgm11.jsonl:224,wig17,38,1942-02-13,pasir_panjang,trunk,J_18DIV,J_5DIV;J_IGD,div,l,"stated J_18DIV observation within 24 h and 6 km; division-level evidence on the axis on trunk axis km 951, 02-10..02-15 (j_axis_formations row 28); support: stated obs within 24 h/15 km",enemy_inference,u,The Japanese,the Pasir Panjang road,951,
+wgm11.jsonl:227,wig17,46,1942-02-13,,,,,,,,enemy_inference,att,the Japanese,,,no usable place: place not in gazetteer
+wgm12.jsonl:1,wig17,46,1942-02-13,,,,,,,,enemy_inference,att,the Japanese,,,no usable place: place not in gazetteer
+wgm12.jsonl:9,wig17,86,1942-02-13,,,,,,,,enemy_inference,u,The Japanese,,,no usable place: vague or no place named
+wgm12.jsonl:13,wig17,141;142,1942-02-14,,,,,,,,enemy_inference,att,the enemy,,,no usable place: unit name in place slot
+wgm12.jsonl:15,wig17,141;142,1942-02-14,sime_road,trunk,J_TKBN5,,bn,m,"the only Japanese armour on file for this axis on trunk axis km 953, 02-10..02-15 (j_axis_formations row 41); support: stated obs within 24 h/15 km",enemy_inference,att,the enemy,Sime road,953,
+wgm12.jsonl:16,wig17,141;143;144,1942-02-14,western_area,singapore,,J_18DIV;J_5DIV,,,,enemy_inference,att,the Japanese,the south-western area of the city,7,"ambiguous: 2 divisions share this axis/date (rows 32,33)"
+wgm12.jsonl:19,wig17,141;143;144,1942-02-14,western_area,singapore,J_TKBN5,,bn,l,"the only Japanese armour on file for this axis on singapore axis km 7, 02-10..02-15 (j_axis_formations row 42); support: stated obs within 24 h/15 km; weakened x1 (inherited date / coarse place)",enemy_inference,att,the Japanese,the south-western area of the city,7,
+wgm12.jsonl:22,wig17,157,1942-02-14,alexandra,singapore,J_18DIV,J_5DIV;J_IGD,div,l,"stated J_18DIV observation within 24 h and 6 km; division-level evidence on the axis on singapore axis km 22, 02-12..02-15 (j_axis_formations row 33); support: stated obs within 24 h/15 km; weakened x1 (inherited date / coarse place)",enemy_inference,u,Japanese troops,the Alexandra military hospital,22,
+wgm12.jsonl:28,wig17,203,1942-02-14,macritchie_reservoir,trunk,J_IGD,J_18DIV;J_5DIV,div,l,"stated J_IGD observation within 24 h and 6 km; division-level evidence on the axis on trunk axis km 953, 02-08..02-15, 02-13..02-15 (j_axis_formations row 26,29); support: stated obs within 24 h/15 km; weakened x1 (inherited date / coarse place)",enemy_inference,u,the Japanese,the reservoirs,953,
+jmb02.jsonl:42,jm107,431,1941-12-22,kuantan,east_coast,J_56INF,J_18DIV,det,h,"only J formation on the axis on east_coast axis km 0, 12-22..01-03 (j_axis_formations row 46); support: stated obs within 24 h/15 km",enemy_inference,u,the main body,Kuantan,0,
+jmb02.jsonl:164,jm107,533,1942-01-08,,,,,,,,enemy_inference,u,it,,,no usable place: mv without destination
+fix01.jsonl:1,perc,1613,1941-12-21,kota_tampan,kroh,J_42INF,J_5DIV,det,l,"only J formation on the axis on kroh axis km 247, 12-08..12-26 (j_axis_formations row 9); support: stated obs within 24 h/15 km; weakened x1 (inherited date / coarse place)",enemy_inference,att,the enemy,the Durian Causeway (MS 18/19),247,
+fix01.jsonl:3,kirby1,7016,1942-02-13,pasir_panjang,trunk,J_18DIV,J_5DIV;J_IGD,div,l,"context: J_56INF named in kirby1:7015; division-level evidence on the axis on trunk axis km 951, 02-10..02-15 (j_axis_formations row 28); support: stated obs within 24 h/15 km",enemy_inference,u,the enemy,the Gap (Pasir Panjang Ridge),951,
+fix01.jsonl:4,perc,3497,1942-02-13,pasir_panjang,trunk,J_18DIV,J_5DIV;J_IGD,div,l,"context: J_18DIV named in perc:3495; division-level evidence on the axis on trunk axis km 951, 02-10..02-15 (j_axis_formations row 28); support: stated obs within 24 h/15 km",enemy_inference,u,the enemy,the Gap (Pasir Panjang Ridge),951,
+fix01.jsonl:6,prasad,5216,1942-01-21,batu_pahat,coast,J_IGD,,div,m,"division-level evidence on the axis on coast axis km 325, 01-14..01-31 (j_axis_formations row 38); support: stated obs within 24 h/15 km; weakened x1 (inherited date / coarse place)",enemy_inference,u,the Japanese,Milestone 71 (Ayer Hitam road NE of Batu Pahat),325,
+fix01.jsonl:7,prasad,5217,1942-01-22,batu_pahat,coast,J_IGD,,div,m,"division-level evidence on the axis on coast axis km 325, 01-14..01-31, 01-22..02-10 (j_axis_formations row 38,39); support: stated obs within 24 h/15 km; weakened x1 (inherited date / coarse place)",enemy_inference,def,the Japanese,Milestone 71 (Ayer Hitam road NE of Batu Pahat),325,
+fix01.jsonl:8,prasad,5218,1942-01-22,batu_pahat,coast,J_IGD,,div,m,"division-level evidence on the axis on coast axis km 325, 01-14..01-31 (j_axis_formations row 38); support: stated obs within 24 h/15 km; weakened x1 (inherited date / coarse place)",enemy_inference,u,the Japanese,Milestone 72 (Ayer Hitam road NE of Batu Pahat),325,
+fix01.jsonl:9,prasad,5219,1942-01-23,batu_pahat,coast,J_IGD,,div,m,"division-level evidence on the axis on coast axis km 325, 01-14..01-31 (j_axis_formations row 38); support: stated obs within 24 h/15 km; weakened x1 (inherited date / coarse place)",enemy_inference,def,the Japanese,Milestone 72 (Ayer Hitam road NE of Batu Pahat),325,
+fix01.jsonl:10,kirby1,5473;5474,1942-01-23,batu_pahat,coast,J_IGD,,div,m,"division-level evidence on the axis on coast axis km 325, 01-14..01-31 (j_axis_formations row 38); support: stated obs within 24 h/15 km; weakened x1 (inherited date / coarse place)",enemy_inference,def,the Japanese,Milestone 72 (Ayer Hitam road NE of Batu Pahat),325,
+fix01.jsonl:12,prasad,5453;5454;5455;5458;5459,1942-01-27,,,,,,,,enemy_inference,att,the Japanese,,,remote fire (arty/air/mortar): the firer is not at the target

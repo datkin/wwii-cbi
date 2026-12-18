@@ -3,7 +3,7 @@
 # Coordinates typed here are modern reference positions from general knowledge; fetch_wiki.py cross-checks them against Wikipedia where a wiki title is given.
 ;Alor Star;Alor Setar|Alor Staar|ALOR STAR;town;6.1210;100.3680;1500;Alor Setar;state capital of Kedah
 ;Jitra;S. Jitra|Jitra position|Jitra line|Jitra town;town;6.2640;100.4210;1000;Jitra;
-;Changlun;Changloon|Chanloon|Chongdong|Chondong|Changlun town;town;6.4260;100.4310;1500;Changlun;
+;Changlun;Changloon|Chanloon|Changlun town;town;6.4260;100.4310;1500;Changlun;
 ;Kodiang;Kodiang road|Kodiang town;town;6.3330;100.3000;1500;Kodiang;
 ;Padang Besar;Padang Bezar;town;6.6580;100.3200;1500;Padang Besar, Perlis;Siamese frontier railway/road post
 ;Kangar;;town;6.4400;100.2000;1500;Kangar;
@@ -33,7 +33,7 @@
 ;Prai;;town;5.3800;100.3900;2000;;
 ;Nibong Tebal;;town;5.1670;100.4780;2000;Nibong Tebal;
 ;Sungei Krian;River Krian|Krian River|Krian|S. Krian|R. Krian;river;5.1600;100.5300;5000;Krian River;Perak/Province Wellesley boundary
-;Kubang Krian;;kampong;5.1600;100.5000;4000;;
+;Kubang Krian;Kubang Kerian;kampong;6.115;102.285;3000;;Kelantan, Kota Bharu district (Kirby/Prasad 8-9 Dec 1941); was typed at 5.16,100.50 (Perak) = 200 km out; conflicts_resolved.md
 ;Parit Buntar;;town;5.1230;100.4950;2000;Parit Buntar;
 ;Bagan Serai;Began Serai|Bagan Sarai;town;5.0100;100.5360;2000;Bagan Serai;
 ;Taiping;Taiping town|Taiping area;town;4.8500;100.7400;1500;Taiping, Perak;
@@ -287,8 +287,8 @@
 ;Kuantan;KUATAN;town;3.810;103.330;2000;;
 ;Lawin;Lawin corner|Lawin area;kampong;4.776;100.905;2500;;Perak, W of Kuala Kangsar (HIND 'Lawin R.S.')
 ;Jerlun;;kampong;6.200;100.240;5000;Jerlun;Kedah
-;Kedai Lalat;Kedai Lalat road;kampong;6.210;100.410;4000;;Kedah, Jitra line
-;Sungei Raja Gali;Sungei Raja Gali bridge|Sungei Raja Gali beach|Sungei Raja Gali line|S. Raja Gali;river;6.215;100.400;5000;;Kedah, Jitra line; location approximate
+;Kedai Lalat;Kedai Lalat road;kampong;6.110;102.240;6000;;Kelantan, W/SW edge of Kota Bharu (8 Bde line Kedai Lalat-Sungei Raja Gali covering Kota Bharu, Prasad 2789); was typed in Kedah (Jitra line); position approximate
+;Sungei Raja Gali;Sungei Raja Gali bridge|Sungei Raja Gali beach|Sungei Raja Gali line|S. Raja Gali;river;6.170;102.270;6000;;Kelantan, NE of Kota Bharu on the Badang/Pengkalan Chepa side (Prasad 2806-2818); was typed in Kedah (Jitra line); position approximate
 ;Bedong;;town;5.668;100.533;2500;Bedong;
 ;Kuala Nerang;;town;6.263;100.612;2500;Kuala Nerang;
 ;Padang Terap;Sungei Padang Terap|River Padang Terap|Terap river;area;6.250;100.600;10000;Padang Terap District;
@@ -381,3 +381,4 @@
 ;Tumpat;TONBATTO|TONBAWATTO;town;6.2;102.17;1000;;JM-54 TONBATTO = Tumpat, Kelantan (supply point 11 Dec); HIND label read this pass
 ;Hat Yai;HAJIYAI|Haadyai;town;7.0086;100.4747;3000;;JM-54 HAJIYAI (railway station)
 ;Tanah Merah Airfield;TANOMERA airfield|Tanah Merah aerodrome;airfield;5.824;102.218;1500;;HIND 'Airfield' near Kg Labok, SE of Tanah Merah (read this pass)
+;Chondong;Chongdong|Chondong camp;kampong;5.940;102.260;4000;;Kelantan, S of Ketereh (M.S. 12) on the Kuala Krai road: 8 Bde reserve/HQ, Hyderabads "some 12 miles South of Kota Bharu covering the camp at Chondong" (perc 1199, Prasad 2645); was merged into Changlun (Kedah) = 200 km out; position approximate

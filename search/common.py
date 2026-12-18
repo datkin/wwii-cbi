@@ -48,8 +48,33 @@ def _mk(y, m, d):
     return v if WIN_LO <= v <= WIN_HI else None
 
 
+_OCR_D = {"l": "1", "I": "1", "i": "1", "r": "1", "j": "3", "J": "3", "t": "1", "o": "0", "O": "0", "g": "9", "G": "9", "z": "2", "Z": "2"}
+_OCR_TOK = re.compile(r"(?<![\w/])([rIiltjJ2-3]?[rIiltOoGgZz0-9])(st|nd|rd|th)\b")
+
+
+def fix_ocr_days(text):
+    """OCR-garbled ordinal days -> digits ('roth' 10th, 'rrth' 11th, 'r2th' 12th, 'gth' 9th, '2ist' 21st, 'joth' 10th, 'Ist' 1st). Only when the
+    result is a legal day with the matching suffix, so ordinary words are left alone."""
+    def sub(m):
+        tok, suf = m.group(1), m.group(2)
+        if tok.isdigit():
+            return m.group(0)
+        digs = "".join(_OCR_D.get(c, c) for c in tok)
+        if not digs.isdigit() or not 1 <= int(digs) <= 31 or digs[0] == "0":
+            return m.group(0)
+        v = int(digs)
+        want = "st" if v % 10 == 1 and v != 11 else "nd" if v % 10 == 2 and v != 12 else "rd" if v % 10 == 3 and v != 13 else "th"
+        return f"{v}{suf}" if suf == want else m.group(0)
+    return _OCR_TOK.sub(sub, text)
+
+
+def has_month(text):
+    return bool(RA.search(text) or RB.search(text))
+
+
 def parse_dates(text, ref=None):
     """Explicit dates in a sentence -> sorted list of date. `ref` = (lo, hi) dates used to place a bare 'the 15th'."""
+    text = fix_ocr_days(text)
     out = []
     for rx, mi in ((RA, 3), (RB, 1)):
         for m in rx.finditer(text):

@@ -67,6 +67,10 @@ def ocr_fix(t):
 # (regex, ids, conf, note, side) -- tried in order on the normalised (and OCR-repaired) string; first match wins.
 B = r"(?:indian |ind\.? )?(?:infantry |inf\.? )?(?:brigade|bde)"
 RULES = [
+    # cross-source conflict fixes (search/reports/conflicts_resolved.md): a regiment/battalion 'of the X Division' is that unit, not the division
+    (r"21st regiment of the 5th division", "J_21INF", "h", "Wigmore 234: 21st Inf Regt (5th Div) landed Singora 8 Jan; was resolved to the whole division, which conflicted with the divisional HQ at Slim", "J"),
+    (r"(?<![\w/])ii/4th battalion", "J_II_4GDS", "h", "II/4th Guards (Kokushi Det): the seaborne battalion landed near Port Swettenham 10 Jan (Wigmore 245); was resolved to the whole Guards Division", "J"),
+    (r"(?<![\w/])i/4th battalion", "J_I_4GDS", "h", "I/4th Guards (Nishimura's concealed battalion at Batu Pahat, Wigmore 241); was resolved to the whole Guards Division", "J"),
     # round 4: number collisions (see OOB_REPORT 'Collisions'); composites of Japanese divisions first
     (r"guards?,? (?:\[struck: division\] |division )?5th and 18th", "J_IGD;J_5DIV;J_18DIV", "m", "Guards, 5th and 18th Divisions (jma02 ord 691/692; 'Guard, Division' = Guards Division)", "J"),
     (r"(?<![\d/])5th and 18th div", "J_5DIV;J_18DIV", "h", "the two Japanese divisions of the main landing", "J"),
@@ -297,7 +301,7 @@ def collect(files):
 
 
 SUBHEAD = (r"^(?:(?:the|a|an|one|two|three|four|five|six|seven|eight|nine|ten|each|both|all|some|\d+|[a-d]|[a-d] (?:and|or) [a-d]|"
-           r"remaining|other|leading|forward|reserve|rear|left|right|small|main|whole|part|first|second|third|fourth|depleted|surviving|advance|advanced|"
+           r"remaining|other|leading|forward|reserve|rear|left|right|small|main|whole|part|first|second|third|fourth|depleted|surviving|advance|advanced|another|detached|"
            r"\w+-\w+|his|its|their|headquarters|remnants?|survivors?|elements?|balance|rest|remainder|body)\s+)*"
            r"(?:companies|company|coy|platoons?|squadrons?|troops?|batter(?:y|ies)|sections?|parties|party|elements?|elms?|detachments?|remnants?|remainder|rest|"
            r"balance|parts?|survivors?|headquarters|main body|main force|main strength|bodies|battalions?|regiments?|column|columns|guns|men|patrol)\b")
@@ -384,7 +388,8 @@ def classify(name, sides, ctxs):
                     break
                 if re.search(r"japanese|enemy", rest) and side in ("J", "C", ""):
                     r = ("J_GEN" if "japanese" in rest else "SIDE_GEN", "generic", "m", "sub-unit of the side"); sub = "1"; break
-    elif re.match(SUBHEAD, t) and r[1] not in ("person",) and re.match(r"^(?:\w+ ){0,3}(?:compan|coy|platoon|squadron|troop|batter|section|party|remnant|remainder|survivor|detachment of)", t):
+    elif re.match(SUBHEAD, t) and r[1] not in ("person",) and (re.match(r"^(?:\w+ ){0,3}(?:compan|coy|platoon|squadron|troop|batter|section|party|remnant|remainder|survivor|detachment of)", t)
+                                                                   or re.match(r"^(?:another|a|an|one|two|three|part of the|elements of the) (?:battalions?|regiments?) (?:of|from) ", t)):   # 'another battalion of the 28th Bde', 'a battalion from 11th Division' (conflict fixes)
         sub = "1"
     if r is not None:
         return rows + [("", "", "", r[0], r[1], r[2], r[3], sub)]

@@ -114,7 +114,6 @@ C_1_8PJB,C_15BDE,under_command,1942-01-05,,prasad:4628,h,
 C_1_8PJB,C_IIICORPS,part_of,1942-02-08,,reconstructed/oob_1942-02-08.csv,h,8 Feb snapshot; reforming; not fit for action
 C_215ATK,C_80ATK,part_of,1941-12-07,,gold kirby/prasad,m,parent at start (units.csv)
 C_215ATK,C_155FD,under_command,1941-12-14,,prasad:3486,m,
-C_21MTN,C_22BDE,attached,,,prasad:4370,l,undated record: not applied to state
 C_21MTN,C_8BDE,part_of,,,wig07:97,l,undated record: not applied to state
 C_21MTN,C_22MTN,part_of,1941-12-07,,kirby/app10_oob.md,h,parent at start (units.csv)
 C_225BG,C_AIRHQ,part_of,,,extract,l,parent at start (units.csv); start = first dated mention

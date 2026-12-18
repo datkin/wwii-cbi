@@ -29,27 +29,37 @@ def landed():
 
 
 def materialise(files):
+    """-> (files with superseded lines blanked, {batch: n lines superseded}).
+    Supplementary records (dirs named supp*) supersede batch lines through "supersedes <batch>:<line>" in their note. A supplementary record
+    with "x_drop": true only marks the old line bad: it supersedes its target and is itself blanked in a shadow copy of the supplementary file
+    (so no consumer ever sees it); extract/runs/supp-fix/ uses this."""
     sup = {}
+    drop = {}      # supplementary file -> its own x_drop lines
     for f in files:
         if "supp" not in os.path.basename(os.path.dirname(f)):
             continue
-        for ln in open(f):
+        for i, ln in enumerate(open(f), 1):
             if ln.strip():
                 try:
-                    note = json.loads(ln).get("note") or ""
+                    rec = json.loads(ln)
                 except ValueError:
                     continue
+                note = rec.get("note") or ""
                 for b, n in re.findall(r"supersedes (\w+):(\d+)", note):
                     sup.setdefault(b, set()).add(int(n))
+                if rec.get("x_drop"):
+                    drop.setdefault(f, set()).add(i)
     out = []
     for f in files:
         b = os.path.basename(f)[:-6]
-        if b in sup and "supp" not in os.path.basename(os.path.dirname(f)):
+        is_supp = "supp" in os.path.basename(os.path.dirname(f))
+        kill = (sup.get(b, set()) if not is_supp else set()) | drop.get(f, set())
+        if kill:
             os.makedirs(SHADOW, exist_ok=True)
             dst = os.path.join(SHADOW, b + ".jsonl")
             with open(f) as fi, open(dst, "w") as fo:
                 for i, ln in enumerate(fi, 1):
-                    fo.write("\n" if i in sup[b] else ln)
+                    fo.write("\n" if i in kill else ln)
             out.append(dst)
         else:
             out.append(f)

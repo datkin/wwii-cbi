@@ -1,38 +1,37 @@
 id,name,alt,kind,lat,lon,acc_m,method,src,n_refs
-singapore,Singapore,,town,1.29000,103.85000,5000,existing,"prototype gazetteer (modern coords, unchecked); town",203
+singapore,Singapore,,town,1.29000,103.85000,5000,existing,"prototype gazetteer (modern coords, unchecked); town",202
 kota_bharu,Kota Bharu,KOTA BHARU|Kotabharu|Kota-Bharu|Kota Bharu town|Kota Bharu airfield|Kota Bharu aerodrome|Kota Bahru|Kota Bahru aerodrome|Kota Bharu township|Kotah Bharu,town,6.13000,102.24000,2000,existing,"prototype gazetteer (modern coords, unchecked)",112
 singora,Singora,Songkhla|Songkla|SINGORA|Singora aerodrome|Singora Beach|SHIGORA|SHINGORA|SHIN-GORA|SONG-KHLA|SONGKHLA,town,7.20000,100.60000,3000,existing,"prototype gazetteer (modern coords, unchecked); Songkhla",100
-batu_pahat,Batu Pahat,Batu Pahat town|Bara Pahat|Batu Pahat area,town,1.83200,102.94500,1500,hind_tile,HIND 'Bandar Penggaram (Batu Pahat)',91
+batu_pahat,Batu Pahat,Batu Pahat town|Bara Pahat|Batu Pahat area,town,1.83200,102.94500,1500,hind_tile,HIND 'Bandar Penggaram (Batu Pahat)',97
 kuantan,Kuantan,KUANTAN|Kuantan town|Kuantan area|Kuantan aerodrome|Kuantan airfield|KUATAN,town,3.81000,103.33000,2000,existing,"prototype gazetteer (modern coords, unchecked)",88
 singapore_island,Singapore Island,SINGAPORE ISLAND|Singapore island|the island|The Island|the Island|Singapore Is|SINGAPORE Island|the Singapore Island,island,1.35000,103.81000,20000,modern_ref,island centroid,85
 bukit_timah,Bukit Timah,Bt. Timah|Bukit Timah Village|Bukit Timah village|Bukit Timah area|Bukit Timah Road|Bukit Timah feature|Bukit Timah Rifle Range|Bukit Timah Hill|BUKITIMAH|Bukit Timah plateau|BUKIPANJANG,kampong,1.32941,103.80208,1500,wikipedia,Wikipedia 'Bukit Timah',82
 kuala_lumpur,Kuala Lumpur,KUALA LUMPUR|Kuala-Lumpur|LUALA LUMPUR|Kuala Lumpur area|K.L.|Kuala Lumpur town,town,3.14800,101.69500,1000,existing,prototype gazetteer (HIND map reading),81
-the_causeway,The Causeway,Causeway|the Causeway|Johore Causeway|Johore causeway,bridge,1.46400,103.76400,300,modern_ref,"coordinates typed from general knowledge, unchecked",71
-kluang,Kluang,KLUANG|Kluang town|Kluang area|Kluang aerodrome|Kluang airfield,town,2.03000,103.32000,1500,existing,"prototype gazetteer (modern coords, unchecked)",60
-muar,Muar,MUAR|Muar town|Muar area|Muar ferry|Muar bridge,town,2.04500,102.56800,1500,existing,"prototype gazetteer (modern coords, unchecked)",59
+kluang,Kluang,KLUANG|Kluang town|Kluang area|Kluang aerodrome|Kluang airfield,town,2.03000,103.32000,1500,existing,"prototype gazetteer (modern coords, unchecked)",63
+the_causeway,The Causeway,Causeway|the Causeway|Johore Causeway|Johore causeway,bridge,1.46400,103.76400,300,modern_ref,"coordinates typed from general knowledge, unchecked",60
 bakri,Bakri,Bakri town|Bakri village|Bakri area|Bakri-Muar|Bakri aerodrome|BAKURI,town,2.01300,102.68000,1000,hind_tile,HIND 'Bakri' label S of the Muar-Batu Pahat road,58
+muar,Muar,MUAR|Muar town|Muar area|Muar ferry|Muar bridge,town,2.04500,102.56800,1500,existing,"prototype gazetteer (modern coords, unchecked)",58
 ipoh,Ipoh,Ipoh town|Ipoh area,town,4.59700,101.09000,1500,existing,"prototype gazetteer (modern coords, unchecked)",54
 segamat,Segamat,SEGAMAT|Segamat town|Segamat area|Sungei Segamat|River Segamat|S. Segamat|SEGAMA,town,2.50840,102.81240,600,existing,prototype gazetteer (HIND map reading),48
 endau,Endau,ENDAU|Endau town|Endau area|Endau-Mersing|Sungei Endau|River Endau|S. Endau,town,2.65000,103.62000,2000,existing,"prototype gazetteer (modern coords, unchecked)",47
+yong_peng,Yong Peng,Yong Peng town|Yong Peng area|YONPEN,town,2.01000,103.06000,2000,existing,"prototype gazetteer (modern coords, unchecked)",47
 alor_star,Alor Star,Alor Setar|Alor Staar|ALOR STAR,town,6.11833,100.36944,1500,wikipedia,Wikipedia 'Alor Setar'; state capital of Kedah,45
 ayer_hitam,Ayer Hitam,AYER HITAM|Ayer Hitam town|Ayer Hitam area|Ayer Itam,town,1.91700,103.19200,1500,modern_ref,"coordinates typed from general knowledge, unchecked",43
 johore,Johore,JOHORE|Johore State|State of Johore|Johore area|the JOHORE area|Johor,state,2.05000,103.30000,60000,modern_ref,"coordinates typed from general knowledge, unchecked",41
 kroh,Kroh,Kroh town|Kroh road|Keroh|Pengkalan Hulu|KURO,town,5.71200,100.99300,1000,hind_tile,HIND 'Kroh' (Pengkalan Hulu),41
 malaya,Malaya,MALAYA|Malay Peninsula|British Malaya,area,4.00000,102.00000,400000,modern_ref,"coordinates typed from general knowledge, unchecked",41
-yong_peng,Yong Peng,Yong Peng town|Yong Peng area|YONPEN,town,2.01000,103.06000,2000,existing,"prototype gazetteer (modern coords, unchecked)",41
 jemaluang,Jemaluang,Jemaluang|Jemuluang|Jemaluang area|Jemaluang position|Jemuluang area|JEMALUANG,kampong,2.28333,103.86667,2500,wikipedia,Wikipedia 'Jemaluang',39
 perak_river,Perak River,River Perak|Sungei Perak|Perak river,river,4.60000,100.90000,5000,modern_ref,"coordinates typed from general knowledge, unchecked",39
 patani,Patani,Pattani|PATTANI|Patani town|Patani Beach|Patani aerodrome|Pattani town,town,6.87000,101.25000,3000,modern_ref,"coordinates typed from general knowledge, unchecked",38
 tengah,Tengah,Tengah airfield|Tengah aerodrome|Tengah Airfield|Tengah area,airfield,1.38750,103.70833,2000,wikipedia,Wikipedia 'Tengah Air Base',37
 sungei_patani,Sungei Patani,Sungai Petani|Sg. Patani|S. Patani|Sungai Patani|Sungei Patani town|Sungei Patani area,town,5.65000,100.50000,1500,wikipedia,Wikipedia 'Sungai Petani',36
-mersing,Mersing,MERSING|Mersing town|Mersing area|Mersing bridge,town,2.43000,103.84000,1500,existing,"prototype gazetteer (modern coords, unchecked)",35
+mersing,Mersing,MERSING|Mersing town|Mersing area|Mersing bridge,town,2.43000,103.84000,1500,existing,"prototype gazetteer (modern coords, unchecked)",34
 senggarang,Senggarang,Senggarang bridge,kampong,1.74800,103.07100,1200,hind_tile,HIND 'Senggarang' PTO on the Batu Pahat-Pontian road,34
+gemas,Gemas,GEMAS|Gemas town|Gemas area|Gemas station|Gemas bridge|Gemas position|GHEMAS,town,2.58000,102.60000,500,existing,prototype gazetteer (HIND map reading),32
 telok_anson,Telok Anson,,town,4.02500,101.02000,1500,existing,"prototype gazetteer (modern coords, unchecked); modern Teluk Intan",32
-gemas,Gemas,GEMAS|Gemas town|Gemas area|Gemas station|Gemas bridge|Gemas position|GHEMAS,town,2.58000,102.60000,500,existing,prototype gazetteer (HIND map reading),31
 racecourse,Racecourse,Race Course|Racecourse Village|Singapore Racecourse|Bukit Timah Racecourse,area,1.33500,103.78800,1500,modern_ref,Bukit Timah Turf Club,31
 reformatory_road,Reformatory Road,Reformatory,area,1.32300,103.77000,2000,modern_ref,road (now Clementi Road),31
 cam_ranh_bay,Cam Ranh Bay,CAM-RANH Bay|CAMRANA Bay|Cam Ranh|Gulf of CAM-RAN|the Gulf of CAM-RAN,area,12.10000,109.20000,20000,modern_ref,external,30
-changlun,Changlun,Changloon|Chanloon|Chongdong|Chondong|Changlun town,town,6.43180,100.43000,1500,wikipedia,Wikipedia 'Changlun',30
 penang,Penang,Penang Island|PENANG|George Town|Georgetown|Penang Is|PENANG Island,island,5.41400,100.32900,8000,modern_ref,island centroid,30
 taiping,Taiping,Taiping town|Taiping area,town,4.85000,100.74000,1500,existing,"prototype gazetteer (modern coords, unchecked)",30
 jitra,Jitra,S. Jitra|Jitra position|Jitra line|Jitra town,town,6.26400,100.42500,1000,hind_tile,HIND 'JITRA',29
@@ -40,20 +39,21 @@ bukit_panjang,Bukit Panjang,Bukit Panjang Village|Bt. Panjang|Bukit Panjang vill
 jurong,Jurong,Jurong area|Jurong village|Jurong Road|Jurong road|Jurong town,kampong,1.34896,103.71936,2500,wikipedia,Wikipedia 'Jurong',28
 kampar,Kampar,Kampar town|Kampar village|Kampar area,town,4.31278,101.15325,1500,wikipedia,"Wikipedia 'Kampar, Perak'",28
 malacca,Malacca,MALACCA|Malacca town|Malacca area|Malacca State|Melaka|State of Malacca,town,2.19600,102.24800,1500,existing,"prototype gazetteer (modern coords, unchecked)",28
+pasir_panjang,Pasir Panjang,Pasir Panjang Ridge|Pasir Panjang area|Pasir Panjang village|Pasir Panjang road|PASHITAPANJAN,kampong,1.29000,103.79000,1500,modern_ref,"coordinates typed from general knowledge, unchecked",28
 tanjong_malim,Tanjong Malim,,town,3.68600,101.52000,400,existing,prototype gazetteer (HIND map reading),28
 benut,Benut,Benut bridge|Benut town,kampong,1.63800,103.26200,1200,hind_tile,HIND 'Benut' PTO (agrees with Wikipedia),27
-grik,Grik,Gerik|Grik town|Grik road,town,5.41667,101.13333,2000,wikipedia,Wikipedia 'Gerik',27
 mandai,Mandai,Mandai Road|Mandai Village|Mandai village|MANDAI Plateau|Mandai Plateau|Bukit Mandai|Mandai area|BUKITMANDAI,kampong,1.41167,103.78639,1800,wikipedia,Wikipedia 'Mandai',27
 siam,Siam,Thailand|SIAM|Siamese territory|the Siamese side of the border,area,14.00000,101.00000,500000,modern_ref,"coordinates typed from general knowledge, unchecked",27
 asun,Asun,Asun station,kampong,6.31500,100.43800,1500,hind_tile,HIND 'Asun' N of Jitra (typed position was S of Jitra),26
+betong,Betong,Betong town|Betong Salient|BEDON|DEDON|BETON,town,5.77300,101.07100,3000,modern_ref,Thai side of the border N of Kroh,26
 kuala_selangor,Kuala Selangor,,town,3.34000,101.25200,1500,existing,"prototype gazetteer (modern coords, unchecked); the JM-54 'SELANGOR'",26
 naval_base,Naval Base,the Naval Base|Naval Base area|Singapore Naval Base|Sembawang Naval Base|The Naval Base,area,1.46000,103.83000,4000,modern_ref,"coordinates typed from general knowledge, unchecked",26
 nee_soon,Nee Soon,Nee Soon Village|Nee Soon area|Nee Soon road|NEESOON,kampong,1.40050,103.82700,1500,hind_tile,HIND 'Nee Soon' label (z12 read this pass); previous 'modern' value was 1.6 km NW,26
-betong,Betong,Betong town|Betong Salient|BEDON|DEDON|BETON,town,5.77300,101.07100,3000,modern_ref,Thai side of the border N of Kroh,25
 blanja,Blanja,Tanjong Blanja|Blanja bridge|Blanja ferry|Blanja area|Blanja front|Blangia|BLANGIA|BURANJA,kampong,4.50800,100.90800,1000,hind_tile,HIND 'Kg Tanjong Blanja'; pontoon bridge 1.2 km SE,25
-pasir_panjang,Pasir Panjang,Pasir Panjang Ridge|Pasir Panjang area|Pasir Panjang village|Pasir Panjang road|PASHITAPANJAN,kampong,1.29000,103.79000,1500,modern_ref,"coordinates typed from general knowledge, unchecked",25
+kuala_kangsar,Kuala Kangsar,Kuala Kangsar town|KUALA KANGSAR|Kuala Kansar,town,4.76667,100.93333,1500,wikipedia,Wikipedia 'Kuala Kangsar (town)',25
 pontian_kechil,Pontian Kechil,Pontian|Pontian Kecil|Pontian Kechil town,town,1.48500,103.39000,2000,existing,"prototype gazetteer (modern coords, unchecked)",24
 gurun,Gurun,The Gurun|Gurun position|Gurun town,town,5.82020,100.47732,1500,wikipedia,"Wikipedia 'Gurun, Kedah'",23
+labis,Labis,Labis town|Labis area,town,2.39300,103.03600,800,existing,prototype gazetteer (HIND map reading),23
 machang,Machang,Machang town|Machang road|MACHIYAN,town,5.76400,102.22600,2000,modern_ref,"coordinates typed from general knowledge, unchecked",23
 netherlands_east_indies,Netherlands East Indies,the Netherlands East Indies|NEI|Dutch East Indies|Anambas Islands,area,-3.00000,110.00000,1000000,modern_ref,"coordinates typed from general knowledge, unchecked",23
 skudai,Skudai,Skudai town|Skudai river|Sungei Skudai|SUKUDAI|Sukudai,town,1.53333,103.66667,2000,wikipedia,Wikipedia 'Skudai',23
@@ -61,32 +61,33 @@ sumatra,Sumatra,SUMATRA,area,-0.50000,101.50000,400000,modern_ref,outside theatr
 trolak,Trolak,,town,3.89500,101.38300,400,existing,prototype gazetteer (HIND map reading); village; Kirby Map 16 puts Trolak at MS 63.5,23
 bukit_pelandok,Bukit Pelandok,Bt. Pelandok|Bukit Pelandok road,kampong,1.94000,102.91300,1500,hind_tile,HIND 'Bt Pelandok',22
 klang,Klang,,town,3.04400,101.44600,1000,existing,"prototype gazetteer (modern coords, unchecked)",22
-labis,Labis,Labis town|Labis area,town,2.39300,103.03600,800,existing,prototype gazetteer (HIND map reading),22
+lenggong,Lenggong,Langgong|Lenggong town,town,5.06791,100.97233,2000,wikipedia,Wikipedia 'Lenggong',22
 rawang,Rawang,,town,3.32200,101.57700,400,existing,prototype gazetteer (HIND map reading),22
 rengam,Rengam,Rengam town|RENGAMU,town,1.88000,103.39000,2000,existing,"prototype gazetteer (modern coords, unchecked)",22
 selama,Selama,Selama town|Selama bridge|The Selama bridge|SELEMAR|Selemar bridge,town,5.21500,100.69700,2000,modern_ref,"coordinates typed from general knowledge, unchecked",22
 kranji,Kranji,Kranji village|Kranji area|Kranji Aerodrome,kampong,1.42280,103.75040,1500,wikipedia,Wikipedia 'Kranji',21
-kuala_kangsar,Kuala Kangsar,Kuala Kangsar town|KUALA KANGSAR|Kuala Kansar,town,4.76667,100.93333,1500,wikipedia,Wikipedia 'Kuala Kangsar (town)',21
 parit_sulong,Parit Sulong,Parit Sulong bridge|Parit Sulong area,kampong,1.97500,102.88400,1000,hind_tile,HIND 'Parit Sulong',21
 port_swettenham,Port Swettenham,,town,3.00000,101.39200,1500,existing,"prototype gazetteer (modern coords, unchecked); modern Port Klang",21
+grik,Grik,Gerik|Grik town|Grik road,town,5.41667,101.13333,2000,wikipedia,Wikipedia 'Gerik',20
 kranji_jurong_line,Kranji-Jurong Line,Kranji-Jurong Switch Line|Kranji-Jurong|Jurong Line|Jurong-Kranji line|Jurong Switch Line|Kranji—Jurong Switch Line|Kranji—Jurong Line|the Kranji—Jurong Switch Line,area,1.38000,103.72000,7000,modern_ref,"coordinates typed from general knowledge, unchecked",20
 parit_jawa,Parit Jawa,Parit Jawa road|Parit Jawa village,kampong,1.96000,102.66200,1500,hind_tile,HIND 'Parit Jawa' on the Muar-Batu Pahat coast road,20
 rengit,Rengit,Rengit bridge|Rengit area|Rengitto,kampong,1.67700,103.13300,1200,hind_tile,HIND 'Rengit' (agrees with Wikipedia),20
 sungei_bata,Sungei Bata,S. Bata|The Bata bridge|Bata River|River Bata|Sungei Bata line,river,2.00000,103.80000,20000,modern_ref,uncertain (Johore east?),20
-the_gap,The Gap,,town,3.69000,101.74000,2000,existing,"prototype gazetteer (modern coords, unchecked); the Gap below Fraser's Hill",20
+thomson,Thomson,Thomson Road|Thomson Village|Thompson Road|Thompsons Ridge,area,1.34000,103.84500,2000,modern_ref,"coordinates typed from general knowledge, unchecked",20
 batu_anam,Batu Anam,Batu Anam road,town,2.58000,102.70600,600,existing,prototype gazetteer (HIND map reading),19
+changlun,Changlun,Changloon|Chanloon|Changlun town,town,6.43180,100.43000,1500,wikipedia,Wikipedia 'Changlun',19
 gong_kedah,Gong Kedah,Gong Kedah aerodrome|Gong Kedah airfield|Alor Star aerodrome|Alor Star airfield|Gong Kedak,airfield,6.19000,100.38500,1500,hind_tile,HIND 'Aerodrome' at Kepala Batas/Anak Bukit N of Alor Star,19
 johore_bahru,Johore Bahru,Johore Baru|Johore Bahru town|Johore Bahru area|JOHORE BAHRU|Johor Bahru|Johore Bharu,town,1.46000,103.76000,1500,existing,"prototype gazetteer (modern coords, unchecked)",19
 sembawang,Sembawang,Sembawang Aerodrome|Sembawang airfield|Sembawang area,airfield,1.42500,103.81500,2500,modern_ref,"coordinates typed from general knowledge, unchecked",19
 sungei_krian,Sungei Krian,River Krian|Krian River|Krian|S. Krian|R. Krian,river,5.16000,100.53000,5000,modern_ref,Perak/Province Wellesley boundary,19
 tampin,Tampin,,town,2.47800,102.23500,600,existing,prototype gazetteer (HIND map reading),19
-thomson,Thomson,Thomson Road|Thomson Village|Thompson Road|Thompsons Ridge,area,1.34000,103.84500,2000,modern_ref,"coordinates typed from general knowledge, unchecked",19
 west_coast,West Coast,the west coast|the west coast of Malaya|west coast,area,3.50000,101.00000,150000,modern_ref,coastal strip; no point,19
 bulim,Bulim,,kampong,1.35000,103.70000,2500,modern_ref,"coordinates typed from general knowledge, unchecked",18
 johore_strait,Johore Strait,the Straits of Johore|Straits of Johore|Johore Straits|the Straits|Strait,area,1.45000,103.80000,15000,modern_ref,"coordinates typed from general knowledge, unchecked",18
 kallang,Kallang,Kallang aerodrome|Kallang airfield|Kallang Airport|Kallang area|KALANG,airfield,1.31083,103.86556,1500,wikipedia,Wikipedia 'Kallang',18
 sungei_muar,Sungei Muar,Muar River|River Muar|S. Muar|Muar river|Rivers Muar|Sungei Muar line,river,2.07000,102.59000,6000,modern_ref,"coordinates typed from general knowledge, unchecked",18
 ama_keng,Ama Keng,Ama Keng Village,kampong,1.39000,103.68000,2500,modern_ref,"coordinates typed from general knowledge, unchecked",17
+kota_tampan,Kota Tampan,Kotah Tampan|Kotah,kampong,5.09000,100.98000,3000,modern_ref,near Lenggong,17
 ledge,Ledge,The Ledge|Ledge position|the Ledge position,area,5.84000,101.12000,8000,modern_ref,Krohcol position N of Betong on the Kroh-Patani road; location uncertain (not on HIND),17
 sedenak,Sedenak,Sedenak town|Sedenak area,kampong,1.66000,103.59000,3000,modern_ref,"coordinates typed from general knowledge, unchecked",17
 western_area,Western Area,the western area|Western Area Singapore,area,1.36000,103.70000,9000,modern_ref,Singapore Island command area (W of Bukit Timah road); centroid,17
@@ -94,22 +95,22 @@ batu_pekaka,Batu Pekaka,Batu Pekka|Batu Pekaka Bridge,kampong,5.70000,100.70000,
 butterworth,Butterworth,Butterworth aerodrome|Butterworth airfield|Butterworth ferry,town,5.39417,100.36639,1500,wikipedia,"Wikipedia 'Butterworth, Seberang Perai'",16
 changi,Changi,Changi village|Changi area|Changi Point|Changi Cantonment,kampong,1.39000,103.99000,2500,modern_ref,"coordinates typed from general knowledge, unchecked",16
 choa_chu_kang,Choa Chu Kang,Choa Chu Kang Road,kampong,1.38333,103.75000,2000,wikipedia,Wikipedia 'Choa Chu Kang',16
-lenggong,Lenggong,Langgong|Lenggong town,town,5.06791,100.97233,2000,wikipedia,Wikipedia 'Lenggong',16
 sahum,Sahum,Kg. Sahum|Kampong Sahum|The Sahum|Sahum road|Kg Sahum,kampong,4.30000,101.27000,3000,modern_ref,near Tapah/Kampar road,16
 seletar,Seletar,Seletar aerodrome|Seletar airfield|Sungei Seletar|Seletar Rifle Range,airfield,1.41694,103.86778,2500,wikipedia,Wikipedia 'Seletar Airport',16
 tanglin,Tanglin,Tanglin Barracks|Tanglin Halt,area,1.30500,103.81500,1500,modern_ref,"coordinates typed from general knowledge, unchecked",16
+the_gap,The Gap,,town,3.69000,101.74000,2000,existing,"prototype gazetteer (modern coords, unchecked); the Gap below Fraser's Hill",16
 dipang,Dipang,The Dipang bridge|Dipang bridge,kampong,4.27000,101.19000,2000,modern_ref,"coordinates typed from general knowledge, unchecked",15
 keat_hong,Keat Hong,Keat Hong Village,kampong,1.38000,103.74000,2000,modern_ref,"coordinates typed from general knowledge, unchecked",15
 kuala_krai,Kuala Krai,Kuala Kurai,town,5.53333,102.20000,2000,wikipedia,Wikipedia 'Kuala Krai (town)',15
 kulai,Kulai,Kulai town|Kulai area|KURAI,town,1.66667,103.60000,2000,wikipedia,Wikipedia 'Kulai',15
 paya_lebar,Paya Lebar,Paya Lebar area|Paya Lebar village|BAYAREBA,kampong,1.35580,103.89850,1500,hind_tile,HIND 'Paya Lebar' label (z12 read this pass),15
-seremban,Seremban,,town,2.73300,101.94500,800,existing,prototype gazetteer (HIND map reading),15
 sungei_muda,Sungei Muda,Muda River|River Muda|Muda|S. Muda|Muda river,river,5.57000,100.55000,4000,modern_ref,Kedah/Province Wellesley boundary,15
 alexandra,Alexandra,Alexandra Hospital|Alexandra area|Alexandra Road,area,1.28700,103.80100,1200,modern_ref,"coordinates typed from general knowledge, unchecked",14
 jerantut,Jerantut,,town,3.94000,102.36000,2000,existing,"prototype gazetteer (modern coords, unchecked)",14
 kahang,Kahang,Kahang town|Kahang road|KAHAN,kampong,2.24000,103.53000,2000,existing,"prototype gazetteer (modern coords, unchecked)",14
 kelantan,Kelantan,KELANTAN|Kelantan State|State of Kelantan|Kelantan area,state,5.30000,102.00000,50000,modern_ref,"coordinates typed from general knowledge, unchecked",14
 northern_area,Northern Area,Northern Area Singapore,area,1.42000,103.80000,8000,modern_ref,Singapore Island command area (N); centroid; in 1941 text may mean N Malaya,14
+seremban,Seremban,,town,2.73300,101.94500,800,existing,prototype gazetteer (HIND map reading),14
 titi_karangan,Titi Karangan,Titi Karangan area|Titi Karangan line,kampong,5.51800,100.63200,1000,hind_tile,HIND 'Titi Karangan',14
 ban_sadao,Ban Sadao,Sadao,town,6.63861,100.42389,3000,wikipedia,Wikipedia 'Sadao district',13
 east_coast,East Coast,the east coast|the East Coast|east coast,area,4.00000,103.30000,150000,modern_ref,coastal strip; no point,13
@@ -121,10 +122,12 @@ padang_besar,Padang Besar,Padang Bezar,town,6.65800,100.32000,1500,modern_ref,Si
 saigon,Saigon,,town,10.77556,106.70194,5000,wikipedia,Wikipedia 'Ho Chi Minh City',12
 bidor,Bidor,,town,4.11300,101.28500,500,existing,prototype gazetteer (HIND map reading),11
 braddell_road,Braddell Road,Braddell|Braddell Roads,area,1.34500,103.84000,1500,modern_ref,"coordinates typed from general knowledge, unchecked",11
+chondong,Chondong,Chongdong|Chondong camp,kampong,5.94000,102.26000,4000,modern_ref,"Kelantan, S of Ketereh (M.S. 12) on the Kuala Krai road: 8 Bde reserve/HQ, Hyderabads ""some 12 miles South of Kota Bharu covering the camp at Chondong"" (perc 1199, Prasad 2645); was merged into Changlun (Kedah) = 200 km out; position approximate",11
 farrer_road,Farrer Road,,area,1.31700,103.80700,1500,modern_ref,"coordinates typed from general knowledge, unchecked",11
 gopeng,Gopeng,Gopeng town,town,4.47170,101.16540,1500,wikipedia,Wikipedia 'Gopeng',11
 holland_road,Holland Road,Holland Road area,area,1.31100,103.79700,1500,modern_ref,"coordinates typed from general knowledge, unchecked",11
 kampar_position,Kampar position,Kampar line|the Kampar position|main sector of the Kampar position,area,4.30000,101.12000,5000,modern_ref,Kampar defensive position (hills W and S of the town),11
+nithsdale_estate,Nithsdale Estate,the Nithsdale Estate|Nithsdale|Nithsdale and adjacent Joo Lye Estates,area,2.40000,103.86000,3000,text_offset,"Johore Nithsdale Estate: ""ten miles north of Jemaluang village"" on the Mersing-Jemaluang road (Kirby 5691; Wigmore 53-54; Perc 2615 ""between Mersing and Jemaluang""); 10 road-miles x 0.85 N of Jemaluang. Was typed at Serangoon (Singapore) = 120 km out",11
 peringat,Peringat,Peringat road,kampong,6.09000,102.24000,2500,modern_ref,Kota Bharu outskirts,11
 sungei_siput,Sungei Siput,S. Siput|Sungei Siput town|Sungai Siput,town,4.82000,101.07000,1500,wikipedia,Wikipedia 'Sungai Siput',11
 baling,Baling,Baling town|Baling road,town,5.67600,100.91600,2000,modern_ref,"coordinates typed from general knowledge, unchecked",10
@@ -133,11 +136,11 @@ buona_vista,Buona Vista,Buona Vista Road|Buona Vista 15 in. Battery|Buona Vista 
 indo_china,Indo-China,French Indo-China|Indo China,area,14.00000,105.00000,500000,modern_ref,"coordinates typed from general knowledge, unchecked",10
 kajang,Kajang,,town,2.99300,101.78900,600,existing,prototype gazetteer (HIND map reading),10
 keppel_harbour,Keppel Harbour,Keppel Golf Course|Keppel,area,1.26500,103.82000,2000,modern_ref,"coordinates typed from general knowledge, unchecked",10
-kota_tampan,Kota Tampan,Kotah Tampan|Kotah,kampong,5.09000,100.98000,3000,modern_ref,near Lenggong,10
 kuching,Kuching,,town,1.55750,110.34389,5000,wikipedia,Wikipedia 'Kuching',10
 northern_malaya,Northern Malaya,Northern Malay,area,5.50000,100.70000,100000,modern_ref,"coordinates typed from general knowledge, unchecked",10
 port_dickson,Port Dickson,,town,2.52200,101.79600,600,existing,prototype gazetteer (HIND map reading),10
 pulau_ubin,Pulau Ubin,UBIN|UBIN Island,island,1.40500,103.96000,3000,modern_ref,"coordinates typed from general knowledge, unchecked",10
+serendah,Serendah,,town,3.37300,101.61000,400,existing,prototype gazetteer (HIND map reading),10
 southern_area,Southern Area,the Southern Area|Southern Area Singapore,area,1.28500,103.82000,6000,modern_ref,"Singapore Island command area (S, town); centroid",10
 temoh,Temoh,Temoh bridge,kampong,4.34000,101.21000,1500,modern_ref,"coordinates typed from general knowledge, unchecked",10
 batu_tiga,Batu Tiga,,town,3.06200,101.57100,600,existing,prototype gazetteer (HIND map reading),9
@@ -146,7 +149,6 @@ changkat_jong,Changkat Jong,,town,4.18200,101.00300,2000,modern_ref,"coordinates
 kodiang,Kodiang,Kodiang road|Kodiang town,town,6.39444,100.30417,1500,wikipedia,Wikipedia 'Kodiang',9
 langgar,Langgar,Langgar area,kampong,6.14000,100.42700,1500,hind_tile,HIND 'Langgar' E of Alor Star,9
 layang_layang,Layang Layang,Layang-Layang,kampong,1.81667,103.48333,3000,wikipedia,"Wikipedia 'Layang-Layang, Johor'",9
-serendah,Serendah,,town,3.37300,101.61000,400,existing,prototype gazetteer (HIND map reading),9
 sime_road,Sime Road,Sime Road Camp,area,1.34500,103.83500,1500,modern_ref,"coordinates typed from general knowledge, unchecked",9
 simpang_jeram,Simpang Jeram,Simpang Jeram area,kampong,2.05000,102.66000,1500,hind_tile,HIND 'Simpang Jeram' on the Muar-Bakri road,9
 sungkai,Sungkai,,town,3.99500,101.31000,500,existing,prototype gazetteer (HIND map reading),9
@@ -161,7 +163,6 @@ kuala_ketil,Kuala Ketil,KETIL|Kuala Ketil town,town,5.60000,100.65000,2000,wikip
 lawin,Lawin,Lawin corner|Lawin area,kampong,4.77600,100.90500,2500,modern_ref,"Perak, W of Kuala Kangsar (HIND 'Lawin R.S.')",8
 mount_pleasant,Mount Pleasant,Mount Pleasant Road|Mount Pleasant Ridge,area,1.32000,103.83000,1500,modern_ref,"coordinates typed from general knowledge, unchecked",8
 nibong_tebal,Nibong Tebal,,town,5.16950,100.47850,2000,wikipedia,Wikipedia 'Nibong Tebal',8
-nithsdale_estate,Nithsdale Estate,the Nithsdale Estate|Nithsdale|Nithsdale and adjacent Joo Lye Estates,area,1.36000,103.87500,2500,modern_ref,Singapore (Serangoon/Hougang); typed,8
 pengerang,Pengerang,Pengerang area|Pengerang peninsula,kampong,1.36667,104.11667,5000,wikipedia,Wikipedia 'Pengerang',8
 pulau_condore,Pulau Condore,Condore,island,8.70000,106.60000,10000,modern_ref,external,8
 pulau_tekong,Pulau Tekong,Tekong|Tekong Island,island,1.41000,104.05000,4000,modern_ref,"coordinates typed from general knowledge, unchecked",8
@@ -182,11 +183,9 @@ port_of_sanya,Port of Sanya,Sanya|SANYA|Port SANYA|SAN-AH|SAN-AH harbor,town,18.
 pulau_bukum,Pulau Bukum,,island,1.23000,103.77000,2000,modern_ref,"coordinates typed from general knowledge, unchecked",7
 sabak,Sabak,Sabak beach|Sabang beach|Sabak creek,kampong,6.21500,102.29000,3000,modern_ref,"Kelantan landing beach (Sabak), NE of Kota Bharu",7
 slim_river_bridge,Slim River Bridge,,town,3.85080,101.48000,200,existing,prototype gazetteer (HIND map reading); trunk road crossing of S. Slim at 'Slim' village; Kirby Map 16 MS 76,7
-sungei_balok,Sungei Balok,S. Balok|Balok,river,3.94000,103.38000,3000,modern_ref,"coordinates typed from general knowledge, unchecked",7
 sungei_jurong,Sungei Jurong,River Jurong|Jurong river|S. Jurong|Jurong River,river,1.31500,103.71000,3000,modern_ref,"coordinates typed from general knowledge, unchecked",7
 sungei_lalang,Sungei Lalang,S. Lalang|Sungei Lalang position,river,2.73000,101.90000,20000,modern_ref,uncertain,7
-sungei_raja_gali,Sungei Raja Gali,Sungei Raja Gali bridge|Sungei Raja Gali beach|Sungei Raja Gali line|S. Raja Gali,river,6.21500,100.40000,5000,modern_ref,"Kedah, Jitra line; location approximate",7
-sungei_segamat_halt,Sungei Segamat Halt,S. Sayong Halt|Sungei Sayong Halt|Sayong Halt,rail_station,1.73000,103.75000,4000,modern_ref,"coordinates typed from general knowledge, unchecked",7
+sungei_raja_gali,Sungei Raja Gali,Sungei Raja Gali bridge|Sungei Raja Gali beach|Sungei Raja Gali line|S. Raja Gali,river,6.17000,102.27000,6000,modern_ref,"Kelantan, NE of Kota Bharu on the Badang/Pengkalan Chepa side (Prasad 2806-2818); was typed in Kedah (Jitra line); position approximate",7
 badang,Badang,Badang road,kampong,6.13000,102.24000,4000,modern_ref,Kelantan; position approximate,6
 bandon,Bandon,,town,9.13972,99.33056,5000,wikipedia,Wikipedia 'Surat Thani'; external,6
 gemencheh,Gemencheh,Gemencheh river|River Gemencheh|Gemencheh bridge,kampong,2.59600,102.50900,1500,road_offset,Gemencheh bridge ~7 mi W of Gemas on the trunk road (prototype); Wikipedia coordinates for Gemencheh are wrong (2.08 N),6
@@ -197,10 +196,10 @@ kota_tinggi,Kota Tinggi,Kota Tinggi town,town,1.73000,103.90000,2000,existing,"p
 labu,Labu,,town,2.73500,101.81500,1500,existing,prototype gazetteer (HIND map reading); Labu R.S. / Kg Labu,6
 line_of_communication_area,Line of Communication Area,the Line of Communication Area|Communication Area|L of C Area,area,3.00000,101.70000,60000,modern_ref,L of C area (Selangor/NS); uncertain,6
 pengkalan_chepa,Pengkalan Chepa,Pengkalan Chepa aerodrome|Sungei Pengkalen Chepa|Pengkalen Chepa|Pengkalan Chepa airfield,airfield,6.16726,102.29221,2000,wikipedia,Wikipedia 'Sultan Ismail Petra Airport',6
-salak,Salak,,town,2.75300,101.76300,1000,existing,prototype gazetteer (HIND map reading); Kg Salak,6
 selangor,Selangor,SELANGOR|Selangor State|State of Selangor|Selangor area,state,3.30000,101.50000,40000,modern_ref,"coordinates typed from general knowledge, unchecked",6
 singapore_fortress,Singapore Fortress,Singapore Base|the Singapore Fortress|Fortress Singapore,area,1.35000,103.81000,20000,modern_ref,"coordinates typed from general knowledge, unchecked",6
 singapore_town,Singapore Town,the town of Singapore|Singapore City|Singapore city,town,1.28500,103.85000,3000,modern_ref,"coordinates typed from general knowledge, unchecked",6
+sungei_balok,Sungei Balok,S. Balok|Balok,river,3.94000,103.38000,3000,modern_ref,"coordinates typed from general knowledge, unchecked",6
 sungei_buloh,Sungei Buloh,,town,3.20400,101.57500,600,existing,prototype gazetteer (HIND map reading); S. Buloh cross-roads,6
 sungei_kranji,Sungei Kranji,River Kranji|Kranji river|S. Kranji|Kranji River,river,1.43500,103.74000,2500,modern_ref,"coordinates typed from general knowledge, unchecked",6
 victoria_point,Victoria Point,,town,9.98333,98.55000,5000,wikipedia,Wikipedia 'Kawthaung',6
@@ -212,8 +211,8 @@ chemor,Chemor,,town,4.71667,101.11667,2500,wikipedia,Wikipedia 'Chemor',5
 hainan,Hainan,Hainan Island,island,19.00000,109.70000,100000,modern_ref,"coordinates typed from general knowledge, unchecked",5
 hat_yai,Hat Yai,HAJIYAI|Haadyai,town,7.00860,100.47470,3000,modern_ref,JM-54 HAJIYAI (railway station),5
 jorak,Jorak,,kampong,2.13000,102.66000,1500,hind_tile,HIND 'Jorak',5
-kati,Kati,,kampong,4.40000,100.95000,6000,modern_ref,"Perak, uncertain",5
-kubang_krian,Kubang Krian,,kampong,5.16000,100.50000,4000,modern_ref,"coordinates typed from general knowledge, unchecked",5
+kati,Kati,,kampong,4.90000,100.97000,4000,text_offset,Kati = M.S. 8 on the Kuala Kangsar-Grik road (Prasad 3764: Brigade HQ at Kati (M.S. 8); Kg Sauk M.S. 13,5
+kubang_krian,Kubang Krian,Kubang Kerian,kampong,6.11500,102.28500,3000,modern_ref,"Kelantan, Kota Bharu district (Kirby/Prasad 8-9 Dec 1941); was typed at 5.16,100.50 (Perak) = 200 km out; conflicts_resolved.md",5
 lim_chu_kang,Lim Chu Kang,,kampong,1.41667,103.70000,2500,wikipedia,Wikipedia 'Lim Chu Kang',5
 merbau_pulas,Merbau Pulas,Merbau Pulas bridge,kampong,5.56200,100.65100,1500,hind_tile,HIND 'Merbau Pulas',5
 ms_perak_76,Milestone 76 (Perak count from Ipoh),,road_ms,3.84901,101.47917,700,milestone,geo.MilestoneCount interpolation between printed HIND/Kirby anchors,5
@@ -233,19 +232,19 @@ dairy_farm,Dairy Farm,,area,1.36000,103.78000,2000,modern_ref,"coordinates typed
 gambang,Gambang,Gambang aerodrome,kampong,3.71667,103.10000,3000,wikipedia,"Wikipedia 'Gambang, Pahang'",4
 jeram,Jeram,,town,3.21900,101.32900,600,existing,prototype gazetteer (HIND map reading),4
 jerlun,Jerlun,,kampong,6.20000,100.24000,5000,modern_ref,Kedah,4
-kedai_lalat,Kedai Lalat,Kedai Lalat road,kampong,6.21000,100.41000,4000,modern_ref,"Kedah, Jitra line",4
+kedai_lalat,Kedai Lalat,Kedai Lalat road,kampong,6.11000,102.24000,6000,modern_ref,"Kelantan, W/SW edge of Kota Bharu (8 Bde line Kedai Lalat-Sungei Raja Gali covering Kota Bharu, Prasad 2789); was typed in Kedah (Jitra line); position approximate",4
 kemaman,Kemaman,,town,4.23000,103.42000,2000,existing,"prototype gazetteer (modern coords, unchecked)",4
 kuala_kubu_bharu,Kuala Kubu Bharu,Kuala Kubu,town,3.56700,101.65500,600,existing,prototype gazetteer (HIND map reading); HIND 'K Kubu Bahru',4
 kuang,Kuang,,town,3.26200,101.55300,500,existing,prototype gazetteer (HIND map reading),4
 lumut,Lumut,,town,4.23300,100.63300,2000,wikipedia,"Wikipedia 'Lumut, Perak'",4
 mantin,Mantin,,town,2.82900,101.91800,600,existing,prototype gazetteer (HIND map reading),4
-ms_perak_72,Milestone 72 (Perak count from Ipoh),,road_ms,3.84430,101.42810,700,milestone,geo.MilestoneCount interpolation between printed HIND/Kirby anchors,4
 ms_perak_73,Milestone 73 (Perak count from Ipoh),,road_ms,3.84483,101.43481,700,milestone,geo.MilestoneCount interpolation between printed HIND/Kirby anchors (interpolated),4
 prachuab,Prachuab,Prachuap,town,11.81667,99.80000,5000,wikipedia,Wikipedia 'Prachuap Khiri Khan'; external,4
 sandakan,Sandakan,,town,5.83333,118.11667,5000,wikipedia,Wikipedia 'Sandakan',4
 sepang,Sepang,,town,2.69000,101.74500,600,existing,prototype gazetteer (HIND map reading),4
 south_johore,South Johore,southern Johore|the south of Johore,area,1.80000,103.50000,35000,modern_ref,"coordinates typed from general knowledge, unchecked",4
 sungei_kuantan,Sungei Kuantan,River Kuantan|Kuantan River,river,3.81000,103.33000,3000,modern_ref,"coordinates typed from general knowledge, unchecked",4
+sungei_segamat_halt,Sungei Segamat Halt,S. Sayong Halt|Sungei Sayong Halt|Sayong Halt,rail_station,1.73000,103.75000,4000,modern_ref,"coordinates typed from general knowledge, unchecked",4
 trengganu,Trengganu,Terengganu|Trengganu State|TRENGGANU,state,4.80000,103.00000,50000,modern_ref,"coordinates typed from general knowledge, unchecked",4
 woodleigh,Woodleigh,,area,1.34000,103.87500,1500,modern_ref,"coordinates typed from general knowledge, unchecked",4
 andaman_islands,Andaman Islands,ANDAMAN|Andaman,area,12.00000,93.00000,300000,modern_ref,external,3
@@ -309,10 +308,7 @@ kulim,Kulim,KURIMU|Kulim town,town,5.37200,100.55200,1500,hind_tile,HIND 'KULIM'
 maran,Maran,MARAN|Maran town,town,3.58333,102.76667,2500,wikipedia,Wikipedia 'Maran (town)',2
 marsiling_estate,Marsiling Estate,,area,1.44000,103.78000,2000,modern_ref,"coordinates typed from general knowledge, unchecked",2
 mengkibol,Mengkibol,Sungei Mengkibol,river,2.03000,103.32000,3000,modern_ref,river at Kluang,2
-ms_perak_62,Milestone 62 (Perak count from Ipoh),,road_ms,3.90210,101.36176,700,milestone,geo.MilestoneCount interpolation between printed HIND/Kirby anchors (interpolated),2
 ms_perak_65,Milestone 65 (Perak count from Ipoh),,road_ms,3.87710,101.38750,700,milestone,geo.MilestoneCount interpolation between printed HIND/Kirby anchors,2
-ms_perak_71,Milestone 71 (Perak count from Ipoh),,road_ms,3.84139,101.41694,700,milestone,geo.MilestoneCount interpolation between printed HIND/Kirby anchors (interpolated),2
-ms_perak_74,Milestone 74 (Perak count from Ipoh),,road_ms,3.85244,101.44788,700,milestone,geo.MilestoneCount interpolation between printed HIND/Kirby anchors (interpolated),2
 padang_serai,Padang Serai,Padang Serai area,kampong,5.51500,100.56900,1500,hind_tile,HIND 'Padang Serai',2
 pahang,Pahang,PAHANG|Pahang State|State of Pahang|Pahang area,state,3.80000,102.60000,60000,modern_ref,"coordinates typed from general knowledge, unchecked",2
 palembang,Palembang,,town,-2.98611,104.75556,5000,wikipedia,Wikipedia 'Palembang',2
@@ -325,6 +321,7 @@ province_wellesley,Province Wellesley,Province Welleslay|Seberang Perai,area,5.3
 puchong,Puchong,,town,3.03000,101.62000,2000,existing,"prototype gazetteer (modern coords, unchecked)",2
 rantau,Rantau,Rantau Negri Sembilan|RANSU,town,2.58000,101.97000,4000,existing,"prototype gazetteer (modern coords, unchecked); JM-54 'RANSU (TN-?)' read as Rantau: a guess",2
 g_slim,SLIM,,area,3.85300,101.48100,1500,existing,prototype gazetteer (hind): = Slim village; JM-54 'SLIM'; HIND 'Slim' (PS HB CH PTO) at the Slim River Bridge,2
+salak,Salak,,town,2.75300,101.76300,1000,existing,prototype gazetteer (HIND map reading); Kg Salak,2
 seletar_reservoir,Seletar Reservoir,Upper Seletar Reservoir,area,1.40000,103.80000,2500,modern_ref,"coordinates typed from general knowledge, unchecked",2
 senai,Senai,,town,1.58333,103.63333,2500,wikipedia,Wikipedia 'Senai',2
 sitiawan,Sitiawan,,town,4.21680,100.69780,2000,wikipedia,Wikipedia 'Sitiawan',2
@@ -377,6 +374,8 @@ ms_kl_22,Milestone 22 (count from Kuala Lumpur),,road_ms,3.35277,101.59306,1200,
 ms_kl_27,Milestone 27 (count from Kuala Lumpur),,road_ms,3.40970,101.62783,1200,milestone,geo.MilestoneCount interpolation between printed HIND/Kirby anchors,1
 ms_perak_55,Milestone 55 (Perak count from Ipoh),,road_ms,3.98055,101.31987,700,milestone,geo.MilestoneCount interpolation between printed HIND/Kirby anchors (interpolated),1
 ms_perak_60,Milestone 60 (Perak count from Ipoh),,road_ms,3.92231,101.34905,700,milestone,geo.MilestoneCount interpolation between printed HIND/Kirby anchors,1
+ms_perak_62,Milestone 62 (Perak count from Ipoh),,road_ms,3.90210,101.36176,700,milestone,geo.MilestoneCount interpolation between printed HIND/Kirby anchors (interpolated),1
+ms_perak_72,Milestone 72 (Perak count from Ipoh),,road_ms,3.84430,101.42810,700,milestone,geo.MilestoneCount interpolation between printed HIND/Kirby anchors,1
 ms_perak_78,Milestone 78 (Perak count from Ipoh),,road_ms,3.82737,101.48432,700,milestone,geo.MilestoneCount interpolation between printed HIND/Kirby anchors (interpolated),1
 ms_perak_79,Milestone 79 (Perak count from Ipoh),,road_ms,3.81946,101.49196,700,milestone,geo.MilestoneCount interpolation between printed HIND/Kirby anchors (interpolated),1
 ms_perak_91,Milestone 91 (Perak count from Ipoh),,road_ms,3.68594,101.52071,700,milestone,geo.MilestoneCount interpolation between printed HIND/Kirby anchors (interpolated),1

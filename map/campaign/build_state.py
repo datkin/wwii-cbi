@@ -206,6 +206,13 @@ def load_records(files):
     return recs
 
 
+def load_inferred(path=os.path.join(ROOT, "units", "enemy_attribution.csv")):
+    """units/enemy_attribution.py output: (rid, role, surface) -> row, attributed rows only."""
+    if not os.path.exists(path):
+        return {}
+    return {(r["rid"], r["role"], r["surface"]): r for r in csv.DictReader(open(path)) if r["inferred_unit_id"]}
+
+
 def load_sents(segdir):
     S = {}
     for f in glob.glob(os.path.join(segdir, "*.sents.jsonl")):
@@ -605,8 +612,12 @@ class Strength:
 
 # ------------------------------------------------------------------------------------------------------------ build
 class Builder:
-    def __init__(self, recs, sents):
+    def __init__(self, recs, sents, inferred="auto"):
+        """inferred: {(rid, role, surface): attribution row} from units/enemy_attribution.csv ('auto' loads it; {} or None = none)."""
         self.R = Resolver()
+        self.inf_attr = load_inferred() if inferred == "auto" else (inferred or {})
+        self.inf_pending = defaultdict(list)      # unit -> inferred_enemy observations awaiting the 24 h rule
+        self.inf_dropped = Counter()
         self.org = Org(self.R)
         self.str = Strength(self.R)
         self.L = load_roads()
@@ -704,6 +715,13 @@ class Builder:
                 ob["multi"] = 1
             if uid.endswith("_GEN") or nids > 1 and self.R.units.get(uid, {}).get("echelon") in ("army", "army_group"):
                 self.generic.append(dict(ob, u=uid))
+                a = self.inf_attr.get((r["_id"], role, nm)) if uid == "J_GEN" and ob["r"] != "mv_from" and k == "stated" else None
+                if a:
+                    iu = a["inferred_unit_id"]
+                    iob = dict(ob, k="inferred_enemy", sd="J", um="enemy_inference", cf=a["conf"], r=ob["r"],
+                               inf={"surface": nm, "unit": iu, "level": a["level"], "conf": a["conf"], "basis": a["basis"],
+                                    "alts": a["alternatives"], "axis": a["axis"]})
+                    self.inf_pending[iu].append(iob)
             else:
                 self.obs[uid].append(ob)
                 self.generic.append(dict(ob, u=uid))
@@ -792,6 +810,34 @@ class Builder:
             self.obs[u].sort(key=lambda o: (o["t"], o["k"] != "stated"))
         self.generic.sort(key=lambda o: o["t"])
         self.relative(deferred)
+        self.merge_inferred()
+
+    def merge_inferred(self):
+        """Add inferred_enemy observations (units/enemy_attribution.csv). A separate provenance class: one never overrides a
+        stated observation of the same unit within 24 h (it is dropped, counted); only conf h ones may set the J front."""
+        self.inf_stats = Counter()
+        for uid, lst in self.inf_pending.items():
+            if uid not in self.R.units:
+                self.inf_stats["unit_unknown"] += len(lst)
+                continue
+            stated = [datetime.strptime(o["t"], "%Y-%m-%dT%H:%M") for o in self.obs.get(uid, []) if o["k"] == "stated"]
+            seen = set()
+            for iob in sorted(lst, key=lambda o: o["t"]):
+                key = (iob["t"], iob["pl"], iob["id"], iob["inf"]["surface"])
+                t = datetime.strptime(iob["t"], "%Y-%m-%dT%H:%M")
+                if key in seen:
+                    continue
+                seen.add(key)
+                if any(abs((t - st).total_seconds()) <= 86400 for st in stated):
+                    self.inf_stats["dropped_stated_within_24h"] += 1
+                    continue
+                self.obs[uid].append(iob)
+                self.inf_stats["kept"] += 1
+                self.inf_stats["kept_conf_" + iob["inf"]["conf"]] += 1
+                if iob["inf"]["conf"] == "h":
+                    self.generic.append(dict(iob, u=uid))
+            self.obs[uid].sort(key=lambda o: (o["t"], o["k"] != "stated"))
+        self.generic.sort(key=lambda o: o["t"])
 
     def relative(self, deferred):
         """pos records whose place slot names another unit ('left of 4 Norfolk'): placed at that unit's position that day."""
@@ -971,7 +1017,7 @@ class Builder:
                 while ptr < len(pa) and pa[ptr][0]["t"] <= ts:
                     o, c = pa[ptr]
                     ptr += 1
-                    if o["sd"] == "J" and o["k"] == "stated":
+                    if o["sd"] == "J" and (o["k"] == "stated" or o["k"] == "inferred_enemy" and o["inf"]["conf"] == "h"):
                         ot = datetime.strptime(o["t"], "%Y-%m-%dT%H:%M")
                         if jmax is None:
                             ok = c <= ENTRY.get(a, 60000)
@@ -998,6 +1044,8 @@ class Builder:
                         k[side] = {"ch": round(f[0]), "ll": [round(p[0], 5), round(p[1], 5)], "at": nearest_town(p),
                                    "ms": self.ms_label(p), "by": f[1]["u"], "pl": f[1]["pl"], "ot": f[1]["t"], "s": f[1]["s"],
                                    "bar": self.bar(L, f[0])}
+                        if f[1]["k"] == "inferred_enemy":
+                            k[side]["inf"] = 1          # this front point rests on an inferred enemy attribution
                 if jmax and cfront and cfront[0] > jmax[0]:
                     k["gap_km"] = round((cfront[0] - jmax[0]) / 1000, 1)
                 keys.append(k)
@@ -1061,10 +1109,13 @@ class Builder:
                 u = units[f]
                 mem = []
                 for m in sorted(ms)[:14]:
-                    mem.append([m, located[m]["pl"], located[m]["t"][5:16], located[m]["s"][:2]])
+                    mem.append([m, located[m]["pl"], located[m]["t"][5:16], located[m]["s"][:2]] + ([1] if located[m]["k"] == "inferred_enemy" else []))
                     self.cited.update(located[m]["s"][:2])
-                out.append({"d": d, "u": f, "name": u["short"], "sd": u["side"], "ech": u["echelon"], "lvl": SECT_ECH[u["echelon"]],
-                            "n": len(ms), "poly": blob(pts, 2500), "mem": mem})
+                row = {"d": d, "u": f, "name": u["short"], "sd": u["side"], "ech": u["echelon"], "lvl": SECT_ECH[u["echelon"]],
+                       "n": len(ms), "poly": blob(pts, 2500), "mem": mem}
+                if any(located[m]["k"] == "inferred_enemy" for m in ms):
+                    row["inf"] = 1                          # hull includes a unit placed only by an inferred enemy attribution
+                out.append(row)
         return out
 
     # -- force ratio per front segment (axis)
@@ -1101,6 +1152,8 @@ class Builder:
                     located.add(uid)
                     ent = {"u": uid, "lbl": self.R.units[uid]["short"], "pos": o["pl"], "ot": o["t"], "via": via or "",
                            "s": o["s"][:2], "k": o["k"], "km": round((c - contact) / 1000, 1)}
+                    if o["k"] == "inferred_enemy":
+                        ent["inf"] = 1
                     if self.str.is_combat(uid):
                         lo, hi, basis, src = self.str.band(uid, t)
                         ent.update(lo=round(lo), hi=round(hi), basis=basis)
@@ -1125,7 +1178,11 @@ class Builder:
                       "no Commonwealth infantry located near the contact point" if not C["hi"] else ""
                 for e in J["units"] + C["units"]:
                     self.cited.update(e.get("s", []))
-                out.append({"axis": a, "date": d, "t": t.strftime("%Y-%m-%dT%H:%M"),
+                if any(e.get("inf") for e in J["units"] + C["units"]) or key.get("j", {}).get("inf"):
+                    infflag = {"inf": 1}
+                else:
+                    infflag = {}
+                out.append({**infflag, "axis": a, "date": d, "t": t.strftime("%Y-%m-%dT%H:%M"),
                             "contact": key.get("j", key.get("c"))["at"], "J": J, "C": C,
                             "ratio_lo": None if rlo is None else round(rlo, 2), "ratio_hi": None if rhi is None else round(rhi, 2),
                             "modelled": True, "gap": gap, "cutoff": cutoff[:10]})
@@ -1420,6 +1477,7 @@ def main():
     ap.add_argument("--out", default=os.path.join(HERE, "campaign.json"))
     ap.add_argument("--axes", default=AXES_FILE, help="front_axes.json: {axis_id: {desc, pts: [[lat, lon], ...]}} overriding AXES_DEF per axis (optional)")
     ap.add_argument("--sents", default=os.path.join(HERE, "sentences.json"))
+    ap.add_argument("--no-inferred", action="store_true", help="ignore units/enemy_attribution.csv (baseline without inferred enemy observations)")
     a = ap.parse_args()
     AXES_FILE = a.axes
     if a.files:
@@ -1427,12 +1485,14 @@ def main():
     else:   # landed batches + supplementary passes, with superseded lines blanked (units/runs_io.py)
         sys.path.insert(0, os.path.join(ROOT, "units"))
         import runs_io
+        if os.environ.get("CBI_SHADOW"):          # private copy of the superseded-line shadows (units/_runs is shared with other builders)
+            runs_io.SHADOW = os.environ["CBI_SHADOW"]
         files, _sup = runs_io.materialise(runs_io.landed())
     recs = load_records(files)
     sents = load_sents(a.seg)
     dstats = Counter()
     assign_dates(recs, dstats)
-    B = Builder(recs, sents)
+    B = Builder(recs, sents, inferred={} if a.no_inferred else "auto")
     B.observations()
     B.flag_jumps()
     moves = B.build_moves()
@@ -1467,12 +1527,12 @@ def main():
         t = day.replace(hour=18)
         cur = {"C": 0, "J": 0}
         curs = {"C": 0, "J": 0}
-        kinds = {s: {"stated": 0, "inferred": 0, "modelled": 0} for s in "CJ"}
+        kinds = {s: {"stated": 0, "inferred": 0, "inferred_enemy": 0, "modelled": 0} for s in "CJ"}
         for u in B.obs:
             o, via = B.position(u, t, parent_fallback=False)
             if o:
                 cur[u[0]] += 1
-                kinds[u[0]]["stated" if o["k"] == "stated" else "inferred"] += 1
+                kinds[u[0]]["stated" if o["k"] == "stated" else "inferred_enemy" if o["k"] == "inferred_enemy" else "inferred"] += 1
                 if o["t"][:10] == d:
                     curs[u[0]] += 1
         for u in B.mod_counts[d][1]:
@@ -1480,7 +1540,7 @@ def main():
                 kinds[u[0]]["modelled"] += 1
         per_day[d] = {"placed_C": cur["C"], "placed_J": cur["J"], "today_C": curs["C"], "today_J": curs["J"],
                       "stated_C": kinds["C"]["stated"], "stated_J": kinds["J"]["stated"], "inferred_C": kinds["C"]["inferred"],
-                      "inferred_J": kinds["J"]["inferred"], "modelled_C": kinds["C"]["modelled"], "modelled_J": kinds["J"]["modelled"],
+                      "inferred_J": kinds["J"]["inferred"], "inf_enemy_C": kinds["C"]["inferred_enemy"], "inf_enemy_J": kinds["J"]["inferred_enemy"], "modelled_C": kinds["C"]["modelled"], "modelled_J": kinds["J"]["modelled"],
                       "island_disposition_C": B.mod_kinds[d].get("disposition", 0), "island_area_C": B.mod_kinds[d].get("sector", 0),
                       "records": len(rs), "used": len(used), "dropped": len(rs) - len(used),
                       "why": dict(why.most_common(5)),
@@ -1505,6 +1565,8 @@ def main():
         "observations_stated": sum(1 for v in B.obs.values() for o in v if o["k"] == "stated"),
         "observations_order": sum(1 for v in B.obs.values() for o in v if o["k"] == "order"),
         "observations_relative": sum(1 for v in B.obs.values() for o in v if o["k"] == "rel"),
+        "observations_inferred_enemy": sum(1 for v in B.obs.values() for o in v if o["k"] == "inferred_enemy"),
+        "inferred_enemy": {"attribution_rows_attributed": len(B.inf_attr), **dict(B.inf_stats)},
         "time_quality": dict(Counter(o["tq"] for v in B.obs.values() for o in v)), "obs_place_accuracy": dict(acc),
         "used_by_source": dict(srcs), "per_day": per_day, "moves": len(moves), "moves_dropped_too_long": B.long_moves,
         "unplaced_strings": B.unplaced.most_common(40),
@@ -1525,6 +1587,7 @@ def main():
                      "Fronts are derived, not stated; axes are straight segments between towns except Tapah-Labis (traced road).",
                      "Command sectors are hulls of the located units of a formation on that day (parents by date from oob_timeline.csv); they are not stated boundaries.",
                      "Force ratios are MODELLED: stated strengths (+-15%) from strength_timeline.csv, else establishment (60-100%).",
+                     "INFERRED ENEMY (k=inferred_enemy, red hollow dot, '?' suffix): a generic Japanese reference ('the enemy', 'the Japanese', 'enemy tanks') attributed to a formation by record date and place -> front axis -> units/j_axis_formations.csv (units/enemy_attribution.py). Not stated by any source; never overrides a stated observation of the same unit within 24 h; only conf h may advance the J front; fronts, force rows and sectors that use one carry an 'includes inferred enemy attribution' flag. The panel toggle hides them.",
                  ]},
         "units": U, "mod": mod, "moves": moves, "fronts": fr, "anchors": anchors, "sectors": sectors, "force": force,
         "force_doc": "MODELLED. Units within %d km of an axis and %d km of the contact point (J front, else C front) at 18:00 "

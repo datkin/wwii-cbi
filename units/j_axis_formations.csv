@@ -1,0 +1,48 @@
+row,axis,km_from,km_to,from_date,to_date,formation_id,level,arm,evidence,conf,note
+1,kelantan,0,150,1941-12-08,1941-12-27,J_56INF,det,,wig07:360;jm107:429;jm107:411;kirby1:4665,h,"Takumi Detachment (56 Inf, 18 Div) landed Kota Bharu 7/8 Dec, Kuala Krai 19 Dec; the only Japanese formation on the Kelantan axis until the 55th Inf landed on 30 Dec"
+2,kelantan,0,150,1941-12-28,1942-01-14,J_55INF,det,,kirby1:4667;jm54:883;jm54:1044,m,55 Inf (Kiba Det) landed Kota Bharu 30 Dec to follow the 56th down the coast; 56 Inf already at Kuantan
+3,pahang,0,120,1941-12-22,1942-01-03,J_56INF,det,,kirby1:4665;jm107:466;jm54:881,h,Takumi Det took Kuantan 31 Dec (patrol contact north of Kuantan 23 Dec)
+4,pahang,0,120,1942-01-04,1942-01-12,J_18DIV,div,,jm54:881;jm54:1044;kirby1:4667,m,both 56 Inf and 55 Inf (two regiments of 18 Div) around Kuantan until the Kiba Det left Kuantan on 11 Jan
+5,east_coast,0,300,1942-01-11,1942-02-01,J_55INF,det,,jm54:1044;jm54:1046;wig13:530;jm54:1049,m,"Kiba Det (55 Inf) Kuantan 11 Jan - Endau 18 Jan - Mersing 26 Jan, then diverted to Kluang; 22 Aus Bde the opponent at Mersing"
+6,kluang,0,70,1942-01-20,1942-01-27,J_5DIV,div,,jm54:962;kirby1:5452,m,21 Inf (5 Div) Yong Peng - Labis; Labis axis 20-27 Jan
+7,kluang,60,180,1942-01-25,1942-02-02,J_5DIV,div,,jm54:1000;jm54:1004;jm54:1054,m,"5 Div elements (Rengam, Sugiura Unit at Kulai, Saeki Det at Kluang)"
+8,kluang,60,180,1942-01-28,1942-02-02,J_18DIV,div,,wig13:530;jm54:1039;jm54:1049;jm54:1051,m,"18 Div main body (55 Inf, Kiba Det) joined at Kluang 29 Jan - 1 Feb"
+9,kroh,0,260,1941-12-08,1941-12-26,J_42INF,det,,jm54:424;jm54:450;jm107:431;kirby1:4082,m,"Ando Detachment = 42 Inf (5 Div), the Patani Force: Patani 8 Dec, Yala 10 Dec, Kroh/Grik 16-17 Dec"
+10,kroh,100,200,1941-12-17,1941-12-19,J_MASAKI,det,,jm54:586;jm54:587,m,"Masaki Det (5 Gds, Guards Div) advance party Dedon 17 Dec, Kuro 18 Dec behind the Ando Det"
+11,kroh,200,320,1941-12-22,1941-12-30,J_5DIV,div,,jm54:567;jm54:751,m,Ando Det with elements of 5 Div reached Kuala Kangsar 24-30 Dec
+12,trunk,0,135,1941-12-08,1941-12-16,J_5DIV,div,,jm54:450;jm54:475;jm54:492;jm54:531;jm54:542;prasad:3051,h,"5 Div main force Sadao 10 Dec; Saeki Det, 41 Inf, 11 Inf (several regiments) Jitra 11-12 Dec, Alor Star 13 Dec, Gurun 14-15 Dec"
+13,trunk,100,260,1941-12-14,1941-12-26,J_5DIV,div,,jm54:542;jm54:553;jm54:559;jm54:562;jm54:672,h,Gurun - Sungei Patani - Butterworth (Penang Det) - Taiping 23 Dec
+14,trunk,245,345,1941-12-23,1942-01-07,J_5DIV,div,,jm54:559;jm54:562;jm54:567;kirby1:4264,h,"5 Div Taiping 23 Dec, then Ipoh advance"
+15,trunk,245,345,1941-12-23,1942-01-07,J_4GDS,regt,,kirby1:3179;kirby1:4260;kirby1:4265;kirby1:4266;jm54:798;wig10:455,m,"4 Gds (Guards Div) concentrated in the Taiping-Ipoh area by 23 Dec, attacked 26 Dec, kept in reserve; a battalion landed Telok Anson 2 Jan"
+16,trunk,320,345,1942-01-08,1942-01-11,J_5GDS,regt,,wig11:234;kirby1:4950,m,Guards Div 5th Regiment in Ipoh 8-10 Jan
+17,trunk,335,440,1941-12-28,1942-01-06,J_5DIV,div,,jm54:761;jm54:770;jm54:779;jm54:809;jm54:811;wig10:452,h,5 Div advancing Ipoh - Kampar 1 Jan - Sungkai 4-5 Jan
+18,trunk,400,470,1942-01-04,1942-01-09,J_5DIV,div,,kirby1:4803;kirby1:4841;jm54:830;jm54:831;jm54:839;jm54:841;wig10:599,h,"Trolak - Slim River 7 Jan (42 Inf, 11 Inf, tank bn) - Tanjong Malim 8-9 Jan"
+19,trunk,440,600,1942-01-08,1942-01-13,J_5DIV,div,,jm54:839;jm54:845;jm54:852;jm54:942;jm54:943,h,"11 Inf / III/11 Rasa, Rawang 10-11 Jan; 5 Div Kuala Lumpur 11-12 Jan, Cheras 12 Jan"
+20,trunk,500,600,1942-01-10,1942-01-14,J_4GDS,regt,,wig11:245;wig11:257;jm54:872,m,"Guards battalion (II/4 Gds) at Kajang 11 Jan, reached Kuala Lumpur as the 11 Div left"
+21,trunk,560,740,1942-01-12,1942-01-19,J_5DIV,div,,jm54:942;jm54:943;jm54:947;jm54:951;jm54:954;jm54:958,m,Mukaide Det and 5 Div: Cheras 12 Jan - Seremban 13 - Tampin 14 - Gemas 15-19 Jan
+22,trunk,700,870,1942-01-15,1942-01-27,J_5DIV,div,,jm54:954;jm54:958;jm54:962;jm54:996;jm54:1009,h,Gemas - Yong Peng 22-24 Jan - Ayer Hitam 25 Jan
+23,trunk,840,935,1942-01-26,1942-02-08,J_5DIV,div,,jm54:1002;kirby1:6347;wig14:599,m,5 Div Johore Bahru / Sungei Skudai 31 Jan
+24,trunk,840,935,1942-01-26,1942-02-08,J_18DIV,div,,kirby1:6347;wig14:599,m,18 Div Sungei Skudai area 31 Jan
+25,trunk,840,935,1942-01-28,1942-02-08,J_IGD,div,,jm54:1022;kirby1:6347;wig14:600,m,Guards Div (5 Gds) Johore Bahru 31 Jan; Tebrau area
+26,trunk,925,950,1942-02-08,1942-02-15,J_IGD,div,,jm54:1237;jm54:1279;wig16:831;perc:3468;kirby1:6877,h,Guards Div on the island's north-east: Johore Bahru / Kranji - Mandai - Nee Soon 8-13 Feb
+27,trunk,945,965,1942-02-10,1942-02-15,J_5DIV,div,,wig16:830;wig16:448;wig16:838;jm54:1293,m,5 Div reached Bukit Timah village night 10 Feb; east of the trunk road
+28,trunk,945,965,1942-02-10,1942-02-15,J_18DIV,div,,wig16:830;wig16:448;jm54:1300,m,"18 Div about a mile west of Bukit Timah, holding the Bukit Timah area 11 Feb"
+29,trunk,945,965,1942-02-13,1942-02-15,J_IGD,div,,wig17:141;jm54:1279,m,Guards Div advancing south from Nee Soon / Mandai (Woodleigh 14 Feb)
+30,singapore,0,25,1942-02-08,1942-02-09,J_5DIV,div,,jm54:1234,m,"5 Div crossed the strait night 8/9 Feb, Tengah airfield"
+31,singapore,0,25,1942-02-08,1942-02-12,J_18DIV,div,,jm54:1300;wig16:830;wig16:448;jm54:1234,m,18 Div south of Tengah airfield and west of Bukit Timah 10-11 Feb
+32,singapore,0,60,1942-02-12,1942-02-15,J_5DIV,div,,wig16:838;prasad:6622;jm54:1293,m,"5 Div east of the trunk road: Racecourse, Paya Lebar"
+33,singapore,0,60,1942-02-12,1942-02-15,J_18DIV,div,,wig16:448;jm54:1300,m,18 Div west of Bukit Timah toward the city
+34,coast,0,70,1941-12-30,1942-01-08,J_11INF,regt,,jm54:779;wig10:455;kirby1:4334,m,III/11 and 11 Inf (5 Div) seaborne from Port Weld to Telok Anson / Kuala Selangor
+35,coast,0,70,1942-01-09,1942-01-13,J_11INF,regt,,wig10:549;jm54:779,m,III/11 to Kuala Selangor and Port Swettenham 10-12 Jan
+36,coast,0,70,1942-01-09,1942-01-13,J_4GDS,regt,,wig11:245;wig10:549;jm54:868,m,II/4 Gds landed near Port Swettenham 10 Jan; 4 Gds Klang 11 Jan
+37,coast,40,240,1942-01-10,1942-01-16,J_IGD,div,,jm54:868;jm54:968;jm54:969;jm54:973;wig12:70;kirby1:5200,h,"Guards Div down the coast: Klang 11 Jan, Port Dickson 13 Jan (4 Gds), Ransu 14 Jan (5 Gds), Malacca 14 Jan"
+38,coast,200,380,1942-01-14,1942-01-31,J_IGD,div,,jm54:977;prasad:4979;prasad:4986;kirby1:5269;kirby1:5254;kirby1:5322;kirby1:5324;jm54:988;jm54:990;jm54:1012;jm54:1018;perc:2443,h,Guards Div (4 Gds and 5 Gds) Muar 15-18 Jan - Bakri 18-19 - Parit Sulong 20-22 - Batu Pahat 16-25 Jan
+39,coast,330,470,1942-01-22,1942-02-10,J_IGD,div,,jm54:1012;jm54:1018;jm54:1022;kirby1:6347;wig14:600,m,Guards Div Batu Pahat - Senggarang - Rengit - Tebrau area 31 Jan
+40,trunk,0,965,1941-12-11,1942-01-31,J_TKBN5,bn,tank,perc:1156;prasad:3051;prasad:3552;jm54:761;kirby1:4803;kirby1:4819,m,"Tank bn (5 Div) / 3 Tank Group with 5 Div: Jitra 11 Dec, Gurun 15 Dec, Kampar 1 Jan, Slim River 7 Jan; the only Japanese armour with stated positions"
+41,trunk,925,965,1942-02-10,1942-02-15,J_TKBN5,bn,tank,wig16:271;wig16:284;kirby1:6696;kirby1:6706;prasad:6197;prasad:6382;prasad:6586,m,"Tank bn (5 Div) at Bukit Timah 10-12 Feb, Nee Soon cross roads 12 Feb, Sime/Lornie roads 14 Feb"
+42,singapore,0,60,1942-02-10,1942-02-15,J_TKBN5,bn,tank,perc:3388;prasad:6622,m,"Tank bn (5 Div) main road south of Bukit Timah 10 Feb, Paya Lebar airfield 15 Feb"
+43,pahang,230,300,1942-01-08,1942-01-13,J_5DIV,div,,jm54:839;jm54:845;jm54:852;jm54:942;jm54:943,h,same stretch as the trunk row 19: the pahang axis ends at Kuala Lumpur (5 Div Kuala Lumpur 11-12 Jan)
+44,pahang,230,300,1942-01-10,1942-01-14,J_4GDS,regt,,wig11:245;wig11:257;jm54:872,m,same stretch as trunk row 20: Guards battalion (II/4 Gds) reached Kajang / Kuala Lumpur 11 Jan
+45,singapore,20,60,1942-02-13,1942-02-15,J_IGD,div,,wig17:141;jm54:1279;perc:3468,m,"Guards Div south from Nee Soon / Mandai toward MacRitchie Reservoir, Woodleigh, Serangoon road 13-15 Feb"
+46,east_coast,0,60,1941-12-22,1942-01-03,J_56INF,det,,kirby1:4665;jm107:466;jm54:881,h,Kuantan: the same stretch as pahang row 3 (the east_coast and pahang axes both start at Kuantan)
+47,east_coast,0,60,1942-01-04,1942-01-12,J_18DIV,div,,jm54:881;jm54:1044;kirby1:4667,m,Kuantan: same stretch as pahang row 4

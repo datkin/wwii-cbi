@@ -15,3 +15,25 @@ the kampar route;kampar;;;m;JM-54 pursuit route
 british malay;malaya;;;l;country-level: JM-54 'BRITISH MALAY(A)' = the whole colony; acc 400 km, unused for positions
 british malaya;malaya;;;l;country-level
 torengata;trengganu;;;l;JM-54 878: Wami Det battalion dispatched from TORENGATA to Kuantan 23 Dec; read as Trengganu (state-level, unverified)
+# --- cross-source conflict fixes (search/reports/conflicts_resolved.md). Keys marked [fix01] are disambiguated strings written by extract/runs/supp-fix/fix01.jsonl for a name that is ambiguous as a bare string (the Causeway, the Gap, Milestone 7x); inferred placements, conf l.
+the durian causeway (ms 18/19);kota_tampan;near;;l;Prasad 3831 (21 Dec): 5/2 Punjab held the Durian Causeway MS 18/19 on the Kuala Kangsar-Grik road, 2 A&SH at Kota Tampan; no coordinates for the causeway, placed at Kota Tampan (acc 3 km). Was resolved as 'the Causeway' (Singapore) / unresolved milestone
+the small causeway, a mile north of kotah t ampan;kota_tampan;n_of;1.5;m;Prasad 3829 (20 Dec): causeway a mile N of Kotah Tampan blown by 15 Field Coy; was resolved to the Singapore Causeway
+the gap (pasir panjang ridge);pasir_panjang;at;;m;[fix01] The Gap = where Buona Vista Road crosses the Pasir Panjang Ridge, Singapore 13 Feb 1942 (Perc 3497, Kirby 7016, Prasad 6511); bare 'the Gap' resolves to the Gap below Fraser's Hill
+the gap (thomson road between 53rd and 55th brigades);thomson;near;;l;[fix01] Kirby 7035-7036 (14 Feb): gap east of the reservoir, Thomson Road/Point 105, between 53rd and 55th Brigades
+milestone 71 (ayer hitam road ne of batu pahat);batu_pahat;ne_of;6;l;[fix01] road-block on the Batu Pahat-Ayer Hitam road 'north-east of the town' (Kirby 5468, Prasad 5216, 21-22 Jan 1942); the milestone count of this road is not in the gazetteer (bare 'Milestone 71/72' read as the Perak trunk-road count = 340 km away); distance 6 km from Batu Pahat is an estimate
+milestone 72 (ayer hitam road ne of batu pahat);batu_pahat;ne_of;7.5;l;[fix01] second road-block, one mile beyond Milestone 71 (Prasad 5218-5219, Kirby 5469, 22-23 Jan); estimate
+the ayer hitam road near milestone 72;batu_pahat;ne_of;7.5;l;Kirby 5468-5469 (21 Jan): same road-block as 'Milestone 72'
+milestone 74 (mersing-jemaluang road);nithsdale_estate;near;;l;[fix01] Prasad 5379/5454 (25-27 Jan): Milestone 74 on the Mersing-Jemaluang road = the Nithsdale ambush position (company of 2/18 Bn); bare 'Milestone 74' read as the Perak trunk-road count
+milestone 62 (three miles west of gemas);gemas;w_of;4.8;m;[fix01] Prasad 4914 (14 Jan): 2/30 Bn astride the main road at Milestone 62, three miles west of Gemas (Gemas-Tampin road count); bare 'Milestone 62' read as the Perak trunk-road count
+west of the road from mersing, near a height known as gibraltar hill;nithsdale_estate;near;;l;Wigmore 459 (26 Jan): Edgley's company of 2/18 Bn in the Nithsdale ambush position; Gibraltar Hill is not in the gazetteer
+the grik road;lenggong;near;;l;in the Dec 1941 Perak records (17-22 Dec: Argylls, 5/2 Punjab, 12 Bde) the Kuala Kangsar-Lenggong-Grik road, sector Lenggong-Sauk; not Grik town (60 km further N)
+the grik road positions;betong;near;;l;Prasad 3777 (13 Dec): 5/14 Punjab, Kroh-Grik road N of Kroh, withdrew to Betong (Kirby 3818)
+salak north;kuala_kangsar;s_of;8;l;Salak North (Perak, S of Kuala Kangsar on the Ipoh road; Prasad 3845 22 Dec); bare name matched Kg Salak in Selangor = 300 km out; distance estimated
+the river bakok;labis;s_of;20;l;Prasad 5196 (22 Jan): front stabilised behind the river Bekok after a 6-mile withdrawal; 8 Bde was 12 miles S of Labis (Perc 2512); fuzzy-matched Sungei Balok (Pahang) before; estimate
+a rubber estate at sayong halt;kluang;s_of;18;l;Prasad 5377 (25 Jan): after a night march of ~12 miles from the Mengkibol (Kluang) area; Sayong Halt not in the gazetteer (was fuzzy-matched to a halt near Kulai/Sedenak); estimate
+the junction at yong peng of the road from muar;yong_peng;near;;m;Wigmore 595: the Yong Peng road junction (was placed at Muar)
+sungei sayong halt;kluang;s_of;18;l;Wigmore 320 (25-26 Jan): 8 Bde withdrawn 'the same night' to Sayong Halt (= Prasad's 'rubber estate at Sayong Halt', ~12 miles from the Kluang area); halt not in the gazetteer; estimate
+seremdan [sic?] vicinity;serendah;near;;m;JM-54 839-844 (9 Jan): the pursuit list Kuala Kubu - Rasa - Batang Kali - William [?] - SEREMDAN - Rawang: SEREMDAN = Serendah (between Batang Kali and Rawang), not Seremban (100 km S)
+defensive positions between the defile and the causeway;yong_peng;w_of;7;l;Kirby 5314/5381, Wigmore 154 (20-23 Jan): the causeway between the Bukit Pelandok defile and Yong Peng (Muar road); bare 'the causeway' = the Singapore Causeway; position estimated 7 km W of Yong Peng
+the causeway (bukit pelandok-yong peng road);yong_peng;w_of;7;l;[fix01] the causeway between the defile and Yong Peng, held till 7 pm on 23 Jan and blown (Wigmore 154, 194, 723; Kirby 5484); estimate
+the causeway (kota tampan, perak);kota_tampan;n_of;1.5;l;[fix01] Dec 1941 Perak: the causeway N of Kota Tampan blown on 20 Dec (Prasad 3829, Wigmore 283, Kirby 4158); bare 'the causeway' = Singapore Causeway

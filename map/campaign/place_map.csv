@@ -1,5 +1,5 @@
 raw,n,place_id,relation,km,lat,lon,acc_m,confidence,resolver,note
-Singapore,149,singapore,at,,1.29000,103.85000,5000,h,parse,
+Singapore,148,singapore,at,,1.29000,103.85000,5000,h,parse,
 Singora,59,singora,at,,7.20000,100.60000,3000,h,parse,
 Kota Bharu,55,kota_bharu,at,,6.13000,102.24000,2000,h,parse,
 Batu Pahat,44,batu_pahat,at,,1.83200,102.94500,1500,h,parse,
@@ -15,8 +15,8 @@ the trunk road,28,,,,,,,unresolved,unresolved,unresolved: generic feature (needs
 Benut,26,benut,at,,1.63800,103.26200,1200,h,parse,
 Camranh Bay,26,cam_ranh_bay,at,,12.10000,109.20000,21500,l,fuzzy,fuzzy/OCR match to 'camrana bay'
 Kluang,26,kluang,at,,2.03000,103.32000,1500,h,parse,
-the Causeway,26,the_causeway,at,,1.46400,103.76400,300,h,parse,
 Muar,25,muar,at,,2.04500,102.56800,1500,h,parse,
+the Causeway,25,the_causeway,at,,1.46400,103.76400,300,h,parse,
 the bridge,25,,,,,,,unresolved,unresolved,unresolved: generic feature (needs record context)
 the island,25,singapore_island,at,,1.35000,103.81000,20000,m,parse,
 the railway,25,,,,,,,unresolved,unresolved,unresolved: generic feature (needs record context)
@@ -78,7 +78,7 @@ the beaches,10,,,,,,,unresolved,unresolved,unresolved: vague (no place)
 the ridge,10,,,,,,,unresolved,unresolved,unresolved: vague (no place)
 Baling,9,baling,at,,5.67600,100.91600,2000,h,parse,
 Butterworth,9,butterworth,at,,5.39417,100.36639,1500,h,parse,
-Chongdong,9,changlun,at,,6.43180,100.43000,1500,h,parse,
+Chongdong,9,chondong,at,,5.94000,102.26000,4000,h,parse,
 Gemas,9,gemas,at,,2.58000,102.60000,500,h,parse,
 Kajang,9,kajang,at,,2.99300,101.78900,600,h,parse,
 Kampar,9,kampar,at,,4.31278,101.15325,1500,h,parse,
@@ -155,17 +155,16 @@ Telok Anson area,6,telok_anson,near,,4.02500,101.02000,3000,h,parse,
 its right,6,,,,,,,unresolved,unresolved,unresolved: vague (no place)
 the Anambas Islands,6,netherlands_east_indies,at,,-3.00000,110.00000,1000000,m,parse,
 the Bukit Timah Road,6,bukit_timah,at,,1.32941,103.80208,1500,h,parse,
-the Grik road,6,grik,at,,5.41667,101.13333,2000,h,parse,
+the Grik road,6,lenggong,near,,5.06791,100.97233,2000,l,alias,"in the Dec 1941 Perak records (17-22 Dec: Argylls, 5/2 Punjab, 12 Bde) the Kuala Kangsar-Lenggong-Grik road, sector Lenggong-Sauk"
 the Line of Communication Area,6,line_of_communication_area,at,,3.00000,101.70000,60000,m,parse,
 the area,6,,,,,,,unresolved,unresolved,unresolved: vague (no place)
-the causeway,6,the_causeway,at,,1.46400,103.76400,300,h,parse,
 the main position,6,,,,,,,unresolved,unresolved,unresolved: vague (no place)
 the road junction,6,,,,,,,unresolved,unresolved,unresolved: generic feature (needs record context)
 Bukit Timah,5,bukit_timah,at,,1.32941,103.80208,1500,h,parse,
 Changlun,5,changlun,at,,6.43180,100.43000,1500,h,parse,
 Jitra,5,jitra,at,,6.26400,100.42500,1000,h,parse,
 Kahang airfield,5,kahang,at,,2.24000,103.53000,2500,h,parse,
-Kati,5,kati,at,,4.40000,100.95000,6000,h,parse,
+Kati,5,kati,at,,4.90000,100.97000,4000,h,parse,
 Kota Tampan,5,kota_tampan,at,,5.09000,100.98000,3000,h,parse,
 Kuantan town,5,kuantan,at,,3.81000,103.33000,2000,h,parse,
 Labu,5,labu,at,,2.73500,101.81500,1500,h,parse,
@@ -183,7 +182,7 @@ the Kota Bharu area,5,kota_bharu,near,,6.13000,102.24000,3000,h,parse,
 the MUAR River,5,sungei_muar,at,,2.07000,102.59000,6000,h,parse,
 the Muar area,5,muar,at,,2.04500,102.56800,1500,h,parse,
 the Naval Base area,5,naval_base,at,,1.46000,103.83000,4000,m,parse,
-the Nithsdale Estate,5,nithsdale_estate,at,,1.36000,103.87500,2500,m,parse,
+the Nithsdale Estate,5,nithsdale_estate,at,,2.40000,103.86000,3000,m,parse,
 the Port Swettenham—Kuala Lumpur Road-Puchong-Dingkil-Seremban-Morib,5,seremban,near,,2.73300,101.94500,800,m,parse,"several places named; chose the most specific: Port Swettenham, Kuala Lumpur, Puchong, Seremban, Morib; extra word(s): dingkil"
 the Singapore area,5,singapore,near,,1.29000,103.85000,5000,h,parse,
 the crossroads,5,,,,,,,unresolved,unresolved,unresolved: vague (no place)
@@ -212,7 +211,7 @@ Khlaung Ngae,4,khlaung_ngae,at,,6.69000,100.41000,3000,h,parse,
 Klang bridge,4,klang,at,,3.04400,101.44600,2500,h,parse,
 Kodiang,4,kodiang,at,,6.39444,100.30417,1500,h,parse,
 Kotah Tampan,4,kota_tampan,at,,5.09000,100.98000,3000,h,parse,
-Kubang Krian,4,kubang_krian,at,,5.16000,100.50000,4000,h,parse,
+Kubang Krian,4,kubang_krian,at,,6.11500,102.28500,3000,h,parse,
 Mandai Village,4,mandai,at,,1.41167,103.78639,1800,h,parse,
 Merbau Pulas,4,merbau_pulas,at,,5.56200,100.65100,1500,h,parse,
 Milestone 11,4,,ms:11@ambiguous,,,,,unresolved,milestone,"unresolved: milestone < 55: Perak count N of Sungkai, KL count in Selangor, or another road; needs record context"
@@ -226,7 +225,7 @@ Pulau Ubin,4,pulau_ubin,at,,1.40500,103.96000,3000,h,parse,
 Racecourse Village,4,racecourse,at,,1.33500,103.78800,1500,m,parse,
 Rawang position,4,rawang,near,,3.32200,101.57700,3000,h,parse,
 SELANGOR,4,selangor,at,,3.30000,101.50000,40000,m,parse,
-Salak North,4,salak,at,,2.75300,101.76300,1000,h,parse,
+Salak North,4,kuala_kangsar,s_of,8,4.69432,100.93333,3900,l,alias,"Salak North (Perak, S of Kuala Kangsar on the Ipoh road"
 Seria,4,seria,at,,4.61413,114.33025,5000,h,parse,
 Sime road,4,sime_road,at,,1.34500,103.83500,1500,m,parse,
 Southern Area,4,southern_area,at,,1.28500,103.82000,6000,m,parse,
@@ -248,7 +247,7 @@ the Bukit Timah area,4,bukit_timah,at,,1.32941,103.80208,1500,h,parse,
 the Causeway sector,4,the_causeway,near,,1.46400,103.76400,300,h,parse,
 the Kroh front,4,kroh,near,,5.71200,100.99300,3000,h,parse,
 the Slim River area,4,g_slim_river_area,at,,3.84430,101.42810,5000,m,old_gaz,prototype gazetteer (ms_perak): MS 72 (Perak count from Ipoh); Slim River area (MS 68-77)
-the Sungei Raja Gali bridge,4,sungei_raja_gali,at,,6.21500,100.40000,5000,h,parse,
+the Sungei Raja Gali bridge,4,sungei_raja_gali,at,,6.17000,102.27000,6000,h,parse,
 the bridge in front of the Asun outpost position,4,asun,near,,6.31500,100.43800,3000,m,parse,extra word(s): outpost
 the defile,4,,,,,,,unresolved,unresolved,unresolved: vague (no place)
 the ferry,4,,,,,,,unresolved,unresolved,unresolved: generic feature (needs record context)
@@ -306,7 +305,7 @@ M.S. 134,3,,ms:13@ocr,,,,,unresolved,milestone,unresolved: OCR garble: 3-digit m
 MERSING,3,mersing,at,,2.43000,103.84000,1500,h,parse,
 Mahang,3,machang,at,,5.76400,102.22600,3500,l,fuzzy,fuzzy/OCR match to 'machang'
 Mantin,3,mantin,at,,2.82900,101.91800,600,h,parse,
-Milestone 72,3,ms_perak_72,ms:72@perak,,3.84430,101.42810,700,m,milestone,count assumed: >=55 can only be the Perak count (Ipoh)
+Milestone 72 (Ayer Hitam road NE of Batu Pahat),3,batu_pahat,ne_of,7.5,1.87996,102.99266,3750,l,alias,"[fix01] second road-block, one mile beyond Milestone 71 (Prasad 5218-5219, Kirby 5469, 22-23 Jan)"
 Milestone 9,3,,ms:9@ambiguous,,,,,unresolved,milestone,"unresolved: milestone < 55: Perak count N of Sungkai, KL count in Selangor, or another road; needs record context"
 Milestone 99,3,,ms:99@other:unknown road,,,,,unresolved,milestone,"unresolved: milestone > 91: not the Perak count; a different road, or an OCR garble"
 Muar town,3,muar,at,,2.04500,102.56800,1500,h,parse,
@@ -328,7 +327,7 @@ Serendah,3,serendah,at,,3.37300,101.61000,400,h,parse,
 Siputeh,3,siputeh,at,,4.46800,100.97900,1500,h,parse,
 Slim river railway station,3,g_slim_river_railway_station,at,,3.82750,101.40500,2000,m,old_gaz,prototype gazetteer (hind): = Slim River station; Slim River R.S. on HIND; Kirby Map 16 'Kg Slim and Slim River Station (MS 70)'
 Sumpitan,3,,,,,,,unresolved,unresolved,unresolved: unknown place: Sumpitan
-Sungei Raja Gali beach,3,sungei_raja_gali,at,,6.21500,100.40000,5000,h,parse,
+Sungei Raja Gali beach,3,sungei_raja_gali,at,,6.17000,102.27000,6000,h,parse,
 THAILAND,3,siam,at,,14.00000,101.00000,500000,m,parse,
 Tanjong Pau,3,,,,,,,unresolved,unresolved,unresolved: unknown place: Tanjong Pau
 The Gurun position,3,gurun,at,,5.82020,100.47732,1500,h,parse,
@@ -364,6 +363,7 @@ the CHICHIPAGI-YAGU pass,3,jitra,n_of,1.5,6.27757,100.42500,1950,l,alias,JM-54 4
 the Choa Chu Kang Road at Milestone 12},3,,ms:12@other:singapore choa chu kang,,,,,unresolved,milestone,unresolved: Singapore Island road: milestones count from the city; not modelled
 the Dipang bridge,3,dipang,at,,4.27000,101.19000,2000,h,parse,
 the Farrer Road,3,farrer_road,at,,1.31700,103.80700,1500,m,parse,
+the Gap (Pasir Panjang Ridge),3,pasir_panjang,at,,1.29000,103.79000,1500,m,alias,"[fix01] The Gap = where Buona Vista Road crosses the Pasir Panjang Ridge, Singapore 13 Feb 1942 (Perc 3497, Kirby 7016, Prasad 6511)"
 the Golf Course,3,,,,,,,unresolved,unresolved,unresolved: unknown place: Golf Course
 the Iskandar bridge,3,,,,,,,unresolved,unresolved,unresolved: unknown place: Iskandar
 the Island,3,singapore_island,at,,1.35000,103.81000,20000,m,parse,
@@ -401,6 +401,8 @@ the airfield at Kuala Lumpur,3,kuala_lumpur,at,,3.14800,101.69500,2500,h,parse,
 the block,3,,,,,,,unresolved,unresolved,unresolved: vague (no place)
 the border,3,,,,,,,unresolved,alias,"unresolved: Thai-Malay frontier (jm54 458, Saeni unit 10 Dec) in this source"
 the bridge at Parit Sulong,3,parit_sulong,at,,1.97500,102.88400,2500,h,parse,
+the causeway (Bukit Pelandok-Yong Peng road),3,yong_peng,w_of,7,2.01000,102.99708,3600,l,alias,"[fix01] the causeway between the defile and Yong Peng, held till 7 pm on 23 Jan and blown (Wigmore 154, 194, 723"
+"the causeway (Kota Tampan, Perak)",3,kota_tampan,n_of,1.5,5.10357,100.98000,3000,l,alias,"[fix01] Dec 1941 Perak: the causeway N of Kota Tampan blown on 20 Dec (Prasad 3829, Wigmore 283, Kirby 4158)"
 the coastal road,3,,,,,,,unresolved,unresolved,unresolved: no place named
 the coastal sector,3,,,,,,,unresolved,unresolved,unresolved: no place named
 the enemy airfield,3,,,,,,,unresolved,unresolved,unresolved: vague (no place)
@@ -449,7 +451,7 @@ Bumbong Lima,2,,,,,,,unresolved,unresolved,unresolved: unknown place: Bumbong Li
 Burma,2,burma,at,,19.00000,96.00000,500000,m,parse,
 CHERAS,2,cheras,at,,3.05200,101.71900,800,h,parse,
 Choa Chu Kang,2,choa_chu_kang,at,,1.38333,103.75000,2000,h,parse,
-Chondong,2,changlun,at,,6.43180,100.43000,1500,h,parse,
+Chondong,2,chondong,at,,5.94000,102.26000,4000,h,parse,
 Command Reserve,2,,,,,,,unresolved,unresolved,unresolved: unit/force name in a place slot
 Dairy Farm,2,dairy_farm,at,,1.36000,103.78000,2000,m,parse,
 Degong,2,,,,,,,unresolved,unresolved,unresolved: unknown place: Degong
@@ -503,8 +505,8 @@ Milestone 42 in the Namazie Estate,2,,ms:42@ambiguous,,,,,unresolved,milestone,"
 Milestone 444,2,,ms:44@ocr,,,,,unresolved,milestone,unresolved: OCR garble: 3-digit milestone is N + a fraction (e.g. 414 = 41.5) or a different road's count; count unknown
 Milestone 46,2,,ms:46@ambiguous,,,,,unresolved,milestone,"unresolved: milestone < 55: Perak count N of Sungkai, KL count in Selangor, or another road; needs record context"
 Milestone 49,2,,ms:49@ambiguous,,,,,unresolved,milestone,"unresolved: milestone < 55: Perak count N of Sungkai, KL count in Selangor, or another road; needs record context"
-Milestone 71,2,ms_perak_71,ms:71@perak,,3.84139,101.41694,700,m,milestone,count assumed: >=55 can only be the Perak count (Ipoh)
-Milestone 74,2,ms_perak_74,ms:74@perak,,3.85244,101.44788,700,m,milestone,count assumed: >=55 can only be the Perak count (Ipoh)
+Milestone 71 (Ayer Hitam road NE of Batu Pahat),2,batu_pahat,ne_of,6,1.87037,102.98313,3300,l,alias,"[fix01] road-block on the Batu Pahat-Ayer Hitam road 'north-east of the town' (Kirby 5468, Prasad 5216, 21-22 Jan 1942)"
+Milestone 74 (Mersing-Jemaluang road),2,nithsdale_estate,near,,2.40000,103.86000,3000,l,alias,[fix01] Prasad 5379/5454 (25-27 Jan): Milestone 74 on the Mersing-Jemaluang road = the Nithsdale ambush position (company of 2/18 Bn)
 Milestone 9 on Thomson Road,2,,ms:9@other:singapore thomson,,,,,unresolved,milestone,unresolved: Singapore Island road: milestones count from the city; not modelled
 Milestones 3 and 25,2,,ms:3@ambiguous,,,,,unresolved,milestone,"unresolved: milestone < 55: Perak count N of Sungkai, KL count in Selangor, or another road; needs record context"
 Montgomery Camp,2,,,,,,,unresolved,unresolved,unresolved: unknown place: Montgomery
@@ -557,7 +559,7 @@ Sleepy Valley,2,,,,,,,unresolved,unresolved,unresolved: unknown place: Sleepy Va
 Sungei Choh Village,2,s_choh,at,,3.35200,101.58800,600,h,parse,
 Sungei Lalang,2,sungei_lalang,at,,2.73000,101.90000,20000,m,parse,
 Sungei Patani aerodrome,2,sungei_patani,at,,5.65000,100.50000,2500,h,parse,
-Sungei Sayong Halt,2,sungei_segamat_halt,at,,1.73000,103.75000,4000,h,parse,
+Sungei Sayong Halt,2,kluang,s_of,18,1.86721,103.32000,6900,l,alias,"Wigmore 320 (25-26 Jan): 8 Bde withdrawn 'the same night' to Sayong Halt (= Prasad's 'rubber estate at Sayong Halt', ~12 miles from the Kluang area)"
 TENGAH airfield,2,tengah,at,,1.38750,103.70833,2000,h,parse,
 Tampin area,2,tampin,near,,2.47800,102.23500,3000,h,parse,
 Tanah Puteh ferry,2,,,,,,,unresolved,unresolved,unresolved: unknown place: Tanah Puteh
@@ -569,7 +571,6 @@ Tekong,2,pulau_tekong,at,,1.41000,104.05000,4000,h,parse,
 Tengah aerodrome,2,tengah,at,,1.38750,103.70833,2000,h,parse,
 The Bata bridge,2,sungei_bata,at,,2.00000,103.80000,20000,m,parse,
 The Causeway,2,the_causeway,at,,1.46400,103.76400,300,h,parse,
-The Gap,2,the_gap,at,,3.69000,101.74000,2000,h,parse,
 The Island of Blakang Mati and Pulau Brani,2,pulau_brani,at,,1.26500,103.83500,1500,m,parse,"several places named; chose the most specific: Singapore Island, Blakang Mati, Pulau Brani"
 The Island of Tekong,2,pulau_tekong,at,,1.41000,104.05000,4000,m,parse,"several places named; chose the most specific: Singapore Island, Pulau Tekong"
 The Sahum position,2,sahum,near,,4.30000,101.27000,3000,h,parse,
@@ -624,7 +625,7 @@ between Lawin and Kuala Kangsar,2,lawin,between:lawin|kuala_kangsar,,4.77134,100
 between Sabak and Badang,2,sabak,between:sabak|badang,,6.17250,102.26500,9474,m,parse,midpoint of named places
 between Senggarang and Rengit,2,senggarang,between:senggarang|rengit,,1.71250,103.10200,6439,m,parse,midpoint of named places
 between the Sungei Kranji and the Sungei Sarimbun,2,sungei_kranji,between:sungei_kranji|sungei_sarimbun,,1.42500,103.71500,5493,m,parse,midpoint of named places
-defensive positions between the defile and the causeway,2,the_causeway,near,,1.46400,103.76400,300,m,parse,extra word(s): defensive
+defensive positions between the defile and the causeway,2,yong_peng,w_of,7,2.01000,102.99708,3600,l,alias,"Kirby 5314/5381, Wigmore 154 (20-23 Jan): the causeway between the Bukit Pelandok defile and Yong Peng (Muar road)"
 east of Muar,2,muar,e_of,,2.04500,102.59497,4500,m,parse,direction without distance: point taken 3 km out
 enemy ships off Kuantan,2,,,,,,,unresolved,unresolved,unresolved: vague (no place)
 from exclusive Kedai Lalat to the crossroads one mile east of M.S. 2 on the air-field—Kota Bharu road,2,,ms:2@other:kota bharu road,,,,,unresolved,milestone,"unresolved: milestone on another road: own count, not modelled"
@@ -688,10 +689,10 @@ the Choa Chu Kang Road,2,choa_chu_kang,at,,1.38333,103.75000,2000,h,parse,
 the Choa Chu Kang road,2,choa_chu_kang,at,,1.38333,103.75000,2000,h,parse,
 the Dairy Farm,2,dairy_farm,at,,1.36000,103.78000,2000,m,parse,
 the Dipang bridge over the Sungei Kampar,2,kampar,near,,4.31278,101.15325,2500,l,parse,"several places named; chose the most specific: Dipang, Kampar; extra words: over sungei"
+the Durian Causeway (MS 18/19),2,kota_tampan,near,,5.09000,100.98000,3000,l,alias,"Prasad 3831 (21 Dec): 5/2 Punjab held the Durian Causeway MS 18/19 on the Kuala Kangsar-Grik road, 2 A&SH at Kota Tampan"
 the Endau-Mersing road,2,endau_mersing_road,at,,2.54000,103.73000,15000,m,parse,
 the FORD plant,2,,,,,,,unresolved,unresolved,unresolved: unknown place: FORD
 the Far East,2,,,,,,,unresolved,unresolved,unresolved: unknown place: Far
-the Gap,2,the_gap,at,,3.69000,101.74000,2000,h,parse,
 the Gulf of CAM-RAN,2,cam_ranh_bay,at,,12.10000,109.20000,20000,m,parse,
 the Gurun position,2,gurun,at,,5.82020,100.47732,1500,h,parse,
 the Hyderabads,2,,,,,,,unresolved,unresolved,unresolved: unknown place: Hyderabads
@@ -727,7 +728,7 @@ the Mantin Pass,2,mantin_pass,at,,2.78500,101.92200,1000,h,parse,
 the Marsiling Estate,2,marsiling_estate,at,,1.44000,103.78000,2000,m,parse,
 the Mount Pleasant Ridge,2,mount_pleasant,at,,1.32000,103.83000,1500,m,parse,
 the Muar road,2,muar,at,,2.04500,102.56800,1500,h,parse,
-the Nithsdale and adjacent Joo Lye Estates,2,nithsdale_estate,at,,1.36000,103.87500,2500,m,parse,
+the Nithsdale and adjacent Joo Lye Estates,2,nithsdale_estate,at,,2.40000,103.86000,3000,m,parse,
 the PERAK River in the vicinity of KUALA KANGSAR,2,kuala_kangsar,near,,4.76667,100.93333,3000,m,parse,"several places named; chose the most specific: Perak, Kuala Kangsar; extra word(s): sungei"
 the Padang Serai area,2,padang_serai,at,,5.51500,100.56900,1500,h,parse,
 the Parit Jawa road,2,parit_jawa,at,,1.96000,102.66200,1500,h,parse,
@@ -810,8 +811,7 @@ the eastern front of the Southern Area,2,southern_area,e_of,,1.28500,103.84696,6
 the eastern part of JOHORE,2,johore,e_of,,2.05000,103.32697,60000,m,parse,direction without distance: point taken 3 km out
 the forward area,2,,,,,,,unresolved,unresolved,unresolved: no place named
 the front,2,,,,,,,unresolved,unresolved,unresolved: no place named
-the gap,2,the_gap,at,,3.69000,101.74000,2000,h,parse,
-the general fine Kedai Lalat—Sungei Raja Gali,2,kedai_lalat,between:kedai_lalat|sungei_raja_gali,,6.21250,100.40500,5618,m,parse,midpoint of named places
+the general fine Kedai Lalat—Sungei Raja Gali,2,kedai_lalat,between:kedai_lalat|sungei_raja_gali,,6.14000,102.25500,9725,m,parse,midpoint of named places
 the general line MacRitchie Reservoir-Racecourse—Racecourse Village,2,macritchie_reservoir,along_road:macritchie_reservoir|racecourse,,1.33900,103.81050,5040,m,parse,midpoint of named places
 the general line S. Sayong Halt-S. Benut,2,sungei_segamat_halt,along_road:sungei_segamat_halt|sungei_benut,,1.74500,103.42000,40715,m,parse,midpoint of named places
 the general line Sungei Sayong Halt-Sungei Benut,2,sungei_segamat_halt,along_road:sungei_segamat_halt|sungei_benut,,1.74500,103.42000,40715,m,parse,midpoint of named places
@@ -858,7 +858,7 @@ the road-bridge across the Asun,2,asun,near,,6.31500,100.43800,2500,m,parse,extr
 the route between HAJIYAI (TN-?) and ALOR STAR,2,hat_yai,between:hat_yai|alor_star,,6.56347,100.42207,52837,m,parse,midpoint of named places
 the rubber plantation near Dumpar Tringgi School,2,,,,,,,unresolved,unresolved,unresolved: unknown place: Dumpar Tringgi School
 the seven mile line from Changi to the Sungei Seletar,2,changi,along_road:changi|seletar,,1.40347,103.92889,9456,m,parse,midpoint of named places
-"the small causeway, a mile north of Kotah T ampan",2,the_causeway,near,,1.46400,103.76400,300,l,parse,"several places named; chose the most specific: The Causeway, Kota Tampan; extra words: small mile north t ampan"
+"the small causeway, a mile north of Kotah T ampan",2,kota_tampan,n_of,1.5,5.10357,100.98000,3000,m,alias,Prasad 3829 (20 Dec): causeway a mile N of Kotah Tampan blown by 15 Field Coy
 the south,2,,,,,,,unresolved,unresolved,unresolved: vague (no place)
 the south bank of the Sungei Kedah at Alor Star,2,alor_star,s_of,,6.09120,100.36944,4500,m,parse,"several places named; chose the most specific: Sungei Kedah, Alor Star; direction without distance: point taken 3 km out"
 the south bank of the river,2,,,,,,,unresolved,unresolved,unresolved: no place named
@@ -1177,7 +1177,7 @@ Katong,1,,,,,,,unresolved,unresolved,unresolved: unknown place: Katong
 Ke. S. War,1,,,,,,,unresolved,unresolved,unresolved: unknown place: Ke. S. War
 Kedah,1,kedah,at,,6.12000,100.37000,40000,m,parse,
 Kedah operations,1,kedah,at,,6.12000,100.37000,40000,m,parse,
-Kedai Lalat and Peringat,1,kedai_lalat,between:kedai_lalat|peringat,,6.15000,101.32500,105383,m,parse,midpoint of named places
+Kedai Lalat and Peringat,1,kedai_lalat,between:kedai_lalat|peringat,,6.10000,102.24000,7111,m,parse,midpoint of named places
 Kedati River,1,,,,,,,unresolved,unresolved,unresolved: unknown place: Kedati
 Kelubi,1,,,,,,,unresolved,unresolved,unresolved: unknown place: Kelubi
 Kemaman,1,kemaman,at,,4.23000,103.42000,2000,h,parse,
@@ -1328,7 +1328,7 @@ Milestone 6 on the main road,1,,ms:6@ambiguous,,,,,unresolved,milestone,"unresol
 Milestone 60,1,ms_perak_60,ms:60@perak,,3.92231,101.34905,700,m,milestone,count assumed: >=55 can only be the Perak count (Ipoh)
 Milestone 61,1,ms_perak_61,ms:61@perak,,3.91224,101.35297,700,m,milestone,count assumed: >=55 can only be the Perak count (Ipoh)
 Milestone 614,1,,ms:61@ocr,,,,,unresolved,milestone,unresolved: OCR garble: 3-digit milestone is N + a fraction (e.g. 414 = 41.5) or a different road's count; count unknown
-Milestone 62,1,ms_perak_62,ms:62@perak,,3.90210,101.36176,700,m,milestone,count assumed: >=55 can only be the Perak count (Ipoh)
+Milestone 62 (three miles west of Gemas),1,gemas,w_of,4.8,2.58000,102.55684,2940,m,alias,"[fix01] Prasad 4914 (14 Jan): 2/30 Bn astride the main road at Milestone 62, three miles west of Gemas (Gemas-Tampin road count)"
 Milestone 78,1,ms_perak_78,ms:78@perak,,3.82737,101.48432,700,m,milestone,count assumed: >=55 can only be the Perak count (Ipoh)
 Milestone 8 on Johore Bahru-Kota Tinggi road,1,,ms:8@other:johore road,,,,,unresolved,milestone,"unresolved: milestone on another road: own count, not modelled"
 Milestone 8 on the Jurong Road,1,,ms:8@other:singapore the jurong,,,,,unresolved,milestone,unresolved: Singapore Island road: milestones count from the city; not modelled
@@ -1452,7 +1452,7 @@ SAN-AH harbor,1,port_of_sanya,at,,18.25333,109.50361,10000,h,parse,
 SELEMAR,1,selama,at,,5.21500,100.69700,2000,h,parse,
 SELETAR,1,seletar,at,,1.41694,103.86778,2500,h,parse,
 SEMBAWANG airfield,1,sembawang,at,,1.42500,103.81500,2500,h,parse,
-SEREMDAN [sic?] Vicinity,1,seremban,near,,2.73300,101.94500,2300,l,fuzzy,fuzzy/OCR match to 'seremban'
+SEREMDAN [sic?] Vicinity,1,serendah,near,,3.37300,101.61000,400,m,alias,"JM-54 839-844 (9 Jan): the pursuit list Kuala Kubu - Rasa - Batang Kali - William [?] - SEREMDAN - Rawang: SEREMDAN = Serendah (between Batang Kali and Rawang), not Seremban (100 km S)"
 SHANGHAI,1,shanghai,at,,31.23250,121.46917,50000,m,parse,
 SHIN-GORA (TN-?),1,singora,at,,7.20000,100.60000,3000,h,parse,
 SHINIPARENGAMU (TN-?),1,,,,,,,unresolved,unresolved,unresolved: unknown place: SHINIPARENGAMU TN-
@@ -1796,7 +1796,7 @@ a rise overlooking the exit to the coast road,1,,,,,,,unresolved,unresolved,unre
 "a rise which they had captured from the Punjabis, south of Ulu Pandan road and east of Reformatory road",1,ulu_pandan,s_of,,1.29287,103.76000,4500,l,parse,"several places named; chose the most specific: Ulu Pandan, Reformatory Road; direction without distance: point taken 3 km out"
 a river,1,,,,,,,unresolved,unresolved,unresolved: generic feature (needs record context)
 a route through the centre of Johore Bahru,1,johore_bahru,near,,1.46000,103.76000,1500,l,parse,extra words: route through centre
-a rubber estate at Sayong Halt,1,sungei_segamat_halt,near,,1.73000,103.75000,4000,m,parse,extra word(s): rubber
+a rubber estate at Sayong Halt,1,kluang,s_of,18,1.86721,103.32000,6900,l,alias,Prasad 5377 (25 Jan): after a night march of ~12 miles from the Mengkibol (Kluang) area
 a rubber estate close to Layang Layang railway station,1,layang_layang,near,,1.81667,103.48333,3000,l,parse,extra words: rubber close
 a rubber estate some five miles south of Batu Pahat,1,batu_pahat,s_of,6.8,1.77014,102.94500,3051,h,parse,
 a rubber plantation north of Senggarang,1,senggarang,n_of,,1.77513,103.07100,4500,m,parse,direction without distance: point taken 3 km out
@@ -2260,7 +2260,7 @@ the Asiatic Petroleum Depot,1,,,,,,,unresolved,unresolved,unresolved: unknown pl
 the Asun outpost position,1,asun,near,,6.31500,100.43800,3000,m,parse,extra word(s): outpost
 the Australians,1,,,,,,,unresolved,unresolved,unresolved: unknown place: Australians
 the Ayer Hitam end,1,ayer_hitam,at,,1.91700,103.19200,1500,h,parse,
-the Ayer Hitam road near Milestone 72,1,,ms:72@other:ayer hitam road,,,,,unresolved,milestone,"unresolved: milestone on another road: own count, not modelled"
+the Ayer Hitam road near Milestone 72,1,batu_pahat,ne_of,7.5,1.87996,102.99266,3750,l,alias,Kirby 5468-5469 (21 Jan): same road-block as 'Milestone 72'
 the Ayer Raja Road,1,,,,,,,unresolved,unresolved,unresolved: unknown place: Ayer Raja
 the Ayer Raja Road at Milestone 64 towards the Pasir Panjang Ridge,1,,ms:64@other:singapore ayer raja,,,,,unresolved,milestone,unresolved: Singapore Island road: milestones count from the city; not modelled
 the BATAGACHIYA JINKERU (TN-?) and SEBAN (TN-?) Road,1,,,,,,,unresolved,unresolved,unresolved: unknown place: BATAGACHIYA JINKERU TN- SEBAN
@@ -2344,7 +2344,6 @@ the Copse,1,,,,,,,unresolved,unresolved,unresolved: unknown place: Copse
 the Defile,1,,,,,,,unresolved,unresolved,unresolved: vague (no place)
 the Defile positions,1,,,,,,,unresolved,unresolved,unresolved: unknown place: Defile
 the Detachment,1,,,,,,,unresolved,unresolved,unresolved: unit/force name in a place slot
-the Durian Causeway (MS 18/19),1,,ms:18@ambiguous,,,,,unresolved,milestone,"unresolved: milestone < 55: Perak count N of Sungkai, KL count in Selangor, or another road; needs record context"
 the ENDAU or MERSIAN [?] area,1,endau,near,,2.65000,103.62000,3000,l,parse,extra words: or mersian; also names (unknown): mersian
 the East Coast,1,east_coast,at,,4.00000,103.30000,150000,m,parse,
 the East area,1,,,,,,,unresolved,unresolved,unresolved: no place named
@@ -2360,6 +2359,8 @@ the Ford motor factory,1,,,,,,,unresolved,unresolved,unresolved: unknown place: 
 the Fort Rose Estate,1,,,,,,,unresolved,unresolved,unresolved: unknown place: Fort Rose
 the Fort Rose Estate area,1,,,,,,,unresolved,unresolved,unresolved: unknown place: Fort Rose
 the GOVEL route,1,,,,,,,unresolved,unresolved,unresolved: unknown place: GOVEL
+the Gap,1,the_gap,at,,3.69000,101.74000,2000,h,parse,
+the Gap (Thomson Road between 53rd and 55th Brigades),1,thomson,near,,1.34000,103.84500,2000,l,alias,"[fix01] Kirby 7035-7036 (14 Feb): gap east of the reservoir, Thomson Road/Point 105, between 53rd and 55th Brigades"
 the Garhwals and the Sikhs,1,,,,,,,unresolved,unresolved,unresolved: unknown place: Garhwals Sikhs
 the Gemas-Labis road,1,gemas,along_road:gemas|labis,,2.48650,102.81800,27155,m,parse,midpoint of named places
 "the Gemencheh ambush, three miles ahead",1,gemencheh,near,,2.59600,102.50900,1500,l,parse,extra words: ambush three miles ahead
@@ -2369,7 +2370,7 @@ the General Hospital,1,general_hospital,at,,1.27900,103.83400,1000,m,parse,
 the Gordon’s right,1,,,,,,,unresolved,unresolved,unresolved: unknown place: Gordon
 the Graving Dock at the Naval Base,1,naval_base,near,,1.46000,103.83000,4000,l,parse,extra words: graving dock; also names (unknown): graving dock
 the Grik area,1,grik,near,,5.41667,101.13333,3000,h,parse,
-the Grik road positions,1,grik,near,,5.41667,101.13333,3000,h,parse,
+the Grik road positions,1,betong,near,,5.77300,101.07100,3000,l,alias,"Prasad 3777 (13 Dec): 5/14 Punjab, Kroh-Grik road N of Kroh, withdrew to Betong (Kirby 3818)"
 the Grik—Kroh road,1,grik,along_road:grik|kroh,,5.56433,101.06316,20163,m,parse,midpoint of named places
 the Grisek and Lenga crossings,1,grisek,between:grisek|lenga,,2.24500,102.77000,8283,m,parse,midpoint of named places
 the Grisek—-Panchor-Jorak area,1,grisek,near,,2.21000,102.72000,3000,m,parse,"several places named; chose the most specific: Grisek, Jorak; extra word(s): panchor"
@@ -2514,7 +2515,7 @@ the Nee Soon Village area,1,nee_soon,near,,1.40050,103.82700,3000,h,parse,
 the Nee Soon cross roads,1,nee_soon,near,,1.40050,103.82700,1500,l,parse,extra words: cross roads
 the NegH Sembilan area,1,,,,,,,unresolved,unresolved,unresolved: unknown place: NegH Sembilan
 the Nibong Tebal road and railway bridges and the ferry at Bandar Bahru,1,nibong_tebal,near,,5.16950,100.47850,2000,l,parse,extra words: bridges bandar bharu; also names (unknown): bandar bharu
-the Nithsdale Estate between Mersing and Jemaluang,1,nithsdale_estate,between:nithsdale_estate|mersing|jemaluang,,2.02444,103.86056,76400,l,parse,midpoint of named places
+the Nithsdale Estate between Mersing and Jemaluang,1,nithsdale_estate,between:nithsdale_estate|mersing|jemaluang,,2.37111,103.85556,12838,l,parse,midpoint of named places
 the Normanton Group of Oil Tanks,1,,,,,,,unresolved,unresolved,unresolved: unit/force name in a place slot
 the North coast of BORNEO,1,british_borneo,n_of,,5.02713,116.00000,400000,m,parse,direction without distance: point taken 3 km out
 the North-West portion of Johore,1,north_west_johore,at,,2.00000,102.80000,25000,m,parse,
@@ -2981,6 +2982,7 @@ the front of the 5th Division's right wing,1,,,,,,,unresolved,unresolved,unresol
 the front seashore,1,,,,,,,unresolved,unresolved,unresolved: no place named
 the frontier with Thailand,1,siam,near,,14.00000,101.00000,500000,l,parse,extra words: frontier with
 the fronts,1,,,,,,,unresolved,unresolved,unresolved: no place named
+the gap,1,the_gap,at,,3.69000,101.74000,2000,h,parse,
 the gap between Kelubi and the right of the Punjabis on the Sungei Bata,1,the_gap,between:the_gap|sungei_bata,,2.84500,102.77000,168060,m,parse,midpoint of named places; also unknown: kelubi punjabis
 the gap between the MacRitchie Reservoir and the right of Tom Force,1,the_gap,between:the_gap|macritchie_reservoir,,2.51650,102.78650,177291,m,parse,midpoint of named places; also unknown: tom
 the gap between the right of ‘Tomforce’ and the reservoirs,1,the_gap,near,,3.69000,101.74000,2000,l,parse,extra words: right tomforce reservoirs; also names (unknown): tomforce
@@ -2992,7 +2994,7 @@ the general line Batu Anam-Muar,1,batu_anam,along_road:batu_anam|muar,,2.31250,1
 the general line Batu Anam—Muar,1,batu_anam,along_road:batu_anam|muar,,2.31250,102.63700,32216,m,parse,midpoint of named places
 the general line Jemaluang—Kluang—Ayer Hitam—Batu Pahat,1,jemaluang,along_road:jemaluang|kluang_ayer_hitam|batu_pahat,,2.02844,103.35722,75306,l,parse,midpoint of named places
 the general line Kallang airfield—Paya Lebar airstrip—Woodleigh crossroads-—Thomson Village-Adam Road—-Farrer Road—Tanglin Halt,1,kallang,near,,1.31083,103.86556,1500,l,parse,"several places named; chose the most specific: Kallang, Paya Lebar, Woodleigh, Thomson, Adam Road, Farrer Road, Tanglin; extra words: general airstrip"
-the general line Kubang Krian—the northern exits from Kota Bharu,1,kubang_krian,along_road:kubang_krian|kota_bharu,,5.64500,101.37000,114380,m,parse,midpoint of named places
+the general line Kubang Krian—the northern exits from Kota Bharu,1,kubang_krian,along_road:kubang_krian|kota_bharu,,6.12250,102.26250,5623,m,parse,midpoint of named places
 the general line Lornie Road—Adam Road,1,lornie_road,along_road:lornie_road|adam_road,,1.33500,103.81700,2450,m,parse,midpoint of named places
 the general line MacRitchie Reservoir—Adam Road—Farrer Road,1,macritchie_reservoir,along_road:macritchie_reservoir|adam_road|farrer_road,,1.32900,103.81800,4781,l,parse,midpoint of named places
 the general line Mount Echo-junction of the Raja and Depot Roads—Buona Vista village,1,depot_road,along_road:depot_road|buona_vista,,1.29600,103.79750,2980,m,parse,midpoint of named places; also unknown: raja
@@ -3034,7 +3036,7 @@ the installations at the station,1,,,,,,,unresolved,unresolved,unresolved: no pl
 the intermediate delaying position covering the Slim River crossings,1,g_intermediate_delaying_position_covering_,at,,3.85592,101.38848,7000,m,old_gaz,"prototype gazetteer (ms_perak): MS 67 (Perak count from Ipoh); the Trolak-Slim position, MS 60-77; centre"
 the island occupied by 8 Platoon,1,,,,,,,unresolved,unresolved,unresolved: unknown place: Platoon
 the islands of BUTAMU and SEBAROKKU,1,,,,,,,unresolved,unresolved,unresolved: unknown place: BUTAMU SEBAROKKU
-the junction at Yong Peng of the road from Muar,1,muar,at,,2.04500,102.56800,2500,m,parse,"several places named; chose the most specific: Yong Peng, Muar"
+the junction at Yong Peng of the road from Muar,1,yong_peng,near,,2.01000,103.06000,2000,m,alias,Wigmore 595: the Yong Peng road junction (was placed at Muar)
 the junction of Batu Anam-Jementah-Segamat roads,1,batu_anam,between:batu_anam|jementah|segamat,,2.51280,102.73947,9146,l,parse,midpoint of named places
 the junction of Braddell and Thomson roads east of the MacRitchie Reservoir,1,braddell_road,near,,1.34500,103.84000,1500,l,parse,"several places named; chose the most specific: Braddell Road, Thomson, MacRitchie Reservoir; extra words: roads east"
 the junction of Farrer Road and Holland Road to the railway north of Tanglin Halt,1,farrer_road,near,,1.31700,103.80700,1500,m,parse,"several places named; chose the most specific: Farrer Road, Holland Road, Tanglin; extra word(s): north"
@@ -3347,7 +3349,7 @@ the right of this battalion,1,,,,,,,unresolved,unresolved,unresolved: unit/force
 the right sector,1,,,,,,,unresolved,unresolved,unresolved: no place named
 the right sector of the main position,1,,,,,,,unresolved,unresolved,unresolved: no place named
 the rise,1,,,,,,,unresolved,unresolved,unresolved: no place named
-the river Bakok,1,sungei_balok,at,,3.94000,103.38000,4500,l,fuzzy,fuzzy/OCR match to 'sungei balok'
+the river Bakok,1,labis,s_of,20,2.21213,103.03600,7500,l,alias,Prasad 5196 (22 Jan): front stabilised behind the river Bekok after a 6-mile withdrawal
 the river Muda,1,sungei_muda,at,,5.57000,100.55000,4000,h,parse,
 the river banks,1,,,,,,,unresolved,unresolved,unresolved: no place named
 the river bridges,1,,,,,,,unresolved,unresolved,unresolved: no place named
@@ -3396,7 +3398,7 @@ the road junction at Kg. Ayer Kunin,1,,,,,,,unresolved,unresolved,unresolved: un
 the road junction at Mandai Village,1,mandai,at,,1.41167,103.78639,2500,h,parse,
 the road junction at Skudai,1,skudai,at,,1.53333,103.66667,2500,h,parse,
 the road junction immediately south of Kota Bharu,1,kota_bharu,s_of,,6.10287,102.24000,4500,m,parse,direction without distance: point taken 3 km out
-the road junction immediately west of Kedai Lalat,1,kedai_lalat,w_of,,6.21000,100.38289,4500,m,parse,direction without distance: point taken 3 km out
+the road junction immediately west of Kedai Lalat,1,kedai_lalat,w_of,,6.11000,102.21290,6000,m,parse,direction without distance: point taken 3 km out
 the road junction north of the river,1,g_the_road_junction_north_of_the_river,at,,3.36261,101.25200,3000,m,old_gaz,prototype gazetteer (offset): 2.5 km at 0 deg from Kuala Selangor; kirby 4738: north of the Selangor at Kuala Selangor
 the road junction of Jeram-Kuantan and Jabor Valley roads,1,jeram,along_road:jeram|kuantan|jabor,,3.64300,102.66967,161097,l,parse,midpoint of named places
 "the road junction on the Socfin road, five miles west of Rawang",1,rawang,w_of,6.8,3.32200,101.51545,3051,l,parse,
@@ -3645,7 +3647,7 @@ west of the River Kuantan,1,sungei_kuantan,w_of,,3.81000,103.30299,4500,m,parse,
 west of the River Perak,1,perak_river,w_of,,4.60000,100.87296,5000,m,parse,direction without distance: point taken 3 km out
 west of the Woodlands road,1,woodlands,w_of,,1.43627,103.75975,4500,m,parse,direction without distance: point taken 3 km out
 west of the road,1,,,,,,,unresolved,unresolved,unresolved: no place named
-"west of the road from Mersing, near a height known as Gibraltar Hill",1,mersing,w_of,,2.43000,103.81303,4500,l,parse,direction without distance: point taken 3 km out
+"west of the road from Mersing, near a height known as Gibraltar Hill",1,nithsdale_estate,near,,2.40000,103.86000,3000,l,alias,Wigmore 459 (26 Jan): Edgley's company of 2/18 Bn in the Nithsdale ambush position
 west of the south-end of Gurun,1,gurun,w_of,,5.82020,100.45023,4500,m,parse,direction without distance: point taken 3 km out
 westwards from Sabak,1,sabak,w_of,,6.21500,102.26289,4500,m,parse,direction without distance: point taken 3 km out
 where the trunk road entered the rubber estate area,1,,,,,,,unresolved,unresolved,unresolved: no place named

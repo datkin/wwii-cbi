@@ -2,7 +2,7 @@ unit_id,date,men,off,ors,all,fmen,guns,tanks,pct,strw,kind,basis,src,conf,note,u
 C_100LTSQN,,,,,,,,18,,,reported,stated,kirby1:6783,m,obsolescent light tanks; sub-unit of C_100LTSQN,a detachment of rooth Light Tank Squadron
 C_11DIV,,5400,,,,,54,90,,,reported,estimated,jm54:469,m,about 54 anti-tank guns; all units motorized; nq=approx,11th Indian Division
 C_11DIV,,,,,,,,,,equivalent of about i£ brigade groups,reported,approx,perc:2331,m,,ii Indian Division
-C_12BDE,,,,,,,,,,equivalent of about a company each,reported,approx,perc:2123,h,,The three battalions of the 12 Brigade
+C_12BDE,,,,,,,,,,equivalent of about a company each,reported,approx,perc:2123,h,sub-unit of C_12BDE,The three battalions of the 12 Brigade
 C_12BDE,,"[600, 700]",,,,,,,,,reported,approx,perc:2207,h,nq=approx,The 12 Indian Infantry Brigade
 C_12BDE,1942-01-08,425,,,,,,,,,reported,stated,prasad:4640,h,shattered,the 12th Indian Infantry Brigade
 C_12BDE,1942-01-08,409,14,,,,,,,,reported,stated,wig10:619,h,,the 12th Brigade

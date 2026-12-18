@@ -33,7 +33,7 @@ import sys
 from collections import Counter
 from pathlib import Path
 
-COMMON = {"r", "src", "s", "d", "dq", "t", "b", "c", "note", "ocr", "raw"}
+COMMON = {"r", "src", "s", "d", "dq", "t", "b", "c", "note", "ocr", "raw", "x_drop", "x_inf"}   # x_drop / x_inf: corrective records in extract/runs/supp-fix/ (x_drop = mark the superseded line bad; x_inf = what was inferred from context)
 TYPES = {
     "ud":   ({"u"}, {"u", "pu", "sd", "men", "off", "ors", "all", "fmen", "guns", "tanks", "pct", "nq", "strw", "post", "mis", "loc", "cond"}),
     "pos":  ({"u"}, {"u", "pu", "sd", "pl", "rel", "dist", "grid", "post"}),

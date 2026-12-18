@@ -952,8 +952,8 @@ A and C Companies,,,,,subunit,,1,"resolved per record from pu, else unresolved",
 A and CG Companies of 2/10 Baluch,,,,C_2_10BAL,ocr,m,1,,
 A and CG Companies of 2/9 Jat,,,,C_JATPJB,ocr,m,1,Prasad's '2/9 Jat' is Kirby's Jat/Punjab Battalion (same unit at Klang 10 Jan),
 A battalion,,,,,anaphoric,,1,pronoun/antecedent form: resolve per record from pu or the previous sentence,
-A battalion from 11th Division,,,,C_11DIV,pattern,h,1,,
-A battalion of the 18th Division,,,,J_18DIV,pattern,h,2,,
+A battalion from 11th Division,,,,C_11DIV,pattern,h,1,,1
+A battalion of the 18th Division,,,,J_18DIV,pattern,h,2,,1
 A company,,,,,subunit,,3,"resolved per record from pu, else unresolved",1
 A company of 2/4th Machine-Gun Battalion,,,,C_2_4MG,pattern,h,1,,1
 A company of 2/4th | Machine-Gun Battalion,,,,C_2_4MG,pattern,h,1,,1
@@ -1905,7 +1905,7 @@ Newton' s and Varley 's men,,,,,nonunit,,1,place name,
 Newton's men,,,,,nonunit,,1,place name,
 Nine Japanese landing craft,,,,,nonunit,,1,ship/naval,
 Nishimura,,,,J_IGD,person,h,7,,
-Nishimura's hitherto concealed I/4th Battalion,,,,J_IGD,pattern,h,1,,
+Nishimura's hitherto concealed I/4th Battalion,,,,J_I_4GDS,pattern,h,1,"I/4th Guards (Nishimura's concealed battalion at Batu Pahat, Wigmore 241); was resolved to the whole Guards Division",
 No . 1 Squadron R .A .A .F,,,,C_FLTSQN,pattern,h,2,,
 No . 453 Squadron R .A .A .F .,,,,C_FLTSQN,pattern,h,1,,
 No. 1 (GR) Sqn RAAF,,,,C_RAAF,pattern,h,1,,
@@ -1933,7 +1933,7 @@ O.C. Troops Sarawak and Brunei,,,,C_SARAWAK,pattern,h,2,,
 Oakes,,,,C_2_26AIF,person,h,6,,
 Okey's company,,,,,unresolved,,4,,
 One Battalion 11 Indian Division,,,,C_11DIV,pattern,h,1,,
-One Battalion of the KOKUSHI Pursuit Unit,,,,J_4GDS,pattern,h,2,,
+One Battalion of the KOKUSHI Pursuit Unit,,,,J_4GDS,pattern,h,2,,1
 One Brigade Group,,,,,anaphoric,,3,pronoun/antecedent form: resolve per record from pu or the previous sentence,
 One British Anti-Tank Regiment,,,,,unresolved,,1,,
 One Catalina flyingboat,,,,,nonunit,,1,ship/naval,
@@ -1948,8 +1948,8 @@ One battalion,,,,,anaphoric,,1,pronoun/antecedent form: resolve per record from 
 One battalion (2 Cambridgeshire),,,,,anaphoric,,1,pronoun/antecedent form: resolve per record from pu or the previous sentence,
 One battalion (6 R. Norfolk),,,,,anaphoric,,1,pronoun/antecedent form: resolve per record from pu or the previous sentence,
 One battalion 27 Australian Infantry Brigade,,,,C_27AUSBDE,pattern,h,1,,
-One battalion of 27th Australian Infantry Brigade,,,,C_27AUSBDE,pattern,h,1,,
-One battalion of the 28 Brigade,,,,C_28BDE,exact,h,1,,
+One battalion of 27th Australian Infantry Brigade,,,,C_27AUSBDE,pattern,h,1,,1
+One battalion of the 28 Brigade,,,,C_28BDE,exact,h,1,,1
 One battalion of the Brigade,,,,,anaphoric,,2,pronoun/antecedent form: resolve per record from pu or the previous sentence,
 One battery,,,,,anaphoric,,1,pronoun/antecedent form: resolve per record from pu or the previous sentence,
 One battery 155 Field Regt. (4 guns),,,,C_155FD,pattern,h,1,,1
@@ -2348,7 +2348,7 @@ The 2/Gordons,,,,C_2GORDON,pattern,h,2,,
 The 2/Loyals,,,,C_2LOYALS,ocr,m,3,,
 The 20th Destroyer Division,jm107,0,99999,J_ESC1,context,l,1,"DesDiv 12, 19, 20: 3rd Destroyer Sq = 1st Escort Unit (Chart 1a)",
 The 20th Destroyer Division,,,,,nonunit,,1,ship/naval,
-The 21st Regiment of the 5th Division,,,,J_5DIV,pattern,h,1,,
+The 21st Regiment of the 5th Division,,,,J_21INF,exact,h,1,"Wigmore 234: 21st Inf Regt (5th Div) landed Singora 8 Jan; was resolved to the whole division, which conflicted with the divisional HQ at Slim",
 The 22 Australian Infantry Brigade,,,,C_22AUSBDE,pattern,h,2,,
 The 22 Brigade,perc,2000,3000,C_22BDE,context,m,6,Percival 22 Indian Bde in Johore/Kuantan,
 The 22 Brigade,,,,C_22BDE;C_22AUSBDE,multi,l,6,22nd Indian (9 Div) or 22nd Australian; use the source: wig* = Australian,
@@ -2769,7 +2769,7 @@ The destroyer Tenedos,,,,,nonunit,,2,ship/naval,
 The destroyer Yugiri,,,,,nonunit,,1,ship/naval,
 The destroyers belonging to the 5th and 22d Destroyer Divisions,jm107,0,99999,J_ESC2,context,m,1,"DesDiv 5 and 22 are the 2d Escort Unit's divisions (Chart 3a, 4a)",
 The destroyers belonging to the 5th and 22d Destroyer Divisions,,,,,nonunit,,1,ship/naval,
-The detached company of 2nd Loyals,,,,C_2LOYALS,pattern,h,4,,
+The detached company of 2nd Loyals,,,,C_2LOYALS,pattern,h,4,,1
 The detached section,,,,,unresolved,,1,,
 The detachment,,,,C_GEN,generic,h,4,side-level reference,
 The detachment at PENANG,,,,J_PENANGDET,exact,h,1,,
@@ -2946,7 +2946,7 @@ The tank column,,,,J_TKBN5,exact,m,2,Slim River armour; Kirby: a tank battalion,
 The tank company and the main force of the detachment,,,,J_TKBN5;J_42INF,multi,m,1,Ando Detachment context (jm54 833),
 The tanks,,,,J_TKBN5,exact,m,8,Slim River armour; Kirby: a tank battalion,
 The target,,,,,unresolved,,1,,
-The three battalions of the 12 Brigade,,,,C_12BDE,exact,h,1,,
+The three battalions of the 12 Brigade,,,,C_12BDE,exact,h,1,,1
 The three companies of 2/29th,,,,C_2_29AIF,pattern,h,1,,1
 The three forward battalions,,,,,anaphoric,,1,pronoun/antecedent form: resolve per record from pu or the previous sentence,
 The three forward companies,,,,,anaphoric,,1,pronoun/antecedent form: resolve per record from pu or the previous sentence,
@@ -3133,12 +3133,12 @@ a Norfolk detachment,,,,,unresolved,,1,,
 a Special Reserve Battalion,,,,C_ASRB,pattern,h,3,,
 a battalion,,,,,anaphoric,,4,pronoun/antecedent form: resolve per record from pu or the previous sentence,
 a battalion formed from Royal Engineer and Indian Sapper and Miner units,,,,,unresolved,,1,,
-a battalion of 4th Guards Regiment,,,,J_4GDS,pattern,h,1,,
+a battalion of 4th Guards Regiment,,,,J_4GDS,pattern,h,1,,1
 a battalion of field artillery,,,,,unresolved,,1,,
 a battalion of infantry mounted on bicycles,,,,,nonunit,,1,weapon / vehicle,
-a battalion of the 28th Indian Infantry Brigade,,,,C_28BDE,pattern,h,1,,
-a battalion of the 4th Guards Regiment,,,,J_4GDS,pattern,h,3,,
-a battalion of the 8 Brigade,,,,C_8BDE,pattern,h,1,,
+a battalion of the 28th Indian Infantry Brigade,,,,C_28BDE,pattern,h,1,,1
+a battalion of the 4th Guards Regiment,,,,J_4GDS,pattern,h,3,,1
+a battalion of the 8 Brigade,,,,C_8BDE,pattern,h,1,,1
 a battery of 135 Field Regiment,,,,C_135FD,pattern,h,1,,1
 a battery of 155 Field Regiment,,,,C_155FD,pattern,h,1,,1
 a battery of 22 Mountain Regiment,,,,C_22MTN,pattern,m,1,'23 Mountain Regiment' read as 22nd (no 23rd in the OOBs),1
@@ -3204,7 +3204,7 @@ a congested area in the centre of the town,,,,,nonunit,,1,place name,
 a cruiser,,,,,nonunit,,2,ship/naval,
 a demolition party of sappers,,,,,unresolved,,1,,
 a destroyer,,,,,nonunit,,1,ship/naval,
-a detached platoon of 5/2 Punjab,,,,C_5_2PJB,pattern,h,1,,
+a detached platoon of 5/2 Punjab,,,,C_5_2PJB,pattern,h,1,,1
 a detachment,,,,,anaphoric,,11,pronoun/antecedent form: resolve per record from pu or the previous sentence,
 a detachment 2/tst Gurkha Rifles,,,,C_2_1GR,ocr,m,1,,
 a detachment of 1/14 Punjab,,,,C_1_14PJB,pattern,h,1,,1
@@ -3510,7 +3510,7 @@ an infantry battalion in carriers and lorries,,,,,unresolved,,1,,
 and Gordons,,,,C_2GORDON,pattern,h,1,,
 another,,,,,anaphoric,,3,pronoun/antecedent form: resolve per record from pu or the previous sentence,
 another battalion,,,,,anaphoric,,4,pronoun/antecedent form: resolve per record from pu or the previous sentence,
-another battalion of the 28th Indian Infantry Brigade,,,,C_28BDE,pattern,h,1,,
+another battalion of the 28th Indian Infantry Brigade,,,,C_28BDE,pattern,h,1,,1
 another boat,,,,,nonunit,,1,ship/naval,
 another combined detachment of 2 Jat and 1/8 Punjab,,,,C_JATPJB,pattern,m,1,2 Jat = 2/9th Jat (Kirby's 'Jat/Punjab Battalion'),
 another company,,,,,anaphoric,,1,pronoun/antecedent form: resolve per record from pu or the previous sentence,
@@ -3853,8 +3853,8 @@ one battalion (2 Argyll and Sutherland Highlanders) under Lt.-Col. Stewart,,,,C_
 one battalion (2/18 Battalion A.I.F.),,,,,anaphoric,,1,pronoun/antecedent form: resolve per record from pu or the previous sentence,
 one battalion (the 2/30 Australian Bn.),,,,,anaphoric,,1,pronoun/antecedent form: resolve per record from pu or the previous sentence,
 one battalion of infantry,,,,,anaphoric,,1,pronoun/antecedent form: resolve per record from pu or the previous sentence,
-one battalion of the 15 Brigade,,,,C_15BDE,pattern,h,1,,
-one battalion of the Imperial Guard Division,,,,J_IGD,pattern,h,1,,
+one battalion of the 15 Brigade,,,,C_15BDE,pattern,h,1,,1
+one battalion of the Imperial Guard Division,,,,J_IGD,pattern,h,1,,1
 one battalion with infantry guns,,,,J_GUNINF,pattern,h,1,,
 one battery,,,,,anaphoric,,1,pronoun/antecedent form: resolve per record from pu or the previous sentence,
 one battery FMSVF,,,,C_FMSVF,pattern,h,1,,1
@@ -3901,7 +3901,7 @@ one converted subchaser of SC Div 91,,,,,unresolved,,1,,
 one convoy,,,,,nonunit,,1,ship/naval,
 one coy. sappers and miners,,,,,unresolved,,1,,
 one cruiser,,,,,nonunit,,1,ship/naval,
-one detached section of two 3:7” howitzers of 21 Mountain Battery,,,,C_21MTN,pattern,h,1,,
+one detached section of two 3:7” howitzers of 21 Mountain Battery,,,,C_21MTN,pattern,h,1,,1
 one detachment,,,,,anaphoric,,1,pronoun/antecedent form: resolve per record from pu or the previous sentence,
 one detachment of the Independent Company,,,,C_INDCOY,pattern,h,1,,1
 one division,,,,,anaphoric,,6,pronoun/antecedent form: resolve per record from pu or the previous sentence,
@@ -4027,7 +4027,6 @@ rath Brigade,,,,,unresolved,,1,,
 rearguards,,,,,unresolved,,2,,
 reconnaissance forces of the nth Division,,,,C_11DIV,ocr,m,3,,
 reinforcement troops,,,,,unresolved,,1,,
-reinforcements for the 18th Australian Division,,,,C_8AUSDIV,pattern,h,1,,
 remainder of 53 Brigade,,,,C_53BDE,pattern,h,1,,1
 remnants of Johnstone's and Okey's companies,,,,,unresolved,,1,,
 remnants of Tomforce,,,,C_TOM,pattern,h,1,,1
@@ -4788,7 +4787,7 @@ the Hyderabads,,,,C_4_19HYD,exact,h,4,,
 the Hyderabads' forward company,,,,C_4_19HYD,pattern,m,1,,
 the I Leicesters,,,,C_1LEIC,ocr,m,1,,
 the I2th Indian Infantry Brigade,,,,C_12BDE,ocr,m,2,,
-the II/4th Battalion of the Guards Division,,,,J_IGD,pattern,h,2,,
+the II/4th Battalion of the Guards Division,,,,J_II_4GDS,pattern,h,2,II/4th Guards (Kokushi Det): the seaborne battalion landed near Port Swettenham 10 Jan (Wigmore 245); was resolved to the whole Guards Division,
 the III Corps,,,,C_IIICORPS,exact,h,2,,
 the III Indian Corps,,,,C_IIICORPS,exact,h,12,,
 the ITI Indian Corps,,,,,nonunit,,1,high command / political / bare word,
@@ -5197,8 +5196,8 @@ the destroyers Hatsuyuki,,,,,nonunit,,1,ship/naval,
 the destroyers Vampire and Thanet,,,,,nonunit,,1,ship/naval,
 the destroyers Yugiri,,,,,nonunit,,1,ship/naval,
 the detached company,,,,,unresolved,,1,,
-the detached company of 2 A and SH,,,,C_2ASH,ocr,m,1,,
-the detached company of 3/17 Dogra Regiment,,,,C_3_17DOG,pattern,h,1,,
+the detached company of 2 A and SH,,,,C_2ASH,ocr,m,1,,1
+the detached company of 3/17 Dogra Regiment,,,,C_3_17DOG,pattern,h,1,,1
 the detached one company,,,,,unresolved,,1,,
 the detachment,,,,SIDE_GEN,generic,m,14,"side-level reference; side taken from the record (sd, or the opposite of the other party)",
 the detachment commander,,,,J_11INF,person,l,4,,
@@ -5811,7 +5810,7 @@ three infantry regiments of 5th Diovzsion,,,,,unresolved,,1,,
 three light machine-gun groups,,,,,unresolved,,1,,
 three modern Japanese destroyers,,,,,nonunit,,1,ship/naval,
 three powerful modern Japanese destroyers,,,,,nonunit,,1,ship/naval,
-three regiments of 18th Division,,,,J_18DIV,pattern,h,1,,
+three regiments of 18th Division,,,,J_18DIV,pattern,h,1,,1
 three ships,,,,,nonunit,,1,ship/naval,
 three small boats,,,,,nonunit,,1,ship/naval,
 three squadrons of Glenn Martin Bombers,,,,,nonunit,,1,aircraft/airfield,
@@ -5847,8 +5846,8 @@ two anti-aircraft regiments,,,,,nonunit,,1,ship/naval,
 two anti-tank batteries,,,,,unresolved,,1,,
 two anti-tank regiments,,,,,unresolved,,1,,
 two battalions,,,,,subunit,,5,"resolved per record from pu, else unresolved",1
-two battalions of 55th Infantry Regiment,,,,J_55INF,pattern,h,1,"VERIFIED: JM-54 KIBA/KINIWA Det = 55th Inf Regt (Col. Koba): jm54 078:10 (KINIWA [sic], main force of 55th Inf, landed Kota Bharu 28 Dec, rushed overland to Kuantan, under WAMI Det cmdr in Jan); 093:6-14 (KIBA Det left Kuantan, Endau, Mersing 26 Jan, met SAHEKI Det near Zeraman); prasad appH:100-103 (Koba Det = 55i less 1 bn, Kuantan, Endau, Mersing); kirby app15:117",
-two battalions of the 4th Guards Regiment,,,,J_4GDS,pattern,h,2,,
+two battalions of 55th Infantry Regiment,,,,J_55INF,pattern,h,1,"VERIFIED: JM-54 KIBA/KINIWA Det = 55th Inf Regt (Col. Koba): jm54 078:10 (KINIWA [sic], main force of 55th Inf, landed Kota Bharu 28 Dec, rushed overland to Kuantan, under WAMI Det cmdr in Jan); 093:6-14 (KIBA Det left Kuantan, Endau, Mersing 26 Jan, met SAHEKI Det near Zeraman); prasad appH:100-103 (Koba Det = 55i less 1 bn, Kuantan, Endau, Mersing); kirby app15:117",1
+two battalions of the 4th Guards Regiment,,,,J_4GDS,pattern,h,2,,1
 two batteries of 137 Field Regiment,,,,C_137FD,pattern,h,1,,1
 two batteries of 2/1oth Field Regiment,,,,C_2_10FD,ocr,m,1,,1
 two batteries of the 137th Field Regiment,,,,C_137FD,pattern,h,1,,1
