@@ -1,0 +1,143 @@
+"""Trace road centrelines on the HIND 1076 tile pyramid (red road ink) between hand-picked waypoints.
+
+The period map prints metalled roads in red. For each consecutive pair of waypoints this script
+cuts the z12 tiles for the pair's bounding box, scores red pixels as cheap and everything else as
+expensive (so the path bridges gaps where labels or milestone numerals sit on the road), and runs
+Dijkstra on the 8-connected pixel grid. The output polyline follows the printed road to about one
+pixel (~38 m at z12) plus the sheet's georeferencing error (README: median ~70 m, worst ~450 m).
+
+Waypoints are only guides: each is snapped to the nearest red pixel within 30 px (~1.1 km).
+Roads whose waypoints are marked "straight" are not traced (towns joined by straight segments).
+
+usage: python3 -I map/campaign/trace_roads.py cache/maps/tiles map/campaign/roads_waypoints.json map/campaign/roads.json
+Run with -I: the tiles are downloaded data.
+"""
+import json
+import math
+import os
+import sys
+
+import numpy as np
+from PIL import Image
+from scipy.sparse import coo_matrix
+from scipy.sparse.csgraph import dijkstra
+
+Z = 12
+
+
+def px(lat, lon, z=Z):
+    n = 2 ** z * 256
+    x = (lon + 180) / 360 * n
+    y = (1 - math.log(math.tan(math.radians(lat)) + 1 / math.cos(math.radians(lat))) / math.pi) / 2 * n
+    return x, y
+
+
+def ll(x, y, z=Z):
+    n = 2 ** z * 256
+    lon = x / n * 360 - 180
+    lat = math.degrees(math.atan(math.sinh(math.pi * (1 - 2 * y / n))))
+    return lat, lon
+
+
+def load(td, x0, y0, x1, y1):
+    W, H = x1 - x0, y1 - y0
+    im = Image.new("RGB", (W, H), (255, 255, 255))
+    for tx in range(x0 // 256, x1 // 256 + 1):
+        for ty in range(y0 // 256, y1 // 256 + 1):
+            p = os.path.join(td, str(Z), str(tx), f"{ty}.webp")
+            if os.path.exists(p):
+                im.paste(Image.open(p).convert("RGB"), (tx * 256 - x0, ty * 256 - y0))
+    a = np.asarray(im).astype(np.int16)
+    r, g, b = a[..., 0], a[..., 1], a[..., 2]
+    return (r > 140) & (r - g > 60) & (r - b > 50)
+
+
+def trace_pair(td, p, q, margin=40, off_cost=25.0):
+    (xa, ya), (xb, yb) = px(*p), px(*q)
+    x0 = int(min(xa, xb)) - margin; x1 = int(max(xa, xb)) + margin
+    y0 = int(min(ya, yb)) - margin; y1 = int(max(ya, yb)) + margin
+    red = load(td, x0, y0, x1, y1)
+    H, W = red.shape
+    cost = np.where(red, 1.0, off_cost)
+
+    def snap(x, y):
+        cx, cy = int(round(x - x0)), int(round(y - y0))
+        best, bd = (cx, cy), 1e9
+        for dy in range(-30, 31):
+            for dx in range(-30, 31):
+                u, v = cx + dx, cy + dy
+                if 0 <= u < W and 0 <= v < H and red[v, u] and dx * dx + dy * dy < bd:
+                    best, bd = (u, v), dx * dx + dy * dy
+        return best, bd < 1e9
+
+    (sa, oka), (sb, okb) = snap(xa, ya), snap(xb, yb)
+    idx = np.arange(H * W).reshape(H, W)
+    rows, cols, wts = [], [], []
+    for dy, dx in ((0, 1), (1, 0), (1, 1), (1, -1)):
+        ys, ye = 0, H - dy
+        xs, xe = max(0, -dx), W - max(0, dx)
+        a = idx[ys:ye, xs:xe].ravel()
+        b = idx[ys + dy:ye + dy, xs + dx:xe + dx].ravel()
+        w = (cost[ys:ye, xs:xe].ravel() + cost[ys + dy:ye + dy, xs + dx:xe + dx].ravel()) / 2 * math.hypot(dx, dy)
+        rows += [a, b]; cols += [b, a]; wts += [w, w]
+    G = coo_matrix((np.concatenate(wts), (np.concatenate(rows), np.concatenate(cols))), shape=(H * W, H * W)).tocsr()
+    s, t = idx[sa[1], sa[0]], idx[sb[1], sb[0]]
+    dist, pred = dijkstra(G, indices=s, return_predecessors=True)
+    path, k = [], t
+    while k != s and k >= 0:
+        path.append(k); k = pred[k]
+    path.append(s); path.reverse()
+    pts = [(int(k % W), int(k // W)) for k in path]
+    onred = sum(red[v, u] for u, v in pts) / max(1, len(pts))
+    return [ll(u + x0 + 0.5, v + y0 + 0.5) for u, v in pts], float(onred), oka and okb
+
+
+def simplify(pts, tol_m=15.0):
+    """Douglas-Peucker in a local metric frame."""
+    if len(pts) < 3:
+        return pts
+    lat0 = math.radians(pts[0][0])
+    xy = [(lo * 111320 * math.cos(lat0), la * 110540) for la, lo in pts]
+
+    def rec(i, j):
+        (x1, y1), (x2, y2) = xy[i], xy[j]
+        dx, dy = x2 - x1, y2 - y1; L = math.hypot(dx, dy) or 1e-9
+        best, bi = -1, -1
+        for k in range(i + 1, j):
+            d = abs(dy * (xy[k][0] - x1) - dx * (xy[k][1] - y1)) / L
+            if d > best:
+                best, bi = d, k
+        if best > tol_m:
+            return rec(i, bi)[:-1] + rec(bi, j)
+        return [i, j]
+    return [pts[k] for k in rec(0, len(pts) - 1)]
+
+
+def main():
+    td, wpf, out = sys.argv[1:4]
+    spec = json.load(open(wpf))
+    res = {}
+    for name, road in spec.items():
+        if name.startswith("_"):
+            continue
+        wps = road["waypoints"]
+        line, stats = [], []
+        for (a, b) in zip(wps, wps[1:]):
+            p, q = (a[0], a[1]), (b[0], b[1])
+            if road.get("straight") or (len(b) > 3 and b[3] == "straight"):
+                seg, onred, ok = [p, q], 0.0, True
+            else:
+                seg, onred, ok = trace_pair(td, p, q)
+            stats.append({"from": a[2] if len(a) > 2 else "", "to": b[2] if len(b) > 2 else "",
+                          "on_red": round(onred, 3), "snapped": ok})
+            line += seg if not line else seg[1:]
+        line = simplify(line)
+        res[name] = {"desc": road.get("desc", ""), "traced": not road.get("straight"),
+                     "waypoints": wps, "segments": stats,
+                     "line": [[round(a, 5), round(b, 5)] for a, b in line]}
+        print(name, len(line), "pts", "min on_red", min(s["on_red"] for s in stats))
+    json.dump(res, open(out, "w"), indent=0, separators=(",", ":"))
+
+
+if __name__ == "__main__":
+    main()

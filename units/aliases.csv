@@ -1,0 +1,623 @@
+name,src,s_lo,s_hi,ids,method,conf,n,note
+,,,,,unresolved,,27,empty name (allowed by schema when unnamed)
+"""B"" Company",,,,,subunit,,3,"resolved per record from pu, else unresolved"
+"""B"" Company (Captain Duffy 1 )",,,,C_2_30AIF,person,m,1,OC B Coy 2/30 Bn
+1 Company of the 15th Regiment of the Independent Engineer,,,,J_15ENG,pattern,h,1,
+1 Field Artillery Company of the 5th Division,,,,J_5DIV,pattern,h,1,
+1 Independent Rapid Firing Gun Company of the 5th Division,,,,J_5DIV,pattern,h,1,
+1 Infantry Battalion of the 5th Division,,,,J_5DIV,pattern,h,1,
+1 Radio Squad of the Medical Unit of the 5th Division,,,,J_5DIV,pattern,h,1,
+1 company/1st Tank Regiment,,,,J_1TK,pattern,h,1,
+1 company/6th Tank Regt,,,,J_6TK,pattern,h,1,
+1 tank Regiment,,,,J_1TK,exact,h,1,
+1/14 Punjab,,,,C_1_14PJB,exact,h,4,
+1/14th Punjab,,,,C_1_14PJB,exact,h,1,
+114th Infantry Regiment,,,,J_114INF,pattern,h,1,
+11th Division,,,,C_11DIV,exact,h,9,
+11th Division and communications in III Corps area,,,,,unresolved,,1,"not a unit (area, place or object in a unit field)"
+11th Divisional Signals,,,,C_11DIV,pattern,h,1,
+11th Indian Division,,,,C_11DIV,exact,h,2,
+11th Indian Division (15th and 28th Brigades),,,,C_11DIV,exact,h,1,
+11th Infantry,,,,J_11INF,exact,h,1,
+11th Infantry Regiment (less [I [11th Battalion),,,,J_11INF,exact,h,1,
+11th and 41st Infantry Regiments,,,,J_11INF;J_41INF,multi,h,1,
+12th Brigade,,,,C_12BDE,exact,h,4,
+12th Indian Infantry Brigade,,,,C_12BDE,exact,h,4,
+137 Field Regiment,,,,C_137FD,pattern,h,1,
+137th Field Regiment,,,,C_137FD,pattern,h,2,
+15 Field Company,,,,C_15FDCOY,exact,h,1,
+155 Field Regiment,,,,C_155FD,pattern,h,6,
+155 Field Regt.,,,,C_155FD,pattern,h,1,
+155th Field Regiment,,,,C_155FD,pattern,h,4,
+15th Brigade,,,,C_15BDE,exact,h,9,
+15th Brigade (less 3/16th Punjab),,,,C_15BDE,exact,h,1,
+15th Indian Infantry Brigade,,,,C_15BDE,exact,h,2,
+15th and 28th Brigades,,,,C_15BDE;C_28BDE,multi,h,1,
+16 Light Anti-Aircraft Battery,,,,C_16LAA,pattern,h,2,
+16th Light Anti-Aircraft Battery H.K.S.R.A.,,,,C_16LAA,pattern,h,1,
+18th Division,kirby1,4951,4951,J_18DIV,context,h,2,parent of 114th Infantry Regiment
+18th Division,,,,C_18DIV,exact,m,2,Japanese intelligence: '55th Brigade' as advance unit of 18th Division
+1st Echelon,,,,J_GEN,generic,h,3,side-level reference
+1st Independent Company,,,,C_INDCOY,pattern,h,1,
+1st echelon,,,,J_GEN,generic,h,1,side-level reference
+1st line units,,,,J_GEN,generic,h,1,side-level reference
+2 Battalion The Loyal Regt. less one company,,,,C_2LOYALS,pattern,h,1,
+2 Garhwal,,,,C_2_18GARH,exact,m,2,'2 Garhwal' read as 2/18th (22 Bde)
+2 Selangor,,,,C_2SEL,exact,h,1,
+2 Selangor Battalion,,,,C_2SEL,pattern,h,1,
+2 and Loyals (less one company),,,,C_2LOYALS,ocr,m,1,
+2/ 18th Garhwals,,,,C_2_18GARH,pattern,m,1,'2 Garhwal' read as 2/18th (22 Bde)
+2/1 Gurkha,,,,C_2_1GR,exact,h,4,
+2/1 Gurkha Rifles,,,,C_2_1GR,pattern,h,1,
+2/10th Baluch,,,,C_2_10BAL,exact,h,1,
+2/12th Frontier Force Regiment,,,,C_2_12FF,pattern,h,1,
+2/16 Punjab,,,,C_2_16PJB,exact,h,7,
+2/16th Punjab,,,,C_2_16PJB,exact,h,4,
+2/17 Dogra,,,,C_2_17DOG,exact,h,2,
+2/17 Dogra Battalion,,,,C_2_17DOG,pattern,h,1,
+2/1st Gurkha Rifles,,,,C_2_1GR,pattern,h,1,
+2/2 Gurkha,,,,C_2_2GR,exact,h,5,
+2/2 Gurkha Rifles,,,,C_2_2GR,pattern,h,8,
+2/26 Australian Battalion,,,,C_2_26AIF,pattern,h,1,
+2/2nd Gurkha Rifles,,,,C_2_2GR,pattern,h,2,
+2/2nd Gurkhas,,,,C_2_2GR,pattern,h,1,
+2/30 Australian Battalion,,,,C_2_30AIF,pattern,h,2,
+2/30th,,,,C_2_30AIF,pattern,h,3,
+2/30th Australian Battalion,,,,C_2_30AIF,pattern,h,1,
+2/30th Battalion,,,,C_2_30AIF,pattern,h,1,
+2/3o0th Battalion,,,,C_2_30AIF,ocr,m,1,
+2/9 Gurkha,,,,C_2_9GR,exact,h,3,
+2/9 Gurkha Regiment,,,,C_2_9GR,pattern,h,1,
+2/9 Gurkha Rifles,,,,C_2_9GR,pattern,h,4,
+"2/9 Gurkha Rifles, 2/16 Punjab and 3/17 Dogra",,,,C_2_9GR;C_2_16PJB;C_3_17DOG,multi,h,1,
+2/9 Jat,,,,C_JATPJB,exact,m,11,Prasad's '2/9 Jat' is Kirby's Jat/Punjab Battalion (same unit at Klang 10 Jan)
+2/9 Jat (except B and D Companies),,,,C_JATPJB,exact,m,1,Prasad's '2/9 Jat' is Kirby's Jat/Punjab Battalion (same unit at Klang 10 Jan)
+2/9th Gurkha Rifles,,,,C_2_9GR,pattern,h,2,
+2/9th Gurkhas,,,,C_2_9GR,pattern,h,2,
+2/goth Battalion,,,,C_2_30AIF,ocr,m,1,
+2/tst Gurkha Rifles,,,,C_2_1GR,ocr,m,1,
+21st and gend Infantry Regiments,,,,J_21INF;J_42INF,multi,h,1,
+22 Australian Brigade Group,,,,C_22AUSBDE,pattern,h,2,
+22 Mountain Regiment (less 7 Mountain Battery),,,,C_22MTN,exact,m,1,'23 Mountain Regiment' read as 22nd (no 23rd in the OOBs)
+22nd Australian Brigade Group,,,,C_22AUSBDE,pattern,h,1,
+22nd Brigade,kirby1,4700,5300,C_22BDE,context,h,2,Kirby 5176: 22nd (Indian) Brigade on the Segamat-Malacca road
+22nd Brigade,,,,,unresolved,,2,
+22nd Indian Infantry Brigade,,,,C_22BDE,pattern,h,1,
+23 Field Company,,,,C_23FDCOY,exact,h,1,
+23 Mountain Regiment,,,,C_22MTN,exact,m,1,'23 Mountain Regiment' read as 22nd (no 23rd in the OOBs)
+23rd Field Company,,,,C_23FDCOY,exact,h,1,
+272 Anti-Tank Battery,,,,C_272ATK,pattern,h,1,
+278 Field Battery (122 Field Regiment),,,,C_122FD,pattern,h,1,
+27th Australian Brigade,,,,C_27AUSBDE,exact,h,2,
+28 Brigade,,,,C_28BDE,exact,h,1,
+28 Indian Infantry Brigade,,,,C_28BDE,exact,h,1,
+28th Brigade,,,,C_28BDE,exact,h,11,
+28th Indian Infantry Brigade,,,,C_28BDE,exact,h,4,
+28th and 15th Brigades,,,,C_15BDE;C_28BDE,multi,h,1,
+2nd Argylls,,,,C_2ASH,pattern,h,1,
+2nd Echelon,,,,J_GEN,generic,h,1,side-level reference
+2nd Loyals,,,,C_2LOYALS,pattern,h,1,
+"2nd Loyals, less one company",,,,C_2LOYALS,pattern,h,1,
+2nd Malaya Infantry Brigade,,,,C_2MALAYABDE,exact,h,1,
+2st Infantry Brigade,,,,J_21BDE,ocr,m,2,
+3 Cavalry,,,,C_3CAV,exact,h,2,
+3 Cavalry (less A and B Squadrons),,,,C_3CAV,exact,h,1,
+3 Cavalry and 2/9 Jat,,,,C_3CAV;C_JATPJB,multi,h,2,
+3 Corps Troops,,,,C_IIICORPS,pattern,h,1,
+"3 Indian Cavalry, Independent Companyand one Company Malay Regiment",,,,C_3CAV;C_INDCOY;C_2MALAY,multi,m,1,Malay Regt company: battalion not named
+3 Indian Corps,,,,C_IIICORPS,exact,h,7,
+3 Negri Sembilan,,,,C_3NS,pattern,h,3,
+3 Negri Sembilan Battalion,,,,C_3NS,pattern,h,2,
+3/16 Punjab,,,,C_3_16PJB,exact,h,6,
+3/16th Punjab,,,,C_3_16PJB,exact,h,2,
+3/17 Dogra,,,,C_3_17DOG,exact,h,1,
+3/17 Dogra Regiment,,,,C_3_17DOG,pattern,h,5,
+3/17th Dogra,,,,C_3_17DOG,exact,h,2,
+3/17th Dogras,,,,C_3_17DOG,pattern,h,2,
+3/17th Dogras (less two companies),,,,C_3_17DOG,pattern,h,1,
+350th Field Battery,,,,C_350BTY,exact,h,1,
+352 Field Battery,,,,C_352BTY,exact,h,1,
+36 Field Ambulance,,,,C_36FDAMB,exact,h,1,
+38 Field Regiment (less 352 Field Battery),,,,C_88FD,exact,m,1,'38 Field Regiment' read as 88 (OCR)
+3rd Cavalry,,,,C_3CAV,exact,h,3,
+3rd Cavalry (less one squadron),,,,C_3CAV,exact,h,1,
+3rd Field Company,,,,C_3FDCOY,exact,h,1,
+3rd Indian Corps,,,,C_IIICORPS,exact,h,3,
+4 GI,,,,J_4GDS,exact,h,1,
+4/19 Hyderabad,,,,C_4_19HYD,exact,h,4,
+4/19th Hyderabad,,,,C_4_19HYD,exact,h,2,
+4/g9th Jats,,,,C_4_9JAT,ocr,m,1,
+41st Infantry,,,,J_41INF,exact,h,1,
+42nd Infantry,,,,J_42INF,exact,h,1,
+45 Indian Brigade Group,,,,C_45BDE,pattern,h,2,
+45th Brigade,,,,C_45BDE,exact,h,1,
+45th Indian Brigade,,,,C_45BDE,pattern,h,1,
+45th Indian Infantry Brigade,,,,C_45BDE,pattern,h,6,
+464 Field Battery,,,,C_464BTY,exact,h,1,
+5 GI,,,,J_5GDS,exact,m,1,'gth Guards' read as 5th (OCR; kirby 4950 has 5th)
+5/11 Sikh,,,,C_5_11SIKH,exact,h,5,
+5/11th Sikhs,,,,C_5_11SIKH,pattern,h,2,
+5/14 Punjab,,,,C_5_14PJB,exact,h,8,
+5/14 Punjab and 1 Bahawalpur State Infantry,,,,C_5_14PJB;C_1BAHAW,multi,h,1,
+5/14th Punjab,,,,C_5_14PJB,exact,h,9,
+5/18 Royal Garhwal Rifles,,,,C_5_18GARH,pattern,h,3,
+5/18th Royal Garhwal Rifles,,,,C_5_18GARH,pattern,h,1,
+5/2 Punjab,,,,C_5_2PJB,exact,h,3,
+5/2nd Punjab,,,,C_5_2PJB,exact,h,4,
+53rd Brigade,,,,C_53BDE,exact,h,1,
+53rd British Infantry Brigade Group of 18th British Division,,,,C_53BDE,pattern,h,1,
+55th Brigade,jm54,911,911,C_18DIV,context,l,1,Japanese intelligence; no 55th Brigade had landed
+55th Brigade,,,,,unresolved,,1,
+5th Division,,,,J_5DIV,exact,h,1,
+5th Diviston,,,,J_5DIV,ocr,m,1,
+5th Independent Anti-tank Gun Unit,,,,,unresolved,,1,
+6/15 Brigade,,,,C_6_15BDE,pattern,h,1,
+6/15 Indian Infantry Brigade and n Divisional Artillery,,,,C_6_15BDE;C_11DIV,multi,h,1,11 Div artillery folded into the division
+7 Mountain Battery,,,,C_22MTN,exact,m,1,battery of 22 Mtn Regt
+7/6 Rajputana Rifles,,,,C_7_6RAJ,pattern,h,1,
+7/6th Rajputana Rifles,,,,C_7_6RAJ,pattern,h,1,
+73 Field Battery,,,,C_73BTY,exact,h,2,
+73rd Field Battery,,,,C_73BTY,exact,h,3,
+88 Field Regiment,,,,C_88FD,exact,m,1,'38 Field Regiment' read as 88 (OCR)
+88 Field Regiment (less 352 Field Battery),,,,C_88FD,exact,m,2,'38 Field Regiment' read as 88 (OCR)
+8th Australian Division,,,,C_8AUSDIV,pattern,h,4,
+8th Australian Division (less 22nd Australian Brigade Group),,,,C_8AUSDIV,pattern,h,1,
+8th Australian Division (less one brigade group),,,,C_8AUSDIV,pattern,h,1,
+8th Australian Division (less one brigade),,,,C_8AUSDIV,pattern,h,1,
+8th Brigade,,,,C_8BDE,exact,h,3,
+8th Indian Infantry Brigade,,,,C_8BDE,exact,h,1,
+9 Indian Division,,,,C_9DIV,exact,h,2,
+9th Indian Division,,,,C_9DIV,exact,h,3,
+9th Infantry Brigade,,,,J_9BDE,exact,h,3,
+A Company,,,,,subunit,,1,"resolved per record from pu, else unresolved"
+A Squadron of 3 Gavalry,,,,C_3CAV,ocr,m,1,
+A and C Companies,,,,,subunit,,1,"resolved per record from pu, else unresolved"
+A and CG Companies of 2/9 Jat,,,,C_JATPJB,ocr,m,1,Prasad's '2/9 Jat' is Kirby's Jat/Punjab Battalion (same unit at Klang 10 Jan)
+A battalion of the newly arrived 45 Indian Infantry Brigade,,,,C_45BDE,pattern,h,1,
+A part of the Medical Unit of the 5th Division,,,,J_5DIV,pattern,h,1,
+A.I.F.,,,,C_8AUSDIV,pattern,h,1,
+A.I.F. Malaya,,,,C_8AUSDIV,pattern,h,1,
+A.I.F. less 22 Australian Brigade Group,,,,C_8AUSDIV,pattern,h,1,
+ANDO Unit,,,,J_42INF,pattern,h,1,
+AUSTRALIAN,,,,C_GEN,exact,h,1,"national or army-wide total, side level"
+Argylls,,,,C_2ASH,pattern,h,7,
+"Armoured Car Company, FMSVF",,,,C_FMSVF_AC,pattern,h,1,
+Artillery units,,,,,subunit,,1,"resolved per record from pu, else unresolved"
+B Battery of 155 Field Regiment,,,,C_155FD,pattern,h,1,
+B Company,,,,,subunit,,1,"resolved per record from pu, else unresolved"
+B Company of 2 Selangor,,,,C_2SEL,pattern,h,1,
+B Squadron of 3 Cavalry,,,,C_3CAV,pattern,h,1,
+B and C,,,,,subunit,,1,"resolved per record from pu, else unresolved"
+B and D Companies,,,,,subunit,,1,"resolved per record from pu, else unresolved"
+B company,,,,,subunit,,1,"resolved per record from pu, else unresolved"
+BRITISH,,,,C_GEN,exact,h,1,"national or army-wide total, side level"
+Brigadier Key,,,,C_11DIV,person,h,1,
+Brigadier Lay,,,,C_8BDE,person,h,2,took over 8 Bde
+Brigadier Moir,,,,C_LOC,pattern,h,3,
+Brigadier Moir's force,,,,C_LOC,exact,h,2,
+Brigadier Moorhead,,,,C_15BDE,person,l,2,Moorhead's command this week (15 Bde / coastal area) is ambiguous
+Brigadier R. G. Moir,,,,C_LOC,pattern,h,1,
+Brigadier R. G. Moir (Line of Communications Command),,,,C_LOC,pattern,h,3,
+Brigadier Selby,,,,C_28BDE,person,m,3,commanding 28 Bde (from Paris's promotion)
+Brigadier Taylor,,,,C_EASTFORCE,person,h,1,commanding Eastforce (22 Aus Bde)
+Buffaloes,,,,,unresolved,,1,"not a unit (area, place or object in a unit field)"
+C,,,,,subunit,,1,"resolved per record from pu, else unresolved"
+C Squadron of 3 Cavalry,,,,C_3CAV,pattern,h,1,
+CG Company,,,,,unresolved,,1,
+CG company,,,,,unresolved,,1,
+Ci Battery of the 155th Field Regiment,,,,C_155FD,ocr,m,1,
+Col. Challen,,,,C_6_15BDE,person,h,1,took over 6/15 Bde
+Colonel Challen,,,,C_6_15BDE,person,h,1,took over 6/15 Bde
+Comdr. Westforce,,,,C_WESTFORCE,person,h,1,commanding Westforce
+D,,,,,subunit,,1,"resolved per record from pu, else unresolved"
+D Company,,,,,subunit,,2,"resolved per record from pu, else unresolved"
+D Company of 2 Malaya Regiment,,,,C_2MALAY,pattern,h,1,
+D Company of 2/2 Gurkha Rifles,,,,C_2_2GR,pattern,h,2,
+Deakin,,,,C_5_2PJB,person,m,1,CO 5/2 Punjab
+Duffy,,,,C_2_30AIF,person,m,1,OC B Coy 2/30 Bn
+Each battalion,,,,,subunit,,1,"resolved per record from pu, else unresolved"
+Eastforce,,,,C_EASTFORCE,exact,h,3,
+Enemy forces,,,,C_GEN,exact,h,1,"national or army-wide total, side level"
+Enemy infantry,,,,SIDE_GEN,generic,m,1,"side-level reference; side taken from the record (sd, or the opposite of the other party)"
+Federated Malaya States Volunteer Force units,,,,,unresolved,,1,
+G Squadron of 3 Cavalry,,,,C_3CAV,ocr,m,1,
+Gemas,,,,,unresolved,,1,"not a unit (area, place or object in a unit field)"
+General Gordon Bennett,,,,C_WESTFORCE,person,h,2,commanding Westforce
+General Heath,,,,C_IIICORPS,person,h,2,GOC III Corps
+General Matsui,,,,J_5DIV,person,h,1,
+General Percival,,,,C_MALAYA,person,h,9,GOC Malaya
+General Yamashita,,,,J_25ARMY,person,h,2,
+Gordon Bennett,,,,C_WESTFORCE,person,h,1,commanding Westforce
+Headquarters 3 Indian Corps,,,,C_IIICORPS,pattern,h,1,
+Headquarters 5th Division,,,,J_5DIV,exact,h,1,
+Headquarters A and B Companies of 2/9 Jat,,,,C_JATPJB,pattern,m,1,Prasad's '2/9 Jat' is Kirby's Jat/Punjab Battalion (same unit at Klang 10 Jan)
+Headquarters n Indian Division,,,,C_11DIV,ocr,m,1,
+"Headquarters, Malaya Command",,,,C_MALAYA,exact,h,1,
+Heath,,,,C_IIICORPS,person,h,14,GOC III Corps
+II Indian Division,,,,C_11DIV,ocr,m,1,
+III Corps,,,,C_IIICORPS,exact,h,6,
+III Indian Corps,,,,C_IIICORPS,exact,h,2,
+INDIAN,,,,C_GEN,exact,h,1,"national or army-wide total, side level"
+Ist Malaya Infantry Brigade,,,,C_1MALAYABDE,ocr,m,1,
+It,,,,J_GEN,generic,h,1,side-level reference
+J///rrth Battalion,,,,J_III_11,ocr,m,1,
+Jamesforce,,,,C_JAMES,exact,h,1,
+Japanese,,,,J_GEN,generic,h,27,side-level reference
+Japanese fighters,,,,J_GEN,generic,h,1,side-level reference
+Japanese motor transport,,,,J_GEN,generic,h,1,side-level reference
+Japanese on bicycles,,,,J_GEN,generic,h,1,side-level reference
+Japanese tanks,,,,J_TKBN5,exact,m,1,Slim River armour; Kirby: a tank battalion
+KAWAMURA Unit,,,,J_9BDE,pattern,h,3,
+L. of C. Troops,,,,C_LOC,pattern,h,2,
+Lieut.-Colonel C. K. Tester,,,,C_TESTER,pattern,h,3,
+Line of Communication Area Brigade,,,,C_LOC,pattern,h,7,
+Line of Communication Headquarters and all volunteer units,,,,C_LOC,pattern,h,1,
+MALAYAN,,,,C_GEN,exact,h,1,"national or army-wide total, side level"
+Maj.-Gen. Gordon Bennett,,,,C_WESTFORCE,person,h,1,commanding Westforce
+Major Ball's 4 battery of the 2/15th Field Regiment,,,,C_2_15FD,pattern,h,1,
+Major-General Key,,,,C_11DIV,person,h,1,
+Major-General Paris,,,,C_11DIV,person,h,2,acting GOC 11 Div to 14 Jan
+Moorhead,,,,C_15BDE,person,l,3,Moorhead's command this week (15 Bde / coastal area) is ambiguous
+No battalion,,,,,unresolved,,1,
+One battalion of the 28 Brigade,,,,C_28BDE,exact,h,1,
+One company,kirby1,5180,5195,J_MUKAIDE,context,h,3,
+One company,,,,,subunit,,3,"resolved per record from pu, else unresolved"
+One company of 3/17 Dogra,,,,C_3_17DOG,pattern,h,1,
+Our,,,,J_GEN,generic,h,4,side-level reference
+Our forces,,,,J_GEN,generic,h,1,side-level reference
+Paris,,,,C_11DIV,person,h,6,acting GOC 11 Div to 14 Jan
+Percival,,,,C_MALAYA,person,h,19,GOC Malaya
+REGULAR ARMY,,,,C_GEN,exact,h,1,"national or army-wide total, side level"
+Rear Headquarters and B Battery,,,,,subunit,,1,"resolved per record from pu, else unresolved"
+"Rear-Admiral, Malaya",,,,,unresolved,,1,
+Richforce,,,,C_RICH,exact,h,1,
+Roseforce,,,,C_ROSE,exact,h,2,
+Sapper demolition party,,,,,subunit,,1,"resolved per record from pu, else unresolved"
+Several tanks,,,,J_TKBN5,exact,m,1,Slim River armour; Kirby: a tank battalion
+Singapore,,,,,unresolved,,1,"not a unit (area, place or object in a unit field)"
+Some parties,,,,,subunit,,2,"resolved per record from pu, else unresolved"
+South Johore,,,,,unresolved,,1,"not a unit (area, place or object in a unit field)"
+Southern Army,,,,J_SOUTHERN,exact,h,1,
+Stewart,,,,C_12BDE,person,m,5,Lt-Col Stewart commanding 12 Bde
+Tengah airfield,,,,,unresolved,,1,"not a unit (area, place or object in a unit field)"
+Tester's force,,,,C_TESTER,exact,h,4,
+Testerforce,,,,C_TESTER,exact,h,2,
+The 11th Division,,,,C_11DIV,exact,h,3,
+The 11th Indian Division,,,,C_11DIV,exact,h,1,
+The 12 Indian Infantry Brigade,,,,C_12BDE,exact,h,2,
+The 12th Brigade,,,,C_12BDE,exact,h,6,
+The 12th Indian Infantry Brigade,,,,C_12BDE,exact,h,5,
+The 155th Field Regiment,,,,C_155FD,pattern,h,2,
+The 15th Indian Brigade,,,,C_15BDE,exact,h,1,
+The 15th Indian Infantry Brigade,,,,C_15BDE,exact,h,4,
+The 1st Tank Regiment,jm54,940,960,J_1TK,context,m,1,tanks with the Kouda (Mukaide) Detachment at Gemas
+The 1st Tank Regiment,,,,J_1TK,exact,h,1,
+The 2/26th Battalion (Lieut-Colonel Boyes),,,,C_2_26AIF,pattern,h,1,
+The 2/Loyals,,,,C_2LOYALS,ocr,m,1,
+The 22nd Battalion (lacking 2 companies),jm54,860,880,J_II_4GDS,context,m,1,seaborne battalion of the Kokushi Detachment; '22nd' read as 2nd
+The 22nd Battalion (lacking 2 companies),,,,,unresolved,,1,
+The 28th Brigade,,,,C_28BDE,exact,h,1,
+The 28th Indian Infantry Brigade,,,,C_28BDE,exact,h,4,
+The 2nd Battalion,jm54,860,880,J_II_4GDS,context,m,2,seaborne battalion of the Kokushi Detachment; '22nd' read as 2nd
+The 2nd Battalion,,,,,unresolved,,2,
+The 2rst Infantry Regiment of 5th Division,,,,J_21INF,ocr,m,1,
+The 3rd Tank Group of the Engineer Unit (minus a part),jm54,940,960,J_1TK,context,m,1,tanks with the Kouda (Mukaide) Detachment at Gemas
+The 3rd Tank Group of the Engineer Unit (minus a part),,,,J_3TKGP,pattern,h,1,
+The 42nd Regiment,,,,J_42INF,exact,h,1,
+The 45th Indian Brigade,,,,C_45BDE,pattern,h,2,
+The 5/2nd Punjab,,,,C_5_2PJB,exact,h,1,
+The 5th Division,,,,J_5DIV,exact,h,8,
+The 5th Division and the units under the direct Command of the Army,,,,J_5DIV,pattern,h,1,
+The 5th Diviston,,,,J_5DIV,ocr,m,2,
+The 5th Guards Regiment,,,,J_5GDS,pattern,m,1,'gth Guards' read as 5th (OCR; kirby 4950 has 5th)
+The 6/15 Brigade Group,,,,C_6_15BDE,pattern,h,2,
+The 80th Anti-Tank Regiment,,,,C_80ATK,pattern,h,1,
+The 8th Division of the Australian Army,,,,C_8AUSDIV,pattern,h,1,
+The 9 Indian Division,,,,C_9DIV,exact,h,1,
+The 9th Indian Division,,,,C_9DIV,exact,h,2,
+The Advance Unit (55th Brigade) of the English Army's 18th Division,,,,C_18DIV,pattern,m,1,Japanese intelligence: '55th Brigade' as advance unit of 18th Division
+The Ando Unit,,,,J_42INF,pattern,h,4,
+The Army,,,,J_25ARMY,exact,m,5,JM-54 'the Army' = 25th Army
+The Army Command Post,,,,J_25ARMY,exact,h,1,
+The British Battalion,,,,C_BRITBN,exact,h,2,
+The Command Post,,,,J_25ARMY,exact,h,1,
+The Commander 3 Indian Corps,,,,C_IIICORPS,person,h,1,GOC III Corps
+The Headquarters of the 11th Indian Division,,,,C_11DIV,pattern,h,1,
+The Hyderabads,,,,C_4_19HYD,exact,h,1,
+The IWASE Pursuit Unit,,,,J_5GDS,pattern,m,2,'gth Guards' read as 5th (OCR; kirby 4950 has 5th)
+The Imperial Guard Division,,,,J_IGD,exact,h,1,
+The Indian Army 9th Division,,,,C_9DIV,exact,h,3,
+The Indian Pioneer Battalion,,,,C_PIONEER,pattern,h,1,
+The Japanese,,,,J_GEN,generic,h,1,side-level reference
+The Japanese battalion which was to attack Klang from the sea,kirby1,5000,5010,J_II_4GDS,context,m,1,
+The Japanese battalion which was to attack Klang from the sea,,,,,unresolved,,1,
+The Japanese in battalion strength,,,,J_GEN,generic,h,1,side-level reference
+The Japanese troops,,,,J_GEN,generic,h,1,side-level reference
+The KINIWA [sic] Detachment,,,,J_55INF,pattern,m,4,JM-54 'KINIWA' read as Koba Det (55th Inf)
+The KOKUSHI Detachment,,,,J_4GDS,pattern,h,5,
+The KOKUSHI Pursuit Unit,,,,J_4GDS,pattern,h,2,
+The KONOYE Division,,,,J_IGD,pattern,h,3,
+The KOUDA Detachment,,,,J_MUKAIDE,pattern,m,11,"JM-54 KOUDA/KOURA taken as the Mukaide Detachment (same role, place and day at Gemas)"
+The Line of Communication Area troops,,,,C_LOC,pattern,h,1,
+The WAMI Detachment,,,,J_56INF,pattern,m,2,JM-54 'WAMI' read as Takumi (same characters); Takumi Det = 23 Bde + 56th Inf (Prasad App H)
+The Watanabe Detachment,,,,J_11INF,pattern,h,2,
+The artillery unit,,,,,subunit,,1,"resolved per record from pu, else unresolved"
+The brigade group remaining in the Mersing area,,,,,subunit,,1,"resolved per record from pu, else unresolved"
+The detachment,,,,C_GEN,generic,h,2,side-level reference
+The enemy,,,,C_GEN,generic,h,2,side-level reference
+The enemy tanks,,,,J_TKBN5,exact,m,1,Slim River armour; Kirby: a tank battalion
+The flanking battalion on both sides,jm54,820,840,J_42INF,context,m,1,Ando Detachment (jm54 828-833)
+The flanking battalion on both sides,,,,J_GEN,generic,h,1,side-level reference
+The headquarters of the division,,,,J_5DIV,exact,h,6,
+"The ii Indian Division, less 12 Indian Infantry Brigade",,,,C_11DIV,ocr,m,1,
+"The infantry, tank and engineer units",,,,J_42INF;J_TKBN5;J_15ENG,multi,m,1,Ando Detachment assault group (jm54 828)
+The leading company,,,,,subunit,,1,"resolved per record from pu, else unresolved"
+The main body,,,,J_GEN,generic,h,1,side-level reference
+The main force,,,,J_GEN,generic,h,1,side-level reference
+The main force of the WATANABE Detachment,,,,J_11INF,pattern,h,1,
+The main force of the detachment,jm54,860,880,J_4GDS,context,h,3,Kokushi Detachment main force
+The main force of the detachment,,,,,subunit,,3,"resolved per record from pu, else unresolved"
+The major party,,,,,subunit,,1,"resolved per record from pu, else unresolved"
+The n Indian Division,,,,C_11DIV,ocr,m,1,
+The new divisional commander,,,,C_11DIV,person,m,1,Key
+The remaining force of the 6/15 Brigade,,,,C_6_15BDE,pattern,h,1,
+The remaining force of the division,,,,,subunit,,1,"resolved per record from pu, else unresolved"
+The remnants of 12th Brigade and 28th Brigade,,,,C_12BDE;C_28BDE,multi,h,1,
+The rest of the tank battalion and the remaining two infantry battalions,,,,J_TKBN5;J_42INF,multi,m,1,kirby 4883
+The spearhead of the Japanese attack,kirby1,4790,4900,J_TKBN5,context,m,1,Slim River tank column
+The spearhead of the Japanese attack,,,,J_GEN,generic,h,1,side-level reference
+The tank column,,,,J_TKBN5,exact,m,1,Slim River armour; Kirby: a tank battalion
+The tank company and the main force of the detachment,,,,J_TKBN5;J_42INF,multi,m,1,Ando Detachment context (jm54 833)
+The tanks,,,,J_TKBN5,exact,m,3,Slim River armour; Kirby: a tank battalion
+The three battalions of the 12 Brigade,,,,C_12BDE,exact,h,1,
+The two rear companies,,,,,subunit,,1,"resolved per record from pu, else unresolved"
+The unprotected gun detachments,,,,,subunit,,1,"resolved per record from pu, else unresolved"
+These squadrons,,,,J_GEN,generic,h,1,side-level reference
+They,,,,,unresolved,,1,
+Those which remained in Segamat area,,,,,unresolved,,1,"not a unit (area, place or object in a unit field)"
+Twenty fighters,,,,,unresolved,,1,"not a unit (area, place or object in a unit field)"
+Two battalions,,,,,subunit,,1,"resolved per record from pu, else unresolved"
+Two companies of 2 Malaya Battalion,,,,C_2MALAY,pattern,h,1,
+Two engineer platoons,,,,,subunit,,1,"resolved per record from pu, else unresolved"
+VOLUNTEERS,,,,C_GEN,exact,h,1,"national or army-wide total, side level"
+Wavell,,,,C_ABDA,person,h,5,
+Westforce,,,,C_WESTFORCE,exact,h,14,
+Yoshida Detachment,,,,J_III_4GDS,pattern,h,1,
+a brigade group found by III Corps,,,,C_IIICORPS,pattern,h,1,
+a brigade of the 9th Indian Division,,,,C_9DIV,exact,h,1,
+"a column of tanks, with infantry in lorries",,,,SIDE_GEN,generic,m,1,"side-level reference; side taken from the record (sd, or the opposite of the other party)"
+a field battery,,,,,subunit,,1,"resolved per record from pu, else unresolved"
+a part of the 5th Division,,,,J_5DIV,pattern,h,1,
+a part of the army,,,,J_GEN,generic,h,2,side-level reference
+a part of the enemy,,,,SIDE_GEN,generic,m,6,"side-level reference; side taken from the record (sd, or the opposite of the other party)"
+a troop of 16th Light Anti-Aircraft Battery H.K.S.R.A.,,,,C_16LAA,pattern,h,1,
+about 120 enemy,,,,SIDE_GEN,generic,m,1,"side-level reference; side taken from the record (sd, or the opposite of the other party)"
+advanced headquarters of Westforce,,,,C_WESTFORCE,pattern,h,1,
+all troops,,,,C_GEN,exact,h,1,"national or army-wide total, side level"
+all troops of 3 Indian Corps,,,,C_IIICORPS,pattern,h,1,
+all troops other than Roseforce,,,,C_ROSE,pattern,h,1,
+an Indian battalion from Fortress Command,,,,,unresolved,,1,
+an anti-tank battery,,,,,subunit,,1,"resolved per record from pu, else unresolved"
+an anti-tank rifle,,,,,unresolved,,1,"not a unit (area, place or object in a unit field)"
+an enemy force,,,,C_GEN,generic,h,2,side-level reference
+an enemy force of approximately 600,,,,SIDE_GEN,generic,m,1,"side-level reference; side taken from the record (sd, or the opposite of the other party)"
+an enemy.attack,,,,SIDE_GEN,generic,m,1,"side-level reference; side taken from the record (sd, or the opposite of the other party)"
+and li and Sutherland Highlanders,,,,C_2ASH,ocr,m,1,
+anti-tank gunners,,,,,subunit,,1,"resolved per record from pu, else unresolved"
+battalion commander,,,,,subunit,,1,"resolved per record from pu, else unresolved"
+both brigades,,,,,subunit,,1,"resolved per record from pu, else unresolved"
+conference at Segamat,,,,,unresolved,,1,"not a unit (area, place or object in a unit field)"
+divisional headquarters,,,,,subunit,,2,"resolved per record from pu, else unresolved"
+enemy,,,,SIDE_GEN,generic,m,9,"side-level reference; side taken from the record (sd, or the opposite of the other party)"
+enemy infantry,,,,J_GEN,generic,h,2,side-level reference
+enemy infantry (estimated at two companies),,,,SIDE_GEN,generic,m,1,"side-level reference; side taken from the record (sd, or the opposite of the other party)"
+enemy soldiers,,,,C_GEN,generic,h,1,side-level reference
+enemy troops,,,,SIDE_GEN,generic,m,1,"side-level reference; side taken from the record (sd, or the opposite of the other party)"
+four medium tanks,,,,J_TKBN5,exact,m,1,Slim River armour; Kirby: a tank battalion
+front and rear of the brigade position,,,,,unresolved,,1,"not a unit (area, place or object in a unit field)"
+gend Infaniry Regiment,,,,J_42INF,ocr,m,2,
+gist Infantry .Regiment,,,,J_41INF,ocr,m,1,
+gth Division,,,,C_9DIV,ocr,m,2,
+gth Guards Regiment,,,,J_5GDS,ocr,m,1,'gth Guards' read as 5th (OCR; kirby 4950 has 5th)
+gth Indian Division (8th and 22nd Indian Brigades),,,,C_9DIV,ocr,m,1,
+headquarters and CG company of 3 Cavalry,,,,C_3CAV,ocr,m,1,
+his company,jm54,820,840,J_42INF,context,m,1,Ando Detachment (jm54 828-833)
+his company,jm54,830,832,J_TKBN5,context,m,1,tank company of the Ando Detachment
+his company,,,,,subunit,,1,"resolved per record from pu, else unresolved"
+his headquarters,,,,,subunit,,1,"resolved per record from pu, else unresolved"
+his troops in the forward areas,,,,J_GEN,generic,h,1,side-level reference
+his two remaining battalions,,,,,subunit,,2,"resolved per record from pu, else unresolved"
+it,,,,C_GEN,generic,h,2,side-level reference
+objectives in the Singapore area,,,,,unresolved,,1,"not a unit (area, place or object in a unit field)"
+"one Brigade Group, A.I.F.",,,,C_8AUSDIV,exact,h,1,
+one company,,,,,subunit,,1,"resolved per record from pu, else unresolved"
+one company of 2 Selangor,,,,C_2SEL,pattern,h,1,
+one field artillery battery,,,,,subunit,,1,"resolved per record from pu, else unresolved"
+one infantry battalion,,,,,subunit,,3,"resolved per record from pu, else unresolved"
+one infantry battalion and one tank battalion,,,,J_42INF;J_TKBN5,multi,l,1,
+one squadron 3rd Cavalry,,,,C_3CAV,pattern,h,1,
+one squadron from 3rd Cavalry,,,,C_3CAV,pattern,h,1,
+one squadron of 3 Cavalry,,,,C_3CAV,pattern,h,1,
+one tank battalion,,,,J_TKBN5,pattern,m,1,Slim River armour; Kirby: a tank battalion
+one troop 16 Light Anti-Aircraft Battery,,,,C_16LAA,pattern,h,1,
+one troop 215th Anti-Tank Battery,,,,C_215ATK,pattern,h,1,
+one troop of 215th Anti-Tank Battery,,,,C_215ATK,pattern,h,1,
+oth Indian Division,,,,C_9DIV,ocr,m,1,
+our army,,,,J_25ARMY,exact,m,1,JM-54 'the Army' = 25th Army
+our forces,,,,SIDE_GEN,generic,m,3,"side-level reference; side taken from the record (sd, or the opposite of the other party)"
+our troops,,,,C_GEN,generic,h,1,side-level reference
+railway yards and shipping at Singora,,,,,unresolved,,1,"not a unit (area, place or object in a unit field)"
+south and east Johore,,,,,unresolved,,1,"not a unit (area, place or object in a unit field)"
+stragglers,,,,,subunit,,1,"resolved per record from pu, else unresolved"
+the 1/14 Punjab Regiment,,,,C_1_14PJB,pattern,h,2,
+the 11th Indian Division,,,,C_11DIV,exact,h,2,
+the 11th Infantry Regiment,,,,J_11INF,exact,h,4,
+the 11th Regiment,,,,J_11INF,exact,h,6,
+the 12 Brigade Group,,,,C_12BDE,pattern,h,1,
+the 12th Brigade,,,,C_12BDE,exact,h,1,
+the 15th Independent Engineer Regiment,,,,J_15ENG,pattern,h,2,
+the 15th Indian Infantry Brigade,,,,C_15BDE,exact,h,2,
+the 16th Anti-Tank Battery (less a troop ),,,,C_16ATK,pattern,l,1,battery not in the OOBs
+the 1st Battalion,jm54,960,980,J_I_4GDS,context,h,3,1st Bn of the Kokushi Pursuit Unit (4th Guards)
+the 1st Battalion,,,,,unresolved,,3,
+the 1st Tank Regiment,,,,J_1TK,exact,h,1,
+the 2 Infantry Companies of the KOURA,jm54,940,960,J_MUKAIDE,context,m,1,
+the 2 Infantry Companies of the KOURA,,,,J_MUKAIDE,pattern,m,1,"JM-54 KOUDA/KOURA taken as the Mukaide Detachment (same role, place and day at Gemas)"
+the 2/29th Battalion (Lieut-Colonel Robertson),,,,C_2_29AIF,pattern,h,1,
+the 2/30th Australian Battalion,,,,C_2_30AIF,pattern,h,2,
+the 2/30th Australian Battalion (Lieut-Colonel Galleghan),,,,C_2_30AIF,pattern,h,1,
+the 21st Infantry Group,,,,J_21BDE,exact,h,1,
+the 21st Infantry Regiment,,,,J_21INF,exact,h,4,
+the 22nd Australian Brigade,,,,C_22AUSBDE,pattern,h,1,
+the 22nd Brigade,jm54,900,920,C_22AUSBDE,context,h,3,JM-54 912: 22nd Brigade of the 8th Australian Division at Mersing
+the 22nd Brigade,,,,,unresolved,,3,
+the 27th Brigade,jm54,900,920,C_27AUSBDE,context,h,1,
+the 27th Brigade,,,,C_27AUSBDE,exact,h,1,
+the 28 Brigade Group,,,,C_28BDE,pattern,h,5,
+the 28th Brigade,,,,C_28BDE,exact,h,1,
+the 28th Indian Infantry Brigade,,,,C_28BDE,exact,h,1,
+the 28th Indian Infantry Brigade (less 2/16 Punjab),,,,C_28BDE,exact,h,1,
+the 3rd Battalion of the 11th Infantry Regiment,,,,J_III_11,pattern,h,1,
+the 3rd Battalion of the 4th Infantry Regiment of the Imperial Guard,,,,J_III_4GDS,pattern,h,1,
+the 41st Regiment,,,,J_41INF,exact,h,1,
+the 45 Indian Brigade Group,,,,C_45BDE,pattern,h,1,
+the 45th Independent Brigade,,,,C_45BDE,pattern,h,1,
+the 45th Indian Infantry Brigade,,,,C_45BDE,pattern,h,3,
+the 4th Infantry Regiment of the Imperial Guard Division,,,,J_4GDS,pattern,h,1,
+the 5th Division,,,,J_5DIV,exact,h,3,
+the 5th Division Commander,,,,J_5DIV,person,h,1,
+the 6/15 Brigade,,,,C_6_15BDE,pattern,h,2,
+the 6/15 Brigade Group,,,,C_6_15BDE,pattern,h,1,
+the 6/15 Indian Infantry Brigade,,,,C_6_15BDE,pattern,h,1,
+the 8 Indian Infantry Brigade,,,,C_8BDE,exact,h,1,
+the 8th Brigade,,,,C_8BDE,exact,h,1,
+the 8th Indian Infantry Brigade,,,,C_8BDE,exact,h,1,
+the 9 Division,,,,C_9DIV,exact,h,1,
+the 9th Brigade,wig11,640,660,J_9BDE,context,h,2,
+the 9th Brigade,,,,J_9BDE,exact,h,2,
+the 9th Indian Division,,,,C_9DIV,exact,h,1,
+the Ando Unit,,,,J_42INF,pattern,h,1,
+the Argylls,,,,C_2ASH,pattern,h,2,
+the Army,,,,J_25ARMY,exact,m,6,JM-54 'the Army' = 25th Army
+the Army Headquarter,,,,J_25ARMY,exact,h,2,
+the Australians,,,,C_8AUSDIV,exact,h,2,
+the British Battalion,,,,C_BRITBN,exact,h,3,
+the British battalion,,,,C_BRITBN,exact,h,2,
+the Division Commander,,,,J_5DIV,person,h,1,
+the English Army's 18th Division,,,,C_18DIV,pattern,m,1,Japanese intelligence: '55th Brigade' as advance unit of 18th Division
+the Highlanders,,,,C_2ASH,exact,h,2,
+the Hyderabads,,,,C_4_19HYD,exact,h,1,
+the IWASE Pursuit Unit,,,,J_5GDS,pattern,m,2,'gth Guards' read as 5th (OCR; kirby 4950 has 5th)
+the Ichikawa Detachment,,,,J_III_11,pattern,h,7,
+the Imperial Guards Division,,,,J_IGD,exact,h,1,
+the Independent Company,,,,C_INDCOY,pattern,h,2,
+the Independent Company of Roseforce,,,,C_INDCOY,pattern,h,1,
+the Independent Gompany,,,,C_INDCOY,ocr,m,1,
+the Indian Army 11th Division,,,,C_11DIV,exact,h,1,
+the Japanese,,,,J_GEN,generic,h,3,side-level reference
+the Japanese tanks,,,,J_TKBN5,exact,m,1,Slim River armour; Kirby: a tank battalion
+the Jat/Punjab Battalion,,,,C_JATPJB,pattern,h,4,
+the KAWAMURA Unit,,,,J_9BDE,pattern,h,2,
+the KOKUSHI Detachment,,,,J_4GDS,pattern,h,1,
+the KOKUSHI Pursuit Unit,,,,J_4GDS,pattern,h,5,
+the KOUDA Detachment,,,,J_MUKAIDE,pattern,m,8,"JM-54 KOUDA/KOURA taken as the Mukaide Detachment (same role, place and day at Gemas)"
+the Kluang aerodrome,,,,,unresolved,,1,"not a unit (area, place or object in a unit field)"
+the L of C. troops,,,,C_LOC,pattern,h,1,
+the Line of Communication Area brigade,,,,C_LOC,pattern,h,1,
+the Line of Communication troops,,,,C_LOC,pattern,h,2,
+the Mukaide Force,,,,J_MUKAIDE,pattern,m,4,"JM-54 KOUDA/KOURA taken as the Mukaide Detachment (same role, place and day at Gemas)"
+the Mukatde Detachment,,,,J_MUKAIDE,ocr,m,2,"JM-54 KOUDA/KOURA taken as the Mukaide Detachment (same role, place and day at Gemas)"
+the Perak Flotilla,,,,C_PERAKFLOT,exact,h,1,
+the Punjabis,,,,C_5_2PJB,exact,m,1,kirby 4797ff: the battalion astride MS 61
+the Supreme Commander,,,,C_ABDA,person,h,4,
+the Supreme Commander South-West Pacific,,,,C_ABDA,person,h,1,
+the Tank Unit,jm54,940,960,J_1TK,context,m,2,tanks with the Kouda (Mukaide) Detachment at Gemas
+the Tank Unit,jm54,940,960,J_1TK,context,m,2,tanks with the Kouda (Mukaide) Detachment at Gemas
+the Tank Unit,,,,J_TKBN5,exact,m,2,Slim River armour; Kirby: a tank battalion
+the WAMI Detachment Commander,,,,J_56INF,person,m,1,
+the Watanabe Detachment,,,,J_11INF,pattern,h,1,
+the Watanabe Detachment Commander,,,,J_11INF,person,l,1,
+the Yoshida Detachment,,,,J_III_4GDS,pattern,h,2,
+the advanced guard of the Mukaide Detachment,kirby1,5180,5195,J_MUKAIDE,context,h,1,
+the advanced guard of the Mukaide Detachment,,,,J_MUKAIDE,pattern,m,1,"JM-54 KOUDA/KOURA taken as the Mukaide Detachment (same role, place and day at Gemas)"
+the battalion,,,,,subunit,,5,"resolved per record from pu, else unresolved"
+the battalion's,,,,,subunit,,3,"resolved per record from pu, else unresolved"
+the brigade commanders,,,,,unresolved,,1,
+the coastal sector,,,,,unresolved,,1,"not a unit (area, place or object in a unit field)"
+the column,kirby1,4790,4900,J_TKBN5,context,m,2,Slim River tank column
+the column,,,,J_GEN,generic,h,2,side-level reference
+the company defending the railway,,,,,subunit,,1,"resolved per record from pu, else unresolved"
+the company of the Argylls,,,,C_2ASH,pattern,h,1,
+the company of the Argylls on the estate road and the remnants of the Hyderabads,,,,C_2ASH;C_4_19HYD,multi,h,1,
+the cyclists,,,,J_GEN,generic,h,1,side-level reference
+the detached company of 3/17 Dogra Regiment,,,,C_3_17DOG,pattern,h,1,
+the detachment,,,,SIDE_GEN,generic,m,2,"side-level reference; side taken from the record (sd, or the opposite of the other party)"
+the detachment commander,,,,J_11INF,person,l,2,
+the division commander,,,,J_5DIV,person,h,2,
+the enemy,,,,SIDE_GEN,generic,m,20,"side-level reference; side taken from the record (sd, or the opposite of the other party)"
+the enemy force,,,,SIDE_GEN,generic,m,2,"side-level reference; side taken from the record (sd, or the opposite of the other party)"
+the enemy front,,,,SIDE_GEN,generic,m,1,"side-level reference; side taken from the record (sd, or the opposite of the other party)"
+the enemy position,,,,SIDE_GEN,generic,m,1,"side-level reference; side taken from the record (sd, or the opposite of the other party)"
+the enemy which was equipped with guns and tanks,,,,SIDE_GEN,generic,m,1,"side-level reference; side taken from the record (sd, or the opposite of the other party)"
+the forward area,,,,,unresolved,,1,"not a unit (area, place or object in a unit field)"
+the forward troops,,,,,subunit,,2,"resolved per record from pu, else unresolved"
+the headquarters and two companies 3/17th Dogra (28th Brigade),,,,C_3_17DOG,pattern,h,1,
+the heavy weapon unit,,,,J_GEN,generic,h,2,side-level reference
+the leading tank,,,,J_TKBN5,pattern,m,1,Slim River armour; Kirby: a tank battalion
+the leading tanks,,,,J_TKBN5,exact,m,2,Slim River armour; Kirby: a tank battalion
+the llth Indian Division,,,,C_11DIV,ocr,m,2,
+the main bodies of the 41st and the 42nd Regiment,,,,J_41INF;J_42INF,multi,h,1,
+the main body,,,,J_GEN,generic,h,2,side-level reference
+the main body of the Division,,,,J_5DIV,exact,h,2,
+the main body of the Japanese 5th Division,,,,J_5DIV,exact,h,1,
+the main force,,,,C_GEN,generic,h,1,side-level reference
+the main force of the 55th Infantry Regiment of the 18th Division,,,,J_55INF,pattern,m,1,JM-54 'KINIWA' read as Koba Det (55th Inf)
+the main force of the 56th Infantry Regiment,,,,J_56INF,pattern,h,1,
+the main force of the detachment,,,,,subunit,,2,"resolved per record from pu, else unresolved"
+the main force of the enemy consisting of infantry brigades and three artillery regiments,,,,SIDE_GEN,generic,m,1,"side-level reference; side taken from the record (sd, or the opposite of the other party)"
+the n Indian Division,,,,C_11DIV,ocr,m,3,
+the newly arrived commander of the 21st Infantry Group,,,,J_21BDE,pattern,h,1,
+the next company,,,,,subunit,,1,"resolved per record from pu, else unresolved"
+the on-rushing column,,,,J_GEN,generic,h,1,side-level reference
+the only troop of anti-tank guns under command of 28th Brigade,,,,C_28BDE,pattern,h,1,
+the other brigade of the 9th Indian Division,,,,C_9DIV,exact,h,1,
+the party,,,,,subunit,,1,"resolved per record from pu, else unresolved"
+the powerful enemy,,,,C_GEN,generic,h,1,side-level reference
+the railway or targets on the road,,,,,unresolved,,1,"not a unit (area, place or object in a unit field)"
+the remainder of the 11th Indian Division,,,,C_11DIV,pattern,h,1,
+the remainder of the 28th Brigade,,,,C_28BDE,exact,h,1,
+the remaining two,,,,,subunit,,1,"resolved per record from pu, else unresolved"
+the remnants of the 12 Brigade,,,,C_12BDE,pattern,h,1,
+the rest of 155 Field Regiment,,,,C_155FD,pattern,h,1,
+the rest of 18th Division,,,,C_18DIV,pattern,m,1,Japanese intelligence: '55th Brigade' as advance unit of 18th Division
+the rest of 3 Cavalry (less A and B Squadrons),,,,C_3CAV,pattern,h,1,
+the rest of 3 Selangor Battalion,,,,C_3SEL,pattern,h,1,
+the rest of the division,,,,,subunit,,1,"resolved per record from pu, else unresolved"
+the road,,,,,unresolved,,1,"not a unit (area, place or object in a unit field)"
+the spearhead of the 11th Regiment,,,,J_11INF,exact,h,1,
+the spearhead of the detachment,,,,,subunit,,1,"resolved per record from pu, else unresolved"
+the stretches of jungle bordering the road and railway,,,,,unresolved,,1,"not a unit (area, place or object in a unit field)"
+the strong enemy force,,,,SIDE_GEN,generic,m,1,"side-level reference; side taken from the record (sd, or the opposite of the other party)"
+the survivors,,,,,subunit,,1,"resolved per record from pu, else unresolved"
+the survivors of 28th Brigade,,,,C_28BDE,exact,h,2,
+the tank battalion,,,,J_TKBN5,exact,m,1,Slim River armour; Kirby: a tank battalion
+the tank company,jm54,820,840,J_42INF,context,m,3,Ando Detachment (jm54 828-833)
+the tank company,jm54,830,832,J_TKBN5,context,m,3,tank company of the Ando Detachment
+the tank company,,,,J_TKBN5,exact,m,3,Slim River armour; Kirby: a tank battalion
+the tanks,perc,2100,2130,J_TKBN5,context,m,2,
+the tanks,,,,J_TKBN5,exact,m,2,Slim River armour; Kirby: a tank battalion
+the trunk road,,,,,unresolved,,1,"not a unit (area, place or object in a unit field)"
+the two batteries of 137th Field Regiment,,,,C_137FD,pattern,h,1,
+the two field batteries,,,,,subunit,,1,"resolved per record from pu, else unresolved"
+the two forward brigades,,,,C_12BDE;C_28BDE,multi,m,1,prasad 4560 (8 Jan): 12 and 28 Bdes
+the whole of 1/14th Punjab (15th Brigade),,,,C_1_14PJB,pattern,h,1,
+the whole of the coastal area,,,,,unresolved,,2,"not a unit (area, place or object in a unit field)"
+their advanced guard,kirby1,4990,5010,J_4GDS,context,m,1,advanced guard of the coastal column at Klang
+their advanced guard,,,,SIDE_GEN,generic,m,1,"side-level reference; side taken from the record (sd, or the opposite of the other party)"
+their right forward company,,,,,subunit,,1,"resolved per record from pu, else unresolved"
+this detachment,,,,SIDE_GEN,generic,m,1,"side-level reference; side taken from the record (sd, or the opposite of the other party)"
+this party,,,,,subunit,,1,"resolved per record from pu, else unresolved"
+troop of 215 Anti-Tank Battery,,,,C_215ATK,pattern,h,1,
+two field batteries,,,,,subunit,,1,"resolved per record from pu, else unresolved"
+two troops of 2 Anti-Tank Battery,,,,C_2ATK,pattern,l,1,battery not in the OOBs
+two troops of anti-tank guns,,,,,subunit,,1,"resolved per record from pu, else unresolved"

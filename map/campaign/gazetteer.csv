@@ -1,0 +1,322 @@
+place,src,s_lo,s_hi,lat,lon,method,acc_m,ms,note,n
+.down the railway,perc,2109,2109,3.92231,101.34905,context:ms_perak,1500,60,MS 60 (Perak count from Ipoh); the outpost at MS 60,1
+11th Divisional Headquarters at Tanjong Malim,,,,3.68600,101.52000,hind,400,,= Tanjong Malim,1
+2/2 Gurkha near Slim river,,,,3.82750,101.40500,hind,2000,,= Slim River station; Slim River R.S. on HIND; Kirby Map 16 'Kg Slim and Slim River Station (MS 70)',1
+27th Brigade's position covering Batu Anam,,,,2.57423,102.68115,road_offset,2000,,2.0 mi W of Batu Anam along the traced trunk road; ,1
+a bridge over a small river,,,,,,unresolved,,,no rule,1
+a bridge over a small river some three miles west of 2/30th Australian Battalion's position covering Gemas,,,,2.59583,102.50885,road_offset,800,,"7.0 mi W of Gemas along the traced trunk road; the Gemencheh bridge (Kirby: three miles W of the 2/30th's position, itself 3-4 mi W of Gemas)",1
+a bridge over the Gemencheh river,,,,2.59583,102.50885,road_offset,800,,7.0 mi W of Gemas along the traced trunk road; Gemencheh bridge: 'about seven miles west of Gemas' (Wigmore); JM-54's THEKA BESAR bridge '10 kilo west of GEMAS' taken as the same bridge,1
+a fork in a road west of SEGAMA (TN-?),,,,,,unresolved,,,no rule,1
+a hill near the road east of Kampong Slim,,,,3.84139,101.41694,ms_perak,1200,71,MS 71 (Perak count from Ipoh),1
+a point 15KM. west of GEMAS,,,,2.58009,102.48407,road_offset,1500,,9.3 mi W of Gemas along the traced trunk road; ,1
+a point 6KM. Southwest of BATU ANAM,,,,2.54163,102.66785,offset,1500,,6.0 km at 225 deg from Batu Anam; ,1
+a point two miles south of Slim,,,,3.82737,101.48432,ms_perak,800,78,MS 78 (Perak count from Ipoh); Slim River Bridge MS 76 + 2 (Kirby: two miles beyond the bridge),1
+a position about three miles north of Klang,,,,3.08766,101.44600,offset,2000,,4.8 km at 0 deg from Klang; ,1
+a position covering Malacca,,,,2.19600,102.24800,modern,3000,,= Malacca,1
+a wooden bridge over a small river—the Gemencheh—about seven miles west of Gemas,,,,2.59583,102.50885,road_offset,800,,7.0 mi W of Gemas along the traced trunk road; Gemencheh bridge: 'about seven miles west of Gemas' (Wigmore); JM-54's THEKA BESAR bridge '10 kilo west of GEMAS' taken as the same bridge,1
+about a mile from the Slim river,,,,3.84661,101.39437,ms_perak,1000,68,"MS 68 (Perak count from Ipoh); Kirby Map 16: 5/14 Punjab overrun at MS 68, 7.35 am",1
+about one mile north of Kampong Slim,,,,3.83648,101.39971,ms_perak,700,69,MS 69 (Perak count from Ipoh); Kg Slim MS 70 - 1,1
+about three miles south of Trolak,,,,3.86066,101.38578,ms_perak,1000,66.5,MS 66.5 (Perak count from Ipoh); Trolak MS 63.5 + 3,1
+along the line,,,,,,unresolved,,,no rule,1
+along the railway,,,,,,unresolved,,,no rule,1
+along the road,kirby1,4848,4849,3.84139,101.41694,context:ms_perak,800,71,"MS 71 (Perak count from Ipoh); Kirby Map 16: 2/1 GR overrun at MS 71, 8.05 am",1
+Alor Gajah,,,,2.39300,102.21500,hind,2000,,= Alor Gajah,3
+approximately one mile behind Serendah village,,,,3.36280,101.59941,ms_kl,1000,23,MS 23 (count from Kuala Lumpur); Serendah (MS 24) - 1 mile,2
+Ayer Kuning,,,,2.50600,102.49300,hind,800,,= Ayer Kuning,1
+BANTANG BERJUNTAI,,,,3.36500,101.41000,hind,1500,,= Batang Berjuntai,1
+Bara Pahat,,,,1.85000,102.93000,modern,2000,,= Batu Pahat,1
+Batang Berjuntai,,,,3.36500,101.41000,hind,1500,,= Batang Berjuntai,1
+BATANIKARI,,,,3.47000,101.64500,hind,1500,,= Batang Kali; JM-54 'BATANIKARI [sic?]' read as Batang Kali (between Rasa and Serendah in the list),1
+Batu Anam,,,,2.58000,102.70600,hind,1500,,= Batu Anam,2
+Batu Anam -Muar,,,,,,unresolved,,,"a line in an order (used for sectors, not positions)",1
+Batu Anam-Muar,,,,,,unresolved,,,"a line in an order (used for sectors, not positions)",1
+Batu Caves,,,,3.24000,101.68400,hind,600,,= Batu Caves,1
+BATU PAHAT,,,,1.85000,102.93000,modern,2000,,= Batu Pahat,1
+Batu Pahat,,,,1.85000,102.93000,modern,2000,,= Batu Pahat,2
+Batu Tiga,,,,3.06200,101.57100,hind,600,,= Batu Tiga,10
+behind them,kirby1,4759,4759,3.89393,101.37201,context:ms_perak,1000,63,MS 63 (Perak count from Ipoh); Argylls behind 5/2 Punjab: MS 62-64 (Kirby Map 16),1
+Bentong,,,,3.52000,101.91000,modern,1500,,= Bentong,1
+"Bentong, Kuala Pilah and Tampin",,,,,,unresolved,,,"route list, not a position",1
+Bentong—Durian Tipus,,,,3.22500,101.99000,mid,37983,,"midpoint of Bentong, Durian Tipus",1
+between Batu Anam and Buloh Kasap,,,,2.56550,102.73550,mid,4252,,"midpoint of Batu Anam, Buloh Kasap",1
+between Batu Anam and Gemas,,,,2.58000,102.65300,mid,6487,,"midpoint of Gemas, Batu Anam",2
+between Milestones 61 and 62,,,,3.90692,101.35719,ms_perak,800,61.5,MS 61.5 (Perak count from Ipoh),1
+between the Garhwals and the Sikhs,,,,2.47920,102.75620,mid,7837,,"midpoint of Segamat, Jementah; 2/12 FF between 2/18 Garhwal (near Jementah) and 5/11 Sikh (W of Segamat)",1
+between the Slim river and Slim,,,,3.84483,101.43481,ms_perak,1500,73,MS 73 (Perak count from Ipoh); 2/1 GR's intended position (Kirby Map 16: Cluny Estate MS 73),1
+BIDOR and SELANGOR Road,,,,4.11300,101.28500,hind,3000,,= Bidor; start of the Bidor-Selangor road,1
+bridge over Sungei Muar four miles west of Segamat on the road to Jementah,,,,2.49148,102.76617,offset,1500,,5.5 km at 250 deg from Segamat; ,1
+Bt. Rantau,,,,3.37099,101.43801,offset,4000,,6.0 km at 330 deg from Batu Arang; Bukit Rantau (Rantau Panjang) NW of Batu Arang on HIND: a reading,1
+Bt. Robinson,,,,,,unresolved,,,no rule,1
+"Buloh Kasap , between Batu Anam and Segamat",,,,2.55100,102.76500,hind,600,,= Buloh Kasap,1
+check position at Milestone 65,,,,3.87710,101.38750,ms_perak,500,65,MS 65 (Perak count from Ipoh),1
+CHERAS,,,,3.05200,101.71900,hind,800,,= Cheras,1
+Cluny Rubber Estate between Kampong Slim and the Slim River Bridge,,,,3.84483,101.43481,ms_perak,1500,73,MS 73 (Perak count from Ipoh); Kirby Map 16: Cluny Estate at MS 73,1
+down the railway line,,,,,,unresolved,,,no rule,1
+east and west coasts of Johore south of the road Mersing-Kluang-Batu Pahat,,,,,,unresolved,,,"region, not a position",1
+Endau,,,,2.65000,103.62000,modern,2000,,= Endau,1
+from the bridge over the Bernam river to the Slim river railway station,,,,3.82750,101.40500,hind,2000,,= Slim River station; Slim River R.S. on HIND; Kirby Map 16 'Kg Slim and Slim River Station (MS 70)',1
+from the Gap to Raub,,,,3.74000,101.80000,mid,10673,,"midpoint of The Gap, Raub",1
+from the outpost position,,,,,,unresolved,,,no rule,1
+GEMAS,,,,2.58000,102.60000,hind,1500,,= Gemas,4
+Gemas,,,,2.58000,102.60000,hind,1500,,= Gemas,4
+Gemencheh bridge,,,,2.59583,102.50885,road_offset,800,,7.0 mi W of Gemas along the traced trunk road; Gemencheh bridge: 'about seven miles west of Gemas' (Wigmore); JM-54's THEKA BESAR bridge '10 kilo west of GEMAS' taken as the same bridge,1
+harbours near Slim River Village,,,,3.83188,101.40968,ms_perak,2000,70,MS 70 (Perak count from Ipoh),1
+intermediate delaying position covering the Slim River crossings,,,,3.85592,101.38848,ms_perak,7000,67,"MS 67 (Perak count from Ipoh); the Trolak-Slim position, MS 60-77; centre",1
+into the wilderness to the east and west,,,,,,unresolved,,,no rule,1
+IPOH,,,,4.59700,101.09000,modern,1500,,= Ipoh,5
+Ipoh,,,,4.59700,101.09000,modern,1500,,= Ipoh,1
+its position covering the railway,kirby1,4850,4850,3.82750,101.40500,context:hind,1500,,= Slim River station; 2/2 GR at Slim River station (Map 16); Slim River R.S. on HIND; Kirby Map 16 'Kg Slim and Slim River Station (MS 70)',1
+Jasin,,,,2.31000,102.39400,hind,700,,= Jasin,1
+Jementah,,,,2.45000,102.70000,hind,800,,= Jementah,1
+Jeram,,,,3.21900,101.32900,hind,600,,= Jeram,1
+JOHORE,,,,,,unresolved,,,"region, not a position",2
+Johore,,,,,,unresolved,,,"region, not a position",7
+Johore Bahru,,,,1.46000,103.76000,modern,1500,,= Johore Bahru,1
+Johore south of and inclusive of the line Endau—G. Beremban—Kluang—Batu Pahat,,,,,,unresolved,,,"a line in an order (used for sectors, not positions)",1
+junction of the main road with the loop road near the Slim river railway station,,,,3.83067,101.39954,offset,800,,0.7 km at 300 deg from Slim River station; loop road junction W of the station (HIND),1
+just north of Milestone 61,,,,3.91421,101.35100,ms_perak,600,60.8,MS 60.8 (Perak count from Ipoh),1
+Kahang,,,,2.24000,103.53000,modern,2000,,= Kahang,1
+Kajang,,,,2.99300,101.78900,hind,1500,,= Kajang; JM-54 'KAJIAN' = Kajang,6
+KAJANG thru SEREMBAN and FUNGPIN,,,,,,unresolved,,,route or list of places,1
+KAJIAN,,,,2.99300,101.78900,hind,1500,,= Kajang; JM-54 'KAJIAN' = Kajang,1
+Kampong Slim,,,,3.83188,101.40968,ms_perak,1000,70,MS 70 (Perak count from Ipoh); Kirby Map 16: Kg Slim MS 70,6
+Kampong Slim area,,,,3.83188,101.40968,ms_perak,1000,70,MS 70 (Perak count from Ipoh); Kirby Map 16: Kg Slim MS 70,1
+Kapar,,,,3.13700,101.36000,hind,1500,,= Kapar,3
+KEMAMAN,,,,4.23000,103.42000,modern,2000,,= Kemaman,1
+Kendong Gate road junction,,,,2.51000,102.19000,hind,1500,,= Kendong; Kg Kendong (the 'Kendong Gate' road junction),1
+Kg. Dingkil and Salak,,,,2.80450,101.72050,mid,8421,,"midpoint of Kg Dingkil, Salak",1
+KLANG,,,,3.04400,101.44600,modern,1000,,= Klang,3
+Klang,,,,3.04400,101.44600,modern,1000,,= Klang,5
+Klang and Port Swettenham,,,,3.02200,101.41900,mid,5369,,"midpoint of Klang, Port Swettenham",1
+Klang bridge,,,,3.04400,101.44600,modern,800,,= Klang; Klang river bridge at Klang,6
+Kluang,,,,2.03000,103.32000,modern,2000,,= Kluang,4
+KLUANG and GEMAS,,,,2.30500,102.96000,mid,51850,,"midpoint of Kluang, Gemas; two places 70 km apart: not a position",1
+Koris aerodrome,,,,,,unresolved,,,not identified,1
+KOTA BHARU,,,,6.13000,102.24000,modern,2000,,= Kota Bharu,2
+KUALA KUBU BALU,,,,3.56700,101.65500,hind,1000,,= Kuala Kubu Bharu; JM-54 'KUALA KUBU BALU'; Kirby's 'Kuala Kubu'; HIND 'K Kubu Bahru',1
+KUALA LUMPUR,,,,3.14800,101.69500,hind,1000,,= Kuala Lumpur,9
+Kuala Lumpur,,,,3.14800,101.69500,hind,1000,,= Kuala Lumpur,15
+Kuala Lumpur and Port Swettenham,,,,3.07400,101.54350,mid,20226,,"midpoint of Kuala Lumpur, Port Swettenham",1
+Kuala Pilah,,,,2.74000,102.25000,modern,1500,,= Kuala Pilah,2
+Kuala Selangor,,,,3.34000,101.25200,modern,1500,,= Kuala Selangor; JM-54 'SELANGOR' = Kuala Selangor; the JM-54 'SELANGOR',4
+Kuala Selangor and Port Swettenham,,,,3.17000,101.32200,mid,21938,,"midpoint of Kuala Selangor, Port Swettenham",1
+KUALA-LUMPUR,,,,3.14800,101.69500,hind,1000,,= Kuala Lumpur,2
+KUALAPAR and CHERAS,,,,3.05200,101.71900,hind,3000,,= Cheras; 'KUALAPAR' unidentified; Cheras only,1
+Kuang,,,,3.26200,101.55300,hind,500,,= Kuang,1
+Kuang road junction,,,,3.26200,101.55300,hind,500,,= Kuang,1
+KUANTAN,,,,3.81000,103.33000,modern,3000,,= Kuantan,3
+Kundang-Kuang-S. Buloh-Kuala Lumpur,,,,,,unresolved,,,route or list of places,1
+LABIS,,,,2.39300,103.03600,hind,800,,= Labis,1
+Labis,,,,2.39300,103.03600,hind,800,,= Labis,1
+LABIS and YONPEN (TN-?),,,,2.20150,103.04800,mid,23335,,"midpoint of Labis, Yong Peng",1
+Labu,,,,2.73500,101.81500,hind,2500,,= Labu; Labu R.S. / Kg Labu,6
+MACHI (TN-?),,,,,,unresolved,,,no rule,1
+main road bridge in the capital town,,,,3.14800,101.69500,hind,1000,,= Kuala Lumpur,1
+main Serendah position,,,,3.36280,101.59941,ms_kl,1000,23,MS 23 (count from Kuala Lumpur); Serendah (MS 24) - 1 mile,1
+MALACCA,,,,2.19600,102.24800,modern,3000,,= Malacca,4
+Malacca,,,,2.19600,102.24800,modern,3000,,= Malacca,3
+Malacca area,,,,2.19600,102.24800,modern,6000,,= Malacca,1
+"MALACCA, MUAR and GEMAS",,,,,,unresolved,,,route or list of places,1
+Mantin,,,,2.82900,101.91800,hind,600,,= Mantin,2
+Mantin Pass,,,,2.78500,101.92200,hind,1000,,"= Mantin Pass; Setul Pass, the defile between Mantin and Seremban",1
+MENINTAM,,,,3.88000,100.93000,modern,3000,,= Hutan Melintang; JM-54 'MENINTAM' read as Hutan Melintang (Bernam estuary): a guess,1
+MERSING,,,,2.43000,103.84000,modern,1500,,= Mersing,1
+Milestone 20,,,,3.06424,101.49213,ms_kl,2500,20,MS 20 at 1697 map-m per mile along klang_road; KL count on the Klang road (2/9 Jat ambushed withdrawing from Klang to Batu Tiga); map chainage,1
+"Milestone 22, just north of S. Choh village",,,,3.35277,101.59306,ms_kl,700,22,MS 22 (count from Kuala Lumpur),1
+Milestone 27 on the S. Buloh road,,,,3.31967,101.47407,ms_kl,2500,27,"MS 27 at 1697 map-m per mile along buloh_road; KL count on the Sungei Buloh road; map chainage, no printed anchors read",1
+Milestone 60,,,,3.92231,101.34905,ms_perak,600,60.0,MS 60 (Perak count from Ipoh); Slim River sector milestone: Perak count,1
+Milestone 78,,,,3.82737,101.48432,ms_perak,600,78.0,MS 78 (Perak count from Ipoh); Slim River sector milestone: Perak count,1
+Milestone 79,,,,3.81946,101.49196,ms_perak,600,79.0,MS 79 (Perak count from Ipoh); Slim River sector milestone: Perak count,1
+Morib,,,,2.75300,101.44300,modern,1500,,= Morib,6
+MUAR,,,,2.04500,102.56800,modern,3000,,= Muar,1
+Muar,,,,2.04500,102.56800,modern,3000,,= Muar,4
+near Kampong Slim,,,,3.83188,101.40968,ms_perak,1000,70,MS 70 (Perak count from Ipoh); Kirby Map 16: Kg Slim MS 70,1
+near Port Swettenham,,,,3.00000,101.39200,modern,1500,,= Port Swettenham; modern Port Klang,1
+north of Batang Berjuntai,,,,3.38309,101.41000,offset,2500,,2.0 km at 0 deg from Batang Berjuntai; ,1
+north of Kuala Kubu,,,,3.58825,101.64730,offset,3000,,2.5 km at 340 deg from Kuala Kubu Bharu; ,1
+north western frontier of Johore,,,,,,unresolved,,,"region, not a position",1
+northern Johore,,,,,,unresolved,,,"region, not a position",1
+on the trunk road three miles west of Gemas,,,,2.58692,102.55968,road_offset,800,,3.0 mi W of Gemas along the traced trunk road; ,1
+Pontian Kechil,,,,1.48500,103.39000,modern,2000,,= Pontian Kechil,2
+PORT DICKSON,,,,2.52200,101.79600,hind,3000,,= Port Dickson,4
+Port Dickson,,,,2.52200,101.79600,hind,3000,,= Port Dickson,1
+Port Dickson and Sepang,,,,2.60600,101.77050,mid,10360,,"midpoint of Port Dickson, Sepang",2
+PORT SWETTENHAM,,,,3.00000,101.39200,modern,1500,,= Port Swettenham; modern Port Klang,3
+positions covering Port Dickson,,,,2.52200,101.79600,hind,3000,,= Port Dickson,1
+"Puchong, Kg. Dingkil, Telok Datok, Morib and Sepang",,,,,,unresolved,,,route or list of places,1
+railway,prasad,4231,4234,3.92231,101.34905,context:ms_perak,800,60,MS 60 (Perak count from Ipoh); 4/19 Hyderabad outpost at MS 60,1
+RANSU,,,,2.58000,101.97000,modern,4000,,= Rantau; JM-54 'RANSU (TN-?)' read as Rantau: a guess,1
+RASA,,,,3.50000,101.63600,hind,400,,= Rasa,2
+Rasa,,,,3.50000,101.63600,hind,400,,= Rasa,4
+RAWANG,,,,3.32200,101.57700,hind,800,,= Rawang,5
+Rawang,,,,3.32200,101.57700,hind,800,,= Rawang,6
+"Rawang, Sungei Buloh, and Klang",,,,,,unresolved,,,route or list of places,1
+Rengam,,,,1.88000,103.39000,modern,2000,,= Rengam,1
+Rengam-Kluang area,,,,1.95500,103.35500,mid,11202,,"midpoint of Kluang, Rengam",1
+S. Buloh cross-roads,,,,3.20400,101.57500,hind,600,,= Sungei Buloh; S. Buloh cross-roads,1
+S. Choh,,,,3.35200,101.58800,hind,600,,= S. Choh; Simpang S. Choh on the trunk road (S. Choh village is 1.5 km W),1
+S. Ghoh,,,,3.35200,101.58800,hind,600,,= S. Choh; Simpang S. Choh on the trunk road (S. Choh village is 1.5 km W),1
+Segamat,,,,2.50840,102.81240,hind,2000,,= Segamat,8
+Segamat-Muar,,,,,,unresolved,,,"a line in an order (used for sectors, not positions)",2
+SELANGOR,,,,3.34000,101.25200,modern,1500,,= Kuala Selangor; JM-54 'SELANGOR' = Kuala Selangor; the JM-54 'SELANGOR',5
+SELANGOR and KLANG,,,,3.19200,101.34900,mid,21167,,"midpoint of Kuala Selangor, Klang",1
+SEPAN,,,,2.69000,101.74500,hind,2000,,= Sepang,1
+Sepang,,,,2.69000,101.74500,hind,2000,,= Sepang,1
+Sepang and Port Dickson,,,,2.60600,101.77050,mid,10360,,"midpoint of Port Dickson, Sepang",1
+SEREMBAN,,,,2.73300,101.94500,hind,2000,,= Seremban,1
+Seremban and Port Dickson,,,,2.62750,101.87050,mid,15156,,"midpoint of Seremban, Port Dickson",2
+Seremban—Port Dickson,,,,2.62750,101.87050,mid,15156,,"midpoint of Seremban, Port Dickson",1
+SEREMDAN,,,,3.37300,101.61000,hind,2000,,"= Serendah; JM-54 'SEREMDAN [sic?]', fighting 9-10 Jan between Batang Kali and Rawang: Serendah, not Seremban",1
+Serendah,,,,3.37300,101.61000,hind,400,,= Serendah,6
+Serendah river,,,,3.38064,101.62199,ms_kl,1000,25,MS 25 (count from Kuala Lumpur); Serendah river crossing just N of Serendah,2
+SINGAPORE,,,,1.29000,103.85000,modern,5000,,= Singapore; town,5
+Singapore,,,,1.29000,103.85000,modern,5000,,= Singapore; town,6
+Singapore Island,,,,,,unresolved,,,"region, not a position",1
+Singora,,,,7.20000,100.60000,modern,3000,,= Singora; Songkhla,1
+slightly to the north of Klang,,,,3.05757,101.44600,offset,2000,,1.5 km at 0 deg from Klang; ,1
+SLIM,,,,3.85300,101.48100,hind,1500,,= Slim village; JM-54 'SLIM'; HIND 'Slim' (PS HB CH PTO) at the Slim River Bridge,2
+Slim River,,,,3.84430,101.42810,ms_perak,5000,72,MS 72 (Perak count from Ipoh); Slim River area (MS 68-77),2
+Slim river,,,,3.84430,101.42810,ms_perak,5000,72,MS 72 (Perak count from Ipoh); Slim River area (MS 68-77),1
+SLIM RIVER and KUALA KUBU,,,,3.71000,101.56800,mid,19202,,"midpoint of Slim village, Kuala Kubu Bharu",1
+Slim river area,,,,3.84430,101.42810,ms_perak,5000,72,MS 72 (Perak count from Ipoh); Slim River area (MS 68-77),1
+Slim River Bridge,,,,3.85080,101.48000,hind,200,,= Slim River Bridge; trunk road crossing of S. Slim at 'Slim' village; Kirby Map 16 MS 76,1
+Slim river position,,,,3.84430,101.42810,ms_perak,5000,72,MS 72 (Perak count from Ipoh); Slim River area (MS 68-77),1
+Slim river railway station,,,,3.82750,101.40500,hind,2000,,= Slim River station; Slim River R.S. on HIND; Kirby Map 16 'Kg Slim and Slim River Station (MS 70)',3
+Socfin Estate,,,,3.32400,101.49199,offset,3000,,3.0 km at 90 deg from Batu Arang; Socfin estate between Batu Arang and Rawang (on the 'Socfin road'); a reading,1
+South Johore,,,,,,unresolved,,,"region, not a position",1
+south-western sector of the whole area,,,,,,unresolved,,,no rule,1
+southern Johore,,,,,,unresolved,,,"region, not a position",1
+Sungei Selangor,,,,3.35357,101.25200,offset,3000,,1.5 km at 0 deg from Kuala Selangor; Selangor estuary at Kuala Selangor,1
+SUNGKEI,,,,3.99500,101.31000,hind,1500,,= Sungkai; JM-54 'SUNGKEI' = Sungkai,5
+TAIPING,,,,4.85000,100.74000,modern,1500,,= Taiping,1
+Tampia,,,,2.47800,102.23500,hind,800,,= Tampin; 'TUNGPIN'/'Tampia' = Tampin,1
+Tampin,,,,2.47800,102.23500,hind,800,,= Tampin; 'TUNGPIN'/'Tampia' = Tampin,9
+Tampin and Malacca,,,,2.33700,102.24150,mid,17195,,"midpoint of Tampin, Malacca",2
+Tampin area,,,,2.47800,102.23500,hind,3000,,= Tampin,1
+Tampin-Alor Gajah-Malacca,,,,2.33700,102.24150,mid,17195,,"midpoint of Tampin, Malacca",1
+Tanah Merah,,,,5.81000,102.15000,modern,2000,,= Tanah Merah,1
+Tangkak,,,,2.28000,102.56000,hind,1000,,= Tangkak,1
+TANJONG MALIM,,,,3.68600,101.52000,hind,400,,= Tanjong Malim,4
+Tanjong Malim,,,,3.68600,101.52000,hind,400,,= Tanjong Malim,13
+TAPAR and BIDOR,,,,4.15500,101.27350,mid,5341,,"midpoint of Tapah, Bidor; JM-54 'TAPAR' = Tapah",1
+TELOK ANSON,,,,4.02500,101.02000,modern,1500,,= Telok Anson; modern Teluk Intan,1
+"Telok Datok, Morib, Batu Laut and Sepang",,,,,,unresolved,,,route or list of places,1
+the airfield,jm54,930,933,3.14800,101.69500,context:hind,2000,,= Kuala Lumpur; Kuala Lumpur airfield,1
+the airfields at Kluang and Kahang,,,,2.13500,103.42500,mid,18506,,"midpoint of Kluang, Kahang",1
+the airfields at Kuala Lumpur and Port Swettenham,,,,3.07400,101.54350,mid,20226,,"midpoint of Kuala Lumpur, Port Swettenham",2
+the Alor Gajah area,,,,2.39300,102.21500,hind,2000,,= Alor Gajah,1
+the area of Seremban,,,,2.73300,101.94500,hind,2000,,= Seremban,1
+the area south of BATU PAHAT,,,,1.78201,102.95459,offset,8000,,8.0 km at 160 deg from Batu Pahat; ,1
+the BATAGACHIYA JINKERU (TN-?) and SEBAN (TN-?) Road,,,,,,unresolved,,,no rule,1
+the Batang Berjunlai position,,,,3.36500,101.41000,hind,1500,,= Batang Berjuntai,1
+the battle field,jm54,815,815,3.92231,101.34905,context:ms_perak,4000,60,"MS 60 (Perak count from Ipoh); the Trolak front, 4 Jan",1
+the Batu Arang area,,,,3.32400,101.46500,hind,2500,,= Batu Arang,2
+the Batu Arang road junction on the Batang Berjuntai road,,,,3.33575,101.45825,offset,1500,,1.5 km at 330 deg from Batu Arang; ,1
+the bridge,kirby1,4853,4861,3.85080,101.48000,context:hind,200,,= Slim River Bridge; trunk road crossing of S. Slim at 'Slim' village; Kirby Map 16 MS 76,6
+the bridge,kirby1,5182,5190,2.59583,102.50885,context:road_offset,800,,7.0 mi W of Gemas along the traced trunk road; Gemencheh bridge,6
+the bridge,prasad,4319,4320,3.85080,101.48000,context:hind,200,,= Slim River Bridge; trunk road crossing of S. Slim at 'Slim' village; Kirby Map 16 MS 76,6
+the bridge,prasad,4705,4707,3.38064,101.62199,context:ms_kl,1000,25,MS 25 (count from Kuala Lumpur); Serendah river bridge,6
+the bridge across the Serendah river,,,,3.38064,101.62199,ms_kl,1000,25,MS 25 (count from Kuala Lumpur); Serendah river crossing just N of Serendah,1
+the bridge at Slim,,,,3.85080,101.48000,hind,200,,= Slim River Bridge; trunk road crossing of S. Slim at 'Slim' village; Kirby Map 16 MS 76,1
+the bridge at the SLIM RIVER,,,,3.85080,101.48000,hind,200,,= Slim River Bridge; trunk road crossing of S. Slim at 'Slim' village; Kirby Map 16 MS 76,2
+the bridge in southern TANJONG MALIM,,,,3.68175,101.52154,offset,500,,0.5 km at 160 deg from Tanjong Malim; Bernam bridge at the south edge of the town,1
+the bridge over the river at Klang,,,,3.04400,101.44600,modern,800,,= Klang; Klang river bridge at Klang,1
+the bridge over the THEKA BESAR River,,,,2.59583,102.50885,road_offset,800,,7.0 mi W of Gemas along the traced trunk road; Gemencheh bridge: 'about seven miles west of Gemas' (Wigmore); JM-54's THEKA BESAR bridge '10 kilo west of GEMAS' taken as the same bridge,2
+The bridges of the KLANG River,,,,3.04400,101.44600,modern,800,,= Klang; Klang river bridge at Klang,1
+the bridges on the other river,,,,,,unresolved,,,no rule,1
+the central sector,kirby1,4990,4990,3.26200,101.55300,context:hind,6000,,"= Kuang; 15 Bde central sector, Kuang-Batu Arang",1
+the check position,kirby1,4841,4842,3.87710,101.38750,context:ms_perak,500,65,MS 65 (Perak count from Ipoh); check position MS 65,1
+the Cluny Estate,,,,3.84483,101.43481,ms_perak,1500,73,MS 73 (Perak count from Ipoh); Kirby Map 16: Cluny Estate at MS 73,1
+the coast road,prasad,4802,4802,2.60600,101.77050,context:mid,10360,,"midpoint of Port Dickson, Sepang; L of C brigade west of the coast road, Sepang-Port Dickson",1
+the coast road thru the vicinity of MALACCA,,,,2.19600,102.24800,modern,3000,,= Malacca,1
+the coastal road,jm54,868,868,3.34000,101.25200,context:modern,8000,,= Kuala Selangor; coast road S from Kuala Selangor; the JM-54 'SELANGOR',1
+the coastal sector,kirby1,5178,5178,2.04500,102.56800,context:modern,8000,,= Muar; Westforce coastal sector (45 Bde),3
+the coastal sector,kirby1,4990,4990,3.04400,101.44600,context:modern,8000,,"= Klang; coastal sector, Kuala Selangor-Klang",3
+the crossings over the Pahang at Jerantut and Temerloh,,,,3.69500,102.39000,mid,29445,,"midpoint of Jerantut, Temerloh; two crossings 55 km apart",1
+The crossings over the Rivers Muar and Segamat,,,,2.50840,102.81240,hind,4000,,= Segamat,1
+the east and west coasts of Johore,,,,,,unresolved,,,"region, not a position",1
+the east coast,,,,,,unresolved,,,"region, not a position",1
+the estate road,kirby1,4838,4840,3.89393,101.37201,context:ms_perak,1500,63,MS 63 (Perak count from Ipoh); Kirby Map 16: Argyll company 'L' on the estate road W of MS 63,3
+the Federal Capital,,,,3.14800,101.69500,hind,1000,,= Kuala Lumpur,1
+the Gemencheh bridge,,,,2.59583,102.50885,road_offset,800,,7.0 mi W of Gemas along the traced trunk road; Gemencheh bridge: 'about seven miles west of Gemas' (Wigmore); JM-54's THEKA BESAR bridge '10 kilo west of GEMAS' taken as the same bridge,1
+the general line Batu Anam-Muar,,,,,,unresolved,,,"a line in an order (used for sectors, not positions)",1
+the general line Segamat-Mount Ophir-mouth of the Muar River,,,,,,unresolved,,,"a line in an order (used for sectors, not positions)",1
+the junction of the roads Batu Anam to Jementah and Segamat to Jementah,,,,2.47125,102.70769,offset,2500,,2.5 km at 20 deg from Jementah; ,1
+the KAJIAN area,,,,2.99300,101.78900,hind,1500,,= Kajang; JM-54 'KAJIAN' = Kajang,1
+the Kampong Slim area,,,,3.83188,101.40968,ms_perak,1000,70,MS 70 (Perak count from Ipoh); Kirby Map 16: Kg Slim MS 70,1
+the Kanchin Pass,,,,3.30000,101.62500,hind,1500,,"= Kanching; Kanching (Templer Park) defile on the Rawang-KL road, about MS 13-15",1
+the KINTA River,,,,,,unresolved,,,no rule,1
+The Kluang aerodrome,,,,2.03000,103.32000,modern,2000,,= Kluang,1
+the Kluang-Rengam area,,,,1.95500,103.35500,mid,11202,,"midpoint of Kluang, Rengam",1
+the Kota Tinggi area,,,,1.73000,103.90000,modern,3000,,= Kota Tinggi,1
+the Labu area west of Seremban,,,,2.73500,101.81500,hind,2500,,= Labu; Labu R.S. / Kg Labu,1
+the level crossing on Kendong Gate-Alor Gajah road,,,,2.45150,102.20250,mid,8151,,"midpoint of Kendong, Alor Gajah",1
+the line of the Sepang river,,,,2.69000,101.74500,hind,5000,,= Sepang; the Sepang river line; JM-54 'SEBAN' read as Sepang,2
+the main coast road at Muar,,,,2.04500,102.56800,modern,3000,,= Muar,1
+the Malacca—Jasin area,,,,2.19600,102.24800,modern,6000,,= Malacca,1
+the Mantin (Setul) Pass,,,,2.78500,101.92200,hind,1000,,"= Mantin Pass; Setul Pass, the defile between Mantin and Seremban",1
+the Mantin Pass,,,,2.78500,101.92200,hind,1000,,"= Mantin Pass; Setul Pass, the defile between Mantin and Seremban",2
+the MUAR River,,,,2.04500,102.56800,modern,3000,,= Muar,3
+the next area,prasad,4271,4271,3.89790,101.36699,context:ms_perak,1000,62.5,MS 62.5 (Perak count from Ipoh); Argylls position MS 62-64 (Kirby Map 16),1
+the north bank of the Sungei Selangor,,,,3.35357,101.25200,offset,3000,,1.5 km at 0 deg from Kuala Selangor; Selangor estuary at Kuala Selangor,1
+the northern area of KUANTAN,,,,3.81000,103.33000,modern,3000,,= Kuantan,1
+"the Paya Lang Estate, north of the trunk road, and between Gemas and Batu Anam",,,,2.58000,102.65300,mid,6487,,"midpoint of Gemas, Batu Anam; offset ~1 km N of the road",1
+the Port Swettenham—Kuala Lumpur Road,,,,3.03487,101.57100,offset,8000,,3.0 km at 180 deg from Batu Tiga; 'south of the Port Swettenham-KL road'; placed S of Batu Tiga,5
+the railway,kirby1,4785,4796,3.92231,101.34905,context:ms_perak,800,60,MS 60 (Perak count from Ipoh); Hyderabad outpost at MS 60 (Kirby Map 16),2
+the railway and the Klang river,,,,,,unresolved,,,no rule,1
+the railway track,,,,,,unresolved,,,no rule,1
+the RAWANG River,,,,3.32200,101.57700,hind,800,,= Rawang,1
+the right bank of the river,prasad,4755,4756,3.04400,101.44600,context:modern,1500,,= Klang; Klang,1
+the river,kirby1,4738,4740,3.35357,101.25200,context:offset,3000,,1.5 km at 0 deg from Kuala Selangor; the Selangor at Kuala Selangor,2
+the river,prasad,4755,4756,3.04400,101.44600,context:modern,1500,,= Klang; Klang,2
+the road,kirby1,4845,4845,3.83188,101.40968,context:ms_perak,1500,70,MS 70 (Perak count from Ipoh); 28 Bde's anti-tank troop near Kg Slim,3
+the road,kirby1,5182,5190,2.59227,102.54930,context:road_offset,1500,,4.0 mi W of Gemas along the traced trunk road; field battery covering the road behind the ambush,3
+the road,perc,2115,2117,3.83188,101.40968,context:ms_perak,2000,70,MS 70 (Perak count from Ipoh); battalions marching on the road near Kg Slim (MS 68-71),3
+the road from Kapar,,,,3.13700,101.36000,hind,1500,,= Kapar,1
+the road junction north of the river,,,,3.36261,101.25200,offset,3000,,2.5 km at 0 deg from Kuala Selangor; kirby 4738: north of the Selangor at Kuala Selangor,1
+"the road junction on the Socfin road, five miles west of Rawang",,,,3.31661,101.51569,offset,1500,,6.8 km at 265 deg from Rawang; ,1
+the road junction six miles west of Rawang and east of Batu Arang,,,,3.31553,101.50343,offset,1500,,8.2 km at 265 deg from Rawang; 6 road miles W of Rawang; straight-line distance taken as 0.85 of road distance,1
+the road north of Tanjong Malim,,,,3.71815,101.52174,ms_perak,2000,88,MS 88 (Perak count from Ipoh),1
+the road west of Gemas,,,,2.58692,102.55968,road_offset,3000,,3.0 mi W of Gemas along the traced trunk road; ,1
+the same general line,,,,,,unresolved,,,"a line in an order (used for sectors, not positions)",1
+the SEBAN River,,,,2.69000,101.74500,hind,5000,,= Sepang; the Sepang river line; JM-54 'SEBAN' read as Sepang,1
+the Segamat area,,,,2.50840,102.81240,hind,2000,,= Segamat,2
+the Segamat-Malacca Road,,,,2.47920,102.75620,mid,7837,,"midpoint of Segamat, Jementah; 22 Bde astride the road W of Segamat",1
+the SELANGOR River,,,,3.36500,101.41000,hind,3000,,= Batang Berjuntai; Ichikawa Det crossed the Selangor River beyond Batang Berjuntai,1
+the Sepang area,,,,2.69000,101.74500,hind,2000,,= Sepang,1
+the SLIM RIVER,,,,3.84430,101.42810,ms_perak,5000,72,MS 72 (Perak count from Ipoh); Slim River area (MS 68-77),1
+the Slim River Bridge,,,,3.85080,101.48000,hind,200,,= Slim River Bridge; trunk road crossing of S. Slim at 'Slim' village; Kirby Map 16 MS 76,1
+the Slim River sector,,,,3.84430,101.42810,ms_perak,4000,72,MS 72 (Perak count from Ipoh); 28 Bde sector MS 68-77 (Kirby Map 16); centre,1
+the SLIM vicinity,,,,3.85300,101.48100,hind,1500,,= Slim village; JM-54 'SLIM'; HIND 'Slim' (PS HB CH PTO) at the Slim River Bridge,1
+the Socfin Estate at Chaah near Labis,,,,2.26400,103.08000,hind,3000,,= Chaah,1
+the south area,,,,,,unresolved,,,no rule,1
+the southern side of SUNGKEI River,,,,3.99500,101.31000,hind,1500,,= Sungkai; JM-54 'SUNGKEI' = Sungkai,1
+the Tampin—Gemas road,,,,,,unresolved,,,route or list of places,1
+the town,kirby1,5010,5010,3.14800,101.69500,context:hind,1000,,= Kuala Lumpur,4
+the town,kirby1,5191,5192,2.58417,102.58732,context:road_offset,1500,,1.0 mi W of Gemas along the traced trunk road; west of Gemas,4
+the town,prasad,4755,4756,3.04400,101.44600,context:modern,1500,,= Klang; Klang,4
+the Trolak bridge,,,,3.89183,101.37811,ms_perak,500,63.5,"MS 63.5 (Perak count from Ipoh); Kirby Map 16: Trolak bridge, MS 63.5",1
+the Trolak sector,perc,2099,2099,3.89790,101.36699,context:ms_perak,3000,62.5,MS 62.5 (Perak count from Ipoh),2
+the Trolak sector,,,,3.89790,101.36699,ms_perak,3000,62.5,MS 62.5 (Perak count from Ipoh); 12 Bde sector MS 59.5-65 (Kirby Map 16); centre,2
+the trunk road,kirby1,4785,4796,3.92231,101.34905,context:ms_perak,800,60,MS 60 (Perak count from Ipoh); Hyderabad outpost at MS 60 (Kirby Map 16),3
+the trunk road near Batu Anam,,,,2.58000,102.70600,hind,1500,,= Batu Anam,1
+the trunk road near Gemas,,,,2.58000,102.60000,hind,1500,,= Gemas,1
+the trunk road sector,kirby1,4990,4990,3.35277,101.59306,context:ms_kl,5000,22,"MS 22 (count from Kuala Lumpur); 28 Bde trunk road sector, Rawang-Serendah",1
+the two roads from the north,prasad,4755,4756,3.04400,101.44600,context:modern,1500,,= Klang; Klang,2
+the west coast,,,,,,unresolved,,,"region, not a position",1
+the western side of the area,,,,,,unresolved,,,no rule,1
+these important bridges,kirby1,4732,4732,3.36500,101.41000,context:hind,1500,,= Batang Berjuntai; bridges over the Selangor at Batang Berjuntai (kirby 4731),1
+this position,,,,,,unresolved,,,no rule,1
+TORENGATA,,,,,,unresolved,,,no rule,1
+TROLAK,jm54,828,829,3.89500,101.38300,context:hind,400,,= Trolak; village; Kirby Map 16 puts Trolak at MS 63.5,3
+TROLAK,,,,3.89500,101.38300,hind,400,,= Trolak; village; Kirby Map 16 puts Trolak at MS 63.5,3
+Trolak,,,,3.89500,101.38300,hind,400,,= Trolak; village; Kirby Map 16 puts Trolak at MS 63.5,3
+Trolak-Slim River area,,,,3.85592,101.38848,ms_perak,7000,67,"MS 67 (Perak count from Ipoh); the Trolak-Slim position, MS 60-77; centre",1
+TUNGPIN,,,,2.47800,102.23500,hind,800,,= Tampin; 'TUNGPIN'/'Tampia' = Tampin,1
+"TUNGPIN, GEMAS and KLUNG",,,,,,unresolved,,,route or list of places,1
+Ulu Yam,,,,3.45480,101.63580,hind,600,,= Ulu Yam; Ulu Yam Lama,1
+up to Tanjong Malim,,,,3.68600,101.52000,hind,400,,= Tanjong Malim,1
+west of Batu Tiga,,,,3.06200,101.55301,offset,2500,,2.0 km at 270 deg from Batu Tiga; ,1
+West of River Muar,,,,2.04500,102.56800,modern,3000,,= Muar,1
+WILLIAM,,,,,,unresolved,,,no rule,1
+YONPEN (TN-?),,,,2.01000,103.06000,modern,2000,,= Yong Peng,1

@@ -1,0 +1,91 @@
+count,ms,lat,lon,basis
+perak,55,3.98055,101.31987,interpolated
+perak,56,3.97260,101.32605,anchor: HIND 1076 3B label
+perak,57,3.95938,101.32845,interpolated
+perak,58,3.94613,101.33547,interpolated
+perak,59,3.93317,101.34253,interpolated
+perak,60,3.92231,101.34905,anchor: HIND 1076 3B label
+perak,61,3.91224,101.35297,interpolated
+perak,62,3.90210,101.36176,interpolated
+perak,63,3.89393,101.37201,interpolated
+perak,64,3.88922,101.38359,interpolated
+perak,65,3.87710,101.38750,anchor: HIND 1076 3B label
+perak,66,3.86645,101.38578,interpolated
+perak,67,3.85592,101.38848,interpolated
+perak,68,3.84661,101.39437,anchor: HIND 1076 3B label
+perak,69,3.83648,101.39971,interpolated
+perak,70,3.83188,101.40968,interpolated
+perak,71,3.84139,101.41694,interpolated
+perak,72,3.84430,101.42810,anchor: HIND 1076 3B label
+perak,73,3.84483,101.43481,interpolated
+perak,74,3.85244,101.44788,interpolated
+perak,75,3.85107,101.46296,interpolated
+perak,76,3.84901,101.47917,anchor: Kirby Map 16: Slim River Bridge = MS 76 (HIND label 76 is 0.7 km W)
+perak,77,3.83951,101.48466,interpolated
+perak,78,3.82737,101.48432,interpolated
+perak,79,3.81946,101.49196,interpolated
+perak,80,3.80800,101.49050,anchor: HIND 1076 3B label
+perak,81,3.79515,101.49462,interpolated
+perak,82,3.78223,101.49567,interpolated
+perak,83,3.76785,101.49427,interpolated
+perak,84,3.75583,101.49490,anchor: HIND 1076 3B label
+perak,85,3.74495,101.49934,interpolated
+perak,86,3.73435,101.50894,interpolated
+perak,87,3.72142,101.51365,interpolated
+perak,88,3.71815,101.52174,anchor: HIND 1076 3B label
+perak,89,3.70500,101.52483,interpolated
+perak,90,3.69123,101.52311,interpolated
+perak,91,3.68594,101.52071,interpolated
+kl,0,3.14926,101.69203,anchor: Kuala Lumpur town centre (origin of the count; +-0.5 km)
+kl,1,3.16035,101.68710,interpolated
+kl,2,3.17364,101.69104,interpolated
+kl,3,3.19018,101.69031,interpolated
+kl,4,3.20634,101.68739,interpolated
+kl,5,3.21418,101.68550,interpolated
+kl,6,3.22698,101.67667,interpolated
+kl,7,3.24035,101.67212,interpolated
+kl,8,3.24661,101.65976,anchor: HIND 1076 3B label
+kl,9,3.25213,101.64802,interpolated
+kl,10,3.26191,101.64796,interpolated
+kl,11,3.27402,101.65220,interpolated
+kl,12,3.28397,101.64470,anchor: HIND 1076 3B label
+kl,13,3.28637,101.63487,interpolated
+kl,14,3.29403,101.62633,interpolated
+kl,15,3.30004,101.61715,interpolated
+kl,16,3.30340,101.60791,anchor: HIND 1076 3B label
+kl,17,3.30743,101.59982,interpolated
+kl,18,3.31126,101.58504,interpolated
+kl,19,3.32360,101.57564,interpolated
+kl,20,3.33813,101.57907,anchor: HIND 1076 3B label
+kl,21,3.34656,101.58848,interpolated
+kl,22,3.35277,101.59306,interpolated
+kl,23,3.36280,101.59941,interpolated
+kl,24,3.37095,101.60955,anchor: HIND 1076 3B label
+kl,25,3.38064,101.62199,interpolated
+kl,26,3.39467,101.62783,interpolated
+kl,27,3.40970,101.62783,anchor: HIND 1076 3B label
+kl,28,3.42469,101.62631,interpolated
+kl,29,3.43864,101.62989,interpolated
+kl,30,3.45363,101.63298,interpolated
+kl,31,3.46612,101.63726,interpolated
+kl,32,3.48097,101.63984,interpolated
+kl,33,3.49624,101.64019,interpolated
+kl,34,3.50617,101.63366,interpolated
+kl,35,3.52095,101.63160,interpolated
+kl,36,3.53600,101.63435,"anchor: HIND 1076 3B label (read at 1x, +-300 m)"
+kl,37,3.54590,101.63788,interpolated
+kl,38,3.55587,101.64156,interpolated
+kl,39,3.56207,101.63384,interpolated
+kl,40,3.56773,101.62439,anchor: HIND 1076 3B label (1x)
+kl,41,3.57450,101.61066,interpolated
+kl,42,3.58795,101.60454,interpolated
+kl,43,3.60160,101.59733,interpolated
+kl,44,3.61194,101.58594,anchor: HIND 1076 3B label (1x)
+kl,45,3.62301,101.57736,interpolated
+kl,46,3.63503,101.57221,interpolated
+kl,47,3.64339,101.56390,interpolated
+kl,48,3.65100,101.55264,anchor: HIND 1076 3B label (1x)
+kl,49,3.65924,101.54197,interpolated
+kl,50,3.66778,101.53102,interpolated
+kl,51,3.67704,101.52145,interpolated
+kl,52,3.68594,101.52071,interpolated

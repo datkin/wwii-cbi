@@ -1,0 +1,323 @@
+{
+ "_doc": "Guide waypoints [lat, lon, label] for trace_roads.py, read by eye off the HIND 1076 tiles (z11-12 crops). A fourth element 'straight' joins that point to the previous one with a straight segment instead of tracing.",
+ "trunk_perak": {
+  "desc": "Trunk road, Perak section: Tapah - Sungkai - Trolak - Kg Slim - Slim River Bridge - Tanjong Malim. Milestones count from Ipoh (MS 56 Sungkai ... MS 88 Tanjong Malim).",
+  "waypoints": [
+   [
+    4.197,
+    101.262,
+    "Tapah"
+   ],
+   [
+    4.113,
+    101.285,
+    "Bidor"
+   ],
+   [
+    3.995,
+    101.31,
+    "Sungkai"
+   ],
+   [
+    3.973,
+    101.326,
+    "MS56"
+   ],
+   [
+    3.922,
+    101.349,
+    "MS60"
+   ],
+   [
+    3.893,
+    101.383,
+    "Trolak"
+   ],
+   [
+    3.878,
+    101.388,
+    "MS65"
+   ],
+   [
+    3.8366,
+    101.4047,
+    "Kg Bantang"
+   ],
+   [
+    3.85,
+    101.432,
+    "MS72"
+   ],
+   [
+    3.8493,
+    101.4786,
+    "Slim"
+   ],
+   [
+    3.808,
+    101.4923,
+    "MS80"
+   ],
+   [
+    3.756,
+    101.4957,
+    "Behrang"
+   ],
+   [
+    3.7183,
+    101.5215,
+    "MS88"
+   ],
+   [
+    3.686,
+    101.52,
+    "Tanjong Malim"
+   ]
+  ]
+ },
+ "trunk_selangor": {
+  "desc": "Trunk road, Selangor section: Tanjong Malim - Kuala Kubu - Rasa - Serendah - Rawang - Kuala Lumpur. Milestones count from Kuala Lumpur.",
+  "waypoints": [
+   [
+    3.686,
+    101.52,
+    "Tanjong Malim"
+   ],
+   [
+    3.6486,
+    101.5516,
+    "Kalumpang"
+   ],
+   [
+    3.6,
+    101.598,
+    "Kerling"
+   ],
+   [
+    3.555,
+    101.64,
+    "Kuala Kubu Road"
+   ],
+   [
+    3.5,
+    101.636,
+    "Rasa"
+   ],
+   [
+    3.4548,
+    101.6358,
+    "Ulu Yam Lama"
+   ],
+   [
+    3.405,
+    101.6255,
+    "MS27"
+   ],
+   [
+    3.373,
+    101.61,
+    "Serendah"
+   ],
+   [
+    3.352,
+    101.588,
+    "Simpang S Choh"
+   ],
+   [
+    3.322,
+    101.577,
+    "Rawang"
+   ],
+   [
+    3.3125,
+    101.5997,
+    "Rawang SE"
+   ],
+   [
+    3.2912,
+    101.6427,
+    "MS12"
+   ],
+   [
+    3.2439,
+    101.6616,
+    "Selayang"
+   ],
+   [
+    3.205,
+    101.682,
+    "Batu"
+   ],
+   [
+    3.148,
+    101.695,
+    "Kuala Lumpur"
+   ]
+  ]
+ },
+ "trunk_south": {
+  "desc": "Trunk road south of Kuala Lumpur: Kajang - Seremban - Tampin - Gemas - Segamat - Labis.",
+  "waypoints": [
+   [
+    3.148,
+    101.695,
+    "Kuala Lumpur"
+   ],
+   [
+    3.07,
+    101.745,
+    "Cheras"
+   ],
+   [
+    2.995,
+    101.79,
+    "Kajang"
+   ],
+   [
+    2.95,
+    101.85,
+    "Semenyih"
+   ],
+   [
+    2.83,
+    101.905,
+    "Mantin"
+   ],
+   [
+    2.726,
+    101.94,
+    "Seremban"
+   ],
+   [
+    2.59,
+    102.09,
+    "Rembau"
+   ],
+   [
+    2.475,
+    102.235,
+    "Tampin"
+   ],
+   [
+    2.536,
+    102.403,
+    "Gemencheh Bahru"
+   ],
+   [
+    2.5633,
+    102.4443,
+    "Ayer Gelugor"
+   ],
+   [
+    2.5701,
+    102.4718,
+    "Kg Tenai"
+   ],
+   [
+    2.5873,
+    102.4873,
+    "bend"
+   ],
+   [
+    2.5959,
+    102.4976,
+    "MS56 (N Sembilan?)"
+   ],
+   [
+    2.594,
+    102.548,
+    "road W of Gemas"
+   ],
+   [
+    2.58,
+    102.6,
+    "Gemas"
+   ],
+   [
+    2.577,
+    102.6505,
+    "Gemas-Batu Anam"
+   ],
+   [
+    2.58,
+    102.706,
+    "Batu Anam"
+   ],
+   [
+    2.551,
+    102.762,
+    "Buloh Kasap"
+   ],
+   [
+    2.5084,
+    102.8124,
+    "Segamat"
+   ],
+   [
+    2.385,
+    103.02,
+    "Labis"
+   ]
+  ]
+ },
+ "buloh_road": {
+  "desc": "Kuala Lumpur - Kepong - Sungei Buloh - Kuang - Batu Arang - Batang Berjuntai (the 'S. Buloh road').",
+  "waypoints": [
+   [
+    3.148,
+    101.695,
+    "Kuala Lumpur"
+   ],
+   [
+    3.215,
+    101.635,
+    "Kepong"
+   ],
+   [
+    3.207,
+    101.58,
+    "Sungei Buloh"
+   ],
+   [
+    3.255,
+    101.555,
+    "Kuang"
+   ],
+   [
+    3.32,
+    101.475,
+    "Batu Arang"
+   ],
+   [
+    3.375,
+    101.415,
+    "Batang Berjuntai"
+   ]
+  ]
+ },
+ "klang_road": {
+  "desc": "Kuala Lumpur - Batu Tiga - Klang - Port Swettenham.",
+  "waypoints": [
+   [
+    3.148,
+    101.695,
+    "Kuala Lumpur"
+   ],
+   [
+    3.072,
+    101.565,
+    "Batu Tiga"
+   ],
+   [
+    3.044,
+    101.446,
+    "Klang"
+   ],
+   [
+    3.0,
+    101.392,
+    "Port Swettenham"
+   ]
+  ]
+ }
+}

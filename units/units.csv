@@ -1,0 +1,109 @@
+id,side,short,name,echelon,type,parent,est_men,est_tanks,src,note
+C_MALAYA,C,Malaya Cmd,H.Q. Malaya Command,command,hq,,,,kirby/app10_oob.md,Lt-Gen Percival
+C_ABDA,C,ABDA,ABDA Command (Supreme Commander South-West Pacific),command,hq,,,,gold (perc/kirby: Wavell),Wavell; not a field formation
+C_IIICORPS,C,III Corps,III Indian Corps,corps,hq,C_MALAYA,,,kirby/app10_oob.md,Lt-Gen Heath
+C_11DIV,C,11 Ind Div,11th Indian Division,div,hq,C_IIICORPS,,,kirby/app10_oob.md,Paris (from 24 Dec) then Key (from 14/15 Jan; gold prasad 4843)
+C_9DIV,C,9 Ind Div,9th Indian Division,div,hq,C_IIICORPS,,,kirby/app10_oob.md,Barstow
+C_8AUSDIV,C,8 Aus Div,8th Australian Division (A.I.F. Malaya),div,hq,C_MALAYA,,,kirby/app10_oob.md,Gordon Bennett
+C_18DIV,C,18 Div,18th British Division,div,hq,C_MALAYA,,,kirby/app21_18div.md,arriving by sea from 13 Jan (53 Bde)
+C_WESTFORCE,C,Westforce,Westforce (Gordon Bennett),force,hq,C_MALAYA,,,gold perc 2161; prasad 4796,8 Aus Div (less 22 Bde) + 9 Ind Div + 45 Bde
+C_EASTFORCE,C,Eastforce,Eastforce (Brig. Taylor),force,hq,C_MALAYA,,,gold perc 2174,22 Aus Bde on the east coast
+C_LOC,C,L of C / Moir,Line of Communication Area (Brig. R. G. Moir) and Moir's force,force,hq,C_IIICORPS,,,kirby/app10_oob.md; gold kirby 4719-4735,coastal force under Moir from 1 Jan
+C_12BDE,C,12 Bde,12th Indian Infantry Brigade,bde,hq,C_11DIV,,,kirby/app10_oob.md,Command reserve 8 Dec; with 11 Div from Dec
+C_15BDE,C,15 Bde,15th Indian Infantry Brigade,bde,hq,C_11DIV,,,kirby/app10_oob.md,
+C_6_15BDE,C,6/15 Bde,6th/15th Indian Infantry Brigade (amalgamated),bde,hq,C_11DIV,,,gold perc 2192ff,Percival and JM name 15 Bde (incl. 6 Bde remnants) '6/15'
+C_28BDE,C,28 Bde,28th Indian Infantry Brigade,bde,hq,C_11DIV,,,kirby/app10_oob.md,Corps reserve 8 Dec
+C_8BDE,C,8 Bde,8th Indian Infantry Brigade,bde,hq,C_9DIV,,,kirby/app10_oob.md,
+C_22BDE,C,22 Bde,22nd Indian Infantry Brigade,bde,hq,C_9DIV,,,kirby/app10_oob.md,
+C_22AUSBDE,C,22 Aus Bde,22nd Australian Infantry Brigade,bde,hq,C_8AUSDIV,,,kirby/app10_oob.md,Mersing (Eastforce)
+C_27AUSBDE,C,27 Aus Bde,27th Australian Infantry Brigade,bde,hq,C_8AUSDIV,,,kirby/app10_oob.md,
+C_45BDE,C,45 Bde,45th Indian Infantry Brigade,bde,hq,C_9DIV,,,gold prasad 4804; kirby 5178,newly arrived; under Westforce from 14 Jan
+C_53BDE,C,53 Bde,53rd British Infantry Brigade,bde,hq,C_18DIV,,,gold kirby 4974-4982,landed Singapore 13 Jan
+C_ROSE,C,Roseforce,Roseforce (raiding force),force,inf,C_LOC,150,,gold kirby 4735,small raiding force; strength assumed
+C_TESTER,C,Testerforce,Tester's force (Lt-Col C. K. Tester),force,inf,C_LOC,,,gold kirby 5000-5001,ad hoc; 200 survivors 11 Jan (gold ud)
+C_2ASH,C,2 A&SH,2nd Argyll and Sutherland Highlanders,bn,inf,C_12BDE,800,,kirby/app10_oob.md,
+C_5_2PJB,C,5/2 Pjb,5/2nd Punjab,bn,inf,C_12BDE,800,,kirby/app10_oob.md,
+C_4_19HYD,C,4/19 Hyd,4/19th Hyderabad,bn,inf,C_12BDE,800,,kirby/app10_oob.md,
+C_5_14PJB,C,5/14 Pjb,5/14th Punjab,bn,inf,C_12BDE,800,,kirby/app10_oob.md (Penang Fortress; Kroh reserve),with 12 Bde at Slim River (kirby 4761)
+C_2_1GR,C,2/1 GR,2/1st Gurkha Rifles,bn,inf,C_28BDE,800,,kirby/app10_oob.md,
+C_2_2GR,C,2/2 GR,2/2nd Gurkha Rifles,bn,inf,C_28BDE,800,,kirby/app10_oob.md,
+C_2_9GR,C,2/9 GR,2/9th Gurkha Rifles,bn,inf,C_28BDE,800,,kirby/app10_oob.md,
+C_BRITBN,C,British Bn,The British Battalion (1 Leicesters + 2 East Surreys),bn,inf,C_15BDE,800,,gold kirby 4733/4736,amalgamated Dec 1941
+C_1_14PJB,C,1/14 Pjb,1/14th Punjab,bn,inf,C_15BDE,800,,kirby/app10_oob.md,
+C_3_16PJB,C,3/16 Pjb,3/16th Punjab,bn,inf,C_15BDE,800,,kirby/app10_oob.md,
+C_2_16PJB,C,2/16 Pjb,2/16th Punjab,bn,inf,C_28BDE,800,,kirby/app10_oob.md (6 Bde),with 28 Bde at Serendah (prasad 4684-4685)
+C_JATPJB,C,Jat/Pjb Bn,Jat/Punjab Battalion (2/9 Jat + 1/8 Punjab),bn,inf,C_LOC,800,,gold kirby 4735,Prasad names it by its 2/9 Jat element
+C_3_17DOG,C,3/17 Dogra,3/17th Dogras,bn,inf,C_LOC,800,,kirby/app10_oob.md (8 Bde),to Moir's force 1 Jan (kirby 4719); then 28 Bde group
+C_2_10BAL,C,2/10 Baluch,2/10th Baluch,bn,inf,C_8BDE,800,,kirby/app10_oob.md,
+C_5_11SIKH,C,5/11 Sikh,5/11th Sikhs,bn,inf,C_22BDE,800,,kirby/app10_oob.md,with 15 Bde near Rawang 9-10 Jan (prasad 4696)
+C_2_18GARH,C,2/18 Garh,2/18th Royal Garhwal Rifles,bn,inf,C_22BDE,800,,kirby/app10_oob.md,
+C_2_12FF,C,2/12 FF,2/12th Frontier Force Regiment,bn,inf,C_22BDE,800,,kirby/app10_oob.md,
+C_5_18GARH,C,5/18 Garh,5/18th Royal Garhwal Rifles,bn,inf,C_45BDE,800,,gold prasad 4657,
+C_7_6RAJ,C,7/6 Raj Rif,7/6th Rajputana Rifles,bn,inf,C_45BDE,800,,gold prasad 4804,
+C_4_9JAT,C,4/9 Jat,4/9th Jats,bn,inf,C_45BDE,800,,gold,
+C_2_26AIF,C,2/26 Bn,2/26th Australian Battalion,bn,inf,C_27AUSBDE,900,,kirby/app10_oob.md,
+C_2_29AIF,C,2/29 Bn,2/29th Australian Battalion,bn,inf,C_27AUSBDE,900,,kirby/app10_oob.md,
+C_2_30AIF,C,2/30 Bn,2/30th Australian Battalion,bn,inf,C_27AUSBDE,900,,kirby/app10_oob.md,
+C_2LOYALS,C,2 Loyals,2nd Loyals,bn,inf,C_MALAYA,800,,kirby/app10_oob.md (1 Malaya Bde),sent to Segamat 12 Jan (kirby 5187)
+C_1BAHAW,C,1 Bahawalpur,1st Bahawalpur Infantry I.S.F.,bn,inf,C_MALAYA,600,,kirby/app10_oob.md (Airfield Defence),
+C_3CAV,C,3 Cav,3rd Indian Cavalry,regt,recce,C_11DIV,500,,kirby/app10_oob.md,lorried; to Moir's force 1 Jan (kirby 4719)
+C_2SEL,C,2 Selangor,2nd Bn Selangor (F.M.S.V.F.),bn,inf,C_LOC,500,,gold prasad 4756,volunteers
+C_3SEL,C,3 Selangor,3rd Bn Selangor (F.M.S.V.F.),bn,inf,C_LOC,500,,gold prasad 4651,volunteers
+C_3NS,C,3 Negri Sem,3rd Bn Negri Sembilan (F.M.S.V.F.),bn,inf,C_LOC,500,,gold prasad 4650,volunteers
+C_FMSVF_AC,C,FMSVF AC,Armoured Car Company F.M.S.V.F.,coy,recce,C_LOC,100,,gold prasad 4652,
+C_INDCOY,C,1 Ind Coy,1st Independent Company,coy,inf,C_LOC,250,,gold kirby 4732,
+C_2MALAY,C,2 Malay,2nd Malay Regiment (detachments),bn,inf,C_MALAYA,800,,gold prasad 4656,only companies on the mainland
+C_137FD,C,137 Fd,137th Field Regiment,regt,arty,C_11DIV,,,kirby/app10_oob.md,
+C_155FD,C,155 Fd,155th Field Regiment,regt,arty,C_11DIV,,,kirby/app10_oob.md,
+C_88FD,C,88 Fd,88th Field Regiment,regt,arty,C_9DIV,,,kirby/app10_oob.md,
+C_122FD,C,122 Fd,122nd Field Regiment,regt,arty,C_12BDE,,,kirby/app10_oob.md,
+C_2_15FD,C,2/15 Fd,2/15th Field Regiment (Australian),regt,arty,C_8AUSDIV,,,kirby/app10_oob.md,
+C_22MTN,C,22 Mtn,22nd Mountain Regiment,regt,arty,C_11DIV,,,kirby/app10_oob.md,
+C_80ATK,C,80 A/Tk,80th Anti-Tank Regiment,regt,arty,C_11DIV,,,kirby/app10_oob.md,
+C_215ATK,C,215 A/Tk Bty,215th Anti-Tank Battery (80 A/Tk Regt),bty,arty,C_80ATK,,,gold kirby/prasad,
+C_272ATK,C,272 A/Tk Bty,272nd Anti-Tank Battery,bty,arty,C_LOC,,,gold kirby 4735,
+C_2ATK,C,2 A/Tk Bty,2nd Anti-Tank Battery,bty,arty,C_11DIV,,,gold prasad 4638,parent not in OOBs
+C_16ATK,C,16 A/Tk Bty,16th Anti-Tank Battery,bty,arty,C_11DIV,,,gold prasad,parent not in OOBs
+C_16LAA,C,16 LAA Bty,16th Light Anti-Aircraft Battery H.K.S.R.A.,bty,arty,C_IIICORPS,,,gold kirby 4853,
+C_73BTY,C,73 Fd Bty,73rd Field Battery,bty,arty,C_LOC,,,gold kirby 4719,
+C_350BTY,C,350 Fd Bty,350th Field Battery,bty,arty,C_11DIV,,,gold kirby 4863,
+C_352BTY,C,352 Fd Bty,352nd Field Battery (88 Fd Regt),bty,arty,C_88FD,,,gold prasad 4818/4836,
+C_464BTY,C,464 Fd Bty,464th Field Battery,bty,arty,C_LOC,,,gold prasad 4700,
+C_23FDCOY,C,23 Fd Coy,23rd Field Company S. & M.,coy,eng,C_11DIV,,,kirby/app10_oob.md,
+C_3FDCOY,C,3 Fd Coy,3rd Field Company S. & M.,coy,eng,C_15BDE,,,kirby/app10_oob.md,
+C_15FDCOY,C,15 Fd Coy,15th Field Company S. & M.,coy,eng,C_12BDE,,,kirby/app10_oob.md,
+C_36FDAMB,C,36 Fd Amb,36th Field Ambulance,coy,med,C_11DIV,,,gold prasad 4319,
+C_11DIVSIGS,C,11 Div Sigs,11th Divisional Signals,coy,sigs,C_11DIV,,,gold,
+C_PERAKFLOT,C,Perak Flotilla,Perak Flotilla,force,naval,C_MALAYA,,,gold,naval
+C_PIONEER,C,Ind Pioneer Bn,Indian Pioneer Battalion,bn,eng,C_MALAYA,,,gold,
+J_SOUTHERN,J,Southern Army,Southern Army,army_group,hq,,,,prasad/appH_japanese_units.md,Terauchi
+J_25ARMY,J,25 Army,25th Army,army,hq,J_SOUTHERN,,,kirby/app15.md,Yamashita
+J_5DIV,J,5 Div,5th Division (mechanized),div,hq,J_25ARMY,15342,,kirby/app15.md,Matsui
+J_IGD,J,Gds Div,Imperial Guards (Konoye) Division,div,hq,J_25ARMY,12649,,kirby/app15.md,Nishimura
+J_18DIV,J,18 Div,18th Division,div,hq,J_25ARMY,22206,,kirby/app15.md,Mutaguchi; mostly not yet in Malaya
+J_9BDE,J,9 Inf Bde (Kawamura),9th Infantry Brigade HQ (Kawamura Unit),bde,hq,J_5DIV,,,kirby/app15.md; gold jm54 753,Maj-Gen Kawamura
+J_21BDE,J,21 Inf Bde,21st Infantry Brigade HQ (Sugiura),bde,hq,J_5DIV,,,kirby/app15.md,landed Singora 27 Dec/8 Jan (kirby app18 n1)
+J_11INF,J,11 Inf (Watanabe),11th Infantry Regiment (Watanabe Detachment),regt,inf,J_9BDE,2600,,kirby/app15.md; prasad/appH,main body landed at Telok Anson; III Bn detached as Ichikawa Det
+J_III_11,J,III/11 (Ichikawa),III/11th Battalion (Ichikawa Detachment),bn,inf,J_11INF,867,,gold jm54 845,1/3 of regiment establishment (kirby app15 note 1)
+J_41INF,J,41 Inf,41st Infantry Regiment,regt,inf,J_9BDE,2600,,kirby/app15.md,
+J_42INF,J,42 Inf (Ando),42nd Infantry Regiment (Ando Detachment),regt,inf,J_21BDE,2600,,kirby/app15.md; prasad/appH,attached to 9 Bde operations at Slim River
+J_21INF,J,21 Inf,21st Infantry Regiment,regt,inf,J_21BDE,2600,,kirby/app15.md,reached Singora 8 Jan (kirby 4949); not in action this week
+J_4GDS,J,4 Gds (Kokushi),4th Guards Infantry Regiment (Kokushi Detachment),regt,inf,J_IGD,2600,,kirby/app15.md; prasad/appH,coastal advance
+J_I_4GDS,J,I/4 Gds,I/4th Guards Battalion,bn,inf,J_4GDS,867,,gold jm54 969,'the 1st Battalion' of the Kokushi pursuit unit
+J_II_4GDS,J,II/4 Gds,II/4th Guards Battalion,bn,inf,J_4GDS,867,,gold jm54 867/872,seaborne battalion landed near Port Swettenham 10 Jan
+J_III_4GDS,J,III/4 Gds (Yoshida),III/4th Guards Battalion (Yoshida Detachment),bn,inf,J_4GDS,867,,gold jm54 800,landed Telok Anson 2 Jan
+J_5GDS,J,5 Gds (Iwase),5th Guards Infantry Regiment (Iwase Pursuit Unit),regt,inf,J_IGD,2600,,kirby/app15.md,reached Ipoh 10 Jan (kirby 4950)
+J_3TKGP,J,3 Tk Gp,3rd Tank Group,bde,armour,J_25ARMY,,,kirby/app15.md,
+J_1TK,J,1 Tk Regt,1st Tank Regiment,regt,armour,J_3TKGP,,57,kirby/app15.md note 4,37 medium + 20 light
+J_6TK,J,6 Tk Regt,6th Tank Regiment,regt,armour,J_3TKGP,,57,kirby/app15.md note 3,
+J_TKBN5,J,Tank bn (5 Div),Tank battalion supporting 5th Division on the trunk road,bn,armour,J_3TKGP,,30,gold kirby 4727-4728,Kirby: 'a tank battalion'; JM-54: 'the tank company'. Parent regiment not named in these sources
+J_MUKAIDE,J,Mukaide Det,Mukaide (JM-54: Kouda) Detachment,det,mixed,J_5DIV,867,57,gold kirby 5174; wig11 649-650,bicycle infantry bn + 1st Tank Regt + arty/eng; JM-54 'KOUDA' read as Mukaide (same detachment; inferred)
+J_15ENG,J,15 Ind Eng,15th Independent Engineer Regiment,regt,eng,J_25ARMY,,,kirby/app15.md,
+J_56INF,J,56 Inf (Takumi),56th Infantry Regiment (Takumi / JM-54 'Wami' Detachment),regt,inf,J_18DIV,3525,,prasad/appH,east coast: Kota Bharu to Kuantan
+J_55INF,J,55 Inf (Koba),55th Infantry Regiment (Koba / JM-54 'Kiniwa' Detachment),regt,inf,J_18DIV,3525,,prasad/appH,landed Kota Bharu 28 Dec; to Kuantan
+J_114INF,J,114 Inf,114th Infantry Regiment,regt,inf,J_18DIV,3525,,kirby/app15.md,not yet in Malaya
+C_2_17DOG,C,2/17 Dogra,2/17th Dogras,bn,inf,C_2MALAYABDE,800,,kirby/app10_oob.md,Singapore Fortress
+C_1MALAYABDE,C,1 Malaya Bde,1st Malaya Infantry Brigade,bde,hq,C_MALAYA,,,kirby/app10_oob.md,Singapore Fortress
+C_2MALAYABDE,C,2 Malaya Bde,2nd Malaya Infantry Brigade,bde,hq,C_MALAYA,,,kirby/app10_oob.md,Singapore Fortress
+C_JAMES,C,Jamesforce,Jamesforce,force,inf,C_MALAYA,,,gold,
+C_RICH,C,Richforce,Richforce,force,inf,C_MALAYA,,,gold,
