@@ -1,0 +1,37 @@
+# JM-54 page 024 (image 024.tif)
+[page number: hw 21 (typed page 14)]
+
+            Well-equipped River-Crossing---------1 Company
+        Signal Unit:
+            Signal Unit----------------------------1 Regiment
+            2nd Wire Communication---------------1 Company
+            2nd Radio-----------------------------2 Sections
+            Permanent Radio-----------------------5 Unit
+        Railway Unit:
+            Railway-------------------------------2 Regiments
+            Specially Established Railway--------2 Regiments
+            Materials Depot-----------------------1 Depot
+            Railway Station Command---------------2 Command
+        Mortar Unit:--------------------------------2 Battalions
+        Bridge Building Materials Unit------------3 Companies
+        River-Crossing Materials Unit-------------3 Companies
+        Military Police Unit------------------------1 Unit
+        Line of Communication (Section) Unit------4 Units
+        Transportation Unit------------
+            Motor Transport Battalion-------------8 Battalions
+            Motor Transport Company---------------5 Companies
+            Motor Transport Regiment--------------1 Regiment
+            Independent Transport Company---------2 Companies
+        Light Railway Unit---------------------------2 Units
+        Surveying Unit-------------------------------1 Unit
+        Road-Constructions Unit---------------------3 Units
+        Well-Drilling Unit---------------------------3 Units
+        Duty Unit:
+            Land----------------------------------10 Companies
+            Sea------------------------------------2 Companies
+            Constructions Duty--------------------5 Companies
+        Postal Unit----------------------------------1
+        Medical Unit-----------
+            Line of Communications Hospital------6
+            Casulty Clearing Unit-----------------4 Platoons
+[hw: 14 at foot]
