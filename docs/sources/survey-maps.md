@@ -246,3 +246,19 @@ Classify roads using the sheet legend: "metalled" vs "unmetalled / cart track".
 
 ## 6. Hosts to allow-list for the next step
 `openresearch-repository.anu.edu.au`, `digitalcollections.anu.edu.au` (HIND 1076, GSGS 4254/4255), `nla.gov.au` (and Trove image servers) for the FMS 1:63,360 set and Singapore & Johore 1942, `libmaps.nus.edu.sg`, `nas.gov.sg`, archive.org data-nodes (`*.us.archive.org`) for the Kirby fold-out maps, `s3-ap-southeast-2.amazonaws.com` (AWM PDFs; this one worked).
+
+## Wanted one-inch sheets (battle areas), derived 2026-12-18
+
+The numbering scheme was checked against the known sheets Penang 2I, Kuala Lipis 2O, Temerloh 3C, Port Dickson 3F, Mersing 3H, Singapore 3L, and Singapore & Johore Bahru 3L/12. Within a 4° block, the degree squares A–P are numbered row-wise from the NW corner (A–D is the top row, west to east). Each degree square divides into 15′ sheets 1–16 in the same row-wise order. Confirm each sheet by its title, because border sheets are ambiguous.
+
+| Priority | Battle | Sheet | Check name / centre |
+|---|---|---|---|
+| 1 | Slim River | 3B/2 (+3B/7 Tanjong Malim) | Trolak 3.92N 101.37E |
+| 1 | Singapore NW (landing beaches, Kranji, Bukit Timah) | 3L/11, 3L/12 | 3L/12 = NUS libmaps/1945 |
+| 2 | Jitra | 2E/10 (+2E/14 Alor Star) | 6.27N 100.42E |
+| 2 | Kampar | 2N/9 | 4.31N 101.15E |
+| 2 | Muar–Bakri–Parit Sulong | 3G/15, 3K/4 | 2.05N 102.6E; 1.98N 102.87E |
+| 3 | Gemas / Gemencheh | 3G/6, 3G/7 | 2.55N 102.4–102.6E |
+| 3 | Kroh / the Ledge | 2I/8 or 2J/5 (border) | 5.70N 101.0E |
+| 3 | Gurun | 2I/2 | 5.82N 100.47E |
+| 3 | Kuantan | 3D/1, 3D/2 | 3.8N 103.2–103.33E |

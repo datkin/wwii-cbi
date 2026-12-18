@@ -1,7 +1,17 @@
 #!/usr/bin/env python3
-"""Mechanical validation of extraction records (gold or model output), schema v0.1.
+"""Mechanical validation of extraction records (gold or model output), schema v0.2.
 
 v0.1 (2026-12-18, JM-54 gold): oob rel `same_as`; ord act `occupy`, `relieve`, `repair`, `support`.
+v0.2 (2026-12-18, round 2; see extract/INSTRUCTIONS_v0.2.md):
+  * dq gains `ocr` (day written in a cited sentence but OCR-garbled); dq needs d.
+  * item gains `gun` (artillery piece of unstated type, "cannon"), `rifle`, `rolling_stock`;
+    ord act gains `reinforce`.
+  * x kind is a closed list (X_KIND).
+  * eng needs at least one of att / def (a fight may name only one side).
+  * oob rel `composed_of` and `reinforced_by` are deprecated (always write member part_of formation,
+    reinforcement attached to formation): still legal, but warned.
+  * soft checks: date wording vs dq (day_status), `e` pointing to an eng id not in the file,
+    eng ids repeated in a file.
 
 Checks: JSON parses; `r` is a known record type; required keys present; no
 unknown keys; closed-list values legal; dates ISO 1941-12..1942-02; cited
@@ -20,13 +30,14 @@ import argparse
 import json
 import re
 import sys
+from collections import Counter
 from pathlib import Path
 
 COMMON = {"r", "src", "s", "d", "dq", "t", "b", "c", "note", "ocr", "raw"}
 TYPES = {
     "ud":   ({"u"}, {"u", "pu", "sd", "men", "off", "ors", "all", "fmen", "guns", "tanks", "pct", "nq", "strw", "post", "mis", "loc", "cond"}),
     "pos":  ({"u"}, {"u", "pu", "sd", "pl", "rel", "dist", "grid", "post"}),
-    "eng":  ({"att", "def"}, {"id", "att", "def", "pl", "rel", "grid", "out", "tac", "t_end"}),
+    "eng":  (set(), {"id", "att", "def", "pl", "rel", "grid", "out", "tac", "t_end"}),  # + att or def
     "loss": ({"u", "cat"}, {"e", "u", "pu", "sd", "cat", "n", "off", "ors", "of", "nq"}),
     "eq":   ({"item"}, {"e", "u", "pu", "sd", "item", "n", "nq", "how", "by"}),
     "mv":   ({"u"}, {"u", "pu", "sd", "fr", "to", "via", "mode", "kind", "dist", "arr", "post"}),
@@ -40,7 +51,7 @@ TYPES = {
 CLOSED = {
     "b": {"stated", "approx", "estimated", "claimed", "reported", "quoted"},
     "c": {"h", "m", "l"},
-    "dq": {"ctx"},
+    "dq": {"ctx", "ocr"},
     "sd": {"J", "C"},
     "post": {"defend", "outpost", "delay", "rearguard", "reserve", "rest", "harbour", "move", "withdraw",
              "attack", "counterattack", "pursue", "ambush", "garrison", "cover"},
@@ -58,8 +69,8 @@ CLOSED = {
             "drowned", "destroyed", "dispersed", "survivors", "unwounded"},
     "nq": {"exact", "approx", "at_least", "at_most", "many", "few", "some", "most", "all", "several_hundred"},
     "of": {"men", "percent", "companies"},
-    "item": {"tank", "armoured_car", "carrier", "vehicle", "gun_field", "gun_at", "gun_aa", "howitzer", "mortar",
-             "mmg", "weapon", "aircraft", "boat", "stores"},
+    "item": {"tank", "armoured_car", "carrier", "vehicle", "gun", "gun_field", "gun_at", "gun_aa", "howitzer",
+             "mortar", "mmg", "rifle", "weapon", "aircraft", "boat", "rolling_stock", "stores"},
     "how": {"destroyed", "disabled", "damaged", "knocked_out", "captured", "abandoned", "lost", "overrun",
             "destroyed_own"},
     "mode": {"foot", "mt", "rail", "sea", "boat", "bicycle", "swim", "tank"},
@@ -67,9 +78,12 @@ CLOSED = {
     "obj": {"bridge", "railway_bridge", "road", "culvert", "airfield", "stores", "petrol", "installation", "ferry"},
     "eff": None,   # differs by type, checked below
     "act": {"hold", "deny", "delay", "withdraw", "move", "attack", "counterattack", "pursue", "follow", "demolish",
-            "block", "ambush", "form", "rest", "occupy", "relieve", "repair", "support"},
+            "block", "ambush", "form", "rest", "occupy", "relieve", "repair", "support", "reinforce"},
     "ev": {"assumed", "relieved", "killed", "wounded", "captured"},
 }
+X_KIND = {"naval", "obstacle", "comms", "intel", "supply", "command", "method", "stats", "status", "other"}
+DEPRECATED_REL = {"composed_of": "write each member as u part_of the formation",
+                  "reinforced_by": "write the reinforcing unit as u attached to the formation"}
 MV_KIND = {"advance", "withdraw", "redeploy", "reinforce", "landing", "pursue", "counterattack"}
 DEM_EFF = {"blown", "failed", "partial", "prepared", "intact", "repaired", "captured_intact"}
 AIR_EFF = {"casualties", "damage", "morale", "delay", "destroyed", "none_stated"}
@@ -78,6 +92,69 @@ NAME_KEYS = ("u", "pl", "fr", "to")
 
 def norm(s: str) -> str:
     return re.sub(r"[^a-z0-9]+", "", s.lower())
+
+
+# ---------------------------------------------------------------- dates in the text
+
+MONTHS = r"(?:January|Jan\.?|February|Feb\.?|December|Dec\.?)"
+_ORD_WORDS = ["first", "second", "third", "fourth", "fifth", "sixth", "seventh", "eighth", "ninth", "tenth",
+              "eleventh", "twelfth", "thirteenth", "fourteenth", "fifteenth", "sixteenth", "seventeenth",
+              "eighteenth", "nineteenth", "twentieth"]
+ORD_WORD = {i + 1: w for i, w in enumerate(_ORD_WORDS)}
+ORD_WORD.update({20 + i: f"twenty[- ]{w}" for i, w in enumerate(_ORD_WORDS[:9], 1)})
+ORD_WORD.update({30: "thirtieth", 31: "thirty[- ]first"})
+# OCR misreadings of day digits seen in the Kirby / Prasad / Percival OCR: Ist, roth, loth, gth, rath, nth, 2oth, aist
+_OCR_DIGIT = {"l": "1", "I": "1", "i": "1", "|": "1", "!": "1", "t": "1", "r": "1", "o": "0", "O": "0", "s": "5",
+              "S": "5", "b": "8", "q": "9", "g": "94", "z": "12", "Z": "12", "a": "2"}
+_NOT_UNIT = r"(?!\s*(?:[A-Z](?!an\b|anuary|eb|ebruary|ec|ecember)))"  # next word is not a unit name
+
+
+def _ocr_days(tok: str) -> set[int]:
+    """Days a garbled day token could stand for ('rath' -> {12}, 'gth' -> {4, 9}, 'nth' -> {11})."""
+    outs = [""]
+    for ch in tok:
+        if ch.isdigit():
+            alts = ch
+        elif ch == "n":
+            alts = None
+        else:
+            alts = _OCR_DIGIT.get(ch)
+            if alts is None:
+                return set()
+        outs = [o + "11" for o in outs] if alts is None else [o + a for o in outs for a in alts]
+    return {int(o) for o in outs if o and 1 <= int(o) <= 31}
+
+
+def day_status(d: str, text: str) -> str:
+    """How the day of ISO date `d` is written in `text`: 'stated' (legible), 'ocr' (only as a garbled
+    token such as 'roth' or 'gth'), or 'absent'. Unit numbers ('11th Division', '5/14th Punjab') do not
+    count; a day needs an ordinal suffix, a month name next to it, or a night form ('4th/5th', '9/10')."""
+    day = int(d[8:10])
+    pats = [rf"(?<![\d/.]){day}(?:st|nd|rd|th|d)\b{_NOT_UNIT}", rf"(?<![\d/.]){day}\s+{MONTHS}",
+            rf"{MONTHS}\s+{day}(?!\d)", rf"(?<![\d/]){day}(?:st|nd|rd|th)?/\d{{1,2}}(?:st|nd|rd|th)?\b{_NOT_UNIT}",
+            rf"(?<![\d/])\d{{1,2}}(?:st|nd|rd|th)?/{day}(?:st|nd|rd|th)?\b{_NOT_UNIT}",
+            rf"\b{ORD_WORD[day]}\b"]
+    if any(re.search(p, text, re.I if p.startswith(r"\b") else 0) for p in pats):
+        return "stated"
+    for m in re.finditer(r"(?<!\w)([0-9A-Za-z|!]{1,2})(st|nd|rd|th)\b", text):
+        tok = m.group(1)
+        if tok.isdigit():
+            continue
+        if day in _ocr_days(tok) and re.match(_NOT_UNIT, text[m.end():]):
+            return "ocr"
+    return "absent"
+
+
+def date_warning(r: dict, text: str) -> str | None:
+    """Soft check of dq against the cited text (v0.2 rule 7)."""
+    if "d" not in r:
+        return None
+    st = day_status(r["d"], text)
+    want = {"stated": None, "ocr": "ocr", "absent": "ctx"}[st]
+    if r.get("dq") != want:
+        return (f"dq={r.get('dq')!r} but the day of {r['d']} is {st} in the cited sentences "
+                f"(expected {'no dq' if want is None else 'dq=' + repr(want)})")
+    return None
 
 
 def load_sents(seg: Path) -> dict[str, dict[int, str]]:
@@ -129,6 +206,18 @@ def check(path: Path, sents: dict, normalize: bool) -> tuple[int, int, int]:
                 if v not in legal:
                     print(f"ERR {where} {k}={v!r} not in closed list")
                     errs += 1
+        if typ == "eng" and not (r.get("att") or r.get("def")):
+            print(f"ERR {where} eng needs att or def")
+            errs += 1
+        if typ == "x" and r.get("kind") not in X_KIND:
+            print(f"ERR {where} x kind={r.get('kind')!r} not in {sorted(X_KIND)}")
+            errs += 1
+        if typ == "oob" and r.get("rel") in DEPRECATED_REL:
+            print(f"WARN {where} oob rel={r['rel']!r} is deprecated in v0.2: {DEPRECATED_REL[r['rel']]}")
+            warns += 1
+        if "dq" in r and "d" not in r:
+            print(f"ERR {where} dq without d")
+            errs += 1
         if typ == "mv" and r.get("kind") and r["kind"] not in MV_KIND:
             print(f"ERR {where} mv kind={r['kind']!r}")
             errs += 1
@@ -159,6 +248,19 @@ def check(path: Path, sents: dict, normalize: bool) -> tuple[int, int, int]:
             if norm(nm) and norm(nm) not in text:
                 print(f"WARN {where} {nm!r} not found verbatim in cited sentences {cited}")
                 warns += 1
+        dw = date_warning(r, " ".join(src[x] for x in cited))
+        if dw:
+            print(f"WARN {where} {dw}")
+            warns += 1
+    eng_ids = Counter(r.get("id") for r in recs if r.get("r") == "eng" and r.get("id"))
+    for k, v in eng_ids.items():
+        if v > 1:
+            print(f"WARN {path.name} eng id {k!r} used {v} times (ids must be unique in the file)")
+            warns += 1
+    for i, r in enumerate(recs):
+        if r.get("e") and r["e"] not in eng_ids:
+            print(f"WARN {path.name} record {i + 1}: e={r['e']!r} names no eng id in the file")
+            warns += 1
     if normalize and not errs:
         order = ["r", "src", "s", "id", "e", "d", "dq", "t", "t_end"]
         with path.open("w") as f:
