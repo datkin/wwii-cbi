@@ -158,15 +158,15 @@ function unitPopup(id, o) {
   <div class="meta"><b>Earlier observations</b><ul>${hist.map(x => `<li>${fmt(x.t)} ${esc(x.pl)} ${x.k !== 'stated' ? '(' + x.k + ')' : ''} <span class="sid">${esc(x.s.join(' '))}</span></li>`).join('')}</ul></div></div>`;
 }
 
-const modKind = {carry: 'carried forward from its last stated position', sector: 'assigned to an area / sector', parent: 're-anchored to its parent formation (the parent moved on)',
+const modKind = {carry: 'carried forward from its last stated position', sector: 'assigned to an area / sector', disposition: 'placed at its recorded sector / position (Singapore island dispositions)', parent: 're-anchored to its parent formation (the parent moved on)',
   advance: 'advanced along its axis from its last position (never ahead of the J front)', landing: 'placed at its landing place', centroid: 'formation drawn at the centroid of its located units'};
 function modPopup(id, g) {
   const u = D.units[id], age = (toMs(T) - toMs(g.at)) / 86400e3, hist = u.obs.filter(x => x.t <= T).slice(-3).reverse();
-  return `<div class="pop"><h4>~ ${esc(u.name)} <span class="badge mod">MODELLED</span></h4><div class="meta">${esc(id)} &middot; ${esc(u.ech)} ${esc(u.type)}</div>
+  return `<div class="pop"><h4>~ ${esc(u.name)} <span class="badge mod">${g.k === 'disposition' ? 'DISPOSITION' : 'MODELLED'}</span></h4><div class="meta">${esc(id)} &middot; ${esc(u.ech)} ${esc(u.type)}</div>
   <div><b>~ ${esc(g.pl)}</b> on ${fmtD(T)} &middot; <span class="inf">${esc(modKind[g.k] || g.k)}</span></div>
   <div class="meta"><b>Basis:</b> ${esc(g.bs)}</div>
   <div class="meta">anchor ${fmt(g.at)} (${age < 1 ? 'today' : age.toFixed(0) + ' d ago'}); area &plusmn;${(g.acc / 1000).toFixed(1)} km; confidence ${g.cf === 'm' ? 'medium' : 'low'}${g.id ? '; record <span class="sid">' + esc(g.id) + '</span>' : ''}.
-  Not an observation: replaced as soon as the unit is stated or ordered somewhere.</div>${quotes(g.s || [])}
+  ${g.k === 'disposition' ? 'A recorded disposition held until a newer one or a stated observation (island_dispositions.csv); the point is read off the 1940s sheet, not an observation of this unit.' : 'Not an observation: replaced as soon as the unit is stated or ordered somewhere.'}</div>${quotes(g.s || [])}
   ${hist.length ? `<div class="meta"><b>Latest observations</b><ul>${hist.map(x => `<li>${fmt(x.t)} ${esc(x.pl)} ${x.k !== 'stated' ? '(' + x.k + ')' : ''}</li>`).join('')}</ul></div>` : ''}</div>`;
 }
 
@@ -324,7 +324,7 @@ function renderCov(day) {
   if (!c) { $('covtxt').textContent = ''; return; }
   const why = Object.entries(c.why || {}).slice(0, 3).map(([k, v]) => `${esc(k)} ${v}`).join(', ');
   $('covtxt').innerHTML = `<b>${fmtD(day)}</b> &middot; units at 18:00 (stated / inferred / <i>modelled</i>) &middot;
-    <b style="color:#1f4fbf">C ${c.stated_C} / ${c.inferred_C} / <i>${c.modelled_C}</i></b> &middot; <b style="color:#c0182b">J ${c.stated_J} / ${c.inferred_J} / <i>${c.modelled_J}</i></b>
+    <b style="color:#1f4fbf">C ${c.stated_C} / ${c.inferred_C} / <i>${c.modelled_C}</i></b>${c.island_disposition_C ? ` <span class="dim">(of which ${c.island_disposition_C} island dispositions, ${c.island_area_C} area centres)</span>` : ''} &middot; <b style="color:#c0182b">J ${c.stated_J} / ${c.inferred_J} / <i>${c.modelled_J}</i></b>
     <span class="dim">(stated &le; 3 d old; observed that day C ${c.today_C} / J ${c.today_J})</span><br>
     <span class="dim">position records dated that day: ${c.records}; used ${c.used}, dropped ${c.dropped}${why ? ' (' + why + ')' : ''}</span>`;
 }

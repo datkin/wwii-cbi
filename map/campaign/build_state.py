@@ -120,6 +120,11 @@ SECT_ASSIGN = [
     ("C_12BDE", "tanglin", 3500, "Command Reserve", ["perc:3114", "prasad:5878", "wig14:256"]),
 ]
 
+# Units that no longer existed as such on the island in February (lost in Johore, amalgamated, or mainland volunteer
+# columns) and so are not given the area-centroid placement; the area table is otherwise a fallback only for units with
+# no island_dispositions.csv row (see load_dispositions).
+SECT_SKIP = {"C_LAYCOL", "C_KROHCOL", "C_BANCOL", "C_22BDE", "C_6BDE", "C_2ESURREY", "C_3SEL", "C_3NS", "C_ANDERSON"}
+
 PART = [
     (r"early hours|very early in the morning|before dawn", 4, 0), (r"first light|dawn|daybreak", 6, 30),
     (r"early morning", 6, 0), (r"late afternoon", 17, 0), (r"afternoon", 15, 0), (r"noon|midday", 12, 0),
@@ -1159,6 +1164,53 @@ class Builder:
             self.sect[uid] = {"ll": [float(p["lat"]), float(p["lon"])], "acc": acc, "area": area, "s": sids, "pl": p["name"]}
             self.cited.update(sids)
         self.has_stated = {u for u, v in self.obs.items() if any(o["k"] == "stated" and not o.get("sub") for o in v)}
+        self.load_dispositions()
+
+    def load_dispositions(self):
+        """island_dispositions.csv (build_dispositions.py): where each unit stood on Singapore island, with dates.
+        Rows are position anchors of kind 'disposition': they beat carry-forward and the area table, a newer stated
+        observation beats them."""
+        self.disp = defaultdict(list)
+        path = os.path.join(HERE, "island_dispositions.csv")
+        if not os.path.exists(path):
+            return
+        for i, r in enumerate(csv.DictReader(open(path)), 2):
+            if r["unit_id"] not in self.R.units:
+                continue
+            r["_t"] = datetime.strptime(r["from_date"], "%Y-%m-%d") + timedelta(hours=12)
+            r["_to"] = datetime.strptime(r["to_date"], "%Y-%m-%d") if r["to_date"] else None
+            r["_row"] = i
+            r["_s"] = [x.strip() for x in r["src"].split(";") if re.match(r"^[a-z0-9]+:\d+$", x.strip())]
+            r["_oob"] = [x.strip() for x in r["src"].split(";") if ":L" in x]
+            self.disp[r["unit_id"]].append(r)
+        for v in self.disp.values():
+            v.sort(key=lambda r: r["from_date"])
+            for r in v:
+                self.cited.update(r["_s"])
+
+    def disp_owner(self, uid, chain):
+        """The unit whose island_dispositions rows apply to uid: itself, else (battalions only; not columns or forces named
+        for a mainland action) the nearest brigade / force / regiment above it. None if neither has rows."""
+        if self.disp.get(uid):
+            return uid
+        if self.R.units[uid]["echelon"] == "bn":
+            up = next((x for x in chain[1:5] if self.R.units[x]["echelon"] in ("bde", "force", "regt")), None)
+            if up and self.disp.get(up):
+                return up
+        return None
+
+    def disp_row(self, uid, chain, d):
+        """(row, owner) valid on day d (a datetime at 12:00), else (None, None): a unit that has rows, none valid
+        today, gets none (and so no area placement either, see has_disp)."""
+        c = self.disp_owner(uid, chain)
+        if not c:
+            return None, None
+        ok = [r for r in self.disp[c] if r["_t"] <= d and (r["_to"] is None or d.date() <= r["_to"].date())]
+        return (ok[-1], c) if ok else (None, None)
+
+    def has_disp(self, uid, chain):
+        return self.disp_owner(uid, chain) is not None
+
 
     def jitter(self, uid, ll, rad):
         """Deterministic small offset so units in one area do not stack."""
@@ -1183,6 +1235,7 @@ class Builder:
         cand = [u for u, v in units.items() if u[0] in "CJ" and not u.endswith("_GEN") and v["type"] in MOD_TYPES
                 and v["echelon"] not in MOD_SKIP_ECH and v["echelon"] not in MOD_SKIP_ECH_LOW]
         segs = defaultdict(list)
+        self.mod_kinds = {}
         counts = {}
         rank = lambda u: MOD_FORM_ECH.get(units[u]["echelon"], 0)
 
@@ -1218,8 +1271,11 @@ class Builder:
                 if o:
                     anchors.append((datetime.strptime(o["t"], "%Y-%m-%dT%H:%M"), "own", o))
                 chain = [uid] + self.org.chain(uid, d)
-                if side == "C" and t >= MOD_SECT_FROM and (t - MOD_SECT_FROM).days <= MOD_SECT_CAP:
-                    hit = next((c for c in chain if c in self.sect), None)
+                drow, dvia = self.disp_row(uid, chain, t) if side == "C" else (None, None)
+                if drow:
+                    anchors.append((drow["_t"], "disp", (drow, dvia)))
+                if side == "C" and t >= MOD_SECT_FROM and (t - MOD_SECT_FROM).days <= MOD_SECT_CAP and not self.has_disp(uid, chain):
+                    hit = next((c for c in chain if c in self.sect), None) if uid not in SECT_SKIP else None
                     if hit:
                         anchors.append((MOD_SECT_FROM, "sect", hit))
                 for lt in sorted(self.landing.get(uid, []), key=lambda x: x[0]):
@@ -1231,16 +1287,27 @@ class Builder:
                 if uid in self.ended and self.ended[uid][0] >= a_t - timedelta(days=1) and self.ended[uid][0] <= t + timedelta(hours=12):
                     continue
                 age = (t - a_t).total_seconds() / 86400
-                if a_k != "sect" and age > MOD_CAP:
+                if a_k not in ("sect", "disp") and age > MOD_CAP:
                     continue
                 if a_k == "own" and uid not in self.has_stated:
                     continue
                 if a_k in ("own",) and side == "C" and t >= ISLAND_FROM and pay["ll"][0] > CAUSEWAY_LAT:
                     continue                       # last seen in Johore before the withdrawal to the island: not carried across it
-                if a_k != "own" and uid not in self.has_stated and ech not in MOD_NOOBS_ECH:
+                if a_k not in ("own", "disp") and uid not in self.has_stated and ech not in MOD_NOOBS_ECH:
                     continue
                 seg = None
-                if a_k == "sect":
+                if a_k == "disp":
+                    row, via = pay
+                    ll = [float(row["lat"]), float(row["lon"])]
+                    if via != uid:
+                        ll = self.jitter(uid, ll, min(float(row["acc_m"]) * 0.4, 1000))
+                    refs = "; ".join(row["_s"] + row["_oob"])
+                    seg = {"ll": ll, "acc": int(float(row["acc_m"])), "k": "disposition", "cf": row["conf"] if row["conf"] in ("h", "m", "l") else "m",
+                           "at": a_t.strftime("%Y-%m-%dT%H:%M"), "pl": row["place"],
+                           "bs": f"{row['basis']} disposition from {row['from_date']}" + (f" to {row['to_date']}" if row["to_date"] else ", held until superseded")
+                                 + (f" (via {units[via]['short']}'s disposition)" if via != uid else "") + f": {row['note']}. Source: {refs}",
+                           "s": row["_s"], "id": f"island_dispositions.csv:{row['_row']}"}
+                elif a_k == "sect":
                     S = self.sect[pay]
                     ll = S["ll"] if pay == uid and rank(uid) else self.jitter(uid, S["ll"], min(S["acc"] * 0.6, 3000))
                     via = "" if pay == uid else f" (via {units[pay]['short']})"
@@ -1311,6 +1378,7 @@ class Builder:
                 else:
                     lst.append(sg)
             counts[d] = (set(placed), set(today))
+            self.mod_kinds[d] = Counter(s["k"] for u, s in today.items() if u[0] == "C" and units[u]["echelon"] not in MOD_SKIP_ECH and s["ll"][0] < CAUSEWAY_LAT and s["ll"][1] > 103.6)
         for uid, lst in segs.items():
             for sg in lst:
                 self.cited.update(sg["s"])
@@ -1406,6 +1474,7 @@ def main():
         per_day[d] = {"placed_C": cur["C"], "placed_J": cur["J"], "today_C": curs["C"], "today_J": curs["J"],
                       "stated_C": kinds["C"]["stated"], "stated_J": kinds["J"]["stated"], "inferred_C": kinds["C"]["inferred"],
                       "inferred_J": kinds["J"]["inferred"], "modelled_C": kinds["C"]["modelled"], "modelled_J": kinds["J"]["modelled"],
+                      "island_disposition_C": B.mod_kinds[d].get("disposition", 0), "island_area_C": B.mod_kinds[d].get("sector", 0),
                       "records": len(rs), "used": len(used), "dropped": len(rs) - len(used),
                       "why": dict(why.most_common(5)),
                       "undated": 0}
