@@ -20,6 +20,8 @@ What is stated and what is not (every element carries a 'k' kind and the record 
   sectors       DERIVED per day: hull of the located units that belong to a formation on that day (oob_timeline)
   force         MODELLED: stated strengths (strength_timeline) else establishment, low/high bands
   loc           line of communication: road distance along an axis from its landing point (J) / to Singapore (C)
+  modelled      k=carry/sector/parent/advance/landing/centroid: a unit with no observation in the last 3 days is placed at its
+                last known / assigned position (see Builder.modelled). Never stated; drawn as a separate layer 'mod'.
 JM-54 / JM-107 clock times are taken as Tokyo time (UTC+9) and shifted -1h30 to Malayan time: an ASSUMPTION,
 low confidence.
 """
@@ -43,6 +45,7 @@ sys.path.insert(0, os.path.join(ROOT, "units"))
 from geo import KL_ANCHORS, PERAK_ANCHORS, Line, MilestoneCount, hav, load_roads, offset  # noqa: E402
 from resolve import Resolver  # noqa: E402
 
+AXES_FILE = os.path.join(HERE, "front_axes.json")
 T0 = datetime(1941, 12, 8, 0, 0)          # slider start
 T1 = datetime(1942, 2, 16, 0, 0)          # slider end (end of 15 Feb)
 SEED0 = datetime(1941, 12, 1)             # records from here on seed positions
@@ -76,6 +79,46 @@ J_KM_DAY = 45.0                           # fastest plausible advance of the Jap
 C_NEAR = 150000                           # the C front must lie within this distance ahead of the J front
 ENTRY = {"trunk": 130000, "kroh": 150000, "kelantan": 40000, "pahang": 40000, "east_coast": 40000, "coast": 60000,
          "kluang": 60000, "singapore": 10 ** 9}
+
+
+# ---- modelled "last known / assigned position" layer
+MOD_CAP = 10                              # days a carry-forward / advance / parent anchor lasts
+MOD_PARENT_KM = 30000                     # metres: the unit's parent has moved this far since the unit's last position -> re-anchor
+MOD_J_KMDAY = 12000                       # metres/day: Japanese advance along an axis between observations (never ahead of the J front)
+MOD_SECT_FROM = datetime(1942, 2, 1)      # ASSUMED effective date of the Singapore island area plan (the despatch passages are undated)
+MOD_SECT_CAP = 8                         # days an area assignment lasts without a newer observation
+MOD_NOOBS_ECH = {"div", "bde", "fortress", "regt", "force", "corps", "grp", "group", "det"}   # may be drawn with no observation of their own
+MOD_FORM_ECH = {"bde": 1, "force": 1, "grp": 1, "group": 1, "fortress": 2, "div": 2, "corps": 3}
+AXN_SHORT = {"trunk": "trunk road", "kroh": "Kroh road", "kelantan": "Kelantan", "pahang": "Pahang", "east_coast": "east coast", "coast": "west coast road", "kluang": "Kluang", "singapore": "Singapore"}
+MOD_TYPES = {"inf", "recce", "mixed", "armour", "mg", "hq", "vol", "cav"}   # combat arms and formation HQs only (no arty, AA, coast, eng, services)
+MOD_SKIP_ECH_LOW = {"coy", "bty", "sqn", "troop"}
+ISLAND_FROM = datetime(1942, 2, 1)        # all Commonwealth troops were on Singapore island from 1 Feb (withdrawal over the Causeway 31 Jan)
+CAUSEWAY_LAT = 1.465
+MOD_SKIP_ECH = {"army", "army_group", "command", "fleet"}
+# Singapore island areas, transcribed from Percival's despatch (perc:3105-3125), Wigmore ch.14 (wig14:248-256) and Prasad
+# (prasad:5857-5878). Area boundaries: Northern = Changi (excl.) to the pipe-line (excl.); Western = pipe-line (incl.) to the
+# Sungei Jurong (excl.); Southern = Sungei Jurong (incl.) to Changi (incl.). "right/centre/left" wording and the place chosen
+# for each (places.csv id) are this build's reading; accuracy is the size of the area. unit, place id, acc_m, area, sentences.
+SECT_ASSIGN = [
+    ("C_18DIV", "seletar", 5000, "Northern Area (right)", ["prasad:5860", "prasad:5863", "wig14:248"]),
+    ("C_54BDE", "seletar", 4000, "Northern Area (right)", ["prasad:5860", "prasad:5863"]),
+    ("C_11DIV", "sembawang", 5000, "Northern Area (left)", ["prasad:5860", "prasad:5864", "wig14:248"]),
+    ("C_15BDE", "naval_base", 4000, "Northern Area (11 Div right)", ["prasad:5864", "prasad:5866"]),
+    ("C_8BDE", "nee_soon", 3500, "Northern Area (11 Div centre)", ["prasad:5864", "prasad:5866"]),
+    ("C_28BDE", "woodlands", 3500, "Northern Area (11 Div left)", ["prasad:5864", "prasad:5866"]),
+    ("C_8AUSDIV", "tengah", 6000, "Western Area", ["prasad:5868", "wig14:250"]),
+    ("C_27AUSBDE", "sungei_kranji", 4000, "Western Area (right)", ["prasad:5868", "prasad:5871"]),
+    ("C_22AUSBDE", "sarimbun", 4000, "Western Area (centre)", ["prasad:5868", "prasad:5871"]),
+    ("C_44BDE", "jurong", 4000, "Western Area (left)", ["prasad:5868", "prasad:5871", "perc:3111", "perc:3113"]),
+    ("C_SINGFORT", "singapore", 6000, "Southern Area", ["prasad:5873", "wig14:252", "perc:3108"]),
+    ("C_1MALAYABDE", "pasir_panjang", 3500, "Southern Area (right)", ["prasad:5873", "prasad:5877"]),
+    ("C_2MALAYABDE", "pengerang", 5000, "Southern Area (left)", ["prasad:5873", "prasad:5877"]),
+    ("C_SSVF", "singapore", 3000, "Southern Area (Singapore Town)", ["prasad:5873", "prasad:5877"]),
+    ("C_COASTDEF", "keppel_harbour", 3000, "Southern Area (fixed defences)", ["perc:3108", "perc:3110"]),
+    ("C_JINDISF", "pengerang", 5000, "Southern Area (Pengerang)", ["perc:3123"]),
+    ("C_2_17DOG", "pulau_tekong", 3000, "Southern Area (Tekong)", ["perc:3124"]),
+    ("C_12BDE", "tanglin", 3500, "Command Reserve", ["perc:3114", "prasad:5878", "wig14:256"]),
+]
 
 PART = [
     (r"early hours|very early in the morning|before dawn", 4, 0), (r"first light|dawn|daybreak", 6, 30),
@@ -574,6 +617,7 @@ class Builder:
         self.long_moves = 0
         self.axes = {}
         self.axdef = {}
+        self.axes_from_file = []
         self.build_axes()
 
     # -- axes
@@ -585,9 +629,20 @@ class Builder:
         for k, (nm, pts) in AXES_DEF.items():
             if pts:
                 defs[k] = pts
+        ext = {}
+        fp = AXES_FILE                                  # optional: traced axes from another job; overrides AXES_DEF per axis
+        if os.path.exists(fp):
+            ext = json.load(open(fp))
+        self.axes_from_file = []
+        self.ax_straight = {}
         for k, pts in defs.items():
+            e = ext.get(k)
+            if isinstance(e, dict) and isinstance(e.get("pts"), list) and len(e["pts"]) >= 2:
+                pts = [tuple(p) for p in e["pts"]]
+                self.axes_from_file.append(k)
+                self.ax_straight[k] = bool(e.get("straight", False))
             self.axes[k] = Line(pts)
-            self.axdef[k] = AXES_DEF[k][0]
+            self.axdef[k] = (e.get("desc") if isinstance(e, dict) and e.get("desc") and k in self.axes_from_file else None) or AXES_DEF[k][0]
 
     # -- helpers
     def sid(self, r):
@@ -942,7 +997,7 @@ class Builder:
                 keys.append(k)
             cum = [round(c) for c in L.ch]
             res[a] = {"name": self.axdef[a], "line": [[round(p[0], 5), round(p[1], 5)] for p in L.pts], "cum": cum,
-                      "len_km": round(L.length / 1000), "keys": keys, "straight": a != "trunk"}
+                      "len_km": round(L.length / 1000), "keys": keys, "straight": self.ax_straight.get(a, a != "trunk"), "from_file": a in self.axes_from_file}
         return res
 
     # -- anchors: stated front lines
@@ -1070,14 +1125,232 @@ class Builder:
                             "modelled": True, "gap": gap, "cutoff": cutoff[:10]})
         return out
 
+    # -- modelled layer: last known / assigned position -----------------------------------------------------------
+    def load_modelled_inputs(self):
+        """Terminal events (a unit stated destroyed / surrendered stops being carried), landings, area table."""
+        self.ended = {}
+        for r in self.recs:
+            if r.get("_day") is None:
+                continue
+            roles = []
+            if r["r"] == "eng" and r.get("out") in ("surrendered", "overrun"):
+                roles = [("def", f"eng out={r['out']}")]
+            elif r["r"] == "loss" and r.get("nq") == "all" and r.get("cat") in ("destroyed", "captured", "killed_or_captured", "dead_or_ineffective"):
+                roles = [("u", f"loss {r['cat']} (all)")]
+            for role, why in roles:
+                for uid, *_ in self.units(r, role):
+                    t = r["_t"]
+                    if uid not in self.ended or t < self.ended[uid][0]:
+                        self.ended[uid] = (t, why, r["_id"], self.sid(r))
+        self.landing = defaultdict(list)
+        for r in csv.DictReader(open(os.path.join(ROOT, "units", "landings.csv"))):
+            if not re.match(r"^\d{4}-\d\d-\d\d$", r["land_date"] or "") or r["unit_id"] not in self.R.units:
+                continue
+            for nm in re.sub(r"\(.*?\)", "", r["landing_place"]).split(";"):
+                nm = nm.strip()
+                m = self.P.map.get(nm)
+                if m and m["lat"]:
+                    self.landing[r["unit_id"]].append((datetime.strptime(r["land_date"], "%Y-%m-%d") + timedelta(hours=6), nm,
+                                                       [float(m["lat"]), float(m["lon"])], max(int(float(m["acc_m"] or 3000)), 3000), r["src"], r["conf"]))
+                    break
+        self.sect = {}
+        for uid, pid, acc, area, sids in SECT_ASSIGN:
+            p = self.P.pl[pid]
+            self.sect[uid] = {"ll": [float(p["lat"]), float(p["lon"])], "acc": acc, "area": area, "s": sids, "pl": p["name"]}
+            self.cited.update(sids)
+        self.has_stated = {u for u, v in self.obs.items() if any(o["k"] == "stated" and not o.get("sub") for o in v)}
+
+    def jitter(self, uid, ll, rad):
+        """Deterministic small offset so units in one area do not stack."""
+        h = int.from_bytes(__import__("hashlib").md5(uid.encode()).digest()[:4], "big")
+        return offset(ll, (h % 3600) / 10.0, rad * (0.3 + 0.7 * ((h >> 12) % 1000) / 1000.0))
+
+    def jfront(self, a, ts, fkeys):
+        j = None
+        for k in fkeys.get(a, []):
+            if k["t"] > ts:
+                break
+            j = k.get("j")
+        return j
+
+    def modelled(self, fkeys):
+        """MODELLED positions for units with no observation in the last 3 days. Daily, evaluated at 12:00. Priority by
+        anchor time (latest wins): own observation (carry-forward; re-anchored to the parent if the parent moved > 30 km;
+        advanced along its axis for the Japanese, never ahead of the J front), area assignment (SECT_ASSIGN, from
+        1 Feb 1942, assumed date), landing (landings.csv). Units with no stated observation are drawn only as formations."""
+        self.load_modelled_inputs()
+        units = self.R.units
+        cand = [u for u, v in units.items() if u[0] in "CJ" and not u.endswith("_GEN") and v["type"] in MOD_TYPES
+                and v["echelon"] not in MOD_SKIP_ECH and v["echelon"] not in MOD_SKIP_ECH_LOW]
+        segs = defaultdict(list)
+        counts = {}
+        rank = lambda u: MOD_FORM_ECH.get(units[u]["echelon"], 0)
+
+        def own_obs(uid, ts):
+            best = None
+            for o in self.obs.get(uid, []):
+                if o["t"] > ts:
+                    break
+                if o["r"] != "mv_from" and not o.get("jump") and not o.get("sub") and o["k"] == "stated":
+                    best = o
+            return best
+
+        def recent(uid, ts, days=5):
+            o = own_obs(uid, ts)
+            return o if o and o["t"] >= (datetime.strptime(ts, "%Y-%m-%dT%H:%M") - timedelta(days=days)).strftime("%Y-%m-%dT%H:%M") else None
+
+        for day in DAYS:
+            d = day.strftime("%Y-%m-%d")
+            t = day.replace(hour=12)
+            ts, te = t.strftime("%Y-%m-%dT%H:%M"), day.replace(hour=23, minute=59).strftime("%Y-%m-%dT%H:%M")
+            placed = {}
+            for uid in self.obs:
+                o, _ = self.position(uid, day.replace(hour=23, minute=59), parent_fallback=False)
+                if o:
+                    placed[uid] = o["ll"]
+            today = {}
+            for uid in cand:
+                if uid in placed:
+                    continue
+                typ, ech, side = units[uid]["type"], units[uid]["echelon"], uid[0]
+                o = own_obs(uid, te)
+                anchors = []                       # (anchor time, kind, payload)
+                if o:
+                    anchors.append((datetime.strptime(o["t"], "%Y-%m-%dT%H:%M"), "own", o))
+                chain = [uid] + self.org.chain(uid, d)
+                if side == "C" and t >= MOD_SECT_FROM and (t - MOD_SECT_FROM).days <= MOD_SECT_CAP:
+                    hit = next((c for c in chain if c in self.sect), None)
+                    if hit:
+                        anchors.append((MOD_SECT_FROM, "sect", hit))
+                for lt in sorted(self.landing.get(uid, []), key=lambda x: x[0]):
+                    if lt[0] <= t:
+                        anchors.append((lt[0], "land", lt))
+                if not anchors:
+                    continue
+                a_t, a_k, pay = max(anchors, key=lambda x: x[0])
+                if uid in self.ended and self.ended[uid][0] >= a_t - timedelta(days=1) and self.ended[uid][0] <= t + timedelta(hours=12):
+                    continue
+                age = (t - a_t).total_seconds() / 86400
+                if a_k != "sect" and age > MOD_CAP:
+                    continue
+                if a_k == "own" and uid not in self.has_stated:
+                    continue
+                if a_k in ("own",) and side == "C" and t >= ISLAND_FROM and pay["ll"][0] > CAUSEWAY_LAT:
+                    continue                       # last seen in Johore before the withdrawal to the island: not carried across it
+                if a_k != "own" and uid not in self.has_stated and ech not in MOD_NOOBS_ECH:
+                    continue
+                seg = None
+                if a_k == "sect":
+                    S = self.sect[pay]
+                    ll = S["ll"] if pay == uid and rank(uid) else self.jitter(uid, S["ll"], min(S["acc"] * 0.6, 3000))
+                    via = "" if pay == uid else f" (via {units[pay]['short']})"
+                    seg = {"ll": ll, "acc": S["acc"], "k": "sector", "cf": "m", "at": a_t.strftime("%Y-%m-%dT%H:%M"), "pl": S["pl"],
+                           "bs": f"assigned to {S['area']}{via}, placed at {S['pl']}; effective 1 Feb 1942 (ASSUMED date: the despatch passages are undated)",
+                           "s": S["s"], "id": ""}
+                elif a_k == "land":
+                    seg = {"ll": pay[2], "acc": pay[3], "k": "landing", "cf": "m", "at": a_t.strftime("%Y-%m-%dT%H:%M"), "pl": pay[1],
+                           "bs": f"landed at {pay[1]} on {a_t:%d %b %Y} (units/landings.csv, {pay[4]}); no newer observation", "s": [], "id": "landings.csv"}
+                    if side == "J":
+                        seg = self.advance(uid, seg, a_t, t, fkeys) or seg
+                else:   # own observation
+                    o = pay
+                    seg = {"ll": o["ll"], "acc": max(o["acc"], 1500), "k": "carry", "cf": "m", "at": o["t"], "pl": o["pl"],
+                           "bs": f"last stated position {o['pl']} ({o['t'][:10]}), carried forward with no newer observation",
+                           "s": o["s"], "id": o["id"]}
+                    # the parent formation has moved on: re-anchor to the parent
+                    for p in chain[1:4]:
+                        if units[p]["echelon"] in ("corps", "army", "command", "army_group"):
+                            break
+                        po = recent(p, te)
+                        if po:
+                            pt = None
+                            for q in self.obs.get(p, []):
+                                if q["k"] == "stated" and not q.get("jump") and q["r"] != "mv_from" \
+                                        and abs((datetime.strptime(q["t"], "%Y-%m-%dT%H:%M") - datetime.strptime(o["t"], "%Y-%m-%dT%H:%M")).total_seconds()) <= 3 * 86400:
+                                    pt = q
+                            ref = pt["ll"] if pt else o["ll"]
+                            if po["t"] > o["t"] and hav(ref, po["ll"]) > MOD_PARENT_KM:
+                                seg = {"ll": self.jitter(uid, po["ll"], 2500), "acc": max(po["acc"], 3000) + 5000, "k": "parent", "cf": "l",
+                                       "at": po["t"], "pl": po["pl"],
+                                       "bs": f"parent {units[p]['short']} moved {hav(ref, po['ll']) / 1000:.0f} km since this unit's last position ({o['pl']}, {o['t'][:10]}); "
+                                             f"re-anchored to the parent at {po['pl']} ({po['t'][:10]})", "s": po["s"], "id": po["id"]}
+                                break
+                    if seg["k"] == "carry" and side == "J" and o["acc"] <= FRONT_ACC:
+                        seg = self.advance(uid, seg, a_t, t, fkeys, o) or seg
+                today[uid] = seg
+            # formations with nothing of their own: centroid of the located units below them
+            allpos = dict(placed)
+            allpos.update({u: s["ll"] for u, s in today.items()})
+            kids = defaultdict(list)
+            for u, ll in allpos.items():
+                for anc in self.org.chain(u, d):
+                    kids[anc].append(u)
+            for f in sorted([u for u in cand if rank(u) and u not in allpos], key=rank):
+                pts = [allpos[k] for k in kids.get(f, []) if k in allpos]
+                if not pts:
+                    continue
+                med = (statistics.median(p[0] for p in pts), statistics.median(p[1] for p in pts))
+                pts = [p for p in pts if hav(p, med) <= SECT_TRIM]
+                if not pts or (len(pts) < 2 and f[0] == "C"):
+                    continue
+                c = (sum(p[0] for p in pts) / len(pts), sum(p[1] for p in pts) / len(pts))
+                span = max(hav(c, p) for p in pts)
+                if f in self.ended and self.ended[f][0] <= t:
+                    continue
+                today[f] = {"ll": [round(c[0], 5), round(c[1], 5)], "acc": max(3000, round(span)), "k": "centroid", "cf": "l", "at": ts, "pl": "centroid of its units",
+                            "bs": f"no observation of its own; centroid of {len(pts)} located units below it (oob_timeline, {d}), spread {span / 1000:.0f} km", "s": [], "id": ""}
+                allpos[f] = today[f]["ll"]
+            for uid, sg in today.items():
+                sg = dict(sg, ll=[round(sg["ll"][0], 5), round(sg["ll"][1], 5)], d0=d, d1=d)
+                lst = segs[uid]
+                prev = lst[-1] if lst else None
+                same = prev and prev["k"] == sg["k"] and prev["ll"] == sg["ll"] and prev["at"] == sg["at"] and prev["bs"] == sg["bs"] \
+                    and (datetime.strptime(d, "%Y-%m-%d") - datetime.strptime(prev["d1"], "%Y-%m-%d")).days == 1
+                if same:
+                    prev["d1"] = d
+                else:
+                    lst.append(sg)
+            counts[d] = (set(placed), set(today))
+        for uid, lst in segs.items():
+            for sg in lst:
+                self.cited.update(sg["s"])
+        self.mod_counts = counts
+        return segs
+
+    def advance(self, uid, seg, a_t, t, fkeys, o=None):
+        """Japanese unit with no newer observation: moved along its axis at MOD_J_KMDAY, never ahead of the J front."""
+        u = self.R.units[uid]
+        if u["type"] in FRONT_EXCL_TYPES or u["echelon"] in FRONT_EXCL_ECH:
+            return None
+        ax = self.axis_of(seg["ll"])
+        if not ax:
+            return None
+        a, dd, c = ax
+        jf = self.jfront(a, t.strftime("%Y-%m-%dT%H:%M"), fkeys)
+        if not jf or jf["ch"] <= c + 2000:
+            return None
+        days = max((t - a_t).total_seconds() / 86400, 0)
+        nc = min(jf["ch"], c + MOD_J_KMDAY * days)
+        if nc <= c + 1500:
+            return None
+        L = self.axes[a]
+        p = L.at(nc)
+        capped = nc >= jf["ch"] - 1
+        return dict(seg, ll=[p[0], p[1]], acc=6000, k="advance", cf="l", pl=f"on the {AXN_SHORT.get(a, a)} axis",
+                    bs=f"last position {seg['pl']} ({a_t:%d %b}); advanced {(nc - c) / 1000:.0f} km along the {AXN_SHORT.get(a, a)} axis at {MOD_J_KMDAY // 1000} km/day"
+                       f"{', stopped at the J front (' + jf['at'] + ')' if capped else ''}; no newer observation")
+
 
 def main():
+    global AXES_FILE
     ap = argparse.ArgumentParser()
     ap.add_argument("files", nargs="*")
     ap.add_argument("--seg", default=os.path.join(ROOT, "extract", "full", "seg"))
     ap.add_argument("--out", default=os.path.join(HERE, "campaign.json"))
+    ap.add_argument("--axes", default=AXES_FILE, help="front_axes.json: {axis_id: {desc, pts: [[lat, lon], ...]}} overriding AXES_DEF per axis (optional)")
     ap.add_argument("--sents", default=os.path.join(HERE, "sentences.json"))
     a = ap.parse_args()
+    AXES_FILE = a.axes
     pats = a.files or [os.path.join(ROOT, "extract", "runs", "sonnet-v0.3-full", "*.jsonl")]
     files = [f for g in pats for f in sorted(glob.glob(g))]
     recs = load_records(files)
@@ -1093,6 +1366,7 @@ def main():
     force = B.force(fkeys)
     sectors = B.sectors()
     anchors = B.anchors()
+    mod = B.modelled(fkeys)
 
     U = {}
     for uid, obs in B.obs.items():
@@ -1100,6 +1374,12 @@ def main():
         keep = [o for o in obs if o["r"] != "mv_from" or True]
         U[uid] = {"sd": u["side"], "short": u["short"], "name": u["name"], "ech": u["echelon"], "type": u["type"],
                   "parent": u["parent"], "obs": keep}
+
+    for uid in mod:
+        if uid not in U:
+            u = B.R.units[uid]
+            U[uid] = {"sd": u["side"], "short": u["short"], "name": u["name"], "ech": u["echelon"], "type": u["type"],
+                      "parent": u["parent"], "obs": []}
 
     # coverage per day: records dated that day (position-bearing types), used / dropped by reason; units placed at 18:00
     per_day = {}
@@ -1112,13 +1392,20 @@ def main():
         t = day.replace(hour=18)
         cur = {"C": 0, "J": 0}
         curs = {"C": 0, "J": 0}
+        kinds = {s: {"stated": 0, "inferred": 0, "modelled": 0} for s in "CJ"}
         for u in B.obs:
             o, via = B.position(u, t, parent_fallback=False)
             if o:
                 cur[u[0]] += 1
+                kinds[u[0]]["stated" if o["k"] == "stated" else "inferred"] += 1
                 if o["t"][:10] == d:
                     curs[u[0]] += 1
+        for u in B.mod_counts[d][1]:
+            if u not in B.obs or B.position(u, t, parent_fallback=False)[0] is None:
+                kinds[u[0]]["modelled"] += 1
         per_day[d] = {"placed_C": cur["C"], "placed_J": cur["J"], "today_C": curs["C"], "today_J": curs["J"],
+                      "stated_C": kinds["C"]["stated"], "stated_J": kinds["J"]["stated"], "inferred_C": kinds["C"]["inferred"],
+                      "inferred_J": kinds["J"]["inferred"], "modelled_C": kinds["C"]["modelled"], "modelled_J": kinds["J"]["modelled"],
                       "records": len(rs), "used": len(used), "dropped": len(rs) - len(used),
                       "why": dict(why.most_common(5)),
                       "undated": 0}
@@ -1138,7 +1425,7 @@ def main():
         "dropped_by_reason": dict(Counter(r.get("_why", "no placement") for r in window if is_candidate(r) and not r.get("_used")).most_common()),
         "generic_places_resolved_from_context": B.P.ctx_ok, "generic_places_dropped": B.P.ctx_fail,
         "relative_unit_places_resolved": B.rel_ok, "g_day_fixed": dstats["g_fixed"], "g_day_checked": dstats["g_checked"],
-        "jump_flags": B.n_jump, "sector_hulls_skipped_too_wide": B.sect_wide, "j_front_obs_rejected_speed_limit": dict(B.j_rejected), "units_with_positions": len(B.obs), "observations": sum(len(v) for v in B.obs.values()),
+        "jump_flags": B.n_jump, "axes_from_front_axes_json": B.axes_from_file, "modelled_units": len(mod), "modelled_unit_days": sum((datetime.strptime(g["d1"], "%Y-%m-%d") - datetime.strptime(g["d0"], "%Y-%m-%d")).days + 1 for v in mod.values() for g in v), "sector_hulls_skipped_too_wide": B.sect_wide, "j_front_obs_rejected_speed_limit": dict(B.j_rejected), "units_with_positions": len(B.obs), "observations": sum(len(v) for v in B.obs.values()),
         "observations_stated": sum(1 for v in B.obs.values() for o in v if o["k"] == "stated"),
         "observations_order": sum(1 for v in B.obs.values() for o in v if o["k"] == "order"),
         "observations_relative": sum(1 for v in B.obs.values() for o in v if o["k"] == "rel"),
@@ -1157,12 +1444,13 @@ def main():
                      f"Undated records inherit the date of the preceding dated record in the same source if within {UNDATED_GAP} sentences; otherwise they are left out.",
                      "Kirby OCR days with a garbled digit ('gth': 3, 4 or 9) are re-read against the neighbouring dated records; changed ones are flagged g_fixed.",
                      f"Places vaguer than {MAX_ACC // 1000} km are not used; fronts and force windows use only places within {FRONT_ACC // 1000} km. 'The bridge', 'the town' etc. are read from the cited sentences (accuracy 2.5 km) or dropped.",
+                     "MODELLED layer (hollow dotted rings, labels with '~'): a unit with no observation in the last 3 days is shown at its last known position (up to 10 days), at its parent's position if the parent has moved more than 30 km, at its Singapore island area from 1 Feb 1942 (assumed date), or at its landing place; Japanese units advance along their axis at 12 km/day, never ahead of the J front. Stated and order-inferred positions always win.",
                      f"A position that implies more than {JUMP_KM_DAY:.0f} km/day against the unit's other positions is flagged (orange ring) and kept out of fronts and force windows, not deleted.",
                      "Fronts are derived, not stated; axes are straight segments between towns except Tapah-Labis (traced road).",
                      "Command sectors are hulls of the located units of a formation on that day (parents by date from oob_timeline.csv); they are not stated boundaries.",
                      "Force ratios are MODELLED: stated strengths (+-15%) from strength_timeline.csv, else establishment (60-100%).",
                  ]},
-        "units": U, "moves": moves, "fronts": fr, "anchors": anchors, "sectors": sectors, "force": force,
+        "units": U, "mod": mod, "moves": moves, "fronts": fr, "anchors": anchors, "sectors": sectors, "force": force,
         "force_doc": "MODELLED. Units within %d km of an axis and %d km of the contact point (J front, else C front) at 18:00 "
                      "each day, using each unit's latest position up to 3 days old (or its parent's that day). Infantry, cavalry, "
                      "armoured-car and mixed detachments only; tanks counted separately. Commonwealth units more than 2 km behind "

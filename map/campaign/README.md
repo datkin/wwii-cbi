@@ -34,7 +34,13 @@ URL parameters: `?t=1942-01-07T08:30`, `&view=lat,lon,zoom`, `&panel=open`, `&fo
 ## Layers
 
 - **Units.** Blue Commonwealth, red Japanese, size by echelon. Latest position no older than 3 days (selectable up to 14); fades after 12 h and 36 h; label suffix "(2d)" is the age. Dashed hollow dot = inferred (order or relative place); orange ring = contradicts the unit's chronology. At low zoom only larger echelons are drawn and labels are placed greedily from the largest echelon down, skipping overlaps.
-- **Fronts.** Derived per axis. Axes are traced roads where one exists (Tapah - Labis) and straight segments between towns elsewhere, labelled as such in the popup:
+- **Modelled positions** (checkbox "MODELLED", on by default). A unit with no stated or order-inferred position in the last 3 days is drawn as a hollow dotted ring, grey "~" label, popup badge MODELLED with its basis. Stated and inferred positions always win; the ring disappears as soon as the unit is observed. Rules, in order of anchor time (latest wins):
+  1. **Carry-forward** from the last stated position, up to 10 days (label shows age). If the nearest parent in `oob_timeline.csv` (by date) has a newer stated position more than 30 km from where it was at the unit's last position, the unit is re-anchored to the parent (kind `parent`, low confidence, +5 km). Stopped by a stated loss of all / `eng` out = surrendered or overrun (`ended`). Commonwealth units last seen in Johore are not carried past 31 Jan across the Causeway.
+  2. **Area assignment**: `SECT_ASSIGN` in `build_state.py` (Northern / Western / Southern Area and Command Reserve; right/centre/left readings and place ids are this build's, from perc:3105-3125, wig14:248-256, prasad:5857-5878) places each formation and its descendants (oob_timeline) at the area's place with acc_m = area size and a small deterministic jitter, from **1 Feb 1942 (assumed: the despatch passages are undated)** for 8 days, or until a newer stated position. Johore forces (Westforce etc.) are carried at their stated place; children are not inherited.
+  3. **Japanese**: `units/landings.csv` places units at their landing place from `land_date`; a Japanese unit with no newer observation advances along its axis at 12 km/day, never ahead of the J front (kind `advance`, low confidence).
+  4. **Who is drawn**: only combat arms and formation HQs (no artillery, AA, coast, engineers, services; no company/battery). Battalion-level units only if they have at least one stated position in the campaign; units with none are drawn only as div / bde / fortress / regt / force (landing or area table) or as a **centroid** of their located subordinates (J: one is enough, C: two).
+  The coverage readout (top left) splits units at 18:00 into stated / inferred / modelled per side.
+- **Fronts.** Derived per axis. Axes are traced roads where one exists (Tapah - Labis) and straight segments between towns elsewhere, labelled as such in the popup. If `front_axes.json` exists (`{"<axis_id>": {"desc": str, "pts": [[lat, lon], ...], "straight": bool?}}`, ids as below) its `pts`/`desc` replace `AXES_DEF` for those axes (`--axes path` overrides the file); a missing or partial file falls back to `AXES_DEF`:
 
   | axis | course |
   |---|---|
@@ -63,7 +69,7 @@ URL parameters: `?t=1942-01-07T08:30`, `&view=lat,lon,zoom`, `&panel=open`, `&fo
   |---|---|---|
   | 8-31 Dec | 20 (7-35) | 4 (2-7) |
   | 1-31 Jan | 31 (20-54) | 6 (2-9) |
-  | 1-8 Feb | 4 (1-14) | 3 (0-8) |
+  | 1-8 Feb | 4 (1-14) | 2 (0-8) |
   | 9-15 Feb | 46 (26-64) | 5 (2-7) |
 
 - Main drop reasons: no unit resolved 807, no place named 635, vague place 550 + 421, mv without destination 450, place not in gazetteer 412 + not in place_map 205, milestone on another road 161, unit name in place slot 77, order destination too far 76, generic place with no context 47. Generic places read from context: 173. Kirby `g` days checked 82, re-read 8. 132 positions flagged by the chronology check.
@@ -71,7 +77,8 @@ URL parameters: `?t=1942-01-07T08:30`, `&view=lat,lon,zoom`, `&panel=open`, `&fo
 ## Known gaps and caveats
 
 - **Japanese side is thin**: 2-9 units placed per day against 20-60 Commonwealth, from JM-54 (names such as "Takumi Detachment" and sea areas often do not resolve) and from Commonwealth accounts that mostly say "the Japanese". Fronts lean on generic `J_GEN` observations, and force ratios put one or two Japanese regiments against many Commonwealth battalions: indicative only.
-- **1-8 Feb gap**: few records are dated in the lull, and positions expire after 3 days, so units placed on 31 Jan vanish by 3 Feb. Use the 7- or 14-day age option to see last-known positions.
+  Stated + inferred only (the table above). With the modelled layer, 1-8 Feb shows C 4 stated + about 63 modelled (mean; 53-65), J 2 stated + about 8 modelled.
+- **1-8 Feb gap**: few records are dated in the lull, so stated positions expire after 3 days; the gap is filled by the modelled layer (area table from an assumed 1 Feb date; Japanese from carry/advance). Modelled units sit at area centres, not at their real dispositions. The Japanese 5th, 18th and Guards Divisions appear only if they had a stated position within 10 days (Kluang / Johore Bahru / Tebrau on 30-31 Jan).
 - **Generic "the Japanese" observations can be wrong**: the speed limit removes jumps but not a plausible-looking wrong place. Bombardment records no longer place the attacker (a 5 Feb shelling of Government House had put the J front in Singapore).
 - **Straight-segment axes** put a front bar at the nearest point of a straight line, not on the road. Axes within 15 km share observations, so one observation can set fronts on two axes (Kuantan on `pahang` and `east_coast`).
 - **place_map.csv** was built from fewer batches than the full run: 205 place strings are "not in place_map" until `build_places.py` is re-run; 412 more are unknown places (see GAZETTEER_REPORT.md). `modern_ref` coordinates there are unchecked against the HIND sheet.
@@ -91,6 +98,7 @@ URL parameters: `?t=1942-01-07T08:30`, `&view=lat,lon,zoom`, `&panel=open`, `&fo
 | `front_anchors.csv` | hand-read stated front lines (id, date, side, order, place, lat/lon, acc_m, sentence ids) |
 | `index.html` | the viewer (Leaflet 1.9.4 from cdnjs) |
 | `places.csv`, `place_map.csv`, `build_places.py`, `places_seed.csv`, `place_alias.csv`, `place_fix.csv`, `GAZETTEER_REPORT.md` | gazetteer for the full run (method notes in `report_notes.md`; `fetch_wiki.py` refreshes `wiki_cache.json`) |
+| `front_axes.json` (optional) | traced axes from another job, read by `build_state.py` if present |
 | `roads.json`, `roads_waypoints.json`, `trace_roads.py`, `geo.py`, `milestones.csv` | trunk road traced on the HIND tiles, chainage and milestone helpers |
 | `gazetteer.csv`, `build_gazetteer.py` | prototype gazetteer; fallback only |
 | `dist/` | `index.html`, `campaign.json`, `sentences.json`, `tilepack.json`; `tp_*.webp` are not committed (rebuild with `map/pack_tiles.py`) |
