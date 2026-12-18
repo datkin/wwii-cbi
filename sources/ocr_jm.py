@@ -9,7 +9,7 @@ Writes cache/jm_ocr/<vol>/<page>.txt and a small preview PNG cache/jm_png/<vol>/
 Usage: python3 sources/ocr_jm.py [VOL ...]   (default: all under cache/jm_tif)
 Unpack first: git archive origin/monographs-raw sources/raw/japanese-monographs | tar -x -C cache/jm_tif --strip-components=3
 """
-import subprocess, sys
+import os, subprocess, sys
 from concurrent.futures import ProcessPoolExecutor
 from pathlib import Path
 from PIL import Image, ImageFilter
@@ -26,15 +26,21 @@ def one(tif: Path):
     im = im.resize((im.width // 2, im.height // 2), Image.LANCZOS)
     (PNG / vol).mkdir(parents=True, exist_ok=True)
     im.save(PNG / vol / f"{page}.png", optimize=True)
-    txt = subprocess.run(["tesseract", str(PNG / vol / f"{page}.png"), "-", "--psm", "6"],
-                         capture_output=True, text=True).stdout
+    # One OpenMP thread per tesseract: several multi-threaded tesseracts on a few cores spin for many minutes.
+    try:
+        txt = subprocess.run(["tesseract", str(PNG / vol / f"{page}.png"), "-", "--psm", "6"],
+                             capture_output=True, text=True, timeout=300,
+                             env={**os.environ, "OMP_THREAD_LIMIT": "1"}).stdout
+    except subprocess.TimeoutExpired:
+        print(f"timeout {vol}/{page}", flush=True)
+        return 0
     out.parent.mkdir(parents=True, exist_ok=True)
     out.write_text(txt)
     return 1
 
 def main():
     vols = sys.argv[1:] or sorted(p.name for p in TIF.iterdir() if p.is_dir())
-    tifs = sorted(t for v in vols for t in (TIF / v).glob("*.tif"))
+    tifs = sorted((t for v in vols for t in (TIF / v).glob("*.tif")), key=lambda t: (vols.index(t.parent.name), t.name))
     done = 0
     with ProcessPoolExecutor() as ex:
         for i, n in enumerate(ex.map(one, tifs, chunksize=2), 1):
