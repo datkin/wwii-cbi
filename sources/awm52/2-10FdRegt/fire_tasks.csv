@@ -1,0 +1,89 @@
+date,time_local,battery,troop,guns,target,grid_ref,task_type,rounds,ammo_type,observed_effect,supported_unit,page,conf
+1941-12-10,1600,19,,,targets to sea (registration of zones),,registration,,,"""very satisfactory, the accuracy of the survey of targets being proved""; No.3 gun A Tp then out of action (air recuperator)",22 Aus Bde,dec-p48,high
+1941-12-11,,20,D,,targets to sea (registration of zones),,registration,,,,22 Aus Bde,dec-p50,high
+1941-12-11,1220,20,C,,edge of jungle and padi fields S of Artillery Hill OP,,registration,,,observed by CO and 2 i/c,22 Aus Bde,dec-p50,high
+1941-12-12,,19,B,,certain targets in Mayang Estate,,registration,,smoke and HE,"CRA ""pleased at good results of shooting""",22 Aus Bde,dec-p50-51,high
+1941-12-12,,20,D,,navigation leads at mouth of Mersing R. (shot by B Tp 19 Bty OP),,registration,a few,,,22 Aus Bde,dec-p51,high
+1941-12-18,,19,,,zones,,registration,40,28 shrapnel + 12 HE LP 101E,,22 Aus Bde,dec-p52,high
+1941-12-19,,X (60),E,,zones,,registration,12,HE 106E (4.5 how),,22 Aus Bde,dec-p52-53,high
+1941-12-19,,X (60),F,,zones,,registration,10,HE 106E (4.5 how),,22 Aus Bde,dec-p53,high
+1941-12-21,,20,D,,zones,,registration,20,HE 106E (4.5 how),,22 Aus Bde,dec-p53-54,high
+1941-12-22,,19,,,zones (further registration),,registration,7,HE LP 101E,,22 Aus Bde,dec-p54,high
+1941-12-26,,19,,,open-sight shoot,,other,,,"""successful""",,dec-p56,high
+1941-12-27,,19,,,open-sight shoot,,other,22,shrapnel,"""satisfactory results""",,dec-p57,high
+1941-12-30,,19,,,open-sight shoot,,other,,,,,dec-p57,high
+1942-01-09,,60,E;F,8,calibration on issue of 25-pdrs (splash point method),,registration,,,calibration completed same day,,2,high
+1942-01-10,,20,C,4,calibration of new 25-pdrs,,registration,,,,,2,high
+1942-01-11,,20,D,4,calibration of new 25-pdrs,,registration,,,,,2,high
+1942-01-12,,19,A;B,8,calibration of new 25-pdrs,,registration,,,calibration completed,,2,high
+1942-01-21,1215,19,A,4,"area between Mersing-Endau Rd and the coast, approx Lalang Hill (Bde call)",,concentration,,,"""immediate effect""; covering fire enabled withdrawal of 2/20 outpost pl S of Mersing R.",2/20 Bn,4,med
+1942-01-21,1300,19,B,4,enemy pl advancing down road; observed fire from Gibbett Hill (Lt Schulte),,concentration,,,"pl ""appeared to suffer 50% casualties"" and withdrew (claim)",2/20 Bn,4,med
+1942-01-21,,19,,,2 enemy MGs beside Mersing-Endau Rd; enemy OP on Lalang Hill (observed from Gibbett Hill),,other,,,"2 MGs ""demolished""; OP neutralised (claim)",2/20 Bn,4,med
+1942-01-21,night 21/22,19,,,harassing tasks at irregular periods,,harassing,,,"""later reports ... through Jap Officers"" of heavy casualties (hearsay claim)",2/20 Bn,4,low
+1942-01-22,,19,,,observed targets; surveyed targets in Mayang Estate on Bde request,,concentration,,,fire interrupted while enemy aircraft overhead; guns never spotted,22 Aus Bde,6,med
+1942-01-22,night 22/23,19,,,harassing N of Mersing R.,,harassing,,,,2/20 Bn,6,med
+1942-01-23,,20,D,4,"Lalang Hill, where enemy setting up mortar or light inf gun (predicted fire)",,concentration,,,,2/20 Bn,6,med
+1942-01-23,,19,,,observed targets and area tasks on Bde request,,concentration,,,,22 Aus Bde,6,med
+1942-01-24,1115,20,,,enemy mortars,,counter-battery,,,"""with success""",2/20 Bn,6,med
+1942-01-24,,19,,,observed fire and infantry tasks,,concentration,,,,2/20 Bn,6,med
+1942-01-25,,20,,,enemy mortars and OPs (observed from both OPs; 2/20 tasks),,counter-battery,,,"mortars silenced, OPs neutralised (claim)",2/20 Bn,8,med
+1942-01-26,,20,,,observed targets and 2/20 tasks,,concentration,,,enemy had not crossed Mersing R.,2/20 Bn,8,med
+1942-01-27,0310,20;60,C;D;E;F,16,"prepared barrage: 60 Bty concentration 0-4 min then lifts; 20 Bty lines a-i 0-17 min; 60 Bty lines a-g 17-31 min, northward along Mersing-Jemaluang Rd, Nithsdale-Joo Lye","E 483580-484225 N 335748-338000 (yd co-ords, Malaya 1-inch; trace pp.67-69)",DF/SOS,"~900 (""Task (approx. 900 rds)"")",HE 119 without cap,"""heavy casualties to enemy"", verified by CO 2/18 (claim); called via FOO Lt Hardie on Hill 167 (""Blitz Fire"", 60 Bty log)",2/18 Bn,"10, 55, 67-69",med
+1942-01-27,~0630,20;60,,,"southern half of barrage repeated after first light (60 Bty opened 0630 when FOO Hardie ""in trouble"")",,DF/SOS,,HE,"""further heavy casualties"" (claim)",2/18 Bn,"10, 55",med
+1942-01-27,0700-1500,20;60,,,further tasks for Bde HQ and 2/18; all ammunition that could not be carried fired on tasks before the move,,concentration,,HE,,2/18 Bn,10,med
+1942-01-27,afternoon,20,C,4,covering fire for withdrawal of F Tp 60 Bty,,other,,,,60 Bty,55,med
+1942-01-27,1930,20,C,2,covering fire by one section while the other withdrew from 67 MP,,other,,,,22 Aus Bde,10,med
+1942-01-30,,2/10 Fd Regt + 88 Fd Regt,,,"Causeway bridgehead plan: fire N of line E on Bde order, fixed barrage outside line F, drop to inner line G (~200 yd radius from N end of Causeway)",,DF/SOS,0,,"not fired: ""Artillery fire was not required""; large dumps at each troop removed 2 Feb",22 Aus Bde (Taylor); Argylls inner bridgehead,"12-14, 18",high
+1942-01-31,,60,F,4,registered target on N side of Causeway; then one rd GF every hour,745252 (F Tp),harassing,~1 per hr,,,2/30 Bn,56,high
+1942-01-31,,20;60,,,prominent buildings in Johore Bahru where enemy activity noted,,harassing,,,,27 Aus Bde,14,med
+1942-02-01,,60,,,DF tasks 1 (N end of Causeway) and 2 (mouth of S. Mandai),,registration,,,"tasks: 1 troop each, 2 min rapid + 3 min normal; call by phone or 4 red Verey lights",2/30 Bn,16,high
+1942-02-01,,20,,,DF task 3 (end of Kranji Pier); task 4 (mouth of S. Kranji) not registered (boom and mines),,registration,,,,2/26 Bn,16,high
+1942-02-01,,20;60,,,observed targets in Johore Bahru; harassing at night (roving sections),,harassing,"~600 (""Appx. 600[?] rounds ... preceding 24 hrs"")",,,27 Aus Bde,16,med
+1942-02-01,,20,D (paper),4,"""TASK D. 20th Batt. 2 Tps 1/2 each"": a E 474900 N 229480; b E 474600 N 229300 (W of Causeway)",E474900 N229480; E474600 N229300,DF/SOS,,"HE, rate Normal",prepared task paper,27 Aus Bde,63,med
+1942-01-30,,19;60,(paper),,"""Task Y 19 Bty + 60 Bty 1/2 each"": a E 475090 N 229400; b E 474900 N 229080",E475090 N229400; E474900 N229080,DF/SOS,,"HE; Z to +8 Normal, +8 to +10 Rapid",prepared task paper (date inferred),22 Aus Bde (Causeway bridgehead),64,low
+1942-02-01,,60,F,4,"""TASK C"": point near S end of Causeway, ""Do NOT search this area""",E474920 N229600,DF/SOS,,"HE, rate Normal",prepared task paper (date inferred),2/30 Bn,65-66,low
+1942-02-02,,20;60,,,"observed and harassing tasks (ration 12 rpg 25-pr, 28 rpg 4.5 how)",,harassing,~500,,,27 Aus Bde,18,med
+1942-02-03,,20;60,,,observed opportunity targets and CB targets in Johore Bahru; harassing at night,,counter-battery,,,infantry OPs helped spot enemy batteries,27 Aus Bde,18,med
+1942-02-04,,20;60,,,observed and CB tasks; roving sections,,counter-battery,,,,27 Aus Bde,18-20,med
+1942-02-05,,20;60,,,observed and harassing tasks,,harassing,,,,27 Aus Bde,20,med
+1942-02-06,,20;60,,,"observed and harassing tasks; targets at request of 27 Bde, 2/26, 2/30",,harassing,,,,27 Aus Bde,20,med
+1942-02-07,evening,20;60,,,"CDF tasks on B Coy 2/26 call (CDF signal seen by Lt Andrews, OP 758284) after a 2/30 patrol boat met a sampan",,DF/SOS,,,"""Immediate response""; accuracy verified by fwd coys; cancelled by 2/26 (no landing)",2/26 Bn,20,high
+1942-02-07,,19,,,harassing with roving sections,,harassing,,,,44 Ind Bde (under 5 Fd Regt),20,med
+1942-02-08,night 8/9,19,"B (roving sec, Lt Staples)",2,area opposite S. Skudai (NW sector),,harassing,~60 (30 rpg),,,22 Aus Bde sector,42,med
+1942-02-08,day,60,E;F,8,"mortar OPs Bukit Meldrum 753294, red-roofed house ~750292, MG posts on foreshore (Lt Andrews)",753294; 750292,concentration,,,,2/30 Bn,42,med
+1942-02-08,day,60,,,enemy batteries vicinity Sun Palace and rear of Johore Bahru railway station (Capt Arvier),,counter-battery,,,,2/30 Bn,42,med
+1942-02-08,day,60,G,6,GF targets vicinity Government Bldgs Johore Bahru (Lt Thomas),,concentration,,4.5 how HE,,2/30 Bn,42,med
+1942-02-08,night 8/9,60,G,6,break in Causeway (DF task),,harassing,~4 per hr,4.5 how HE,,2/30 Bn,42,med
+1942-02-08,night 8/9,60,E;F,8,railway station and map-spotted enemy battery areas,,harassing,,,,2/30 Bn,42,med
+1942-02-08,day and night,20;60,,,"all tasks 8 Feb (CB, observed GF, harassing)",,other,~500,,,27 Aus Bde,42,med
+1942-02-09,0100,60,,8,S. Skudai and mainland SW of it (HQ RAA order),,harassing,300-400,,,22 Aus Bde sector,22,med
+1942-02-09,0700,20,C;D,8,search and sweep N of 26 grid line and W of 70 grid line (NW of island),"N of 26, W of 70",concentration,~800,,,22 Aus Bde sector (HQ RAA),"22, 44",med
+1942-02-09,1100,60,E;F,8,search and sweep N of 26 grid line and W of 70 grid line (p.22 gives 0700/0800 and 7/800 rds for 20 and 60 together),"N of 26, W of 70",concentration,~800,,,22 Aus Bde sector (HQ RAA),"22, 44",med
+1942-02-09,morning,60,,,CB: areas ~734298 and 728296 vicinity Bukit Meldrum; International Club area 772322,734298; 728296; 772322,counter-battery,,,"""some success""",2/30 Bn,44,med
+1942-02-09,morning,60,G,6,enemy OPs in Govt Bldgs and houses above foreshore,,concentration,,4.5 how HE,,2/30 Bn,44,med
+1942-02-09,afternoon,19,"B (roving sec, Lt Staples)",2,targets NW sector,,concentration,~40 (20 rpg),,"section bombed, casualties to men and vehicles",22 Aus Bde sector,44,med
+1942-02-09,1600,60,E;F,8,MLCs crossing from wharf in S. Skudai 699311 to NW of island (Lt Thomas report via LO),699311,concentration,~400,,accuracy confirmed by LO Capt Bryant,22 Aus Bde sector,44-46,med
+1942-02-09,1600,60,G,6,sampans and MLC emerging from S. Skudai,,concentration,,4.5 how HE,"""with success""",22 Aus Bde sector,24,med
+1942-02-09,after 1600,60,,,mouth of S. Skudai at intervals; tows moving towards 22 Bde sector,,harassing,,,,22 Aus Bde sector,24,med
+1942-02-09,~2100,60,G,6,CDF: mouth of S. Mandai and Causeway; later Mandai Kechil on 2/30 request,,DF/SOS,,4.5 how HE,"first response to the 2/26 CDF call, on order of LO 2/30 (Capt Bryant); Verey lights NOT seen by sentries or FOOs",2/26 Bn; 2/30 Bn,"26, 46",high
+1942-02-09,~2100,60,E;F,8,"CDF tasks: S. Mandai, Kranji Pier, mouth of S. Skudai/Kranji; N end of Causeway; JB foreshore W of Causeway (orders by DR from RHQ)",,DF/SOS,,,"Brig Maxwell later: ""approx 30 M.L.C or sampans were sunk as direct result of arty fire"" (claim, all guns)",2/26 Bn; 2/30 Bn,"26, 46, 61",high
+1942-02-09,2100,20,D,4,"DF tasks S. Mandai, Kranji Pier, mouth of S. Kranji (DR order)",,DF/SOS,,,,2/26 Bn,"44, 59",high
+1942-02-09,~2400,60,G,6,"foreshore in front of Johore Bahru, illuminated by the BEL of A Coy 2/30 (Maj Anderson)",,DF/SOS,,4.5 how HE,"fwd coy and mortar OP heard ""commotion and cries from enemy""",2/30 Bn,46,high
+1942-02-09,~2400,60,G,6,"railway station and tidal creek, Johore Bahru",,harassing,,4.5 how HE,,2/30 Bn,46,med
+1942-02-09,night 9/10,60,E;F,8,intermittent fire on DF tasks throughout night,,DF/SOS,,,,2/26 Bn; 2/30 Bn,46,med
+1942-02-10,~0100-0200,20,C,4,DF task(s) after deploying on Mandai Rd,,DF/SOS,,,,2/26 Bn,"46, 59",med
+1942-02-10,0200,60,G,6,"100 yd N of Kranji Pier (LO 2/26 via LO 2/30), then continuous 2 hr on 2/26 front incl S. Kranji and 2/30 front (JB foreshore, S. Mandai, Mandai Kechil)",,DF/SOS,all remaining 4.5 how ammunition,4.5 how HE,"out of ammunition by 0300 (p.26) / ran low, withdrawn 0430 (p.46); none obtainable",2/26 Bn; 2/30 Bn,"26, 46",high
+1942-02-10,0200,60,E;F,8,"northern bank of Straits W of Causeway, enemy troop concentrations",,concentration,,,,27 Aus Bde,26,med
+1942-02-11,~0830,60,,,Reformatory Rd,,concentration,,,,HQ RAA,61,med
+1942-02-11,~1100,60,,,tasks given verbally by GOC and G1 (Maj Barraclough),,concentration,,,,11 Ind Div / HQ RAA,30,med
+1942-02-11,,20,,,"tasks from RAA brought by Capt Johnson (Reformatory Rd ""thought to be one"")",,concentration,,,,HQ RAA,59,med
+1942-02-11,1530-1630,60,F,4,Chinese High School ~794134,794134,concentration,,,,HQ RAA,61,med
+1942-02-11,~2200 to dawn,19;20;60,A;B;C;D;E;F,~21,"standing DF in front of 22 Bde, Bukit Timah area (with 2 other regiments)",,DF/SOS,"8 bursts of 3 rds GF per hr, troops alternating (""8 r.p.g. per hour during night"", tables)",,accuracy verified by LO 22 Bde; rounds fell close to own infantry early morning: elevation +600 yd,22 Aus Bde,"32, 57, 59, 61",med
+1942-02-12,~0900,19;20;60,,21,"Bukit Timah village and roads leading N, E and W (HQ RAA order)",,concentration,"2100 (""at least 100 rounds per 25 pr."")",,,22 Aus Bde / HQ RAA,"32, 57, 59, 61",med
+1942-02-12,,20,,,tasks ordered by RHQ morning and night; harassing during the move of 19 and 60 Btys,,harassing,,,,HQ RAA,"34, 59",med
+1942-02-13,night 13/14,19,,,harassing on high features around Bukit Timah in front of AIF perimeter,,harassing,,,,AIF perimeter,57,med
+1942-02-13,,60,,,Hills 791134 and 788133; Racecourse village and road S; Reformatory Rd,791134; 788133,concentration,,,fire restricted to definitely identified targets or HQ RAA tasks,AIF perimeter,"34, 61",med
+1942-02-13,,20,,,various tasks incl Reformatory Rd,,concentration,,,,AIF perimeter,59,med
+1942-02-14,day,19,,,harassing tasks in front of AIF perimeter,,harassing,,,,AIF perimeter,57,med
+1942-02-14,,19;20;60,,,tasks and CB fire ordered by HQ RAA; areas located by LOs and FOOs,,counter-battery,,,no OPs on the open flanks,AIF perimeter,34,med
+1942-02-15,to 1100,19;20;60,,,area targets; no firing near Bukit Timah Rd after 1130 without HQ RAA consent; none after,,concentration,,,,AIF perimeter,36,med
