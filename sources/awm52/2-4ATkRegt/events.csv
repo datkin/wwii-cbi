@@ -1,0 +1,46 @@
+date,time_local,place,type,detail,quantities,page,conf
+1941-12-06,1755,Malacca,alert,"'RAFFLES' (1st degree of readiness) received; RHQ & 13 Bty to Kluang, A Tp to Batu Pahat with 2/30 Bn; 15 & 16 Btys to battle stations Mersing-Jemaluang","Regt armament 12 x 2-pr, 24 x 75 mm","2, 34",high
+1941-12-10,,Mersing-Jemaluang,practice,"15 and 16 Btys practice shoots with 75 mm (also 12 Dec), each detachment about 20 rds at targets 400-1500 yds",~20 rds per detachment; ranges 400-1500 yd,4,high
+1941-12-12,0300,Bukit Langkap,deployment,Composite tp 2 x 2-pr + 2 x 75 mm under Lt Ross for river defence of Bukit Langkap (via Endau by boat); 2-prs withdrawn 19 Dec; 2 x 75 mm stayed until 10 Jan,"2 x 2-pr, 2 x 75 mm","4, 35",high
+1941-12-13,1200,,equipment,5 x 2-pr received; 1 x 2-pr had been sent to Australia for repairs to piece. Regt manning 40 guns: 15 Bty 12 x 75; 16 Bty 12 x 75 + 2 x 2-pr; 13 Bty 14 x 2-pr,"40 guns (16 x 2-pr, 24 x 75)",35,high
+1941-12-16,1600,Mersing River,trial,2-pr mounted on 7-ton tongkang; 2 rds fired out to sea; CO judged it unsuitable,2 rds,"32, 35",high
+1941-12-27,1645,13 Bty A Tp,accident,"Loading practice with live rds: round explodes in barrel, Bdr Relf and Gnr Johnstone injured (Johnstone severely, evacuated to CCS)",2 injured,36,high
+1941-12-27,0800,16 Bty,equipment,16 Bty change-over to 2-prs completed; 2 x 2-pr from 13 Bty to 15 Bty to replace 75 mm at 834466 and 823472,,36,high
+1941-12-29,,Gibraltar Hill,practice,"2-pr practice 29-31 Dec: 12, 11 and 13 crews; 'Shooting has been good'",36 crews,"4, 36",high
+1941-12-31,,,equipment,Armament manned: 13 Bty 12 x 2-pr (Kluang reserve); 15 Bty 9 x 75 + 3 x 2-pr (Mersing); 16 Bty 12 x 2-pr (Jemaluang-Mersing); X Sec 2 x 75 (Bukit Langkap),"38 guns (27 x 2-pr, 11 x 75)",36,high
+1942-01-10,,Segamat / Batu Anam,deployment,"16 Bty plus two tps (13 Bty A, B) under 27 Bde; J and L Tps to Batu Anam under 2/30 Bn, 8 guns sited all-round by 1700; 13 Bty less two tps to Bakri under 45 Ind Bde (recalled 12 Jan; order not passed on by 45 Bde HQ)",8 guns at Batu Anam,"4, 6",high
+1942-01-13,2100,3.5 mi W of Gemas,deployment,"One sec (16 Bty) withdrawn from Batu Anam and sited in support 2/30 Bn 3.5 mi W of Gemas; vehicles sent to rear at CO 2/30's request, carriers promised for withdrawal",2 guns,6,high
+1942-01-14,1400,Gemas-Segamat,deployment,A-Tk areas: 16 Bty Gemas-Batu Anam; 13 Bty Jementah Rd-Segamat; 272 Bty RA Batu Anam-Segamat; 273 Bty RA Segamat. CO also sited two tps of 4.5 in hows in A-Tk role,,8,high
+1942-01-15,0730,W of Gemas,tank_action,Fwd sec L Tp: 6 AFVs destroyed; 2 guns abandoned (no carriers),6 tanks; 2 guns lost,8,med
+1942-01-16,1600,"Fort Rose Estate, Gemas Bahru",missing,Lieut A.J. Spencer (16 Bty Recce Offr) left BHQ on recce of Fort Rose Estate and did not return (cf. JACAR 11 Inf 3 Coy: lieutenant 'adjutant of 16th Bn 4th AT Regt' taken prisoner at Gemas 16/17 Jan),1 officer missing,8,high
+1942-01-17,0800,Labis -> Bakri,deployment,"Lt McCure with 4 x 2-pr (1 sec C Tp, 1 sec L Tp) to Westforce at Labis, then Muar area; harboured night 17/18 at Bakri X-rds",4 x 2-pr,"8, 24",high
+1942-01-17,1700,Fort Rose Estate,gun_lost,2/30 Bn forced out of posns; 1 gun and tractor destroyed by mortar bombs; other gun to BHQ Buloh Kasap,"1 x 2-pr, 1 tractor",8,high
+1942-01-18,0745,Bakri X-rds,tank_action,McCure tp: 9 tanks destroyed by two 2-prs (App C),9 tanks,24,high
+1942-01-18,1100,Gemas-Segamat,casualty,Lieut Mackisack (16 Bty R.O.) wounded,1 officer WIA,10,high
+1942-01-19,0300,Batu Anam / Buloh Kasap,gun_lost,"Withdrawal of 2/26 and 2/30: 1 gun of Flett's sec lost over embankment (broken spring of catch, hauling gear)",1 x 2-pr,10,high
+1942-01-19,0500,Batu Anam (1/13 FF Rif),gun_lost,"FF Bn fwd coy overrun at night, 2 guns lost with it; Bn CO ordered vehicles disabled; remaining 3 guns not towed out, sights and firing mechanisms removed; Lt English and men marched down railway to Buloh Kasap",5 x 2-pr,10,high
+1942-01-19,1300,Buloh Kasap,demolition,Muar (Buloh Kasap) bridge demolished after 5/11 Sikhs and B Tp sec withdrew,,10,high
+1942-01-20,0500,Segamat,demolition,Segamat bridge demolished,,10,high
+1942-01-22,1200,Ayer Hitam,deployment,"13 Bty: 4 guns from Yong Peng sited to cover Ayer Hitam X-rds (sec on Batu Pahat rd, sec on Yong Peng rd)",4 guns,12,high
+1942-01-23,,Johore Bahru,equipment,"16 Bty received 6 x 2-pr, making 10 in Bty",+6 x 2-pr; 10 on hand,12,high
+1942-01-24,,Jemaluang / Mawai,deployment,15 Bty: 4 x 2-pr covering Jemaluang village and rd junc; 8 x 75 mm in reserve at Mawai,12 guns,12,high
+1942-01-26,morning,"~41 M.P. (Simpang Rengam-Sedenak), 2 Gordons sector",gun_lost,Tracer set grass afire round fwd B Tp gun; tractor set on fire and blew up; night attempt failed (deflated tyres); gun abandoned after infantry had withdrawn,"1 x 2-pr, 1 tractor",14,high
+1942-01-26,2100,40.75-45.5 M.P.,deployment,"13 Bty gun posns: 1 at 41 MP, 1 at 40.75 MP, 1 1000 yd along Estate Rd, 1 at Estate Rd junc, 4 near Simpang Rengam rd junc 45.5 MP",8 guns,14,high
+1942-01-28,,Estate Rd,assessment,CO 2/26 Bn asked for more guns on Estate Rd; one section judged sufficient to stop any tank attack,2 guns,16,high
+1942-01-28,2200,22.25-29.75 M.P.,deployment,13 Bty: 3 guns A Tp at 29.75 MP with 2/26; 2 at 22.25 MP; 3 resting at 22.25 MP,8 guns,16,high
+1942-01-30,0200,Choa Chu Kang Rd,equipment,15 Bty: 8 x 75 mm replaced by 2-prs; 2000 2 x 75 mm sited for beach defence (Feb 1: extra 2 x 75 on beach),8 x 75 -> 2-pr,18,high
+1942-01-31,0500,Yew Tee / Jurong,deployment,"13 Bty in support 27 Bde, guns sited (App D); A Tp Div Mobile Reserve; C Tp re-formed with 4 Bredas, manned by B Ech; 15 Bty support 22 Bde; 16 Bty support 44 Ind Bde; Capt McBain OC beach defence guns",4 Bredas,18,high
+1942-02-05,2000,,organisation,"13 Bty re-arranged on 4-tp establishment: 2 tps 2-pr, 1 tp Bredas, 1 tp 75 mm",,20,high
+1942-02-06,2000,22 Bde sector,deployment,"X Tp (4 x 75 mm, 13 Bty) under comd 15 Bty, three sited in 22 Bde sector",4 x 75,20,high
+1942-02-07,2000,Kranji Rd / beach,deployment,"1 x 75 mm (13 Bty) on Kranji Rd; 1 x 75 mm (15 Bty, Sgt Collis) on beach",2 x 75,20,high
+1942-02-08,night,NW beaches,landing,"Japanese landings in 22 Bde area; beach gun (Sgt Collis) claims 3 MLCs; all 5 beach guns (75 mm) in sector lost (3 direct hits). Regt then manning 44 guns; 6 beach guns NW, 4 SW",3 MLC; 5 x 75 lost,20,high
+1942-02-09,2000,Kranji Rd,gun_lost,75 mm on Kranji Rd abandoned after attempts to move it failed,1 x 75,22,high
+1942-02-09,2200,Kranji,gun_lost,"Enemy landing in Kranji area; C Tp (Bredas) withdrew; one tractor only, so Bdr Grant got out 2 guns (1 in tractor, 1 on towing gear); others destroyed by enemy fire (ms)",2 Bredas lost of 4,22,high
+1942-02-09,,22 Bde sector,gun_lost,15 Bty fwd 2-pr destroyed by direct hit,1 x 2-pr,22,high
+1942-02-09,1600,Jurong-Choa Chu Kang,gun_lost,16 Bty: 4 beach guns (SW) withdrawn to Botanical Gardens; 6 x 2-pr withdrawn but lack of towing vehicles lost 4 of them,4 x 2-pr lost,22,high
+1942-02-11,0400,Bukit Timah Rd,tank_action,"16 Bty fwd gun engaged enemy tank which stopped firing; one gun hit by shell, out of action",1 gun,22,med
+1942-02-11,0630,Bukit Timah village,gun_lost,"A Tp (13 Bty, under comd 16 Bty) forced out of Bukit Timah; all 4 guns lost to road block in village",4 x 2-pr,24,high
+1942-02-11,2400,Tanglin-Alexandra Rd line,deployment,"13 Bty all guns available: 4 x 2-pr, 2 x 75 mm, 1 x Breda (12 Feb: one extra Breda)",7 guns,"22, 24",high
+1942-02-13,1200,Bukit Timah Rd,fire_mission,"3 x 75 mm (Lt Vance GPO) fired 30 rds indirect at Bukit Timah village, laid out by 2/10 Fd Regt",30 rds,24,high
+1942-02-13,2000,,casualty,Lieuts Seddon and Peck wounded,2 officers WIA,24,high
+1942-02-15,2030,Tanglin Golf Links,ceasefire,"Cease fire. Campaign: tanks engaged on several occasions, 15 destroyed; no enemy AFV broke through. Regt casualties 11 KIA, 34 WIA, 37 missing = 82 (5 offrs)",15 tanks; 82 casualties,24,high
