@@ -199,7 +199,7 @@ RULES = [
     (r"yoshida|3rd battalion of the 4th infantry regiment", "J_III_4GDS", "h", "", "J"),
     (r"kokushi|4th infantry regiment of the imperial guard|^4 gi$|4th guards", "J_4GDS", "h", "", "J"),
     (r"iwase|^5 gi$|5th guards|9th guards", "J_5GDS", "m", "'gth Guards' read as 5th (OCR; kirby 4950 has 5th)", "J"),
-    (r"mukaide|kouda|koura", "J_MUKAIDE", "h", "VERIFIED: JM-54 KOUDA/KOURA Det (nucleus 1st Tank Regt + 1 bn/art coy of 5th Div; 083:10, 085:3-10) = Kirby Mukaide Det (1st Tank Regt + bicycle bn; kirby1:5183, 5198; wig11:649-650): same force, Gemas bridge ambush 14 Jan, passed to 5th Div 15 Jan (jm54 086:10; kirby1:5198)", "J"),
+    (r"mukaide|mukoda|mukaida|kouda|koura", "J_MUKAIDE", "h", "VERIFIED: JM-54 KOUDA/KOURA Det (nucleus 1st Tank Regt + 1 bn/art coy of 5th Div; 083:10, 085:3-10) = Kirby Mukaide Det (1st Tank Regt + bicycle bn; kirby1:5183, 5198; wig11:649-650): same force, Gemas bridge ambush 14 Jan, passed to 5th Div 15 Jan (jm54 086:10; kirby1:5198)", "J"),
     (r"1st tank regiment|1 company/1st tank regt|^1 tank regiment$", "J_1TK", "h", "", "J"),
     (r"6th tank", "J_6TK", "h", "", "J"),
     (r"3rd tank group", "J_3TKGP", "h", "", "J"),

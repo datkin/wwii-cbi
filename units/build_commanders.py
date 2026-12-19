@@ -25,6 +25,8 @@ SUPPLEMENT = [  # (unit, name, date, ev, src, conf, note)
      "transferred from 6 Ind Bde to replace Key, promoted to 11 Div on 14 Jan (Key: prasad:4843-4844); Percival 2190 names Lay but gives no date"),
     ("C_8BDE", "Colonel W. A. Trott", "1942-01-28", "assumed", "bmh/9ind note 2", "m",
      "GSO 1 of 9 Div, appointed after Lay was sacked following the events of 27-28 Jan (day approximate: 28 or 29 Jan); Percival 3191 undated"),
+    ("J_4GDS", "Col Masaki", "1941-12-08", "in_command", "jacar:C14110708200@1314; jawiki", "h",
+     "signs 4 Gds regimental orders 26-31 Dec 1941; to ~1 Jan 1942 (jawiki: Kokushi from 2 Jan)"),
 ]
 HOLD = ("assumed", "in_command")
 

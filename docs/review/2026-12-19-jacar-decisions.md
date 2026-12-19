@@ -20,7 +20,7 @@ at the next rebuild, so each change below names the source line. `units/commande
 `units/build_strength.py`; hand corrections go in `units/strength_manual.csv` (an `annotate` row only attaches to an existing timeline row
 with the same unit, date and source prefix). Rebuild everything with `python3 units/rebuild.py`.
 
-To approve, reply e.g. "approve all recommendations except 9 and 24".
+**Status (2026-12-19).** The user approved all 47 recommendations; all were applied (stands v0.38, `analysis/stands/CHANGELOG_jacar_review_2026-12-19.md`). Each item carries a Status line.
 
 ## Summary
 
@@ -81,6 +81,7 @@ Counts: A 8, B 7, C 21, D 4, E 2, F 5 (47 items).
 ## A. Unit ids, labels and commanders
 
 ### 1. Ichikawa battalion: J_III_11, II/11 or I/11?
+- **Status.** Applied (2026-12-19, stands v0.38). `units_proto.csv` J_III_11 note extended; rebuilt.
 - **Raised by.** north (item 1), central (item 1), sg (item 7); landing (the 472 row); coordinator notes.
 - **Current values.** `units.csv` row J_III_11: short 'III/11 (Ichikawa)', name 'III/11th Battalion (Ichikawa Detachment)', src 'gold jm54 845',
   note '1/3 of regiment establishment (kirby app15 note 1)'. Defined at `units/units_proto.csv` line 87; aliases at `units/build_aliases.py`
@@ -103,6 +104,7 @@ Counts: A 8, B 7, C 21, D 4, E 2, F 5 (47 items).
   Rebuild `units.csv`. No stand change.
 
 ### 2. 4 Gds commander in December: Masaki, then Kunishi/Kokushi
+- **Status.** Applied (2026-12-19, stands v0.38). Masaki row added to `build_commanders.py` SUPPLEMENT; Kunishi from 1942-01-02 in `commanders_seed.py`; rebuilt.
 - **Raised by.** cr4 (item 1), cr5 (item 1), cr6 (item 5); coordinator notes.
 - **Current values.** `commanders.csv` line 177: `J_4GDS,Col Kunishi (Prasad: Kokushi),1941-12-08,,in_command,kirby/app15.md (8 Dec 1941);
   prasad/appH_japanese_units.md,h,stated as commanding at the chart date`. Source: `units/commanders_seed.py` line 42. `units.csv` J_4GDS short
@@ -119,6 +121,7 @@ Counts: A 8, B 7, C 21, D 4, E 2, F 5 (47 items).
   - Rebuild: `commanders.csv` line 177 `from_date` 1941-12-08 -> 1942-01-02, plus one new Masaki row.
 
 ### 3. J_MASAKI composition
+- **Status.** Applied (2026-12-19, stands v0.38). `ext_defs.py` J_MASAKI name and note; rebuilt.
 - **Raised by.** north (item 2), cr4 (item 1, related); coordinator notes.
 - **Current values.** `units.csv` J_MASAKI: name 'Masaki Detachment (Imperial Guards advance, 5 GDS nucleus)', src jm54:582, note '5th Guards +
   engineer/transport/medical; direct Army control 12 Dec 1941'. Defined at `units/ext_defs.py` line 192. S09 `notes` already quotes the 5 Div
@@ -132,6 +135,7 @@ Counts: A 8, B 7, C 21, D 4, E 2, F 5 (47 items).
   under GOC 5 Div 15/18-25 Dec; direct Army control 12 Dec 1941'. Rebuild `units.csv`.
 
 ### 4. J_5GDS label 'Iwase'
+- **Status.** Applied (2026-12-19, stands v0.38). `units_proto.csv` J_5GDS short and name; the optional `commanders_seed.py` change also made ('Col Iwakuro (岩畔; also read Iwaguro)'); rebuilt.
 - **Raised by.** mapcp (item 2; `STANDS_NOTES.md` item 1); coordinator notes.
 - **Current values.** `units.csv` J_5GDS: short '5 Gds (Iwase)', name '5th Guards Infantry Regiment (Iwase Pursuit Unit)' (`units_proto.csv`
   line 95). `commanders.csv` line 181: 'Col Iwaguro (Prasad: Iwakuro)'. The alias at `ext_defs.py` line 297 already matches
@@ -144,6 +148,7 @@ Counts: A 8, B 7, C 21, D 4, E 2, F 5 (47 items).
   Iwaguro (Prasad: Iwakuro)' -> 'Col Iwakuro (岩畔; also read Iwaguro)'. Rebuild.
 
 ### 5. J_55INF label 'Kiba' vs 'Koba'
+- **Status.** Applied (2026-12-19, stands v0.38). No data change (as recommended).
 - **Raised by.** mapcp (item 2); coordinator notes.
 - **Current values.** `units.csv` J_55INF: short '55 Inf (Kiba)', name '55th Infantry Regiment (Kiba [木庭] Detachment; JM-54 'KIBA'/'Kiniwa';
   Prasad 'Koba')'. These come from `FIELD_FIX` in `units/build_units.py` lines 50-51 (`units_proto.csv` line 103 still says 'Koba'), with
@@ -156,6 +161,7 @@ Counts: A 8, B 7, C 21, D 4, E 2, F 5 (47 items).
 - **Change.** None.
 
 ### 6. J_MUKAIDE label (向田)
+- **Status.** Applied (2026-12-19, stands v0.38). `units_proto.csv` J_MUKAIDE short and name; `mukoda|mukaida` added to the alias; rebuilt (no alias row changed).
 - **Raised by.** central (item 3; `STANDS_NOTES.md`); coordinator notes.
 - **Current values.** `units.csv` J_MUKAIDE: short 'Mukaide Det', name 'Mukaide (JM-54: Kouda) Detachment' (`units_proto.csv` line 100);
   aliases `mukaide|kouda|koura` (`build_aliases.py` line 202). Used in S23 `att_units`.
@@ -167,6 +173,7 @@ Counts: A 8, B 7, C 21, D 4, E 2, F 5 (47 items).
   [向田] Detachment (Kirby: Mukaide; JM-54: Kouda)'. Add `mukoda|mukaida` to the alias at `build_aliases.py` line 202. Rebuild.
 
 ### 7. J_PENANGDET battalion
+- **Status.** Applied (2026-12-19, stands v0.38). `ext_defs.py` J_PENANGDET note appended; rebuilt.
 - **Raised by.** north (item 6).
 - **Current values.** `units.csv` J_PENANGDET: name 'Penang Detachment (III/41 Inf minus 2 coys + others)', src jm54:553 (`ext_defs.py`
   line 229).
@@ -178,6 +185,7 @@ Counts: A 8, B 7, C 21, D 4, E 2, F 5 (47 items).
   (jacar:C14110570400@0373)'. Rebuild.
 
 ### 8. Other battalion identities in the J reports
+- **Status.** Applied (2026-12-19, stands v0.38). No data change (as recommended).
 - **Raised by.** south (item 4), sg (item 7).
 - **Current values.** No battalion ids exist for these; the stands use regiment ids (J_11INF in S52; S32 and S54 unchanged).
 - **Evidence.** Omoto Bn: 11 Inf (north), II/41 (central, frame 0557), I/11 (sg; 11 Inf 3 Coy diary). Miyamoto Bn: Okabe force (41 Inf) 28 Jan,
@@ -190,6 +198,7 @@ Counts: A 8, B 7, C 21, D 4, E 2, F 5 (47 items).
 ## B. Missing unit ids
 
 ### 9. J_II_11
+- **Status.** Applied (2026-12-19, stands v0.38). No data change (as recommended).
 - **Raised by.** central (item 1).
 - **Current values.** No J_II_11 (or J_I_11) in `units.csv`.
 - **Options.** (a) add; (b) skip.
@@ -198,6 +207,7 @@ Counts: A 8, B 7, C 21, D 4, E 2, F 5 (47 items).
 - **Change.** None.
 
 ### 10. Nakajima thrust unit (中島挺進隊)
+- **Status.** Applied (2026-12-19, stands v0.38). No data change (as recommended).
 - **Raised by.** cr7 (item 4); coordinator notes.
 - **Current values.** No id. S53 `att_units` = J_GDSINFGP.
 - **Options.** (a) add an id now (a 5 Gds battalion, or II/4 Gds under its commander's name); (b) skip until the Guards Division orders in
@@ -206,6 +216,7 @@ Counts: A 8, B 7, C 21, D 4, E 2, F 5 (47 items).
 - **Change.** None.
 
 ### 11. III/114i
+- **Status.** Applied (2026-12-19, stands v0.38). J_III_114 added to `ext_defs.py` DEFS; the two `strength_manual.csv` rows re-pointed and 'NOT the regiment: ' dropped; rebuilt (timeline also gains the J_III_114 establishment row, 867, as for J_I_4GDS).
 - **Raised by.** sgatk (item 5); coordinator notes.
 - **Current values.** No battalion id. `strength_manual.csv` lines 123-124 (-> `strength_timeline.csv` lines 305-306) file III/114i under
   J_114INF: 1942-02-09, 527, jacar:C14110616500@0627 and 1942-02-13, 494, jacar:C14110616900@0735, both noted 'NOT the regiment'. S34 and
@@ -218,6 +229,7 @@ Counts: A 8, B 7, C 21, D 4, E 2, F 5 (47 items).
   `units/strength_manual.csv` lines 123-124: `unit_id` J_114INF -> J_III_114, and drop 'NOT the regiment: ' from the notes. Rebuild.
 
 ### 12. 5th and 12th Independent AT Companies
+- **Status.** Applied (2026-12-19, stands v0.38). No data change (as recommended).
 - **Raised by.** sgatk (item 5).
 - **Current values.** `units.csv` J_ATKCOY 'Independent anti-tank companies/units (numbered)', 'one id for all numbered independent AT
   companies/units' (`ext_defs.py` line 209).
@@ -225,12 +237,14 @@ Counts: A 8, B 7, C 21, D 4, E 2, F 5 (47 items).
 - **Change.** None.
 
 ### 13. 75th Air Regiment, 71st Independent Air Company
+- **Status.** Applied (2026-12-19, stands v0.38). No data change (as recommended).
 - **Raised by.** sgatk (item 5).
 - **Current values.** No ids; J_3AIR and J_1AIRBDE exist.
 - **Recommendation: skip.** Air support is recorded in the stands' `air` text; no air model at regiment level yet.
 - **Change.** None.
 
 ### 14. Ids named by the campaign maps: Uno Det, Oka Bn, Yoshida Det, Ito Bn
+- **Status.** Applied (2026-12-19, stands v0.38). No data change (as recommended).
 - **Raised by.** mapcp (README 'Units'); coordinator notes.
 - **Current values.** J_UNODET exists ('Uno Detachment, 15th Army', `ext_defs.py` line 475, alias line 490). J_III_4GDS is 'III/4 Gds (Yoshida)
   ... (Yoshida Detachment)', landed Telok Anson 2 Jan (`units_proto.csv` line 94). J_I_4GDS exists (line 92). No Ito Bn.
@@ -241,6 +255,7 @@ Counts: A 8, B 7, C 21, D 4, E 2, F 5 (47 items).
 - **Change.** None.
 
 ### 15. 11 Inf 3 Coy and the 15 cm '6th battery'
+- **Status.** Applied (2026-12-19, stands v0.38). No data change (as recommended).
 - **Raised by.** coordinator notes (company diaries); cr4 (item 4).
 - **Current values.** No company id; no strength row written from the company diaries. No id for a 15 cm battery; J_3HFA exists.
 - **Recommendation: skip both.** The company series stays in `sources/jacar/11inf_3coy_1942/README.md` as calibration data; the battery is not
@@ -250,6 +265,7 @@ Counts: A 8, B 7, C 21, D 4, E 2, F 5 (47 items).
 ## C. Stand outcomes, times and membership
 
 ### 16. S05 `att_men_hi`
+- **Status.** Applied (2026-12-19, stands v0.38). No data change (as recommended).
 - **Raised by.** landing (item 1).
 - **Current values.** S05: `att_units` J_42INF, `att_men_lo` 870, `att_men_hi` 2600.
 - **Options.** (a) keep 2600 (42 Inf); (b) 4000 (Ando Det ground element embarked, jacar:C14110568700@0091).
@@ -257,6 +273,7 @@ Counts: A 8, B 7, C 21, D 4, E 2, F 5 (47 items).
 - **Change if (b).** S05 `att_men_hi` 2600 -> 4000; `notes` + 'att_men_hi = Ando Det ground element embarked (jacar:C14110568700@0091)'.
 
 ### 17. S04 Jitra: four small points
+- **Status.** Applied (2026-12-19, stands v0.38). (iv) S04 `notes` clause added, jacar:C14110570200@0305 in `sources`.
 - **Raised by.** north (items 3, 4, 5 S06a), landing (item 3).
 - **Current values.** S04: start 1941-12-11T20:30, end 1941-12-13T00:00, `night` y, outcome `withdrew_ordered`; II/41 time 11:50 (13:20 T) in
   `outcome_note`, ~10:50 in `alt_ja`. Thai-resistance lesson in S03 `alt_ja` only.
@@ -266,6 +283,7 @@ Counts: A 8, B 7, C 21, D 4, E 2, F 5 (47 items).
   (jacar:C14110570200@0305)'. (i) if reversed: put '~10:50 (Tokyo 12:20[?])' back in `outcome_note`.
 
 ### 18. S09: split and `night`
+- **Status.** Applied (2026-12-19, stands v0.38). No data change (as recommended).
 - **Raised by.** cr4 (items 2, 3); coordinator notes.
 - **Current values.** S09: start 1941-12-26T12:00, end 1941-12-27T22:00, 34 h, `night` n, outcome `withdrew_ordered`.
 - **Options.** Split into S09a Sungei Siput (26 Dec) + S09 Chemor; `night` n -> y.
@@ -273,6 +291,7 @@ Counts: A 8, B 7, C 21, D 4, E 2, F 5 (47 items).
 - **Change.** None.
 
 ### 19. S15 `end`
+- **Status.** Applied (2026-12-19, stands v0.38). No data change (as recommended).
 - **Raised by.** central (item 2); coordinator notes.
 - **Current values.** S15: start 1942-01-04T12:00, end 1942-01-10T00:00, `duration_h` 132 (the longest stand).
 - **Options.** (a) keep Kirby (night 9/10), J in `alt_ja`; (b) `end` 1942-01-09T06:00, `duration_h` 114.
@@ -280,6 +299,7 @@ Counts: A 8, B 7, C 21, D 4, E 2, F 5 (47 items).
 - **Change if (b).** S15 `end` 1942-01-10T00:00 -> 1942-01-09T06:00; `duration_h` 132 -> 114.
 
 ### 20. Membership not added: S15/S16 Guards battalions, J_6TK in S11/S50
+- **Status.** Applied (2026-12-19, stands v0.38). No data change (as recommended).
 - **Raised by.** cr5 (items 3, 4), central (item 4).
 - **Current values.** S15 `att_units` J_III_11;J_4GDS. S16 J_4GDS;J_I_4GDS, `flank_threat` coastal_landing. S11 J_5DIV;J_9BDE;J_41INF;J_42INF;
   J_TKBN5. S50 J_42INF, `att_tanks` 0.
@@ -288,6 +308,7 @@ Counts: A 8, B 7, C 21, D 4, E 2, F 5 (47 items).
 - **Change if wanted.** S15 + `;J_I_4GDS`; S16 + `;J_II_4GDS`; S11 and S50 + `;J_6TK`.
 
 ### 21. S29: which battalion landed by sea
+- **Status.** Applied (2026-12-19, stands v0.38). S29 `alt_ja` clause added; the JM-54 sentence resolved to `jm54:1014` (extract/full/seg/jm54_all), cited in the clause and `sources`.
 - **Raised by.** cr6 (item 2); coordinator notes.
 - **Current values.** S29 `att_units` J_4GDS;J_GDSRECON;J_IGD;J_I_4GDS;J_III_4GDS; S30 J_5GDS;J_4GDS;J_II_4GDS. `units.csv` J_II_4GDS note
   'seaborne battalion landed near Port Swettenham 10 Jan'.
@@ -298,6 +319,7 @@ Counts: A 8, B 7, C 21, D 4, E 2, F 5 (47 items).
   citation in the series' form to `sources`.
 
 ### 22. S24 + C_4ATKAUS
+- **Status.** Applied (2026-12-19, stands v0.38). No data change (as recommended).
 - **Raised by.** south (item 3).
 - **Current values.** S24 `def_units` C_27AUSBDE;C_2_26AIF;C_2_30AIF;C_2_29AIF;C_1_13FFR;C_2_15FD.
 - **Recommendation:** do not add until the 2/4 A-Tk Regt diary (`awm52:4/4/4/12`) is read for 16-19 Jan; the J order (0866) may rest on S23
@@ -305,6 +327,7 @@ Counts: A 8, B 7, C 21, D 4, E 2, F 5 (47 items).
 - **Change if confirmed.** S24 `def_units` + `;C_4ATKAUS`; the diary page to `sources`.
 
 ### 23. S51 `att_units`
+- **Status.** Applied (2026-12-19, stands v0.38). S51 `att_units` and `att_tanks` set as written; `analyse.py` `tanks()` now buckets a value starting 'unknown' as unknown (otherwise it counted as tanks present).
 - **Raised by.** south (item 2); coordinator notes.
 - **Current values.** S51: start 1942-01-21T16:30, end 17:30, `att_units` (empty), `att_tanks` 0, outcome `held`.
 - **Evidence.** The J pursuers on that road on 21 Jan were the Saeki force (5 Recon + Miyake[?] Bn + a medium tank coy + mountain battery,
@@ -315,6 +338,7 @@ Counts: A 8, B 7, C 21, D 4, E 2, F 5 (47 items).
 - **Change.** S51 `att_units` '' -> 'J_SAEKI;J_42INF'; `att_tanks` 0 -> 'unknown (a medium tank coy with the Saeki force, 0862)'.
 
 ### 24. S52 Paloh: `held` against the J record (outcome: the user's call)
+- **Status.** Applied (2026-12-19, stands v0.38). No data change (as recommended).
 - **Raised by.** south (item 1); coordinator notes.
 - **Current values.** S52: start 1942-01-24T08:00, end 1942-01-24T18:00, `duration_h` 10, outcome `held`; J account in `alt_ja`.
 - **Evidence.** J: the Paloh enemy destroyed night 23 Jan (0908); the leading Omoto[?] Bn entered Chamek 09:30 and took Niyor 15:00 on the 24th
@@ -326,6 +350,7 @@ Counts: A 8, B 7, C 21, D 4, E 2, F 5 (47 items).
   report) passed Chamek 09:30 and Niyor 15:00 (jacar:C14110573400@0911; jacar:C14110573500@0918)'.
 
 ### 25. S54 + J_21INF
+- **Status.** Applied (2026-12-19, stands v0.38). S54 `att_units` + J_21INF; jacar:C14110573600@0967 in `sources`.
 - **Raised by.** south (item 4).
 - **Current values.** S54 (29 Jan): `att_units` J_5DIV;J_SUGIURA.
 - **Evidence.** The Harada force (21 Inf) made the 29 Jan attack (jacar:C14110573600@0967); the only doubt is whether the Miyamoto Bn belonged
@@ -334,6 +359,7 @@ Counts: A 8, B 7, C 21, D 4, E 2, F 5 (47 items).
 - **Change.** S54 `att_units` + `;J_21INF`; `sources` + jacar:C14110573600@0967.
 
 ### 26. Map dates for S26/S27/S28 and Kuantan (S18/S19)
+- **Status.** Applied (2026-12-19, stands v0.38). No data change (as recommended).
 - **Raised by.** mapcp (item 3), `map_malaya_progress` and `sa_offensive_maps` READMEs; coordinator notes.
 - **Current values.** S26 end 1942-01-20T07:00; S27 start 1942-01-21T07:30; S28 end 1942-01-23T00:00; S18 end 1942-01-01T00:00; S19 end
   1942-01-04T03:00.
@@ -343,6 +369,7 @@ Counts: A 8, B 7, C 21, D 4, E 2, F 5 (47 items).
 - **Change.** None.
 
 ### 27. S36 `start`
+- **Status.** Applied (2026-12-19, stands v0.38). No data change (as recommended).
 - **Raised by.** mapsg (item 1).
 - **Current values.** S36 start 1942-02-09T21:00, end 1942-02-10T04:00, 7 h.
 - **Options.** (a) keep 21:00 (both J times in `alt_ja`); (b) 20:15 (7.75 -> 8 h).
@@ -350,12 +377,14 @@ Counts: A 8, B 7, C 21, D 4, E 2, F 5 (47 items).
 - **Change if (b).** S36 `start` -> 1942-02-09T20:15; `duration_h` 7 -> 8.
 
 ### 28. S40 Tomforce counter-attack
+- **Status.** Applied (2026-12-19, stands v0.38). No data change (as recommended).
 - **Raised by.** sg (item 3); coordinator notes.
 - **Current values.** S40: 1942-02-11T08:00 to 1942-02-12T12:00, `withdrew_ordered`.
 - **Recommendation: no change.** The tank-led attacks of 12 Feb are probably Massy Force with 100 Lt Sqn; check Kirby (kirby1:6754-6837).
 - **Change.** None.
 
 ### 29. S41 `end`
+- **Status.** Applied (2026-12-19, stands v0.38). No data change (as recommended).
 - **Raised by.** sgatk (item 4); coordinator notes.
 - **Current values.** S41 end 1942-02-12T23:00, 42 h.
 - **Options.** (a) keep; (b) 1942-02-13T00:30 (44 h).
@@ -363,6 +392,7 @@ Counts: A 8, B 7, C 21, D 4, E 2, F 5 (47 items).
 - **Change if (b).** S41 `end` -> 1942-02-13T00:30; `duration_h` 42 -> 44.
 
 ### 30. S43 `end`
+- **Status.** Applied (2026-12-19, stands v0.38). No data change (as recommended).
 - **Raised by.** mapsg (item 2), div18 (item 2), `singapore_summary` README (S43 row).
 - **Current values.** S43 end 1942-02-13T20:00, 12 h.
 - **Evidence.** The map's coast-road bars (13th to 15th, jacar:C14110793700@1866) and the 25 Army summary's 'Hill 226 "fortress" taken on the
@@ -371,6 +401,7 @@ Counts: A 8, B 7, C 21, D 4, E 2, F 5 (47 items).
 - **Change.** None now.
 
 ### 31. S45 cemetery heights (outcome text: the user's call) and the S45/S49 boundary
+- **Status.** Applied (2026-12-19, stands v0.38). No data change (as recommended).
 - **Raised by.** sg (item 4), cr7 (item 1); coordinator notes.
 - **Current values.** S45: 1942-02-13T08:00 to 1942-02-15T20:30, `surrendered`, `outcome_note` (Kirby) 'still held at surrender'. S49:
   1942-02-13T12:45 to 1942-02-15T20:30, `surrendered`.
@@ -384,6 +415,7 @@ Counts: A 8, B 7, C 21, D 4, E 2, F 5 (47 items).
 - **Change.** None now.
 
 ### 32. S49 `att_men_lo`
+- **Status.** Applied (2026-12-19, stands v0.38). No data change (as recommended).
 - **Raised by.** cr7 (item 2); coordinator notes.
 - **Current values.** S49 `att_men_lo` 3200, `att_men_hi` empty.
 - **Options.** (a) keep; (b) 2000 (4 bns at ~500; I/4 Gds 577 less 3 Coy, jacar:C14110712700@1553).
@@ -391,6 +423,7 @@ Counts: A 8, B 7, C 21, D 4, E 2, F 5 (47 items).
 - **Change if (b).** S49 `att_men_lo` 3200 -> 2000; `notes` basis '4 bns at ~500 (I/4 Gds 577 engaged less 3 Coy, jacar:C14110712700@1553)'.
 
 ### 33. S53 `att_units`
+- **Status.** Applied (2026-12-19, stands v0.38). No data change (as recommended).
 - **Raised by.** sg (item 2), cr7 (items 4, 5); coordinator notes.
 - **Current values.** S53: 1942-02-11T08:00 to 11:30, `att_units` J_GDSINFGP.
 - **Options.** (a) keep; (b) + J_III_11 (Ichikawa Bn sweep, jacar:C14110575000@1175); (c) + J_I_4GDS.
@@ -399,6 +432,7 @@ Counts: A 8, B 7, C 21, D 4, E 2, F 5 (47 items).
   item 2; jacar:C14110575000@1175 to `sources`. If (c): + `;J_I_4GDS`.
 
 ### 34. Pt 140, S44 + J_56INF, Gillman Barracks defender, J body counts
+- **Status.** Applied (2026-12-19, stands v0.38). No data change (as recommended).
 - **Raised by.** sgatk (items 1, 2, 6), div18 (item 4).
 - **Current values.** S34 `att_units` J_5DIV;J_18DIV;J_42INF;J_11INF;J_114INF (Pt 140 clauses in S34). S44 `att_units`
   J_18DIV;J_55INF;J_114INF; Gillman Barracks in S44 `alt_ja`, defender unassigned. J body counts in `alt_ja` only.
@@ -409,6 +443,7 @@ Counts: A 8, B 7, C 21, D 4, E 2, F 5 (47 items).
   `CHANGELOG_jacar_div18_combat_report.md` section 3 item 4.)
 
 ### 35. New-stand candidates declined by the passes
+- **Status.** Applied (2026-12-19, stands v0.38). No data change (as recommended).
 - **Raised by.** north (S03b, S06a, S07b), cr4 (S09a), cr6 (S29a Hill 160), central (Tanjong Malim, fork W of Rawang), south (Buloh Kasap,
   MS 86-76 N of Labis, Kluang), sg (Kawamura landing, cemetery heights), div18 (Endau), cr7 (Hill 168), sgatk (Gillman Barracks). The landing
   pass's Sadao candidate was decided in the north pass and added (S55); S56 Titi Karangan was also added.
@@ -419,6 +454,7 @@ Counts: A 8, B 7, C 21, D 4, E 2, F 5 (47 items).
 - **Change.** None.
 
 ### 36. Outcome checks that concluded "no change"
+- **Status.** Applied (2026-12-19, stands v0.38). No data change (as recommended).
 - **Raised by.** cr4 (S09), cr5 (S16), central (S11, S14), south (S23, S24), sg (S34-S40), landing (S06, S07).
 - **Recommendation: confirm, no change.** Also confirm two notes-only judgements: Lt Kiyomiya in orders after his death is read as news lag
   (evidence for R-C2-1), and the cr5 Yamaki patrol keeps the citation's night times (low confidence).
@@ -427,6 +463,7 @@ Counts: A 8, B 7, C 21, D 4, E 2, F 5 (47 items).
 ## D. Source gaps and readings
 
 ### 37. C14110709300 (Klang report, frame 1361)
+- **Status.** Applied (2026-12-19, stands v0.38). No data change (as recommended).
 - **Raised by.** cr5 (README 'Missing'); coordinator notes.
 - **Current values.** Not in the download set or in `sources/url_registry.csv`; mirrored page numbers jump 0606 -> 0608. It held the middle of
   the report's 'intelligence' lesson.
@@ -436,6 +473,7 @@ Counts: A 8, B 7, C 21, D 4, E 2, F 5 (47 items).
   `sources/jacar/cr5_klang/transcript.md` line 189).
 
 ### 38. Loss figures: 5 Div on the island and 25 Army to Johore Bahru
+- **Status.** Applied (2026-12-19, stands v0.38). No data change (as recommended).
 - **Raised by.** sg (item 5), mapcp (item 1; `STANDS_NOTES.md` item 2); coordinator notes.
 - **Current values.** S34 and S45 `j_losses` cite both 5 Div figures. No J_25ARMY loss row; `strength_timeline.csv` J_25ARMY rows are dated
   1941-12-08 or undated (lines 318-322).
@@ -448,6 +486,7 @@ Counts: A 8, B 7, C 21, D 4, E 2, F 5 (47 items).
 - **Change.** None.
 
 ### 39. Readings to re-check
+- **Status.** Applied (2026-12-19, stands v0.38). No data change (as recommended).
 - **Raised by.** sg (item 1), central (item 5), south (item 6), north (item 7), cr6 (README), cr7 (README), south (README), landing, diary
   3 Coy README; coordinator notes.
 - **Items.** Captured 'tanks (armoured vehicles)' 84 (sg, frame 1258), 54[?] (central, 0787), 14 (south, 1014): probably carriers; reconcile with
@@ -461,6 +500,7 @@ Counts: A 8, B 7, C 21, D 4, E 2, F 5 (47 items).
 - **Change.** None.
 
 ### 40. R-MORT-1 and the J view of British mortars
+- **Status.** Applied (2026-12-19, stands v0.38). R-MORT-1 statement amended and the three citations added to the evidence column (`docs/design/rule-ledger.md`).
 - **Raised by.** lessons (`sources/jacar/lessons_malaya/LEDGER_NOTES.md` line 7); coordinator notes.
 - **Current values.** `docs/design/rule-ledger.md` line 22, R-MORT-1 (hypothesis): 'J mortars out-range the C 3-in mortar, so C units cannot
   counter-mortar; per bomb the C 3-in is the more lethal'.
@@ -474,6 +514,7 @@ Counts: A 8, B 7, C 21, D 4, E 2, F 5 (47 items).
 ## E. Map placements
 
 ### 41. Singapore spot heights and hill numbers
+- **Status.** Applied (2026-12-19, stands v0.38). No data change (as recommended).
 - **Raised by.** div18 (item 2), sg (item 2), sgatk (item 7), cr7 (item 3), `singapore_summary` README; coordinator notes.
 - **Points.** Hill 270 (S43), Hill/Pt 226 (S43/S44; Bukit Chandu?), Hills 130[?], 135, 150, 312[?], 'Adein' (アデイン)[?] (18 Div); Hills 273[?],
   275[?], 300 and 581 (Ichikawa Bn, S53); Hill 160, Pt 138, Hill 80 (S45); Hill 168 (I/4 Gds, 10 Feb); Pt 140 (S34), Pt 200 (S41), Pt 127.
@@ -482,6 +523,7 @@ Counts: A 8, B 7, C 21, D 4, E 2, F 5 (47 items).
 - **Change.** None in data; a gazetteer task.
 
 ### 42. Batu Pahat places
+- **Status.** Applied (2026-12-19, stands v0.38). No data change (as recommended).
 - **Raised by.** cr6 (item 3, `STANDS_NOTES.md`).
 - **Points.** Cape Siar (the landing; the telegram says 4 km S of Senggarang), Sungei Ayam Kechil, Hills 160 and 120 on the Batu Pahat - Koris
   road (needed for the S29a lat/lon if it is ever added).
@@ -491,6 +533,7 @@ Counts: A 8, B 7, C 21, D 4, E 2, F 5 (47 items).
 ## F. Logistics readings and late-pass items
 
 ### 43. Fuel container: 18-L can or 180-L drum
+- **Status.** Applied (2026-12-19, stands v0.38). No data change (as recommended).
 - **Raised by.** logistics-evidence merge (div5_cr_south vs div5_cr_singapore fuel figures).
 - **Points.** The same container word is read as an 18-L can for 13 Jan - 1 Feb and as a 180-L drum for 2-15 Feb: ~2,900-4,800 L a day
   against ~16,000 L a day. The frames to re-read are named in `docs/design/logistics-evidence.md` (Japanese side, Fuel).
@@ -498,18 +541,21 @@ Counts: A 8, B 7, C 21, D 4, E 2, F 5 (47 items).
 - **Change.** None until re-read.
 
 ### 44. MT42 1st Coy fuel: 2.6 L per vehicle-km
+- **Status.** Applied (2026-12-19, stands v0.38). No data change (as recommended).
 - **Raised by.** mt42_1coy_1942jan_feb (`LEDGER_NOTES.md`).
 - **Points.** Both sampled days (8 and 27 Jan, Sungei Patani - Taiping) give 2.6 L/vehicle-km, several times a plausible 3-ton truck rate.
 - **Recommendation:** treat as a misreading (unit or distance) until C14110629000 pp.34-39 (fuel statistics) are transcribed.
 - **Change.** None; flagged UNRESOLVED in the logistics file.
 
 ### 45. 5 Div rifle-ammunition return, 2-15 Feb
+- **Status.** Applied (2026-12-19, stands v0.38). No data change (as recommended).
 - **Raised by.** logistics-evidence merge (div5_cr_singapore).
 - **Points.** 1,722,225 rounds is out of line with every battalion return; 172,225 is possible.
 - **Recommendation:** re-read the frame; keep it out of the ammunition-demand parameter meanwhile.
 - **Change.** None.
 
 ### 46. The 'Oka Battalion near Batu Pahat'
+- **Status.** Applied (2026-12-19, stands v0.38). No data change (as recommended).
 - **Raised by.** sa_lessons_1942aug (IGHQ) against cr6_batu_pahat.
 - **Points.** IGHQ says air supply failed to sustain it; the I/4 Gds block at Batu Pahat got a drop of ~12,000 rounds, more than its 11-day
   expenditure. The 'Oka Bn' may be a different unit or a garbled name.
@@ -517,6 +563,7 @@ Counts: A 8, B 7, C 21, D 4, E 2, F 5 (47 items).
 - **Change.** None.
 
 ### 47. Unit ids for the J line of communication
+- **Status.** Applied (2026-12-19, stands v0.38). No data change (as recommended).
 - **Raised by.** mt42_1coy_1941oct_dec, mt42_1coy_1942jan_feb.
 - **Points.** 42nd Independent MT Bn (15th Army, not 25th) and Independent MT Coy 299 are not in `units/units.csv`; nothing references them yet.
 - **Recommendation:** add only when the logistics model needs J L of C units; check JM-54 and the 25army OOB for other names first.

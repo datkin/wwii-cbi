@@ -84,7 +84,7 @@ J_18DIV,J,18 Div,18th Division,div,hq,J_25ARMY,22206,,kirby/app15.md,Mutaguchi; 
 J_9BDE,J,9 Inf Bde (Kawamura),9th Infantry Brigade HQ (Kawamura Unit),bde,hq,J_5DIV,,,kirby/app15.md; gold jm54 753,Maj-Gen Kawamura
 J_21BDE,J,21 Inf Bde,21st Infantry Brigade HQ (Sugiura),bde,hq,J_5DIV,,,kirby/app15.md,landed Singora 27 Dec/8 Jan (kirby app18 n1)
 J_11INF,J,11 Inf (Watanabe),11th Infantry Regiment (Watanabe Detachment),regt,inf,J_9BDE,2600,,kirby/app15.md; prasad/appH,main body landed at Telok Anson; III Bn detached as Ichikawa Det
-J_III_11,J,III/11 (Ichikawa),III/11th Battalion (Ichikawa Detachment),bn,inf,J_11INF,867,,gold jm54 845,1/3 of regiment establishment (kirby app15 note 1)
+J_III_11,J,III/11 (Ichikawa),III/11th Battalion (Ichikawa Detachment),bn,inf,J_11INF,867,,gold jm54 845,"1/3 of regiment establishment (kirby app15 note 1); battalion number disputed: III/11 in the landing table (jacar:C14110568700@0093) and the 5 Div Singapore report (jacar:C14110575000@1175); II/11 on the central report sketch (jacar:C14110572100@0771); Miyake (Dec) and Shiba (Jan) also named CO III/11"
 J_41INF,J,41 Inf,41st Infantry Regiment,regt,inf,J_9BDE,2600,,kirby/app15.md,
 J_42INF,J,42 Inf (Ando),42nd Infantry Regiment (Ando Detachment),regt,inf,J_21BDE,2600,,kirby/app15.md; prasad/appH,attached to 9 Bde operations at Slim River
 J_21INF,J,21 Inf,21st Infantry Regiment,regt,inf,J_21BDE,2600,,kirby/app15.md,reached Singora 8 Jan (kirby 4949); not in action this week
@@ -92,12 +92,12 @@ J_4GDS,J,4 Gds (Kokushi),4th Guards Infantry Regiment (Kokushi Detachment),regt,
 J_I_4GDS,J,I/4 Gds,I/4th Guards Battalion,bn,inf,J_4GDS,867,,gold jm54 969,'the 1st Battalion' of the Kokushi pursuit unit
 J_II_4GDS,J,II/4 Gds,II/4th Guards Battalion,bn,inf,J_4GDS,867,,gold jm54 867/872,seaborne battalion landed near Port Swettenham 10 Jan
 J_III_4GDS,J,III/4 Gds (Yoshida),III/4th Guards Battalion (Yoshida Detachment),bn,inf,J_4GDS,867,,gold jm54 800,landed Telok Anson 2 Jan
-J_5GDS,J,5 Gds (Iwase),5th Guards Infantry Regiment (Iwase Pursuit Unit),regt,inf,J_IGD,2600,,kirby/app15.md,reached Ipoh 10 Jan (kirby 4950)
+J_5GDS,J,5 Gds (Iwakuro),"5th Guards Infantry Regiment (Iwakuro [岩畔] Pursuit Unit; earlier label ""Iwase"")",regt,inf,J_IGD,2600,,kirby/app15.md,reached Ipoh 10 Jan (kirby 4950)
 J_3TKGP,J,3 Tk Gp,3rd Tank Group,bde,armour,J_25ARMY,,,kirby/app15.md,
 J_1TK,J,1 Tk Regt,1st Tank Regiment,regt,armour,J_3TKGP,,57,kirby/app15.md note 4,37 medium + 20 light
 J_6TK,J,6 Tk Regt,6th Tank Regiment,regt,armour,J_3TKGP,,57,kirby/app15.md note 3,
 J_TKBN5,J,Tank bn (5 Div),Tank battalion supporting 5th Division on the trunk road,bn,armour,J_3TKGP,,30,gold kirby 4727-4728,Kirby: 'a tank battalion'; JM-54: 'the tank company'. Parent regiment not named in these sources
-J_MUKAIDE,J,Mukaide Det,Mukaide (JM-54: Kouda) Detachment,det,mixed,J_5DIV,867,57,gold kirby 5174; wig11 649-650,bicycle infantry bn + 1st Tank Regt + arty/eng; JM-54 'KOUDA' read as Mukaide (same detachment; inferred)
+J_MUKAIDE,J,Mukoda Det,Mukoda [向田] Detachment (Kirby: Mukaide; JM-54: Kouda),det,mixed,J_5DIV,867,57,gold kirby 5174; wig11 649-650,bicycle infantry bn + 1st Tank Regt + arty/eng; JM-54 'KOUDA' read as Mukaide (same detachment; inferred)
 J_15ENG,J,15 Ind Eng,15th Independent Engineer Regiment,regt,eng,J_25ARMY,,,kirby/app15.md,
 J_56INF,J,56 Inf (Takumi),56th Infantry Regiment (Takumi / JM-54 'Wami' Detachment),regt,inf,J_18DIV,3525,,prasad/appH,east coast: Kota Bharu to Kuantan
 J_55INF,J,55 Inf (Koba),55th Infantry Regiment (Koba / JM-54 'Kiniwa' Detachment),regt,inf,J_18DIV,3525,,prasad/appH,landed Kota Bharu 28 Dec; to Kuantan

@@ -934,6 +934,7 @@ J_IGD,J_25ARMY,part_of,1941-12-08,,kirby/app15.md,h,parent at start (units.csv)
 J_IGD,J_25ARMY,under_command,1941-12-11,,jm54:572,h,
 J_III_11,J_11INF,detached,,,jm54:845,l,undated record: not applied to state
 J_III_11,J_11INF,part_of,1941-12-08,,gold jm54 845,m,parent at start (units.csv)
+J_III_114,J_114INF,part_of,,,jacar:C14110616500@0627,l,parent at start (units.csv); start = first dated mention
 J_III_4GDS,J_4GDS,part_of,1941-12-08,,gold jm54 800,m,parent at start (units.csv)
 J_II_4GDS,J_4GDS,part_of,1941-12-08,,gold jm54 867/872,m,parent at start (units.csv)
 J_I_4GDS,J_4GDS,part_of,1941-12-08,,gold jm54 969,m,parent at start (units.csv)

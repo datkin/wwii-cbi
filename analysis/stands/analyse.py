@@ -18,7 +18,7 @@ def dur(r):
 
 def tanks(r):
     t = r["att_tanks"].strip().lower()
-    if not t:
+    if not t or t.startswith("unknown"):
         return "unknown"
     if t.startswith("0"):
         return "no"
