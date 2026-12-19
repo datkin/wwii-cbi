@@ -74,7 +74,7 @@ To approve, reply e.g. "approve all recommendations except 9 and 24".
 | 46 | F | IGHQ's 'Oka Battalion near Batu Pahat' vs the I/4 Gds air drop | check the Guards OOB; keep both in R-SUP-1 |
 | 47 | F | Unit ids for 42 Ind MT Bn and Ind MT Coy 299 | add only when the L of C is modelled |
 
-Counts: A 8, B 7, C 21, D 4, E 2 (42 items).
+Counts: A 8, B 7, C 21, D 4, E 2, F 5 (47 items).
 
 ---
 
