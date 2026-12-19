@@ -1,0 +1,93 @@
+unit_id,field,current,proposed,source,confidence
+J_ARMYHQ,est_men,,580,C14110547500 表第四,h
+J_9BDE,est_men,,87,C14110547500 表第六,h
+J_21BDE,est_men,,87,C14110547500 表第六,h
+J_GDSINFGP,est_men,,80,C14110547500 表第六,h
+J_23BDE,est_men,,53,C14110547500 表第六,h
+J_35BDE,est_men,,53,C14110547500 表第六,h
+J_124INF,est_men,,3525,C14110547500 表第六,h
+J_3GDS,est_men,,2600,C14110547500 表第六,h
+J_5RECON,est_men,,418,C14110547500 表第六,h
+J_5FA,est_men,,1486,C14110547500 表第六,h
+J_5ENGR,est_men,,759,C14110547500 表第六,h
+J_5TRANS,est_men,,493,C14110547500 表第六,h
+J_GDSRECON,est_men,,418,C14110547500 表第六,m
+J_GDSART,est_men,,1486,C14110547500 表第六,h
+J_GDSENG,est_men,,760,C14110547500 表第六,m
+J_GDSTRANS,est_men,,493,C14110547500 表第六,h
+J_18MTNART,est_men,,2407,C14110547500 表第六,h
+J_12ENG,est_men,,672,C14110547500 表第六,h
+J_12TRANS,est_men,,1898,C14110547500 表第六,h
+J_18RECON,est_men,,452,C14110547500 表第六 (reading uncertain),l
+J_1ATKBN,est_men,,491,C14110547500 表第四,h
+J_3TKGP,est_men,,3622,C14110547500 表第四 (subtotal checks),h
+J_1TK,est_men,,649,C14110547500 表第四,h
+J_2TK,est_men,,649,C14110547500 表第四,h
+J_6TK,est_men,,649,C14110547500 表第四,h
+J_14TK,est_men,,443,C14110547500 表第四,h
+J_3MTNART,est_men,,2521,C14110547500 表第四,h
+J_3HFA,est_men,,1773,C14110547500 表第四,h
+J_18HFA,est_men,,1252,C14110547500 表第四,h
+J_21HFA,est_men,,1024,C14110547500 表第四,h
+J_MORTAR,est_men,,648,C14110547500 表第四 (14th Ind Mortar Bn only),h
+J_ARMYAD,est_men,,2836,C14110547500 表第四 (17 AD HQ + 4 AA bns + 3 ind AA coys),h
+J_4ENG,est_men,,617,C14110547500 表第四,h
+J_15ENG,est_men,,937,C14110547500 表第四,h
+J_23ENG,est_men,,1684,C14110547500 表第四,h
+J_5INDENG,est_men,,165,C14110547500 表第四,h
+J_25SIG,est_men,,2994,"C14110547500 表第四 (whole signals group: 1 Tel Regt 2365, 86 Wire 405, radio plts, fixed radio)",m
+J_9RLY,est_men,,2519,C14110547500 表第四 (excludes 1 bn + part materiel depot),l
+J_2RLY,est_men,,66,C14110547500 表第四 (if J_2RLY = 第二鉄道監部 2nd Railway Inspectorate),m
+J_ATKCOY,est_men,,1256,"C14110547500 表第四 (8 coys; 145 each, 6th Coy 241?)",m
+J_BRIDGE,est_men,,2573,C14110547500 表第四 (3 bridging + 3 river-crossing coys),m
+J_LOCTPS,est_men,,33005,"C14110547500 表第一 (LoC/service total; Kirby B = 36,719)",h
+J_5DIV,note,"Matsui; Kirby App.15: 15,342 men, 1,008 vehicles (mechanized)","add: 表第六 gives 991 vehicles (no horses); Kirby 1,008",C14110547500 表第六,m
+J_IGD,note,"Nishimura; Kirby App.15: 12,649 men, 914 vehicles",add: 表第六 gives 898 vehicles (no horses); Kirby 914,C14110547500 表第六,m
+J_25ARMY,note,"Yamashita; Kirby App.15 note 1: 125,408 earmarked (A 88,689 + B 36,719); far fewer landed","add: JACAR 表第四 splits 125,408 as 92,403 combat/army troops + 33,005 LoC; 7,320 vehicles, 11,516 horses; +~10,000 shipping (船舶 約一万) excluded",C14110547500 表第四; C14110547500 表第一,h
+J_3TKGP,note,Kirby App.15 note 3: 79 medium + 100 light at end Jan 1942 (after 2nd Tank Regt left),"add: 3,622 men, 520 vehicles (HQ 66/7; 1,2,6 TK 649/95 each; 14 TK 443/48; eng 671/96; sig 139/14; maint 172/22; trains 184/48)",C14110547500 表第四,h
+J_14TK,note,45 light tanks; with the Guards Division from Feb 1942,"add: attached to Guards Division in the pre-war task organisation (別表第二), i.e. from the start",C14110547100 別表第二 p.0138,h
+J_1TK,note,37 medium + 20 light,"add: attached 5 Div, landing echelon 1 (Singora, less light tank coy which landed at Patani)",C14110547100 別表第二 p.0138; C14110546900 p.0113,h
+J_6TK,note,,"add: attached 5 Div, landing echelon 1",C14110547100 別表第二 p.0139,h
+J_2TK,note,transferred to 16th Army 29 Jan 1942 (less light tank company),"add: attached 5 Div, landing echelon 2 (≈X+8) with 3 Tk Gp HQ",C14110547100 別表第二 p.0139,h
+J_1ATKBN,note,,add: attached Guards Division in pre-war task organisation,C14110547100 別表第二 p.0138,h
+J_21INF,note,reached Singora 8 Jan (kirby 4949); not in action this week,add: planned landing echelon 3 with 21 Bde HQ and II/5 FA,C14110547100 別表第二 p.0138,h
+J_21BDE,note,landed Singora 27 Dec/8 Jan (kirby app18 n1),add: planned landing echelon 3,C14110547100 別表第二 p.0138,h
+J_56INF,note,east coast: Kota Bharu to Kuantan; parent corrected from J_18DIV: Kirby App.15: 23rd Inf Bde (Takumi),"add: Takumi Det echelon 1 = 23 Bde HQ, 56i, 1 coy 18 Mtn Arty, 1 coy 12 Eng, AT coys 6/7, 21 Ind AA coy, 1/3 medical, 1 field hospital",C14110547100 別表第二 p.0141-0142,h
+J_42INF,note,attached to 9 Bde operations at Slim River,"add: X-day landing: one bn at Tepha, regiment less 1 bn at Patani",C14110546900 p.0113,h
+J_15ENG,note,,"add: type 甲; 5 Div attached, echelon 3",C14110547100 別表第一 p.0130; C14110547100 別表第二 p.0140,h
+J_23ENG,note,boats; 18th Div crossing,add: type 戊; 5 Div attached echelon 3 less 2 coys (which are with 2nd Landing Group),"C14110547100 別表第一 p.0130; C14110547100 別表第二 p.0140,0145",h
+J_4ENG,note,,add: type 甲; attached 18 Div echelon 3 (less 1 coy),C14110547100 別表第二 p.0142,h
+J_14ENG,parent,J_25ARMY,"J_2LANDGP (if created): 14th Ind Eng is in 第二揚陸団, not in 25 Army 戦闘序列",C14110547100 別表第二 p.0145,m
+J_26ENG,parent,J_25ARMY,J_2LANDGP (if created): 26th Ind Eng (less 1 coy) is in 第二揚陸団,C14110547100 別表第二 p.0145,m
+J_18HFA,note,,add: type 乙; 5 Div attached echelon 3,C14110547100 別表第一 p.0129; C14110547100 別表第二 p.0140,h
+J_3HFA,note,,"add: type 甲; one bn 5 Div echelon 2, rest echelon 3",C14110547100 別表第二 p.0139-0140,h
+J_21HFA,note,,add: attached 18 Div echelon 3 (pre-war),C14110547100 別表第二 p.0142,h
+J_3MTNART,note,,"add: 2,521 men, 240 veh, 1,506 horses; army troops echelon 4",C14110547500 表第四; C14110547100 別表第二 p.0148,h
+J_21CAV,note,"attached to 5th Division, then Army Crossing Operations Unit",flag: no 21st Cavalry in 25 Army 戦闘序列 (Nov 1941); check JM-54 source (could be a later attachment or a misreading),C14110547100 別表第一 p.0128-0137,m
+J_15CAV,note,"attached to 18th Division, then Army Crossing Operations Unit",flag: no 15th Cavalry in 25 Army 戦闘序列 (Nov 1941); check source,C14110547100 別表第一 p.0128-0137,m
+J_20ENG,note,Guards crossing Strait of Johore,flag: no 20th Ind Eng in 戦闘序列; the Guards had 第二十野戦道路隊 (20th Field Road Unit) attached — possible confusion,C14110547100 別表第一 p.0134; C14110547100 別表第二 p.0138,l
+J_2HVYART,note,,flag: not in Nov 1941 戦闘序列 (later reinforcement?),C14110547100 別表第一 p.0129,m
+J_GUNINF,note,,flag: not in Nov 1941 戦闘序列,C14110547100 別表第一 p.0128-0137,l
+J_18RECON,name,18th Division 22nd Cavalry / Reconnaissance Battalion,"騎兵第二十二大隊 (22nd Cavalry Battalion), 18 Div",C14110547500 表第六,m
+J_5INDENG,name,5th Independent Engineer Company/Regiment,独立工兵第五中隊(重渡河) 5th Ind Engineer Company (heavy river-crossing),C14110547100 別表第一 p.0130,h
+J_2RLY,name,2nd Railway Unit,第二鉄道監部 2nd Railway Inspectorate (HQ),C14110547100 別表第一 p.0130,m
+J_5RLY,new_row,,name=鉄道第五聯隊 5th Railway Regiment; parent=J_25ARMY; type=eng; echelon=regt; est_men=2354,C14110547100 別表第一 p.0130; C14110547500 表第四,h
+J_1RLYMAT,new_row,,name=第一鉄道材料廠 1st Railway Materiel Depot; parent=J_2RLY; type=svc; echelon=grp; est_men=1058?,C14110547100 別表第一 p.0130; C14110547500 表第四,m
+J_SPRLY4,new_row,,name=第四特設鉄道隊 4th Special Railway Unit; parent=J_2RLY; type=eng; echelon=regt; est_men=2760,C14110547100 別表第一 p.0130; C14110547500 表第四,h
+J_SPRLY5,new_row,,name=第五特設鉄道隊 5th Special Railway Unit; parent=J_2RLY; type=eng; echelon=regt; est_men=2760,C14110547100 別表第一 p.0130; C14110547500 表第四,h
+J_1TELREGT,new_row,,name=電信第一聯隊 1st Telegraph Regiment; parent=J_25SIG; type=sig; echelon=regt; est_men=2365,C14110547100 別表第一 p.0130; C14110547500 表第四,h
+J_1BALLOON,new_row,,name=第一気球中隊 1st Balloon Company; parent=J_ARMYART; type=arty; echelon=coy; est_men=151,C14110547100 別表第一 p.0130; C14110547500 表第四,h
+J_17AD,new_row,,name=第十七野戦防空隊司令部 17th Field Air Defence HQ; parent=J_ARMYAD; type=aa; echelon=hq; est_men=78,C14110547100 別表第一 p.0129; C14110547500 表第四,h
+J_51AA,new_row,,name=野戦高射砲第五十一大隊(甲) 51st Field AA Bn; parent=J_17AD; type=aa; echelon=bn; est_men=667,C14110547100 別表第一 p.0129; C14110547500 表第四,h
+J_33AA,new_row,,name=野戦高射砲第三十三大隊(乙) 33rd Field AA Bn; parent=J_17AD; type=aa; echelon=bn; est_men=522,C14110547100 別表第一 p.0129; C14110547500 表第四,h
+J_34AA,new_row,,name=野戦高射砲第三十四大隊(乙) 34th Field AA Bn; parent=J_17AD; type=aa; echelon=bn; est_men=522,C14110547100 別表第一 p.0129; C14110547500 表第四,h
+J_35AA,new_row,,name=野戦高射砲第三十五大隊(乙) 35th Field AA Bn; parent=J_17AD; type=aa; echelon=bn; est_men=522,C14110547100 別表第一 p.0129; C14110547500 表第四,h
+J_AACOY,new_row,,name=独立野戦高射砲中隊 21/26/35 (one id); parent=J_17AD; type=aa; echelon=coy; est_men=525 (175 each),C14110547100 別表第一 p.0129; C14110547500 表第四,h
+J_14MORTAR,new_row,,name=独立臼砲第十四大隊 14th Ind Mortar Bn; parent=J_ARMYART; type=arty; echelon=bn; est_men=648,C14110547100 別表第一 p.0129; C14110547500 表第四,h
+J_PURSUIT3,new_row,,name=追撃第三大隊 3rd Pursuit Bn; parent=J_25ARMY; type=inf?; echelon=bn; est_men=936,C14110547100 別表第一 p.0131; C14110547500 表第四,h
+J_PURSUIT5,new_row,,name=追撃第五大隊 5th Pursuit Bn; parent=J_25ARMY; type=inf?; echelon=bn; est_men=936,C14110547100 別表第一 p.0131; C14110547500 表第四,h
+J_2KEMPEI,new_row,,name=第二野戦憲兵隊 2nd Field Kempeitai; parent=J_25ARMY; type=svc; echelon=grp; est_men=416,C14110547100 別表第一 p.0131; C14110547500 表第四,h
+J_TKGPSPT,new_row,,name=第三戦車団 工兵隊/通信隊/整備隊/段列 (one id); parent=J_3TKGP; type=eng/svc; echelon=grp; est_men=1166 (671+139+172+184),C14110547500 表第四,h
+J_TAKUMI,new_row,,name=佗美支隊 Takumi Detachment (task force); parent=J_18DIV; type=mixed; echelon=det; est_men=,C14110547100 別表第二 p.0141-0142,h
+J_2LANDGP,new_row,,name=第二揚陸団 2nd Landing Group (shipping engineers; outside 25 Army 戦闘序列); parent=J_25ARMY; type=eng; echelon=grp; est_men=~10000? (船舶 約一万 margin),C14110547100 別表第二 p.0145-0146; C14110547500 表第四 margin,m
+J_SHIPAA,new_row,,name=船舶高射砲第一・第二聯隊 (main bodies); parent=J_2LANDGP; type=aa; echelon=regt; est_men=,C14110547100 別表第二 p.0145,h

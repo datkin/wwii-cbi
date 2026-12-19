@@ -1,0 +1,209 @@
+echelon_path,unit_ja,unit_en,commander,men,vehicles,horses,tanks,x_allocation,notes,source
+25A,第二十五軍,25th Army,"陸軍中将 山下奉文 (Yamashita Tomoyuki), 親補 6 Nov 1941","125,408 (grand total 計; = 92,403 表第四 + 33,005 表第一)","7,320","11,516",,,"Table margin: 船舶 約一万 [?] (shipping troops c.10,000, not counted)",C14110547500 p.0156-0157 (表第四 計); C14110546800 p.0110
+25A,第二十五軍司令部,25th Army HQ,,580,100 [?],60,,戦闘司令所 lands Singora X-day with 5D 1st echelon (龍城丸); rest of HQ with 5D 2nd echelon,,C14110547100 p.0128 (別表第一 戦闘序列); C14110547500 表第四 sec1 (p.0154-0155)
+25A,近衛師団,Imperial Guards Division,,"12,649",898,0,,"Under 15th Army initially (Bangkok); 配属: 独立速射砲第一大隊, 戦車第十四聯隊, 第二十野戦道路隊, 第十二野戦防疫給水部",motorised (no horses); total = 表第六 sum and 表第四 column,C14110547100 p.0128 (別表第一 戦闘序列); C14110547100 p.0138 (別表第二 軍隊区分); C14110547500 表第六 (p.0164-0166)
+25A > 近衛師団,師団司令部,Guards Div HQ,,300,37,,,,,C14110547500 表第六 (p.0164-0166)
+25A > 近衛師団,歩兵団司令部,Guards Infantry Group HQ,,80,7,,,,,C14110547500 表第六 (p.0164-0166)
+25A > 近衛師団 > 歩兵団,近衛歩兵第三聯隊,3rd Guards Infantry Regiment,,"2,600",100,,,,listed as 仝 (ditto) for 4th/5th,C14110547500 表第六 (p.0164-0166)
+25A > 近衛師団 > 歩兵団,近衛歩兵第四聯隊,4th Guards Infantry Regiment,,"2,600",100,,,,listed as 仝 (ditto) for 4th/5th,C14110547500 表第六 (p.0164-0166)
+25A > 近衛師団 > 歩兵団,近衛歩兵第五聯隊,5th Guards Infantry Regiment,,"2,600",100,,,,listed as 仝 (ditto) for 4th/5th,C14110547500 表第六 (p.0164-0166)
+25A > 近衛師団,捜索聯隊,Guards Reconnaissance Regiment,,418 [?],38,,,,"vehicle cell annotated ""1/6"" in pencil",C14110547500 表第六 (p.0164-0166)
+25A > 近衛師団,野砲兵聯隊,Guards Field Artillery Regiment,,"1,486",204,,,,,C14110547500 表第六 (p.0164-0166)
+25A > 近衛師団,工兵聯隊,Guards Engineer Regiment,,760 [?] (759/760),52,,,,,C14110547500 表第六 (p.0164-0166)
+25A > 近衛師団,師団通信隊,Guards Div Signals,,187,20,,,,,C14110547500 表第六 (p.0164-0166)
+25A > 近衛師団,輜重兵聯隊,Guards Transport Regiment,,493,135,,,,,C14110547500 表第六 (p.0164-0166)
+25A > 近衛師団,兵器勤務隊,Guards Ordnance Duty Unit,,131 [?] (blotted),17,,,,,C14110547500 表第六 (p.0164-0166)
+25A > 近衛師団,衛生隊,Guards Medical Unit,,533,47 [?],,,,,C14110547500 表第六 (p.0164-0166)
+25A > 近衛師団,野戦病院(四箇),Guards field hospitals,,461,41,,,,,C14110547500 表第六 (p.0164-0166)
+25A,第五師団,5th Division,,"15,342",991,0,,"First-echelon landing force: X-day Singora (main), Patani, Tepha; main body less c. half of vehicles 第一次; vehicles 第二次; 21iB HQ/21i/II-5A/ordnance/1 field hosp 第三次","motorised (no horses). Kirby App.15 gives 1,008 vehicles",C14110547100 p.0128 (別表第一 戦闘序列); C14110547100 p.0138 (別表第二 軍隊区分); C14110547500 表第六 (p.0164-0166)
+25A > 第五師団,師団司令部,5 Div HQ,,300,37,,,第一次,,C14110547500 表第六 (p.0164-0166)
+25A > 第五師団,歩兵第九旅団司令部,9th Infantry Brigade HQ,,87,7,,,第一次 (Singora; HQ symbol 9iB in plan p.0113),,C14110547500 表第六 (p.0164-0166); C14110546900 p.0113
+25A > 第五師団 > 歩兵第九旅団,歩兵第十一聯隊,11th Infantry Regiment,,"2,600",98,,,第一次 Singora,,C14110547500 表第六 (p.0164-0166)
+25A > 第五師団 > 歩兵第九旅団,歩兵第四十一聯隊,41st Infantry Regiment,,"2,600",98,,,第一次 Singora,,C14110547500 表第六 (p.0164-0166)
+25A > 第五師団,歩兵第二十一旅団司令部,21st Infantry Brigade HQ,,87,7,,,第三次,,C14110547500 表第六 (p.0164-0166); C14110547100 p.0138 (別表第二 軍隊区分)
+25A > 第五師団 > 歩兵第二十一旅団,歩兵第二十一聯隊,21st Infantry Regiment,,"2,600",98,,,第三次,,C14110547500 表第六 (p.0164-0166); C14110547100 p.0138 (別表第二 軍隊区分)
+25A > 第五師団 > 歩兵第二十一旅団,歩兵第四十二聯隊,42nd Infantry Regiment,,"2,600",98,,,第一次: main (less 1 bn) at Patani; 1 bn at Tepha (ターパー),,C14110547500 表第六 (p.0164-0166); C14110546900 p.0113
+25A > 第五師団,捜索第五聯隊,5th Reconnaissance Regiment,,418,38,,,第一次 Singora less light-tank coy (LTK coy to Patani),,C14110547500 表第六 (p.0164-0166); C14110546900 p.0113
+25A > 第五師団,野砲兵第五聯隊,5th Field Artillery Regiment,,"1,486",204,,,第一次: Singora (less III Bn) ; III Bn (less 9th Bty) Patani; II Bn 第三次,,C14110547500 表第六 (p.0164-0166); C14110546900 p.0113; C14110547100 p.0138 (別表第二 軍隊区分)
+25A > 第五師団,工兵第五聯隊,5th Engineer Regiment,,759,52,,,第一次,,C14110547500 表第六 (p.0164-0166)
+25A > 第五師団,師団通信隊,5 Div Signals,,187,20,,,第一次,,C14110547500 表第六 (p.0164-0166)
+25A > 第五師団,輜重兵第五聯隊,5th Transport Regiment,,493,135,,,第一次 (less 1 coy at Patani),,C14110547500 表第六 (p.0164-0166)
+25A > 第五師団,兵器勤務隊,5 Div Ordnance Duty Unit,,131,17,,,第三次,,C14110547500 表第六 (p.0164-0166)
+25A > 第五師団,衛生隊,5 Div Medical Unit,,533,41,,,"第一次 (2/3 Singora, 1/3 Patani)",,C14110547500 表第六 (p.0164-0166)
+25A > 第五師団,野戦病院(四箇),5 Div field hospitals,,461,41,,,第一次 / one hospital 第三次,,C14110547500 表第六 (p.0164-0166)
+25A,第十八師団,18th Division,,"22,206",433 [?],"5,707",,"第三次 (main body via Canton/Formosa, X+25 Singora/Patani); 欠如: 川口支隊 (Borneo) and 佗美支隊 units; 配属 第三次: 独立速射砲第十二中隊, 独立野戦高射砲第三十五中隊, 野戦重砲兵第二十一大隊, 独立工兵第四聯隊(甲)(一中隊欠), 第十渡河材料中隊, 第十一野戦防疫給水部(一部欠)",strength figure is the full division incl. 35 Bde/124i (Kawaguchi) and 23 Bde/56i (Takumi),C14110547100 p.0128 (別表第一 戦闘序列); C14110547100 p.0142 (別表第二 軍隊区分); C14110547500 表第六 (p.0164-0166)
+25A > 第十八師団,師団司令部,18 Div HQ,,340,,165 [?],,,,C14110547500 表第六 (p.0164-0166)
+25A > 第十八師団,歩兵第三十五旅団司令部,35th Infantry Brigade HQ,,53,,16,,欠如 (川口支隊 — Borneo),,C14110547500 表第六 (p.0164-0166); C14110547100 p.0142 (別表第二 軍隊区分)
+25A > 第十八師団 > 歩兵第三十五旅団,歩兵第百十四聯隊,114th Infantry Regiment,,"3,525",,429,,第三次 with division,,C14110547500 表第六 (p.0164-0166)
+25A > 第十八師団 > 歩兵第三十五旅団,歩兵第百二十四聯隊,124th Infantry Regiment,,"3,525",,429,,欠如 (川口支隊 — Borneo),listed as 仝,C14110547500 表第六 (p.0164-0166)
+25A > 第十八師団,歩兵第二十三旅団司令部,23rd Infantry Brigade HQ,,53,,16,,佗美支隊 (Takumi Det) 第一次 Kota Bharu,,C14110547500 表第六 (p.0164-0166); C14110547100 p.0141 (別表第二 軍隊区分)
+25A > 第十八師団 > 歩兵第二十三旅団,歩兵第五十五聯隊,55th Infantry Regiment,,"3,525",,429,,第三次 with division,"仝; pencil ""Ri"" annotation",C14110547500 表第六 (p.0164-0166)
+25A > 第十八師団 > 歩兵第二十三旅団,歩兵第五十六聯隊,56th Infantry Regiment,,"3,525",,429,,佗美支隊 第一次 Kota Bharu (horses/vehicles mostly 第二次),仝; a 56th column is struck through in the brigade block (moved/duplicated),C14110547500 表第六 (p.0164-0166); C14110547100 p.0141 (別表第二 軍隊区分)
+25A > 第十八師団,騎兵第二十二大隊,22nd Cavalry Battalion,,452 [?],,429 [?],,,reading uncertain,C14110547500 表第六 (p.0164-0166)
+25A > 第十八師団,山砲兵第十八聯隊,18th Mountain Artillery Regiment,,"2,407",33 [?],"1,402",,one coy with 佗美支隊,,C14110547500 表第六 (p.0164-0166); C14110547100 p.0141 (別表第二 軍隊区分)
+25A > 第十八師団,工兵第十二聯隊,12th Engineer Regiment,,672,,99,,one coy with 佗美支隊,,C14110547500 表第六 (p.0164-0166); C14110547100 p.0141 (別表第二 軍隊区分)
+25A > 第十八師団,師団通信隊,18 Div Signals,,246,,45,,part with 佗美支隊,,C14110547500 表第六 (p.0164-0166)
+25A > 第十八師団,輜重兵第十二聯隊,12th Transport Regiment,,"1,898",,"1,451",,,,C14110547500 表第六 (p.0164-0166)
+25A > 第十八師団,兵器勤務隊,18 Div Ordnance Duty Unit,,121,,,,,,C14110547500 表第六 (p.0164-0166)
+25A > 第十八師団,衛生隊,18 Div Medical Unit,,"1,101",,128 [?],,1/3 with 佗美支隊,"derived so that column sums to 22,206",C14110547500 表第六 (p.0164-0166)
+25A > 第十八師団,野戦病院(四箇),18 Div field hospitals,,715,,229,,one with 佗美支隊,,C14110547500 表第六 (p.0164-0166)
+25A > 第十八師団,病馬廠,18 Div veterinary depot,,48,,,,,,C14110547500 表第六 (p.0164-0166)
+25A > 軍直,独立速射砲第一大隊,1st Independent Anti-Tank (QF gun) Battalion,,491,67,,,配属 近衛師団,,C14110547100 p.0128 (別表第一 戦闘序列); C14110547100 p.0138 (別表第二 軍隊区分); C14110547500 表第四 sec1
+25A > 軍直,独立速射砲第一中隊,Independent AT company No.一,,145,16,,,5D 第一次,"; coys subtotal (1,256) men ✓ /(112) veh ✓",C14110547100 p.0128-0129 (別表第一 戦闘序列); C14110547100 p.0138-0142 (別表第二 軍隊区分); C14110547500 表第四 sec1
+25A > 軍直,独立速射砲第二中隊,Independent AT company No.二,,145,16,,,5D 第一次,"; coys subtotal (1,256) men ✓ /(112) veh ✓",C14110547100 p.0128-0129 (別表第一 戦闘序列); C14110547100 p.0138-0142 (別表第二 軍隊区分); C14110547500 表第四 sec1
+25A > 軍直,独立速射砲第四中隊,Independent AT company No.四,,145,16,,,5D 第一次,"; coys subtotal (1,256) men ✓ /(112) veh ✓",C14110547100 p.0128-0129 (別表第一 戦闘序列); C14110547100 p.0138-0142 (別表第二 軍隊区分); C14110547500 表第四 sec1
+25A > 軍直,独立速射砲第五中隊,Independent AT company No.五,,145,16,,,5D 第一次,"; coys subtotal (1,256) men ✓ /(112) veh ✓",C14110547100 p.0128-0129 (別表第一 戦闘序列); C14110547100 p.0138-0142 (別表第二 軍隊区分); C14110547500 表第四 sec1
+25A > 軍直,独立速射砲第六中隊,Independent AT company No.六,,241 [?],struck (0),77 [?],,佗美支隊 第一次,"horse-drawn variant inferred: vehicle cell struck, group has 77 horses; men digit corrected; coys subtotal (1,256) men ✓ /(112) veh ✓",C14110547100 p.0128-0129 (別表第一 戦闘序列); C14110547100 p.0138-0142 (別表第二 軍隊区分); C14110547500 表第四 sec1
+25A > 軍直,独立速射砲第七中隊,Independent AT company No.七,,145,16,,,佗美支隊 第一次,"; coys subtotal (1,256) men ✓ /(112) veh ✓",C14110547100 p.0128-0129 (別表第一 戦闘序列); C14110547100 p.0138-0142 (別表第二 軍隊区分); C14110547500 表第四 sec1
+25A > 軍直,独立速射砲第十一中隊,Independent AT company No.十一,,145,16,,,5D 第二次,"; coys subtotal (1,256) men ✓ /(112) veh ✓",C14110547100 p.0128-0129 (別表第一 戦闘序列); C14110547100 p.0138-0142 (別表第二 軍隊区分); C14110547500 表第四 sec1
+25A > 軍直,独立速射砲第十二中隊,Independent AT company No.十二,,145,16,,,18D 第三次,"; coys subtotal (1,256) men ✓ /(112) veh ✓",C14110547100 p.0128-0129 (別表第一 戦闘序列); C14110547100 p.0138-0142 (別表第二 軍隊区分); C14110547500 表第四 sec1
+25A > 軍直,第三戦車団,3rd Tank Group (4 tank regiments),,"3,622",520,,,HQ 第二次 with 5D,"upper vehicle line also shows (6,116) [meaning unclear]",C14110547100 p.0129 (別表第一 戦闘序列); C14110547500 表第四 sec1
+25A > 軍直 > 第三戦車団,第三戦車団司令部,3rd Tank Group HQ,,66,7,,,5D 第二次,,C14110547500 表第四 sec1
+25A > 軍直 > 第三戦車団,戦車第一聯隊,1st Tank Regiment,,649,95,,,5D 第一次 Singora (less light tank coy → Patani),,C14110547500 表第四 sec1; C14110547100 p.0138 (別表第二 軍隊区分); C14110546900 p.0113
+25A > 軍直 > 第三戦車団,戦車第二聯隊,2nd Tank Regiment,,649,95,,,5D 第二次,,C14110547500 表第四 sec1; C14110547100 p.0139 (別表第二 軍隊区分)
+25A > 軍直 > 第三戦車団,戦車第六聯隊,6th Tank Regiment,,649,95,,,5D 第一次,,C14110547500 表第四 sec1; C14110547100 p.0139 (別表第二 軍隊区分)
+25A > 軍直 > 第三戦車団,戦車第十四聯隊,14th Tank Regiment,,443,48,,,配属 近衛師団,,C14110547500 表第四 sec1; C14110547100 p.0138 (別表第二 軍隊区分)
+25A > 軍直 > 第三戦車団,第三戦車団工兵隊,3rd Tank Group Engineer Unit,,671,96,,,5D 第二次,,C14110547500 表第四 sec1; C14110547100 p.0139 (別表第二 軍隊区分)
+25A > 軍直 > 第三戦車団,第三戦車団通信隊,3rd Tank Group Signal Unit,,139,14,,,5D 第三次,,C14110547500 表第四 sec1; C14110547100 p.0140 (別表第二 軍隊区分)
+25A > 軍直 > 第三戦車団,第三戦車団整備隊,3rd Tank Group Maintenance Unit,,172,22,,,,not listed separately in 別表第二,C14110547500 表第四 sec1
+25A > 軍直 > 第三戦車団,第三戦車団段列,3rd Tank Group Trains,,184,48,,,5D 第三次,,C14110547500 表第四 sec1; C14110547100 p.0140 (別表第二 軍隊区分)
+25A > 軍直,独立山砲兵第三聯隊,3rd Independent Mountain Artillery Regiment,,"2,521",240,"1,506",,軍直 第四次,,C14110547100 p.0129 (別表第一 戦闘序列); C14110547100 p.0148 (別表第二 軍隊区分); C14110547500 表第四 sec2
+25A > 軍直,野戦重砲兵第三聯隊(甲),3rd Heavy Field Artillery Regiment (Type A),,"1,773",153,,,"5D: one bn 第二次, rest 第三次",,C14110547100 p.0129 (別表第一 戦闘序列); C14110547100 p.0139-0140 (別表第二 軍隊区分); C14110547500 表第四 sec2
+25A > 軍直,野戦重砲兵第十八聯隊(乙),18th Heavy Field Artillery Regiment (Type B),,"1,252",(struck),(struck),,5D 第三次,vehicle and horse cells struck through,C14110547100 p.0129 (別表第一 戦闘序列); C14110547100 p.0140 (別表第二 軍隊区分); C14110547500 表第四 sec2
+25A > 軍直,野戦重砲兵第二十一大隊,21st Heavy Field Artillery Battalion,,"1,024",19,765,,配属 18D 第三次,assignment of 19/765 between 21st Bn and mortar bn by column position,C14110547100 p.0129 (別表第一 戦闘序列); C14110547100 p.0142 (別表第二 軍隊区分); C14110547500 表第四 sec2
+25A > 軍直,独立臼砲第十四大隊,14th Independent Mortar Battalion,,648,7,,,軍直 第三次,,C14110547100 p.0129 (別表第一 戦闘序列); C14110547100 p.0146 (別表第二 軍隊区分); C14110547500 表第四 sec2
+25A > 軍直,第十七野戦防空隊司令部,17th Field Air Defence Unit HQ,,78,6 [?],,,軍直 第三次,"AA group subtotal 2,836 men / 257 vehicles",C14110547100 p.0129 (別表第一 戦闘序列); C14110547100 p.0146 (別表第二 軍隊区分); C14110547500 表第四 sec2
+25A > 軍直 > 第十七野戦防空隊,野戦高射砲第五十一大隊(甲),Field AA Battalion 五十一大隊(甲),,667,93 [?],,,5D 第二次,"AA group (2,836 men ✓ / 257 veh, readings sum 255); column order in table: HQ,34,35,51,21c,26c,35c,33",C14110547100 p.0129 (別表第一 戦闘序列); C14110547500 表第四 sec2
+25A > 軍直 > 第十七野戦防空隊,野戦高射砲第三十三大隊(乙),Field AA Battalion 三十三大隊(乙),,522,28,,,not in 別表第二 [?],"AA group (2,836 men ✓ / 257 veh, readings sum 255); column order in table: HQ,34,35,51,21c,26c,35c,33",C14110547100 p.0129 (別表第一 戦闘序列); C14110547500 表第四 sec2
+25A > 軍直 > 第十七野戦防空隊,野戦高射砲第三十四大隊(乙),Field AA Battalion 三十四大隊(乙),,522,28,,,軍直 第三次,"AA group (2,836 men ✓ / 257 veh, readings sum 255); column order in table: HQ,34,35,51,21c,26c,35c,33",C14110547100 p.0129 (別表第一 戦闘序列); C14110547500 表第四 sec2
+25A > 軍直 > 第十七野戦防空隊,野戦高射砲第三十五大隊(乙),Field AA Battalion 三十五大隊(乙),,522,28,,,軍直 第三次,"AA group (2,836 men ✓ / 257 veh, readings sum 255); column order in table: HQ,34,35,51,21c,26c,35c,33",C14110547100 p.0129 (別表第一 戦闘序列); C14110547500 表第四 sec2
+25A > 軍直 > 第十七野戦防空隊,独立野戦高射砲第二十一中隊,Independent Field AA Company No.二十一,,175,24,,,佗美支隊 第一次,,C14110547100 p.0129 (別表第一 戦闘序列); C14110547500 表第四 sec2
+25A > 軍直 > 第十七野戦防空隊,独立野戦高射砲第二十六中隊,Independent Field AA Company No.二十六,,175,24,,,"5D 第一次 (Singora, plan ""26AA"")",,C14110547100 p.0129 (別表第一 戦闘序列); C14110547500 表第四 sec2
+25A > 軍直 > 第十七野戦防空隊,独立野戦高射砲第三十五中隊,Independent Field AA Company No.三十五,,175,24,,,18D 第三次,,C14110547100 p.0129 (別表第一 戦闘序列); C14110547500 表第四 sec2
+25A > 軍直,第一気球中隊,1st Balloon Company,,151,26,,,5D 第三次,,C14110547100 p.0130 (別表第一 戦闘序列); C14110547100 p.0140 (別表第二 軍隊区分); C14110547500 表第四 sec2
+25A > 軍直,独立工兵第四聯隊(甲),4th Independent Engineer Regiment (Type A),,617,(group 271),,,18D 第三次 (less 1 coy); 1 coy 第五次 [?],,"C14110547100 p.0130 (別表第一 戦闘序列); C14110547100 p.0142,0149 (別表第二 軍隊区分); C14110547500 表第四 sec2"
+25A > 軍直,独立工兵第十五聯隊(甲),15th Independent Engineer Regiment (Type A),,937,(group 271),,,5D 第三次,,C14110547100 p.0130 (別表第一 戦闘序列); C14110547100 p.0140 (別表第二 軍隊区分); C14110547500 表第四 sec2
+25A > 軍直,独立工兵第二十三聯隊(戊),23rd Independent Engineer Regiment (Type E),,"1,684",(group 271),(196 [?]),,"5D 第三次 (less 2 coys, which go to 第二揚陸団)","engineer group subtotal 3,403 men, 271 vehicles, 196 horses","C14110547100 p.0130 (別表第一 戦闘序列); C14110547100 p.0140,0145 (別表第二 軍隊区分); C14110547500 表第四 sec2"
+25A > 軍直,独立工兵第五中隊(重渡河),5th Independent Engineer Company (heavy river-crossing),,165,,,,軍直 第三次,,C14110547100 p.0130 (別表第一 戦闘序列); C14110547100 p.0146 (別表第二 軍隊区分); C14110547500 表第四 sec2
+25A > 軍直,第二鉄道監部,2nd Railway Inspectorate,,66,3 [?],,,,"railway group subtotal 15,265 men, 77 vehicles, 59 horses",C14110547100 p.0130 (別表第一 戦闘序列); C14110547500 表第四 sec2
+25A > 軍直,鉄道第五聯隊,5th Railway Regiment,,"2,354",8 [?],59,,,,C14110547100 p.0130 (別表第一 戦闘序列); C14110547500 表第四 sec2
+25A > 軍直,鉄道第九聯隊,9th Railway Regiment,,"2,519 [?] (less 1 bn and part of materiel depot)",,,,2 coys 5D 第一次 区処; main body 第二次; 欠如: c.700 men under a bn commander + materiel depot main body,,C14110547100 p.0130 (別表第一 戦闘序列); C14110547100 p.0140-0144 (別表第二 軍隊区分); C14110547500 表第四 sec2
+25A > 軍直,第一鉄道材料廠,1st Railway Materiel Depot,,"1,058 [?] (written 一五八; 1,058 closes group sum)",,,,,"railway group (15,265) ✓ / (77) ✓ / (59) ✓",C14110547100 p.0130 (別表第一 戦闘序列); C14110547500 表第四 sec2
+25A > 軍直,第百二停車場司令部(乙),102nd Station HQ,,17,,,,,"railway group (15,265) ✓ / (77) ✓ / (59) ✓",C14110547100 p.0130 (別表第一 戦闘序列); C14110547500 表第四 sec2
+25A > 軍直,第百六十一停車場司令部(乙),161st Station HQ,,17,,,,,"railway group (15,265) ✓ / (77) ✓ / (59) ✓",C14110547100 p.0130 (別表第一 戦闘序列); C14110547500 表第四 sec2
+25A > 軍直,第四特設鉄道隊,4th Special Railway Unit,,"2,760",33,,,,"railway group (15,265) ✓ / (77) ✓ / (59) ✓",C14110547100 p.0130 (別表第一 戦闘序列); C14110547500 表第四 sec2
+25A > 軍直,第五特設鉄道隊,5th Special Railway Unit,,"2,760",33,,,,"railway group (15,265) ✓ / (77) ✓ / (59) ✓",C14110547100 p.0130 (別表第一 戦闘序列); C14110547500 表第四 sec2
+25A > 軍直,第二十五軍通信隊,25th Army Signal Unit,,"(signals group 2,994)",(188),(281),,軍通信隊 第一〜三次,,C14110547100 p.0130 (別表第一 戦闘序列); C14110547100 p.0143-0144 (別表第二 軍隊区分); C14110547500 表第四 sec3
+25A > 軍直 > 軍通信隊,電信第一聯隊,1st Telegraph Regiment,,"2,365",137,272,,HQ main 第一次; wire 2 coys + radio 1 plt + 51 fixed radio → 5D commander 区処 第一次; etc.,,C14110547100 p.0130 (別表第一 戦闘序列); C14110547100 p.0143-0144 (別表第二 軍隊区分)
+25A > 軍直 > 軍通信隊,独立有線第八十六中隊,86th Independent Wire Company,,405,45,,,18D 区処 第三次,"signals group (2,994) ✓ / (188) ✓ / (281) ✓",C14110547100 p.0131 (別表第一 戦闘序列); C14110547100 p.0143-0144 (別表第二 軍隊区分); C14110547500 表第四 sec3
+25A > 軍直 > 軍通信隊,独立無線第五十五小隊,55th Independent Radio Platoon,,31,3 [?],,,第三次,"signals group (2,994) ✓ / (188) ✓ / (281) ✓",C14110547100 p.0131 (別表第一 戦闘序列); C14110547100 p.0143-0144 (別表第二 軍隊区分); C14110547500 表第四 sec3
+25A > 軍直 > 軍通信隊,独立無線第五十六小隊,56th Independent Radio Platoon,,31,3 [?],,,第二次,"signals group (2,994) ✓ / (188) ✓ / (281) ✓",C14110547100 p.0131 (別表第一 戦闘序列); C14110547100 p.0143-0144 (別表第二 軍隊区分); C14110547500 表第四 sec3
+25A > 軍直 > 軍通信隊,独立無線第八十小隊,80th Independent Radio Platoon,,32 [?],,9 [?],,not in 別表第二 [?],"signals group (2,994) ✓ / (188) ✓ / (281) ✓",C14110547100 p.0131 (別表第一 戦闘序列); C14110547100 p.0143-0144 (別表第二 軍隊区分); C14110547500 表第四 sec3
+25A > 軍直 > 軍通信隊,第三十七固定無線隊,37th Fixed Radio Unit,,26,,,,not in 別表第二 [?],"signals group (2,994) ✓ / (188) ✓ / (281) ✓",C14110547100 p.0131 (別表第一 戦闘序列); C14110547100 p.0143-0144 (別表第二 軍隊区分); C14110547500 表第四 sec3
+25A > 軍直 > 軍通信隊,第五十一固定無線隊,51st Fixed Radio Unit,,26,,,,5D 区処 第一次,"signals group (2,994) ✓ / (188) ✓ / (281) ✓",C14110547100 p.0131 (別表第一 戦闘序列); C14110547100 p.0143-0144 (別表第二 軍隊区分); C14110547500 表第四 sec3
+25A > 軍直 > 軍通信隊,第五十二固定無線隊,52nd Fixed Radio Unit,,26,,,,第二次,"signals group (2,994) ✓ / (188) ✓ / (281) ✓",C14110547100 p.0131 (別表第一 戦闘序列); C14110547100 p.0143-0144 (別表第二 軍隊区分); C14110547500 表第四 sec3
+25A > 軍直 > 軍通信隊,第五十三固定無線隊,53rd Fixed Radio Unit,,26,,,,第二次,"signals group (2,994) ✓ / (188) ✓ / (281) ✓",C14110547100 p.0131 (別表第一 戦闘序列); C14110547100 p.0143-0144 (別表第二 軍隊区分); C14110547500 表第四 sec3
+25A > 軍直 > 軍通信隊,第五十四固定無線隊,54th Fixed Radio Unit,,26,,,,第一次,"signals group (2,994) ✓ / (188) ✓ / (281) ✓",C14110547100 p.0131 (別表第一 戦闘序列); C14110547100 p.0143-0144 (別表第二 軍隊区分); C14110547500 表第四 sec3
+25A > 軍直,追撃第三大隊,3rd Pursuit Battalion (追撃大隊),,936,,429,,第五次 [?],unit type uncertain (horsed; 429 horses),C14110547100 p.0131 (別表第一 戦闘序列); C14110547100 p.0149 (別表第二 軍隊区分); C14110547500 表第四 sec3
+25A > 軍直,追撃第五大隊,5th Pursuit Battalion (追撃大隊),,936,,429,,第四次,仝,C14110547100 p.0131 (別表第一 戦闘序列); C14110547100 p.0148 (別表第二 軍隊区分); C14110547500 表第四 sec3
+25A > 軍直,第二野戦憲兵隊,2nd Field Kempeitai,,416,15,81,,軍直 第三次,,C14110547100 p.0131 (別表第一 戦闘序列); C14110547100 p.0146 (別表第二 軍隊区分); C14110547500 表第四 sec3
+25A > 軍直,第二十一架橋材料中隊,21st Bridging Materiel Company,,410,150 [?],,,第四次,"bridging/river-crossing group subtotal 2,573 men, 519 vehicles, 852 horses",C14110547100 p.0131 (別表第一 戦闘序列); C14110547500 表第四 sec3
+25A > 軍直,第二十二架橋材料中隊,22nd Bridging Materiel Company,,410,150 [?],,,5D 第三次,"bridging/river-crossing group subtotal 2,573 men, 519 vehicles, 852 horses",C14110547100 p.0131 (別表第一 戦闘序列); C14110547500 表第四 sec3
+25A > 軍直,第二十七架橋材料中隊,27th Bridging Materiel Company,,410,150 [?],,,5D 第一次,"bridging/river-crossing group subtotal 2,573 men, 519 vehicles, 852 horses",C14110547100 p.0131 (別表第一 戦闘序列); C14110547500 表第四 sec3
+25A > 軍直,第十渡河材料中隊,10th River-Crossing Materiel Company,,528 [?],,,,18D 第三次,"group subtotal (2,573) vs readings 2,593; one RC coy 69 vehicles, two RC coys 426 horses each (column assignment uncertain)",C14110547100 p.0132 (別表第一 戦闘序列); C14110547500 表第四 sec3
+25A > 軍直,第十五渡河材料中隊,15th River-Crossing Materiel Company,,230 [?],,,,5D 第三次,"group subtotal (2,573) vs readings 2,593; one RC coy 69 vehicles, two RC coys 426 horses each (column assignment uncertain)",C14110547100 p.0132 (別表第一 戦闘序列); C14110547500 表第四 sec3
+25A > 軍直,第六師団第二十一渡河材料中隊,6th Division 21st River-Crossing Materiel Company,,605 [?],,,,5D 第二次,"group subtotal (2,573) vs readings 2,593; one RC coy 69 vehicles, two RC coys 426 horses each (column assignment uncertain)",C14110547100 p.0132 (別表第一 戦闘序列); C14110547500 表第四 sec3
+25A > 兵站部隊,第四十一兵站地区隊,四十一 L of C Area Unit,,"1,749",8,86,,5D 区処 第二次,"4 units = 6,996 / 32 / 344",C14110547100 p.0132 (別表第一 戦闘序列); C14110547500 表第一 (p.0158-0160)
+25A > 兵站部隊,第四十七兵站地区隊,四十七 L of C Area Unit,,"1,749",8,86,,軍直 第三次,"4 units = 6,996 / 32 / 344",C14110547100 p.0132 (別表第一 戦闘序列); C14110547500 表第一 (p.0158-0160)
+25A > 兵站部隊,第五十八兵站地区隊,五十八 L of C Area Unit,,"1,749",8,86,,第四次,"4 units = 6,996 / 32 / 344",C14110547100 p.0132 (別表第一 戦闘序列); C14110547500 表第一 (p.0158-0160)
+25A > 兵站部隊,第七十八兵站地区隊,七十八 L of C Area Unit,,"1,749",8,86,,軍直 第三次,"4 units = 6,996 / 32 / 344",C14110547100 p.0132 (別表第一 戦闘序列); C14110547500 表第一 (p.0158-0160)
+25A > 兵站部隊,第五野戦輸送司令部,5th Field Transport HQ,,,,,,軍直 第三次,no figure entered,C14110547100 p.0132 (別表第一 戦闘序列); C14110547500 表第一 (p.0158-0160)
+25A > 兵站部隊,独立自動車第三十五大隊,三十五 Independent Motor Transport Battalion,,808,216,,,第四次,"8 bns = 6,464 men / 1,728 vehicles",C14110547100 p.0132-0133 (別表第一 戦闘序列); C14110547500 表第一 (p.0158-0160)
+25A > 兵站部隊,独立自動車第四十二大隊,四十二 Independent Motor Transport Battalion,,808,216,,,第四次,"8 bns = 6,464 men / 1,728 vehicles",C14110547100 p.0132-0133 (別表第一 戦闘序列); C14110547500 表第一 (p.0158-0160)
+25A > 兵站部隊,独立自動車第四十五大隊,四十五 Independent Motor Transport Battalion,,808,216,,,第五次 [?],"8 bns = 6,464 men / 1,728 vehicles",C14110547100 p.0132-0133 (別表第一 戦闘序列); C14110547500 表第一 (p.0158-0160)
+25A > 兵站部隊,独立自動車第五十五大隊,五十五 Independent Motor Transport Battalion,,808,216,,,18D 区処 第三次,"8 bns = 6,464 men / 1,728 vehicles",C14110547100 p.0132-0133 (別表第一 戦闘序列); C14110547500 表第一 (p.0158-0160)
+25A > 兵站部隊,独立自動車第五十七大隊,五十七 Independent Motor Transport Battalion,,808,216,,,18D 区処 第三次,"8 bns = 6,464 men / 1,728 vehicles",C14110547100 p.0132-0133 (別表第一 戦闘序列); C14110547500 表第一 (p.0158-0160)
+25A > 兵站部隊,独立自動車第五十九大隊,五十九 Independent Motor Transport Battalion,,808,216,,,第四次,"8 bns = 6,464 men / 1,728 vehicles",C14110547100 p.0132-0133 (別表第一 戦闘序列); C14110547500 表第一 (p.0158-0160)
+25A > 兵站部隊,独立自動車第六十大隊,六十 Independent Motor Transport Battalion,,808,216,,,軍直 第三次,"8 bns = 6,464 men / 1,728 vehicles",C14110547100 p.0132-0133 (別表第一 戦闘序列); C14110547500 表第一 (p.0158-0160)
+25A > 兵站部隊,独立自動車第六十一大隊,六十一 Independent Motor Transport Battalion,,808,216,,,軍直 第三次,"8 bns = 6,464 men / 1,728 vehicles",C14110547100 p.0132-0133 (別表第一 戦闘序列); C14110547500 表第一 (p.0158-0160)
+25A > 兵站部隊,独立自動車第二百十一中隊,二百十一 Independent Motor Transport Company,,183,51,,,第四次,"12 coys = 2,196 / 612",C14110547100 p.0133 (別表第一 戦闘序列); C14110547500 表第一 (p.0158-0160)
+25A > 兵站部隊,独立自動車第二百十二中隊,二百十二 Independent Motor Transport Company,,183,51,,,第五次 [?],"12 coys = 2,196 / 612",C14110547100 p.0133 (別表第一 戦闘序列); C14110547500 表第一 (p.0158-0160)
+25A > 兵站部隊,独立自動車第二百三十四中隊,二百三十四 Independent Motor Transport Company,,183,51,,,第三次,"12 coys = 2,196 / 612",C14110547100 p.0133 (別表第一 戦闘序列); C14110547500 表第一 (p.0158-0160)
+25A > 兵站部隊,独立自動車第二百三十五中隊,二百三十五 Independent Motor Transport Company,,183,51,,,第三次,"12 coys = 2,196 / 612",C14110547100 p.0133 (別表第一 戦闘序列); C14110547500 表第一 (p.0158-0160)
+25A > 兵站部隊,独立自動車第二百七十四中隊,二百七十四 Independent Motor Transport Company,,183,51,,,第四次,"12 coys = 2,196 / 612",C14110547100 p.0133 (別表第一 戦闘序列); C14110547500 表第一 (p.0158-0160)
+25A > 兵站部隊,独立自動車第二百七十五中隊,二百七十五 Independent Motor Transport Company,,183,51,,,第四次,"12 coys = 2,196 / 612",C14110547100 p.0133 (別表第一 戦闘序列); C14110547500 表第一 (p.0158-0160)
+25A > 兵站部隊,独立自動車第二百九十九中隊,二百九十九 Independent Motor Transport Company,,183,51,,,5D 区処 第二次,"12 coys = 2,196 / 612",C14110547100 p.0133 (別表第一 戦闘序列); C14110547500 表第一 (p.0158-0160)
+25A > 兵站部隊,独立自動車第三百二中隊,三百二 Independent Motor Transport Company,,183,51,,,5D 区処 第三次,"12 coys = 2,196 / 612",C14110547100 p.0133 (別表第一 戦闘序列); C14110547500 表第一 (p.0158-0160)
+25A > 兵站部隊,独立自動車第三百三中隊,三百三 Independent Motor Transport Company,,183,51,,,5D 区処 第三次,"12 coys = 2,196 / 612",C14110547100 p.0133 (別表第一 戦闘序列); C14110547500 表第一 (p.0158-0160)
+25A > 兵站部隊,独立自動車第三百四中隊,三百四 Independent Motor Transport Company,,183,51,,,第三次,"12 coys = 2,196 / 612",C14110547100 p.0133 (別表第一 戦闘序列); C14110547500 表第一 (p.0158-0160)
+25A > 兵站部隊,独立自動車第三百七中隊,三百七 Independent Motor Transport Company,,183,51,,,第五次 [?],"12 coys = 2,196 / 612",C14110547100 p.0133 (別表第一 戦闘序列); C14110547500 表第一 (p.0158-0160)
+25A > 兵站部隊,独立自動車第三百八中隊,三百八 Independent Motor Transport Company,,183,51,,,第五次,"12 coys = 2,196 / 612",C14110547100 p.0133 (別表第一 戦闘序列); C14110547500 表第一 (p.0158-0160)
+25A > 兵站部隊,自動車第二十八聯隊,28th Motor Transport Regiment,,764,321 [?],,,第四次,,C14110547100 p.0133 (別表第一 戦闘序列); C14110547500 表第一 (p.0158-0160)
+25A > 兵站部隊,独立輜重兵第五十二中隊,五十二 Independent Transport (horse) Company,,430,,355,,5D 第二次,2 coys = 860 / 710 horses,C14110547100 p.0133-0134 (別表第一 戦闘序列); C14110547500 表第一 (p.0158-0160)
+25A > 兵站部隊,独立輜重兵第五十四中隊,五十四 Independent Transport (horse) Company,,430,,355,,5D 第三次,2 coys = 860 / 710 horses,C14110547100 p.0133-0134 (別表第一 戦闘序列); C14110547500 表第一 (p.0158-0160)
+25A > 兵站部隊,第一手押軽便鉄道隊,一 Hand-pushed Light Railway Unit,,,,,,第四次,no figure entered,C14110547100 p.0134 (別表第一 戦闘序列); C14110547500 表第一 (p.0158-0160)
+25A > 兵站部隊,第二手押軽便鉄道隊,二 Hand-pushed Light Railway Unit,,,,,,第四次,no figure entered,C14110547100 p.0134 (別表第一 戦闘序列); C14110547500 表第一 (p.0158-0160)
+25A > 兵站部隊,第十一野戦測量隊,11th Field Survey Unit,,178,15,,,第四次,,C14110547100 p.0134 (別表第一 戦闘序列); C14110547500 表第一 (p.0158-0160)
+25A > 兵站部隊,第二十野戦道路隊,二十 Field Road Construction Unit,,304,,14,,近衛 配属,3 = 912 / 42 horses,C14110547100 p.0134 (別表第一 戦闘序列); C14110547500 表第一 (p.0158-0160)
+25A > 兵站部隊,第三十三野戦道路隊,三十三 Field Road Construction Unit,,304,,14,,第四次,3 = 912 / 42 horses,C14110547100 p.0134 (別表第一 戦闘序列); C14110547500 表第一 (p.0158-0160)
+25A > 兵站部隊,第三十四野戦道路隊,三十四 Field Road Construction Unit,,304,,14,,軍直 第三次,3 = 912 / 42 horses,C14110547100 p.0134 (別表第一 戦闘序列); C14110547500 表第一 (p.0158-0160)
+25A > 兵站部隊,第七野戦作井中隊,七 Field Well-drilling Company,,119,,24,,第五次,3 = 357 / 72 horses,C14110547100 p.0134 (別表第一 戦闘序列); C14110547500 表第一 (p.0158-0160)
+25A > 兵站部隊,第十野戦作井中隊,十 Field Well-drilling Company,,119,,24,,第四次,3 = 357 / 72 horses,C14110547100 p.0134 (別表第一 戦闘序列); C14110547500 表第一 (p.0158-0160)
+25A > 兵站部隊,第十五野戦作井中隊,十五 Field Well-drilling Company,,119,,24,,軍直 第三次,3 = 357 / 72 horses,C14110547100 p.0134 (別表第一 戦闘序列); C14110547500 表第一 (p.0158-0160)
+25A > 兵站部隊,第十五野戦勤務隊,15th Field Duty Unit,,"(4,038 incl. 6 land-duty coys)",,,,,,C14110547100 p.0134 (別表第一 戦闘序列); C14110547500 表第一 (p.0158-0160)
+25A > 兵站部隊 > 第十五野戦勤務隊,陸上勤務第七十三中隊,七十三 Land Duty Company,,673,,,,軍直 第三次,"6 = 4,038",C14110547100 p.0134-0135 (別表第一 戦闘序列); C14110547500 表第一 (p.0158-0160)
+25A > 兵站部隊 > 第十五野戦勤務隊,陸上勤務第七十四中隊,七十四 Land Duty Company,,673,,,,第五次,"6 = 4,038",C14110547100 p.0134-0135 (別表第一 戦闘序列); C14110547500 表第一 (p.0158-0160)
+25A > 兵站部隊 > 第十五野戦勤務隊,陸上勤務第七十五中隊,七十五 Land Duty Company,,673,,,,第四次,"6 = 4,038",C14110547100 p.0134-0135 (別表第一 戦闘序列); C14110547500 表第一 (p.0158-0160)
+25A > 兵站部隊 > 第十五野戦勤務隊,陸上勤務第七十七中隊,七十七 Land Duty Company,,673,,,,第五次,"6 = 4,038",C14110547100 p.0134-0135 (別表第一 戦闘序列); C14110547500 表第一 (p.0158-0160)
+25A > 兵站部隊 > 第十五野戦勤務隊,陸上勤務第七十八中隊,七十八 Land Duty Company,,673,,,,第五次,"6 = 4,038",C14110547100 p.0134-0135 (別表第一 戦闘序列); C14110547500 表第一 (p.0158-0160)
+25A > 兵站部隊 > 第十五野戦勤務隊,陸上勤務第七十九中隊,七十九 Land Duty Company,,673,,,,第五次,"6 = 4,038",C14110547100 p.0134-0135 (別表第一 戦闘序列); C14110547500 表第一 (p.0158-0160)
+25A > 兵站部隊,陸上勤務第八十五中隊,八十五 Land Duty Company,,[?] (railway group),,,,,listed with railway group in 表第四,C14110547100 p.0135 (別表第一 戦闘序列); C14110547500 表第四 sec2
+25A > 兵站部隊,陸上勤務第百中隊,百 Land Duty Company,,[?] (railway group),,,,,listed with railway group in 表第四,C14110547100 p.0135 (別表第一 戦闘序列); C14110547500 表第四 sec2
+25A > 兵站部隊,陸上勤務第百一中隊,百一 Land Duty Company,,[?] (railway group),,,,,listed with railway group in 表第四,C14110547100 p.0135 (別表第一 戦闘序列); C14110547500 表第四 sec2
+25A > 兵站部隊,陸上勤務第百二中隊,百二 Land Duty Company,,[?] (railway group),,,,鉄道第九聯隊 配属 第二次,listed with railway group in 表第四,C14110547100 p.0135 (別表第一 戦闘序列); C14110547500 表第四 sec2
+25A > 兵站部隊,水上勤務第三十八中隊,三十八 Water Duty Company,,511,,,,第四次,"2 = 1,022",C14110547100 p.0135 (別表第一 戦闘序列); C14110547500 表第一 (p.0158-0160)
+25A > 兵站部隊,水上勤務第五十九中隊,五十九 Water Duty Company,,511,,,,第五次,"2 = 1,022",C14110547100 p.0135 (別表第一 戦闘序列); C14110547500 表第一 (p.0158-0160)
+25A > 兵站部隊,第三野戦建築隊,3rd Field Construction Unit,,"(1,022 with its coys)",,,,HQ 軍直 第三次,,C14110547100 p.0135 (別表第一 戦闘序列); C14110547500 表第一 (p.0158-0160)
+25A > 兵站部隊 > 第三野戦建築隊,建築勤務第五十三中隊,五十三 Construction Duty Company,,"[?] (group 1,022)",,,,第四次,,C14110547100 p.0135 (別表第一 戦闘序列); C14110547500 表第一 (p.0158-0160)
+25A > 兵站部隊 > 第三野戦建築隊,建築勤務第五十四中隊,五十四 Construction Duty Company,,"[?] (group 1,022)",,,,第五次,,C14110547100 p.0135 (別表第一 戦闘序列); C14110547500 表第一 (p.0158-0160)
+25A > 兵站部隊 > 第三野戦建築隊,建築勤務第五十五中隊,五十五 Construction Duty Company,,"[?] (group 1,022)",,,,軍直 第三次,,C14110547100 p.0135 (別表第一 戦闘序列); C14110547500 表第一 (p.0158-0160)
+25A > 兵站部隊,建築勤務第四十七中隊,四十七 Construction Duty Company,,[?] (railway group),,,,,listed with railway group in 表第四,C14110547100 p.0135 (別表第一 戦闘序列); C14110547500 表第四 sec2
+25A > 兵站部隊,建築勤務第六十中隊,六十 Construction Duty Company,,[?] (railway group),,,,,listed with railway group in 表第四,C14110547100 p.0135 (別表第一 戦闘序列); C14110547500 表第四 sec2
+25A > 兵站部隊,第十七野戦郵便隊,17th Field Post Unit,,281 [?],23 [?],,,第五次,,C14110547100 p.0135 (別表第一 戦闘序列); C14110547500 表第一 (p.0158-0160)
+25A > 兵站部隊,第十六兵站衛生隊,16th L of C Medical Unit,,"(group 2,154)",,,,HQ 軍直 第三次,,C14110547100 p.0136 (別表第一 戦闘序列); C14110547500 表第一 (p.0158-0160)
+25A > 兵站部隊,第六十八兵站病院,六十八 L of C Hospital,,359,,,,軍直 第三次,"6 = 2,154",C14110547100 p.0136 (別表第一 戦闘序列); C14110547500 表第一 (p.0158-0160)
+25A > 兵站部隊,第九十三兵站病院,九十三 L of C Hospital,,359,,,,5D 区処 第一次,"6 = 2,154",C14110547100 p.0136 (別表第一 戦闘序列); C14110547500 表第一 (p.0158-0160)
+25A > 兵站部隊,第九十四兵站病院,九十四 L of C Hospital,,359,,,,第四次,"6 = 2,154",C14110547100 p.0136 (別表第一 戦闘序列); C14110547500 表第一 (p.0158-0160)
+25A > 兵站部隊,第百四兵站病院,百四 L of C Hospital,,359,,,,第五次,"6 = 2,154",C14110547100 p.0136 (別表第一 戦闘序列); C14110547500 表第一 (p.0158-0160)
+25A > 兵站部隊,第百六兵站病院,百六 L of C Hospital,,359,,,,第四次,"6 = 2,154",C14110547100 p.0136 (別表第一 戦闘序列); C14110547500 表第一 (p.0158-0160)
+25A > 兵站部隊,第百七兵站病院,百七 L of C Hospital,,359,,,,第四次,"6 = 2,154",C14110547100 p.0136 (別表第一 戦闘序列); C14110547500 表第一 (p.0158-0160)
+25A > 兵站部隊,第十五患者輸送隊,15th Patient Transport Unit,,,,,,HQ 軍直 第三次,,C14110547100 p.0136 (別表第一 戦闘序列); C14110547500 表第一 (p.0158-0160)
+25A > 兵站部隊 > 第十五患者輸送隊,患者輸送第五十八小隊,五十八 Patient Transport Platoon,,54,,,,第四次,4 = 216,C14110547100 p.0136 (別表第一 戦闘序列); C14110547500 表第一 (p.0158-0160)
+25A > 兵站部隊 > 第十五患者輸送隊,患者輸送第六十小隊,六十 Patient Transport Platoon,,54,,,,18D 区処 第三次,4 = 216,C14110547100 p.0136 (別表第一 戦闘序列); C14110547500 表第一 (p.0158-0160)
+25A > 兵站部隊 > 第十五患者輸送隊,患者輸送第六十一小隊,六十一 Patient Transport Platoon,,54,,,,軍直 第三次,4 = 216,C14110547100 p.0136 (別表第一 戦闘序列); C14110547500 表第一 (p.0158-0160)
+25A > 兵站部隊 > 第十五患者輸送隊,患者輸送第六十二小隊,六十二 Patient Transport Platoon,,54,,,,第四次,4 = 216,C14110547100 p.0136 (別表第一 戦闘序列); C14110547500 表第一 (p.0158-0160)
+25A > 兵站部隊,第十一野戦防疫給水部,11th Field Epidemic Prevention & Water Supply Unit,,253,30 [?],,,18D 第三次 (part),,C14110547100 p.0136 (別表第一 戦闘序列); C14110547500 表第一 (p.0158-0160)
+25A > 兵站部隊,第十二野戦防疫給水部,12th Field Epidemic Prevention & Water Supply Unit,,253,30 [?],,,近衛 配属,,C14110547100 p.0136 (別表第一 戦闘序列); C14110547500 表第一 (p.0158-0160)
+25A > 兵站部隊,第二十四野戦防疫給水部(乙),24th Field Epidemic Prevention & Water Supply Unit (B),,361,45 [?],,,軍直 第三次,3 units = 867,C14110547100 p.0136 (別表第一 戦闘序列); C14110547500 表第一 (p.0158-0160)
+25A > 兵站部隊,第十二兵站病馬廠,12th L of C Veterinary Hospital,,[?],,,,軍直 第三次,figures in table 第一 left columns largely illegible,C14110547100 p.0137 (別表第一 戦闘序列); C14110547500 表第一 (p.0158-0160)
+25A > 兵站部隊,第十八軍馬防疫廠,18th Army Horse Epidemic Prevention Depot,,[?],,,,軍直 第三次,figures in table 第一 left columns largely illegible,C14110547100 p.0137 (別表第一 戦闘序列); C14110547500 表第一 (p.0158-0160)
+25A > 兵站部隊,第二十三野戦兵器廠,23rd Field Ordnance Depot,,[?],,,,parts 第一/三/四次; main 第五次,figures in table 第一 left columns largely illegible,C14110547100 p.0137 (別表第一 戦闘序列); C14110547500 表第一 (p.0158-0160)
+25A > 兵站部隊,第二十三野戦自動車廠,23rd Field Motor Vehicle Depot,,[?],,,,parts 第一/三/四次; main 第五次,figures in table 第一 left columns largely illegible,C14110547100 p.0137 (別表第一 戦闘序列); C14110547500 表第一 (p.0158-0160)
+25A > 兵站部隊,第二十三野戦貨物廠,23rd Field Freight (supply) Depot,,[?],,,,parts 第一/三/四次; main 第五次,figures in table 第一 left columns largely illegible,C14110547100 p.0137 (別表第一 戦闘序列); C14110547500 表第一 (p.0158-0160)
+25A > 第二揚陸団 (軍隊区分 only),第二揚陸団(独立工兵第十一聯隊及同第十四聯隊の各一中隊欠),"2nd Landing Group (11th & 14th Ind Eng Regts, each less 1 coy)",,,,,,第二揚陸団,"shipping-engineer landing group; not in 別表第一 戦闘序列; probably the ""船舶 約一万"" of the table margin [?]",C14110547100 p.0145-0146 (別表第二 軍隊区分)
+25A > 第二揚陸団 (軍隊区分 only),独立工兵第二十六聯隊(一中隊欠),26th Independent Engineer Regiment (less 1 coy),,,,,,第二揚陸団,"shipping-engineer landing group; not in 別表第一 戦闘序列; probably the ""船舶 約一万"" of the table margin [?]",C14110547100 p.0145-0146 (別表第二 軍隊区分)
+25A > 第二揚陸団 (軍隊区分 only),独立工兵第二十三聯隊の二中隊,2 coys of 23rd Ind Eng Regt,,,,,,第二揚陸団,"shipping-engineer landing group; not in 別表第一 戦闘序列; probably the ""船舶 約一万"" of the table margin [?]",C14110547100 p.0145-0146 (別表第二 軍隊区分)
+25A > 第二揚陸団 (軍隊区分 only),船舶高射砲第一聯隊の主力,1st Shipping AA Regiment (main body),,,,,,第二揚陸団,"shipping-engineer landing group; not in 別表第一 戦闘序列; probably the ""船舶 約一万"" of the table margin [?]",C14110547100 p.0145-0146 (別表第二 軍隊区分)
+25A > 第二揚陸団 (軍隊区分 only),船舶高射砲第二聯隊の主力,2nd Shipping AA Regiment (main body),,,,,,第二揚陸団,"shipping-engineer landing group; not in 別表第一 戦闘序列; probably the ""船舶 約一万"" of the table margin [?]",C14110547100 p.0145-0146 (別表第二 軍隊区分)
+25A > 第二揚陸団 (軍隊区分 only),船舶通信聯隊の主力,Shipping Signal Regiment (main body),,,,,,第二揚陸団,"shipping-engineer landing group; not in 別表第一 戦闘序列; probably the ""船舶 約一万"" of the table margin [?]",C14110547100 p.0145-0146 (別表第二 軍隊区分)
+25A > 第二揚陸団 (軍隊区分 only),泛水作業隊,Launching (boat) work unit,,,,,,第二揚陸団,"shipping-engineer landing group; not in 別表第一 戦闘序列; probably the ""船舶 約一万"" of the table margin [?]",C14110547100 p.0145-0146 (別表第二 軍隊区分)
+25A > 第二揚陸団 (軍隊区分 only),第二、第三船舶工作廠,2nd & 3rd Shipping Workshops,,,,,,第二揚陸団,"shipping-engineer landing group; not in 別表第一 戦闘序列; probably the ""船舶 約一万"" of the table margin [?]",C14110547100 p.0145-0146 (別表第二 軍隊区分)
+25A > 第二揚陸団 (軍隊区分 only),第四十六碇泊場司令部(甲)の主力,46th Anchorage HQ (A) main body,,,,,,第二揚陸団,"shipping-engineer landing group; not in 別表第一 戦闘序列; probably the ""船舶 約一万"" of the table margin [?]",C14110547100 p.0145-0146 (別表第二 軍隊区分)
+25A > 第二揚陸団 (軍隊区分 only),第四十九碇泊場司令部(甲),49th Anchorage HQ (A),,,,,,第二揚陸団,"shipping-engineer landing group; not in 別表第一 戦闘序列; probably the ""船舶 約一万"" of the table margin [?]",C14110547100 p.0145-0146 (別表第二 軍隊区分)
+25A > 第二揚陸団 (軍隊区分 only),陸上勤務第百五中隊,105th Land Duty Coy,,,,,,第二揚陸団,"shipping-engineer landing group; not in 別表第一 戦闘序列; probably the ""船舶 約一万"" of the table margin [?]",C14110547100 p.0145-0146 (別表第二 軍隊区分)
+25A > 第二揚陸団 (軍隊区分 only),陸上勤務第百六中隊,106th Land Duty Coy,,,,,,第二揚陸団,"shipping-engineer landing group; not in 別表第一 戦闘序列; probably the ""船舶 約一万"" of the table margin [?]",C14110547100 p.0145-0146 (別表第二 軍隊区分)
+25A > 第二揚陸団 (軍隊区分 only),水上勤務第四十七中隊,47th Water Duty Coy,,,,,,第二揚陸団,"shipping-engineer landing group; not in 別表第一 戦闘序列; probably the ""船舶 約一万"" of the table margin [?]",C14110547100 p.0145-0146 (別表第二 軍隊区分)
+25A > 第二揚陸団 (軍隊区分 only),水上勤務第五十一中隊,51st Water Duty Coy,,,,,,第二揚陸団,"shipping-engineer landing group; not in 別表第一 戦闘序列; probably the ""船舶 約一万"" of the table margin [?]",C14110547100 p.0145-0146 (別表第二 軍隊区分)
+25A > 第二揚陸団 (軍隊区分 only),水上勤務第五十二中隊,52nd Water Duty Coy,,,,,,第二揚陸団,"shipping-engineer landing group; not in 別表第一 戦闘序列; probably the ""船舶 約一万"" of the table margin [?]",C14110547100 p.0145-0146 (別表第二 軍隊区分)
+25A > 第二揚陸団 (軍隊区分 only),建築勤務第五十七中隊,57th Construction Duty Coy,,,,,,第二揚陸団,"shipping-engineer landing group; not in 別表第一 戦闘序列; probably the ""船舶 約一万"" of the table margin [?]",C14110547100 p.0145-0146 (別表第二 軍隊区分)
+25A > 第二揚陸団 (軍隊区分 only),建築勤務第五十八中隊,58th Construction Duty Coy,,,,,,第二揚陸団,"shipping-engineer landing group; not in 別表第一 戦闘序列; probably the ""船舶 約一万"" of the table margin [?]",C14110547100 p.0145-0146 (別表第二 軍隊区分)
