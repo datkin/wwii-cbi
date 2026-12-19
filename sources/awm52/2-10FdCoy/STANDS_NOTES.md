@@ -1,5 +1,9 @@
 # Proposed changes to `analysis/stands/stands.csv` from the 2/10 Fd Coy RAE war diary (AWM52 5/13/10/4)
 
+**Status: APPLIED 2026-12-19** to `analysis/stands/stands.csv` (v0.17), `units/strength_manual.csv`, `docs/design/rule-ledger.md` and
+`docs/design/logistics-evidence.md`; see `analysis/stands/CHANGELOG_awm52_2-10fdcoy.md` for every change, the options chosen and the
+proposals not applied. The text below is the proposal as written.
+
 These are proposals only. stands.csv has **not** been edited.
 - Citations use `awm52-2-10fdcoy:pNN`. Times are Malayan local.
 - Each item reads **field: current → proposed**, followed by the evidence.

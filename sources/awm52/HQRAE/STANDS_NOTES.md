@@ -1,5 +1,9 @@
 # Proposed changes to `analysis/stands/stands.csv` from the HQ RAE 8 Aust Div (CRE) war diary (AWM52 5/5/12/6, 5/5/12/5)
 
+**Status: APPLIED 2026-12-19** to `analysis/stands/stands.csv` (v0.18), `docs/design/rule-ledger.md` and
+`docs/design/logistics-evidence.md`; see `analysis/stands/CHANGELOG_awm52_rae.md` for every change, the options chosen and the
+proposals not applied. The text below is the proposal as written.
+
 These are proposals only. stands.csv has **not** been edited.
 - Citations use `awm52-rae:pNN` for Jan–Feb and `awm52-rae:dec-pNN` for Oct–Dec.
 - Priority: **A** fixes a number or time, **B** adds a unit or note, **C** is a new stand.

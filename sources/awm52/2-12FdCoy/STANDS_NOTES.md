@@ -1,5 +1,9 @@
 # Proposed changes to `analysis/stands/stands.csv` from the 2/12 Fd Coy RAE war diary (AWM52 5/13/12/6, 5/13/12/5)
 
+**Status: APPLIED 2026-12-19** to `analysis/stands/stands.csv` (v0.16), `units/strength_manual.csv`, `docs/design/rule-ledger.md` and
+`docs/design/logistics-evidence.md`; see `analysis/stands/CHANGELOG_awm52_2-12fdcoy.md` for every change, the options chosen and the
+proposals not applied. The text below is the proposal as written.
+
 These are proposals only. stands.csv has **not** been edited.
 - Citations use `awm52-2-12fdcoy:pNN` for the Jan–Feb file and `awm52-2-12fdcoy:dec-pNN` for the Dec 1941 log.
 - Times are Malayan local. Each item reads **field: current → proposed**, followed by the evidence.
