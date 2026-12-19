@@ -100,3 +100,14 @@ Japanese:
 - Rule ledger started: `docs/design/rule-ledger.md`.
 - Then: define the core measures once (pace, stand duration, odds at contact, cut-off rate) in code and compute them
   for history; decide the map representation with a quick reference-path test.
+
+## Addendum, same day: first look at the stands table
+
+`analysis/stands/` (48 stands, 8 Dec – 15 Feb; STANDS.md has method and caveats). Small sample, so hypotheses only:
+- Outcomes: held 3, withdrew 31 (forced 15, front intact but flank threatened 6, planned 10), broken 7, cut off 5,
+  surrendered 2. Proposed: an `end_cause` column so "withdrew" stops hiding three different things.
+- Duration: median 30 h (IQR 12–50 h, max 174 h). A position typically lasts about one to two daily turns.
+- Tanks: decisive where no anti-tank guns were in action; stopped wherever they were. AT cover looks binary.
+- Night: 6 of 7 positions that broke did so at night.
+- Cut-off: always via a road block, captured bridge or tanks behind the position.
+- Odds can't be computed yet: attacker strength in only 15 of 48 rows. Japanese strength per stand is the main gap.
