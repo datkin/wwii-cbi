@@ -303,10 +303,12 @@ C_XBN,1942-02-11,,,,,,,,,,after_loss,stated,kirby1:6727,m,'Only a few survivo[rs
 J_114INF,,3500,,,,,,,,,reported,stated,wig07:307,h,"each regiment 3,500 strong",114th and 124th Regts
 J_114INF,1941-12-08,3525,,,,,,,,,establishment,stated,kirby/app15.md,h,"units.csv est_men/est_tanks: 18th Division (Mutaguchi), in Malaya and on Singapore Island, NOT Borneo: sailed",
 J_11INF,,2600,,,,,,,,,reported,stated,wig07:305,h,"each regiment 2,600 strong",11th and 41st Regts
+J_11INF,1941-12-08,2464,,,,,,,,,reported,stated,jacar:C14110568700@0093,m,"embarkation table (main body), 50 vehicles, planned 10 Nov 1941; incl. III Bn (less 8,9 Coys) 472 = Ichikawa Det; 1 k 4 w 8 Dec (jacar:C14110569500@0228)",Hohei dai-11 rentai
 J_11INF,1941-12-08,2600,,,,,,,,,establishment,stated,kirby/app15.md; prasad/appH,h,units.csv est_men/est_tanks: main body landed at Telok Anson; III Bn detached as Ichikawa Det,
 J_14TK,1941-12-08,,,,,,,45,,,establishment,stated,kirby/app15.md note 3,h,units.csv est_men/est_tanks: 45 light tanks; with the Guards Division from Feb 1942,
 J_14TK,1941-12-08,,,,,,,45,,45 light,establishment,stated,kirby/app15.md note 3,h,,
 J_18DIV,1941-12-08,22206,,,,,,,,,establishment,stated,kirby/app15.md,h,"units.csv est_men/est_tanks: Mutaguchi; mostly not yet in Malaya; Kirby App.15: 22,206 men, 5,707 horses",
+J_1TK,1941-12-08,450,,,,,,,,,reported,stated,jacar:C14110568700@0093,m,"embarkation table: 1 Tk Regt less 1 coy, 40 tanks (main body); + 1 coy 73 men, 10 light tanks with the Ando Det (jacar:C14110568700@0089)",Sensha dai-1 rentai (1 chutai kaku)
 J_1TK,1941-12-08,,,,,,,57,,,establishment,stated,kirby/app15.md note 4,h,units.csv est_men/est_tanks: 37 medium + 20 light,
 J_1TK,1941-12-08,,,,,,,57,,37 medium + 20 light (3 medium coys of 10 medium+2 light each; 1 light coy of 10; HQ 2M+1L; munition train 5M+3L),establishment,stated,kirby/app15.md notes 3-4,h,,
 J_21INF,1941-12-08,2600,,,,,,,,,establishment,stated,kirby/app15.md,h,units.csv est_men/est_tanks: reached Singora 8 Jan (kirby 4949); not in action this week,
@@ -323,17 +325,21 @@ J_3AIR,,,,,,,,,,"14 type ""99"" Reconnaissance Planes",reported,stated,jm54:1144
 J_3AIR,,,,,,,,,,"6 [or 8?] type ""97"" Heavy Bombers",reported,stated,jm54:1144,h,Cooperating air units,83rd Independent Air Corps Unit
 J_3TKGP,1941-12-08,,,,,,,179,,,establishment,stated,kirby/app15.md,h,units.csv est_men/est_tanks: Kirby App.15 note 3: 79 medium + 100 light at end Jan 1942 (after 2nd Tank Regt ,
 J_3TKGP,1942-01-31,,,,,,,179,,"79 medium + 100 light (HQ 5+5; 1st, 6th, 14th Regts; one light coy 10) after 2nd Tank Regt left 29 Jan",establishment,stated,kirby/app15.md note 3,h,,
+J_41INF,1941-12-08,2621,,,,,,,,,reported,stated,jacar:C14110568700@0093,m,"embarkation table (main body), 50 vehicles, planned 10 Nov 1941; 13 k (3 offrs) at Singora 8 Dec vs Thai troops (jacar:C14110569500@0228); 3,4 Coys + half 1 MG Coy under Army HQ from 8 Dec (jacar:C14110568300@0070)",Hohei dai-41 rentai
 J_41INF,1941-12-08,2600,,,,,,,,,establishment,stated,kirby/app15.md,h,units.csv est_men/est_tanks: ,
 J_42INF,,2600,,,,,,,,,reported,stated,wig07:305,h,"each regiment 2,600 strong",21st and 42nd Regts
+J_42INF,1941-12-08,2703,,,,,,,,,reported,stated,jacar:C14110568700@0089,m,"embarkation table (Ando side), 44 vehicles, planned Nov 1941; less 18 k 37 w at Patani 8 Dec vs Thai troops (jacar:C14110569500@0228)",Hohei dai-42 rentai
 J_42INF,1941-12-08,2600,,,,,,,,,establishment,stated,kirby/app15.md; prasad/appH,h,units.csv est_men/est_tanks: attached to 9 Bde operations at Slim River,
 J_4GDS,1941-12-08,2600,,,,,,,,,establishment,stated,kirby/app15.md; prasad/appH,h,units.csv est_men/est_tanks: coastal advance,
 J_55INF,1941-12-08,3525,,,,,,,,,establishment,stated,prasad/appH,m,units.csv est_men/est_tanks: landed Kota Bharu 28 Dec; to Kuantan; parent corrected from J_18DIV: Kirby App.1,
 J_56INF,,3500,,,,,,,,,reported,stated,wig07:307,h,"each regiment 3,500 strong",55th and 56th Regts
 J_56INF,1941-12-08,3525,,,,,,,,,establishment,stated,prasad/appH,m,units.csv est_men/est_tanks: east coast: Kota Bharu to Kuantan; parent corrected from J_18DIV: Kirby App.15: ,
 J_5DIV,,15300,,,,,,,,,reported,stated,wig07:305,h,total strength,5th Division
+J_5DIV,1941-12-08,8180,,,,,,,,,reported,stated,jacar:C14110568700@0095,m,"NOT the division total: 5D units in the main-body (Singora) convoy only, first flight, 300 vehicles, planned 10 Nov 1941; 5D units on the Ando (Patani) side 3,539 (jacar:C14110568700@0091); 2nd flight 1,070 men + 500 veh (jacar:C14110568700@0083); division losses 25 Nov - 8 Dec: 33 k, 45 w, 14 died of disease, 1 missing, all vs Thai forces or on the voyage (jacar:C14110569500@0228)",dai-5 shidan
 J_5DIV,1941-12-08,15342,,,,,,,,,establishment,stated,kirby/app15.md,h,"units.csv est_men/est_tanks: Matsui; Kirby App.15: 15,342 men, 1,008 vehicles (mechanized)",
 J_5DIV,1942-02-08,,,,,,,,,"thirteen infantry battalions, with five in reserve",reported,stated,wig15:261,m,"available for the landings, per Japanese post-war accounts; ids ambiguous: J_5DIV;J_18DIV",5th and 18th Divisions
 J_5GDS,1941-12-08,2600,,,,,,,,,establishment,stated,kirby/app15.md,h,units.csv est_men/est_tanks: reached Ipoh 10 Jan (kirby 4950),
+J_5RECON,1941-12-08,354,,,,,,,,,reported,stated,jacar:C14110568700@0093,m,embarkation table: 5 Recon less 3 Coy (= Saeki force core); 14 vehicles + 8 armoured cars; 3 Coy (33 men) with the Ando Det (jacar:C14110568700@0089); 2 w 8 Dec (jacar:C14110569500@0228),Sosaku dai-5 rentai (dai-3 chutai kaku)
 J_6TK,1941-12-08,,,,,,,57,,,establishment,stated,kirby/app15.md note 3,h,units.csv est_men/est_tanks: ,
 J_6TK,1941-12-08,,,,,,,57,,37 medium + 20 light,establishment,stated,kirby/app15.md note 3,h,,
 J_GENZAN,1941-12-08,27,,,,,,,,,establishment,stated,jm107 s326-329,m,"units.csv est_men/est_tanks: 1st/2d sqn torpedo bombers, 3d sqn 500kg bombs (9+8+9 aircraft on 10 Dec)",
@@ -341,6 +347,7 @@ J_IGD,,12600,,,,,,,,,reported,stated,wig07:303,h,total strength,Imperial Guards
 J_IGD,,2600,,,,,,,,,reported,stated,wig07:303,h,"each regiment 2,600 strong","3rd, 4th and 5th Konoye Regts"
 J_IGD,1941-12-08,12649,,,,,,,,,establishment,stated,kirby/app15.md,h,"units.csv est_men/est_tanks: Nishimura; Kirby App.15: 12,649 men, 914 vehicles",
 J_III_11,1941-12-08,867,,,,,,,,,establishment,stated,gold jm54 845,m,units.csv est_men/est_tanks: 1/3 of regiment establishment (kirby app15 note 1),
+J_III_11,1941-12-08,472,,,,,,,,,reported,stated,jacar:C14110568700@0093,m,"embarkation table: III/11 less 8,9 Coys and part MG coy in Atsutasan Maru; Ichikawa Det planned ~1,000[?] with attachments (jacar:C14110568800@0115)",dai-3 daitai (11i)
 J_III_4GDS,1941-12-08,867,,,,,,,,,establishment,stated,gold jm54 800,m,units.csv est_men/est_tanks: landed Telok Anson 2 Jan,
 J_II_4GDS,1941-12-08,867,,,,,,,,,establishment,stated,gold jm54 867/872,m,units.csv est_men/est_tanks: seaborne battalion landed near Port Swettenham 10 Jan,
 J_I_4GDS,1941-12-08,867,,,,,,,,,establishment,stated,gold jm54 969,m,units.csv est_men/est_tanks: 'the 1st Battalion' of the Kokushi pursuit unit,

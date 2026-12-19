@@ -1,5 +1,9 @@
 # Proposed changes to `analysis/stands/stands.csv` from the 5th Division landing combat report (JACAR C14110567800 to C14110569500)
 
+**Status: APPLIED 2026-12-19** to `analysis/stands/stands.csv` and `units/strength_manual.csv` (v0.25); see
+`analysis/stands/CHANGELOG_jacar_div5_cr_landing.md` for every change, the options chosen and the proposals not applied (the Sadao
+candidate is deferred to the div5_cr_north pass). The text below is the proposal as written.
+
 These are proposals only. `stands.csv`, `units/` and `docs/` have **not** been edited.
 
 - **Citations:** `jacar:<ref>@<frame>`.
