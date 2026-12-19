@@ -1,5 +1,9 @@
 # Proposed changes to `analysis/stands/stands.csv` from the 2/18 Bn war diaries (AWM52 8/3/18/12, /13, /14)
 
+**Status: APPLIED 2026-12-19** to `analysis/stands/stands.csv`, `units/strength_manual.csv`, `docs/design/rule-ledger.md` and
+`docs/design/logistics-evidence.md` (stands v0.6); see `analysis/stands/CHANGELOG_awm52_2-18.md` for every change, the options chosen and
+the proposals not applied. The text below is the proposal as written.
+
 These are proposals only: stands.csv, units/* and docs/design/* have **not** been edited. Times are Malayan local time.
 
 **Citation prefixes:**
