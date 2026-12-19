@@ -211,3 +211,21 @@ of 0690 and 0722 might recover them.)
 - **Japanese spot heights = British 1:25,000 heights:** 127, 200 etc. match the Commonwealth feature numbers. Should a
   gazetteer of 18 Div "Pt nnn" be built from the 1:25,000 sheet (punch-list item 2)? Recommendation: yes, it would locate
   every 114i order.
+
+## Chunk 4 (13-15 Feb, C14110616900): preliminary evidence (to be turned into proposals in chunk 5)
+
+These are notes, not yet checked against the stands.csv rows.
+- **13 Feb (S-day of the Pasir Panjang / Buona Vista front):** 114i attacks with II Bn leading, I Bn second, III Bn in reserve
+  (Ko 64, 1200 Tokyo / 1030 Malaya). By 2000 (1830) the regiment reports the enemy "firmly holding" Pts 220-100-105 and the
+  division "holds and prepares to attack on the 14th" (jacar:C14110616900@0726-0733). III Bn strength in this phase: 2 officers
+  (+3), 17 NCOs and 475 men; with 2/12 Engr and 5 AT Coy about 7 officers and 533 men (@0735). `alt_ja` evidence for a
+  stand on the Alexandra / Pasir Panjang ridge.
+- **14 Feb:** artillery duel in the morning; attack on Pts 225/226 set for 1200 (1030). By 2100 (1930) the first-line battalions
+  have "not yet advanced as planned" (@0736-0743). Japanese report at 1600-1700 Tokyo: the enemy escaping by boat through the
+  Keppel channel (@0740).
+- **15 Feb (Gillman Barracks, Pt 135):** about 200 British and Australian defenders. Commonwealth artillery fired for about
+  2.5 h and held the attack from about 15[20?] to 1700 Tokyo (13[50?]-1530 Malaya). The attack went in at 1700 (1530), reached
+  the barracks hill at 1900 (1730), and the surrender was reported at 1920 (1750). III Bn losses: 0 killed; 1 officer, 1 NCO
+  and 7-8 men wounded. Captures: ~1,500 prisoners (500 fit combatants), 4 HMG, 6 LMG, 1 AT gun, 35 lorries (@0753-0764).
+  Candidate `alt_ja` timing for any 15 Feb stand on the Alexandra sector. Check which C units held Gillman Barracks (possibly
+  1st Bn Middlesex or 2nd Loyals with the Malay Bde; not checked).

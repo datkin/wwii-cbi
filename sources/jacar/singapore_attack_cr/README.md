@@ -35,7 +35,7 @@
 
 ## Files
 
-- `page_map.csv`: all 229 pages (rows for 616200-616600 refined). Pages not yet transcribed are typed from 40-dpi contact sheets and marked
+- `page_map.csv`: all 229 pages (rows refined to C14110617000 p.6; pp.7-15 still from the contact sheet). Pages not yet transcribed are typed from 40-dpi contact sheets and marked
   "not yet assessed" for legibility.
 - `transcript.md`: C14110616200 to C14110616600 in full (116 pages), Japanese then English, with all map and sketch
   annotations and the annex tables.
@@ -182,34 +182,81 @@ Parts 2-3 also assess the enemy's quality and tactics, the weather, terrain and 
 9. **Spot heights:** the 114i/56i heights 120/125/127/200 match the Commonwealth feature numbers (S41's feature 127): both sides
    used the British 1:25,000 sheets.
 
+## (e) Findings from chunk 4 (13-15 Feb, C14110616900; lessons C14110617000 pp.1-6)
+
+- **13 Feb: III Bn goes into reserve.** After the night counter-attacks on Pt 200 the regiment (Ko 64, 1200 Tokyo / 1030 Malaya)
+  attacks towards the Pasir Panjang heights with II Bn leading, I Bn second and III Bn in reserve; 56i is on the right. The
+  Left Wing has two independent AT companies, a battalion of 18th Mountain Artillery and a company of the Independent Mortar
+  Unit attached. III Bn leaves Pt 200 at 1400 (1230) and is at the SW foot of Pt 125 by 2000 (1830). Ko 65: the enemy "firmly
+  holds" Pts 220-100-105, and the division holds and prepares to attack on the 14th (0726-0734). **The division does not
+  advance on the afternoon of 13 Feb.**
+- **14 Feb:** the day opens with an artillery duel. Ko 66 (0900 / 0730) orders an attack on Pts 225/226 towards Alexandra Rd at
+  1200 (1030). At 1700 (1530) the regiment, now called the **Right Wing** (55i is the Left Wing from that night), reports the
+  enemy "escaping by boat through the Keppel channel". III Bn is sent to "Pasir Panjang Battery No. 4" but is held up behind the
+  first-line battalions, which have "not yet advanced as planned". It reaches SW of Pt 95 at 2100 (1930). Ko 68 (2200): the
+  enemy has been "squeezed into the S tip of the island" (0736-0746).
+- **15 Feb: the final attack.** Ko 69 (0200) sets an artillery programme of 0830-1000 (0700-0830 Malaya) against positions and
+  houses, then counter-battery. III Bn passes through II Bn to attack Pt 135 (Gillman Barracks) towards Empire Dock, planned
+  for 1000. In fact III Bn deploys at the Tiger brewery on Alexandra Rd only at about 15[20?] (13[50?]). **Commonwealth
+  artillery fire lasting about 2.5 hours** then pins it in the saddle NE of the brewery until about 1700 (1530). It attacks along
+  the main road against about 200 British and Australian troops, reaches the Gillman Barracks hill at 1900 (1730) and takes
+  Pt 210 at 1920. At 1920 (1750 Malaya) comes word that "the enemy has surrendered unconditionally" (0748-0754, map 0760).
+  This is a clean timing anchor for the cease-fire on this sector.
+- **Costs and results, 13-15 Feb:** no killed. Wounded: 2 NCOs and 2 men (13 Feb), 1 man (14 Feb), and 1 officer, 1 NCO and
+  (3)7-8 men (15 Feb). The narrative's enemy dead for 15 Feb is left blank. Strength taking part: III Bn **2 officers** (+3 in
+  brackets), 17 NCOs and 475 men. With 2/12 Engr (1/3/34) and 5th AT Coy (4/14/24) the total is about 7 officers and 533 men.
+  On 15 Feb 12th Coy was led by an acting sergeant-major (table 1-5).
+- **Ammunition, 15 Feb (a 3-4 h attack against ~200 men):** LMG 1,430, HMG 1,150, grenades 18, battalion gun 13, pistol 80.
+  No rifle row.
+- **Captures at Gillman Barracks:** about 1,500 prisoners (50 officers, 200 NCOs, 1,250 men), "of whom about 500 are fit
+  combatants" (the rest presumably patients of the Gillman hospital, which III Bn was ordered to guard). Also 4 HMG, 6 LMG,
+  29 rifles, 3 SMG, 1 AT gun, 35 lorries, 8 horses and many medical stores (0764).
+- **After the surrender:** one company (~60 men) goes to Empire Dock under the 46th Anchorage HQ (Ko 71). The regiment later
+  concentrates at Batu Anam (Johore) to mop up (0766).
+- **Lessons (617000 pp.3-6):** the far-shore cliffs judged climbable were not, which restricted exits and cut crossing capacity.
+  Boat breakdowns broke the landing order, so units landed mixed and dispersed. Liaison from regimental HQ was lost until the
+  evening of 9 Feb. In rubber, enemy SMG hip fire caused "considerable losses", and fast-firing automatic weapons are essential
+  in ferny jungle. Artillery positions are hard to find on the island, so the infantry often fights alone. Enemy mortars were
+  "most effective", so mortars are essential for the Japanese too. Keeping direction in rubber is hard even by day. On 10 Feb
+  9th and 12th Coys mistook Pt 85 for Pt 8[6?] and went to the wrong objective line. The enemy "tends to fight a
+  counter-attacking defence": after the dusk capture of Pt 200 (12 Feb) he massed S of it. (The passage continues on 0771.)
+- **Uncertain readings in this chunk:** the distance of Pt 135 from Empire Dock (map 0760 "西北二粁" 2 km NW; annex tables
+  "西南[?]約三粁"); "△一[三?]五" in Ko 66 (0737); time of Kame 47 and of III Bn's departure (0751); deployment time
+  "一五[?]二〇[?]" (0753); the place 「ダイビ[?]ビ[?]ン」 (0766); the men cells of tables 2-6 and 2-7.
+
 ## Coverage
 
-- **Transcribed in full:** C14110616200 pp.1-3, C14110616300 p.1, C14110616400 pp.1-44 (frames 0552-0599);
-  C14110616500 pp.1-30 (frames 0600-0629); C14110616600 pp.1-38 (frames 0630-0666, plus the unnumbered target sheet p.32);
-  C14110616700 pp.1-26 (frames 0667-0692); C14110616800 pp.1-32 (frames 0693-0724). 174 pages in total. Page 0553 is a blank
-  redacted sheet (one line).
-- **Partly legible:** annex table 2-2 (0664). A dark gutter band hides most of the strength rows; the loss rows are read. The
-  men's strength cells of tables 2-3 (0690) and 2-4 (0722) are faint and marked `[?]`; the HQ cell of table 1-3 (0689) is under
-  the gutter. Uncertain readings are marked `[?]` throughout, mainly some order times (the minute digits, often written
-  between the lines) and some personal names.
-- **Typed only (page_map from contact sheets):** C14110616900 and C14110617000 (55 pages, frames 0725-0779).
+- **Transcribed in full:** C14110616200 pp.1-3, C14110616300 p.1, C14110616400 pp.1-44 (frames 0552-0599); C14110616500
+  pp.1-30 (0600-0629); C14110616600 pp.1-38 (0630-0666, plus the unnumbered target sheet p.32); C14110616700 pp.1-26
+  (0667-0692); C14110616800 pp.1-32 (0693-0724); **C14110616900 pp.1-40 (0725-0764)**; **C14110617000 pp.1-6 (0765-0770)**.
+  220 pages in total. Page 0553 is a blank redacted sheet (one line).
+- **Partly legible:** annex table 2-2 (0664), where a dark gutter band hides most of the strength rows. The men's strength cells
+  of tables 2-3 (0690), 2-4 (0722), 2-6 (0747) and 2-7 (0762) are faint and marked `[?]`. In 617000 pp.3-6 (0767-0770) the
+  hand is smaller and fainter; a few words are marked `[?]` or `[illeg]`.
+- **Not reached:** C14110617000 pp.7-15 (frames 0771-0779): lessons (cont.) and three annex tables. Their page_map rows are still
+  typed from the contact sheet.
 
 ## Progress (for continuation)
 
-- **Last done:** C14110616800 p.32 (frame 0724). Chunk 3 is complete: transcript, page_map rows, events/forces/results/orders/
-  strength CSVs, README (d), and the chunk-3 section of STANDS_NOTES for 616700 and 616800.
-- **Next:** C14110616900 p.1 (frame 0725), then 617000. Chunk 4: 616900 (40 pp) + 617000 (15 pp), then STANDS_NOTES and
-  LEDGER_NOTES in full (turn the preliminary chunk 1-3 notes into `field: current -> proposed` proposals with priorities).
+- **Last done:** C14110617000 p.6 (frame 0770). C14110616900 is complete (transcript, page_map, events/forces/results/orders/
+  strength rows, README (e)). C14110617000 pp.1-6 are transcribed and their page_map rows refined. There are no CSV rows for the
+  lessons yet; they belong in LEDGER_NOTES.
+- **Next (chunk 5):** (1) transcribe C14110617000 pp.7-15 (frames 0771-0779). 0771 continues the "enemy" lesson in mid-sentence
+  ("...密集集結シ"); pp.13-15 are annex tables, probably summary tables for 1-15 Feb. Refine their page_map rows and add results/
+  strength rows for the summary tables. (2) Turn the preliminary STANDS_NOTES.md into final proposals in the house format for
+  stands S34/S35, S37, S38, S39, S40, S41 and S44 (`field: current -> proposed`, priority A/B/C, "For the user" section). Read the
+  stand rows with a short python script and compare with div5_cr_singapore, singapore_summary and awm52 2-18Bn, 2-20Bn, 2-19Bn
+  and 22bde. (3) Write LEDGER_NOTES.md in full: ammunition per battalion-day from annex tables 3-1 to 3-5, night and dusk
+  attacks, the counter-attack pattern, artillery (the 15 Feb Commonwealth shelling of ~2.5 h; the Japanese 0830-1000
+  programme) and the lessons on 0767-0771. (4) Finalise this Coverage section and remove this Progress section.
 - **What a fresh agent must know:**
-  - **Workflow:** chunk 3 used `/tmp/claude-0/s/046771463014/scratchpad/work/sgatk3/` (`prep4.sh <dir> <out> n1 n2 n3`, three
-    portrait pages at 100 dpi in a row, was legible for all narrative pages of this hand; zoom at 150 dpi only for between-the-
-    lines insertions). Tables: render at 200 dpi, crop ~45-50 % of the width from x≈250 px and 80 % of the height, `-normalize`;
-    the titles sit in the right-hand columns, sometimes under the gutter band.
-  - **Chapter structure** unchanged (narrative with orders, sketch map, annexes 1-n to 4-n). The 13-15 Feb annexes should be
-    1-5 to 4-5 (and possibly -6).
-  - **Names:** battalion orders 亀作命 (Kame) Nos. 24-41 so far; regimental orders 歩一一四作命(甲) Nos. 48-63; the regimental
-    commander signs 小久大佐. From 11 Feb 114i is under Maj Gen Takumi (侘美, 23 Bde). Company commanders by 12 Feb: 9 Coy 代
-    田中一宏, 10 Coy 西頭武一 (wounded 12 Feb), 12 Coy 阿保助九郎 (killed 12 Feb), 3 MG 稲田伸夫; the adjutant was killed 11 Feb.
-  - **Repeated uncertain term:** 「兩[?]兵[?]線路」 (0616, 0647), 「[illeg]線路」 (0679), 「炎[鐵?]線路」 (0702-0703): probably 鐵線路,
-    the railway.
-  - **Times** written between the lines of order headings are often only partly legible; cross-check them with the narrative.
+  - **Workflow:** scratch `/tmp/claude-0/s/046771463014/scratchpad/work/sgatk4/` holds 100-dpi renders of both refs (`a/p-NN.png`
+    = 616900, `b/p-NN.png` = 617000) and `prep4.sh <dir> <out> n1 n2 n3` (three pages in a row). Pages 0734, 0735, 0746, 0747 and
+    0761-0764 are landscape spreads with the content on one half: crop them at 150-250 dpi. Annex-table titles run down the
+    right-hand column.
+  - **Annex numbering for 13-15 Feb:** 1-5 (officers, 15 Feb), 2-5 (casualties 13-15 Feb), 2-6 (14 Feb), 2-7 (15 Feb), 3-5
+    (ammunition, 15 Feb), 4-5 (captures, 15 Feb). There is no 3-x or 4-x table for 13-14 Feb.
+  - **Names:** battalion orders Kame Nos. 42-48 in this chunk; regimental orders 114i Ko Nos. 64-71. From 14 Feb evening 114i is
+    the 18th Division's Right Wing (55i Left Wing); on 13 Feb it was the Left Wing (56i Right Wing). Place names: 「タイガビール」會社
+    = Tiger brewery, Alexandra Rd; 「ギルマン」兵舍 = Gillman Barracks (Pt 135); 「ダングリンハルト」 = Tanglin Halt;
+    「パッセルパンジョング」 = Pasir Panjang; 「バッテリナンバー」四 = "Battery No. 4"; 「バツアナム」 = Batu Anam.
