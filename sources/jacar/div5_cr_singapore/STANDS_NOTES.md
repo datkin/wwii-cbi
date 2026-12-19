@@ -1,5 +1,7 @@
 # Proposed changes to `analysis/stands/stands.csv` from the 5th Division Singapore combat report (JACAR C14110574200-575400)
 
+**Status: APPLIED 2026-12-19** to `analysis/stands/stands.csv` and `units/strength_manual.csv` (v0.29); see `analysis/stands/CHANGELOG_jacar_div5_cr_singapore.md`. Applied with changes: J_SUGIURA used for 21 Bde (no J_21BDE) and J_1TK/J_6TK for the tank group (no J_3TKGP); J_9BDE and J_11INF also added to S40 (the 12 Feb counter-attacks fell partly on the Kawamura front: the ~400 with tanks on the Ichikawa Bn, not on 42 Inf); S34 and S37 `att_units` broken down to regiments and S37 `att_tanks` filled (III/21 'with tanks'); frame corrections (S38 II/3 FHA at 1166-1169, not 1160; S40 Marutani at 1183, Sugiura HQ at the race course 1191-1193); S53 `att_units` deferred for a map check; battle-level 547 vs 542 put in S34/S45 `j_losses` and S34 `alt_ja`, not in every island stand; captures not put into any stand; loss rows written as `annotate` notes on the 1941-12-08 rows; no new stand. The text below is the proposal as written.
+
 These are proposals only: stands.csv has **not** been edited. Citations use `jacar:<ref>@<frame>` (see `README.md`, `transcript.md`).
 **Times are Malayan local time, with Tokyo time in brackets** (Malaya = Tokyo − 1:30). Each item says **field: current → proposed**,
 then the evidence. Priority: **A** = a fix to a number or time backed by the unit's own account; **B** = adding a unit or a note;
