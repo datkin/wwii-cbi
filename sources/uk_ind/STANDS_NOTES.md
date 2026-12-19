@@ -1,3 +1,5 @@
+> **Applied 2026-12-19** to `analysis/stands/stands.csv` (all A and B items; C candidates added as S50-S52) and `units/strength_timeline.csv`; see `analysis/stands/CHANGELOG_uk_ind.md` for each field changed and the options chosen. The text below is kept as proposed.
+
 # Proposed changes to `analysis/stands/stands.csv` from the 2/1 GR (Bellers 1956) and 2/12 FF (Condon 1962) histories
 
 These are proposals only: stands.csv has **not** been edited. Citations use `bellers:pNN` and `condon:pNNN` (printed page numbers; see

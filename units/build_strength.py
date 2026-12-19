@@ -73,6 +73,18 @@ def main(files):
                 n_loss += 1
                 rows.append(dict(unit_id=unit, date=r.get("d", ""), men=r.get("n", "") if r.get("of", "men") == "men" else "", off=r.get("off", ""), ors=r.get("ors", ""),
                                  pct=r.get("n", "") if r.get("of") == "percent" else "", kind=kind, basis=r["b"], src=sid, conf=conf, note=note + "; loss cat survivors", unit_raw=nm))
+    # hand corrections from other sources (strength_manual.csv): action=add appends a row; action=annotate appends to the note of the matching unit/date/src-prefix row
+    mp = os.path.join(HERE, "strength_manual.csv")
+    if os.path.exists(mp):
+        for m in csv.DictReader(open(mp)):
+            if m["action"] == "add":
+                rows.append({k: m[k] for k in ("unit_id", "date", "src", "men", "kind", "basis", "conf", "note", "unit_raw")})
+            elif m["action"] == "annotate":
+                hit = [r for r in rows if r.get("unit_id") == m["unit_id"] and r.get("date") == m["date"] and r["src"].startswith(m["src"].split(":")[0])]
+                for r in hit:
+                    r["note"] = "; ".join(x for x in (r.get("note", ""), m["note"]) if x)
+                if not hit:
+                    print("strength_manual: no row for", m["unit_id"], m["date"], m["src"])
     unres = [r for r in rows if not r.get("unit_id")]
     rows = [r for r in rows if r.get("unit_id")]
     with open(os.path.join(HERE, "strength_unresolved.csv"), "w", newline="") as f:

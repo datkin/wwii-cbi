@@ -1,0 +1,3 @@
+unit_id,date,src,action,men,kind,basis,conf,note,unit_raw
+C_2_12FF,1942-01-04,condon:p372-373,add,220,after_loss,stated,h,"2/12 FF total 220 all ranks after Kuantan, incl. D Coy (not engaged)",2/12 FF
+C_2_12FF,1942-01-03,kirby1:4709,annotate,,,,,"= Sub Mehr Khan's party (rejoined at Maran 5 Jan), not the battalion: 2/12 FF was 220 all ranks after Kuantan (condon:p371; condon:p373; see 1942-01-04)",

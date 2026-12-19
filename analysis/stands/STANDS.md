@@ -1,8 +1,9 @@
-# Commonwealth defensive stands, Malaya and Singapore 1941-42 (calibration table, v0.1)
+# Commonwealth defensive stands, Malaya and Singapore 1941-42 (calibration table, v0.2)
 
-`stands.csv`: 49 stands, one row per position held, from Kota Bharu (8 Dec) to the Singapore perimeter (15 Feb).
+`stands.csv`: 52 stands, one row per position held, from Kota Bharu (8 Dec) to the Singapore perimeter (15 Feb).
 `analyse.py` prints the tables below (`python3 analysis/stands/analyse.py`). Built 2026-12-19; same day, v0.1 applied the JACAR
-25th Army battle summaries and the 11 Inf 3rd Coy diary (`CHANGELOG_jacar.md`: 103 field changes, 1 new stand, 18 conflicts).
+25th Army battle summaries and the 11 Inf 3rd Coy diary (`CHANGELOG_jacar.md`: 103 field changes, 1 new stand, 18 conflicts); v0.2 applied the 2/1 GR (Bellers) and 2/12 FF (Condon)
+unit histories (`CHANGELOG_uk_ind.md`: 65 field changes in 16 stands, 3 new stands S50-S52).
 
 ## Method
 
@@ -17,7 +18,8 @@
   figures; JM-54 for the Japanese order of battle, times and their view of resistance; Prasad and Percival for strengths and losses where
   Kirby was silent; `sources/jawiki/j_unit_events.csv` (secondary, after *Senshi Sōsho*) for Japanese times and losses. v0.1 adds the 25th Army
   battle summaries for Kota Bharu, Jitra, Slim River, Bakri-Parit Sulong and Singapore (JACAR, written June 1942, with loss tables)
-  and the 11 Inf 3rd Coy field diary (`sources/jacar/`). Records in
+  and the 11 Inf 3rd Coy field diary (`sources/jacar/`). v0.2 adds two Indian Army regimental histories, Bellers (2/1 GR) and
+  Condon (2/12 FF), cited `bellers:pNN` / `condon:pNNN` by printed page (`sources/uk_ind/`). Records in
   `extract/runs` and `search/q.py` were used to find the passages; every value cites sentence ids as `src:n` (the `n` of
   `extract/full/seg`, as in the search index), `jawiki:<unit>@<date>` or `jacar:<JACAR item>@<archive frame>`.
 - **Time.** All times are Malayan civil time, as in Kirby. Japanese documents (JACAR, JM-54, *Senshi Sōsho*) give Tokyo time;
@@ -40,7 +42,7 @@
 
 | outcome | n |
 |---|---|
-| held (position never lost to attack; later left by plan) | 3 |
+| held (position never lost to attack; later left by plan) | 6 (S20, S41, S42; v0.2 adds S50 Tapah rearguard, S51 Labis ambush, S52 Paloh) |
 | withdrew_ordered | 31 |
 | broken | 7 |
 | cut_off | 5 |
@@ -55,38 +57,39 @@
 | by plan or command decision, little or no pressure | S15, S21, S22, S31, S33, S36, S37, S46, S47, S48 (10) |
 
 Together with the 16 that were broken, cut off or surrendered, this gives roughly: **forced or destroyed 31, held until the flank went 6, left
-by plan 13** (the 3 `held` stands included).
+by plan 16** (the 6 `held` stands included).
 
-## Duration (hours from first contact to loss or departure), n = 49
+## Duration (hours from first contact to loss or departure), n = 52
 
-min 2, quartiles 12 / 30 / 52, max 174 (v0: n = 48, 12 / 30 / 50).
+min 1, quartiles 12 / 29 / 50.5, max 174 (v0.1: n = 49, 12 / 30 / 52; the same 49 after the v0.2 field changes 12 / 30 / 51.5;
+v0: n = 48, 12 / 30 / 50). The three new stands are short (S51 1 h, S50 5 h, S52 10 h).
 
 | bin | n |
 |---|---|
-| 0-6 h | 3 |
+| 0-6 h | 5 |
 | 6-12 h | 7 |
-| 12-24 h | 10 |
+| 12-24 h | 11 |
 | 24-48 h | 15 |
 | 48-96 h | 10 |
-| > 96 h | 4 (Mersing 174, Batu Pahat 108, Batang Berjuntai 132, Layang Layang 116) |
+| > 96 h | 4 (Mersing 174, Batu Pahat 108, Batang Berjuntai 132, Layang Layang 120) |
 
 The typical stand lasted one to two days. The long ones are stands the Japanese did not press (Mersing, Batang Berjuntai) or that the
 defender was ordered to hold while being encircled (Batu Pahat, Layang Layang). A game turn of 12 h would resolve most stands in two to four
 turns; 24 h turns would lose the distinction between a night break-in and a two-day defence.
 
-## Headline, v0 → v0.1 (JACAR pass)
+## Headline, v0 → v0.1 (JACAR pass) → v0.2 (unit histories)
 
 `analyse.py` prints these first ("## Headline").
 
-| statistic | v0 (48 stands) | v0.1 (49 stands) |
-|---|---|---|
-| outcomes | held 3, withdrew 31, broken 7, cut off 5, surrendered 2 | held 3, withdrew 31, broken 7, cut off 5, surrendered 3 |
-| duration, median (IQR) | 30 h (12-50) | 30 h (12-52); 30 h (12-50.5) without the new S49 |
-| J tanks present, AT guns recorded (`def_atk_guns` filled) | 13 stands, 6 broken/cut off/surrendered | 15 stands, 8 |
-| J tanks present, no AT guns recorded | 4 stands, 3 | 3 stands, 2 |
-| J tanks absent | 12 stands, 1 | 12 stands, 1 |
-| broken positions broken at night | 6 of 7 | 6 of 7 |
-| attacker strength known (`att_men_lo` or `_hi`) | 16 of 48 | 21 of 49 |
+| statistic | v0 (48 stands) | v0.1 (49 stands) | v0.2 (52 stands) |
+|---|---|---|---|
+| outcomes | held 3, withdrew 31, broken 7, cut off 5, surrendered 2 | held 3, withdrew 31, broken 7, cut off 5, surrendered 3 | held 6, withdrew 31, broken 7, cut off 5, surrendered 3 |
+| duration, median (IQR) | 30 h (12-50) | 30 h (12-52); 30 h (12-50.5) without the new S49 | 29 h (12-50.5); 30 h (12-51.5) without the new S50-S52 |
+| J tanks present, AT guns recorded (`def_atk_guns` filled) | 13 stands, 6 broken/cut off/surrendered | 15 stands, 8 | 15 stands, 8 |
+| J tanks present, no AT guns recorded | 4 stands, 3 | 3 stands, 2 | 3 stands, 2 |
+| J tanks absent | 12 stands, 1 | 12 stands, 1 | 15 stands, 1 |
+| broken positions broken at night | 6 of 7 | 6 of 7 | 6 of 7 |
+| attacker strength known (`att_men_lo` or `_hi`) | 16 of 48 | 21 of 49 | 21 of 52 |
 
 The JACAR pass corrected times more than it moved the distributions: three ends were Tokyo-time values (S01, S03, S21, each about
 1-1.5 h too late) and the S01, S04 and S06 time conflicts were largely the time zone. The counts move only by the new stand S49
@@ -94,12 +97,18 @@ The JACAR pass corrected times more than it moved the distributions: three ends 
 records that AT weapons were present, not that they were sited and in action, and the new Japanese evidence is about exactly that
 difference (see Tanks).
 
+The unit-history pass (v0.2) again moved times more than distributions: three ends later (S03 Asun 18:50 → 19:30, C Coy 2/1 GR
+broke out; S19 Kuantan 3 Jan 20:00 → 4 Jan 03:00, the Gambang defile ambushes; S32 Layang Layang 12:00 → 17:00), S21 to conf m, and
+the 2/1 GR and 2/12 FF added to six stands' `def_units`. The headline shifts come from the three new stands, all `held`, all
+without tanks and all short: `held` doubles (3 → 6), tanks-absent rises to 15 stands with still only 1 bad outcome, and the median
+slips 30 → 29 h. Without them the distribution is unchanged (median 30 h).
+
 ## First look at relationships
 
 Small samples: read these as hypotheses, not estimates.
 
-**Tanks.** 18 stands had Japanese tanks present: 10 of them ended broken, cut off or surrendered (v0: 9 of 17), against 1 of the 12
-with tanks stated absent. Median duration 28 h with tanks against 18 h without, but that comparison is confounded: the no-tank stands include the short
+**Tanks.** 18 stands had Japanese tanks present: 10 of them ended broken, cut off or surrendered (v0: 9 of 17), against 1 of the 15
+with tanks stated absent (v0.1: 12; the 3 new stands, all held). Median duration 28 h with tanks against 13 h without (v0.1: 18 h), but that comparison is confounded: the no-tank stands include the short
 planned ambushes and the quick beach and causeway actions. The decisive tank actions are night or dawn road charges against positions
 with little AT defence and failed or no demolitions: Asun (S03), Gurun (S07), Trolak (S13), Kampong Slim (S14), Bukit Timah (S38). Where AT
 guns were sited and in action, tanks were stopped: Dipang check position (S10), Gemas (S23, 6 tanks), Bakri (S26, 8 tanks), Nee Soon
@@ -118,7 +127,7 @@ So the test is AT weapons *sited, manned and with their obstacles intact*, which
 **Flank threat.** No stand with a flank threat of `both` held; 3 of 8 ended cut off (S17 Rawang-Serendah moved to `both`: the diary
 has a company cutting the road behind Serendah). Stands with a coastal-landing threat lasted longest
 (median 40 h) and none was broken (5 ordered withdrawals, Machang held): the landing threatened the rear and the defender left in time (Kampar, Telok Anson,
-Batang Berjuntai). Infiltration alone was the commonest threat (22; S13 Trolak, where J sent two battalions round both flanks through jungle, moved from `none`) and produced most of the late, costly withdrawals. The two
+Batang Berjuntai). Infiltration alone was the commonest threat (23, with S50 Tapah; S13 Trolak, where J sent two battalions round both flanks through jungle, moved from `none`) and produced most of the late, costly withdrawals. The two
 cut-off-by-road-block stands (Parit Sulong S27, Senggarang S30) and the surrendered brigade (Layang Layang S32) all come after the higher
 command ordered the force to stay put while its rear was being cut.
 
@@ -126,7 +135,7 @@ command ordered the force to stay put while its rear was being cut.
 Jurong Line (abandoned under misread orders). The best-held positions (Kampar S11 81 h, Kota Bharu S01 23 h against a landing, Mersing,
 Kuantan beaches) were prepared or fortified, and every `none`-prep stand bar one ended cut off or surrendered. Preparation looks like it
 matters mainly through AT obstacles and depth, and the field to code next is "AT guns and mines sited and covering the road" (`def_atk_guns`
-is only 15/48 filled).
+is only 17/52 filled).
 
 **Night.** 6 of the 7 broken positions were broken at night (Gurun 01:30; Trolak 03:30; Muar river crossing night 15/16; Bukit Pelandok
 counter-attack 04:00; Sarimbun 22:30; Bukit Timah 20:00-24:00); the exception, Asun, broke at 16:30 (Kirby) or 17:20-17:40 (J) in rain
@@ -134,16 +143,16 @@ and failing light. Jitra (S04) was also broken in at night (02:40-03:30, J), tho
 lessons say it outright: attack at night, between the second half of the night and dawn. Night
 favoured the attacker clearly.
 
-**By month and axis.** December: 14 stands, 2 broken, none cut off; January: 22 stands, 3 broken, 4 cut off, 1 surrendered (Muar and
+**By month and axis.** December: 14 stands, 2 broken, none cut off; January: 25 stands, 3 broken, 4 cut off, 1 surrendered, 3 held (the v0.2 stands S50-S52) (Muar and
 Batu Pahat on the coast axis, where the Guards combined frontal pressure with landings and road blocks); February (island): 13 stands,
-median 12 h, short and confused. The coast axis has the highest cut-off share (3 of 8). The trunk road gives 17 stands, mostly ordered
+median 12 h, short and confused. The coast axis has the highest cut-off share (3 of 8). The trunk road gives 19 stands, mostly ordered
 withdrawals after 1-2 days.
 
 **Defender state.** Fresh units (17) mostly withdrew in order (13); exhausted units (14) supply 5 of the 12 broken or cut-off outcomes.
 The fresh failures are the untrained 45 Ind Bde at Muar (S25), 53 Bde at Bukit Pelandok (S28), 22 Aus Bde at Sarimbun (S34, odds ~5:1)
 and the Bakri force (S26, fresh AIF battalions with shattered Indian ones).
 
-**Odds.** Still not computable as a series. Attacker strength is filled in 21/49 rows (v0: 16/48), mostly as battalions × 800. The
+**Odds.** Still not computable as a series. Attacker strength is filled in 21/52 rows (v0.1: 21/49; v0: 16/48), mostly as battalions × 800. The
 JACAR loss and strength tables give the first primary figures: Kota Bharu 5,318 attacking 2,400-4,000 (J loss 858, 16%); Jitra
 broken at night by the 581-man Saeki Detachment against ~5,400 (about 1:9; J loss 110, 19%); Bakri 2,400-4,245 against 3,000-4,000
 (J loss over the whole Muar-Parit Sulong battle 601 of 5,694, 10.6%). The ratio figures
@@ -153,9 +162,11 @@ were not what decided most stands. Tanks against no AT, night, and the rear bein
 
 ## Losses (where stated)
 
-- Commonwealth loss rates on bad outcomes are very high: 1/14 Punjab ~200 of 800 back after Asun; 15 Bde reduced to a quarter at Jitra;
-  12 Bde 423 left after Slim River; 2/1 GR lost; Muar force ~900 out of ~4,000 back after Parit Sulong; 22 Ind Bde lost entire.
-- Stands that ended in an ordered withdrawal cost little: 2/30 Bn at Gemas 81 casualties in two days; Ayer Hitam 16; Nithsdale 92;
+- Commonwealth loss rates on bad outcomes are very high: 1/14 Punjab ~200 of 800 back after Asun, and 2/1 GR ~460 of 550 not back
+  next day, ~350 never rejoining (Bellers); 15 Bde reduced to a quarter at Jitra; 12 Bde 423 left after Slim River; 2/1 GR there
+  ~300 marching, 250 missing, almost none rejoining (Bellers); 2/12 FF 220 all ranks after Kuantan (Condon: Kirby's '40 back' is one
+  party); Muar force ~900 out of ~4,000 back after Parit Sulong; 22 Ind Bde lost entire.
+- Stands that ended in an ordered withdrawal cost little: 2/30 Bn at Gemas 81 casualties in two days; Ayer Hitam 16; Nithsdale 92; Tapah rearguard (S50) 1 wounded;
   12 Bde at Chemor ~200.
 - Japanese losses, now from the 25th Army loss tables: Kota Bharu 320 killed and 538 wounded of 5,318 (8-11 Dec; at least 137 of them in
   boat and shipping units); Jitra, Saeki Detachment 27 killed and 83 wounded of 581, almost all to shellfire (Asun alone 1 and 4);
@@ -175,12 +186,17 @@ were not what decided most stands. Tanks against no AT, night, and the rear bein
 | S06/S07 | Senshi Sōsho: Kawamura occupied Alor Star ~11:00 Tokyo (~09:30) 13 Dec, while Kirby has the river line held all day; reconcilable (town N of river) |
 | S20, S26, S28, S43 and others | Japanese dates or times that differ after conversion (Machang taken 13 Dec; Bakri tank attack night 19/20 and road block 20 Jan; Pelandok; Hill 226 on 14 Feb): in `alt_ja`, listed in `CHANGELOG_jacar.md` section 2 (18 stands) |
 | S11 Kampar | J tanks used from 1 Jan (jm54:767) vs Wigmore 'supported by tanks' throughout; J heavy losses only in the jawiki division summary (low confidence) |
+| S01 Kota Bharu (v0.2) | withdrawal from the beaches: Kirby, Key's order at midnight vs Condon, 19:00 to a line through the KB pontoon bridge, reached 02:00 9 Dec (condon:p352); possibly two orders, both in `alt_ja` |
+| S03 Asun (v0.2) | Bellers' 'Saeki Unit lost half its men and machines' (bellers:p81) rejected for JACAR Table 2 (27 k, 83 w of 581); Bellers' 12 medium + 24 light tanks (bellers:p74) probably the whole regiment, not the Asun force |
+| S07 Gurun (v0.2) | break-through: Bellers 03:00 at the defile front, Gurun by 07:00 (bellers:p91) vs the 01:30 night attack (kept as the start of the attack); in `alt_ja` |
+| S13 Trolak (v0.2) | Bellers 15 medium tanks, 7 knocked out at the 5/2 Punjab mine (bellers:p116) vs JACAR 10 medium, Kirby 3 knocked out; Bellers in `alt_ja` as the high value |
+| S19 Kuantan (v0.2) | Kirby 'Cumming + 40 back' vs Condon 220 all ranks after Kuantan (the 40 are Sub Mehr Khan's party; condon:p371-373); Condon used, `strength_timeline.csv` corrected |
 
 ## Gaps (what the next pass needs)
 
-Fill rate by field (of 49; v0 of 48 in brackets): def_men_lo 16 (15), def_men_hi 31 (30), def_atk_guns 17 (15), att_men_lo 18 (13),
-att_men_hi 20 (15), att_tanks 30 (29), att_arty_note 18 (17), air 18 (18), demolition 21 (21), c_losses 29 (27), j_losses 21 (19),
-cut_off_men 17 (17), alt_ja 18.
+Fill rate by field (of 52; v0.1 of 49 in brackets): def_men_lo 17 (16), def_men_hi 32 (31), def_atk_guns 17 (17), att_men_lo 18 (18),
+att_men_hi 20 (20), att_tanks 33 (30), att_arty_note 19 (18), air 18 (18), demolition 23 (21), c_losses 32 (29), j_losses 25 (21),
+cut_off_men 18 (17), alt_ja 19 (18). The three v0.2 stands have no `att_units` (the histories do not name the Japanese unit).
 
 1. **Japanese strength and losses per stand.** The main gap, now partly filled for Kota Bharu, Jitra and Bakri-Parit Sulong from the
    25th Army summaries (loss tables by unit); the island losses are by division only, and Slim River has none. JM-54 names the attacking units but rarely numbers; *Senshi Sōsho* vols 1 and 24
@@ -193,7 +209,7 @@ cut_off_men 17 (17), alt_ja 18.
 4. **Number of tanks** in each tank attack (only Gemas, Slim River, Bukit Timah, Gopeng, Gurun are counted).
 5. **Air**: whether J close air support was used at the stand (18/48 mentioned).
 6. Stands still missing or thin: Krohcol at Betong/Kroh 12-15 Dec; Kuala Kangsar and Perak river (unopposed); Kampar Sahum road; Slim
-   River detail from Prasad; Rawang/Serendah 8-10 Jan (S17, l; the 11 Inf diary now times Serendah, a split candidate); Niyor and Kluang 24-25 Jan (counter-attacks rather than stands); Kulai 29 Jan;
+   River detail from Prasad; Rawang/Serendah 8-10 Jan (S17, l; the 11 Inf diary now times Serendah, a split candidate); Niyor and Kluang 24-25 Jan (counter-attacks rather than stands; Paloh 24 Jan added as S52, conf l); Kulai 29 Jan;
    island: 2/26 Bn Kranji detail, 11 Div Mandai 10-11 Feb, Opium Hill (Malay Regt) from Wigmore/Prasad, the Thomson Road battalions.
 7. Japanese-side view of each stand's end (when they judged the position taken), to check end times: JM-54 gives it for about a third of
    the stands, the JACAR summaries for most of the stands they cover. Remember they are in Tokyo time.
