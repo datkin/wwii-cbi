@@ -31,3 +31,9 @@ seg pdf $W/ch17.pdf --src wig17 --sents 1-506 --out $OUT/wig17           # to th
 
 seg jm sources/text/JM-54 --src jm54 --pages 10-123 --out $OUT/jm54_all     # all chapters (not the charge-out form, title, contents)
 seg jm sources/text/JM-107 --src jm107 --pages 8-69 --out $OUT/jm107_all    # chapters 1-7 (not front matter, index)
+
+# Maltby's air despatch (LG 38216, pp. 1347-1415; supplementary source, extract/runs/supp-maltby/). Pages 1413-1414 (Appendix A) are
+# full-width tables and page 1415 (Appendix C) a full-width list: read with pdftotext -layout, one sentence per row / line.
+# Not segmented: foreword and abbreviations (1-84), Sumatra withdrawal (1946-1981), Java (1982-2602), reflections and postscript (2603-2739, 2747-2792, 2794-2836, 2884-3002), printer's imprint (3131-).
+seg gazette cache/gazette/38216.pdf --src maltby --first-page 1347 --table-pages 1413-1414 --list-pages 1415 \
+    --sents 85-1945,2740-2746,2793-2793,2837-2883,3003-3130 --out $OUT/maltby_p

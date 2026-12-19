@@ -69,6 +69,7 @@ class Line:
     brk: bool = False    # paragraph break before this line
     pp: str | None = None     # printed / handwritten page number (jm)
     cap: bool = False    # map / chart caption (jm): kept, but outside the running text
+    nosplit: bool = False  # table row / list line (gazette --table-pages / --list-pages): one sentence, never split
 
 
 HEAD_WORD = re.compile(r"^[A-Z][A-Z'’\-—\.,&]*$")
@@ -219,13 +220,54 @@ def _group_lines(words: list, tol: float = 3.0) -> list[list]:
     return [sorted(l, key=lambda w: w[0]) for l in lines]
 
 
-def read_gazette(pdf: Path, first_page_no: int) -> list[Line]:
-    """Two-column gazette; first_page_no = printed number of PDF page 1."""
+def _layout_rows(pdf: Path, pdf_page: int, mode: str) -> list[str]:
+    """Rows of a full-width table or list page, from `pdftotext -layout` (the two-column reader cannot read these).
+    mode "list": one row per line. mode "table": a row starts at a line with no indent (a region heading or a station);
+    its further lines are joined with " // ", the cells of each line (split at 2+ spaces) with " | ". After a line
+    starting NOTE the rest of the page is read as a list (notes, the radar table). Lines before the first row start
+    (the column headings) make one row. The running head and blank lines are dropped."""
+    txt = subprocess.run(["pdftotext", "-layout", "-f", str(pdf_page), "-l", str(pdf_page), str(pdf), "-"],
+                         capture_output=True, text=True, check=True).stdout
+    lines = [l.rstrip() for l in txt.splitlines() if l.strip()]
+    lines = [l for l in lines if not re.match(r"^\s*SUPPLEMENT TO THE LONDON", l) and not re.fullmatch(r"\s*\d{4}\s*", l)]
+    rows: list[list[str]] = []
+    as_list = mode == "list"
+    for l in lines:
+        cells = " | ".join(c for c in re.split(r"\s{2,}", l.strip()) if c)
+        if re.match(r"^\s*NOTES?\b", l):
+            as_list = True
+        start = as_list or not rows or (len(l) - len(l.lstrip()) <= 1)
+        if start:
+            rows.append([cells])
+        else:
+            rows[-1].append(cells)
+    return [" // ".join(r) for r in rows]
+
+
+def _page_set(spec: str | None) -> set[int]:
+    out: set[int] = set()
+    for part in (spec or "").split(","):
+        if part.strip():
+            a, _, b = part.partition("-")
+            out |= set(range(int(a), int(b or a) + 1))
+    return out
+
+
+def read_gazette(pdf: Path, first_page_no: int, table_pages: set[int] = frozenset(),
+                 list_pages: set[int] = frozenset()) -> list[Line]:
+    """Two-column gazette; first_page_no = printed number of PDF page 1.
+    table_pages / list_pages: printed page numbers of full-width pages (opt-in; the v0 sources use neither)."""
     out: list[Line] = []
     n = 0
     para: str | None = None
     for pi, (w, h, words) in enumerate(_pdf_bbox_pages(pdf, None, None)):
         page = str(first_page_no + pi)
+        if first_page_no + pi in table_pages or first_page_no + pi in list_pages:
+            mode = "table" if first_page_no + pi in table_pages else "list"
+            for row in _layout_rows(pdf, pi + 1, mode):
+                n += 1
+                out.append(Line(row, n, page, para=para, brk=True, nosplit=True))
+            continue
         body = [x for x in words if x[1] > 0.04 * h]  # drop running head
         cov = Counter()
         for x0, _, x1, _, _ in body:
@@ -407,7 +449,7 @@ def split_sentences(lines: list[Line], list_items: bool = False) -> list[Sent]:
         text = re.sub(r"\s+", " ", text)
         # candidate boundaries
         starts = [0]
-        for m in re.finditer(r"[.!?][’'”\")]*\s+(?=[A-Z‘“'\"(\d])", text):
+        for m in (() if para[0].nosplit else re.finditer(r"[.!?][’'”\")]*\s+(?=[A-Z‘“'\"(\d])", text)):
             pre = text[: m.start() + 1]
             tok = re.search(r"([A-Za-z.]+)\.$", pre)
             word = tok.group(1).lower().rstrip(".") if tok else ""
@@ -489,6 +531,8 @@ def main(argv=None):
                                     "numbering is unchanged")
     ap.add_argument("--keep-duplicates", action="store_true", help="jm: do not drop duplicate page scans")
     ap.add_argument("--first-page", type=int, default=1, help="printed page number of PDF page 1 (gazette)")
+    ap.add_argument("--table-pages", help="a-b[,c] printed pages that are full-width tables (gazette): one sentence per row")
+    ap.add_argument("--list-pages", help="a-b[,c] printed pages that are full-width lists (gazette): one sentence per line")
     ap.add_argument("--target", type=int, default=1200, help="target words per chunk")
     ap.add_argument("--hard", type=int, default=2000, help="max words per chunk")
     ap.add_argument("--out", type=Path, required=True, help="output prefix")
@@ -497,7 +541,7 @@ def main(argv=None):
     if a.kind == "djvu":
         lines = read_djvu(a.path)
     elif a.kind == "gazette":
-        lines = read_gazette(a.path, a.first_page)
+        lines = read_gazette(a.path, a.first_page, _page_set(a.table_pages), _page_set(a.list_pages))
     elif a.kind == "jm":
         lines = read_jm(a.path, set() if a.keep_duplicates else None)
     else:
