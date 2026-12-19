@@ -225,13 +225,13 @@ C_RAAF,C,RAAF,Royal Australian Air Force,command,air,C_AIRHQ,,,extract,
 C_225BG,C,225 Bomber Group,"225 (B) Group, Sumatra",group,air,C_AIRHQ,,,extract,
 C_FLTSQN,C,RAF squadrons,RAF/RAAF squadrons (numbered squadron named in text),sqn,air,C_AIRHQ,,,extract,one id for all numbered squadrons; the number is in the raw name
 J_ARMYART,J,Army Arty,25th Army directly controlled artillery (Army Artillery Unit),grp,arty,J_25ARMY,,,jm54:1135,"3rd and 18th HFA, 2nd Ind Heavy Arty, 1st Air Brigade (JM-54 list)"
-J_ARMYAD,J,Army AA,25th Army Air Defense Unit (17th Field Air Defence Unit),grp,aa,J_25ARMY,,,kirby/app15.md; jm54:1136,
+J_ARMYAD,J,Army AA,25th Army Air Defense Unit (17th Field Air Defence Unit),grp,aa,J_25ARMY,,,kirby/app15.md; jm54:1136,"= 17th Field Air Defence Unit (第十七野戦防空隊) in the 16 Nov 1941 OOB: Fd AA Bns 33, 34, 35, 51; Ind Fd AA Coys 21, 26, 35 (jacar:C14060009300@0479; @0484)"
 J_ARMYXING,J,Army Crossing Unit,25th Army Crossing Operations Unit (Johore Strait),grp,eng,J_25ARMY,,,jm54:1137,engineers + bridging companies for the crossing
 J_3AIR,J,3 Air Div,3rd Air Group / Air Division (Lt-Gen Sugawara),div,air,J_SOUTHERN,,,prasad/appH_japanese_units.md,'3 Air Division' (Prasad); JM-54 '3rd Air Group/Corps'
 J_15ARMY,J,15 Army,Japanese 15th Army,army,hq,J_SOUTHERN,,,jm54,Burma/Thailand
 J_16ARMY,J,16 Army,Japanese 16th Army,army,hq,J_SOUTHERN,,,jm54:1397,received 2nd Tank Regt 4 Jan 1942 (JM-54)
 J_55DIV,J,55 Div,Japanese 55th Division,div,hq,J_15ARMY,,,kirby p.3184,143rd Inf Regt part of it
-J_56DIV,J,56 Div,Japanese 56th Division,div,hq,J_25ARMY,,,kirby/app15.md note 2,allotted to 25th Army but did not join
+J_56DIV,J,56 Div,Japanese 56th Division,div,hq,J_25ARMY,,,kirby/app15.md note 2,"allotted to 25th Army but did not join; in 25 Army OOB from 27 Nov 1941 (pencil, IGHQ order 大陸命574; jacar:C14060009300@0478)"
 J_38DIV,J,38 Div,Japanese 38th Division,div,hq,J_25ARMY,,,jm54:1402,newly arrived Feb 1942
 J_143INF,J,143 Inf,143rd Infantry Regiment (55th Division),regt,inf,J_55DIV,,,kirby p.3184,
 J_23BDE,J,23 Inf Bde,23rd Infantry Brigade (Takumi Detachment),bde,hq,J_18DIV,,,kirby/app15.md; prasad/appH,Maj-Gen H. Takumi; 55th + 56th Inf; Kota Bharu landing
@@ -254,26 +254,29 @@ J_12ENG,J,12 Eng,12th Engineer Regiment,regt,eng,J_18DIV,,,kirby/app15.md,
 J_18RECON,J,18 Cav/Recon,18th Division 22nd Cavalry / Reconnaissance Battalion,bn,recce,J_18DIV,,,kirby/app15.md,
 J_12TRANS,J,12 Transport,12th Transport Regiment,regt,svc,J_18DIV,,,kirby/app15.md,
 J_2TK,J,2 Tk Regt,2nd Tank Regiment,regt,armour,J_3TKGP,,,kirby/app15.md note 3,transferred to 16th Army 29 Jan 1942 (less light tank company)
-J_14TK,J,14 Tk Regt,14th Tank Regiment (light),regt,armour,J_3TKGP,,45,kirby/app15.md note 3,45 light tanks; with the Guards Division from Feb 1942
+J_14TK,J,14 Tk Regt,14th Tank Regiment (light),regt,armour,J_3TKGP,,45,kirby/app15.md note 3,"45 light tanks; with the Guards Division from Feb 1942; in 3 Tk Gp by the 16 Nov 1941 OOB, mobilised by 23rd Army (jacar:C14060009300@0482)"
 J_1ATKBN,J,1 Ind AT Bn,1st Independent Anti-Tank Battalion,bn,atk,J_25ARMY,,,kirby/app15.md,
-J_ATKCOY,J,Ind AT Coys,Independent anti-tank companies/units (numbered),coy,atk,J_25ARMY,,,kirby/app15.md,one id for all numbered independent AT companies/units
+J_ATKCOY,J,Ind AT Coys,Independent anti-tank companies/units (numbered),coy,atk,J_25ARMY,,,kirby/app15.md,"one id for all numbered independent AT companies/units; 16 Nov 1941 OOB: 8 Ind AT (速射砲) Coys 1, 2, 4, 5, 6, 7, 11, 12 (jacar:C14060009300@0478-0481)"
 J_3HFA,J,3 HFA,3rd Heavy Field Artillery Regiment,regt,arty,J_ARMYART,,,kirby/app15.md,
 J_18HFA,J,18 HFA,18th Heavy Field Artillery Regiment,regt,arty,J_ARMYART,,,kirby/app15.md,
 J_21HFA,J,21 HFA,21st Heavy Field Artillery Battalion,bn,arty,J_ARMYART,,,kirby/app15.md,
 J_3MTNART,J,3 Mtn Arty,3rd Independent Mountain Artillery Regiment,regt,arty,J_ARMYART,,,kirby/app15.md,
-J_MORTAR,J,Mortar Bns,"Independent mortar / trench mortar battalions (3rd, 5th, 14th, 16th)",bn,arty,J_25ARMY,,,kirby/app15.md,one id for numbered mortar units
-J_2HVYART,J,2 Ind Hvy Arty,2nd Independent Heavy Artillery,regt,arty,J_ARMYART,,,jm54:1135,
+J_14HVYMORT,J,14 Ind Hvy Mortar,14th Independent Heavy Mortar Battalion (獨立臼砲第十四大隊),bn,arty,J_25ARMY,648,,jacar:C14060009300@0479,est_men 648 from jacar:C14110547500 表第四; split from J_MORTAR 2026-12-19; Singapore island with 5 Div (jacar:C14110574900@1140)
+J_MORTAR,J,Mortar Bns,Independent trench mortar battalions (3rd and 5th; 16th in later sources),bn,arty,J_25ARMY,,,kirby/app15.md,"one id for numbered mortar units; 16 Nov 1941 25 Army OOB (jacar:C14060009300@0480) and Kirby App.15 give the 3rd and 5th Mortar (trench mortar, horsed) Bns; the 16th Ind Mortar Unit (aliases) is not in the OOB; the 14th Ind Heavy Mortar Bn is J_14HVYMORT from 2026-12-19"
+J_2HVYART,J,2 Ind Hvy Arty,2nd Independent Heavy Artillery,regt,arty,J_ARMYART,,,jm54:1135,not in the 16 Nov 1941 25 Army OOB (jacar:C14060009300@0478-0481): later attachment or misidentification? see docs/review/2026-12-19-oob-check.md
 J_1AIRBDE,J,1 Air Bde,1st Air Brigade,bde,air,J_3AIR,,,jm54:1135,listed under Army Artillery Unit in JM-54 tabulation
+J_BALLOON1,J,1 Balloon Coy,"1st Balloon Company (気球第一中隊), artillery observation",coy,arty,J_25ARMY,,,jacar:C14060009300@0480; kirby/app15.md,
 J_4ENG,J,4 Eng,4th Independent Engineer Regiment,regt,eng,J_25ARMY,,,kirby/app15.md,
-J_14ENG,J,14 Eng,14th Independent Engineer Regiment,regt,eng,J_25ARMY,,,jm54:607,minus 2 companies with 23rd Bde (Kota Bharu)
-J_20ENG,J,20 Eng,20th Independent Engineer Regiment,regt,eng,J_25ARMY,,,kirby/app25.md,Guards crossing Strait of Johore
+J_14ENG,J,14 Eng,14th Independent Engineer Regiment,regt,eng,J_25ARMY,,,jm54:607,minus 2 companies with 23rd Bde (Kota Bharu); not in the 16 Nov 1941 25 Army OOB (jacar:C14060009300@0478-0481): later attachment or misidentification? see docs/review/2026-12-19-oob-check.md
+J_20ENG,J,20 Eng,20th Independent Engineer Regiment,regt,eng,J_25ARMY,,,kirby/app25.md,Guards crossing Strait of Johore; not in the 16 Nov 1941 25 Army OOB (jacar:C14060009300@0478-0481): later attachment or misidentification? see docs/review/2026-12-19-oob-check.md
 J_23ENG,J,23 Eng,23rd Independent Engineer Regiment,regt,eng,J_25ARMY,,,kirby/app15.md; app25,boats; 18th Div crossing
-J_26ENG,J,26 Eng,26th Independent Engineer Regiment,regt,eng,J_25ARMY,,,kirby/app25.md,landing craft; small boats
+J_26ENG,J,26 Eng,26th Independent Engineer Regiment,regt,eng,J_25ARMY,,,kirby/app25.md,landing craft; small boats; not in the 16 Nov 1941 25 Army OOB (jacar:C14060009300@0478-0481): later attachment or misidentification? see docs/review/2026-12-19-oob-check.md
 J_5INDENG,J,5 Ind Eng,5th Independent Engineer Company/Regiment,coy,eng,J_25ARMY,,,kirby/app25.md,
-J_BRIDGE,J,Bridging cos,Bridging / river-crossing material companies (numbered),coy,eng,J_25ARMY,,,kirby/app15.md,"one id for 21st/22nd/27th bridging, 10th/15th/21st river-crossing companies"
-J_2RLY,J,2 Rly Unit,2nd Railway Unit,regt,eng,J_25ARMY,,,kirby/app15.md,
-J_9RLY,J,9 Rly Regt,9th Railway Regiment,regt,eng,J_25ARMY,,,jm54:889; kirby/app18.md,
-J_25SIG,J,25 Army Sig,25th Army Signal Unit,regt,sig,J_25ARMY,,,kirby/app15.md,
+J_BRIDGE,J,Bridging cos,Bridging / river-crossing material companies (numbered),coy,eng,J_25ARMY,,,kirby/app15.md,"one id for 21st/22nd/27th bridging, 10th/15th/21st river-crossing companies; 16 Nov 1941 OOB: 6 coys (bridging materiel 21, 22, 27; river-crossing materiel 10, 15, 6 Div 21) (jacar:C14060009300@0480-0481)"
+J_5RLY,J,5 Rly Regt,5th Railway Regiment (less one bn),regt,eng,J_2RLY,,,jacar:C14060009300@0485,with 9 Rly Regt the two regiments of the 2nd Railway Unit (Kirby App.15)
+J_2RLY,J,2 Rly Unit,2nd Railway Unit,regt,eng,J_25ARMY,,,kirby/app15.md,"= 2nd Railway Unit (第二鐵道隊, renamed in pencil from 25 Army Railway Unit): 5 Rly Regt (less 1 bn), 9 Rly Regt, 1 Rly Materiel Depot, Station HQs 102/161, Special Rly Units 4/5 (jacar:C14060009300@0485)"
+J_9RLY,J,9 Rly Regt,9th Railway Regiment,regt,eng,J_2RLY,,,jm54:889; kirby/app18.md,under J_2RLY in the 16 Nov 1941 OOB (jacar:C14060009300@0485)
+J_25SIG,J,25 Army Sig,25th Army Signal Unit,regt,sig,J_25ARMY,,,kirby/app15.md,"16 Nov 1941 OOB: commanded by 1st Telegraph Regt cdr; 86 Ind Wire Coy, wireless pls 55/56/80, fixed wireless units 37, 51-54 (jacar:C14060009300@0487)"
 J_ARMYHQ,J,25 Army HQ,25th Army Headquarters (staff),hq,hq,J_25ARMY,,,kirby/app15.md,
 J_III_114,J,III/114,III/114th Battalion,bn,inf,J_114INF,867,,jacar:C14110616500@0627,"18 Div left wing assault battalion, Pt 140 9 Feb, Gillman Barracks 15 Feb"
 J_PENANGDET,J,Penang Det,Penang Detachment (III/41 Inf minus 2 coys + others),det,mixed,J_5DIV,,,jm54:553,"under direct Army command from 25 Dec 1941; 5 Div report: an inf bn less ~2 coys, sketch names the Kobayashi Bn (?/41) (jacar:C14110570400@0373)"
@@ -287,9 +290,10 @@ C_EASTFLEET,C,Eastern Fleet,Eastern Fleet / RN Far East (naval; not a ground uni
 C_RNSING,C,RN Singapore,"Senior Naval Officer, Singapore",command,naval,C_FEC,,,perc:1754,Rear-Admiral Spooner from 5 Jan 1942
 C_FEC,C,Far East Command,"C-in-C Far East (Brooke-Popham, then Pownall; then ABDA)",command,hq,C_ABDA,,,bp; perc:1755,
 C_65BTY,C,65 Bty,"65th Field Battery, 2/15th Field Regiment AIF (25-pdr)",bty,arty,C_2_15FD,,,wig12:113,"formed 30 Dec 41 from B Tp 29 Bty and D Tp 30 Bty (awm52-2-15fd:p184); under 45 Ind Bde at Muar, Bakri and Parit Sulong 15-22 Jan 1942; supported 2/29th Bn at Bakri 17-19 Jan 1942"
-J_LOCTPS,J,25 Army L of C,"25th Army line-of-communication, duty and service units (motor transport, land/sea duty, construction, airfield, anchorage, hospital, ordnance...)",grp,svc,J_25ARMY,,,kirby/app15.md B; jm54:269,"36,719 men (Kirby App.15 B)"
-J_21CAV,J,21 Cav,21st Cavalry Regiment (6th Division),regt,recce,J_25ARMY,,,jm54:1132-1137,"attached to 5th Division, then Army Crossing Operations Unit"
-J_15CAV,J,15 Cav,15th Cavalry Regiment,regt,recce,J_25ARMY,,,jm54:1133-1137,"attached to 18th Division, then Army Crossing Operations Unit"
+J_5FTRANS,J,5 Fd Transport,"5th Field Transport Unit (8 ind MT bns 35, 42, 45, 55, 57, 59, 60, 61; 11 ind MT coys; 28 MT Regt)",grp,svc,J_LOCTPS,,,jacar:C14060009300@0488; @0492-0493,the army motor transport pool; 42 Ind MT Bn 1 Coy daily returns in sources/jacar/mt42_1coy_*
+J_LOCTPS,J,25 Army L of C,"25th Army line-of-communication, duty and service units (motor transport, land/sea duty, construction, airfield, anchorage, hospital, ordnance...)",grp,svc,J_25ARMY,,,kirby/app15.md B; jm54:269,"36,719 men (Kirby App.15 B); 16 Nov 1941 OOB 附表第五 (jacar:C14060009300@0488-0494): 5 Fd Transport Unit (J_5FTRANS), 15 Fd Duty Unit, L of C sectors 41/47/58/78, 16 L of C Medical Unit (hospitals 68, 93, 94, 104, 106, 107), 15 Patient Transport Unit, field road units 20/33/34, 11 Fd Survey, 23 Fd Ordnance/MT/Freight depots"
+J_21CAV,J,21 Cav,21st Cavalry Regiment (6th Division),regt,recce,J_25ARMY,,,jm54:1132-1137,"attached to 5th Division, then Army Crossing Operations Unit; not in the 16 Nov 1941 25 Army OOB (jacar:C14060009300@0478-0481): later attachment or misidentification? see docs/review/2026-12-19-oob-check.md"
+J_15CAV,J,15 Cav,15th Cavalry Regiment,regt,recce,J_25ARMY,,,jm54:1133-1137,"attached to 18th Division, then Army Crossing Operations Unit; not in the 16 Nov 1941 25 Army OOB (jacar:C14060009300@0478-0481): later attachment or misidentification? see docs/review/2026-12-19-oob-check.md"
 J_GUNINF,J,Gun Inf Bn,Infantry gun battalion / unit (regimental gun units),bn,arty,J_25ARMY,,,extract (kirby/jm54),
 C_17DIV,C,17 Ind Div,17th Indian Division (parent formation of 44 Ind Bde ad hoc),div,hq,C_MALAYA,,,extract (prasad),not in Malaya (Burma); named as the parent of 45th Bde in Prasad
 C_3HUSSARS,C,3 Hussars,"3rd Hussars (light tanks / carriers, Indian Army)",bn,armour,C_MALAYA,,,extract (prasad/kirby),

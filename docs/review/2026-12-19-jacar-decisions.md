@@ -62,15 +62,15 @@ with the same unit, date and source prefix). Rebuild everything with `python3 un
 | 34 | C | Pt 140 in S34 or S35; S44 + J_56INF; Gillman Barracks defender | keep all as they are |
 | 35 | C | new-stand candidates declined by the passes (16 candidates) | confirm declined |
 | 36 | C | outcome checks that concluded "no change" | confirm |
-| 37 | D | C14110709300 (Klang report frame 1361) not held and not in `url_registry.csv` | fetch manually when convenient |
+| 37 | D | C14110709300 (Klang report frame 1361) not held and not in `url_registry.csv` | **done** 2026-12-19: fetched from a user link; described in `sources/jacar/cr5_klang` |
 | 38 | D | 5 Div island losses 547 (5 Div) vs 542 (25 Army); 25 Army losses to Johore Bahru 1,793 k / 2,772 w | use both as described; no strength row |
 | 39 | D | readings to re-check (captured 'tanks', petrol cans, order dates and times, frames) | leave open; check if the scans are revisited |
 | 40 | D | R-MORT-1: J lessons say the British mortars dominated at short range | add the evidence and amend the rule in the next ledger pass |
 | 41 | E | Singapore spot heights and hill numbers (270, 226, 273/275/300, 160, Pt 138, 168, ...) | build a spot-height gazetteer from the 1:25,000 sheet |
 | 42 | E | Batu Pahat places (Cape Siar, Sungei Ayam Kechil, Hills 160/120) | add to the gazetteer (punch list 2) |
-| 43 | F | Fuel container 18-L can vs 180-L drum (5 Div, Jan vs Feb) | re-read the frames before setting a J fuel parameter |
-| 44 | F | MT42 fuel 2.6 L/vehicle-km | treat as a misreading until the fuel tables are read |
-| 45 | F | 5 Div rifle return 1,722,225 (2-15 Feb) | re-read; keep out of the ammunition parameter |
+| 43 | F | Fuel container 18-L can vs 180-L drum (5 Div, Jan vs Feb) | re-read the frames before setting a J fuel parameter (still open: not settled by the 2026-12-19 re-reads) |
+| 44 | F | MT42 fuel 2.6 L/vehicle-km | **resolved** 2026-12-19: re-read at 250 dpi, 728 L for 2,800 vehicle-km = 0.26 L/vehicle-km (planning norm) |
+| 45 | F | 5 Div rifle return 1,722,225 (2-15 Feb) | re-read; keep out of the ammunition parameter (still open: not settled by the 2026-12-19 re-reads) |
 | 46 | F | IGHQ's 'Oka Battalion near Batu Pahat' vs the I/4 Gds air drop | check the Guards OOB; keep both in R-SUP-1 |
 | 47 | F | Unit ids for 42 Ind MT Bn and Ind MT Coy 299 | add only when the L of C is modelled |
 
@@ -471,6 +471,8 @@ Counts: A 8, B 7, C 21, D 4, E 2, F 5 (47 items).
 - **Recommendation: (a)** when convenient; one page, lessons only, no stand depends on it.
 - **Change.** None until fetched (then a row in `sources/url_registry.csv` via `tools/build_url_registry.py` and a transcript insert at
   `sources/jacar/cr5_klang/transcript.md` line 189).
+- **Done (2026-12-19).** Fetched from a user link (PDF of 3 pp, frames 1360-1362) and described in `sources/jacar/cr5_klang/README.md`
+  (frame 1361 = sketch 3) and its transcript; the URL is in the registry (commits 5ca29db, 2d00a42).
 
 ### 38. Loss figures: 5 Div on the island and 25 Army to Johore Bahru
 - **Status.** Applied (2026-12-19, stands v0.38). No data change (as recommended).
@@ -539,6 +541,8 @@ Counts: A 8, B 7, C 21, D 4, E 2, F 5 (47 items).
   against ~16,000 L a day. The frames to re-read are named in `docs/design/logistics-evidence.md` (Japanese side, Fuel).
 - **Recommendation:** re-read those frames at 200 dpi before any J fuel parameter is set; until then use neither figure.
 - **Change.** None until re-read.
+- **Still open (2026-12-19).** The low-hanging-fruit re-reads (`sources/jacar/lhf_proposals.md`) settled only the MT42 fuel norm (item 44),
+  not this container question; jacar:C14110574000@1017 and jacar:C14110575400@1261 remain to be re-read.
 
 ### 44. MT42 1st Coy fuel: 2.6 L per vehicle-km
 - **Status.** Applied (2026-12-19, stands v0.38). No data change (as recommended).
@@ -546,6 +550,9 @@ Counts: A 8, B 7, C 21, D 4, E 2, F 5 (47 items).
 - **Points.** Both sampled days (8 and 27 Jan, Sungei Patani - Taiping) give 2.6 L/vehicle-km, several times a plausible 3-ton truck rate.
 - **Recommendation:** treat as a misreading (unit or distance) until C14110629000 pp.34-39 (fuel statistics) are transcribed.
 - **Change.** None; flagged UNRESOLVED in the logistics file.
+- **Resolved (2026-12-19).** Frame 0604 re-read at 250 dpi: 2,800 vehicle-km, 728 L (七二八立), not 7,280, i.e. 0.26 L/vehicle-km; all 14
+  daily blocks (6-24 Jan) give 0.259, so it is a planning norm. See `sources/jacar/mt42_1coy_1942jan_feb/README.md` and
+  `sources/jacar/lhf_proposals.md`; `docs/design/logistics-evidence.md` now carries 0.26 L/vehicle-km and 1.57 t / ~272 km a truck-day.
 
 ### 45. 5 Div rifle-ammunition return, 2-15 Feb
 - **Status.** Applied (2026-12-19, stands v0.38). No data change (as recommended).
@@ -553,6 +560,8 @@ Counts: A 8, B 7, C 21, D 4, E 2, F 5 (47 items).
 - **Points.** 1,722,225 rounds is out of line with every battalion return; 172,225 is possible.
 - **Recommendation:** re-read the frame; keep it out of the ammunition-demand parameter meanwhile.
 - **Change.** None.
+- **Still open (2026-12-19).** Not covered by the low-hanging-fruit re-reads (`sources/jacar/lhf_proposals.md`); jacar:C14110575400@1260
+  remains to be re-read.
 
 ### 46. The 'Oka Battalion near Batu Pahat'
 - **Status.** Applied (2026-12-19, stands v0.38). No data change (as recommended).
@@ -568,5 +577,8 @@ Counts: A 8, B 7, C 21, D 4, E 2, F 5 (47 items).
 - **Points.** 42nd Independent MT Bn (15th Army, not 25th) and Independent MT Coy 299 are not in `units/units.csv`; nothing references them yet.
 - **Recommendation:** add only when the logistics model needs J L of C units; check JM-54 and the 25army OOB for other names first.
 - **Change.** None now.
+- **Update (2026-12-19).** The 16 Nov 1941 25 Army OOB puts 42 Ind MT Bn in the 5th Field Transport Unit (jacar:C14060009300@0492), so
+  it was in 25 Army's L of C at the start, against '15th Army' above. Id J_5FTRANS added (8 Ind MT Bns, 11 Ind MT Coys, 28 MT Regt), no
+  separate battalion id; see `docs/review/2026-12-19-oob-check.md`.
 
 To approve, reply e.g. "approve all recommendations except 23 and 25".

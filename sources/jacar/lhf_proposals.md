@@ -1,4 +1,4 @@
-# Low-hanging-fruit pass, 2026-12-19: proposals for units/, analysis/, docs/ (not applied)
+# Low-hanging-fruit pass, 2026-12-19: proposals for units/, analysis/, docs/ (applied 2026-12-19: see docs/review/2026-12-19-oob-check.md)
 
 ## OOB (from sa_oob_1941nov/oob_25army.csv; detail in sa_oob_1941nov/proposals_oob.md)
 - 25th Army OOB of 16 Nov 1941 (jacar:C14060009300@0478-0481): Gds, 5, 18 Divs (+56 Div by IGHQ order 574, 27 Nov, pencil);

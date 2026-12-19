@@ -1,6 +1,6 @@
 # OOB and unit-normalisation report
 
-Generated 2026-12-19 from 57 landed batches (bpo01, jma01, jma02, jma03, kir01, kir02, kir03, kir04, kir05, kir06, kir07, kir08, per01, per02, per03, per04, per05, per06, pra01, pra02, pra03, pra04, pra05, pra06, pra07, pra08, wgm01, wgm02, wgm03, wgm04, wgm05, wgm06, wgm07, wgm08, wgm09, wgm10, wgm11, wgm12, jmb01, jmb02, supp01, fix01, mal01, mal02, mal03, mal04, mal05, bpp1_01, bpp1_02, bpp3_01, bpp3_02, percp1_01, percp1_02, percp1_03, percp4_01, percp4_02, percp4_03); 11747 records; 322 units (213 Commonwealth, 109 Japanese). Rebuild: `python3 units/rebuild.py`.
+Generated 2026-12-19 from 57 landed batches (bpo01, jma01, jma02, jma03, kir01, kir02, kir03, kir04, kir05, kir06, kir07, kir08, per01, per02, per03, per04, per05, per06, pra01, pra02, pra03, pra04, pra05, pra06, pra07, pra08, wgm01, wgm02, wgm03, wgm04, wgm05, wgm06, wgm07, wgm08, wgm09, wgm10, wgm11, wgm12, jmb01, jmb02, supp01, fix01, mal01, mal02, mal03, mal04, mal05, bpp1_01, bpp1_02, bpp3_01, bpp3_02, percp1_01, percp1_02, percp1_03, percp4_01, percp4_02, percp4_03); 11747 records; 326 units (213 Commonwealth, 113 Japanese). Rebuild: `python3 units/rebuild.py`.
 
 ## 1. Coverage of unit names
 
@@ -55,11 +55,11 @@ By record type (records whose primary unit names all resolve / records with a pr
 
 ## 2. Units added this round
 
-7 added to the 315 that existed before (previous round); total now 322. Ids of the prototype are unchanged; 16 prototype parents were corrected to the Dec 1941 charts (units/units_parent_fixes.txt).
+11 added to the 315 that existed before (previous round); total now 326. Ids of the prototype are unchanged; 16 prototype parents were corrected to the Dec 1941 charts (units/units_parent_fixes.txt).
 
 **Commonwealth** (6): `C_6381BTY`, `C_351BTY`, `C_8DIVAASC`, `C_8DIVAMSP`, `C_2_3RESMT`, `C_JVE`
 
-**Japanese** (1): `J_III_114`
+**Japanese** (5): `J_14HVYMORT`, `J_BALLOON1`, `J_5RLY`, `J_III_114`, `J_5FTRANS`
 
 ## 3. Top 40 unresolved names (by frequency)
 
@@ -146,7 +146,7 @@ Reference-vs-reference disagreements, found while seeding (not in the CSV):
 
 ## 5. Units with weak data (Japanese first)
 
-Criteria: fewer than 5 mentions, no establishment strength, no commander row, no reported strength; listed when 3+ apply or fewer than 3 mentions. 66 of 109 Japanese units.
+Criteria: fewer than 5 mentions, no establishment strength, no commander row, no reported strength; listed when 3+ apply or fewer than 3 mentions. 70 of 113 Japanese units.
 
 | unit | name | flags |
 |---|---|---|
@@ -161,7 +161,9 @@ Criteria: fewer than 5 mentions, no establishment strength, no commander row, no
 | `J_2TK` | 2nd Tank Regiment | 0 mentions; no strength; no commander; no reported strength |
 | `J_3GDS` | 3rd Guards Infantry Regiment | 0 mentions; no strength; no reported strength |
 | `J_4ENG` | 4th Independent Engineer Regiment | 0 mentions; no strength; no commander; no reported strength |
+| `J_5FTRANS` | 5th Field Transport Unit (8 ind MT bns 35, 42, 45, 55, 57, 5 | 0 mentions; no strength; no commander; no reported strength |
 | `J_5INDENG` | 5th Independent Engineer Company/Regiment | 0 mentions; no strength; no commander; no reported strength |
+| `J_5RLY` | 5th Railway Regiment (less one bn) | 0 mentions; no strength; no commander; no reported strength |
 | `J_5TRANS` | 5th Transport Regiment | 0 mentions; no strength; no commander; no reported strength |
 | `J_9RLY` | 9th Railway Regiment | 0 mentions; no strength; no commander; no reported strength |
 | `J_ARMYHQ` | 25th Army Headquarters (staff) | 0 mentions; no strength; no commander; no reported strength |
@@ -172,6 +174,7 @@ Criteria: fewer than 5 mentions, no establishment strength, no commander row, no
 | `J_STRAITSBOAT` | Strait of Malacca Boat Column | 0 mentions; no strength; no commander; no reported strength |
 | `J_YOK2SNLF` | Yokosuka 2nd Special Naval Landing Force (naval infantry) | 0 mentions; no strength; no commander; no reported strength |
 | `J_12ENG` | 12th Engineer Regiment | 1 mentions; no strength; no commander; no reported strength |
+| `J_14HVYMORT` | 14th Independent Heavy Mortar Battalion (獨立臼砲第十四大隊) | 1 mentions; no commander |
 | `J_16ARMY` | Japanese 16th Army | 1 mentions; no strength; no commander; no reported strength |
 | `J_18MTNART` | 18th Mountain Artillery Regiment | 1 mentions; no strength; no commander; no reported strength |
 | `J_1AIRBDE` | 1st Air Brigade | 1 mentions; no strength; no commander; no reported strength |
@@ -179,6 +182,7 @@ Criteria: fewer than 5 mentions, no establishment strength, no commander row, no
 | `J_38DIV` | Japanese 38th Division | 1 mentions; no strength; no commander; no reported strength |
 | `J_3HFA` | 3rd Heavy Field Artillery Regiment | 1 mentions; no strength; no commander; no reported strength |
 | `J_ATKCOY` | Independent anti-tank companies/units (numbered) | 1 mentions; no strength; no commander; no reported strength |
+| `J_BALLOON1` | 1st Balloon Company (気球第一中隊), artillery observation | 1 mentions; no strength; no commander; no reported strength |
 | `J_18HFA` | 18th Heavy Field Artillery Regiment | 2 mentions; no strength; no commander; no reported strength |
 | `J_21HFA` | 21st Heavy Field Artillery Battalion | 2 mentions; no strength; no commander; no reported strength |
 | `J_26ENG` | 26th Independent Engineer Regiment | 2 mentions; no strength; no commander; no reported strength |
@@ -191,10 +195,6 @@ Criteria: fewer than 5 mentions, no establishment strength, no commander row, no
 | `J_55DIV` | Japanese 55th Division | 3 mentions; no strength; no commander; no reported strength |
 | `J_5FA` | 5th Field Artillery Regiment | 3 mentions; no strength; no commander; no reported strength |
 | `J_GUNINF` | Infantry gun battalion / unit (regimental gun units) | 3 mentions; no strength; no commander; no reported strength |
-| `J_5ENGR` | 5th Engineer Regiment | 4 mentions; no strength; no commander; no reported strength |
-| `J_SOUTHFORCE` | Southern Force (Combined Fleet detachment, V.Adm Kondo; nava | 4 mentions; no strength; no reported strength |
-| `J_UBIN` | Ubin Island Detachment (Guards: recon regt + mountain arty c | 4 mentions; no strength; no commander; no reported strength |
-| `J_UNODET` | Uno Detachment, 15th Army (3 inf bns of 55th Div, 1 arty coy | no strength; no commander; no reported strength |
 
 Commonwealth battalion/regiment-level units never named in the landed batches (7): `C_2SSVFBDE`, `C_NORFOLKS`, `C_9NF`, `C_118FD`, `C_148FD`, `C_2HAA`, `C_1AAIA`
 
@@ -203,13 +203,13 @@ Known data gaps: Japanese battalions below regiment are not separate units (only
 
 ## 7. Japanese side (round 3: JM-107, the Navy's account)
 
-109 Japanese units: 88 Army/Air, 21 naval (type `naval`: Southern Force, Malay Force = Southern Expeditionary Fleet, Escort Group and its 1st/2nd Escort Units and Main Force, 22nd Air Flotilla and its Genzan/Mihoro/Kanoya air groups, 12th Seaplane Tender Div, 4th Carrier Div, 9th/11th Base Forces, Submarine Force, Minelaying Unit, Borneo Base Force + Yokosuka 2nd SNLF). Destroyer, submarine, minesweeper and subchaser divisions are folded into the naval formation they served under in the first chart that names them (conf l: they moved between formations over the charts); individual ships and anonymous transports are `nonunit`. Naval units carry commanders from the charts (commanders_seed.py) but no strengths.
+113 Japanese units: 92 Army/Air, 21 naval (type `naval`: Southern Force, Malay Force = Southern Expeditionary Fleet, Escort Group and its 1st/2nd Escort Units and Main Force, 22nd Air Flotilla and its Genzan/Mihoro/Kanoya air groups, 12th Seaplane Tender Div, 4th Carrier Div, 9th/11th Base Forces, Submarine Force, Minelaying Unit, Borneo Base Force + Yokosuka 2nd SNLF). Destroyer, submarine, minesweeper and subchaser divisions are folded into the naval formation they served under in the first chart that names them (conf l: they moved between formations over the charts); individual ships and anonymous transports are `nonunit`. Naval units carry commanders from the charts (commanders_seed.py) but no strengths.
 
 JM-107 name coverage: 67.9% resolved, 29.9% not a unit (ships), 0.0% unresolved (was 7.7% / 28.9% / 58.5% before the naval ids).
 
-Army/Air units with: a commander row 23/88; an establishment or reported strength 28/88; landing data in `landings.csv` 9 units (14 rows: `J_15ARMY`, `J_18DIV`, `J_23BDE`, `J_25ARMY`, `J_35BDE`, `J_3AIR`, `J_42INF`, `J_5DIV`, `J_UNODET`). `landings.csv` columns: unit_id, convoy, embark_date, land_date, landing_place, src (jm107 sentence numbers), conf, embark_place, escort, note. JM-107 itemises the convoy loads only for 8 Dec (5th Div at Singora and Patani/Thepha, Takumi Det/23 Bde at Kota Bharu, Uno Det in Thailand) and the 18th Div follow-ups (2 bns for the suspended Kuantan landing, Operation S aborted, main body at Singora 22 Jan, Endau 26 Jan only air units/supplies); the Phase II and the 43-transport 8 Jan convoys are recorded at 25th Army level (contents not itemised), and the Guards Division landing is not in jmb01/jmb02.
+Army/Air units with: a commander row 23/92; an establishment or reported strength 29/92; landing data in `landings.csv` 9 units (14 rows: `J_15ARMY`, `J_18DIV`, `J_23BDE`, `J_25ARMY`, `J_35BDE`, `J_3AIR`, `J_42INF`, `J_5DIV`, `J_UNODET`). `landings.csv` columns: unit_id, convoy, embark_date, land_date, landing_place, src (jm107 sentence numbers), conf, embark_place, escort, note. JM-107 itemises the convoy loads only for 8 Dec (5th Div at Singora and Patani/Thepha, Takumi Det/23 Bde at Kota Bharu, Uno Det in Thailand) and the 18th Div follow-ups (2 bns for the suspended Kuantan landing, Operation S aborted, main body at Singora 22 Jan, Endau 26 Jan only air units/supplies); the Phase II and the 43-transport 8 Jan convoys are recorded at 25th Army level (contents not itemised), and the Guards Division landing is not in jmb01/jmb02.
 
-Still weak (Army/Air; 58 units, list in section 5): most have no JM-107 mention at all (engineer, transport, artillery, tank regiments, 55th/56th/38th Div, Guards support units); commanders are known only for the units in Kirby/Prasad App.15 and JM-54 detachments; no Japanese unit has a reported strength after 8 Dec except the JM-54 detachment figures. Landing places for 55th/56th Inf, Guards regiments and the 21st/41st/11th Inf come from JM-54/Kirby (timeline notes), not from landings.csv.
+Still weak (Army/Air; 62 units, list in section 5): most have no JM-107 mention at all (engineer, transport, artillery, tank regiments, 55th/56th/38th Div, Guards support units); commanders are known only for the units in Kirby/Prasad App.15 and JM-54 detachments; no Japanese unit has a reported strength after 8 Dec except the JM-54 detachment figures. Landing places for 55th/56th Inf, Guards regiments and the 21st/41st/11th Inf come from JM-54/Kirby (timeline notes), not from landings.csv.
 
 ## 6. Files
 

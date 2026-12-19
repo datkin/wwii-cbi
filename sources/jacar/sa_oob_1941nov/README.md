@@ -20,7 +20,7 @@ Basis OOB for the Southern Army at the start of operations, including 25th Army 
 - Transcribed 別冊第四 frames 0476-0494 in full → `oob_25army.csv` (128 rows: main OOB 0478-0481; 附表一 3rd Tank Gp 0482;
   附表二 17th Field Air Defence 0484; 附表三 2nd Railway Unit 0485-0486; 附表四 25th Army Signals 0487; 附表五 L of C 0488-0491
   with its sub-tables 5th Field Transport 0492-0493 and 15th Field Duty Unit 0494). Brackets = mobilising authority (note at 0477).
-- `proposals_oob.md`: mapping to units.csv ids and proposed new ids (not applied).
+- `proposals_oob.md`: mapping to units.csv ids and proposed new ids (applied 2026-12-19; `oob_25army.csv` column `unit_id` links each row to its units.csv id).
 - Not read: 0483 (near-blank), 0495 (struck-through table, replaced by the pencil on 0489); 別冊第五 Southern Army air
   (C14060009400, 0496-) and 別紙 attachments 0515-0560 (units transferred into the 25th Army OOB later; 0542 and 0553 name
   25th Army) — next targets for air units and post-Nov changes.

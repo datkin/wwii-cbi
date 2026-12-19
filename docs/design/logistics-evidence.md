@@ -111,9 +111,13 @@ Japanese-side parameters (from the JACAR section below; every one a **hypothesis
   ~55-270 rounds a day in the mainland pursuit and ~60 a gun a day in the island battle (5 Div returns; editorial). 18 Div was short of
   infantry ammunition on 11-12 Feb (jacar:C14110761400); 5 Div was not.
 - **J fuel demand (hypothesis, J side):** ~3,000-5,000 L of petrol a division-day in the mainland pursuit on the 18-L can reading;
-  container reading unresolved (see J Fuel); MT42's 2.6 L/vehicle-km is a probable misreading and not used.
-- **J L of C lift (hypothesis, J side):** an Independent MT battalion of ~104 trucks; on a depot shuttle ~1.5 t a truck-day over ~125-140
-  km each way (MT42, two samples); 190-240 km a good-road day on a long move; ~1 ferry point costs most of a day
+  container reading unresolved (see J Fuel). MT lorry fuel norm: 0.26 L a vehicle-km (26 L/100 km), MT42's planning norm, not a
+  measured consumption (all 14 daily blocks 6-24 Jan give 0.259; jacar:C14110629100@0604, re-read at 250 dpi: 728 L for 2,800
+  vehicle-km). It replaces the earlier 2.6 L/vehicle-km reading (a misread 7,280 L).
+- **J L of C lift (hypothesis, J side):** an Independent MT battalion of ~104 trucks; on a depot shuttle 1.57 t a truck-day and ~272 km
+  a truck-day, i.e. ~125-140 km each way (MT42 1 Coy, 193.5 t in 123 truck-days over 14 working days, 6-24 Jan 1942; 1.5 t a truck
+  a trip in 13 of 14 blocks; sources/jacar/mt42_1coy_1942jan_feb/transport_daily.csv); 190-240 km a good-road day on a long move; ~1
+  ferry point costs most of a day
   (jacar:C14110627600@0005; jacar:C14110629100@0604; jacar:C14110629100@0628; jacar:C14110628200@0293-0304).
 - **J seaborne hook (hypothesis, J side):** ~1 battalion (-) a lift from engineer landing craft or ~27 small craft, ~100 km overnight;
   collecting craft for a larger hook takes 2-3 days and half the boats arrive late (jacar:C14110709800@1375-1376;
@@ -578,7 +582,8 @@ Per-item notes are in `sources/jacar/*/LEDGER_NOTES.md`.
   the Taiping ordnance depot, 2,800 vehicle-km, one night out (jacar:C14110629100@0604). Reliability m.
 - MT42 lift, 27 Jan 1942: 9 trucks and 20 men carried heavy-oil drums and stores, 14 t, Sungei Patani <-> Taiping, 2,520 vehicle-km
   (jacar:C14110629100@0628). Reliability m. With 8 Jan: ~1.4-1.6 t a truck-day and ~250-280 km a truck-day, i.e. a ~125-140 km
-  shuttle (editorial; two samples only).
+  shuttle (editorial). The 14-block series (6-24 Jan) gives 193.5 t in 123 truck-days = 1.57 t a truck-day, ~272 km a truck-day
+  (sources/jacar/mt42_1coy_1942jan_feb/transport_daily.csv). Reliability m.
 - MT42 working unit: a platoon (Lt Yamamoto, 17 men, 6 trucks) ran a sick convoy Ipoh -> 93 L of C Hospital, Sungei Patani, ~13 Jan,
   with one night out, returning with field-depot stores to Taiping; the company tasked 6-11 trucks a day (jacar:C14110629100@0610).
   Reliability m.
@@ -807,10 +812,12 @@ Per-item notes are in `sources/jacar/*/LEDGER_NOTES.md`.
   (16,000 L a day) is 3-5x the mainland can rate, in a fortnight when most lorries were held back on the Johore side. One of the two
   readings is probably wrong; re-read jacar:C14110574000@1017 and jacar:C14110575400@1261 before calibrating (editorial).
 - MT42 carried fuel and rations for 2 weeks on the Saigon - Bangkok move (jacar:C14110628200@0288). Reliability m.
-- MT42 fuel, Jan 1942 (UNRESOLVED, probable misreading): 7,280 'L' for 2,800 vehicle-km on 8 Jan and 6,555 'L' for 2,520 vehicle-km on 27
-  Jan, both 2.6 L a vehicle-km (jacar:C14110629100@0604; jacar:C14110629100@0628). Reliability l as read. That is 5-10x a plausible rate
-  for a 1.5-2 t truck (~0.25-0.4 L/km); either the unit or the column (fuel per man-km, or tenths of a litre) is misread. Do not use it
-  until the company's statistical table (C14110629000 p39; C14110629300 p37-41) has been read.
+- MT42 fuel, Jan 1942 (SETTLED 2026-12-19): 0.26 L a vehicle-km (26 L/100 km). Frame 0604 re-read at 250 dpi: 2,800 vehicle-km,
+  728 L (七二八立), not 7,280; every one of the 14 daily blocks read (6-24 Jan) gives fuel / vehicle-km = 0.259, so the 所要燃料 column
+  is a planning norm, not a measured consumption (jacar:C14110629100@0604; sources/jacar/mt42_1coy_1942jan_feb/README.md). The 27 Jan
+  block's 6,555 should read ~655 (jacar:C14110629100@0628, not re-read). Reliability h for the norm. The earlier 2.6 L/vehicle-km
+  figure was this misreading and is withdrawn. Actual consumption is still open: the company statistical tables (C14110629000 p39;
+  C14110629300 p37-41) are unread.
 - Doctrine on petrol (IGHQ, late 1941): 'economise every round, every crust and every drop of petrol'; 'a drop of petrol is a drop of
   blood': petrol evaporates in the heat, so do not over-open the jet and stop engines at every halt; captured enemy petrol and vehicles
   are planned for (jacar:C14110549500@0315; jacar:C14110550500@0352; jacar:C14110549800@0334). Reliability l.

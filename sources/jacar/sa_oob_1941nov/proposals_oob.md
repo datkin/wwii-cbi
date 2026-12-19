@@ -3,7 +3,7 @@
 Source: `oob_25army.csv` (jacar:C14060009300@0476-0494). Bracketed names in the source are the mobilising
 authority (編成担任, note at frame 477), not the parent in the field. No separate "25th Army OOB proposals" backlog was
 found under units/ or docs/ (grep for "OOB proposal"/"proposals" hit only the rule ledger); this list is standalone.
-Nothing here has been applied: units/ is being edited by another agent.
+Applied 2026-12-19 (user accepted): see docs/review/2026-12-19-oob-check.md for what changed and what stays open.
 
 ## Maps to existing ids
 | OOB row | id | note |
