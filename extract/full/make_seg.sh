@@ -21,6 +21,11 @@ seg djvu cache/prasad/prasad_sea_1941-42_djvu.txt --src prasad --lines 8948-2249
 
 seg gazette cache/gazette/38215.pdf --src perc --first-page 1245 --sents 998-3741 --out $OUT/perc_p2    # Parts II-III, paras 119-592
 seg gazette cache/gazette/38183.pdf --src bp --sents 846-1083 --out $OUT/bp_ops                        # sections XI-XII, start of hostilities to 27 Dec
+# Gap fill (extract/runs/supp-despatch/, DESPATCH_GAPS_NOTES.md): Percival Part I and Part IV + appendices; Brooke-Popham sections I-X and 27 Dec onwards + appendices.
+seg gazette cache/gazette/38215.pdf --src perc --first-page 1245 --sents 1-997 --out $OUT/perc_p1       # Part I, pp. 1245-1267, paras before 119
+seg gazette cache/gazette/38215.pdf --src perc --first-page 1245 --sents 3742-4636 --out $OUT/perc_p4   # Part IV + appendices, pp. 1327-1346
+seg gazette cache/gazette/38183.pdf --src bp --first-page 535 --sents 1-845 --out $OUT/bp_p1            # sections I-X, pp. 535-555
+seg gazette cache/gazette/38183.pdf --src bp --first-page 535 --sents 1084-1721 --out $OUT/bp_p3         # to 27 Dec onward, conclusions, appendices A-M, pp. 561-576
 
 W=cache/wigmore
 seg pdf $W/ch07.pdf --src wig07 --sents 1-126,289-371 --out $OUT/wig07   # Malaya only (not Pearl Harbor, Philippines, Washington)
