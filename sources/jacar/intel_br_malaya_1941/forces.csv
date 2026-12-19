@@ -43,3 +43,43 @@ C,海軍義勇隊,Malayan RNVR,,Singapore,"50 offrs (Eur), 200 ratings (Malay); 
 C,裝甲車輛,Armoured vehicles,,Malaya,"mostly Bren carriers, c.100-odd; a few light/medium tanks recently",equipment,1941-09,C14110610300@0020,med
 C,對戰車火器,Anti-tank weapons,,Malaya,13 mm AT rifles mainly; few 37 mm AT guns recently,equipment,1941-09,C14110610300@0019,med
 C,野戰火砲,Field artillery,,Malaya,"mountain guns, mortars, old field howitzers; <=100 guns Mar-Apr 1941, increasing",equipment,1941-04,C14110610300@0020,med
+C,印度軍(馬來),Indian Army in Malaya (old garrison),,Singapore,~1500 (1 inf bn + 1 heavy arty coy etc.),garrison,1941-09,C14110610300@0022,high
+C,印度軍(馬來),Indian Army reinforcements since summer 1939 (~2 field divs),,Malaya,~30000; total Indian 30000-35000,field,1941-09,C14110610300@0022,high
+C,印度軍一師團,Indian division (regular),C_11DIV,Penang-Alor Star,~1 div (~15000 at war estab.),field,1941-09,C14110610300@0022,med
+C,印度軍微弱一師團,weak Indian division,C_9DIV,Kota Bharu area,weak div,field,1941-09,C14110610300@0022,med
+C,印度軍,Indian troops,,Singapore Island and elsewhere,~5000,garrison,1941-09,C14110610300@0022,med
+C,印度軍戰車隊,Indian Army AFVs sent to Malaya,,Malaya,>=100 vehicles (mainly light armoured),armour,1941-09,C14110610300@0024,low
+C,北部國境(諜者),Kota Ayer,,Kota Ayer (Perlis),whites ~200; Indians ~600; tanks 4; lorries 30,frontier,1941-07-23,C14110610400@0027,med
+C,北部國境(諜者),camp N of Changlun,,~2 km N of Changlun,a few riflemen; mountain guns 2-3; lorries ~20,frontier,1941-07-23,C14110610400@0027,low
+C,北部國境(諜者),Changlun,,Changlun,whites ~100; Indians ~300; small tanks 7,frontier,1941-07-23,C14110610400@0027,med
+C,北部國境(諜者),Sintok,,Sintok,Indians ~20; white cadre 8,frontier,1941-07-23,C14110610400@0027,med
+C,北部國境(諜者),Jitra camp,,Jitra (rubber E of road),whites+Indians ~500; small tanks 5; lorries 50,field,1941-07-23,C14110610400@0028,med
+C,北部國境(諜者),Tanah Merah (Kedah) camps,,Tanah Merah S of Jitra,map figure 2600; note: flat-traj guns ~9; small tanks 6; MT 50; lorries ~70; whites ~300; Indians ~1000,field,1941-07-23,C14110610400@0028,med
+C,北部國境(諜者),Kepala Batas airfield,,Kepala Batas,3 hangars; 9 aircraft (1 sqn); AA guns 4,air,1941-07-23,C14110610400@0028,med
+C,北部國境(諜者),north of Alor Star (total),,N of Alor Star,~1 sqn aircraft; QF guns(?) ~4; MGs ~20,field,1941-07-21,C14110610400@0028,low
+C,北部馬來(防備要圖),Northern area total (map),C_11DIV,Perlis-Kedah-Penang,~30000 (mainly Indian incl. Australians),field,1941-09,C14110610700@0058,med
+C,北部馬來(防備要圖),Perlis/Kangar,,Kangar,5000,field,1941-09,C14110610700@0058,med
+C,北部馬來(防備要圖),Alor Star,,Alor Star,?5000 (? printed),field,1941-09,C14110610700@0058,low
+C,北部馬來(防備要圖),Sungei Patani,,Sungei Patani,5000,field,1941-09,C14110610700@0058,med
+C,北部馬來(防備要圖),Penang,,Penang Island,12000,garrison,1941-09,C14110610700@0058,med
+C,北部馬來(防備要圖),Baling,,Baling,3000,field,1941-09,C14110610700@0059,med
+C,東北部馬來(防備要圖),North-east area total (map),C_9DIV,Kelantan-Trengganu,~12000 (Indian 70%; white 30% mainly Australian),field,1941-09,C14110610700@0059,med
+C,東北部馬來(防備要圖),Kelantan frontier,,Kelantan-Thai frontier W of Rantau Panjang,3000,field,1941-09,C14110610700@0059,med
+C,東北部馬來(防備要圖),Kota Bharu-Tanah Merah,,Kota Bharu,?9000 (? printed),field,1941-09,C14110610700@0059,low
+C,東北部馬來(防備要圖),Kuala Trengganu,,Kuala Trengganu,300,garrison,1941-09,C14110610700@0059,med
+C,中部馬來(防備要圖),Perak-Selangor total (map),,Perak-Selangor,~10000,reserve,1941-09,C14110610700@0060,med
+C,中部馬來(防備要圖),Taiping,,Taiping-Kuala Kangsar,1000,reserve,1941-09,C14110610700@0060,med
+C,中部馬來(防備要圖),Ipoh,,Ipoh-Tronoh,500 (Indian),reserve,1941-09,C14110610700@0060,med
+C,中部馬來(防備要圖),Telok Anson,,Telok Anson,300,reserve,1941-09,C14110610700@0060,med
+C,中部馬來(防備要圖),Selangor,,Kuala Kubu-Rawang area [?],2000,reserve,1941-09,C14110610700@0060,low
+C,中部馬來(防備要圖),Selangor (Australian),,Kuala Lumpur-Port Swettenham [?],2000 (Australian),reserve,1941-09,C14110610700@0060,low
+C,東海岸(防備要圖),Kuantan area total,,Pahang coast,~2000 (Indian): Dungun-Kemaman 500; Kuantan 1500,coast,1941-09,C14110610700@0061,low
+C,南部馬來(防備要圖),Johore-Singapore total (map),,Johore-Singapore,~18000,field,1941-09,C14110610700@0063,med
+C,南部馬來(防備要圖),Mersing-Endau,,Mersing,4000 (mainly British),coast,1941-09,C14110610700@0063,med
+C,南部馬來(防備要圖),Batu Pahat,,Batu Pahat,200,coast,1941-09,C14110610700@0063,med
+C,南部馬來(防備要圖),Malacca,,Malacca,500,garrison,1941-09,C14110610700@0063,low
+C,南部馬來(防備要圖),Negri Sembilan,,Seremban area [?],1000 (Indian),reserve,1941-09,C14110610700@0063,low
+C,南部馬來(防備要圖),Singapore,,Singapore Island,13000 (regulars only),garrison,1941-09,C14110610700@0063,med
+C,馬來軍(防備要圖),Malaya army regulars,C_MALAYA,Malaya,60000-70000 (Indian 30-35k; Australian 20-25k; Malay some); volunteers ~20000,total,1941-09,C14110610700@0062,high
+C,馬來空軍(防備要圖),Malaya air,,Malaya,~200 a/c: bomber ~4 sqn; fighter ~4; recce ~4; naval ~3,air,1941-09,C14110610700@0062,high
+C,英領ボルネオ,British Borneo,,Borneo,constabulary ~2500 (Malay); regulars ~1000 (Indian) increasing?,garrison,1941-09,C14110610700@0062,med

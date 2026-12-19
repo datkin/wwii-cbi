@@ -695,3 +695,427 @@ unknown extent. (d) Field artillery is mainly mountain guns and mortars, with so
 few are also seen in the main towns and at key frontier points. (f) Weapons so far seen in British Malaya and those
 expected to appear are as in the attached table [C14110610300 p.17, frame 0021].
 
+
+## C14110610300 p.17, frame 0021: weapons table (英國海峽植民地軍裝備兵器諸元表)
+
+Read from a 300-dpi render in band crops. The figures are printed vertically in small kanji numerals; many are uncertain
+and are marked [?]. The table has two parts plus a light-armour sub-table. Columns (right to left): 種類 / 名稱 / 口徑(粍) /
+射界 高低(度)・方向(度) / 車輪(徑×幅)(粍) / 機關距離(粍) / 彈種及彈量(瓩) / 初速(米/秒) / 射程(射高)(米) / 重量: 銃重量(瓩),
+放列砲車, 銃架重量(瓩), 接續砲車重量 / 銃(砲)架樣式 / 自動樣式 / 彈倉樣式 / 彈倉收容彈數 / 冷却樣式 / 發射速度(發/分) /
+鋼板侵徹量 / 運搬樣式 / 摘要. Blank cells are omitted below.
+
+Header: 英國海峽植民地軍裝備兵器諸元表 (Table of specifications of weapons equipping the British Straits Settlements
+army). Types: 裝備兵器 (weapons in service): 步兵 (infantry: 輕、重機關銃 light and heavy MGs), 砲兵 (artillery:
+步兵砲/榴彈砲/高射砲).
+
+| # | 名稱 (as printed) | English | Figures as read |
+|---|---|---|---|
+| 1 | 「トミー・ガン」(Tommy Gun)「トンプソン」機關短銃[?] | Thompson SMG | 口徑 一一・四三 (〇・四五吋); 彈 拳銃實包 〇・〇一四九[?]; 初速 二八〇; 射程 有效 五〇〇[?]; 銃重量 四・八七 (除彈倉); 自動 反動利用滑動閂子 (blowback); 彈倉 箱形彈倉又ハ鼓狀彈倉, 二〇(箱) 五〇(鼓狀); 空冷式; 發射速度 六〇〇—七〇〇[?] (實用 三〇〇[?]); 摘要: 外形ハ米國ノ「トンプソン」機關銃ト同ジキヲ以テ「トンプソン」ノ諸元ヲ揭記セリ |
+| 2 | 「ビッカース」七・七粍重機關銃 (M・I) | Vickers .303 MG | 口徑 七・七; 高低 六〇[?], 方向 三六〇[?]; 彈 普通彈・燒夷彈・曳光彈・鋼心彈; 初速 七四五[?]; 射程 有效 三、〇〇〇[?]; 銃重量 一四・五[?]; 銃架重量 二三・六[?] (三脚架 M・IV); 自動 反動利用式銃身短後座; 布製保彈帶 二五〇; 水冷式; 發射速度 五五〇[?]; 運搬 馬曳二輪車又ハ駄馬又ハ自動車ニヨル |
+| 3 | 「ブレン」輕機關銃 | Bren LMG | 口徑 七・七; 方向 四[?], 高低 一八[?] (三脚架ニヨル時); 彈 英國普通使用實包; 初速 七四四[?]; 射程 有效 一、五〇〇[?]; 銃重量 一〇・一; 銃架 (三脚架) 一二・八[?]; 二脚及三脚架; 自動 「ガス」利用式, 單發手動[?]; 扇形箱彈倉 三〇; 空冷式; 發射速度 五〇〇 (實用 一五〇[?]); 摘要: 對空補助具 (イ)高射用支脚 (ロ)照準環 |
+| 4 | 一三・九粍對戰車銃 (M三・七[?]) | 13.9 mm (.55-in Boys) AT rifle | 口徑 一三・九; 銃重量 一六・三[?]; 收容彈數 五; 發射速度 九[?]; 摘要: 彈倉重量 (五發入) 一・一[?]瓩 |
+| 5 | 「ビッカース」四〇粍對戰車砲 (對戰車二听砲) | Vickers 40 mm AT gun (2-pdr) | 口徑 四〇; 高低 -10/+20; 方向 三六〇; 車輪 空氣入「ゴム」輪帶 (脫輪又ハ前方ニ浮上[?]動シ得); 彈 曳光徹甲彈 一・〇七[?]; 初速 七三〇[?]; 射程 六、〇〇〇[?]; 重量 約三〇〇[?]; 砲架 三脚材ナル砲架; 侵徹 一、〇〇〇米ニテ一五[?]粍; 發射速度 二〇[?]; 運搬 自動貨車又ハ「ドラゴン」牽引車 |
+| 6 | 七六粍迫擊砲 | 3-in mortar | 口徑 七六・二[?]; 彈 四・五及六・〇[?]; 射程 一、三七〇[?]—一、六〇〇[?]; 重量 五四・八[?] |
+| 7 | 伊太利製式三五式四七粍步兵砲 (Böhler式) | Italian-pattern Mod.35 47 mm infantry gun (Böhler) | 口徑 四七; 高低 -10/+58[?]; 方向 六〇; 車輪 輪板式實體「ゴム」輪帶; 機關距離 八八〇[?]; 彈 徹甲彈 一・四五[?], 榴彈 二・四五[?]; 初速 徹甲彈 六三〇[?], 榴彈 二五〇[?]; 射程 八、〇〇〇[?]; 重量 二七四[?]; 砲架 裝輪開脚式 (脚ハI字型ナルモ弧狀型ニ彎曲ス); 侵徹 五〇〇米ニテ四三[?]粍; 運搬 臂力、駄載、機械牽引各種; 摘要: 本砲ニハ防楯ナシ 射擊姿勢ヲ安定ナラシムル爲兩脚端及尾架下ニテ三點支持ヲナス[?] |
+| 8 | 「ビッカース」三・七吋(九四粍)榴彈砲 | 3.7-in howitzer | 口徑 九四 (三・七吋); -5/+40; 方向 四〇; 彈 九・〇八[?]; 初速 三三五[?]; 射程 五、四〇〇[?]; 重量 七二八[?]; 裝輪開脚式; 運搬 輓馬輓曳 |
+| 9 | 「ビッカース」四・五吋(一一四・三粍)榴彈砲 | 4.5-in howitzer | 口徑 一一四・三; -7/+50; 方向 六[?]; 空氣入「ゴム」輪帶; 彈 一五・九; 初速 三一三[?]; 射程 六、五〇〇[?]; 重量 一、三七〇[?]; 裝輪箭材; 運搬 前車ヲ附シ自動車牽引 |
+| 10 | 六吋(一五二・四粍)榴彈砲 | 6-in howitzer | 口徑 一五二・四; 0/+45; 方向 五; 彈 四五・四; 初速 三九六[?]; 射程 九、三〇〇[?]; 重量 四、七〇〇[?]; 單一箭材 |
+| 11 | 「ボホース」(瑞典)式四〇粍機關砲 | Bofors 40 mm (Swedish) | 口徑 四〇; -5/+90; 方向 三六〇; 機關距離 一、八〇〇[?]; 彈 一・〇; 初速 八五〇; 射程 一一、三五〇 (射高 六、三〇〇[?]); 重量 一、九五〇 (接續砲車 一、九五〇[?]); 發射速度 一二〇—一四〇[?]; 運搬 自動車牽引 |
+| 12 | 四五口徑七・六二糎高射砲 | 3-in 45-cal AA gun | 口徑 七六・二; 0/+90; 方向 三六〇; 彈 榴彈 五・六七[?], 榴霰彈 五・六五[?]; 初速 七六三[?]; 射程 一〇、〇〇〇 (射高 五、五〇〇[?]); 重量 五、〇〇〇 (接續 五、五〇〇[?]); 砲架 被牽引車搭載基筒式; 發射速度 一五; 運搬 牽引車; 摘要: 本砲ハ舊式ナリ |
+| 13 | 「ノッチンガム」三・七吋(九四粍)高射砲 | 3.7-in AA gun ("Nottingham") | 口徑 九四 (三・七吋); 0/+85; 方向 三六〇; 彈 一二・七[?]; 射程 一五、〇〇〇 (射高 一一、〇〇〇[?]); 重量 約一〇、〇〇〇; 砲架 裝輪基筒四脚式; 發射速度 (實用) 二〇[?]; 運搬 二軸自動車牽引式; 摘要: 本砲ハ英本國軍ノ主力高射砲ノ一ナリ |
+
+輕裝甲車表 (light armoured vehicle table; columns 製作年次, 重量, 寸法 全長/全幅/全高/地上高, 裝甲, 武裝, 携行彈數, 乘員,
+機關型式, 最大馬力, 最大速度, 登坂傾斜, 超越壕幅, 超越堤高, 正倒樹徑, 徒涉水深, 行動距離, 油槽容量, 走行裝置, 摘要):
+
+| 名稱 | English | Figures as read |
+|---|---|---|
+| 「ブレンガン」搭載車 (輕裝甲車) | Bren-gun carrier | 重量 一、八〇〇[?]瓩; 裝甲 九[?]粍; 武裝 「ブレン」機關銃一; 乘員 四[?]; 摘要: 「ブレン」機關銃ノ項參照. Other columns blank |
+
+現出ヲ豫想セラルル兵器諸元表 (specifications of weapons expected to appear), 昭和十六年八月三十一日現在 (as at 31 Aug 1941):
+
+| 種類 | 名稱 | English | Figures as read |
+|---|---|---|---|
+| 野砲 | 「ビッカース」八・三八糎(十八封度)野砲 | 18-pdr field gun (83.8 mm) | 口徑 八三・八; -5/+38; 方向 五〇[?]; 裝輪; 彈 八・四[?]; 初速 四九五[?]; 射程 九、六〇〇[?]; 放列 一、二五七[?]; 有桁開脚式; 運搬 馬匹輓曳式 |
+| 野砲 | 同上 | same, motor-drawn | as above; 車輪 空氣入「ゴム」輪帶; 運搬 自動車牽引式 |
+| 加農砲 | 六〇封度加農 (M・〇九[?]) | 60-pdr gun | 口徑 一二七; -5/+21; 方向 八; 空氣入「ゴム」輪帶; 彈 二七・二; 初速 六四三[?]; 射程 一四、一〇〇[?]; 放列 四、八〇〇[?]; 單一箭材; 自動車牽引式 |
+| 加農砲 | 同上[?] (加農) | same, second mark | 口徑 一二七; 5[?]/+21; 方向 八; figures as the line above; 自動車牽引式 |
+| 高射砲 | 「ビッカース」七五粍高射砲 (M三一[?]) | Vickers 75 mm AA | 口徑 七五; 0/+90; 方向 三六〇; 彈 六・五[?]; 初速 七五〇[?]; 射程 一四、〇〇〇 (射高 九、〇〇〇[?]); 放列 二、四〇〇[?]; 自動車搭載 |
+| 高射砲 | 「ビッカース」七五粍高射砲 (M三二[?]) | Vickers 75 mm AA, later mark | 口徑 七五; 0/+90; 方向 三六〇; 彈 六・五[?]; 初速 八二〇[?]; 射程 一六、〇〇〇 (射高 一一、〇〇〇[?]); 放列 二、八〇〇[?]; 自動車搭載 |
+
+English note: the General Staff's in-service list is the pre-war British infantry set (Thompson, Vickers, Bren, Boys
+13.9 mm, 2-pdr "Vickers 40 mm", 3-in mortar) plus 3.7-in and 4.5-in and 6-in howitzers and three AA types. It contains
+**no 25-pdr**; the "expected" list adds the 18-pdr, 60-pdr and 75 mm AA. The Italian Böhler 47 mm is listed as in service
+(it was a captured type the British used in the Middle East; whether any reached Malaya is not confirmed here). Many
+numbers are uncertain; use them only as the Japanese belief, not as data.
+
+## C14110610300 p.18, frame 0022 (vol. p.11): 六、馬來ニ於ケル印度軍ニ就テ
+
+六、馬來ニ於ケル印度軍ニ就テ
+馬來方面ニ於ケル印度軍ノ編制ノ細部ハ之ヲ詳ニスルヲ得ズ本資料ハ印度軍野戰部隊ノ編制竝ニ諸
+情報ヲ綜合シ假ニ其ノ基本的ナル一例ヲ推定セルモノナリ
+(1) 兵力及配置
+馬來ニ於ケル印度陸軍ノ兵力ハ從來ヨリ新嘉坡ニ常駐セル步兵一大隊、重砲一中隊等約一、五〇
+〇ト別ニ一九三九年夏以後逐次增派セル約三萬(概ネ野戰二師團基幹ト判斷ス)トニシテ總兵力約
+三萬乃至三萬五千ト判斷セラル其ノ中約一師團ヲ「ペナン」、「アロスター」方面ニ又微弱一師團ヲ
+泰馬北國境「コタバル」地區ニ、約五千ヲ新嘉坡島附近及其ノ他ノ地方ニ配置シアルガ如シ
+緬甸ニ於ケル印度軍ハ主トシテ本年ニ入リ增派セル步兵四大隊、山砲一大隊ヲ基幹トスル混成旅
+團(兵力約七千)ニシテ現在其ノ半部ヲ「モルメン」ニ他ノ半部ヲ「マンダレー」附近ニ配置シ
+アリ
+(2) 編制裝備
+印度軍ノ常備野戰師團ハ通常步兵九大隊(三旅團)、騎兵一旅團及其ノ他ノ特科部隊ヲ以テ編成シ
+概ネ大隊(特科ニ於テハ其レ以下ノモノアリ)ヲ最小單位トシテ英印兵ヲ編合シアルガ如ク其ノ兵
+力比ハ概ネ一對三ノ割合ナリ而シテ馬來方面ニ派遣シアル部隊ノ中一箇師團ハ平時常備ノ野戰師
+[page no.] 一一
+
+English: 6. On the Indian Army in Malaya. The details of the organisation of the Indian Army in Malaya cannot be
+ascertained; this material is a provisional estimate of one basic example, combining the organisation of Indian Army
+field units with various reports. (1) Strength and dispositions. The Indian Army in Malaya consists of about 1,500
+long stationed at Singapore (one infantry battalion, one heavy-artillery company, etc.) and, separately, about 30,000
+sent in gradually since summer 1939 (judged to be based on two field divisions), a total judged at about 30,000-35,000.
+Of these, about one division seems to be in the Penang-Alor Star area, a weak division in the Kota Bharu area on the
+Thai-Malay northern frontier, and about 5,000 around Singapore Island and elsewhere. The Indian Army in Burma is a
+mixed brigade (about 7,000) built on four infantry battalions and one mountain-artillery battalion sent mainly this
+year, half now at Moulmein and half near Mandalay. (2) Organisation and equipment. A regular Indian field division
+normally has nine infantry battalions (three brigades), a cavalry brigade and other arms; British and Indian troops
+are combined with the battalion (in the arms, smaller units) as the smallest unit, in a ratio of about 1 to 3. Of the
+units sent to Malaya one division is a peacetime regular field division...
+
+## C14110610300 p.19, frame 0023 (vol. p.12)
+
+團ヲ其ノ儘轉用シ他ノ一師團ハ英獨開戰後ノ募兵ヲ主體トシテ編成セル特設師團ナルベシ編制ハ
+英本國自動車化師團ニ類似セルモノニ逐次改編シツツアルガ如ク一師團ノ將兵數ハ大約一萬五千
+ナリ
+裝備モ亦英本國自動車化師團ニ準ジ逐次新鋭化シツツアルガ如ク新式ノ「ブレン」輕機、自動短
+銃、輕裝甲車ノ外山砲ヲ比較的多ク携行シアリ軍ノ自動車化ハ急速ニ進捗中ナルガ如ク印度ヨリ
+馬來ニ輸送セル自動貨車數ハ數千臺ニ上ルガ如シ又本年緬甸ニ增派セラレタル印度軍ハ各兵防毒
+面ヲ携行シ其ノ大部ハ自動車化シアリタリ
+(3) 素質
+馬來ニ派遣シアル野戰師團一ハ前述ノ如ク印度ニ於ケル常備師團ナルベキヲ以テ素質比較的良好
+ナルモ他ノ一師團ハ新募兵ヲ編合セルモノニシテ素質右ニ劣ルベシ又英人部隊ハ印度軍ノ基幹部
+隊ヲ形成シ且印度人部隊內ニ於テモ主要幹部(少クモ大隊長以上)ハ英人ナリ
+印度人部隊ハ「シーク」、「ヒンズー」、「グルカ」、「ラジプタナ」、「ガーワリー」等各種族ノ混成ナルヲ
+以テ團結必ズシモ良好ナラズ特ニ回教徒ト「ヒンズー」トノ關係ニ於テハ時々紛爭アリ英人ニ對シ
+テハ一般ニ從順ニシテ困苦ニ耐ヘ山地及野外ノ勤務ニ耐フルモ行動鈍重ニシテ應用ノ才ニ乏シ從
+ツテ防禦特ニ正面戰鬪等ニ於テハ比較的抵抗力ヲ發揮シ得ベキモ運動戰ニ適セズ特ニ側背ヨリス
+ル奇襲ニ對シテハ脆弱ナリ
+[page no.] 一二
+
+English: ...is a regular field division transferred as it stood; the other is probably a specially raised division
+formed mainly of men recruited after the outbreak of the Anglo-German war. Their organisation seems to be being
+converted step by step to one like the British home motorised division; a division numbers roughly 15,000 officers
+and men. Equipment likewise seems to be modernised step by step on the British motorised-division pattern: besides
+new Bren LMGs, sub-machine guns and light armoured vehicles they carry comparatively many mountain guns. Motorisation
+is going ahead fast; the lorries shipped from India to Malaya appear to number several thousand. The Indian troops
+sent to Burma this year each carried gas masks and were mostly motorised. (3) Quality. One field division in Malaya,
+being a regular division from India, is of comparatively good quality; the other, made up of new recruits, will be
+worse. British units form the backbone of the Indian Army, and within Indian units too the principal officers (at
+least battalion commanders and above) are British. Indian units mix Sikh, Hindu, Gurkha, Rajputana, Garhwali and other
+peoples, so cohesion is not always good; in particular there are occasional disputes between Muslims and Hindus. They
+are generally obedient to the British, bear hardship and can stand service in the hills and in the field, but are
+slow and lack adaptability. So **in defence, especially frontal fighting, they can show comparative resistance, but
+they are unsuited to mobile warfare and are especially vulnerable to surprise attack from the flank and rear.**
+
+## C14110610300 p.20, frame 0024: 附表 印度軍野戰師團編制一覽表 (fold-out table)
+
+附表 印度軍野戰師團編制一覽表
+註(一九三九年以來英本國自動車化師團ニ類スルモノニ逐次改編中ニシテ最近ニ於ケル細部ノ狀況ハ明カナラズ)
+
+Row heads: 一九三八年末ノ編制(團隊ノ編合ハ一部推定ニ依ル): 旅團 / 聯隊 / 大隊 / 中隊 / 人員 / 裝備; then 其ノ後ノ情報.
+
+| 兵種 | 旅團・聯隊 | 大隊 | 中隊 | 人員 | 裝備 | 其ノ後ノ情報 |
+|---|---|---|---|---|---|---|
+| 步兵 | 計 3 (旅團) | 大 9: 英兵 大1 旅團; 印度兵 大2 | 英兵 中3 般一・中1 MG 大隊; 印度兵 中3 般一・中1 MG 大隊 | 約6,500: 英 約700 大隊; 印 700 大隊 | 英 4 MG・12 LG 大隊; 印 4 MG・12 LG 大隊 | 一、英兵大隊一、印度兵大隊二ヲ以テ旅團編成細部ノ編成ハ英軍ニ準ジ改編中ナルガ如ク少クモ一部ハ自動車化シアリト思惟セラル 二、裝備ハ概ネ前項ニ準ズ新銳ノ重輕機關銃(「ブレン」)、自動短銃(「トミー・ガン」)、對戰車銃等ヲ逐次充當シツツアリ(英軍自動車化師團ノ步兵大隊ハ「ブレン」輕機四八、對戰車銃二〇、自動貨車百二、三十輛ヲ有ス) |
+| 騎兵 | 計 1 (旅團): 英兵 1, 印度兵 1; 聯 2 | | 中 6: 英 中3 聯隊; 印 中3 聯隊 | 約1,300: 英 約600 聯隊; 印 約600 聯隊 | | 自動車化ノ步兵ニ準ズ又輕戰車、對戰車砲若干ヲ裝備シアリト信ゼラル(英軍騎兵聯隊ハ輕戰車五八、對戰車砲八[?]ヲ有ス) |
+| 砲兵 | 聯 1 | 大 2: 英兵 大1 野砲; 印度兵 大1 山砲 | 中 8: 英 中2 砲封18 (8.38cm)・中2 砲吋4.5 (11.43cm) 大隊; 印 中4 大隊 | 約2,100: 英 約1,000 大隊; 印 約1,000 大隊 | 英 8 砲封18・8 砲吋4.5 大隊; 印 16 砲吋3.7 (9.4cm) 大隊 | 自動車化ハ步兵ニ準ズ野砲大隊ハ二五封砲(一一・四糎[?])ニ改裝シツツアルノ情報アリ(英軍野砲大隊ハ二五封度砲一二ヲ有ス) |
+| 工兵 | | 大 1 | 中3 戰野・中1 材料 | 約800 | | 幹部ハ英人ナルモ大部ハ印度兵ヲ以テ編成ス |
+| 通信 | | 一大隊(三中隊編制) | | | | |
+| 輜重 | 大部ハ自動車化シアリト思惟セラル尚英軍師團輜重大隊ハ彈藥、燃料、糧秣ノ三中隊ヨリ成ル | | | | | |
+| 戰車隊 | 一九三八年末ニ於テ印度軍全般トシテ輕戰車八中隊(約二〇〇臺、兵員一、二〇〇名)ヲ整備シアリシガ爾後ニ於ケル擴張其ノ他ノ情報等ヨリ判斷シ馬來ニ印度軍ヨリ派遣シアルモノ少クモ一〇〇臺以上ナルベシ(輕裝甲車ヲ主トス)尚緬甸ニモ一部派遣シアルカノ情報アリ | | | | | |
+| 各部 | 略ス | | | | | |
+
+備考 印度軍野戰師團ハ步兵九大隊、騎兵一旅團、砲兵一聯隊、工兵一大隊、通信、輜重、戰車各一隊ノ外各部ヨリ成リ戰時ノ要
+員充足セラレタルモノハ非戰鬪員ヲ合シ將兵數約一萬五千ト推定セラル
+
+English: Annexed table: organisation of an Indian Army field division. Note: being converted since 1939 to something
+like the British home motorised division; recent details are unclear. End-1938 organisation (grouping partly
+estimated): **infantry** 3 brigades, 9 battalions (per brigade 1 British + 2 Indian), each of 3 rifle companies and 1
+MG company, about 700 men per battalion, 6,500 in all, each battalion with 4 MGs and 12 light guns [LG = Lewis guns];
+later information: brigades of 1 British and 2 Indian battalions, being reorganised on the British pattern and at
+least partly motorised; new Brens, Tommy guns and AT rifles being issued (a British motorised infantry battalion has
+48 Brens, 20 AT rifles and 120-130 lorries). **Cavalry** 1 brigade of 2 regiments (1 British, 1 Indian), 3 squadrons
+each, about 600 per regiment, 1,300 in all; later: motorised like the infantry and believed to have some light tanks
+and AT guns (a British cavalry regiment has 58 light tanks and 8[?] AT guns). **Artillery** 1 regiment of 2 battalions:
+a British field battalion (2 batteries of 18-pdr 8.38 cm, 2 of 4.5-in 11.43 cm how; 8 + 8 guns, about 1,000 men) and
+an Indian mountain battalion (4 batteries, 16 x 3.7-in 9.4 cm how, about 1,000 men), 2,100 in all; later: motorised
+like the infantry, and there are reports that the field battalions are being re-equipped with the 25-pdr ("11.4 cm"
+[sic, ?]) (a British field battalion has 12 x 25-pdr). **Engineers** 1 battalion (3 field coys, 1 park coy), about
+800; officers British, mostly Indian other ranks. **Signals** 1 battalion of 3 companies. **Transport** believed mostly
+motorised; a British divisional transport battalion has ammunition, fuel and rations companies. **Tank units**: at end
+1938 the Indian Army as a whole had 8 light-tank companies (about 200 vehicles, 1,200 men); judging by later expansion
+and other reports, at least 100 vehicles (mainly light armoured vehicles) have been sent to Malaya by the Indian Army,
+and some are reported in Burma too. Services omitted. Remarks: an Indian field division has 9 infantry battalions, a
+cavalry brigade, an artillery regiment, an engineer battalion, signals, transport and tank units and services; at
+war establishment, with non-combatants, it is estimated at about 15,000 officers and men.
+
+## C14110610400 p.1, frame 0025 (vol. p.13): 第二 防備施設
+
+第二 防備施設
+一、全般ニ關スル事項
+新嘉坡海空軍根據地ハ最近一先ヅ竣成ス
+之ニ伴ヒ目下之ガ背面防備及更ニ進ンデ馬來半島ノ要塞化ヲ目指シ極力施設中ニシテ未ダ日淺ク大
+ナル成果ヲ見ルニ至ラズト雖モ增强ノ一路ヲ辿リツツアリ同時ニ半島各地ニ飛行場ノ施設ヲ進ムル
+ト共ニ主要都市ニ於テハ防空ノ施設ニ力メツツアリ
+施設一般ノ特色左ノ如シ
+1 「コンクリート」製「トーチカ」ハ一般ニ壁厚最大三五糎程度ニシテ而モ死角多ク相互間ノ側防ニ
+關シテ考慮ヲ拂ハレザル所少カラズ
+2 鐵條網ハ其ノ量大ナルモ水際ニテ舟艇ノ行動ヲ妨害スベキモノナク上陸後ノ戰鬪ニ影響ヲ與フ
+ルモノノミナリ且陸上ノモノガ戰術上ノ要求ノミナラズ勉メテ人目ニツキ易キ道路ノ兩側等ニ多
+キヨリ見テ構築ノ目的ガ多分ニ對土民政策ヲ含ミアルコトヲ首肯シ得ベシ
+3 橋梁爆破準備ニ對スル對策ニ關シテハ十分研究準備シアルヲ要ス
+二、北部地區
+[page no.] 一三
+
+English: Part 2. Defence works. 1. General. The Singapore naval and air base has recently been, for the time being,
+completed. With this, the British are now building as hard as they can toward its rear defence and, beyond that, the
+fortification of the Malay Peninsula. It is still early and no great result has been seen, but the works are steadily
+growing. At the same time they are building airfields throughout the peninsula and working on air-raid defences in
+the main towns. The general features of the works are: 1. **Concrete pillboxes ("tochka") generally have walls at most
+about 35 cm thick, with many dead angles, and in not a few places no thought has been given to mutual flanking
+fire.** 2. **There is a great deal of barbed wire, but none at the water's edge to hinder boats; it can only affect
+the fighting after landing.** Since the wire inland is placed not only where tactics require but, as far as possible,
+where it is conspicuous, e.g. on both sides of roads, its purpose evidently includes a large element of policy toward
+the native population. 3. **Countermeasures against prepared bridge demolitions must be studied and prepared
+thoroughly.** 2. Northern area.
+
+## C14110610400 p.2, frame 0026 (vol. p.14)
+
+北部地區ニ於ケル防備ハ彼南島附近ヲ核心トシ主トシテ國境方面ニ施設セラレツツアルモノト判斷
+セラル主要飛行場亦數箇ヲ數ヘ馬來ニ於ケル空陸作戰上ノ重要地區ヲ爲シアリ
+イ、國境方面
+一帶ニ「ジャングル」地帶ヲ爲ス道路及鐵道ニ沿ヒ防禦工事實施中ニシテ諸處鐵條網ヲ有シ又要點
+ニハ「トーチカ」ヲ設ク此等ノ著手ハ昭和十五年末以降ニシテ未ダ大ナル施設ヲ見ザルベキモ防備
+ノ重點トシテ著々增强ニ力メツツアリ道路及鐵道ニハ破壞設備實施セラレアリ
+兵營諸處ニ構築セラル
+ロ、西海岸方面
+「ペルリス」竝ニ「ケダー」州西海岸ニ諸處「トーチカ」及壕ノ工事ヲ見ル、「ランカウイ」島ニハ良好
+ナル水上基地ヲ有シ島內ニハ若干ノ軍隊駐屯スルモノノ如シ
+[page no.] 一四
+
+English: The defences in the northern area are judged to be built with the Penang Island area as their core, and
+mainly toward the frontier. There are also several main airfields, making it an important area for air and land
+operations in Malaya. (a) Frontier. Along the roads and railway, which run through jungle throughout, defence works are
+under construction, with barbed wire in many places and pillboxes at key points. These were begun from the end of
+1940 and no large works are likely yet, but they are being steadily strengthened as the main weight of the defence.
+**Demolition charges have been prepared on the roads and railway.** Barracks have been built in many places. (b) West
+coast. Pillboxes and trenches are seen at many places on the west coast of Perlis and Kedah. Langkawi Island has a
+good seaplane base, and a few troops seem to be stationed on the island.
+
+## C14110610400 p.3 (no frame): split-photography target slip
+
+JACAR filming slip before the fold-out sketch. Not transcribed.
+
+## C14110610400 pp.4-5, frames 0027-0028: 「アロースター」方面英領馬來防備狀況要圖 (sketch map, two pieces)
+
+Hand-lettered sketch, reproduced in print. p.4 (stamp "0027 0028") is the north half (title, Kota Ayer, Changlun,
+Sintok, Kodiang); p.5 is the south half (Jitra, Tanah Merah, Kepala Batas airfield, Alor Star, notes). Strength
+figures are written in bold numerals beside circles/ovals (circle = troop location; hatched = town).
+
+Title: 「アロースター」方面英領馬來防備狀況要圖 七月二十一日及二十三日諜者報
+(Sketch of the state of British Malayan defences in the Alor Star area: agents' reports of 21 and 23 July [1941]).
+
+Annotations, north to south:
+- "800" oval at Kota Ayer: 白人兵約二〇〇 印度兵約六〇〇 戰車 四 軍用トラック三〇 (white troops about 200, Indian
+  about 600, tanks 4, military lorries 30).
+- Small circle about 2 km [約2粁, ?] north of Changlun, with arrow: 兵營アリ 小銃兵少數アルモ未詳 山砲二—三門 軍用トラック約二〇
+  (barracks; a few riflemen, details unknown; mountain guns 2-3; lorries about 20).
+- "400" at Changlung: 白人兵約一〇〇 印度兵約三〇〇 戰車小型 七 (whites about 100, Indians about 300, small tanks 7).
+- "20" at Sinto[k] (Sintok): 印度兵約二〇 白人幹部 八名 (Indian troops about 20, white cadre 8).
+- Road note: 「チャルン」—「シントク」間自動車路沿線ハ濕地及小河川多ク雨季ノ影響大ナリ 濕地ハ乾季ニ於テ深サ膝關部ニ達スル程度ナリ
+  (along the motor road Changlun-Sintok there is much swamp and many streams, much affected by the rains; in the dry
+  season the swamp is knee-deep).
+- Main note (right of title): 「アロールスター」以北ニ於テハ七月二十三日頃迄大ナル兵力ノ移動ナク特ニ國境方面ニ兵力ヲ集結セル
+  模樣ナシ、且「サダオ」街道上諸所ニ爆藥ヲ裝置セリトノ情報ト併セテ考察スルニ七月二十三日頃迄ハ未タ積極的意圖ヲ有セサルモノト判斷セラル
+  (North of Alor Star there was no large troop movement up to about 23 July and no sign of concentration toward the
+  frontier; taken together with reports that explosives have been placed at many points on the Sadao road, it is
+  judged that up to about 23 July they still had no offensive intent).
+- Aran (Arau?): 兵力無シ; Kodiang: 兵力無シ (no troops).
+- Note at Kangar: 「アラノツ」[?]西北方約三哩附近ヨリ「ガヤン」ニ至ル新道完成シアリ (a new road has been completed from about
+  3 miles NW of "Aranotsu" [?, perhaps Arau] to "Gayan" [?]).
+- 道路分岐點ニ十一個ノ爆破裝置アリ最近爆藥ヲ裝置セリト (11 demolition charges at the road junction; explosives
+  recently placed). Leader points to the road fork north of Jitra.
+- 各橋梁共「コンクリート」製ニシテ各四個ノ爆破裝置アリ何[レ]モ最近爆藥ヲ裝置セリ (the bridges are all concrete, each with 4
+  demolition charges, all recently charged). Leader to the rail/road bridges SW of the fork.
+- "500" oval at Jitra (marked × three times on the road south of it [demolitions?]): 本道東側護謨園ヲ切リ開キ兵營ヲ構築シアリ
+  白人、印度兵合計約五〇〇 小型戰車 五 軍用「トラック」五〇 (barracks built in a clearing cut in the rubber east of the
+  main road; whites and Indians about 500 in all; small tanks 5; lorries 50).
+- "2600" oblong at タナメラ (Tanah Merah, south of Jitra): 道路兩側約一哩ノ間ニ兵營續キ建物ノ數約一〇〇以上アリ 平射砲(速射砲?)
+  約九門 戰車小型六、自動車五〇 軍用トラック約七〇 道路ノ片道ノミニテ[?] 白人兵約三〇〇 印度兵約一、〇〇〇アリ (barracks
+  continue for about a mile on both sides of the road, over 100 buildings; flat-trajectory guns (quick-firing guns?)
+  about 9; small tanks 6, motor vehicles 50, lorries about 70; on one side of the road only[?]; whites about 300,
+  Indians about 1,000). [The printed numeral is 2600; the note's own figures add to about 1,300 "on one side of the
+  road".]
+- Barbed wire (鐵條網) zig-zag with gun positions (◎) west of the road below Tanah Merah: 何レモ土嚢ヲ積ミタル掩體ナリ (all
+  are emplacements of piled sandbags); 「コンクリート」トーチカ (concrete pillboxes) at two points.
+- 無線鐵塔三 (three wireless masts) at Kepala Batas; 無線鐵塔二 near Alor Star.
+- Kepala Batas airfield (hangar symbols ③③③): 草色ニ塗レル格納庫三アリ各飛行機三ヲ收容シ計九機アリ一中隊ナリト他ニ小建物二アリ、
+  飛行場附近ニ高射砲四門アリ (three grass-coloured hangars, each holding three aircraft, nine in all, said to be one
+  squadron; two other small buildings; four AA guns near the airfield).
+- Oval about 15 km [約15粁, ?] south of Kepala Batas, with huts: 軍需品倉庫「コンクリート」建 兵器脂油類ヲ收容シアリ (concrete
+  military stores, holding weapons and oils); 白色ノ兵營三〇棟アリ一棟ニ約四〇〇名ヲ收容シアリトイフ(但シ過大ニテ實際ハ半數或ハ
+  夫レ以下ナルベシ) (30 white barrack huts, said to hold about 400 each [but exaggerated; really half or less]);
+  飛行場ニ至ル新道ヲ構築シアリ (a new road to the airfield has been built).
+- Near Alor Star: 軍用食糧品倉庫アリ 精米所ヲモ設備シ作業ヲナシアリ (military ration store; a rice mill is also installed and
+  working). ALOR STAR; S. Patani at the bottom.
+
+備考 (remarks, lower left):
+一、七月二十一日諜者ノ報告ニヨレバ同日八時三〇分頃「サダオ」國境附近第一、第二「トーチカ」ノ中間及附近十七個所ニ爆藥ヲ裝置シ
+印度兵ヲ右個所ニ立哨セシメアリ(七月十五日附諜者報參照)泰領「サダオ」ノ自動車通行ヲ禁止シアルヲ以テ夜間ニ於テ右作業ヲ實施セルモノノ如シ
+一、「アロースター」「ジットラ」方面ニハ毎日軍用「トラック」二—三〇台往來シアリ
+一、「アロースター」以北ニハ飛行機約一中隊、速射砲(?)約四門、機關銃約二〇アリトイフ
+一、步兵ハ襟章ニ赤定色ヲ附シアルモ隊號ハ除去シアリ、砲兵ハ襟ニ　ノ襟章ヲ附ス、工兵ハ襟ニ黃色ノ定色ヲ附シアリ
+備考 註記中特ニ月日ヲ附セルハ七月二十三日諜者報トス
+[The 國境及「アロースター」ニ於テハ何レモ一八、〇〇ヨリ翌朝六、〇〇迄街道ノ自動車通行ヲ禁止シアルヲ以テ phrase sits in the first
+remark; order of its columns as read: "…立哨セシメアリ(七月十五日附諜者報參照)泰領「サダオ」國境及「アロースター」ニ於テハ何レモ
+一八、〇〇ヨリ翌朝六、〇〇迄街道ノ自動車通行ヲ禁止シアルヲ以テ夜間ニ於テ右作業ヲ實施セルモノノ如シ".]
+
+English remarks: 1. An agent reports that on 21 July at about 08:30 explosives were placed at 17 points between and
+around the 1st and 2nd pillboxes near the Sadao frontier, with Indian sentries posted at them (see agent's report of 15
+July); as motor traffic on the road is banned from 18:00 to 06:00 at the Thai Sadao frontier and at Alor Star, the
+work seems to have been done at night. 2. Some 20-30 military lorries pass daily in the Alor Star-Jitra area. 3. North
+of Alor Star there are said to be about one squadron of aircraft, about 4 quick-firing guns (?) and about 20 MGs. 4.
+Infantry wear a red collar badge but have removed unit numbers; artillery wear a collar badge [symbol blank in print];
+engineers a yellow collar colour. Remarks: notes with no date are from the agent's report of 23 July. [Times are as
+written by the agent and are probably local.]
+
+## C14110610400 p.6, frame 0029 (vol. p.15): ハ、彼南島
+
+ハ、彼南島
+彼南島ノ東北地區及西南角地區ハ一九三七年一月軍用地トシテ買上ゲ以來逐次要塞構築中ナリシ
+ガ近時其ノ工事ヲ急ギツツアリ
+近時海岸防禦竝ニ飛行場ノ防備施設ヲ爲シ之ト相俟ッテ島ノ對岸獨立高地ニ「トーチカ」ヲ設備シ
+ツツアリ又兵營造築若クハ借上ヲ行ヒアリ
+彼南島ノ防備ハ一般ニ北岸及西岸ニ重點ヲ置キアルモノノ如シ
+[page no.] 一五
+
+English: (c) Penang Island. The north-east and south-west corners of Penang Island were bought as military land in
+January 1937 and have been fortified step by step since; the work has lately been hurried. Coast defences and airfield
+defences have recently been built, and together with them pillboxes are being put on the isolated hills on the
+mainland opposite the island. Barracks are being built or leased. The defence of Penang seems in general to be weighted
+to the north and west coasts.
+
+# Map section: C14110610700, 英領馬來防備要圖 (frames 0055-0063)
+
+Read in this chunk from 200-dpi renders: the legend/strength block (p.9, frame 0062) in full; the strength ovals and
+the main notes on pp.5, 6, 7 and 10 at reduced scale. pp.3-4 (title pieces, overlap of the Perlis/Kedah area) and p.8
+(Pahang/Kuantan) were seen only on a 700-px contact sheet; their small notes are NOT yet transcribed (see Progress).
+Thick lines = boundaries of the estimated commanders' areas; thin ovals with numerals = troop concentrations; hatched =
+defended (prohibited) zones; 因/甲 = airfields; zig-zag = wire; arcs = gun positions.
+
+## C14110610700 p.1, frame 0055: jacket
+
+英領馬來防備要圖 昭和十六年九月 參謀本部 (Sketch of British Malayan defences, Sep 1941, General Staff). [From the contact
+sheet.]
+
+## C14110610700 p.2 (no frame): split-photography target slip
+
+Not transcribed.
+
+## C14110610700 pp.3-4, frames 0056-0057: title pieces
+
+Title: 英領馬來防備要圖 昭和十六年九月 參謀本部; MALAYA; scale 1/760,320 "Scale 12 miles to an 1 inch". Base: an English
+map (place names in roman: SINGORA, PATTANI, SAIBURI, NARADHIWAS, TURAN, KANTAN, PATALUNG). The northern ovals (Perlis
+5,000, Kelantan) overlap with p.5/p.6. Small notes on these pieces (e.g. beside the Kelantan coast "海岸…鐵條網…
+破壞準備…", partly cut) are [not yet transcribed].
+
+## C14110610700 p.5, frame 0058: north-west (Perlis, Kedah, Penang, Perak north)
+
+- Big boundary, legend: **約30,000 (印度兵ヲ主体トシ濠洲兵ヲ含ム)** (about 30,000, mainly Indian troops, including
+  Australians).
+- Ovals inside: Perlis/Kangar **5,000**; Alor Star **?5,000** (the "?" is printed); Sungei Patani **5,000**; Penang
+  **12,000**; Baling **3,000** (5+5+5+12+3 = 30,000).
+- Langkawi (P. Lankawi, Bas, P. Noba, P. Lada): 本島ニハ兵力若干駐屯シアルモノノ如シ (a few troops seem to be stationed on
+  this island).
+- Kangar: 陸地工事中 市中ニ「トーチカ」アリ (land works under construction; pillboxes in the town).
+- Yen: 工事中 (works under construction).
+- 國境方面防備 (frontier defences): 一帶ノ「ジャングル」地帶ヲ利用シ道路及鐵道ニ沿フ地區ニ防禦工事實施中ニシテ諸所鐵條網ヲ有シ
+  要點ニハ「トーチカ」ヲ施設シアリ 兵營諸所ニ構築セラレアリ 道路ノ破壞準備ヲ行ヒアリ (using the jungle belt, defence works
+  are being built along the roads and railway, with wire in places and pillboxes at key points; barracks in many places;
+  road demolitions prepared).
+- 彼南島防備 (Penang defences): 一、一九三七年軍用地ヲ買上ゲ砲台ヲ構築中ナルガ近時其ノ工ヲ急ギアリ 二、海岸要所ニ鐵條網ヲ施設シ
+  且所々ニ「トーチカ」ヲ設ク 三、島ノ對岸ノ高地ニモ「トーチカ」ヲ有スル陣地ヲ構築シアリ 四、飛行場ノ防衛兵舍ノ新築又ハ借上ヲ爲シアリ
+  (1. Military land bought in 1937 and batteries under construction, lately hurried; 2. wire at key points of the coast
+  and pillboxes here and there; 3. positions with pillboxes also on the heights opposite the island; 4. new or leased
+  barracks for the airfield guard).
+- Perak: Taiping **1,000** (see p.7).
+
+## C14110610700 p.6, frame 0059: north-east (Kelantan, Trengganu)
+
+- Boundary legend: **約12,000 {印度兵70% 白人兵30%(主トシテ濠洲兵)}** (about 12,000: Indian 70%, white 30%, mainly
+  Australian).
+- Ovals: along the Kelantan-Thai frontier west of Rantau Panjang **3,000**; Kota Bharu-Tanah Merah **?9,000** ("?"
+  printed); Kuala Trengganu **300** (with 滑走地區 [?], landing ground).
+- Tanah Merah: 建設中 (airfield under construction). East of Kota Bharu: 此附近ニ地下格納庫アリト (underground hangars
+  reported near here).
+- Top note (continues from p.4, start cut): …及程度ノ鐵條網三線アリト 破壞準備完了シアリ (…three lines of wire reported;
+  demolition preparations complete).
+- Dungun: start of the Kuantan oval (p.8).
+
+## C14110610700 p.7, frame 0060: Perak, Selangor
+
+- Boundary legend: **約10,000**.
+- Ovals: Taiping-Kuala Kangsar **1,000**; Ipoh-Tronoh **500 (印度兵)**; Telok Anson **300**; further south (contact
+  sheet) **2,000** (Kuala Kubu-Rawang area [?]) and **2,000 (濠洲兵)** (Kuala Lumpur-Port Swettenham [?]). The visible
+  ovals add to 5,800; the rest of the 10,000 is not placed.
+- Lumut: airfield symbol 甲, 滑走地區ノミ (landing ground only).
+
+## C14110610700 p.8, frame 0061: Pahang east coast
+
+[Contact sheet only.] Boundary legend **約2,000 (印度兵)**; ovals Dungun-Kemaman **500** and Kuantan **1,500**; note
+beside Kuantan: 鐵條網二線 要點ニハ「トーチカ」完成セリ[?] (two lines of wire; pillboxes completed at key points [?]).
+
+## C14110610700 p.9, frame 0062: legend, command, strength (full)
+
+〔兵力〕馬來軍
+- 陸軍: 正規軍 約六〇、〇〇〇—七〇、〇〇〇 (印度兵約三〇、〇〇〇—三五、〇〇〇; 濠兵約二〇、〇〇〇—二五、〇〇〇; 馬來兵若干);
+  義勇軍 約二〇、〇〇〇(歐洲人其他諸種族ヨリ成ル、訓練裝備不十分ニシテ戰鬪力ハ殆ド期シ得ザルベシ)
+- 空軍: 約二〇〇機: 爆擊 約四中、戰鬪 約四中、偵察 約四中、海軍機 約三中 (相當ノ新機種ヲ含ム(スピットファイヤー、ハリケン、
+  ブリストルブレンハイム等))
+- 海軍: 巡 四—五、驅 五—六
+〔陸軍素質〕各人種混合シアルヲ以テ相互融和ヲ欠キ團結心ナク軍紀嚴正ナラズ裝備、訓練ノ不十分ト相俟ッテ其戰鬪力大ナラザルモノト判斷セラル
+〔指揮系統〕極東軍總司令官 (ブルークポーハム空軍大將; 參謀長 R・W・デゥーイング陸軍少將)
+- 馬來軍司令官 (パーシバル陸軍中將 在新嘉坡フォートカンニング) → 新嘉坡要塞司令官 (エフ・ケイ・シモンス陸軍少將 在新嘉坡); 北部馬來軍
+  司令官 (ムーレー・リオン陸軍少將 在アロルスター(?)); 濠洲馬來駐屯軍司令官 (ゴードン[?]・ベネット陸軍少將 在…(?)); 南部馬來軍
+  司令官 (スミス陸軍少將 在クルアン(?) 平常新嘉坡); 東北部馬來軍司令官(推定) (在コタバル)
+- 極東空軍總司令官 (パルフォルド空軍中將 在新嘉坡センター) → 馬來空軍、香港空軍
+- 支那艦隊司令長官 (CG レートン海軍中將 在香港), linked to the C-in-C by a dashed line 協力 (co-operation)
+〔飛行場〕因 大型機使用可能 一〇 (長邊一、〇〇〇米以上), 他ニ滑走地區ノミノモノ 二; 甲 中型機使用可能 三 (長邊八〇〇米以上),
+  他ニ滑走地區ノミノモノ 三; 水上機用 三
+〔防備區域〕(hatched) 色ニテ表ハス、一般ニ出入ヲ禁止セラレアル區域ニシテ特ニ必要トスルモノハ許可ヲ要ス
+〔英領ボルネオ軍備〕警備隊 約二、五〇〇(馬來人ヲ主トス); 正規兵 約一、〇〇〇(印度兵) 增加中?
+註 一 各指揮官ノ統轄區域ニ關シ圖上ニ區劃セルモノハ推定ニ依ルモノ[ナリ] 二[?] 圖上ノ兵數ハ正規兵ノミ
+
+English: Strength, Malaya forces: army regulars about 60-70,000 (Indian 30-35,000; Australian 20-25,000; Malay some);
+volunteers about 20,000 (Europeans and other races; training and equipment poor; hardly any fighting value to be
+expected). Air about 200 aircraft: about 4 squadrons each of bombers, fighters and reconnaissance, 3 of naval aircraft
+(including a fair number of new types: Spitfire, Hurricane, Bristol Blenheim). Navy: 4-5 cruisers, 5-6 destroyers.
+Army quality: mixed races, so no mutual harmony or cohesion and lax discipline; with poor equipment and training their
+fighting power is judged small. Command: C-in-C Far East (Brooke-Popham; CoS Maj-Gen R. W. Dewing) → GOC Malaya
+(Percival, Fort Canning) → Singapore Fortress (Simmons), Northern Malaya (Murray-Lyon, Alor Star?), Australian forces
+(Gordon Bennett), Southern Malaya (Smith, Kluang?, normally Singapore), North-eastern Malaya (estimated; at Kota Bharu);
+AOC Far East (Pulford) → Malaya and Hong Kong air; China Fleet (Layton, Hong Kong) co-operating. Airfields: 10 for large
+aircraft (runway ≥1,000 m) plus 2 landing grounds; 3 for medium aircraft (≥800 m) plus 3 landing grounds; 3 seaplane
+bases. Hatched = defended zones, generally closed to entry. British Borneo: constabulary about 2,500 (mainly Malays),
+regulars about 1,000 (Indian), increasing? Notes: commanders' boundaries are estimated; **troop numbers on the map are
+regulars only.**
+
+## C14110610700 p.10, frame 0063: Johore and Singapore
+
+- Boundary legend: **約18,000**.
+- Ovals: Mersing-Endau **4,000 (主トシテ英兵)** (mainly British troops [the Australians were in fact here]); Batu Pahat
+  **200**; Malacca **500** (contact sheet); Negri Sembilan **1,000 (印度兵)** (contact sheet; Seremban area [?]);
+  Singapore **13,000** (with 白人…/印度兵… breakdown, cut, [not yet read]).
+- Notes: east coast 海岸ニ鐵條網アリ (wire on the coast); Mersing-Kahang road: 本道上ニ「トーチカ」點在シアリ 道路破壞準備ヲ
+  着々[?]實施シアリ (pillboxes scattered along the main road; road demolitions being prepared); near Kluang-Kulai: 此附近
+  道路工事[?]… [illeg]; east of Mersing to Pengerang: 雷數設置區域[?] (minefield area [?]); coast-gun arcs at Mersing,
+  Jemaluang, Kota Tinggi and Pengerang; 新嘉坡防備概要 (outline of Singapore defences) block at lower right, small type,
+  [not yet transcribed].

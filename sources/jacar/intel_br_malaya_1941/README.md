@@ -133,27 +133,51 @@ For the game: this is the Japanese **prior** on British strength. If the game ha
 state, these figures are good initial beliefs: army 60-70k; air 200 a/c with 100+ at Singapore; no tanks; AT weapons
 are 13 mm rifles. They are not usable as C strengths.
 
+### Additions from chunk 2 (pages 0021-0029 and the 防備要圖 map)
+
+- **The map (C14110610700, Sep 1941) places only regulars** (its own note) and totals: NW (Perlis-Kedah-Penang) about
+  30,000 "mainly Indian with Australians" (Perlis 5,000, Alor Star ?5,000, Sungei Patani 5,000, Penang 12,000, Baling
+  3,000); NE (Kelantan-Trengganu) about 12,000 "70% Indian, 30% white, mainly Australian" (frontier 3,000, Kota Bharu
+  ?9,000, Kuala Trengganu 300); Perak-Selangor about 10,000 (Taiping 1,000, Ipoh 500, Telok Anson 300, 2,000, 2,000
+  Australian); Pahang coast about 2,000 Indian (Kuantan 1,500); Johore-Singapore about 18,000 (Singapore 13,000,
+  Mersing 4,000 "mainly British", Malacca 500, Batu Pahat 200). Sum about 72,000, matching "regulars 60-70k".
+- Against our OOB: the north-west figure (30k) is roughly 11 Ind Div plus the Penang garrison (`C_11DIV`, about 15-17k
+  in Kedah, Penang Fortress about 2-3k [check `units/oob_timeline.csv`]); **Penang at 12,000 is a large overestimate**.
+  Kelantan at 12,000 with Australians is wrong: 8 Ind Bde (`C_8BDE`, about 4-5k) held Kelantan and the Australians were
+  in Johore. The Australians were placed in the north and in Selangor, and "mainly British" troops at Mersing, which
+  inverts the real Johore picture (22 Aus Bde at Mersing). Singapore at 13,000 regulars is plausible for the fortress
+  garrison. The 9th Indian Division is again missing; the map instead assumes a "north-eastern" command (estimated, at
+  Kota Bharu) and a "southern" command under Smith at Kluang.
+- Agents' July 1941 reports on the Jitra axis (C14110610400@0027-0028) are close to the real 11 Div layout in
+  outline: camps at Jitra (500) and Tanah Merah (2,600 on the map; the note lists about 1,300), outposts at Kota Ayer
+  (800) and Changlun (400), a platoon at Sintok, Kepala Batas airfield with 9 aircraft and 4 AA guns. "Small tanks" here
+  are Bren carriers or armoured cars; 11 Div had no tanks.
+- Indian division (C14110610300@0022-0024): 2 Indian divisions of about 15,000 each are assumed, one regular, one
+  newly raised, with British battalion in each brigade (1 British + 2 Indian), a British field and an Indian mountain artillery battalion, and at least 100 AFVs in Malaya.
+  This matches 11 Div's brigade pattern; it misses that 9 Div existed.
+
 ## Coverage
 
 - Transcribed in full: C14110609900 p.1; C14110610000 pp.1-2; C14110610100 p.1; C14110610200 pp.1-2; C14110610300
-  pp.1-16 (frames 0001-0020, the two target slips noted). That is 24 PDF pages.
-- Classified only (page_map from contact sheets): everything else, from C14110610300 p.17 (frame 0021) to C14110613100
-  p.5.
-- Not yet written: events.csv and results.csv (this item has no events or results so far), STANDS_NOTES.md and
-  LEDGER_NOTES.md (no stand evidence so far; the railway, road and jungle sections will feed LEDGER_NOTES).
+  pp.1-20 (frames 0001-0024); C14110610400 pp.1-6 (frames 0025-0029, incl. the Alor Star sketch); C14110610700 p.9
+  (frame 0062, legend). The weapons table (frame 0021) is complete but many numerals are marked [?].
+- Partly transcribed: C14110610700 pp.5, 6, 7, 10 (strength ovals and main notes; some small notes not read); pp.1, 3,
+  4, 8 from the contact sheet only.
+- Classified only (page_map from contact sheets): C14110610500 (Penang map), C14110610600, and everything from
+  C14110610800 to C14110613100.
+- Written: forces.csv (side C rows), LEDGER_NOTES.md (demolitions, fieldworks, terrain, J belief). No events.csv or
+  results.csv (no events). No STANDS_NOTES.md (no stand evidence; the Jitra camp figures could feed a Jitra prior).
 
 ## Progress (for continuation)
 
-- **Last done:** C14110610300 p.16 (frame 0020, vol. p.10, ending "ヘ、…兵器附表ノ如シ").
-- **Next:** C14110610300 p.17 (frame 0021) is a large table of British weapons seen or expected. Render it at 300 dpi
-  and crop it in quarters; the page is portrait, about 4 columns of small type. Then pp.18-20 (frames 0022-0024: defence
-  works, with a table on p.20), and C14110610400 (frames 0025-0029, with the Alor Star-area sketch).
-- **Then:** the maps. **C14110610700 (英領馬來防備要圖, frames 0055-0063) has the strength ovals 約30,000 / 12,000 /
-  10,000 / 2,000 / 18,000.** It is the map behind "現在配備ハ附圖ノ如シ"; add rows to forces.csv from it (priority).
-  C14110611500 (airfield list), the landing-point text (0143-0152), the roads (0175-0186) and the railways (0198-0219)
-  feed LEDGER_NOTES (R-SUP, R-LIFT, terrain).
-- Method that worked: `pdftoppm -r 170`, chop the bottom 12% (the JACAR footer), `-trim`, scale to 1000 px tall, and
-  put 3 pages side by side at 1800 px wide. Fold-out pieces are landscape and about 4800 px wide at 300 dpi. View one
-  overview at 1500 px first, then crop at about 1000 px wide only where needed.
-- Frame rule: each sub-item starts at the frame in its JACAR URL (`_00NN_01`); the target slips have no frame; the
-  pieces of a fold-out carry the stamps of both frames (e.g. "0012 0011").
+- **Last done:** C14110610400 p.6 (frame 0029) in full; C14110610700 pp.1-10 partly (see Coverage).
+- **Next, in order:**
+  1. Finish C14110610700: p.10 (frame 0063) lower right block 新嘉坡防備概要 (Singapore defences outline, small type,
+     about x 2600-3309, y 900-2050 at 200 dpi) and the Singapore 13,000 breakdown (白人…/印度兵…); p.8 (frame 0061)
+     Kuantan notes; pp.3-4 small notes (Kelantan coast wire/demolition note whose end is on p.6); p.7 lower ovals
+     (confirm the two 2,000 placements). Read at 200 dpi, crops about 1700x2050 scaled to 900-1000 px wide.
+  2. C14110610500 (Penang defence map, frames 0030-0036), then C14110610600 (0037-0054: Kota Bharu/Tumpat sketch and
+     pillbox drawings, which feed LEDGER_NOTES §2).
+  3. Then C14110610800 onward per the page_map.
+- Method: as before; for the weapons-table type of page, 300 dpi in horizontal bands 1900x800 px read at native size.
+  The fold-out map pieces read well at 200 dpi in quarter crops scaled to about 1000-1300 px.

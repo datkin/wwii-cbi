@@ -21,16 +21,16 @@ C14110610300,13,0017,1941-09-20,narrative,good typeset,"四 訓練 (low, defensi
 C14110610300,14,0018,1941-09-20,table,good typeset,五 裝備 (1): inf bn organisation; 7th and 9th Coast Regt guns
 C14110610300,15,0019,1941-09-20,narrative,good typeset,"裝備 cont.: AA ~6 btys; post-war equipment: Bren, Tommy gun, 13 mm AT rifle, 37 mm AT"
 C14110610300,16,0020,1941-09-20,narrative,good typeset,"裝備 cont.: Bren carriers ~100-odd, lorries, field guns <=100, ~100 AA guns on Singapore"
-C14110610300,17,0021,1941-09-20,table,fair typeset,附表: weapons seen in Malaya and expected (large table)
-C14110610300,18,0022,1941-09-20,narrative,good typeset,第二 防備施設 (defence works)? narrative
-C14110610300,19,0023,1941-09-20,narrative,good typeset,defences cont.
-C14110610300,20,0024,1941-09-20,table,fair typeset,Table (defence works / coast guns?)
-C14110610400,1,0025,1941-09-20,narrative,good typeset,defences cont.
-C14110610400,2,0026,1941-09-20,narrative,good typeset,defences cont.
+C14110610300,17,0021,1941-09-20,table,fair typeset (small numerals),"英國海峽植民地軍裝備兵器諸元表: specs of 13 weapons in service (Thompson, Vickers, Bren, 13.9 mm AT rifle, 2-pdr, 3-in mortar, Böhler 47, 3.7/4.5/6-in how, Bofors, 3-in & 3.7-in AA), Bren carrier; expected: 18-pdr, 60-pdr, 75 mm AA (as at 31 Aug 1941)"
+C14110610300,18,0022,1941-09-20,narrative,good typeset,"六 Indian Army in Malaya: ~1,500 old garrison + ~30,000 since 1939 (2 divs), total 30-35k; 1 div Penang-Alor Star, weak div Kota Bharu, 5,000 Singapore; Burma bde"
+C14110610300,19,0023,1941-09-20,narrative,good typeset,"Indian div ~15,000, motorising (thousands of lorries); quality: good in frontal defence, unsuited to mobile war, vulnerable to flank/rear surprise"
+C14110610300,20,0024,1941-09-20,table,good typeset,"附表 印度軍野戰師團編制一覽表: Indian field div establishment (9 bns, cav bde, arty regt, engrs, tank unit; ~15,000); >=100 AFVs in Malaya"
+C14110610400,1,0025,1941-09-20,narrative,good typeset,"第二 防備施設: general; pillboxes walls <=35 cm, many dead angles; wire not at water's edge; study counter-demolition of bridges"
+C14110610400,2,0026,1941-09-20,narrative,good typeset,"Northern area: core Penang; frontier works since end 1940 along road/rail, wire, pillboxes, demolitions prepared; Perlis/Kedah west coast pillboxes; Langkawi seaplane base"
 C14110610400,3,,1941-09-20,other,good typeset,split-photography target sheet (JACAR filming slip for oversize sheet; no frame)
-C14110610400,4,0027,1941-09-20,map,fair typeset,Sketch map (right): 'アロースター'方面英領馬來航空施設? (Alor Star area air installations / defences)
-C14110610400,5,0028,1941-09-20,map,fair typeset,Sketch map (left half) cont.
-C14110610400,6,0029,1941-09-20,narrative,good typeset,defences cont. (short page)
+C14110610400,4,0027,1941-09-20,map,good typeset/hand-lettered,"「アロースター」方面英領馬來防備狀況要圖 (agents 21/23 Jul 1941) north half: Kota Ayer 800, Changlun 400, Sintok 20; demolitions on Sadao road"
+C14110610400,5,0028,1941-09-20,map,good typeset/hand-lettered,"same sketch, south half: Jitra 500, Tanah Merah 2600, Kepala Batas airfield 9 a/c + 4 AA, stores; remarks (17 charges at Sadao pillboxes)"
+C14110610400,6,0029,1941-09-20,narrative,good typeset,"ハ 彼南島: fortified since Jan 1937, pillboxes on mainland hills, weight on N and W coasts"
 C14110610500,1,0030,1941-09-20,title,good typeset,"Fold-out jacket: 彼南島防備要圖 第六號 昭和十六年八月 (Penang Island defence sketch No.6, Aug 1941)"
 C14110610500,2,,1941-09-20,other,good typeset,split-photography target sheet (JACAR filming slip for oversize sheet; no frame)
 C14110610500,3,0031,1941-09-20,map,fair typeset,Penang defence map piece 1 (title)
@@ -60,14 +60,14 @@ C14110610600,18,0053,1941-09-20,sketch,fair typeset,Drawing: circular gun emplac
 C14110610600,19,0054,1941-09-20,sketch,fair typeset,Drawing: pillbox plan/section
 C14110610700,1,0055,1941-09-20,title,good typeset,Fold-out jacket: 英領馬來防備要圖 昭和十六年九月 參謀本部
 C14110610700,2,,1941-09-20,other,good typeset,split-photography target sheet (JACAR filming slip for oversize sheet; no frame)
-C14110610700,3,0056,1941-09-20,map,fair typeset,"英領馬來防備要圖 piece (title, Thai border)"
-C14110610700,4,0057,1941-09-20,map,fair typeset,"防備要圖 piece: title block, MALAYA"
-C14110610700,5,0058,1941-09-20,map,fair typeset,"防備要圖 piece: strength ellipse '約30,000' (north)"
-C14110610700,6,0059,1941-09-20,map,fair typeset,"防備要圖 piece: '約12,000'"
-C14110610700,7,0060,1941-09-20,map,fair typeset,"防備要圖 piece: '約10,000'"
-C14110610700,8,0061,1941-09-20,map,fair typeset,"防備要圖 piece: '約2,000' (east coast, Kuantan?)"
-C14110610700,9,0062,1941-09-20,map,fair typeset,防備要圖 piece: legend/notes
-C14110610700,10,0063,1941-09-20,map,fair typeset,"防備要圖 piece: '約18,000' (Singapore/Johore)"
+C14110610700,3,0056,1941-09-20,map,fair typeset,"防備要圖 title piece (Thai border, north Perlis/Kelantan); small notes not yet transcribed"
+C14110610700,4,0057,1941-09-20,map,fair typeset,"防備要圖 title piece: MALAYA, scale 1/760,320; small notes not yet transcribed"
+C14110610700,5,0058,1941-09-20,map,fair typeset,"防備要圖 NW: 約30,000 (Perlis 5,000; Alor Star ?5,000; Sungei Patani 5,000; Penang 12,000; Baling 3,000); frontier and Penang defence notes"
+C14110610700,6,0059,1941-09-20,map,fair typeset,"防備要圖 NE: 約12,000 (Indian 70%/white 30%): frontier 3,000, Kota Bharu ?9,000, Kuala Trengganu 300"
+C14110610700,7,0060,1941-09-20,map,fair typeset,"防備要圖 Perak-Selangor: 約10,000 (Taiping 1,000; Ipoh 500 Ind; Telok Anson 300; 2,000; 2,000 Aus)"
+C14110610700,8,0061,1941-09-20,map,fair typeset,"防備要圖 Pahang coast: 約2,000 Indian (Dungun-Kemaman 500, Kuantan 1,500); contact sheet only"
+C14110610700,9,0062,1941-09-20,map,good typeset,"防備要圖 legend: strength (regulars 60-70k, vols 20k, air 200), quality, command chart, airfields, Borneo; map numbers = regulars only"
+C14110610700,10,0063,1941-09-20,map,fair typeset,"防備要圖 Johore-Singapore: 約18,000 (Singapore 13,000; Mersing 4,000 mainly British; Malacca 500; Batu Pahat 200); wire, pillboxes, road demolitions"
 C14110610800,1,0064,1941-09-20,title,good typeset,Fold-out jacket: 英領馬來情報記錄圖 昭和十六年九月 參謀本部
 C14110610800,2,,1941-09-20,other,good typeset,split-photography target sheet (JACAR filming slip for oversize sheet; no frame)
 C14110610800,3,0065,1941-09-20,map,fair typeset,英領馬來情報記錄圖 piece 1 (title)
