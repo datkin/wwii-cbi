@@ -1,93 +1,105 @@
 raw,n,place_id,relation,km,lat,lon,acc_m,confidence,resolver,note
-Singapore,148,singapore,at,,1.29000,103.85000,5000,h,parse,
-Singora,59,singora,at,,7.20000,100.60000,3000,h,parse,
-Kota Bharu,55,kota_bharu,at,,6.13000,102.24000,2000,h,parse,
-Batu Pahat,44,batu_pahat,at,,1.83200,102.94500,1500,h,parse,
-Kuantan,40,kuantan,at,,3.81000,103.33000,2000,h,parse,
-Kuala Lumpur,39,kuala_lumpur,at,,3.14800,101.69500,1000,h,parse,
+Singapore,224,singapore,at,,1.29000,103.85000,5000,h,parse,
+Malaya,125,malaya,at,,4.00000,102.00000,400000,m,parse,
+Kuantan,80,kuantan,at,,3.81000,103.33000,2000,h,parse,
+Singora,74,singora,at,,7.20000,100.60000,3000,h,parse,
+Kota Bharu,60,kota_bharu,at,,6.13000,102.24000,2000,h,parse,
+Kuala Lumpur,54,kuala_lumpur,at,,3.14800,101.69500,1000,h,parse,
+Singapore Island,51,singapore_island,at,,1.35000,103.81000,20000,m,parse,
+Batu Pahat,49,batu_pahat,at,,1.83200,102.94500,1500,h,parse,
+Alor Star,42,alor_star,at,,6.11833,100.36944,1500,h,parse,
+Ipoh,42,ipoh,at,,4.59700,101.09000,1500,h,parse,
+Endau,41,endau,at,,2.65000,103.62000,2000,h,parse,
+Sungei Patani,40,sungei_patani,at,,5.65000,100.50000,1500,h,parse,
+Sumatra,39,sumatra,at,,-0.50000,101.50000,400000,m,parse,
+Kluang,37,kluang,at,,2.03000,103.32000,1500,h,parse,
 the road,37,,,,,,,unresolved,unresolved,unresolved: generic feature (needs record context)
-Singapore Island,35,singapore_island,at,,1.35000,103.81000,20000,m,parse,
 Bakri,34,bakri,at,,2.01300,102.68000,1000,h,parse,
-Endau,34,endau,at,,2.65000,103.62000,2000,h,parse,
-Ipoh,31,ipoh,at,,4.59700,101.09000,1500,h,parse,
-Jemaluang,28,jemaluang,at,,2.28333,103.86667,2500,h,parse,
+Seletar,33,seletar,at,,1.41694,103.86778,2500,h,parse,
+Jemaluang,29,jemaluang,at,,2.28333,103.86667,2500,h,parse,
+Kota Bahru,29,kota_bharu,at,,6.13000,102.24000,2000,h,parse,
+Muar,29,muar,at,,2.04500,102.56800,1500,h,parse,
+Penang,29,penang,at,,5.41400,100.32900,8000,h,parse,
 the trunk road,28,,,,,,,unresolved,unresolved,unresolved: generic feature (needs record context)
 Benut,26,benut,at,,1.63800,103.26200,1200,h,parse,
 Camranh Bay,26,cam_ranh_bay,at,,12.10000,109.20000,21500,l,fuzzy,fuzzy/OCR match to 'camrana bay'
-Kluang,26,kluang,at,,2.03000,103.32000,1500,h,parse,
-Muar,25,muar,at,,2.04500,102.56800,1500,h,parse,
+Patani,26,patani,at,,6.87000,101.25000,3000,h,parse,
+Butterworth,25,butterworth,at,,5.39417,100.36639,1500,h,parse,
+Senggarang,25,senggarang,at,,1.74800,103.07100,1200,h,parse,
 the Causeway,25,the_causeway,at,,1.46400,103.76400,300,h,parse,
 the bridge,25,,,,,,,unresolved,unresolved,unresolved: generic feature (needs record context)
 the island,25,singapore_island,at,,1.35000,103.81000,20000,m,parse,
 the railway,25,,,,,,,unresolved,unresolved,unresolved: generic feature (needs record context)
-Patani,24,patani,at,,6.87000,101.25000,3000,h,parse,
-Senggarang,24,senggarang,at,,1.74800,103.07100,1200,h,parse,
-Alor Star,23,alor_star,at,,6.11833,100.36944,1500,h,parse,
 KUALA LUMPUR,23,kuala_lumpur,at,,3.14800,101.69500,1000,h,parse,
-Sungei Patani,23,sungei_patani,at,,5.65000,100.50000,1500,h,parse,
+Kallang,23,kallang,at,,1.31083,103.86556,1500,h,parse,
+Kroh,23,kroh,at,,5.71200,100.99300,1000,h,parse,
+Sembawang,23,sembawang,at,,1.42500,103.81500,2500,h,parse,
 Yong Peng,23,yong_peng,at,,2.01000,103.06000,2000,h,parse,
 the airfield,23,,,,,,,unresolved,unresolved,unresolved: generic feature (needs record context)
-Kroh,22,kroh,at,,5.71200,100.99300,1000,h,parse,
 Ayer Hitam,21,ayer_hitam,at,,1.91700,103.19200,1500,h,parse,
-Penang,21,penang,at,,5.41400,100.32900,8000,h,parse,
+Kuching,21,kuching,at,,1.55750,110.34389,5000,h,parse,
+Taiping,21,taiping,at,,4.85000,100.74000,1500,h,parse,
+Tengah,20,tengah,at,,1.38750,103.70833,2000,h,parse,
+Johore,19,johore,at,,2.05000,103.30000,60000,m,parse,
+Port Swettenham,19,port_swettenham,at,,3.00000,101.39200,1500,h,parse,
 SINGAPORE,19,singapore,at,,1.29000,103.85000,5000,h,parse,
 the town,19,,,,,,,unresolved,unresolved,unresolved: generic feature (needs record context)
+Gong Kedah,18,gong_kedah,at,,5.79900,102.48600,1000,h,parse,
 Tanjong Malim,18,tanjong_malim,at,,3.68600,101.52000,400,h,parse,
 Betong,17,betong,at,,5.77300,101.07100,3000,h,parse,
-Johore,17,johore,at,,2.05000,103.30000,60000,m,parse,
 Kuala Selangor,17,kuala_selangor,at,,3.34000,101.25200,1500,h,parse,
-Taiping,17,taiping,at,,4.85000,100.74000,1500,h,parse,
+Pontian Kechil,17,pontian_kechil,at,,1.48500,103.39000,2000,h,parse,
 the river,17,,,,,,,unresolved,unresolved,unresolved: generic feature (needs record context)
 the village,17,,,,,,,unresolved,unresolved,unresolved: generic feature (needs record context)
 Sedenak,16,sedenak,at,,1.66000,103.59000,3000,h,parse,
+the Naval Base,16,naval_base,at,,1.46000,103.83000,4000,m,parse,
 the left,16,,,,,,,unresolved,unresolved,unresolved: no place named
 the main road,16,,,,,,,unresolved,unresolved,unresolved: generic feature (needs record context)
-Pontian Kechil,15,pontian_kechil,at,,1.48500,103.39000,2000,h,parse,
-Port Swettenham,15,port_swettenham,at,,3.00000,101.39200,1500,h,parse,
 the Netherlands East Indies,15,netherlands_east_indies,at,,-3.00000,110.00000,1000000,m,parse,
-Sumatra,14,sumatra,at,,-0.50000,101.50000,400000,m,parse,
-the Naval Base,14,naval_base,at,,1.46000,103.83000,4000,m,parse,
+Labis,14,labis,at,,2.39300,103.03600,800,h,parse,
+Machang,14,machang,at,,5.76400,102.22600,2000,h,parse,
+the aerodrome,14,,,,,,,unresolved,unresolved,unresolved: generic feature (needs record context)
 the frontier,14,,,,,,,unresolved,alias,"unresolved: which frontier (Thai-Malay border in the north, Kelantan, Trengganu/Pahang): needs record context"
 Grik,13,grik,at,,5.41667,101.13333,2000,h,parse,
+Java,13,java,at,,-6.20000,106.80000,300000,m,parse,
 KLUANG,13,kluang,at,,2.03000,103.32000,1500,h,parse,
+Mersing,13,mersing,at,,2.43000,103.84000,1500,h,parse,
 Rengit,13,rengit,at,,1.67700,103.13300,1200,h,parse,
+Segamat,13,segamat,at,,2.50840,102.81240,600,h,parse,
 Telok Anson,13,telok_anson,at,,4.02500,101.02000,1500,h,parse,
-the aerodrome,13,,,,,,,unresolved,unresolved,unresolved: generic feature (needs record context)
 the west coast,13,west_coast,at,,3.50000,101.00000,150000,m,parse,
 Bukit Pelandok,12,bukit_pelandok,at,,1.94000,102.91300,1500,h,parse,
-Machang,12,machang,at,,5.76400,102.22600,2000,h,parse,
-Segamat,12,segamat,at,,2.50840,102.81240,600,h,parse,
+Kelantan,12,kelantan,at,,5.30000,102.00000,50000,m,parse,
+Northern Area,12,northern_area,at,,1.42000,103.80000,8000,m,parse,
+the beaches,12,,,,,,,unresolved,unresolved,unresolved: vague (no place)
 the coast road,12,,,,,,,unresolved,unresolved,unresolved: generic feature (needs record context)
 KUANTAN,11,kuantan,at,,3.81000,103.33000,2000,h,parse,
-Labis,11,labis,at,,2.39300,103.03600,800,h,parse,
 Lenggong,11,lenggong,at,,5.06791,100.97233,2000,h,parse,
-Malaya,11,malaya,at,,4.00000,102.00000,400000,m,parse,
-Mersing,11,mersing,at,,2.43000,103.84000,1500,h,parse,
-Northern Area,11,northern_area,at,,1.42000,103.80000,8000,m,parse,
+Western Area,11,western_area,at,,1.36000,103.70000,9000,m,parse,
 the right,11,,,,,,,unresolved,unresolved,unresolved: no place named
-Gong Kedah,10,gong_kedah,at,,6.19000,100.38500,1500,h,parse,
+Ban Sadao,10,ban_sadao,at,,6.63861,100.42389,3000,h,parse,
+Fort Canning,10,fort_canning,at,,1.29444,103.84694,800,h,parse,
 IPOH,10,ipoh,at,,4.59700,101.09000,1500,h,parse,
+Kampar,10,kampar,at,,4.31278,101.15325,1500,h,parse,
 Klang,10,klang,at,,3.04400,101.44600,1000,h,parse,
-Kuching,10,kuching,at,,1.55750,110.34389,5000,h,parse,
 Padang Besar,10,padang_besar,at,,6.65800,100.32000,1500,h,parse,
 Peringat,10,peringat,at,,6.09000,102.24000,2500,h,parse,
 Selama,10,selama,at,,5.21500,100.69700,2000,h,parse,
 Titi Karangan,10,titi_karangan,at,,5.51800,100.63200,1000,h,parse,
-Western Area,10,western_area,at,,1.36000,103.70000,9000,m,parse,
-the beaches,10,,,,,,,unresolved,unresolved,unresolved: vague (no place)
 the ridge,10,,,,,,,unresolved,unresolved,unresolved: vague (no place)
 Baling,9,baling,at,,5.67600,100.91600,2000,h,parse,
-Butterworth,9,butterworth,at,,5.39417,100.36639,1500,h,parse,
 Chongdong,9,chondong,at,,5.94000,102.26000,4000,h,parse,
 Gemas,9,gemas,at,,2.58000,102.60000,500,h,parse,
+Kahang,9,kahang,at,,2.24000,103.53000,2000,h,parse,
 Kajang,9,kajang,at,,2.99300,101.78900,600,h,parse,
-Kampar,9,kampar,at,,4.31278,101.15325,1500,h,parse,
 Kuala Krai,9,kuala_krai,at,,5.53333,102.20000,2000,h,parse,
+Miri,9,,,,,,,unresolved,unresolved,unresolved: unknown place: Miri
 Nee Soon,9,nee_soon,at,,1.40050,103.82700,1500,h,parse,
 Parit Jawa,9,parit_jawa,at,,1.96000,102.66200,1500,h,parse,
 Pasir Panjang,9,pasir_panjang,at,,1.29000,103.79000,1500,h,parse,
 Rengam,9,rengam,at,,1.88000,103.39000,2000,h,parse,
 SONGKHLA,9,singora,at,,7.20000,100.60000,3000,h,parse,
+Siam,9,siam,at,,14.00000,101.00000,500000,m,parse,
 Simpang Jeram,9,simpang_jeram,at,,2.05000,102.66000,1500,h,parse,
 Skudai,9,skudai,at,,1.53333,103.66667,2000,h,parse,
 Tampin,9,tampin,at,,2.47800,102.23500,600,h,parse,
@@ -98,12 +110,11 @@ the Kampar position,9,kampar_position,at,,4.30000,101.12000,5000,m,parse,
 the Mersing area,9,mersing,at,,2.43000,103.84000,1500,h,parse,
 the Perak River,9,perak_river,at,,4.60000,100.90000,5000,h,parse,
 the perimeter,9,,,,,,,unresolved,unresolved,unresolved: no place named
-Ban Sadao,8,ban_sadao,at,,6.63861,100.42389,3000,h,parse,
 Batu Tiga,8,batu_tiga,at,,3.06200,101.57100,600,h,parse,
-Fort Canning,8,fort_canning,at,,1.29444,103.84694,800,h,parse,
 Gurun,8,gurun,at,,5.82020,100.47732,1500,h,parse,
-Kelantan,8,kelantan,at,,5.30000,102.00000,50000,m,parse,
+India,8,india,at,,21.00000,78.00000,1000000,m,parse,
 Kuala Kangsar,8,kuala_kangsar,at,,4.76667,100.93333,1500,h,parse,
+Malacca,8,malacca,at,,2.19600,102.24800,1500,h,parse,
 Parit Sulong,8,parit_sulong,at,,1.97500,102.88400,1000,h,parse,
 Rawang,8,rawang,at,,3.32200,101.57700,400,h,parse,
 Reformatory Road,8,reformatory_road,at,,1.32300,103.77000,2000,m,parse,
@@ -123,13 +134,13 @@ JITRA,7,jitra,at,,6.26400,100.42500,1000,h,parse,
 Jerantut,7,jerantut,at,,3.94000,102.36000,2000,h,parse,
 Kampong Slim,7,g_kampong_slim,at,,3.83188,101.40968,1000,m,old_gaz,prototype gazetteer (ms_perak): MS 70 (Perak count from Ipoh); Kirby Map 16: Kg Slim MS 70
 Keat Hong,7,keat_hong,at,,1.38000,103.74000,2000,h,parse,
+Keppel Harbour,7,keppel_harbour,at,,1.26500,103.82000,2000,m,parse,
 Kulai,7,kulai,at,,1.66667,103.60000,2000,h,parse,
 Langgar,7,langgar,at,,6.14000,100.42700,1500,h,parse,
-Malacca,7,malacca,at,,2.19600,102.24800,1500,h,parse,
+Palembang,7,palembang,at,,-2.98611,104.75556,5000,h,parse,
 Reformatory road,7,reformatory_road,at,,1.32300,103.77000,2000,m,parse,
 Sahum,7,sahum,at,,4.30000,101.27000,3000,h,parse,
 Saint Jacques,7,,,,,,,unresolved,unresolved,unresolved: unknown place: Saint Jacques
-Seletar,7,seletar,at,,1.41694,103.86778,2500,h,parse,
 the Jitra position,7,jitra,at,,6.26400,100.42500,1000,h,parse,
 the coast,7,,,,,,,unresolved,unresolved,unresolved: vague (no place)
 the western sector,7,,,,,,,unresolved,unresolved,unresolved: no place named
@@ -139,16 +150,15 @@ Bidor,6,bidor,at,,4.11300,101.28500,500,h,parse,
 Blanja,6,blanja,at,,4.50800,100.90800,1000,h,parse,
 Darwin,6,darwin,at,,-12.43806,130.84111,5000,h,parse,
 Dipang,6,dipang,at,,4.27000,101.19000,2000,h,parse,
+Jitra,6,jitra,at,,6.26400,100.42500,1000,h,parse,
 Johore Bahru,6,johore_bahru,at,,1.46000,103.76000,1500,h,parse,
-Keppel Harbour,6,keppel_harbour,at,,1.26500,103.82000,2000,m,parse,
 MALACCA,6,malacca,at,,2.19600,102.24800,1500,h,parse,
 Morib,6,morib,at,,2.75300,101.44300,1500,h,parse,
-Niyor,6,niyor,at,,2.18000,103.75000,4000,h,parse,
+Niyor,6,niyor,at,,2.09500,103.28500,1000,h,parse,
 Northern Malay a,6,northern_malaya,at,,5.50000,100.70000,100000,m,parse,
 Rasa,6,rasa,at,,3.50000,101.63600,400,h,parse,
 Saigon,6,saigon,at,,10.77556,106.70194,5000,h,parse,
-Sembawang,6,sembawang,at,,1.42500,103.81500,2500,h,parse,
-Siam,6,siam,at,,14.00000,101.00000,500000,m,parse,
+Sime Road,6,sime_road,at,,1.34500,103.83500,1500,m,parse,
 Singora and Patani,6,singora,between:singora|patani,,7.03500,100.92500,43292,m,parse,midpoint of named places
 TAIPING,6,taiping,at,,4.85000,100.74000,1500,h,parse,
 Telok Anson area,6,telok_anson,near,,4.02500,101.02000,3000,h,parse,
@@ -158,24 +168,31 @@ the Bukit Timah Road,6,bukit_timah,at,,1.32941,103.80208,1500,h,parse,
 the Grik road,6,lenggong,near,,5.06791,100.97233,2000,l,alias,"in the Dec 1941 Perak records (17-22 Dec: Argylls, 5/2 Punjab, 12 Bde) the Kuala Kangsar-Lenggong-Grik road, sector Lenggong-Sauk"
 the Line of Communication Area,6,line_of_communication_area,at,,3.00000,101.70000,60000,m,parse,
 the area,6,,,,,,,unresolved,unresolved,unresolved: vague (no place)
+the east coast,6,east_coast,at,,4.00000,103.30000,150000,m,parse,
 the main position,6,,,,,,,unresolved,unresolved,unresolved: vague (no place)
 the road junction,6,,,,,,,unresolved,unresolved,unresolved: generic feature (needs record context)
 Bukit Timah,5,bukit_timah,at,,1.32941,103.80208,1500,h,parse,
+Burma,5,burma,at,,19.00000,96.00000,500000,m,parse,
 Changlun,5,changlun,at,,6.43180,100.43000,1500,h,parse,
-Jitra,5,jitra,at,,6.26400,100.42500,1000,h,parse,
+Far East,5,,,,,,,unresolved,unresolved,unresolved: unknown place: Far
 Kahang airfield,5,kahang,at,,2.24000,103.53000,2500,h,parse,
 Kati,5,kati,at,,4.90000,100.97000,4000,h,parse,
 Kota Tampan,5,kota_tampan,at,,5.09000,100.98000,3000,h,parse,
+Kota Tinggi,5,kota_tinggi,at,,1.73000,103.90000,2000,h,parse,
 Kuantan town,5,kuantan,at,,3.81000,103.33000,2000,h,parse,
 Labu,5,labu,at,,2.73500,101.81500,1500,h,parse,
+Northern Malaya,5,northern_malaya,at,,5.50000,100.70000,100000,m,parse,
+Port Dickson,5,port_dickson,at,,2.52200,101.79600,600,h,parse,
 Pulau Bukum,5,pulau_bukum,at,,1.23000,103.77000,2000,h,parse,
 SUNGKEI,5,g_sungkei,at,,3.99500,101.31000,1500,m,old_gaz,prototype gazetteer (hind): = Sungkai; JM-54 'SUNGKEI' = Sungkai
 Samah,5,,,,,,,unresolved,unresolved,unresolved: unknown place: Samah
-Sime Road,5,sime_road,at,,1.34500,103.83500,1500,m,parse,
+Singora aerodrome,5,singora,at,,7.20000,100.60000,3000,h,parse,
+Southern Area,5,southern_area,at,,1.28500,103.82000,6000,m,parse,
 Sungkai,5,sungkai,at,,3.99500,101.31000,500,h,parse,
 TELOK ANSON,5,telok_anson,at,,4.02500,101.02000,1500,h,parse,
 Tanglin Barracks,5,tanglin,at,,1.30500,103.81500,1500,m,parse,
 Tapah,5,tapah,at,,4.19700,101.26200,500,h,parse,
+Thailand,5,siam,at,,14.00000,101.00000,500000,m,parse,
 an anchorage south of Mapor Island,5,,,,,,,unresolved,unresolved,unresolved: unknown place: Mapor
 the Changlun position,5,changlun,near,,6.43180,100.43000,3000,h,parse,
 the Kota Bharu area,5,kota_bharu,near,,6.13000,102.24000,3000,h,parse,
@@ -186,12 +203,12 @@ the Nithsdale Estate,5,nithsdale_estate,at,,2.40000,103.86000,3000,m,parse,
 the Port Swettenham—Kuala Lumpur Road-Puchong-Dingkil-Seremban-Morib,5,seremban,near,,2.73300,101.94500,800,m,parse,"several places named; chose the most specific: Port Swettenham, Kuala Lumpur, Puchong, Seremban, Morib; extra word(s): dingkil"
 the Singapore area,5,singapore,near,,1.29000,103.85000,5000,h,parse,
 the crossroads,5,,,,,,,unresolved,unresolved,unresolved: vague (no place)
-the east coast,5,east_coast,at,,4.00000,103.30000,150000,m,parse,
 the general line “ Rear 50 ’—S. Bata—Iron Bridge—Rimba,5,sungei_bata,near,,2.00000,103.80000,20000,l,parse,extra words: general rear 50 iron rimba; also names (unknown): rear iron rimba
+the mainland,5,,,,,,,unresolved,unresolved,unresolved: vague (no place)
 the railway line,5,,,,,,,unresolved,unresolved,unresolved: generic feature (needs record context)
 the waters east of Malaya,5,malaya,e_of,,4.00000,102.02702,400000,m,parse,direction without distance: point taken 3 km out
 ALOR STAR,4,alor_star,at,,6.11833,100.36944,1500,h,parse,
-Alor Star aerodrome,4,gong_kedah,at,,6.19000,100.38500,1500,h,parse,
+Alor Star aerodrome,4,alor_star_aerodrome,at,,6.19000,100.38500,1500,h,parse,
 Ama Keng Village,4,ama_keng,at,,1.39000,103.68000,2500,h,parse,
 Anak Bukit,4,anak_bukit,at,,6.18000,100.37700,1500,h,parse,
 Beserah,4,beserah,at,,3.91639,103.36500,2500,h,parse,
@@ -199,43 +216,39 @@ Bombay,4,india,at,,21.00000,78.00000,1000000,m,parse,
 Bulim,4,bulim,at,,1.35000,103.70000,2500,h,parse,
 Chemor,4,chemor,at,,4.71667,101.11667,2500,h,parse,
 Ct. Jering,4,,,,,,,unresolved,unresolved,unresolved: unknown place: Ct. Jering
-India,4,india,at,,21.00000,78.00000,1000000,m,parse,
-Java,4,java,at,,-6.20000,106.80000,300000,m,parse,
+Gulf of Siam,4,siam,near,,14.00000,101.00000,500000,l,parse,extra word(s): gulf; also names (unknown): gulf
 KOTA BHARU,4,kota_bharu,at,,6.13000,102.24000,2000,h,parse,
 KOTA-BHARU,4,kota_bharu,at,,6.13000,102.24000,2000,h,parse,
-Kahang,4,kahang,at,,2.24000,103.53000,2000,h,parse,
-Kallang,4,kallang,at,,1.31083,103.86556,1500,h,parse,
 Kapar,4,kapar,at,,3.13700,101.36000,600,h,parse,
 Kepala Batas,4,kepala_batas,at,,6.21000,100.38500,1500,h,parse,
 Khlaung Ngae,4,khlaung_ngae,at,,6.69000,100.41000,3000,h,parse,
 Klang bridge,4,klang,at,,3.04400,101.44600,2500,h,parse,
 Kodiang,4,kodiang,at,,6.39444,100.30417,1500,h,parse,
 Kotah Tampan,4,kota_tampan,at,,5.09000,100.98000,3000,h,parse,
+Kuala Ketil,4,kuala_ketil,at,,5.60000,100.65000,2000,h,parse,
 Kubang Krian,4,kubang_krian,at,,6.11500,102.28500,3000,h,parse,
 Mandai Village,4,mandai,at,,1.41167,103.78639,1800,h,parse,
 Merbau Pulas,4,merbau_pulas,at,,5.56200,100.65100,1500,h,parse,
+Middle East,4,,,,,,,unresolved,unresolved,unresolved: unknown place: Middle
 Milestone 11,4,,ms:11@ambiguous,,,,,unresolved,milestone,"unresolved: milestone < 55: Perak count N of Sungkai, KL count in Selangor, or another road; needs record context"
 Milestone 23,4,,ms:23@ambiguous,,,,,unresolved,milestone,"unresolved: milestone < 55: Perak count N of Sungkai, KL count in Selangor, or another road; needs record context"
-Miri,4,,,,,,,unresolved,unresolved,unresolved: unknown place: Miri
 Nakhon,4,nakhorn,at,,8.43639,99.96306,6500,l,fuzzy,fuzzy/OCR match to 'nakhorn'
 Paloh,4,paloh,at,,2.20000,103.22000,4000,h,parse,
 Pengerang area,4,pengerang,at,,1.36667,104.11667,5000,h,parse,
-Port Dickson,4,port_dickson,at,,2.52200,101.79600,600,h,parse,
 Pulau Ubin,4,pulau_ubin,at,,1.40500,103.96000,3000,h,parse,
 Racecourse Village,4,racecourse,at,,1.33500,103.78800,1500,m,parse,
+Rangoon,4,serangoon,at,,1.35000,103.87000,4000,l,fuzzy,fuzzy/OCR match to 'serangoon'
 Rawang position,4,rawang,near,,3.32200,101.57700,3000,h,parse,
 SELANGOR,4,selangor,at,,3.30000,101.50000,40000,m,parse,
 Salak North,4,kuala_kangsar,s_of,8,4.69432,100.93333,3900,l,alias,"Salak North (Perak, S of Kuala Kangsar on the Ipoh road"
 Seria,4,seria,at,,4.61413,114.33025,5000,h,parse,
 Sime road,4,sime_road,at,,1.34500,103.83500,1500,m,parse,
-Southern Area,4,southern_area,at,,1.28500,103.82000,6000,m,parse,
 Sungei Siput,4,sungei_siput,at,,4.82000,101.07000,1500,h,parse,
 TANJONG MALIM,4,tanjong_malim,at,,3.68600,101.52000,400,h,parse,
 TROLAK,4,trolak,at,,3.89500,101.38300,400,h,parse,
 Tanjong Pau camp,4,,,,,,,unresolved,unresolved,unresolved: unknown place: Tanjong Pau
-Tengah,4,tengah,at,,1.38750,103.70833,2000,h,parse,
 Terap,4,,,,,,,unresolved,alias,"unresolved: ambiguous: Padang Terap (Kedah), Terap near Kulim, or other"
-Thailand,4,siam,at,,14.00000,101.00000,500000,m,parse,
+The Ledge,4,ledge,at,,5.84000,101.12000,8000,m,parse,
 Ulu Sapetang,4,,,,,,,unresolved,unresolved,unresolved: unknown place: Ulu Sapetang
 across the river,4,,,,,,,unresolved,unresolved,unresolved: no place named
 north of the river,4,,,,,,,unresolved,unresolved,unresolved: no place named
@@ -251,7 +264,6 @@ the Sungei Raja Gali bridge,4,sungei_raja_gali,at,,6.17000,102.27000,6000,h,pars
 the bridge in front of the Asun outpost position,4,asun,near,,6.31500,100.43800,3000,m,parse,extra word(s): outpost
 the defile,4,,,,,,,unresolved,unresolved,unresolved: vague (no place)
 the ferry,4,,,,,,,unresolved,unresolved,unresolved: generic feature (needs record context)
-the mainland,4,,,,,,,unresolved,unresolved,unresolved: vague (no place)
 the mouth of the river,4,,,,,,,unresolved,unresolved,unresolved: no place named
 the outer bridgehead,4,,,,,,,unresolved,unresolved,unresolved: vague (no place)
 the outpost position,4,,,,,,,unresolved,unresolved,unresolved: vague (no place)
@@ -264,6 +276,7 @@ up to the Sungei Pengkalen Chepa,4,pengkalan_chepa,near,,6.16726,102.29221,2000,
 Alor Gajah,3,alor_gajah,at,,2.39300,102.21500,600,h,parse,
 Alor Star immediately south of the S. Kedah,3,alor_star,near,,6.11833,100.36944,1500,l,parse,"several places named; chose the most specific: Alor Star, Sungei Kedah; extra words: immediately south"
 Ama Keng,3,ama_keng,at,,1.39000,103.68000,2500,h,parse,
+Australia,3,,,,,,,unresolved,unresolved,unresolved: unknown place: Australia
 BRITISH MALAY,3,malaya,at,,4.00000,102.00000,400000,l,alias,country-level: JM-54 'BRITISH MALAY(A)' = the whole colony
 BURMA,3,burma,at,,19.00000,96.00000,500000,m,parse,
 Bakri village,3,bakri,at,,2.01300,102.68000,1000,h,parse,
@@ -276,12 +289,14 @@ Buloh Kasap,3,buloh_kasap,at,,2.55100,102.76500,600,h,parse,
 Camau Point,3,,,,,,,unresolved,unresolved,unresolved: unknown place: Camau
 Changi,3,changi,at,,1.39000,103.99000,2500,h,parse,
 Choa Chu Kang village,3,choa_chu_kang,at,,1.38333,103.75000,2000,h,parse,
+Christmas Island,3,,,,,,,unresolved,unresolved,unresolved: unknown place: Christmas
 Chumphon,3,,,,,,,unresolved,unresolved,unresolved: unknown place: Chumphon
-Cluny Estate,3,ms_perak_73,ms:73@perak,,3.84483,101.43481,700,m,alias,Kirby Map 16: Cluny Estate at MS 73 (Slim River sector)
+Cluny Estate,3,ms_perak_73,ms:73@perak,,3.84867,101.43694,700,m,alias,Kirby Map 16: Cluny Estate at MS 73 (Slim River sector)
 Ct. Jong area,3,changkat_jong,near,,4.18200,101.00300,3000,h,parse,
 HAJIYAI (TN-?) station,3,hat_yai,at,,7.00860,100.47470,3000,h,parse,
 Holland Road,3,holland_road,at,,1.31100,103.79700,1500,m,parse,
 Holland road,3,holland_road,at,,1.31100,103.79700,1500,m,parse,
+Indo-China,3,indo_china,at,,14.00000,105.00000,500000,m,parse,
 JOHORE BAHRU,3,johore_bahru,at,,1.46000,103.76000,1500,h,parse,
 JOHORE BARU,3,johore_bahru,at,,1.46000,103.76000,1500,h,parse,
 Jerlun,3,jerlun,at,,6.20000,100.24000,5000,h,parse,
@@ -291,16 +306,17 @@ KETIL,3,kuala_ketil,at,,5.60000,100.65000,2000,h,parse,
 KLANG,3,klang,at,,3.04400,101.44600,1000,h,parse,
 KUALA KANSAR,3,kuala_kangsar,at,,4.76667,100.93333,1500,h,parse,
 Keat Hong village,3,keat_hong,at,,1.38000,103.74000,2000,h,parse,
+Kedah,3,kedah,at,,6.12000,100.37000,40000,m,parse,
 Kg. Imam (0382),3,,,,,,,unresolved,unresolved,unresolved: unknown place: Kg. Imam
 Kluang area,3,kluang,at,,2.03000,103.32000,1500,h,parse,
 Kota Bharu aerodrome,3,kota_bharu,at,,6.13000,102.24000,2000,h,parse,
-Kota Tinggi,3,kota_tinggi,at,,1.73000,103.90000,2000,h,parse,
-Kuala Ketil,3,kuala_ketil,at,,5.60000,100.65000,2000,h,parse,
+Krai,3,,,,,,,unresolved,unresolved,unresolved: unknown place: Krai
 Kuala Lumpur area,3,kuala_lumpur,at,,3.14800,101.69500,1000,h,parse,
 Kuang road junction,3,kuang,at,,3.26200,101.55300,2500,h,parse,
 Kuantan aerodrome,3,kuantan,at,,3.81000,103.33000,2000,h,parse,
 Layang Layang,3,layang_layang,at,,1.81667,103.48333,3000,h,parse,
 Lubok Paku,3,,,,,,,unresolved,unresolved,unresolved: unknown place: Lubok Paku
+Lutong,3,lutong,at,,4.47229,114.01086,5000,h,parse,
 M.S. 134,3,,ms:13@ocr,,,,,unresolved,milestone,unresolved: OCR garble: 3-digit milestone is N + a fraction (e.g. 414 = 41.5) or a different road's count; count unknown
 MERSING,3,mersing,at,,2.43000,103.84000,1500,h,parse,
 Mahang,3,machang,at,,5.76400,102.22600,3500,l,fuzzy,fuzzy/OCR match to 'machang'
@@ -308,10 +324,13 @@ Mantin,3,mantin,at,,2.82900,101.91800,600,h,parse,
 Milestone 72 (Ayer Hitam road NE of Batu Pahat),3,batu_pahat,ne_of,7.5,1.87996,102.99266,3750,l,alias,"[fix01] second road-block, one mile beyond Milestone 71 (Prasad 5218-5219, Kirby 5469, 22-23 Jan)"
 Milestone 9,3,,ms:9@ambiguous,,,,,unresolved,milestone,"unresolved: milestone < 55: Perak count N of Sungkai, KL count in Selangor, or another road; needs record context"
 Milestone 99,3,,ms:99@other:unknown road,,,,,unresolved,milestone,"unresolved: milestone > 91: not the Perak count; a different road, or an OCR garble"
+Muar River,3,sungei_muar,at,,2.07000,102.59000,6000,h,parse,
 Muar town,3,muar,at,,2.04500,102.56800,1500,h,parse,
+N.E.I.,3,netherlands_east_indies,at,,-3.00000,110.00000,1000000,m,parse,
 PATTANI,3,patani,at,,6.87000,101.25000,3000,h,parse,
 PENANG,3,penang,at,,5.41400,100.32900,8000,h,parse,
 PENANG Island,3,penang,at,,5.41400,100.32900,8000,h,parse,
+Palembang P.I,3,palembang,near,,-2.98611,104.75556,5000,l,parse,extra words: p i
 Pasir Panjang village,3,pasir_panjang,at,,1.29000,103.79000,1500,h,parse,
 Poulo Condore,3,pulau_condore,at,,8.70000,106.60000,10000,l,parse,also names (unknown): poulo
 Prachuap,3,prachuab,at,,11.81667,99.80000,5000,h,parse,
@@ -324,18 +343,22 @@ SUNGEI PATANI,3,sungei_patani,at,,5.65000,100.50000,1500,h,parse,
 Sauk,3,sauk,at,,5.00000,101.02000,2500,h,parse,
 Sembawang Aerodrome,3,sembawang,at,,1.42500,103.81500,2500,h,parse,
 Serendah,3,serendah,at,,3.37300,101.61000,400,h,parse,
+Singapore area,3,singapore,near,,1.29000,103.85000,5000,h,parse,
 Siputeh,3,siputeh,at,,4.46800,100.97900,1500,h,parse,
 Slim river railway station,3,g_slim_river_railway_station,at,,3.82750,101.40500,2000,m,old_gaz,prototype gazetteer (hind): = Slim River station; Slim River R.S. on HIND; Kirby Map 16 'Kg Slim and Slim River Station (MS 70)'
+South Thailand,3,siam,s_of,,13.97287,101.00000,500000,m,parse,direction without distance: point taken 3 km out
 Sumpitan,3,,,,,,,unresolved,unresolved,unresolved: unknown place: Sumpitan
 Sungei Raja Gali beach,3,sungei_raja_gali,at,,6.17000,102.27000,6000,h,parse,
 THAILAND,3,siam,at,,14.00000,101.00000,500000,m,parse,
 Tanjong Pau,3,,,,,,,unresolved,unresolved,unresolved: unknown place: Tanjong Pau
+Tanjong Pau Camp,3,,,,,,,unresolved,unresolved,unresolved: unknown place: Tanjong Pau
+Tengah aerodrome,3,tengah,at,,1.38750,103.70833,2000,h,parse,
 The Gurun position,3,gurun,at,,5.82020,100.47732,1500,h,parse,
-The Ledge,3,ledge,at,,5.84000,101.12000,8000,m,parse,
 Thudomot,3,,,,,,,unresolved,unresolved,unresolved: unknown place: Thudomot
 Trolak,3,trolak,at,,3.89500,101.38300,400,h,parse,
 Tyersall Park,3,tyersall,at,,1.31500,103.81300,1500,m,parse,
 Victoria Point,3,victoria_point,at,,9.98333,98.55000,5000,h,parse,
+Yong Peng road junction,3,yong_peng,at,,2.01000,103.06000,2500,h,parse,
 a line from Keppel Golf Links northward,3,keppel_harbour,near,,1.26500,103.82000,2000,l,parse,extra words: golf links northward; also names (unknown): golf links
 a position some seven miles south of Gurun,3,gurun,s_of,9.6,5.73360,100.47732,3872,h,parse,
 a position west of Yong Peng,3,yong_peng,w_of,,2.01000,103.03303,4500,m,parse,direction without distance: point taken 3 km out
@@ -346,6 +369,7 @@ estate roads,3,,,,,,,unresolved,unresolved,unresolved: no place named
 half a mile south of the village,3,,,,,,,unresolved,unresolved,unresolved: no place named
 its new position,3,,,,,,,unresolved,unresolved,unresolved: vague (no place)
 milestone 22,3,,ms:22@ambiguous,,,,,unresolved,milestone,"unresolved: milestone < 55: Perak count N of Sungkai, KL count in Selangor, or another road; needs record context"
+near the frontier,3,,,,,,,unresolved,unresolved,unresolved: no place named
 north of Kampar,3,kampar,n_of,,4.33991,101.15325,4500,m,parse,direction without distance: point taken 3 km out
 positions behind the Sungei Segamat,3,segamat,near,,2.50840,102.81240,3000,m,parse,extra word(s): behind
 positions forward of battalion head quarters,3,,,,,,,unresolved,unresolved,unresolved: unit/force name in a place slot
@@ -408,6 +432,7 @@ the coastal sector,3,,,,,,,unresolved,unresolved,unresolved: no place named
 the enemy airfield,3,,,,,,,unresolved,unresolved,unresolved: vague (no place)
 the enemy artillery,3,,,,,,,unresolved,unresolved,unresolved: vague (no place)
 the garrison,3,,,,,,,unresolved,unresolved,unresolved: vague (no place)
+the general line S. Sayong Halt-S. Benut,3,sungei_segamat_halt,along_road:sungei_segamat_halt|sungei_benut,,1.74500,103.42000,40715,m,parse,midpoint of named places
 the main road and railway,3,,,,,,,unresolved,unresolved,unresolved: no place named
 the new line,3,,,,,,,unresolved,unresolved,unresolved: no place named
 the north coast of the island,3,singapore_island,n_of,,1.37713,103.81000,20000,m,parse,direction without distance: point taken 3 km out
@@ -415,7 +440,7 @@ the north side of Singapore Island,3,singapore_island,n_of,,1.37713,103.81000,20
 the oil tanks,3,,,,,,,unresolved,unresolved,unresolved: no place named
 the position,3,,,,,,,unresolved,unresolved,unresolved: vague (no place)
 the railhead at Kuala Krai,3,kuala_krai,near,,5.53333,102.20000,2000,m,parse,extra word(s): railhead
-the railway bridge on the Slim,3,ms_perak_76,ms:76@perak,,3.84901,101.47917,700,m,alias,railway bridge over the Slim River near the trunk road bridge
+the railway bridge on the Slim,3,ms_perak_76,ms:76@perak,,3.85081,101.47599,700,m,alias,railway bridge over the Slim River near the trunk road bridge
 the right flank,3,,,,,,,unresolved,unresolved,unresolved: no place named
 the south bank,3,,,,,,,unresolved,unresolved,unresolved: vague (no place)
 the western face of the perimeter,3,,,,,,,unresolved,unresolved,unresolved: no place named
@@ -445,11 +470,13 @@ Bt. Ketri,2,,,,,,,unresolved,unresolved,unresolved: unknown place: Bt. Ketri
 Bukit Baloh,2,,,,,,,unresolved,unresolved,unresolved: unknown place: Bukit Baloh
 Bukit Gombak,2,bukit_gombak,at,,1.36931,103.75747,1500,h,parse,
 Bukit Panjang,2,bukit_panjang,at,,1.38083,103.76250,1200,h,parse,
+"Bukit Panjang, Singapore",2,bukit_panjang,between:bukit_panjang|singapore,,1.33542,103.80625,12011,m,parse,midpoint of named places
 Bukit Timah Road,2,bukit_timah,at,,1.32941,103.80208,1500,h,parse,
 Bukit Timah road,2,bukit_timah,at,,1.32941,103.80208,1500,h,parse,
 Bumbong Lima,2,,,,,,,unresolved,unresolved,unresolved: unknown place: Bumbong Lima
-Burma,2,burma,at,,19.00000,96.00000,500000,m,parse,
 CHERAS,2,cheras,at,,3.05200,101.71900,800,h,parse,
+Central Malaya,2,malaya,at,,4.00000,102.00000,400000,l,parse,also names (unknown): central
+Ceylon,2,ceylon,at,,7.90000,80.80000,300000,m,parse,
 Choa Chu Kang,2,choa_chu_kang,at,,1.38333,103.75000,2000,h,parse,
 Chondong,2,chondong,at,,5.94000,102.26000,4000,h,parse,
 Command Reserve,2,,,,,,,unresolved,unresolved,unresolved: unit/force name in a place slot
@@ -465,6 +492,7 @@ Hill 145,2,,,,,,,unresolved,unresolved,unresolved: numbered hill/point/pillbox: 
 Hill 75,2,,,,,,,unresolved,unresolved,unresolved: numbered hill/point/pillbox: needs a map reference
 Hill 80,2,,,,,,,unresolved,unresolved,unresolved: numbered hill/point/pillbox: needs a map reference
 Humen,2,,,,,,,unresolved,unresolved,unresolved: unknown place: Humen
+Japanese convoys,2,,,,,,,unresolved,unresolved,unresolved: no place named
 Jeram,2,jeram,at,,3.21900,101.32900,600,h,parse,
 Jesselton,2,jesselton,at,,5.97500,116.07250,5000,h,parse,
 Jurong road forward of Bukit Timah village,2,bukit_timah,near,,1.32941,103.80208,1500,m,parse,"several places named; chose the most specific: Jurong, Bukit Timah; extra word(s): forward"
@@ -477,8 +505,7 @@ KUANTAN (TN-?),2,kuantan,at,,3.81000,103.33000,2000,h,parse,
 Kampong Bahru,2,,,,,,,unresolved,unresolved,unresolved: unknown place: Kampong Bahru
 Kanjong Iman,2,,,,,,,unresolved,unresolved,unresolved: unknown place: Kanjong Iman
 Klong Gnea,2,khlaung_ngae,at,,6.69000,100.41000,3000,h,parse,
-"Kota Bharu, Gong Kedah, and Machang",2,kota_bharu,between:kota_bharu|gong_kedah|machang,,6.02800,101.61700,139400,l,parse,midpoint of named places
-Krai,2,,,,,,,unresolved,unresolved,unresolved: unknown place: Krai
+"Kota Bharu, Gong Kedah, and Machang",2,kota_bharu,between:kota_bharu|gong_kedah|machang,,5.89767,102.31733,29212,l,parse,midpoint of named places
 Kuala Kedah,2,kuala_kedah,at,,6.10000,100.30000,2000,h,parse,
 Kuala Selangor and Port Swettenham,2,kuala_selangor,between:kuala_selangor|port_swettenham,,3.17000,101.32200,21938,m,parse,midpoint of named places
 Kuala Trengganu,2,kuala_trengganu,at,,5.32917,103.13611,2500,h,parse,
@@ -518,7 +545,6 @@ Northern MALAYA,2,northern_malaya,at,,5.50000,100.70000,100000,m,parse,
 PORT DICKSON,2,port_dickson,at,,2.52200,101.79600,600,h,parse,
 PORT SWETTENHAM,2,port_swettenham,at,,3.00000,101.39200,1500,h,parse,
 Padang Besar down to the outpost position,2,padang_besar,near,,6.65800,100.32000,3000,l,parse,extra words: down outpost
-Palembang,2,palembang,at,,-2.98611,104.75556,5000,h,parse,
 Parana,2,,,,,,,unresolved,unresolved,unresolved: unknown place: Parana
 Pasir Puteh,2,pasir_puteh,at,,5.83000,102.40000,2500,h,parse,
 Penang Island,2,penang,at,,5.41400,100.32900,8000,h,parse,
@@ -549,11 +575,13 @@ Sausage Island,2,,,,,,,unresolved,unresolved,unresolved: unknown place: Sausage
 Segamat area,2,segamat,at,,2.50840,102.81240,600,h,parse,
 Sembawang Aerodrome area,2,sembawang,near,,1.42500,103.81500,2500,h,parse,
 Senai,2,senai,at,,1.58333,103.63333,2500,h,parse,
+"Sime Road, Singapore",2,sime_road,along_road:sime_road|singapore,,1.31750,103.84250,8169,m,parse,midpoint of named places
 Simpang Ampat,2,,,,,,,unresolved,unresolved,unresolved: unknown place: Simpang Ampat
 Simpang Empat,2,,,,,,,unresolved,unresolved,unresolved: unknown place: Simpang Empat
 Simpang Lima,2,,,,,,,unresolved,unresolved,unresolved: unknown place: Simpang Lima
+Singapore Fortress,2,singapore_fortress,at,,1.35000,103.81000,20000,m,parse,
 Singapore Town,2,singapore_town,at,,1.28500,103.85000,3000,h,parse,
-Singapore area,2,singapore,near,,1.29000,103.85000,5000,h,parse,
+Singora-Patani area,2,singora,between:singora|patani,,7.03500,100.92500,43292,m,parse,midpoint of named places
 Sitiawan,2,sitiawan,at,,4.21680,100.69780,2000,h,parse,
 Sleepy Valley,2,,,,,,,unresolved,unresolved,unresolved: unknown place: Sleepy Valley
 Sungei Choh Village,2,s_choh,at,,3.35200,101.58800,600,h,parse,
@@ -562,13 +590,14 @@ Sungei Patani aerodrome,2,sungei_patani,at,,5.65000,100.50000,2500,h,parse,
 Sungei Sayong Halt,2,kluang,s_of,18,1.86721,103.32000,6900,l,alias,"Wigmore 320 (25-26 Jan): 8 Bde withdrawn 'the same night' to Sayong Halt (= Prasad's 'rubber estate at Sayong Halt', ~12 miles from the Kluang area)"
 TENGAH airfield,2,tengah,at,,1.38750,103.70833,2000,h,parse,
 Tampin area,2,tampin,near,,2.47800,102.23500,3000,h,parse,
+Tanah Merah Besar,2,tanah_merah,at,,5.81000,102.15000,2000,l,parse,also names (unknown): besar
 Tanah Puteh ferry,2,,,,,,,unresolved,unresolved,unresolved: unknown place: Tanah Puteh
 Tangkak,2,tangkak,at,,2.28000,102.56000,1000,h,parse,
 Tanglin,2,tanglin,at,,1.30500,103.81500,1500,m,parse,
 Tanglin Halt to the sea,2,tanglin,near,,1.30500,103.81500,1500,m,parse,extra word(s): sea
-Tanjong Pau Camp,2,,,,,,,unresolved,unresolved,unresolved: unknown place: Tanjong Pau
+Tanjong Kupang,2,,,,,,,unresolved,unresolved,unresolved: unknown place: Tanjong Kupang
+Tebrau,2,tebrau,at,,1.53333,103.75000,3000,h,parse,
 Tekong,2,pulau_tekong,at,,1.41000,104.05000,4000,h,parse,
-Tengah aerodrome,2,tengah,at,,1.38750,103.70833,2000,h,parse,
 The Bata bridge,2,sungei_bata,at,,2.00000,103.80000,20000,m,parse,
 The Causeway,2,the_causeway,at,,1.46400,103.76400,300,h,parse,
 The Island of Blakang Mati and Pulau Brani,2,pulau_brani,at,,1.26500,103.83500,1500,m,parse,"several places named; chose the most specific: Singapore Island, Blakang Mati, Pulau Brani"
@@ -773,12 +802,14 @@ the Treasury,2,,,,,,,unresolved,unresolved,unresolved: unknown place: Treasury
 the Trolak bridge,2,trolak,at,,3.89500,101.38300,2500,h,parse,
 the Trolak sector,2,trolak,near,,3.89500,101.38300,3000,h,parse,
 the Trolak-Slim River area,2,trolak,near,,3.89500,101.38300,3000,l,parse,extra words: slim sungei
+the U.K.,2,,,,,,,unresolved,unresolved,unresolved: unknown place: U.K.
 the Ulu Pandan Road,2,ulu_pandan,at,,1.32000,103.76000,2000,m,parse,
 the Ulu Pandan-Reformatory roads junction,2,ulu_pandan,between:ulu_pandan|reformatory_road,,1.32150,103.76500,2580,m,parse,midpoint of named places
 the Wireless Station,2,,,,,,,unresolved,unresolved,unresolved: unknown place: Wireless
 the Yen crossroads,2,,,,,,,unresolved,unresolved,unresolved: unknown place: Yen
 the Yen road,2,,,,,,,unresolved,unresolved,unresolved: unknown place: Yen
 the aerodrome and town of Kluang,2,kluang,at,,2.03000,103.32000,2500,h,parse,
+the aerodromes at Kota Bharu and Gong Kedah,2,kota_bharu,between:kota_bharu|gong_kedah,,5.96450,102.36300,24885,m,parse,midpoint of named places
 the air base,2,,,,,,,unresolved,unresolved,unresolved: no place named
 the airfield at Victoria Point,2,victoria_point,at,,9.98333,98.55000,5000,h,parse,
 the anchorage,2,,,,,,,unresolved,unresolved,unresolved: no place named
@@ -813,7 +844,6 @@ the forward area,2,,,,,,,unresolved,unresolved,unresolved: no place named
 the front,2,,,,,,,unresolved,unresolved,unresolved: no place named
 the general fine Kedai Lalat—Sungei Raja Gali,2,kedai_lalat,between:kedai_lalat|sungei_raja_gali,,6.14000,102.25500,9725,m,parse,midpoint of named places
 the general line MacRitchie Reservoir-Racecourse—Racecourse Village,2,macritchie_reservoir,along_road:macritchie_reservoir|racecourse,,1.33900,103.81050,5040,m,parse,midpoint of named places
-the general line S. Sayong Halt-S. Benut,2,sungei_segamat_halt,along_road:sungei_segamat_halt|sungei_benut,,1.74500,103.42000,40715,m,parse,midpoint of named places
 the general line Sungei Sayong Halt-Sungei Benut,2,sungei_segamat_halt,along_road:sungei_segamat_halt|sungei_benut,,1.74500,103.42000,40715,m,parse,midpoint of named places
 the high ground occupied by the Japanese,2,,,,,,,unresolved,unresolved,unresolved: no place named
 the high ground south of the Causeway,2,the_causeway,s_of,,1.43687,103.76400,4500,m,parse,direction without distance: point taken 3 km out
@@ -835,6 +865,7 @@ the naval base,2,naval_base,at,,1.46000,103.83000,4000,m,parse,
 the next most dangerous sector,2,,,,,,,unresolved,unresolved,unresolved: no place named
 the north bank of the Sungei Selangor,2,sungei_selangor,n_of,,3.39213,101.41000,4500,m,parse,direction without distance: point taken 3 km out
 the north coast,2,,,,,,,unresolved,unresolved,unresolved: no place named
+the north shore of Singapore Island,2,singapore_island,n_of,,1.37713,103.81000,20000,m,parse,direction without distance: point taken 3 km out
 the north-eastern exits of the town,2,,,,,,,unresolved,unresolved,unresolved: no place named
 the north-west coast of the island between Tanjong Buloh and Tanjong Murai,2,west_coast,between:west_coast|singapore_island|tanjong_murai,,2.09500,102.84000,407228,l,parse,midpoint of named places; also unknown: buloh
 the northern approach to the ferry,2,,,,,,,unresolved,unresolved,unresolved: no place named
@@ -904,6 +935,7 @@ within three miles of Dipang,2,dipang,near,,4.27000,101.19000,2000,l,parse,extra
 15th Brigade at Bidor,1,bidor,near,,4.11300,101.28500,500,l,parse,extra words: 15th brigade
 15th and 22nd Brigades,1,,,,,,,unresolved,unresolved,unresolved: unit/force name in a place slot
 18 Division Recce Battalion,1,,,,,,,unresolved,unresolved,unresolved: unit/force name in a place slot
+185 miles bearing 52 degrees from Kota Bahru,1,kota_bharu,near,253.1,6.13000,102.24000,203455,m,parse,"distance given, direction not"
 1he River Gerchang,1,,,,,,,unresolved,unresolved,unresolved: unknown place: Gerchang
 2 Surrey,1,,,,,,,unresolved,unresolved,unresolved: unknown place: Surrey
 2/1 Gurkha's A Company area,1,,,,,,,unresolved,unresolved,unresolved: unit/force name in a place slot
@@ -920,6 +952,8 @@ within three miles of Dipang,2,dipang,near,,4.27000,101.19000,2000,l,parse,extra
 22nd Australian Brigade’s positions,1,,,,,,,unresolved,unresolved,unresolved: unit/force name in a place slot
 22nd Brigade,1,,,,,,,unresolved,unresolved,unresolved: unit/force name in a place slot
 25-mile post,1,,,,,,,unresolved,unresolved,unresolved: no place named
+260 miles bearing 76 degrees from Kota Bahru,1,kota_bharu,near,355.7,6.13000,102.24000,285532,m,parse,"distance given, direction not"
+265 miles bearing 86 degrees from Kota Bahru,1,kota_bharu,near,362.5,6.13000,102.24000,291003,m,parse,"distance given, direction not"
 27th Australian Brigade at Yong Peng,1,yong_peng,near,,2.01000,103.06000,2000,l,parse,extra words: 27th australian brigade
 27th Brigade’s position covering Batu Anam,1,batu_anam,near,,2.58000,102.70600,3000,l,parse,extra words: 27th brigade covering
 293804,1,,,,,,,unresolved,unresolved,unresolved: no place named
@@ -933,7 +967,9 @@ within three miles of Dipang,2,dipang,near,,4.27000,101.19000,2000,l,parse,extra
 5 mile,1,,,,,,,unresolved,unresolved,unresolved: no place named
 5/2 Punjab,1,,,,,,,unresolved,unresolved,unresolved: unit/force name in a place slot
 5/2 Punjab area,1,,,,,,,unresolved,unresolved,unresolved: unit/force name in a place slot
+50 miles north of Singora,1,singora,n_of,68.4,7.81856,100.60000,21519,h,parse,
 584902,1,,,,,,,unresolved,unresolved,unresolved: no place named
+60 miles eastwards of Kuantan,1,kuantan,e_of,82.1,3.81000,104.06894,25622,h,parse,
 7 deg 20' North Latitude,1,,,,,,,unresolved,unresolved,unresolved: unknown place: Latitude
 7 degrees 35 minutes north 106 degrees 20 minutes east,1,,,,,,,unresolved,unresolved,unresolved: no place named
 700 yards of road immediately east of the River Gemencheh,1,gemencheh,e_of,0.6,2.59600,102.51476,1500,h,parse,
@@ -950,8 +986,10 @@ Alor Star on the Sungei Kedah,1,alor_star,near,,6.11833,100.36944,1500,m,parse,"
 Ama Keng village,1,ama_keng,at,,1.39000,103.68000,2500,h,parse,
 Ambon Island,1,,,,,,,unresolved,unresolved,unresolved: unknown place: Ambon
 Anak Bukit Station,1,anak_bukit,at,,6.18000,100.37700,1500,h,parse,
+Anambas,1,,,,,,,unresolved,unresolved,unresolved: unknown place: Anambas
 Ang Mo Kio village area,1,ang_mo_kio,at,,1.37000,103.84500,2000,h,parse,
 Ayer Bemban,1,,,,,,,unresolved,unresolved,unresolved: unknown place: Ayer Bemban
+Ayer Besar,1,,,,,,,unresolved,unresolved,unresolved: unknown place: Ayer Besar
 Ayer Kuning,1,ayer_kuning,at,,2.50600,102.49300,800,h,parse,
 "Ayer Kuning, the western side of Mount Ophir, and Jementah",1,ayer_kuning,near,,2.50600,102.49300,800,l,parse,"several places named; chose the most specific: Ayer Kuning, Mount Ophir, Jementah; extra words: western side"
 Ayer Raja road,1,,,,,,,unresolved,unresolved,unresolved: unknown place: Ayer Raja
@@ -975,15 +1013,19 @@ Bakri and Yong Peng,1,bakri,between:bakri|yong_peng,,2.01150,102.87000,23114,m,p
 Baling area some 9 miles west of Kroh,1,kroh,w_of,12.3,5.71200,100.88185,4693,m,parse,"several places named; chose the most specific: Baling, Kroh"
 Ballestier Road,1,ballestier_road,at,,1.32500,103.84500,1500,m,parse,
 Bandar Bahru,1,,,,,,,unresolved,unresolved,unresolved: unknown place: Bandar Bahru
+Bandoeng,1,bandon,at,,9.13972,99.33056,6500,l,fuzzy,fuzzy/OCR match to 'bandon'
 Banggi Island,1,,,,,,,unresolved,unresolved,unresolved: unknown place: Banggi
+Banka Straits,1,johore_strait,at,,1.45000,103.80000,15000,l,parse,also names (unknown): banka
 Battalion Headquarters,1,,,,,,,unresolved,unresolved,unresolved: unit/force name in a place slot
 Batu Anam and Buloh Kasap,1,batu_anam,between:batu_anam|buloh_kasap,,2.56550,102.73550,4252,m,parse,midpoint of named places
 Batu Anam-Jementah road,1,batu_anam,along_road:batu_anam|jementah,,2.51500,102.70300,8035,m,parse,midpoint of named places
 Batu Caves,1,batu_caves,at,,3.24000,101.68400,600,h,parse,
 Batu Caves area,1,batu_caves,near,,3.24000,101.68400,3000,h,parse,
 Batu Pekka and Kuala Ketil,1,batu_pekaka,between:batu_pekaka|kuala_ketil,,5.65000,100.67500,12210,m,parse,midpoint of named places
+Batu Phat,1,batu_pahat,at,,1.83200,102.94500,3000,l,fuzzy,fuzzy/OCR match to 'batu pahat'
 Batu Tie,1,,,,,,,unresolved,unresolved,unresolved: unknown place: Batu Tie
 Bedong and Sungei Lalang,1,bedong,between:bedong|sungei_lalang,,4.23000,101.21000,203532,m,parse,midpoint of named places
+Bekok,1,bekok,at,,2.30000,103.13333,2500,h,parse,
 Belait,1,,,,,,,unresolved,unresolved,unresolved: unknown place: Belait
 Belat,1,,,,,,,unresolved,unresolved,unresolved: unknown place: Belat
 Bentong,1,bentong,at,,3.52000,101.91000,1500,h,parse,
@@ -1002,6 +1044,7 @@ Bidor area,1,bidor,near,,4.11300,101.28500,3000,h,parse,
 Blakang Mati Island,1,blakang_mati,between:blakang_mati|singapore_island,,1.30000,103.81500,25587,m,parse,midpoint of named places
 Blanja front,1,blanja,at,,4.50800,100.90800,1000,h,parse,
 Bondamoer,1,,,,,,,unresolved,unresolved,unresolved: unknown place: Bondamoer
+Borneo,1,british_borneo,at,,5.00000,116.00000,400000,m,parse,
 Braddell Road,1,braddell_road,at,,1.34500,103.84000,1500,m,parse,
 Braddell road,1,braddell_road,at,,1.34500,103.84000,1500,m,parse,
 British Borneo,1,british_borneo,at,,5.00000,116.00000,400000,m,parse,
@@ -1017,9 +1060,12 @@ Bukit Belah and the ridge to its north,1,,,,,,,unresolved,unresolved,unresolved:
 Bukit Brown,1,bukit_brown,at,,1.34000,103.84000,1500,h,parse,
 Bukit Brown (8113),1,bukit_brown,at,,1.34000,103.84000,1500,h,parse,
 Bukit Brown area,1,bukit_brown,near,,1.34000,103.84000,1500,h,parse,
+Bukit Chunang,1,,,,,,,unresolved,unresolved,unresolved: unknown place: Bukit Chunang
+Bukit Churiang,1,,,,,,,unresolved,unresolved,unresolved: unknown place: Bukit Churiang
 Bukit Kayu Hitam,1,bukit_kayu_hitam,at,,6.50970,100.42040,2500,h,parse,
 Bukit Langkap,1,,,,,,,unresolved,unresolved,unresolved: unknown place: Bukit Langkap
 Bukit Mandai,1,mandai,at,,1.41167,103.78639,1800,h,parse,
+Bukit Martajam (near Butterworth),1,butterworth,near,,5.39417,100.36639,1500,l,parse,extra words: bukit martajam; also names (unknown): martajam
 Bukit Mertajam,1,bukit_mertajam,at,,5.36500,100.48500,1500,h,parse,
 Bukit Panjang feature,1,bukit_panjang,at,,1.38083,103.76250,1200,h,parse,
 Bukit Payong,1,bukit_payong,at,,1.95500,102.88000,1500,h,parse,
@@ -1040,9 +1086,11 @@ Buloh Kasap area,1,buloh_kasap,near,,2.55100,102.76500,3000,h,parse,
 Buloh Kasep,1,buloh_kasap,at,,2.55100,102.76500,2100,l,fuzzy,fuzzy/OCR match to 'buloh kasap'
 Buona Vista,1,buona_vista,at,,1.30700,103.79000,1500,m,parse,
 Buona Vista hill,1,buona_vista,at,,1.30700,103.79000,1500,m,parse,
+Butter worth,1,,,,,,,unresolved,unresolved,unresolved: unknown place: Butter
 Butterworth aerodrome,1,butterworth,at,,5.39417,100.36639,1500,h,parse,
 Butterworth air-field,1,butterworth,near,,5.39417,100.36639,1500,l,parse,extra words: air field
 Butterworth airfield,1,butterworth,at,,5.39417,100.36639,1500,h,parse,
+Butterworth as advanced landing ground,1,butterworth,near,,5.39417,100.36639,1500,l,parse,extra words: as advanced landing ground
 CAM-RANH Bay,1,cam_ranh_bay,at,,12.10000,109.20000,20000,m,parse,
 CAMRANA Bay,1,cam_ranh_bay,at,,12.10000,109.20000,20000,m,parse,
 CANTON,1,canton,at,,23.13000,113.26000,50000,m,parse,
@@ -1053,15 +1101,14 @@ Cape Cambodia,1,cape_cambodia,at,,8.62000,104.72000,20000,m,parse,
 Carpendale's sector,1,,,,,,,unresolved,unresolved,unresolved: unknown place: Carpendale's
 Cemetary Hill,1,,,,,,,unresolved,unresolved,unresolved: unknown place: Cemetary
 Central Johore,1,central_johore,at,,2.10000,103.20000,40000,m,parse,
-Central Malaya,1,malaya,at,,4.00000,102.00000,400000,l,parse,also names (unknown): central
 Central THAI,1,,,,,,,unresolved,unresolved,unresolved: unknown place: Central THAI
 Central and Northern SUMATRA,1,sumatra,n_of,,-0.47287,101.50000,400000,l,parse,direction without distance: point taken 3 km out
-Ceylon,1,ceylon,at,,7.90000,80.80000,300000,m,parse,
+Changi Jail,1,changi,at,,1.39000,103.99000,2500,l,parse,also names (unknown): jail
 Changlun Cross Roads,1,changlun,near,,6.43180,100.43000,1500,l,parse,extra words: cross roads; also names (unknown): cross roads
 Chenderiang Road,1,chenderiang,at,,4.26667,101.23333,3000,h,parse,
 Chenderoh Lake,1,chenderoh_lake,at,,4.98000,100.99000,5000,m,parse,
 Chinese cemetery area north of Braddell road,1,braddell_road,n_of,,1.37213,103.84000,4500,l,parse,direction without distance: point taken 3 km out
-Christmas Island,1,,,,,,,unresolved,unresolved,unresolved: unknown place: Christmas
+Chondong and Peringat,1,chondong,between:chondong|peringat,,6.01500,102.25000,12412,m,parse,midpoint of named places
 Cicely Estate,1,,,,,,,unresolved,unresolved,unresolved: unknown place: Cicely
 Ct. Jong,1,changkat_jong,at,,4.18200,101.00300,2000,h,parse,
 D Company area,1,,,,,,,unresolved,unresolved,unresolved: unit/force name in a place slot
@@ -1075,6 +1122,9 @@ Dungun,1,dungun,at,,4.76000,103.42000,2500,h,parse,
 Dutch JWest Borneo frontier,1,dutch_west_borneo,at,,0.00000,110.50000,300000,m,parse,
 Dutch West Borneo,1,dutch_west_borneo,at,,0.00000,110.50000,300000,m,parse,
 Dutch territory,1,dutch_west_borneo,at,,0.00000,110.50000,300000,m,parse,
+East Coast Sub-Area,1,east_coast,near,,4.00000,103.30000,150000,m,parse,extra word(s): sub
+East Johore,1,east_johore,at,,2.00000,103.70000,40000,m,parse,
+East Johore coast,1,east_johore,at,,2.00000,103.70000,40000,m,parse,
 Eastern area of SKUDAI,1,skudai,e_of,,1.53333,103.69363,4500,m,parse,"several places named; chose the most specific: Eastern Area, Skudai; direction without distance: point taken 3 km out"
 Eastern area of the plateau where the source of the river is,1,eastern_area,near,,1.37000,103.93000,8000,l,parse,extra words: where source sungei is
 Egypt,1,egypt,at,,26.00000,30.00000,1000000,m,parse,
@@ -1114,13 +1164,14 @@ Hill 75 north of Grave Hill,1,,,,,,,unresolved,unresolved,unresolved: numbered h
 Hill 90 and Hill 80,1,,,,,,,unresolved,unresolved,unresolved: numbered hill/point/pillbox: needs a map reference
 "Hillview Estate, on Jurong road",1,jurong,near,,1.34896,103.71936,2500,l,parse,extra words: hillview on; also names (unknown): hillview
 Holland road just south of Racecourse village,1,holland_road,near,,1.31100,103.79700,1500,l,parse,"several places named; chose the most specific: Holland Road, Racecourse; extra words: just south"
+Hong Kong,1,,,,,,,unresolved,unresolved,unresolved: unknown place: Hong Kong
 Humen in south China,1,,,,,,,unresolved,unresolved,unresolved: unknown place: Humen China
 ISKANDAR Bridge,1,,,,,,,unresolved,unresolved,unresolved: unknown place: ISKANDAR
-Indo-China,1,indo_china,at,,14.00000,105.00000,500000,m,parse,
 Irido-China,1,,,,,,,unresolved,unresolved,unresolved: unknown place: Irido-China
 Iskandar,1,,,,,,,unresolved,unresolved,unresolved: unknown place: Iskandar
 Iskandor,1,,,,,,,unresolved,unresolved,unresolved: unknown place: Iskandor
 JOHORE,1,johore,at,,2.05000,103.30000,60000,m,parse,
+Jabi,1,,,,,,,unresolved,unresolved,unresolved: unknown place: Jabi
 Jabor valley,1,jabor,at,,3.90000,103.35000,5000,m,parse,
 Japan,1,japan,at,,36.00000,138.00000,1000000,m,parse,
 Jarak,1,,,,,,,unresolved,unresolved,unresolved: unknown place: Jarak
@@ -1130,7 +1181,10 @@ Jementah,1,jementah,at,,2.45000,102.70000,800,h,parse,
 Jeram beach,1,jeram,at,,3.21900,101.32900,600,h,parse,
 Jerantut ferry,1,jerantut,at,,3.94000,102.36000,2000,h,parse,
 Johore Bahru line,1,johore_bahru,near,,1.46000,103.76000,3000,h,parse,
+Johore and Malacca,1,johore,between:johore|malacca,,2.12300,102.77400,119010,m,parse,midpoint of named places
 Johore area,1,johore,at,,2.05000,103.30000,60000,m,parse,
+Johore causeway,1,the_causeway,at,,1.46400,103.76400,300,h,parse,
+Johore coast between Muar and Batu Pahat,1,johore,between:johore|muar|batu_pahat,,1.97567,102.93767,101796,l,parse,midpoint of named places
 Johore/ Malacca area,1,malacca,at,,2.19600,102.24800,1500,h,parse,
 Jorak,1,jorak,at,,2.13000,102.66000,1500,h,parse,
 Jorak to the mouth of the river,1,jorak,near,,2.13000,102.66000,1500,l,parse,extra words: mouth river
@@ -1162,6 +1216,7 @@ KURO (TN-?),1,kroh,at,,5.71200,100.99300,1000,h,parse,
 KURUAN (TN-?),1,,,,,,,unresolved,unresolved,unresolved: unknown place: KURUAN TN-
 KURUMAN [sic?],1,,,,,,,unresolved,unresolved,unresolved: unknown place: KURUMAN
 Kahang aerodrome,1,kahang,at,,2.24000,103.53000,2500,h,parse,
+Kahang and Kluang aerodromes,1,kahang,between:kahang|kluang,,2.13500,103.42500,18506,m,parse,midpoint of named places
 Kalang Switch,1,kallang,at,,1.31083,103.86556,1500,l,parse,also names (unknown): switch
 Kallang airfield to Paya Lebar airstrip,1,kallang,between:kallang|paya_lebar,,1.33331,103.88203,4598,m,parse,midpoint of named places
 Kallang airfield-Paya Lebar airstrip,1,kallang,between:kallang|paya_lebar,,1.33331,103.88203,4598,m,parse,midpoint of named places
@@ -1175,7 +1230,6 @@ Kanthan Halt,1,kuantan,near,,3.81000,103.33000,3500,l,fuzzy,fuzzy/OCR match to '
 Kati (M.S. 8),1,,ms:8@ambiguous,,,,,unresolved,milestone,"unresolved: milestone < 55: Perak count N of Sungkai, KL count in Selangor, or another road; needs record context"
 Katong,1,,,,,,,unresolved,unresolved,unresolved: unknown place: Katong
 Ke. S. War,1,,,,,,,unresolved,unresolved,unresolved: unknown place: Ke. S. War
-Kedah,1,kedah,at,,6.12000,100.37000,40000,m,parse,
 Kedah operations,1,kedah,at,,6.12000,100.37000,40000,m,parse,
 Kedai Lalat and Peringat,1,kedai_lalat,between:kedai_lalat|peringat,,6.10000,102.24000,7111,m,parse,midpoint of named places
 Kedati River,1,,,,,,,unresolved,unresolved,unresolved: unknown place: Kedati
@@ -1194,16 +1248,22 @@ Kg. Sahum—Kampar —Tapah and Bidor,1,sahum,between:sahum|kampar|tapah|bidor,,
 Kg. Sauk (M.S. 13),1,,ms:13@ambiguous,,,,,unresolved,milestone,"unresolved: milestone < 55: Perak count N of Sungkai, KL count in Selangor, or another road; needs record context"
 Kiang,1,,,,,,,unresolved,unresolved,unresolved: unknown place: Kiang
 Klong Ngeh,1,khlaung_ngae,at,,6.69000,100.41000,3000,h,parse,
+Kluang Aerodrome,1,kluang,at,,2.03000,103.32000,1500,h,parse,
 Kluang aerodrome,1,kluang,at,,2.03000,103.32000,1500,h,parse,
 Kluang on the railway and Ayer Hitamon the trunk road,1,kluang,near,,2.03000,103.32000,1500,l,parse,extra words: on ayer hitamon trunk; also names (unknown): ayer hitamon
 Kluang-Ayer-Hitam area,1,kluang,near,,2.03000,103.32000,3000,l,parse,extra words: ayer hitam
+Kluang-Gemas-Batu Pahat,1,kluang,between:kluang|gemas|batu_pahat,,2.14733,102.95500,63710,l,parse,midpoint of named places
 Knoll 115,1,,,,,,,unresolved,unresolved,unresolved: unknown place: Knoll
 Kobah railway station,1,,,,,,,unresolved,unresolved,unresolved: unknown place: Kobah
 Koris,1,,,,,,,unresolved,unresolved,unresolved: unknown place: Koris
 Koris aerodrome,1,,,,,,,unresolved,unresolved,unresolved: unknown place: Koris
+Kota Bahru aerodrome boundary,1,kota_bharu,at,,6.13000,102.24000,2000,h,parse,
+Kota Bahru and Kuantan,1,kota_bharu,between:kota_bharu|kuantan,,4.97000,102.78500,144436,m,parse,midpoint of named places
+Kota Bahru area,1,kota_bharu,near,,6.13000,102.24000,3000,h,parse,
 Kota Bharu airfield,1,kota_bharu,at,,6.13000,102.24000,2000,h,parse,
 Kota Bharu railway station,1,kota_bharu,at,,6.13000,102.24000,2500,h,parse,
 Kota Ferry,1,,,,,,,unresolved,unresolved,unresolved: unknown place: Kota Ferry
+Kota Tingi,1,kota_tinggi,at,,1.73000,103.90000,3500,l,fuzzy,fuzzy/OCR match to 'kota tinggi'
 Kra Isthmus,1,kra_isthmus,at,,10.40000,99.00000,50000,m,parse,
 Kranji southwards,1,kranji,at,,1.42280,103.75040,1500,h,parse,
 Krariji,1,,,,,,,unresolved,unresolved,unresolved: unknown place: Krariji
@@ -1213,12 +1273,14 @@ Kuala Kemasin,1,kuala_kemasin,at,,2.00000,103.25000,8000,h,parse,
 Kuala Kenering,1,,,,,,,unresolved,unresolved,unresolved: unknown place: Kuala Kenering
 Kuala Lipis—Jerantut area,1,kuala_lipis,between:kuala_lipis|jerantut,,4.06217,102.20712,23728,m,parse,midpoint of named places
 Kuala Lumpur (Selangor),1,kuala_lumpur,between:kuala_lumpur|selangor,,3.22400,101.59750,53732,m,parse,midpoint of named places
+Kuala Lumpur aerodrome,1,kuala_lumpur,at,,3.14800,101.69500,2500,h,parse,
 Kuala Lumpur airfield,1,kuala_lumpur,at,,3.14800,101.69500,2500,h,parse,
 Kuala Lumpur and Port Swettenham aerodromes,1,kuala_lumpur,between:kuala_lumpur|port_swettenham,,3.07400,101.54350,20226,m,parse,midpoint of named places
 Kuala Pa’amat,1,,,,,,,unresolved,unresolved,unresolved: unknown place: Kuala Pa
 Kuala Pilah,1,kuala_pilah,at,,2.74000,102.25000,1500,h,parse,
 Kuala Selangor area,1,kuala_selangor,near,,3.34000,101.25200,3000,h,parse,
 Kuang,1,kuang,at,,3.26200,101.55300,500,h,parse,
+Kuantan River,1,sungei_kuantan,at,,3.81000,103.33000,3000,h,parse,
 Kuantan area,1,kuantan,at,,3.81000,103.33000,2000,h,parse,
 Kuantan river,1,sungei_kuantan,at,,3.81000,103.33000,3000,h,parse,
 Kudat,1,kudat,at,,6.88333,116.83333,5000,h,parse,
@@ -1229,17 +1291,21 @@ LABIS thru PEKUKKU (TN-?),1,labis,near,,2.39300,103.03600,800,l,parse,extra word
 LUALA LUMPUR,1,kuala_lumpur,at,,3.14800,101.69500,1000,h,parse,
 Labis area,1,labis,at,,2.39300,103.03600,800,h,parse,
 "Labis, south-east of Segamat",1,segamat,se_of,,2.48922,102.83147,4500,m,parse,"several places named; chose the most specific: Labis, Segamat; direction without distance: point taken 3 km out"
+Labis-Ayer Hitam,1,labis,between:labis|ayer_hitam,,2.15500,103.11400,29347,m,parse,midpoint of named places
 Labu area,1,labu,near,,2.73500,101.81500,3000,h,parse,
 Lahad Datu,1,lahad_datu,at,,5.03000,118.34000,5000,h,parse,
+Lahat,1,,,,,,,unresolved,unresolved,unresolved: unknown place: Lahat
+Lakon Roads,1,,,,,,,unresolved,unresolved,unresolved: unknown place: Lakon Roads
 Langgar on the right flank,1,langgar,near,,6.14000,100.42700,1500,l,parse,extra words: on right flank
 Langgong,1,lenggong,at,,5.06791,100.97233,2000,h,parse,
 Lenggong on the Grik Road,1,lenggong,near,,5.06791,100.97233,2000,m,parse,"several places named; chose the most specific: Lenggong, Grik; extra word(s): on"
+Lho'nga,1,,,,,,,unresolved,unresolved,unresolved: unknown place: Lho'nga
 Lima Blas Estate in Slim area,1,,,,,,,unresolved,unresolved,unresolved: unknown place: Lima Blas Slim
+Linggi River,1,,,,,,,unresolved,unresolved,unresolved: unknown place: Linggi
 Lombong,1,,,,,,,unresolved,unresolved,unresolved: unknown place: Lombong
 Loyang,1,loyang,at,,1.37000,103.97000,2500,h,parse,
 Lubin,1,,,,,,,unresolved,unresolved,unresolved: unknown place: Lubin
 Lubok Kiab air-field,1,,,,,,,unresolved,unresolved,unresolved: unknown place: Lubok Kiab
-Lutong,1,lutong,at,,4.47229,114.01086,5000,h,parse,
 M.S. 103,1,,ms:103@ocr,,,,,unresolved,milestone,unresolved: OCR garble: 3-digit milestone is N + a fraction (e.g. 414 = 41.5) or a different road's count; count unknown
 M.S. 132 on the Kodiang road,1,,ms:132@ocr,,,,,unresolved,milestone,unresolved: OCR garble: 3-digit milestone is N + a fraction (e.g. 414 = 41.5) or a different road's count; count unknown
 M.S. 18%,1,,ms:18@ambiguous,,,,,unresolved,milestone,"unresolved: milestone < 55: Perak count N of Sungkai, KL count in Selangor, or another road; needs record context"
@@ -1269,6 +1335,8 @@ MURON (TN-?),1,,,,,,,unresolved,unresolved,unresolved: unknown place: MURON TN-
 MacPherson Road to about one thousand yards west of Serangoon Road,1,serangoon,w_of,,1.35000,103.84304,4500,l,parse,direction without distance: point taken 3 km out
 Mako (Pescadores),1,,,,,,,unresolved,unresolved,unresolved: unknown place: Mako Pescadores
 Malacc a,1,,,,,,,unresolved,unresolved,unresolved: unknown place: Malacc
+Malacca and Johore north of line G. Besar-Labis-Semerah,1,labis,n_of,,2.42013,103.03600,4500,m,parse,"several places named; chose the most specific: Malacca, Johore, Labis; direction without distance: point taken 3 km out"
+Malakoff,1,,,,,,,unresolved,unresolved,unresolved: unknown place: Malakoff
 Malim Nawar ferry,1,malim_nawar,at,,4.35000,101.11667,1500,h,parse,
 Malim Nawar station,1,malim_nawar,at,,4.35000,101.11667,1500,h,parse,
 Manager’s House Hill,1,,,,,,,unresolved,unresolved,unresolved: unknown place: Manager House
@@ -1277,14 +1345,16 @@ Manggoi,1,,,,,,,unresolved,unresolved,unresolved: unknown place: Manggoi
 Manggoi (0675),1,,,,,,,unresolved,unresolved,unresolved: unknown place: Manggoi
 Manik Orai,1,,,,,,,unresolved,unresolved,unresolved: unknown place: Manik Orai
 Manor House and Oldham Hall,1,,,,,,,unresolved,unresolved,unresolved: unknown place: Manor House Oldham Hall
+Mantin Camp,1,mantin,at,,2.82900,101.91800,600,h,parse,
 Mantin Pass,1,mantin_pass,at,,2.78500,101.92200,1000,h,parse,
 Maran,1,maran,at,,3.58333,102.76667,2500,h,parse,
 Marar,1,,,,,,,unresolved,unresolved,unresolved: unknown place: Marar
 Melawi,1,,,,,,,unresolved,unresolved,unresolved: unknown place: Melawi
 Melor,1,,,,,,,unresolved,unresolved,unresolved: unknown place: Melor
-Mengkibol,1,mengkibol,at,,2.03000,103.32000,3000,h,parse,
-Mengkibol area,1,mengkibol,near,,2.03000,103.32000,3000,h,parse,
+Mengkibol,1,mengkibol,at,,2.00800,103.30000,2000,h,parse,
+Mengkibol area,1,mengkibol,near,,2.00800,103.30000,2000,h,parse,
 Mersing-Kluang-Ayer Hitam-Batu Pahat line,1,mersing,along_road:mersing|kluang_ayer_hitam|batu_pahat,,2.07733,103.34833,79246,l,parse,midpoint of named places
+Mersmg,1,,,,,,,unresolved,unresolved,unresolved: unknown place: Mersmg
 Milestofie 14 position,1,,,,,,,unresolved,unresolved,unresolved: unknown place: Milestofie
 Milestone 1 on the road to Sungei Lembing tin mines,1,,ms:1@other:lembing road,,,,,unresolved,milestone,"unresolved: milestone on another road: own count, not modelled"
 Milestone 10,1,,ms:10@ambiguous,,,,,unresolved,milestone,"unresolved: milestone < 55: Perak count N of Sungkai, KL count in Selangor, or another road; needs record context"
@@ -1323,13 +1393,13 @@ Milestone 424,1,,ms:42@ocr,,,,,unresolved,milestone,unresolved: OCR garble: 3-di
 Milestone 42},1,,ms:42@ambiguous,,,,,unresolved,milestone,"unresolved: milestone < 55: Perak count N of Sungkai, KL count in Selangor, or another road; needs record context"
 Milestone 48,1,,ms:48@ambiguous,,,,,unresolved,milestone,"unresolved: milestone < 55: Perak count N of Sungkai, KL count in Selangor, or another road; needs record context"
 Milestone 5,1,,ms:5@ambiguous,,,,,unresolved,milestone,"unresolved: milestone < 55: Perak count N of Sungkai, KL count in Selangor, or another road; needs record context"
-Milestone 55,1,ms_perak_55,ms:55@perak,,3.98055,101.31987,700,m,milestone,count assumed: >=55 can only be the Perak count (Ipoh)
+Milestone 55,1,ms_perak_55,ms:55@perak,,3.98225,101.31952,700,m,milestone,count assumed: >=55 can only be the Perak count (Ipoh)
 Milestone 6 on the main road,1,,ms:6@ambiguous,,,,,unresolved,milestone,"unresolved: milestone < 55: Perak count N of Sungkai, KL count in Selangor, or another road; needs record context"
-Milestone 60,1,ms_perak_60,ms:60@perak,,3.92231,101.34905,700,m,milestone,count assumed: >=55 can only be the Perak count (Ipoh)
-Milestone 61,1,ms_perak_61,ms:61@perak,,3.91224,101.35297,700,m,milestone,count assumed: >=55 can only be the Perak count (Ipoh)
+Milestone 60,1,ms_perak_60,ms:60@perak,,3.92075,101.34733,700,m,milestone,count assumed: >=55 can only be the Perak count (Ipoh)
+Milestone 61,1,ms_perak_61,ms:61@perak,,3.91238,101.35283,700,m,milestone,count assumed: >=55 can only be the Perak count (Ipoh)
 Milestone 614,1,,ms:61@ocr,,,,,unresolved,milestone,unresolved: OCR garble: 3-digit milestone is N + a fraction (e.g. 414 = 41.5) or a different road's count; count unknown
 Milestone 62 (three miles west of Gemas),1,gemas,w_of,4.8,2.58000,102.55684,2940,m,alias,"[fix01] Prasad 4914 (14 Jan): 2/30 Bn astride the main road at Milestone 62, three miles west of Gemas (Gemas-Tampin road count)"
-Milestone 78,1,ms_perak_78,ms:78@perak,,3.82737,101.48432,700,m,milestone,count assumed: >=55 can only be the Perak count (Ipoh)
+Milestone 78,1,ms_perak_78,ms:78@perak,,3.82983,101.48432,700,m,milestone,count assumed: >=55 can only be the Perak count (Ipoh)
 Milestone 8 on Johore Bahru-Kota Tinggi road,1,,ms:8@other:johore road,,,,,unresolved,milestone,"unresolved: milestone on another road: own count, not modelled"
 Milestone 8 on the Jurong Road,1,,ms:8@other:singapore the jurong,,,,,unresolved,milestone,unresolved: Singapore Island road: milestones count from the city; not modelled
 Milestone 9 on Kuantan-Maran road,1,,ms:9@other:kuantan road,,,,,unresolved,milestone,"unresolved: milestone on another road: own count, not modelled"
@@ -1338,30 +1408,42 @@ Milestone 9 on the main road,1,,ms:9@ambiguous,,,,,unresolved,milestone,"unresol
 Milestone 91,1,ms_perak_91,ms:91@perak,,3.68594,101.52071,700,m,milestone,count assumed: >=55 can only be the Perak count (Ipoh)
 Milestone g,1,,,,,,,unresolved,unresolved,unresolved: no place named
 Milestone g further south,1,,,,,,,unresolved,unresolved,unresolved: no place named
-Milestones 61 and 62,1,ms_perak_61,ms:61@perak,,3.91224,101.35297,700,m,milestone,count assumed: >=55 can only be the Perak count (Ipoh)
+Milestones 61 and 62,1,ms_perak_61,ms:61@perak,,3.91238,101.35283,700,m,milestone,count assumed: >=55 can only be the Perak count (Ipoh)
+Mingaladon,1,,,,,,,unresolved,unresolved,unresolved: unknown place: Mingaladon
 Morib-Sepang and Dingkil section,1,morib,between:morib|sepang,,2.72150,101.59400,18633,m,parse,midpoint of named places; also unknown: dingkil
 Muar and the Segamat areas,1,segamat,near,,2.50840,102.81240,600,m,parse,"several places named; chose the most specific: Muar, Segamat; extra word(s): areas"
 Muar to Jorak,1,muar,between:muar|jorak,,2.08750,102.61400,8461,m,parse,midpoint of named places
+Muar-Ayer Hitam,1,muar,between:muar|ayer_hitam,,1.98100,102.88000,36895,m,parse,midpoint of named places
+Muar-Batu Pahat road,1,muar,along_road:muar|batu_pahat,,1.93850,102.75650,25564,m,parse,midpoint of named places
+Muar-Gemas,1,muar,between:muar|gemas,,2.31250,102.58400,31297,m,parse,midpoint of named places
+Muar-Gemas area,1,muar,between:muar|gemas,,2.31250,102.58400,31297,m,parse,midpoint of named places
 Murai Point and the River Berih,1,tanjong_murai,near,,1.43500,103.71000,3000,l,parse,extra words: sungei berih; also names (unknown): berih
+N. Malaya,1,malaya,at,,4.00000,102.00000,400000,m,parse,
 NEE SOON Barracks,1,nee_soon,at,,1.40050,103.82700,1500,l,parse,also names (unknown): barracks
 NEESOON,1,nee_soon,at,,1.40050,103.82700,1500,h,parse,
-NIYOR,1,niyor,at,,2.18000,103.75000,4000,h,parse,
+NIYOR,1,niyor,at,,2.09500,103.28500,1000,h,parse,
 Nakhorn,1,nakhorn,at,,8.43639,99.96306,5000,h,parse,
 Nangka,1,,,,,,,unresolved,unresolved,unresolved: unknown place: Nangka
 Nearby air fields,1,,,,,,,unresolved,unresolved,unresolved: unknown place: Nearby
 Nee Soon Village,1,nee_soon,at,,1.40050,103.82700,1500,h,parse,
 Nee Soon road junction,1,nee_soon,at,,1.40050,103.82700,2500,h,parse,
 Nee Soon—Sembawang area,1,nee_soon,between:nee_soon|sembawang,,1.41275,103.82100,4016,m,parse,midpoint of named places
+Negri Sembilan,1,negri_sembilan,at,,2.72000,102.25000,30000,m,parse,
 Nibong Tebal,1,nibong_tebal,at,,5.16950,100.47850,2000,h,parse,
 No. 13 pill-box,1,,,,,,,unresolved,unresolved,unresolved: numbered hill/point/pillbox: needs a map reference
 Nomanton Camp,1,,,,,,,unresolved,unresolved,unresolved: unknown place: Nomanton
+North,1,,,,,,,unresolved,unresolved,unresolved: vague (no place)
 North Kedah,1,kedah,n_of,,6.14713,100.37000,40000,m,parse,direction without distance: point taken 3 km out
+North Malaya,1,malaya,n_of,,4.02713,102.00000,400000,m,parse,direction without distance: point taken 3 km out
+North Perak,1,perak,n_of,,4.62713,101.00000,50000,m,parse,direction without distance: point taken 3 km out
 North Western CANTON area,1,canton,at,,23.13000,113.26000,50000,m,parse,
 North of Kuala Kangsar and West of the Perak River,1,kuala_kangsar,n_of,,4.79380,100.93333,4500,m,parse,"several places named; chose the most specific: Kuala Kangsar, Perak River; direction without distance: point taken 3 km out"
 Northern Kedah,1,kedah,n_of,,6.14713,100.37000,40000,m,parse,direction without distance: point taken 3 km out
-Northern Malaya,1,northern_malaya,at,,5.50000,100.70000,100000,m,parse,
 Oakes ' sector,1,,,,,,,unresolved,unresolved,unresolved: unknown place: Oakes
 Operation MATADO R,1,,,,,,,unresolved,unresolved,unresolved: unknown place: Operation MATADO
+P.I,1,,,,,,,unresolved,unresolved,unresolved: unknown place: P.I
+P.I.,1,,,,,,,unresolved,unresolved,unresolved: unknown place: P.I.
+P.II,1,,,,,,,unresolved,unresolved,unresolved: unknown place: P.II
 PARIT SULONG Bridge,1,parit_sulong,at,,1.97500,102.88400,1000,h,parse,
 PATANI (TN-?),1,patani,at,,6.87000,101.25000,3000,h,parse,
 PATANNI,1,patani,at,,6.87000,101.25000,4500,l,fuzzy,fuzzy/OCR match to 'patani'
@@ -1370,6 +1452,8 @@ PONCHIYANBESSARU,1,,,,,,,unresolved,unresolved,unresolved: unknown place: PONCHI
 PORT BLAIR,1,port_blair,at,,11.66833,92.73778,5000,h,parse,
 Padang,1,,,,,,,unresolved,unresolved,unresolved: unknown place: Padang
 Padang Rengas,1,padang_rengas,at,,4.76667,100.85000,2000,h,parse,
+Pakanbaroe (Sumatra),1,sumatra,at,,-0.50000,101.50000,400000,l,parse,also names (unknown): pakanbaroe
+Pakenbaroe,1,,,,,,,unresolved,unresolved,unresolved: unknown place: Pakenbaroe
 Panchor,1,,,,,,,unresolved,unresolved,unresolved: unknown place: Panchor
 Pandan IV area,1,pandan,near,,1.31500,103.75000,2500,m,parse,extra word(s): iv
 Pangkor Island,1,pangkor,at,,4.22000,100.56000,5000,h,parse,
@@ -1377,6 +1461,7 @@ Pankalang Boen,1,,,,,,,unresolved,unresolved,unresolved: unknown place: Pankalan
 Parit Jawa on the coastal road,1,parit_jawa,near,,1.96000,102.66200,1500,l,parse,extra words: on coastal
 Parit Jawa village,1,parit_jawa,at,,1.96000,102.66200,1500,h,parse,
 Parit Lama,1,,,,,,,unresolved,unresolved,unresolved: unknown place: Parit Lama
+Parit Salong-Batu Pahat,1,batu_pahat,near,,1.83200,102.94500,1500,l,parse,extra words: parit salong; also names (unknown): parit
 Parit area,1,,,,,,,unresolved,unresolved,unresolved: unknown place: Parit
 Pasir Mas,1,pasir_mas,at,,6.03333,102.13333,2500,h,parse,
 Pasir Panjang III,1,pasir_panjang,at,,1.29000,103.79000,1500,l,parse,also names (unknown): iii
@@ -1388,6 +1473,7 @@ Pekan road junction,1,pekan,at,,3.50000,103.41667,2500,h,parse,
 Penawat,1,,,,,,,unresolved,unresolved,unresolved: unknown place: Penawat
 Pending,1,,,,,,,unresolved,unresolved,unresolved: unknown place: Pending
 Pengkalan Chepa,1,pengkalan_chepa,at,,6.16726,102.29221,2000,h,parse,
+Perlis,1,perlis,at,,6.45000,100.20000,15000,m,parse,
 Phuquok Island,1,,,,,,,unresolved,unresolved,unresolved: unknown place: Phuquok
 Pisang to Budi,1,,,,,,,unresolved,unresolved,unresolved: unknown place: Pisang Budi
 Point 105,1,,,,,,,unresolved,unresolved,unresolved: numbered hill/point/pillbox: needs a map reference
@@ -1421,6 +1507,7 @@ Pulau Lubin,1,pulau_ubin,at,,1.40500,103.96000,4500,l,fuzzy,fuzzy/OCR match to '
 Pulau Lubin Island,1,,,,,,,unresolved,unresolved,unresolved: unknown place: Pulau Lubin
 Pulau Sarimbun,1,sarimbun,at,,1.42000,103.69000,2000,h,parse,
 Pulau Tekong Besar,1,pulau_tekong,at,,1.41000,104.05000,4000,l,parse,also names (unknown): besar
+Pulo Obi,1,,,,,,,unresolved,unresolved,unresolved: unknown place: Pulo Obi
 Pusing and Batu Gajah,1,batu_gajah,near,,4.78333,101.06667,1500,l,parse,extra word(s): pusing; also names (unknown): pusing
 Quarry road,1,,,,,,,unresolved,unresolved,unresolved: unknown place: Quarry
 RAFFLES College,1,,,,,,,unresolved,unresolved,unresolved: unknown place: RAFFLES College
@@ -1431,10 +1518,12 @@ RENGITTO,1,rengit,at,,1.67700,103.13300,1200,h,parse,
 Race Course Village,1,racecourse,at,,1.33500,103.78800,1500,m,parse,
 Raffles Hill,1,,,,,,,unresolved,unresolved,unresolved: unknown place: Raffles
 Raub,1,raub,at,,3.79000,101.86000,1500,h,parse,
+Raub-Bentong,1,raub,between:raub|bentong,,3.65500,101.88500,16765,m,parse,midpoint of named places
 Reformatory Road south of Bukit Timah Village,1,bukit_timah,s_of,,1.30228,103.80208,4500,m,parse,"several places named; chose the most specific: Reformatory Road, Bukit Timah; direction without distance: point taken 3 km out"
 Rengam-Kluang area,1,rengam,between:rengam|kluang,,1.95500,103.35500,11202,m,parse,midpoint of named places
 Reserve Area,1,,,,,,,unresolved,unresolved,unresolved: unknown place: Reserve
 River Krian,1,sungei_krian,at,,5.16000,100.53000,5000,h,parse,
+River Perak,1,perak_river,at,,4.60000,100.90000,5000,h,parse,
 Road Kluang—Ayer Hitam—Yong Peng—Batu Pahat,1,kluang_ayer_hitam,along_road:kluang_ayer_hitam|yong_peng|batu_pahat,,1.93733,103.08833,31771,l,parse,midpoint of named places
 S. Balok,1,sungei_balok,at,,3.94000,103.38000,3000,h,parse,
 S. Bata,1,sungei_bata,at,,2.00000,103.80000,20000,m,parse,
@@ -1462,6 +1551,7 @@ SONG-KHLA,1,singora,at,,7.20000,100.60000,3000,h,parse,
 SUNGEI,1,,,,,,,unresolved,alias,unresolved: truncated: 'Sungei' with no name
 SURIGATEN (TN-?),1,,,,,,,unresolved,unresolved,unresolved: unknown place: SURIGATEN TN-
 Sabak,1,sabak,at,,6.21500,102.29000,3000,h,parse,
+"Sabang, Lho'nga, Medan Civil Aerodrome, Pakanbaroe, Padang, Palembang P.I, P.II",1,palembang,near,,-2.98611,104.75556,5000,l,parse,"several places named; chose the most specific: Medan, Palembang; extra words: sabang lho nga civil pakanbaroe padang; also names (unknown): sabang civil pakanbaroe"
 Sahum area,1,sahum,near,,4.30000,101.27000,3000,h,parse,
 Saigon Base,1,saigon,at,,10.77556,106.70194,5000,l,parse,also names (unknown): base
 Saktrang,1,,,,,,,unresolved,unresolved,unresolved: unknown place: Saktrang
@@ -1478,32 +1568,43 @@ Segamat-Muar,1,segamat,between:segamat|muar,,2.27670,102.69020,30622,m,parse,mid
 Segamat-Muar road near Jementah,1,segamat,at,,2.50840,102.81240,600,m,parse,"several places named; chose the most specific: Segamat, Muar, Jementah"
 Selangor area,1,selangor,at,,3.30000,101.50000,40000,m,parse,
 Seletar Reservoir,1,seletar_reservoir,at,,1.40000,103.80000,2500,m,parse,
+Sena and Miri Oil Fields,1,,,,,,,unresolved,unresolved,unresolved: unknown place: Sena Miri Oil Fields
 Sepang,1,sepang,at,,2.69000,101.74500,600,h,parse,
+Serangoon,1,serangoon,at,,1.35000,103.87000,2500,m,parse,
 Seremban Tampin,1,seremban,between:seremban|tampin,,2.60550,102.09000,22257,m,parse,midpoint of named places
+Seremban-Tampin-Gemas,1,seremban,between:seremban|tampin|gemas,,2.59700,102.26000,38916,l,parse,midpoint of named places
 Seremban—Port Dickson,1,seremban,between:seremban|port_dickson,,2.62750,101.87050,15156,m,parse,midpoint of named places
+Shanghai,1,shanghai,at,,31.23250,121.46917,50000,m,parse,
 Siam—Malaya border,1,siam,between:siam|malaya,,9.00000,101.50000,1058710,m,parse,midpoint of named places
 Simpang Pulai and Sentu,1,,,,,,,unresolved,unresolved,unresolved: unknown place: Simpang Pulai Sentu
 Singapore Base,1,singapore_fortress,at,,1.35000,103.81000,20000,m,parse,
 Singapore Civil Airport to inclusive Changi and also including Pengerang Area and Tekong Island,1,changi,near,,1.39000,103.99000,3000,l,parse,"several places named; chose the most specific: Singapore, Changi, Pengerang, Pulau Tekong; extra words: civil inclusive also including; also names (unknown): civil"
-Singapore Fortress,1,singapore_fortress,at,,1.35000,103.81000,20000,m,parse,
 Singapore Golf Course,1,singapore,near,,1.29000,103.85000,5000,l,parse,extra words: golf course; also names (unknown): golf course
 Singapore Harbour,1,singapore_harbour_board,at,,1.26500,103.83000,2500,m,parse,
 Singapore Strait,1,singapore,between:singapore|johore_strait,,1.37000,103.82500,24319,m,parse,midpoint of named places
+Singapore and Penang,1,singapore,between:singapore|penang,,3.35200,102.08950,309372,m,parse,midpoint of named places
+Singapore naval base,1,naval_base,at,,1.46000,103.83000,4000,m,parse,
 Singapore's radio broadcasting station,1,singapore,near,,1.29000,103.85000,5000,l,parse,extra words: radio broadcasting
+"Singapore, Kuala Lumpur, Ipoh, Penang",1,singapore,between:singapore|kuala_lumpur|ipoh|penang,,3.61225,101.74100,356662,l,parse,midpoint of named places
 Singkawang,1,singkawang,at,,0.90000,108.98333,5000,h,parse,
-Singora aerodrome,1,singora,at,,7.20000,100.60000,3000,h,parse,
 Singora and beyond ten miles from the coast,1,singora,near,,7.20000,100.60000,3000,l,parse,extra words: beyond ten miles
+Singora area and The Ledge position on the Patani Road,1,singora,near,,7.20000,100.60000,3000,m,parse,"several places named; chose the most specific: Singora, Ledge, Patani; extra word(s): on"
+Sinkawang,1,singkawang,at,,0.90000,108.98333,6500,l,fuzzy,fuzzy/OCR match to 'singkawang'
 Siput,1,,,,,,,unresolved,unresolved,unresolved: unknown place: Siput
 Skudai and Pontian Kechil,1,skudai,between:skudai|pontian_kechil,,1.50917,103.52833,17609,m,parse,midpoint of named places
 Sleep Valley,1,,,,,,,unresolved,unresolved,unresolved: unknown place: Sleep Valley
-Slim River Village,1,ms_perak_76,ms:76@perak,,3.84901,101.47917,700,m,alias,HIND 'Slim' village at the Slim River bridge (MS 76)
+Slim River Village,1,ms_perak_76,ms:76@perak,,3.85081,101.47599,700,m,alias,HIND 'Slim' village at the Slim River bridge (MS 76)
 Slim river position,1,g_slim_river_position,at,,3.84430,101.42810,5000,m,old_gaz,prototype gazetteer (ms_perak): MS 72 (Perak count from Ipoh); Slim River area (MS 68-77)
 Smgora,1,,,,,,,unresolved,unresolved,unresolved: unknown place: Smgora
+South China Sea,1,,,,,,,unresolved,unresolved,unresolved: unknown place: China Sea
 South Johore,1,south_johore,at,,1.80000,103.50000,35000,m,parse,
 South Johore up to and inclusive of the line Endau—G. Beremban—Kluang—Batu Pahat,1,kluang,s_of,,2.00287,103.32000,4500,l,parse,"several places named; chose the most specific: South Johore, Endau, Kluang, Batu Pahat; direction without distance: point taken 3 km out"
+South Perak,1,perak,s_of,,4.57287,101.00000,50000,m,parse,direction without distance: point taken 3 km out
 South THAILAND,1,siam,s_of,,13.97287,101.00000,500000,m,parse,direction without distance: point taken 3 km out
 South of Kuala Kangsar,1,kuala_kangsar,s_of,,4.73954,100.93333,4500,m,parse,direction without distance: point taken 3 km out
 South of Kuala Krai,1,kuala_krai,s_of,,5.50620,102.20000,4500,m,parse,direction without distance: point taken 3 km out
+Southern Johore up to line Endau-Kluang-Batu Pahat,1,kluang,s_of,,2.00287,103.32000,4500,m,parse,"several places named; chose the most specific: South Johore, Endau, Kluang, Batu Pahat; direction without distance: point taken 3 km out"
+Southern Malaya,1,malaya,s_of,,3.97287,102.00000,400000,m,parse,direction without distance: point taken 3 km out
 Southern THAILAND,1,siam,s_of,,13.97287,101.00000,500000,m,parse,direction without distance: point taken 3 km out
 St Patrick's College beyond the Kallang airport,1,kallang,near,,1.31083,103.86556,1500,l,parse,extra words: st patrick college beyond; also names (unknown): patrick college
 Sumatra and Java,1,sumatra,between:sumatra|java,,-3.35000,104.15000,832598,m,parse,midpoint of named places
@@ -1513,6 +1614,7 @@ Sungei Bajau creek,1,,,,,,,unresolved,unresolved,unresolved: unknown place: Sung
 Sungei Benut (milestone 48i ),1,,ms:48@ambiguous,,,,,unresolved,milestone,"unresolved: milestone < 55: Perak count N of Sungkai, KL count in Selangor, or another road; needs record context"
 Sungei Besut to exclusive Kuala Kemasin,1,besut,near,,5.83000,102.57000,3000,l,parse,"several places named; chose the most specific: Besut, Kuala Kemasin; extra words: sungei exclusive"
 Sungei Buloh,1,sungei_buloh,at,,3.20400,101.57500,600,h,parse,
+Sungei Kahang,1,kahang,at,,2.24000,103.53000,2000,h,parse,
 Sungei Kolok railway station,1,sungei_kolok,at,,6.03333,101.96667,2500,h,parse,
 Sungei Krian,1,sungei_krian,at,,5.16000,100.53000,5000,h,parse,
 Sungei Mati,1,,,,,,,unresolved,unresolved,unresolved: unknown place: Sungei Mati
@@ -1539,6 +1641,7 @@ Takoradi,1,,,,,,,unresolved,unresolved,unresolved: unknown place: Takoradi
 Tampia,1,g_tampia,at,,2.47800,102.23500,800,m,old_gaz,prototype gazetteer (hind): = Tampin; 'TUNGPIN'/'Tampia' = Tampin
 Tampin-Alor Gajah road,1,tampin,along_road:tampin|alor_gajah,,2.43550,102.22500,5454,m,parse,midpoint of named places
 Tampin-Alor Gajah-Malacca,1,tampin,between:tampin|alor_gajah|malacca,,2.35567,102.23267,19335,l,parse,midpoint of named places
+Tampin/Gemas,1,,,,,,,unresolved,unresolved,unresolved: unknown place: Tampin Gemas
 Tanah Merah,1,tanah_merah,at,,5.81000,102.15000,2000,h,parse,
 Tanglin area,1,tanglin,near,,1.30500,103.81500,1500,m,parse,
 Tanjong Gul,1,tanjong_gul,at,,1.31000,103.67000,2500,h,parse,
@@ -1548,15 +1651,15 @@ Tapah and Ayer Kuning,1,tapah,between:tapah|ayer_kuning,,3.35150,101.87750,11703
 Tapah area,1,tapah,near,,4.19700,101.26200,3000,h,parse,
 Tapah-Gameron Highlands road,1,tapah,near,,4.19700,101.26200,500,l,parse,extra words: gameron highlands; also names (unknown): highlands
 Tawau,1,tawau,at,,4.25833,117.89444,5000,h,parse,
-Tebrau,1,tebrau,at,,1.53333,103.75000,3000,h,parse,
 "Telok Datok, Morib, Batu Laut and Sepang",1,telok_datok,between:telok_datok|morib|batu_laut|sepang,,2.74075,101.53200,27321,l,parse,midpoint of named places
 Temelong,1,,,,,,,unresolved,unresolved,unresolved: unknown place: Temelong
 Temoh and Tapah,1,temoh,between:temoh|tapah,,4.26850,101.23600,9957,m,parse,midpoint of named places
 The Alexandra depot area,1,alexandra,near,,1.28700,103.80100,1200,m,parse,extra word(s): depot
-The Alor Star airfield,1,gong_kedah,at,,6.19000,100.38500,1500,h,parse,
+The Alor Star airfield,1,alor_star_aerodrome,at,,6.19000,100.38500,1500,h,parse,
 The Coastal sector from Fairy Point to Sungei Tampines,1,,,,,,,unresolved,unresolved,unresolved: unknown place: Coastal Fairy Sungei Tampines
 The Floating Dock,1,,,,,,,unresolved,unresolved,unresolved: unknown place: Floating Dock
 The Island of Pulau Bukum,1,pulau_bukum,at,,1.23000,103.77000,2000,m,parse,"several places named; chose the most specific: Singapore Island, Pulau Bukum"
+The Ledge position on the Kroh-Patani road,1,kroh,near,,5.71200,100.99300,3000,m,parse,"several places named; chose the most specific: Ledge, Kroh, Patani; extra word(s): on"
 The Main Reserve Dump of aircraft bombs,1,,,,,,,unresolved,unresolved,unresolved: unknown place: Main Reserve Dump
 The Pengerang area,1,pengerang,at,,1.36667,104.11667,5000,h,parse,
 The Singapore Town Area,1,singapore_town,near,,1.28500,103.85000,3000,h,parse,
@@ -1591,7 +1694,9 @@ Titi Karangan to Selama,1,titi_karangan,between:titi_karangan|selama,,5.36650,10
 Tokai,1,,,,,,,unresolved,unresolved,unresolved: unknown place: Tokai
 Tom Vincent's headquarters,1,,,,,,,unresolved,unresolved,unresolved: unit/force name in a place slot
 Tonjong Malim,1,tanjong_malim,at,,3.68600,101.52000,1900,l,fuzzy,fuzzy/OCR match to 'tanjong malim'
+Trengannu,1,trengganu,at,,4.80000,103.00000,51500,l,fuzzy,fuzzy/OCR match to 'trengganu'
 Trolak area,1,trolak,near,,3.89500,101.38300,3000,h,parse,
+Tuas,1,,,,,,,unresolved,unresolved,unresolved: unknown place: Tuas
 Tyersall Park area,1,tyersall,near,,1.31500,103.81300,1500,m,parse,
 Uhi Melintang near the mouth of the River Bernam,1,bernam_river,near,,3.70000,101.36000,5000,l,parse,extra words: uhi melintang mouth; also names (unknown): uhi melintang
 Ulu Pandan road,1,ulu_pandan,at,,1.32000,103.76000,2000,m,parse,
@@ -1605,15 +1710,19 @@ WILLIAM [sic?],1,,,,,,,unresolved,unresolved,unresolved: unknown place: WILLIAM
 Wai Soon Gardens,1,,,,,,,unresolved,unresolved,unresolved: unknown place: Wai Soon Gardens
 Wang Tengah-Lubok Pusang area,1,tengah,near,,1.38750,103.70833,2000,l,parse,extra words: wang lubok pusang; also names (unknown): wang pusang
 West Bukit Timah,1,bukit_timah,w_of,,1.32941,103.77512,4500,m,parse,direction without distance: point taken 3 km out
+West coast,1,west_coast,at,,3.50000,101.00000,150000,m,parse,
 West of River Muar,1,sungei_muar,w_of,,2.07000,102.56303,6000,m,parse,direction without distance: point taken 3 km out
 West of River Muar localities,1,sungei_muar,w_of,,2.07000,102.56303,6000,m,parse,direction without distance: point taken 3 km out
 Wireless Telegraph Hill,1,,,,,,,unresolved,unresolved,unresolved: unknown place: Wireless Telegraph
+Woodlands,1,woodlands,at,,1.43627,103.78671,2500,h,parse,
+"Woodlands North, Singapore",1,woodlands,near,,1.43627,103.78671,2500,m,parse,"several places named; chose the most specific: Woodlands, Singapore; extra word(s): north"
 Woodlands to the Sungei Mandai,1,mandai,near,,1.41167,103.78639,1800,m,parse,"several places named; chose the most specific: Woodlands, Mandai; extra word(s): sungei"
 Woodleigh cross-roads to (inclusive) Double Road,1,woodleigh,near,,1.34000,103.87500,1500,l,parse,extra words: cross roads inclusive double; also names (unknown): double
 YARA (TN-?),1,yala,at,,6.54000,101.28000,3000,h,parse,
 YONPEN (TN-?),1,yong_peng,at,,2.01000,103.06000,2000,h,parse,
 Yaiping,1,taiping,at,,4.85000,100.74000,3000,l,fuzzy,fuzzy/OCR match to 'taiping'
 Yong Peng and Batu Pahat,1,yong_peng,between:yong_peng|batu_pahat,,1.92100,103.00250,13780,m,parse,midpoint of named places
+Yong Peng area,1,yong_peng,at,,2.01000,103.06000,2000,h,parse,
 Yong Peng cross-roads,1,yong_peng,near,,2.01000,103.06000,2000,l,parse,extra words: cross roads
 Yong Peng-Ayer Hitam-Kluang area,1,yong_peng,between:yong_peng|ayer_hitam|kluang,,1.98567,103.19067,17194,l,parse,midpoint of named places
 a Japanese road-block about two miles forward of the battalion 's position,1,,,,,,,unresolved,unresolved,unresolved: unit/force name in a place slot
@@ -1623,7 +1732,7 @@ a bridge over the Muda at Batu Pekaka,1,batu_pekaka,near,,5.70000,100.70000,6000
 a bridgehead covering the Iskandar bridge,1,,,,,,,unresolved,unresolved,unresolved: unknown place: Iskandar
 a bridgehead over the river at Blanja,1,blanja,near,,4.50800,100.90800,1000,l,parse,extra words: bridgehead over sungei
 a check position about a mile south of Trolak,1,trolak,s_of,1.4,3.88263,101.38300,1410,h,parse,
-a check position at Milestone 65,1,ms_perak_65,ms:65@perak,,3.87710,101.38750,700,m,milestone,count assumed: >=55 can only be the Perak count (Ipoh)
+a check position at Milestone 65,1,ms_perak_65,ms:65@perak,,3.87627,101.38750,700,m,milestone,count assumed: >=55 can only be the Perak count (Ipoh)
 a circuitous route on the left flank,1,,,,,,,unresolved,unresolved,unresolved: no place named
 a covering position at Sungkai,1,sungkai,near,,3.99500,101.31000,3000,m,parse,extra word(s): covering
 a creek near the 439#-mile position on the railway line,1,,,,,,,unresolved,unresolved,unresolved: no place named
@@ -1837,10 +1946,13 @@ across the country to the railway line and then along it,1,,,,,,,unresolved,unre
 across the frontier towards Singora,1,singora,near,,7.20000,100.60000,3000,l,parse,extra words: across frontier towards
 across the road and through the jungle,1,,,,,,,unresolved,unresolved,unresolved: no place named
 aerodromes in Malaya,1,malaya,near,,4.00000,102.00000,400000,m,parse,extra word(s): aerodromes
+aerodromes in Sumatra,1,sumatra,near,,-0.50000,101.50000,400000,m,parse,extra word(s): aerodromes
+aerodromes on Singapore Island,1,singapore_island,near,,1.35000,103.81000,20000,l,parse,extra words: aerodromes on
 ahead of its positions,1,,,,,,,unresolved,unresolved,unresolved: no place named
 air bases,1,,,,,,,unresolved,unresolved,unresolved: no place named
 airfields in north-west Malaya,1,malaya,nw_of,,4.01918,101.98090,400000,m,parse,direction without distance: point taken 3 km out
 airfields in the neighbourhood of Saigon,1,saigon,near,,10.77556,106.70194,5000,m,parse,extra word(s): airfields
+airfields on the mainland to the southward,1,,,,,,,unresolved,unresolved,unresolved: no place named
 airstrip to Braddell road one mile west of Woodleigh,1,braddell_road,near,,1.34500,103.84000,1500,l,parse,"several places named; chose the most specific: Braddell Road, Woodleigh; extra words: airstrip one mile west"
 all bottle-necks,1,,,,,,,unresolved,unresolved,unresolved: no place named
 all bridges,1,,,,,,,unresolved,unresolved,unresolved: no place named
@@ -1866,6 +1978,7 @@ an area west of BAKURI (TN-?),1,bakri,w_of,,2.01300,102.65303,4500,m,parse,direc
 an area with Tanglin Barracks as its centre,1,tanglin,near,,1.30500,103.81500,1500,l,parse,extra words: with as its centre
 "an eastward position, nearer Batu Anam",1,batu_anam,e_of,,2.58000,102.73298,4500,m,parse,direction without distance: point taken 3 km out
 an estate road branching from the trunk road,1,,,,,,,unresolved,unresolved,unresolved: no place named
+an inner position,1,,,,,,,unresolved,unresolved,unresolved: no place named
 an intermediate point,1,,,,,,,unresolved,unresolved,unresolved: no place named
 an open saucer-shaped depression,1,,,,,,,unresolved,unresolved,unresolved: no place named
 an outpost position at Asun,1,asun,near,,6.31500,100.43800,3000,m,parse,extra word(s): outpost
@@ -1879,6 +1992,7 @@ another and stronger block,1,,,,,,,unresolved,unresolved,unresolved: no place na
 approaching,1,,,,,,,unresolved,unresolved,unresolved: no place named
 approximately 150 miles S.E. of Pt. Camo (South Indo-China),1,indo_china,se_of,205.2,12.68783,106.34328,500000,l,parse,
 approximately 8 degrees north 106 degrees east,1,,,,,,,unresolved,unresolved,unresolved: no place named
+area 165 miles away,1,,,,,,,unresolved,unresolved,unresolved: no place named
 area Hill 110 near Milestone 11 on the Nee Soon—Naval Base road,1,,ms:11@other:singapore naval base,,,,,unresolved,milestone,unresolved: Singapore Island road: milestones count from the city; not modelled
 astride Buona Vista road west of Tanglin Halt,1,buona_vista,near,,1.30700,103.79000,1500,l,parse,"several places named; chose the most specific: Buona Vista, Tanglin; extra words: astride west"
 astride the Choa Chu Kang road,1,choa_chu_kang,near,,1.38333,103.75000,2000,m,parse,extra word(s): astride
@@ -1954,8 +2068,10 @@ covering positions in depth along the main road from Gopeng to Dipang,1,gopeng,a
 demolished bridge at S. Siput,1,sungei_siput,near,,4.82000,101.07000,2500,m,parse,extra word(s): demolished
 division,1,,,,,,,unresolved,unresolved,unresolved: unit/force name in a place slot
 east and west coasts of Johore south of the road Mersing—Kluang—Batu Pahat,1,mersing,e_of,,2.43000,103.86697,4500,m,parse,"several places named; chose the most specific: Johore, Mersing, Kluang, Batu Pahat; direction without distance: point taken 3 km out"
+east coast,1,east_coast,at,,4.00000,103.30000,150000,m,parse,
 east of Tioman Island,1,,,,,,,unresolved,unresolved,unresolved: unknown place: Tioman
 east of the Jurong river,1,sungei_jurong,e_of,,1.31500,103.73696,4500,m,parse,direction without distance: point taken 3 km out
+east of the Kelantan River,1,kelantan,e_of,,5.30000,102.02707,50000,m,parse,direction without distance: point taken 3 km out
 east of the Race Course,1,racecourse,e_of,,1.33500,103.81496,4500,m,parse,direction without distance: point taken 3 km out
 east of the River Perak,1,perak_river,e_of,,4.60000,100.92704,5000,m,parse,direction without distance: point taken 3 km out
 east of the Singora Road,1,singora,e_of,,7.20000,100.62716,4500,m,parse,direction without distance: point taken 3 km out
@@ -1978,6 +2094,7 @@ every inch of ground,1,,,,,,,unresolved,unresolved,unresolved: no place named
 forward airfields in Kedah and Kelantan States,1,kedah,between:kedah|kelantan,,5.71000,101.18500,151071,m,parse,midpoint of named places; also unknown: states
 forward of Anderson ' s company,1,,,,,,,unresolved,unresolved,unresolved: unit/force name in a place slot
 forward zones,1,,,,,,,unresolved,unresolved,unresolved: no place named
+four aerodromes in Malaya,1,malaya,near,,4.00000,102.00000,400000,l,parse,extra words: four aerodromes
 four miles west of the town,1,,,,,,,unresolved,unresolved,unresolved: no place named
 from Bakri,1,bakri,at,,2.01300,102.68000,1000,h,parse,
 from Parit Jawa,1,parit_jawa,at,,1.96000,102.66200,1500,h,parse,
@@ -2019,7 +2136,7 @@ its anchorage at Phuquoc Island,1,,,,,,,unresolved,unresolved,unresolved: unknow
 its assembly areas for ‘Matador’,1,,,,,,,unresolved,unresolved,unresolved: unknown place: Matador
 its battalion west of the causeway,1,the_causeway,w_of,,1.46400,103.73704,4500,m,parse,direction without distance: point taken 3 km out
 "its camp near Milestone 10, on Craigielea Estate",1,,ms:10@ambiguous,,,,,unresolved,milestone,"unresolved: milestone < 55: Perak count N of Sungkai, KL count in Selangor, or another road; needs record context"
-its check position at Milestone 65,1,ms_perak_65,ms:65@perak,,3.87710,101.38750,700,m,milestone,count assumed: >=55 can only be the Perak count (Ipoh)
+its check position at Milestone 65,1,ms_perak_65,ms:65@perak,,3.87627,101.38750,700,m,milestone,count assumed: >=55 can only be the Perak count (Ipoh)
 its covering position at Sungkai,1,sungkai,near,,3.99500,101.31000,3000,l,parse,extra words: its covering
 its defensive position astride the road junction at Jitra,1,jitra,near,,6.26400,100.42500,3000,l,parse,extra words: its defensive astride
 its exposed outpost position,1,,,,,,,unresolved,unresolved,unresolved: no place named
@@ -2046,11 +2163,12 @@ its sector,1,,,,,,,unresolved,unresolved,unresolved: no place named
 its sector on the north-east coast of the Island,1,singapore_island,ne_of,,1.36918,103.82906,20000,m,parse,"several places named; chose the most specific: East Coast, Singapore Island; direction without distance: point taken 3 km out"
 junctionof Farrer road and Holland road to the railway north of Tanglin Halt,1,farrer_road,near,,1.31700,103.80700,1500,l,parse,"several places named; chose the most specific: Farrer Road, Holland Road, Tanglin; extra words: junctionof north"
 just north of Gnk,1,,,,,,,unresolved,unresolved,unresolved: unknown place: Gnk
-just north of Milestone 61,1,ms_perak_61,ms:61@perak,,3.91224,101.35297,700,m,milestone,count assumed: >=55 can only be the Perak count (Ipoh)
-just north of Milestone 62,1,ms_perak_62,ms:62@perak,,3.90210,101.36176,700,m,milestone,count assumed: >=55 can only be the Perak count (Ipoh)
+just north of Milestone 61,1,ms_perak_61,ms:61@perak,,3.91238,101.35283,700,m,milestone,count assumed: >=55 can only be the Perak count (Ipoh)
+just north of Milestone 62,1,ms_perak_62,ms:62@perak,,3.90210,101.36106,700,m,milestone,count assumed: >=55 can only be the Perak count (Ipoh)
 just south of the town,1,,,,,,,unresolved,unresolved,unresolved: no place named
 just west of the Causeway,1,the_causeway,w_of,,1.46400,103.73704,4500,m,parse,direction without distance: point taken 3 km out
 key points on the railway,1,,,,,,,unresolved,unresolved,unresolved: no place named
+landing north of Kuantan,1,kuantan,n_of,,3.83713,103.33000,4500,m,parse,direction without distance: point taken 3 km out
 lat 7°52' N and long 102°53' E,1,,,,,,,unresolved,unresolved,unresolved: no place named
 less than a mile north of Dipang,1,dipang,n_of,1.4,4.28237,101.19000,2000,h,parse,
 line Sedenak road mile 32,1,sedenak,near,,1.66000,103.59000,3000,l,parse,extra words: mile 32
@@ -2074,7 +2192,6 @@ near Port Swettenham,1,port_swettenham,near,,3.00000,101.39200,1500,h,parse,
 near S. Siput,1,sungei_siput,near,,4.82000,101.07000,1500,h,parse,
 near Singora,1,singora,near,,7.20000,100.60000,3000,h,parse,
 near the aerodrome area,1,,,,,,,unresolved,unresolved,unresolved: no place named
-near the frontier,1,,,,,,,unresolved,unresolved,unresolved: no place named
 near the lighthouse five miles southwest of Batu Pahat town,1,batu_pahat,sw_of,6.8,1.78826,102.90153,3051,h,parse,
 near the shoreline,1,,,,,,,unresolved,unresolved,unresolved: no place named
 near where the Kranji road met the trunk road,1,kranji,near,,1.42280,103.75040,1500,l,parse,extra words: where met trunk
@@ -2094,12 +2211,14 @@ north of Ipoh,1,ipoh,n_of,,4.62413,101.09000,4500,m,parse,direction without dist
 north of Jitra,1,jitra,n_of,,6.29113,100.42500,4500,m,parse,direction without distance: point taken 3 km out
 north of Kapar,1,kapar,n_of,,3.16413,101.36000,4500,m,parse,direction without distance: point taken 3 km out
 north of Ketereh,1,ketereh,n_of,,5.97713,102.25000,4500,m,parse,direction without distance: point taken 3 km out
+north of Kuantan,1,kuantan,n_of,,3.83713,103.33000,4500,m,parse,direction without distance: point taken 3 km out
 north of Singora,1,singora,n_of,,7.22713,100.60000,4500,m,parse,direction without distance: point taken 3 km out
 north of Sumpitan,1,,,,,,,unresolved,unresolved,unresolved: unknown place: Sumpitan
 north of Tapah,1,tapah,n_of,,4.22413,101.26200,4500,m,parse,direction without distance: point taken 3 km out
 north of a line East and West through railway MS 435,1,,ms:435@railway,,,,,unresolved,milestone,"unresolved: railway milepost, Prai count (Sedenak = MP 437); not modelled"
 north of the Bukit Timah Road,1,bukit_timah,n_of,,1.35654,103.80208,4500,m,parse,direction without distance: point taken 3 km out
 north of the Kranji road,1,kranji,n_of,,1.44993,103.75040,4500,m,parse,direction without distance: point taken 3 km out
+north of the Perak River,1,perak_river,n_of,,4.62713,100.90000,5000,m,parse,direction without distance: point taken 3 km out
 north of the junction of the Reformatory and Ulu Pandan roads,1,reformatory_road,between:reformatory_road|ulu_pandan,,1.32150,103.76500,2580,m,parse,midpoint of named places
 north of the road,1,,,,,,,unresolved,unresolved,unresolved: no place named
 north western frontier of Johore,1,johore,nw_of,,2.06918,103.28093,60000,m,parse,direction without distance: point taken 3 km out
@@ -2107,6 +2226,7 @@ north-east of Betong,1,betong,ne_of,,5.79218,101.09015,4500,m,parse,direction wi
 "north-west Johore, principally along the line Batu Anam-Muar",1,batu_anam,nw_of,,2.59918,102.68692,4500,m,parse,"several places named; chose the most specific: North-West Johore, Batu Anam, Muar; direction without distance: point taken 3 km out"
 northeastern British Malaya,1,malaya,ne_of,,4.01918,102.01910,400000,m,parse,direction without distance: point taken 3 km out
 northern Johore,1,johore,n_of,,2.07713,103.30000,60000,m,parse,direction without distance: point taken 3 km out
+northern Malaya,1,northern_malaya,at,,5.50000,100.70000,100000,m,parse,
 numbers 13 and 14 pill-boxes,1,,,,,,,unresolved,unresolved,unresolved: no place named
 off Kota Bharu,1,kota_bharu,at,,6.13000,102.24000,2000,h,parse,
 off Patani,1,patani,at,,6.87000,101.25000,3000,h,parse,
@@ -2125,6 +2245,7 @@ positions between Milestone 9 and Milestone 84 on the Jurong Road,1,,ms:9@other:
 positions commencing from a forward point near Pandan-Holland Roads junction to Hill 115,1,pandan,near,,1.31500,103.75000,2500,l,parse,extra words: commencing forward point holland roads 115; also names (unknown): roads
 positions covering Bukit Panjang Village and Bukit Panjang,1,bukit_panjang,near,,1.38083,103.76250,3000,m,parse,"several places named; chose the most specific: Bukit Panjang, Bukit Panjang; extra word(s): covering"
 positions covering Kluang and Ayer Hitam,1,kluang,between:kluang|ayer_hitam,,1.97350,103.25600,10989,m,parse,midpoint of named places
+positions covering Kluang and Ayer Hitam including Batu Pahat,1,kluang,near,,2.03000,103.32000,3000,l,parse,"several places named; chose the most specific: Kluang, Ayer Hitam, Batu Pahat; extra words: covering including"
 positions covering Port Dickson,1,port_dickson,near,,2.52200,101.79600,3000,m,parse,extra word(s): covering
 positions covering the Peirce and MacRitchie Reservoirs,1,peirce_reservoir,near,,1.36000,103.82500,2000,l,parse,extra words: covering macritchie reservoirs; also names (unknown): macritchie reservoirs
 positions covering the Racecourse and Racecourse village,1,racecourse,near,,1.33500,103.78800,1500,m,parse,"several places named; chose the most specific: Racecourse, Racecourse; extra word(s): covering"
@@ -2144,6 +2265,7 @@ railway to the Siamese frontier,1,,,,,,,unresolved,unresolved,unresolved: unknow
 reinforcement camps,1,,,,,,,unresolved,unresolved,unresolved: no place named
 right sector,1,,,,,,,unresolved,unresolved,unresolved: no place named
 rivers and the Strait,1,johore_strait,near,,1.45000,103.80000,15000,m,parse,extra word(s): rivers
+road and rail,1,,,,,,,unresolved,unresolved,unresolved: no place named
 road and railway and to Kedah Peak,1,kedah,near,,6.12000,100.37000,40000,l,parse,extra word(s): peak; also names (unknown): peak
 road blocks,1,,,,,,,unresolved,unresolved,unresolved: no place named
 road-blocks,1,,,,,,,unresolved,unresolved,unresolved: no place named
@@ -2246,9 +2368,9 @@ the Alexandra military hospital,1,alexandra,near,,1.28700,103.80100,1200,l,parse
 the Alkaff Garden area,1,,,,,,,unresolved,unresolved,unresolved: unknown place: Alkaff Garden
 the Alor Changlun Canal railway bridge,1,changlun,near,,6.43180,100.43000,2500,l,parse,extra words: alor canal; also names (unknown): alor canal
 the Alor Gajah area,1,alor_gajah,near,,2.39300,102.21500,3000,h,parse,
-the Alor Star aerodrome area,1,gong_kedah,near,,6.19000,100.38500,1500,h,parse,
+the Alor Star aerodrome area,1,alor_star_aerodrome,at,,6.19000,100.38500,1500,h,parse,
 the Alor Star air-field,1,alor_star,near,,6.11833,100.36944,1500,l,parse,extra words: air field
-the Alor Star airfield,1,gong_kedah,at,,6.19000,100.38500,1500,h,parse,
+the Alor Star airfield,1,alor_star_aerodrome,at,,6.19000,100.38500,1500,h,parse,
 the Alor Star road,1,alor_star,at,,6.11833,100.36944,1500,h,parse,
 the Alor Star-Sungei Patani area,1,alor_star,between:alor_star|sungei_patani,,5.88417,100.43472,28520,m,parse,midpoint of named places
 the Alor Star—Sungei Patani area,1,alor_star,between:alor_star|sungei_patani,,5.88417,100.43472,28520,m,parse,midpoint of named places
@@ -2336,7 +2458,7 @@ the Cho a Chu Kang road,1,,,,,,,unresolved,unresolved,unresolved: unknown place:
 the Cicely Estate,1,,,,,,,unresolved,unresolved,unresolved: unknown place: Cicely
 the Cicely Estate road,1,,,,,,,unresolved,unresolved,unresolved: unknown place: Cicely
 the Civil Airport at Kallang,1,kallang,near,,1.31083,103.86556,1500,l,parse,extra word(s): civil; also names (unknown): civil
-the Cluny Estate,1,ms_perak_73,ms:73@perak,,3.84483,101.43481,700,m,alias,Kirby Map 16: Cluny Estate at MS 73 (Slim River sector)
+the Cluny Estate,1,ms_perak_73,ms:73@perak,,3.84867,101.43694,700,m,alias,Kirby Map 16: Cluny Estate at MS 73 (Slim River sector)
 the Cluny Rubber Estate between Kampong Slim and the Slim River Bridge,1,slim_river_bridge,near,,3.85080,101.48000,2500,l,parse,extra words: cluny rubber kampong slim; also names (unknown): cluny rubber
 the Coast Road,1,,,,,,,unresolved,unresolved,unresolved: generic feature (needs record context)
 the Command Reserve,1,,,,,,,unresolved,unresolved,unresolved: unit/force name in a place slot
@@ -2344,6 +2466,7 @@ the Copse,1,,,,,,,unresolved,unresolved,unresolved: unknown place: Copse
 the Defile,1,,,,,,,unresolved,unresolved,unresolved: vague (no place)
 the Defile positions,1,,,,,,,unresolved,unresolved,unresolved: unknown place: Defile
 the Detachment,1,,,,,,,unresolved,unresolved,unresolved: unit/force name in a place slot
+the Dutch,1,,,,,,,unresolved,unresolved,unresolved: unknown place: Dutch
 the ENDAU or MERSIAN [?] area,1,endau,near,,2.65000,103.62000,3000,l,parse,extra words: or mersian; also names (unknown): mersian
 the East Coast,1,east_coast,at,,4.00000,103.30000,150000,m,parse,
 the East area,1,,,,,,,unresolved,unresolved,unresolved: no place named
@@ -2418,7 +2541,7 @@ the KAJIAN area,1,g_the_kajian_area,at,,2.99300,101.78900,1500,m,old_gaz,prototy
 the KAMPAR and MALIN routes,1,kampar,near,,4.31278,101.15325,1500,l,parse,extra words: malin routes; also names (unknown): malin
 the KAWAMURA Unit,1,,,,,,,unresolved,unresolved,unresolved: unknown place: KAWAMURA Unit
 the KEDAH plain,1,kedah,at,,6.12000,100.37000,40000,m,parse,
-the KEPARA-BATAS airfield,1,gong_kedah,at,,6.19000,100.38500,1500,m,alias,"JM-54 KEPARA-BATAS airfield (11th Inf Regt 13 Dec) = Kepala Batas aerodrome N of Alor Star (HIND aerodrome label beside Kepala Batas, Kedah)"
+the KEPARA-BATAS airfield,1,alor_star_aerodrome,at,,6.19000,100.38500,1500,m,alias,"JM-54 KEPARA-BATAS airfield (11th Inf Regt 13 Dec) = Kepala Batas aerodrome N of Alor Star (HIND aerodrome label beside Kepala Batas, Kedah)"
 the KEPPELU Barracks area,1,,,,,,,unresolved,unresolved,unresolved: unknown place: KEPPELU Barracks
 the KINTA River,1,sungei_kinta,at,,4.48000,101.02000,6000,h,parse,
 the KINTA River area,1,sungei_kinta,at,,4.48000,101.02000,6000,h,parse,
@@ -2476,6 +2599,8 @@ the Lawin area,1,lawin,at,,4.77600,100.90500,2500,h,parse,
 the Ledge 'position,1,ledge,at,,5.84000,101.12000,8000,m,parse,
 the Lenggong area,1,lenggong,near,,5.06791,100.97233,3000,h,parse,
 the Lim Chu Kang road,1,lim_chu_kang,at,,1.41667,103.70000,2500,h,parse,
+the Line of Communication Gemas-Kuala Lipis,1,gemas,along_road:gemas|kuala_lipis,,3.38217,102.32711,96203,m,parse,midpoint of named places; also unknown: communication
+the Line of Communication Kuala Lipis-Kuala Krai,1,kuala_lipis,along_road:kuala_lipis|kuala_krai,,4.85883,102.12712,77434,m,parse,midpoint of named places; also unknown: communication
 the MALAY PENINSULA,1,malaya,at,,4.00000,102.00000,400000,m,parse,
 the MALAY area,1,,,,,,,unresolved,unresolved,unresolved: no place named
 the MALAYA area,1,malaya,near,,4.00000,102.00000,400000,m,parse,
@@ -2485,6 +2610,7 @@ the Main Reserve Petrol Depot east of the Racecourse,1,,,,,,,unresolved,unresolv
 the Malacca area,1,malacca,at,,2.19600,102.24800,1500,h,parse,
 the Malacca branch,1,malacca,at,,2.19600,102.24800,1500,h,parse,
 the Malacca-Segamat road,1,malacca,along_road:malacca|segamat,,2.35220,102.53020,37343,m,parse,midpoint of named places
+the Malacca/Negri Sembilan area,1,,,,,,,unresolved,unresolved,unresolved: unknown place: Malacca Negri Sembilan
 the Malacca—Jasin area,1,malacca,between:malacca|jasin,,2.25300,102.32100,11793,m,parse,midpoint of named places
 the Malayan Broadcasting Station,1,,,,,,,unresolved,unresolved,unresolved: unknown place: Broadcasting
 the Malim Newar ferry,1,malim_nawar,near,,4.35000,101.11667,3000,l,fuzzy,fuzzy/OCR match to 'malim nawar'
@@ -2496,9 +2622,11 @@ the Market Garden Copse area,1,,,,,,,unresolved,unresolved,unresolved: unknown p
 the Mawai cross-roads area,1,mawai,near,,1.85000,103.83000,4000,l,parse,extra words: cross roads
 the Merbau Pulas bridge,1,merbau_pulas,at,,5.56200,100.65100,1500,h,parse,
 the Mersing,1,mersing,at,,2.43000,103.84000,1500,h,parse,
+the Mersing area and the beaches to the south,1,mersing,near,,2.43000,103.84000,1500,l,parse,extra words: beaches south
 the Mersing bridge,1,mersing,at,,2.43000,103.84000,1500,h,parse,
 the Milestone 48-Kampong Sauk area,1,,ms:48@ambiguous,,,,,unresolved,milestone,"unresolved: milestone < 55: Perak count N of Sungkai, KL count in Selangor, or another road; needs record context"
 the Miri and Seria Oilfields and Installations in Sarawak and Brunei,1,seria,near,,4.61413,114.33025,5000,l,parse,"several places named; chose the most specific: Seria, Sarawak; extra words: miri oilfields installations brunei; also names (unknown): miri oilfields installations"
+the Miri and Seria oilfields and Lutong refinery,1,seria,near,,4.61413,114.33025,5000,l,parse,"several places named; chose the most specific: Seria, Lutong; extra words: miri oilfields refinery; also names (unknown): miri"
 the Mount Echo area,1,,,,,,,unresolved,unresolved,unresolved: unknown place: Mount Echo
 the Mount Pleasant Road,1,mount_pleasant,at,,1.32000,103.83000,1500,m,parse,
 the Mount Pleasant area,1,mount_pleasant,near,,1.32000,103.83000,1500,m,parse,
@@ -2630,14 +2758,15 @@ the Singapore racecourse,1,racecourse,at,,1.33500,103.78800,1500,m,parse,
 the Singora and Kodiang roads,1,singora,between:singora|kodiang,,6.79722,100.45208,50674,m,parse,midpoint of named places
 the Singora—Alor Star road,1,singora,along_road:singora|alor_star,,6.65916,100.48472,64472,m,parse,midpoint of named places
 the Skudai road junction,1,skudai,at,,1.53333,103.66667,2500,h,parse,
-the Slim River Village area,1,ms_perak_76,ms:76@perak,,3.84901,101.47917,700,m,alias,
+the Slim River Village area,1,ms_perak_76,ms:76@perak,,3.85081,101.47599,700,m,alias,
 the Slim River bridge,1,slim_river_bridge,at,,3.85080,101.48000,200,h,parse,
 the Slim River sector,1,g_the_slim_river_sector,at,,3.84430,101.42810,4000,m,old_gaz,prototype gazetteer (ms_perak): MS 72 (Perak count from Ipoh); 28 Bde sector MS 68-77 (Kirby Map 16); centre
 the Slim River station area,1,slim_river_station,near,,3.82750,101.40500,3000,h,parse,
-the Slim position,1,ms_perak_72,ms:72@perak,,3.84430,101.42810,700,l,alias,"Slim River position, MS 68-77 centre"
+the Slim position,1,ms_perak_72,ms:72@perak,,3.84353,101.43007,700,l,alias,"Slim River position, MS 68-77 centre"
 the Slim river area,1,g_slim_river_area,at,,3.84430,101.42810,5000,m,old_gaz,prototype gazetteer (ms_perak): MS 72 (Perak count from Ipoh); Slim River area (MS 68-77)
 the Socfin Estate at Chaah near Labis,1,labis,near,,2.39300,103.03600,2500,l,parse,"several places named; chose the most specific: Chaah, Labis; extra word(s): socfin; also names (unknown): socfin"
 the Socfin Oil Palm Estate,1,,,,,,,unresolved,unresolved,unresolved: unknown place: Socfin Oil Palm
+the South,1,,,,,,,unresolved,unresolved,unresolved: vague (no place)
 the South China Sea,1,,,,,,,unresolved,unresolved,unresolved: unknown place: China Sea
 the South China Sea and in the waters east of Malaya,1,malaya,s_of,,3.97287,102.00000,400000,l,parse,direction without distance: point taken 3 km out
 the South Coast from Pasir Panjang to Changi,1,pasir_panjang,along_road:pasir_panjang|changi,,1.34000,103.89000,14929,m,parse,midpoint of named places
@@ -2719,10 +2848,11 @@ the advancing 25th Army's main force,1,,,,,,,unresolved,unresolved,unresolved: u
 the aerodrome area,1,,,,,,,unresolved,unresolved,unresolved: no place named
 the aerodrome at Machang,1,machang,at,,5.76400,102.22600,2500,h,parse,
 the aerodrome road,1,,,,,,,unresolved,unresolved,unresolved: no place named
-the aerodromes at Kota Bharu and Gong Kedah,1,kota_bharu,between:kota_bharu|gong_kedah,,6.16000,101.31250,104594,m,parse,midpoint of named places
+the aerodromes,1,,,,,,,unresolved,unresolved,unresolved: no place named
 the air base at SUNGEI PATANI,1,sungei_patani,near,,5.65000,100.50000,1500,l,parse,extra words: air base
 the air field in the North-eastern part of KOTA BHARU,1,kota_bharu,ne_of,,6.14918,102.25917,4500,m,parse,direction without distance: point taken 3 km out
 the air fields in southern French Indo-China,1,indo_china,s_of,,13.97287,105.00000,500000,m,parse,direction without distance: point taken 3 km out
+the air landing ground at Kuching,1,kuching,near,,1.55750,110.34389,5000,l,parse,extra words: air landing ground
 the airfield at KLUANG,1,kluang,at,,2.03000,103.32000,2500,h,parse,
 the airfield at Kuantan,1,kuantan,at,,3.81000,103.33000,2500,h,parse,
 the airfield for the 3rd Air Force,1,,,,,,,unresolved,unresolved,unresolved: unit/force name in a place slot
@@ -2776,7 +2906,7 @@ the area of Macpherson and Paya Lebar road junction,1,paya_lebar,near,,1.35580,1
 the area of SUKUDAI,1,skudai,near,,1.53333,103.66667,3000,h,parse,
 the area of Seremban,1,seremban,near,,2.73300,101.94500,3000,h,parse,
 the area of milestone 23,1,,ms:23@ambiguous,,,,,unresolved,milestone,"unresolved: milestone < 55: Perak count N of Sungkai, KL count in Selangor, or another road; needs record context"
-the area of the Alor Star aerodrome,1,gong_kedah,near,,6.19000,100.38500,1500,h,parse,
+the area of the Alor Star aerodrome,1,alor_star_aerodrome,near,,6.19000,100.38500,1500,h,parse,
 the area of the S. Bata between its junction with the S. Jitra and the S. Palong,1,sungei_bata,between:sungei_bata|sungei_jitra,,4.13500,102.11000,322601,m,parse,midpoint of named places; also unknown: palong
 the area of the Sungei Skudai,1,skudai,near,,1.53333,103.66667,3000,h,parse,
 the area of the Wireless Station,1,,,,,,,unresolved,unresolved,unresolved: unknown place: Wireless
@@ -2899,6 +3029,7 @@ the east and west coasts of Johore south of the road Mersing-Kluang-Batu Pahat,1
 the east bank of the Kranji and the Peng Siang,1,kranji,e_of,,1.42280,103.77736,4500,l,parse,direction without distance: point taken 3 km out
 the east bank opposite Kuala Kangsar,1,kuala_kangsar,e_of,,4.76667,100.96037,4500,m,parse,direction without distance: point taken 3 km out
 the east coast in Kelantan,1,east_coast,at,,4.00000,103.30000,150000,m,parse,"several places named; chose the most specific: East Coast, Kelantan"
+the east coast of Johore,1,east_coast,at,,4.00000,103.30000,150000,m,parse,"several places named; chose the most specific: East Coast, Johore"
 the east coast of Malaya,1,east_coast,at,,4.00000,103.30000,150000,m,parse,"several places named; chose the most specific: East Coast, Malaya"
 the east coast of northern Malaya,1,northern_malaya,e_of,,5.50000,100.72707,100000,m,parse,"several places named; chose the most specific: East Coast, Northern Malaya; direction without distance: point taken 3 km out"
 the east coast of the Central MALAY peninsula,1,east_coast,near,,4.00000,103.30000,150000,l,parse,"several places named; chose the most specific: East Coast, Malaya; extra word(s): central; also names (unknown): central"
@@ -3056,6 +3187,7 @@ the jungle track,1,,,,,,,unresolved,unresolved,unresolved: no place named
 the key points north of SADAO and PETON,1,ban_sadao,n_of,,6.66574,100.42389,4500,l,parse,direction without distance: point taken 3 km out
 the knoll,1,,,,,,,unresolved,unresolved,unresolved: no place named
 the land bridge,1,,,,,,,unresolved,unresolved,unresolved: no place named
+the landing ground,1,,,,,,,unresolved,unresolved,unresolved: no place named
 the landing ground at Machang,1,machang,near,,5.76400,102.22600,2000,l,parse,extra words: landing ground
 the large oil stocks on Pulau Bukum,1,pulau_bukum,near,,1.23000,103.77000,2000,l,parse,extra words: large oil stocks on
 the lateral road to the road junction at M.S. 24,1,,ms:24@ambiguous,,,,,unresolved,milestone,"unresolved: milestone < 55: Perak count N of Sungkai, KL count in Selangor, or another road; needs record context"
@@ -3088,6 +3220,7 @@ the line Mersing-Kluang Batu Pahat,1,mersing,along_road:mersing|kluang|batu_paha
 the line Milestone 11 on the Choa Chu Kang Road-Milestone 9 on the Jurong Road—Point 138,1,,ms:11@other:singapore choa chu kang,,,,,unresolved,milestone,unresolved: Singapore Island road: milestones count from the city; not modelled
 the line Mount Pleasant—Hill 130—south west of Bukit Brown—Crossroads at Bukit Timah—Adam Road,1,bukit_brown,sw_of,,1.32082,103.82094,4500,m,parse,"several places named; chose the most specific: Mount Pleasant, Bukit Brown, Bukit Timah, Adam Road; direction without distance: point taken 3 km out"
 the line River Simpang-Simpang Village—inclusive Sembawang aerodrome—inclusive Seletar Reservoir,1,sembawang,along_road:sembawang|seletar_reservoir,,1.41250,103.80750,4120,m,parse,midpoint of named places
+the line S. Kranji-Bulim Village-S. Jurong,1,sungei_kranji,along_road:sungei_kranji|bulim|sungei_jurong,,1.36667,103.71667,11028,l,parse,midpoint of named places
 the line Segamat-Muar,1,segamat,along_road:segamat|muar,,2.27670,102.69020,30622,m,parse,midpoint of named places
 the line Segamat—Muar,1,segamat,along_road:segamat|muar,,2.27670,102.69020,30622,m,parse,midpoint of named places
 the line Sungei Sayong Halt—Milestone 48 on the trunk road,1,,ms:48@ambiguous,,,,,unresolved,milestone,"unresolved: milestone < 55: Perak count N of Sungkai, KL count in Selangor, or another road; needs record context"
@@ -3145,6 +3278,7 @@ the main positions,1,,,,,,,unresolved,unresolved,unresolved: no place named
 the main positions covering Gemas,1,gemas,near,,2.58000,102.60000,3000,l,parse,extra words: main covering
 the main river crossing,1,,,,,,,unresolved,unresolved,unresolved: no place named
 the main road and the railway,1,,,,,,,unresolved,unresolved,unresolved: no place named
+the main road approaches from Thailand,1,siam,near,,14.00000,101.00000,500000,l,parse,extra words: main approaches
 the main road between Kota Bharu and Kuala Krai,1,kota_bharu,between:kota_bharu|kuala_krai,,5.83167,102.22000,35247,m,parse,midpoint of named places
 the main road from Gopeng to Dipang,1,gopeng,along_road:gopeng|dipang,,4.37085,101.17770,13296,m,parse,midpoint of named places
 the main road junction immediately south of Kota Bharu,1,kota_bharu,s_of,,6.10287,102.24000,4500,m,parse,direction without distance: point taken 3 km out
@@ -3153,7 +3287,7 @@ the main road north of Batu Anam,1,batu_anam,n_of,,2.60713,102.70600,4500,m,pars
 the main road south of Bukit Panjang village,1,bukit_panjang,s_of,,1.35370,103.76250,4500,m,parse,direction without distance: point taken 3 km out
 "the main road through the vicinities of TUNGPIN, GEMAS and KLUNG",1,gemas,near,,2.58000,102.60000,500,l,parse,extra words: main through vicinities tungpin klung; also names (unknown): tungpin klung
 the main road to Manggoi,1,,,,,,,unresolved,unresolved,unresolved: unknown place: Manggoi
-the main road up to Milestone 79,1,ms_perak_79,ms:79@perak,,3.81946,101.49196,700,m,milestone,count assumed: >=55 can only be the Perak count (Ipoh)
+the main road up to Milestone 79,1,ms_perak_79,ms:79@perak,,3.81852,101.49256,700,m,milestone,count assumed: >=55 can only be the Perak count (Ipoh)
 the main road up to milestone 20,1,,ms:20@ambiguous,,,,,unresolved,milestone,"unresolved: milestone < 55: Perak count N of Sungkai, KL count in Selangor, or another road; needs record context"
 the main roads southwards from Muar and Gemas,1,muar,between:muar|gemas,,2.31250,102.58400,31297,m,parse,midpoint of named places
 the main seafront,1,,,,,,,unresolved,unresolved,unresolved: no place named
@@ -3209,7 +3343,6 @@ the north of the BUKITEIMA and the SELETAR River,1,seletar,n_of,,1.44407,103.867
 the north of the Choa Chu Kang Road,1,choa_chu_kang,n_of,,1.41046,103.75000,4500,m,parse,direction without distance: point taken 3 km out
 the north of the Kemaman river,1,kemaman,n_of,,4.25713,103.42000,4500,m,parse,direction without distance: point taken 3 km out
 the north of the field to west of the junction of the Lim Chu Kang and Choa Chu Kang roads,1,lim_chu_kang,between:lim_chu_kang|choa_chu_kang,,1.40000,103.72500,5840,m,parse,midpoint of named places
-the north shore of Singapore Island,1,singapore_island,n_of,,1.37713,103.81000,20000,m,parse,direction without distance: point taken 3 km out
 the north shores of the Straits of Johore,1,johore_strait,n_of,,1.47713,103.80000,15000,m,parse,direction without distance: point taken 3 km out
 the north side of SEMEI (TN-?),1,,,,,,,unresolved,unresolved,unresolved: unknown place: SEMEI TN-
 the north slopes,1,,,,,,,unresolved,unresolved,unresolved: no place named
@@ -3458,6 +3591,7 @@ the south bank of the Sungei Bata,1,sungei_bata,s_of,,1.97287,103.80000,20000,m,
 the south bank of the Sungei Getah,1,,,,,,,unresolved,unresolved,unresolved: unknown place: Sungei Getah
 "the south bank of the Sungei Kedah, at Alor Star",1,alor_star,s_of,,6.09120,100.36944,4500,m,parse,"several places named; chose the most specific: Sungei Kedah, Alor Star; direction without distance: point taken 3 km out"
 the south bank of the Sungei Pengkalen Chepa,1,pengkalan_chepa,s_of,,6.14013,102.29221,4500,m,parse,direction without distance: point taken 3 km out
+the south coast of Singapore Island,1,singapore_island,s_of,,1.32287,103.81000,20000,m,parse,direction without distance: point taken 3 km out
 the south of Alor Star,1,alor_star,s_of,,6.09120,100.36944,4500,m,parse,direction without distance: point taken 3 km out
 the south of Bukit Timah village,1,bukit_timah,s_of,,1.30228,103.80208,4500,m,parse,direction without distance: point taken 3 km out
 the south of Pt Camau,1,,,,,,,unresolved,unresolved,unresolved: unknown place: Pt Camau
@@ -3556,6 +3690,8 @@ the waterfront opposite Muar,1,muar,near,,2.04500,102.56800,1500,l,parse,extra w
 the waters in the path of the convoy,1,,,,,,,unresolved,unresolved,unresolved: no place named
 the waters off Api Point,1,,,,,,,unresolved,unresolved,unresolved: unknown place: Api
 the waters south of the Strait of Sunda and north of the Strait of Malacca,1,malacca,s_of,,2.16887,102.24800,4500,l,parse,"several places named; chose the most specific: Johore Strait, Johore Strait, Malacca; direction without distance: point taken 3 km out"
+the west coast area south of the River Perak,1,perak_river,w_of,,4.60000,100.87296,5000,m,parse,"several places named; chose the most specific: West Coast, Perak River; direction without distance: point taken 3 km out"
+the west coast of Malaya,1,west_coast,at,,3.50000,101.00000,150000,m,parse,
 the west coast of Singapore Island,1,singapore_island,w_of,,1.35000,103.78304,20000,m,parse,"several places named; chose the most specific: West Coast, Singapore Island; direction without distance: point taken 3 km out"
 the west coast road area,1,west_coast,near,,3.50000,101.00000,150000,m,parse,
 the west end of a causeway,1,the_causeway,w_of,,1.46400,103.73704,4500,m,parse,direction without distance: point taken 3 km out
@@ -3633,10 +3769,12 @@ two small hills about half a mile east of the junction of the Ayer Hitam and coa
 "two strong points, one on either side of Kuala Pa’amat",1,,,,,,,unresolved,unresolved,unresolved: unknown place: Kuala Pa
 up to Tanjong Malim,1,tanjong_malim,near,,3.68600,101.52000,400,m,parse,extra word(s): up
 various places,1,,,,,,,unresolved,unresolved,unresolved: no place named
+vulnerable points,1,,,,,,,unresolved,unresolved,unresolved: no place named
 watersupply points,1,,,,,,,unresolved,unresolved,unresolved: no place named
 west Malaya along the Singora-Alor Star road,1,alor_star,w_of,,6.11833,100.34234,4500,m,parse,"several places named; chose the most specific: Malaya, Singora, Alor Star; direction without distance: point taken 3 km out"
 west of Adam road,1,adam_road,w_of,,1.32700,103.78704,4500,m,parse,direction without distance: point taken 3 km out
 west of Batu Tiga,1,batu_tiga,w_of,,3.06200,101.54401,4500,m,parse,direction without distance: point taken 3 km out
+west of Kota Bahru,1,kota_bharu,w_of,,6.13000,102.21290,4500,m,parse,direction without distance: point taken 3 km out
 west of Kroh,1,kroh,w_of,,5.71200,100.96592,4500,m,parse,direction without distance: point taken 3 km out
 west of Singapore to the Sungei Jurong,1,singapore,w_of,,1.29000,103.82304,5000,m,parse,"several places named; chose the most specific: Singapore, Sungei Jurong; direction without distance: point taken 3 km out"
 west of Yew Tee village,1,yew_tee,w_of,,1.39700,103.72004,4500,m,parse,direction without distance: point taken 3 km out

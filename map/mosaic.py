@@ -141,7 +141,7 @@ def write_fitcsv():
     rows = []
     for fj in sorted(FRAMES.glob("*.json")):
         f = json.loads(fj.read_text())
-        if "corners" not in f or f.get("kind"):
+        if "corners" not in f or "edges" not in f or f.get("kind"):   # e.g. hind1035_3L12 (corner-only frame)
             continue
         r = fit_row(fj.stem, f)
         chk = FRAMES / (fj.stem + "_check.json")

@@ -23,7 +23,10 @@ benut,1.638,103.262,1200,hind_tile,HIND 'Benut' PTO (agrees with Wikipedia)
 batu_pahat,1.832,102.945,1500,hind_tile,HIND 'Bandar Penggaram (Batu Pahat)'
 langgar,6.140,100.427,1500,hind_tile,HIND 'Langgar' E of Alor Star
 asun,6.315,100.438,1500,hind_tile,HIND 'Asun' N of Jitra (typed position was S of Jitra)
-gong_kedah,6.190,100.385,1500,hind_tile,HIND 'Aerodrome' at Kepala Batas/Anak Bukit N of Alor Star
+gong_kedah,5.799,102.486,1000,hind_tile,HIND 'Gong Kedak Airfield' symbol between Pasir Puteh and Kg Raja (Kelantan); 1:1M sheet JG0072 'Yong Kede'
+alor_star_aerodrome,6.190,100.385,1500,hind_tile,HIND 'Aerodrome' at Kepala Batas/Anak Bukit N of Alor Star
+niyor,2.095,103.285,1000,hind_tile,HIND 'Niyor' village beside the railway NNW of Kluang
+mengkibol,2.008,103.300,2000,hind_tile,HIND 'Mengkibol' estate label S of Kluang (hill 392)
 kepala_batas,6.210,100.385,1500,hind_tile,HIND 'Kepala Batas' (Kedah)
 jitra,6.264,100.425,1000,hind_tile,HIND 'JITRA'
 kulim,5.372,100.552,1500,hind_tile,HIND 'KULIM' label (z12 read this pass)

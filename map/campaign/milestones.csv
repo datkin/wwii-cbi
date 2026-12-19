@@ -1,40 +1,41 @@
 count,ms,lat,lon,basis
-perak,55,3.98055,101.31987,interpolated
-perak,56,3.97260,101.32605,anchor: HIND 1076 3B label
-perak,57,3.95938,101.32845,interpolated
-perak,58,3.94613,101.33547,interpolated
-perak,59,3.93317,101.34253,interpolated
-perak,60,3.92231,101.34905,anchor: HIND 1076 3B label
-perak,61,3.91224,101.35297,interpolated
-perak,62,3.90210,101.36176,interpolated
-perak,63,3.89393,101.37201,interpolated
-perak,64,3.88922,101.38359,interpolated
-perak,65,3.87710,101.38750,anchor: HIND 1076 3B label
-perak,66,3.86645,101.38578,interpolated
-perak,67,3.85592,101.38848,interpolated
-perak,68,3.84661,101.39437,anchor: HIND 1076 3B label
-perak,69,3.83648,101.39971,interpolated
-perak,70,3.83188,101.40968,interpolated
-perak,71,3.84139,101.41694,interpolated
-perak,72,3.84430,101.42810,anchor: HIND 1076 3B label
-perak,73,3.84483,101.43481,interpolated
-perak,74,3.85244,101.44788,interpolated
-perak,75,3.85107,101.46296,interpolated
-perak,76,3.84901,101.47917,anchor: Kirby Map 16: Slim River Bridge = MS 76 (HIND label 76 is 0.7 km W)
-perak,77,3.83951,101.48466,interpolated
-perak,78,3.82737,101.48432,interpolated
-perak,79,3.81946,101.49196,interpolated
-perak,80,3.80800,101.49050,anchor: HIND 1076 3B label
-perak,81,3.79515,101.49462,interpolated
-perak,82,3.78223,101.49567,interpolated
-perak,83,3.76785,101.49427,interpolated
-perak,84,3.75583,101.49490,anchor: HIND 1076 3B label
-perak,85,3.74495,101.49934,interpolated
-perak,86,3.73435,101.50894,interpolated
-perak,87,3.72142,101.51365,interpolated
+perak,54,3.99324,101.31229,anchor: HIND 1035 3B/2 tactical pilot (h; red numeral 54 with tick on the trunk road S of Sungkai; pos)
+perak,55,3.98225,101.31952,anchor: HIND 1035 3B/2 tactical pilot (h; position snapped to the traced line)
+perak,56,3.96923,101.32433,anchor: HIND 1035 3B/2 tactical pilot (h; position snapped to the traced line)
+perak,57,3.95767,101.32914,anchor: HIND 1035 3B/2 tactical pilot (h; numeral W of the road; position snapped to the traced line)
+perak,58,3.94530,101.33631,anchor: HIND 1035 3B/2 tactical pilot (h; position snapped to the traced line)
+perak,59,3.93511,101.34165,anchor: HIND 1035 3B/2 tactical pilot (h; JACAR: straight road at MS 59 swept by British guns on 6 Jan)
+perak,60,3.92075,101.34733,anchor: HIND 1035 3B/2 tactical pilot (m; numeral W of the road; an old double-line loop of the road r)
+perak,61,3.91238,101.35283,anchor: HIND 1035 3B/2 tactical pilot (h; position snapped to the traced line)
+perak,62,3.90210,101.36106,anchor: HIND 1035 3B/2 tactical pilot (h; position snapped to the traced line)
+perak,63,3.89354,101.37239,anchor: HIND 1035 3B/2 tactical pilot (m; numeral NW of Trolak reads 63 (loops filled; could be misrea)
+perak,64,3.88977,101.38166,anchor: HIND 1035 3B/2 tactical pilot (h; black tick and red numeral 64 SE of Trolak; position snapped)
+perak,65,3.87627,101.38750,anchor: HIND 1035 3B/2 tactical pilot (h; numeral in a white cemetery clearing (Cemy) E of the road; p)
+perak,66,3.86477,101.38578,anchor: HIND 1035 3B/2 tactical pilot (h; position snapped to the traced line)
+perak,67,3.85792,101.38647,anchor: HIND 1035 3B/2 tactical pilot (h; double-line estate road branches E here; position snapped to)
+perak,68,3.84730,101.39368,anchor: HIND 1035 3B/2 tactical pilot (h; Kirby Map 16: 5/14 Punjab overrun at MS 68; position snapped)
+perak,69,3.83685,101.39934,anchor: HIND 1035 3B/2 tactical pilot (h; position snapped to the traced line)
+perak,70,3.83188,101.40982,anchor: HIND 1035 3B/2 tactical pilot (m; red numeral 70 partly under the road casing at Kg Slim (Kirb)
+perak,71,3.84001,101.41556,anchor: HIND 1035 3B/2 tactical pilot (h; Kirby Map 16 / Bellers: 2/1 GR caught in column of route her)
+perak,72,3.84353,101.43007,anchor: HIND 1035 3B/2 tactical pilot (h; Kg Narran; position snapped to the traced line)
+perak,73,3.84867,101.43694,anchor: HIND 1035 3B/2 tactical pilot (h; Cluny Estate (Kirby: proposed 2/1 GR position); position sna)
+perak,74,3.85072,101.45170,anchor: HIND 1035 3B/2 tactical pilot (h; position snapped to the traced line)
+perak,75,3.85107,101.46250,anchor: HIND 1035 3B/2 tactical pilot (h; position snapped to the traced line)
+perak,76,3.85081,101.47599,anchor: HIND 1035 3B/2 tactical pilot (h; tick on the road ~230 m W of the RCB over the S Slim (Kirby )
+perak,77,3.84319,101.48432,anchor: HIND 1035 3B/2 tactical pilot (h; position snapped to the traced line)
+perak,78,3.82983,101.48432,anchor: HIND 1035 3B/2 tactical pilot (h; position snapped to the traced line)
+perak,79,3.81852,101.49256,anchor: HIND 1035 3B/2 tactical pilot (h; Kg S Bil; Kirby/Bellers: leading tank stopped near here by a)
+perak,80,3.80653,101.49187,anchor: HIND 1035 3B/2 tactical pilot (h; position snapped to the traced line)
+perak,81,3.79530,101.49462,anchor: HIND 1035 3B/2 tactical pilot (h; the road touches the E neatline just S of here (crosses onto)
+perak,82,3.78289,101.49633,anchor: HIND 1035 3B/2 tactical pilot (h; position snapped to the traced line)
+perak,83,3.76782,101.49427,anchor: HIND 1035 3B/2 tactical pilot (h; Behrang; position snapped to the traced line)
+perak,84,3.75583,101.49510,anchor: HIND 1035 3B/2 tactical pilot (h; position snapped to the traced line)
+perak,85,3.74483,101.49942,interpolated
+perak,86,3.73427,101.50902,interpolated
+perak,87,3.72139,101.51369,interpolated
 perak,88,3.71815,101.52174,anchor: HIND 1076 3B label
-perak,89,3.70500,101.52483,interpolated
-perak,90,3.69123,101.52311,interpolated
+perak,89,3.70505,101.52483,interpolated
+perak,90,3.69133,101.52311,interpolated
 perak,91,3.68594,101.52071,interpolated
 kl,0,3.14926,101.69203,anchor: Kuala Lumpur town centre (origin of the count; +-0.5 km)
 kl,1,3.16035,101.68710,interpolated

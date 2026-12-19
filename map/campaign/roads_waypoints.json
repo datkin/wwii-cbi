@@ -73,7 +73,8 @@
     101.52,
     "Tanjong Malim"
    ]
-  ]
+  ],
+  "cls": "trunk"
  },
  "trunk_selangor": {
   "desc": "Trunk road, Selangor section: Tanjong Malim - Kuala Kubu - Rasa - Serendah - Rawang - Kuala Lumpur. Milestones count from Kuala Lumpur.",
@@ -153,7 +154,8 @@
     101.695,
     "Kuala Lumpur"
    ]
-  ]
+  ],
+  "cls": "trunk"
  },
  "trunk_south": {
   "desc": "Trunk road south of Kuala Lumpur: Kajang - Seremban - Tampin - Gemas - Segamat - Labis.",
@@ -258,7 +260,8 @@
     103.02,
     "Labis"
    ]
-  ]
+  ],
+  "cls": "trunk"
  },
  "buloh_road": {
   "desc": "Kuala Lumpur - Kepong - Sungei Buloh - Kuang - Batu Arang - Batang Berjuntai (the 'S. Buloh road').",
@@ -413,10 +416,11 @@
     101.262,
     "Tapah"
    ]
-  ]
+  ],
+  "cls": "trunk"
  },
  "trunk_johore": {
-  "desc": "Trunk road Labis - Yong Peng - Ayer Hitam - Kulai (telegraph-line road) - Johore Bahru - Causeway - Woodlands - Bukit Timah - Singapore.",
+  "desc": "Trunk road Labis - Yong Peng - Ayer Hitam - Kulai (telegraph-line road) - Johore Bahru - Causeway - Woodlands - Bukit Timah - Singapore. Woodlands - Singapore re-traced on the HIND 1035 3L/12 sheet (2026-12-19).",
   "waypoints": [
    [
     2.385,
@@ -444,21 +448,37 @@
     "Johore Bahru"
    ],
    [
-    1.436,
-    103.777,
-    "Woodlands"
+    1.44729,
+    103.77068,
+    "Woodlands",
+    "sg"
    ],
    [
-    1.335,
-    103.795,
-    "Bukit Timah"
+    1.41126,
+    103.75694,
+    "Mandai Rd jn",
+    "sg"
    ],
    [
-    1.29,
-    103.85,
-    "Singapore"
+    1.37694,
+    103.76467,
+    "Bukit Panjang",
+    "sg"
+   ],
+   [
+    1.34776,
+    103.7681,
+    "Bukit Timah",
+    "sg"
+   ],
+   [
+    1.30915,
+    103.8402,
+    "Singapore (Newton)",
+    "sg"
    ]
-  ]
+  ],
+  "cls": "trunk"
  },
  "kroh_road": {
   "desc": "Kroh road: Patani - Yala - Betong - Kroh - Grik - Lenggong - Kuala Kangsar.",
@@ -771,7 +791,9 @@
     103.85,
     "Singapore"
    ]
-  ]
+  ],
+  "cls": "main",
+  "tiles": "hind1035"
  },
  "jurong_road": {
   "desc": "Singapore: Jurong - Jurong Road - Bukit Timah (Jurong line road).",
@@ -786,7 +808,9 @@
     103.795,
     "Bukit Timah"
    ]
-  ]
+  ],
+  "cls": "main",
+  "tiles": "hind1035"
  },
  "kranji_road": {
   "desc": "Singapore: Kranji - Woodlands (Kranji end of the Kranji-Jurong line).",
@@ -801,7 +825,9 @@
     103.777,
     "Woodlands"
    ]
-  ]
+  ],
+  "cls": "main",
+  "tiles": "hind1035"
  },
  "yong_peng_kluang": {
   "desc": "Yong Peng - Kluang road (branch of the Kluang axis; not part of the single-polyline kluang axis).",
@@ -815,6 +841,783 @@
     2.03,
     103.32,
     "Kluang"
+   ]
+  ]
+ },
+ "muar_coast_bp": {
+  "desc": "Muar - Parit Jawa - Semerah - Batu Pahat coast road (the 1942 coast road; Kirby/Wigmore: 2nd Loyals, British battalions at Batu Pahat). Added in the 2026-12-19 roads audit; waypoints from the gazetteer, snapped to the road ink.",
+  "cls": "main",
+  "waypoints": [
+   [
+    2.045,
+    102.568,
+    "Muar"
+   ],
+   [
+    1.96,
+    102.662,
+    "Parit Jawa"
+   ],
+   [
+    1.873,
+    102.766,
+    "Semerah"
+   ],
+   [
+    1.85,
+    102.941,
+    "Batu Pahat"
+   ]
+  ]
+ },
+ "bakri_yong_peng": {
+  "desc": "Bakri - Parit Sulong - Yong Peng: 45th Indian Bde and the Australians' withdrawal road, Parit Sulong bridge. Added in the 2026-12-19 roads audit; waypoints from the gazetteer, snapped to the road ink.",
+  "cls": "main",
+  "waypoints": [
+   [
+    2.013,
+    102.68,
+    "Bakri"
+   ],
+   [
+    1.98,
+    102.874,
+    "Parit Sulong"
+   ],
+   [
+    2.01,
+    103.06,
+    "Yong Peng"
+   ]
+  ]
+ },
+ "bp_ayer_hitam": {
+  "desc": "Batu Pahat - Ayer Hitam lateral (11th Div / 53rd Bde area, 16-24 Jan). Added in the 2026-12-19 roads audit; waypoints from the gazetteer, snapped to the road ink.",
+  "cls": "main",
+  "waypoints": [
+   [
+    1.85,
+    102.941,
+    "Batu Pahat"
+   ],
+   [
+    1.917,
+    103.192,
+    "Ayer Hitam"
+   ]
+  ]
+ },
+ "segamat_muar": {
+  "desc": "Segamat - Jementah - Tangkak - Muar (Westforce lateral to the Muar front). Added in the 2026-12-19 roads audit; waypoints from the gazetteer, snapped to the road ink.",
+  "cls": "main",
+  "waypoints": [
+   [
+    2.5084,
+    102.8124,
+    "Segamat"
+   ],
+   [
+    2.45,
+    102.69,
+    "Jementah"
+   ],
+   [
+    2.268,
+    102.545,
+    "Tangkak"
+   ],
+   [
+    2.045,
+    102.568,
+    "Muar"
+   ]
+  ]
+ },
+ "tampin_malacca": {
+  "desc": "Tampin - Alor Gajah - Malacca. Added in the 2026-12-19 roads audit; waypoints from the gazetteer, snapped to the road ink.",
+  "cls": "main",
+  "waypoints": [
+   [
+    2.475,
+    102.235,
+    "Tampin"
+   ],
+   [
+    2.393,
+    102.21,
+    "Alor Gajah"
+   ],
+   [
+    2.196,
+    102.248,
+    "Malacca"
+   ]
+  ]
+ },
+ "seremban_pd": {
+  "desc": "Seremban - Port Dickson. Added in the 2026-12-19 roads audit; waypoints from the gazetteer, snapped to the road ink.",
+  "cls": "main",
+  "waypoints": [
+   [
+    2.726,
+    101.94,
+    "Seremban"
+   ],
+   [
+    2.522,
+    101.796,
+    "Port Dickson"
+   ]
+  ]
+ },
+ "jemaluang_jb": {
+  "desc": "Jemaluang - Kota Tinggi - Ulu Tiram - Johore Bahru (Eastforce withdrawal road). Added in the 2026-12-19 roads audit; waypoints from the gazetteer, snapped to the road ink.",
+  "cls": "main",
+  "waypoints": [
+   [
+    2.283,
+    103.867,
+    "Jemaluang"
+   ],
+   [
+    1.73,
+    103.9,
+    "Kota Tinggi"
+   ],
+   [
+    1.6,
+    103.82,
+    "Ulu Tiram"
+   ],
+   [
+    1.46,
+    103.76,
+    "Johore Bahru"
+   ]
+  ]
+ },
+ "kroh_kulim": {
+  "desc": "Kroh - Baling - Kulim - Bukit Mertajam (Krohcol; the lateral behind the Kedah front). Added in the 2026-12-19 roads audit; waypoints from the gazetteer, snapped to the road ink.",
+  "cls": "main",
+  "waypoints": [
+   [
+    5.712,
+    100.993,
+    "Kroh"
+   ],
+   [
+    5.676,
+    100.916,
+    "Baling"
+   ],
+   [
+    5.372,
+    100.552,
+    "Kulim"
+   ],
+   [
+    5.358,
+    100.463,
+    "Bukit Mertajam"
+   ]
+  ]
+ },
+ "bidor_telok_anson": {
+  "desc": "Bidor - Telok Anson (the Perak river flank, 2-3 Jan). Added in the 2026-12-19 roads audit; waypoints from the gazetteer, snapped to the road ink.",
+  "cls": "main",
+  "waypoints": [
+   [
+    4.113,
+    101.285,
+    "Bidor"
+   ],
+   [
+    4.025,
+    101.02,
+    "Telok Anson"
+   ]
+  ]
+ },
+ "kuala_selangor_road": {
+  "desc": "Kuala Selangor - Batang Berjuntai (coastal landings flank, Jan 1942). Added in the 2026-12-19 roads audit; waypoints from the gazetteer, snapped to the road ink.",
+  "cls": "main",
+  "waypoints": [
+   [
+    3.34,
+    101.252,
+    "Kuala Selangor"
+   ],
+   [
+    3.365,
+    101.415,
+    "Batang Berjuntai"
+   ]
+  ]
+ },
+ "lipis_road": {
+  "desc": "Kuala Lipis - Raub - Bentong (road link of the Pahang column). Added in the 2026-12-19 roads audit; waypoints from the gazetteer, snapped to the road ink.",
+  "cls": "main",
+  "waypoints": [
+   [
+    4.184,
+    102.054,
+    "Kuala Lipis"
+   ],
+   [
+    3.79,
+    101.86,
+    "Raub"
+   ],
+   [
+    3.52,
+    101.91,
+    "Bentong"
+   ]
+  ]
+ },
+ "jerantut_maran": {
+  "desc": "Jerantut - Maran (Kuala Lipis - Kuantan road; 22nd Bde withdrawal from Kuantan). Added in the 2026-12-19 roads audit; waypoints from the gazetteer, snapped to the road ink.",
+  "cls": "main",
+  "waypoints": [
+   [
+    3.94,
+    102.36,
+    "Jerantut"
+   ],
+   [
+    3.583,
+    102.767,
+    "Maran"
+   ]
+  ]
+ },
+ "jitra_kangar": {
+  "desc": "Jitra - Kodiang - Kangar (Perlis road). Added in the 2026-12-19 roads audit; waypoints from the gazetteer, snapped to the road ink.",
+  "cls": "minor",
+  "waypoints": [
+   [
+    6.264,
+    100.425,
+    "Jitra"
+   ],
+   [
+    6.394,
+    100.3,
+    "Kodiang"
+   ],
+   [
+    6.433,
+    100.19,
+    "Kangar"
+   ]
+  ]
+ },
+ "sg_lim_chu_kang": {
+  "desc": "Singapore: Choa Chu Kang Road - Lim Chu Kang Road to the Strait (Australian sector, 8-9 Feb). Traced on the HIND 1035 3L/12 sheet (1945 edn). Added in the 2026-12-19 roads audit; waypoints read off the 3L/12 sheet, snapped to the road ink.",
+  "cls": "minor",
+  "tiles": "hind1035",
+  "waypoints": [
+   [
+    1.37436,
+    103.7063,
+    "Choa Chu Kang Rd jn"
+   ],
+   [
+    1.40353,
+    103.70064,
+    "Ama Keng"
+   ],
+   [
+    1.42413,
+    103.70407,
+    "Namazie Est"
+   ],
+   [
+    1.44644,
+    103.71145,
+    "Lim Chu Kang (Strait)"
+   ]
+  ]
+ },
+ "sg_mandai": {
+  "desc": "Singapore: Mandai Road (Woodlands Road - Upper Thomson). Traced on the HIND 1035 3L/12 sheet (1945 edn). Added in the 2026-12-19 roads audit; waypoints read off the 3L/12 sheet, snapped to the road ink.",
+  "cls": "minor",
+  "tiles": "hind1035",
+  "waypoints": [
+   [
+    1.41126,
+    103.75694,
+    "Woodlands Rd jn"
+   ],
+   [
+    1.40782,
+    103.78441,
+    "Mandai Rd"
+   ],
+   [
+    1.40439,
+    103.81788,
+    "Nee Soon"
+   ]
+  ]
+ },
+ "sg_thomson": {
+  "desc": "Singapore: Thomson Road - Nee Soon - Sembawang Road to the Naval Base. Traced on the HIND 1035 3L/12 sheet (1945 edn). Added in the 2026-12-19 roads audit; waypoints read off the 3L/12 sheet, snapped to the road ink.",
+  "cls": "minor",
+  "tiles": "hind1035",
+  "waypoints": [
+   [
+    1.30915,
+    103.8402,
+    "Thomson Rd"
+   ],
+   [
+    1.35548,
+    103.83247,
+    "Upper Thomson"
+   ],
+   [
+    1.40439,
+    103.81788,
+    "Nee Soon"
+   ],
+   [
+    1.43992,
+    103.8196,
+    "Sembawang"
+   ]
+  ]
+ },
+ "sg_yio_chu_kang": {
+  "desc": "Singapore: Yio Chu Kang Road (Nee Soon - Upper Serangoon). Traced on the HIND 1035 3L/12 sheet (1945 edn). Added in the 2026-12-19 roads audit; waypoints read off the 3L/12 sheet, snapped to the road ink.",
+  "cls": "minor",
+  "tiles": "hind1035",
+  "waypoints": [
+   [
+    1.40439,
+    103.81788,
+    "Nee Soon"
+   ],
+   [
+    1.35514,
+    103.87796,
+    "Upper Serangoon jn"
+   ]
+  ]
+ },
+ "sg_serangoon": {
+  "desc": "Singapore: Serangoon Road - Upper Serangoon Road to Ponggol. Traced on the HIND 1035 3L/12 sheet (1945 edn). Added in the 2026-12-19 roads audit; waypoints read off the 3L/12 sheet, snapped to the road ink.",
+  "cls": "minor",
+  "tiles": "hind1035",
+  "waypoints": [
+   [
+    1.31086,
+    103.85736,
+    "Serangoon Rd"
+   ],
+   [
+    1.35514,
+    103.87796,
+    "Upper Serangoon"
+   ],
+   [
+    1.41898,
+    103.90886,
+    "Ponggol"
+   ]
+  ]
+ },
+ "sg_changi": {
+  "desc": "Singapore: Paya Lebar - Changi Road - Changi. Traced on the HIND 1035 3L/12 sheet (1945 edn). Added in the 2026-12-19 roads audit; waypoints read off the 3L/12 sheet, snapped to the road ink.",
+  "cls": "minor",
+  "tiles": "hind1035",
+  "waypoints": [
+   [
+    1.3143,
+    103.88483,
+    "Geylang"
+   ],
+   [
+    1.38981,
+    103.98439,
+    "Changi"
+   ]
+  ]
+ },
+ "sg_pasir_panjang": {
+  "desc": "Singapore: Keppel - Pasir Panjang Road - West Coast Road (Malay Regiment at Pasir Panjang, 13-14 Feb). Traced on the HIND 1035 3L/12 sheet (1945 edn). Added in the 2026-12-19 roads audit; waypoints read off the 3L/12 sheet, snapped to the road ink.",
+  "cls": "minor",
+  "tiles": "hind1035",
+  "waypoints": [
+   [
+    1.27225,
+    103.82475,
+    "Keppel"
+   ],
+   [
+    1.29713,
+    103.77239,
+    "Pasir Panjang"
+   ],
+   [
+    1.31515,
+    103.75437,
+    "West Coast Rd"
+   ]
+  ]
+ },
+ "sg_reformatory": {
+  "desc": "Singapore: Reformatory Road (Bukit Timah - Pasir Panjang). Traced on the HIND 1035 3L/12 sheet (1945 edn). Added in the 2026-12-19 roads audit; waypoints read off the 3L/12 sheet, snapped to the road ink.",
+  "cls": "minor",
+  "tiles": "hind1035",
+  "waypoints": [
+   [
+    1.34776,
+    103.7681,
+    "Bukit Timah Rd jn"
+   ],
+   [
+    1.31515,
+    103.7681,
+    "Pasir Panjang jn"
+   ]
+  ]
+ },
+ "sg_holland": {
+  "desc": "Singapore: Tanglin - Holland Road - Bukit Timah Road. Traced on the HIND 1035 3L/12 sheet (1945 edn). Added in the 2026-12-19 roads audit; waypoints read off the 3L/12 sheet, snapped to the road ink.",
+  "cls": "minor",
+  "tiles": "hind1035",
+  "waypoints": [
+   [
+    1.30486,
+    103.82132,
+    "Tanglin"
+   ],
+   [
+    1.33746,
+    103.77583,
+    "Bukit Timah Rd jn"
+   ]
+  ]
+ },
+ "rail_west": {
+  "desc": "Railway, west coast main line: Padang Besar - Alor Star - Prai - Taiping - Ipoh - Kuala Lumpur - Seremban - Gemas - Kluang - Layang Layang - Johore Bahru - Singapore (thin black railway ink). Added in the 2026-12-19 roads audit; waypoints from the gazetteer, snapped to the road ink.",
+  "cls": "rail",
+  "kind": "rail",
+  "waypoints": [
+   [
+    6.658,
+    100.32,
+    "Padang Besar"
+   ],
+   [
+    6.4297,
+    100.2699,
+    "Arau"
+   ],
+   [
+    6.394,
+    100.3,
+    "Kodiang"
+   ],
+   [
+    6.118,
+    100.37,
+    "Alor Star"
+   ],
+   [
+    5.82,
+    100.48,
+    "Gurun"
+   ],
+   [
+    5.65,
+    100.49,
+    "Sungei Patani"
+   ],
+   [
+    5.358,
+    100.46,
+    "Bukit Mertajam"
+   ],
+   [
+    5.12,
+    100.49,
+    "Parit Buntar"
+   ],
+   [
+    4.85,
+    100.74,
+    "Taiping"
+   ],
+   [
+    4.77,
+    100.94,
+    "Kuala Kangsar"
+   ],
+   [
+    4.597,
+    101.075,
+    "Ipoh"
+   ],
+   [
+    4.313,
+    101.15,
+    "Kampar"
+   ],
+   [
+    4.17,
+    101.21,
+    "Tapah Road"
+   ],
+   [
+    3.995,
+    101.31,
+    "Sungkai"
+   ],
+   [
+    3.83,
+    101.4,
+    "Slim River"
+   ],
+   [
+    3.686,
+    101.52,
+    "Tanjong Malim"
+   ],
+   [
+    3.555,
+    101.64,
+    "Kuala Kubu Rd"
+   ],
+   [
+    3.322,
+    101.577,
+    "Rawang"
+   ],
+   [
+    3.14,
+    101.69,
+    "Kuala Lumpur"
+   ],
+   [
+    2.995,
+    101.79,
+    "Kajang"
+   ],
+   [
+    2.726,
+    101.94,
+    "Seremban"
+   ],
+   [
+    2.475,
+    102.235,
+    "Tampin"
+   ],
+   [
+    2.58,
+    102.6,
+    "Gemas"
+   ],
+   [
+    2.508,
+    102.81,
+    "Segamat"
+   ],
+   [
+    2.385,
+    103.02,
+    "Labis"
+   ],
+   [
+    2.2,
+    103.2,
+    "Paloh"
+   ],
+   [
+    2.03,
+    103.32,
+    "Kluang"
+   ],
+   [
+    1.88,
+    103.39,
+    "Rengam"
+   ],
+   [
+    1.81667,
+    103.48333,
+    "Layang Layang"
+   ],
+   [
+    1.667,
+    103.6,
+    "Kulai"
+   ],
+   [
+    1.46,
+    103.76,
+    "Johore Bahru"
+   ],
+   [
+    1.436,
+    103.777,
+    "Woodlands"
+   ],
+   [
+    1.335,
+    103.785,
+    "Bukit Timah"
+   ],
+   [
+    1.276,
+    103.84,
+    "Tanjong Pagar"
+   ]
+  ]
+ },
+ "rail_prai": {
+  "desc": "Railway: Bukit Mertajam - Prai branch (Penang ferry). Added in the 2026-12-19 roads audit; waypoints from the gazetteer, snapped to the road ink.",
+  "cls": "rail",
+  "kind": "rail",
+  "waypoints": [
+   [
+    5.358,
+    100.46,
+    "Bukit Mertajam"
+   ],
+   [
+    5.38,
+    100.39,
+    "Prai"
+   ]
+  ]
+ },
+ "rail_east": {
+  "desc": "Railway, east coast line: Gemas - Mentakab - Kuala Lipis (Kuala Lipis - Tumpat is in kelantan_road). Added in the 2026-12-19 roads audit; waypoints from the gazetteer, snapped to the road ink.",
+  "cls": "rail",
+  "kind": "rail",
+  "waypoints": [
+   [
+    2.58,
+    102.6,
+    "Gemas"
+   ],
+   [
+    3.45,
+    102.42,
+    "Temerloh"
+   ],
+   [
+    3.94,
+    102.36,
+    "Jerantut"
+   ],
+   [
+    4.184,
+    102.054,
+    "Kuala Lipis"
+   ]
+  ]
+ },
+ "rail_kelantan_north": {
+  "desc": "Railway: Kuala Krai - Pasir Mas - Tumpat (north end of the east coast line). Added in the 2026-12-19 roads audit; waypoints from the gazetteer, snapped to the road ink.",
+  "cls": "rail",
+  "kind": "rail",
+  "waypoints": [
+   [
+    5.533,
+    102.2,
+    "Kuala Krai"
+   ],
+   [
+    5.81,
+    102.15,
+    "Tanah Merah"
+   ],
+   [
+    6.045,
+    102.14,
+    "Pasir Mas"
+   ],
+   [
+    6.2,
+    102.17,
+    "Tumpat"
+   ]
+  ]
+ },
+ "rail_telok_anson": {
+  "desc": "Railway: Tapah Road - Telok Anson branch. Added in the 2026-12-19 roads audit; waypoints from the gazetteer, snapped to the road ink.",
+  "cls": "rail",
+  "kind": "rail",
+  "waypoints": [
+   [
+    4.17,
+    101.21,
+    "Tapah Road"
+   ],
+   [
+    4.025,
+    101.02,
+    "Telok Anson"
+   ]
+  ]
+ },
+ "rail_port_swettenham": {
+  "desc": "Railway: Kuala Lumpur - Klang - Port Swettenham branch. Added in the 2026-12-19 roads audit; waypoints from the gazetteer, snapped to the road ink.",
+  "cls": "rail",
+  "kind": "rail",
+  "waypoints": [
+   [
+    3.14,
+    101.69,
+    "Kuala Lumpur"
+   ],
+   [
+    3.044,
+    101.446,
+    "Klang"
+   ],
+   [
+    3.0,
+    101.392,
+    "Port Swettenham"
+   ]
+  ]
+ },
+ "rail_port_dickson": {
+  "desc": "Railway: Seremban - Port Dickson branch. Added in the 2026-12-19 roads audit; waypoints from the gazetteer, snapped to the road ink.",
+  "cls": "rail",
+  "kind": "rail",
+  "waypoints": [
+   [
+    2.726,
+    101.94,
+    "Seremban"
+   ],
+   [
+    2.522,
+    101.796,
+    "Port Dickson"
+   ]
+  ]
+ },
+ "rail_malacca": {
+  "desc": "Railway: Tampin - Malacca branch. Added in the 2026-12-19 roads audit; waypoints from the gazetteer, snapped to the road ink.",
+  "cls": "rail",
+  "kind": "rail",
+  "waypoints": [
+   [
+    2.475,
+    102.235,
+    "Tampin"
+   ],
+   [
+    2.196,
+    102.248,
+    "Malacca"
    ]
   ]
  }

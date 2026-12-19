@@ -12,7 +12,8 @@
 ;Kedah;State of Kedah|Kedah State|S. Kedah|Kedah area;state;6.1200;100.3700;40000;Kedah;
 ;Sungei Patani;Sungai Petani|Sg. Patani|S. Patani|Sungai Patani|Sungei Patani town|Sungei Patani area;town;5.6470;100.4880;1500;Sungai Petani;
 ;Gurun;The Gurun|Gurun position|Gurun town;town;5.8200;100.4730;1500;Gurun, Kedah;
-;Gong Kedah;Gong Kedah aerodrome|Gong Kedah airfield|Alor Star aerodrome|Alor Star airfield|Gong Kedak;airfield;6.1900;100.4000;2000;Sultan Abdul Halim Airport;RAF Alor Star = Gong Kedah
+;Gong Kedah;Gong Kedah aerodrome|Gong Kedah airfield|Gong Kedak;airfield;5.7991;102.4863;1500;;RAF landing ground on the Kelantan coast near Pasir Puteh / Jerteh (HIND 'Gong Kedak Airfield'; JM 1:1M sheet JG0072 'Yong Kede' with JG0071 hangars). Not RAF Alor Star
+;Alor Star aerodrome;Alor Star airfield|Alor Star aerodrome area|Kepala Batas aerodrome;airfield;6.1900;100.3850;1500;Sultan Abdul Halim Airport;RAF Alor Star at Kepala Batas, N of Alor Star (HIND 'Aerodrome')
 ;Kuala Kedah;;town;6.1000;100.2900;2000;Kuala Kedah;
 ;Sungei Kedah;Kedah River|River Kedah;river;6.1100;100.3500;3000;;
 ;Sungei Jitra;Jitra river;river;6.2700;100.4200;1500;;
@@ -118,7 +119,7 @@
 ;Chaah;Chaah town;town;2.2640;103.0800;1500;Chaah;
 ;Bekok;Bekok station;town;2.3200;103.1500;2500;Bekok;
 ;Paloh;Paloh station;kampong;2.2000;103.2200;4000;Paloh, Johor;
-;Mengkibol;Sungei Mengkibol;river;2.0300;103.3200;3000;;river at Kluang
+;Mengkibol;Sungei Mengkibol|Mengkibol Estate|Mengkibol estate;estate;2.0080;103.3000;2000;;HIND 'Mengkibol' estate and hill 392 S of Kluang (river Mengkibol runs S of it)
 ;Sungei Segamat Halt;S. Sayong Halt|Sungei Sayong Halt|Sayong Halt;rail_station;1.7300;103.7500;4000;;
 ;Sungei Muar;Muar River|River Muar|S. Muar|Muar river|Rivers Muar|Sungei Muar line;river;2.0700;102.5900;6000;Muar River;
 ;Sungei Batu Pahat;S. Batu Pahat|Batu Pahat river|Sungei Batu Pahat river;river;1.8700;102.9400;4000;;
@@ -276,7 +277,7 @@
 ;Ledge;The Ledge|Ledge position|the Ledge position;area;5.840;101.120;8000;;Krohcol position N of Betong on the Kroh-Patani road; location uncertain (not on HIND)
 ;Krohcol;Kroh Column|Krohcol position;area;5.760;101.070;5000;;
 ;Kluang-Mersing road;;area;2.100;103.700;20000;;
-;Niyor;NIYOR;kampong;2.180;103.750;4000;;Johore, Kluang-Mersing road; uncertain
+;Niyor;NIYOR;kampong;2.0948;103.2845;1000;;HIND 'Niyor' beside the railway 7 km NNW of Kluang (Paloh-Kluang)
 ;Jabor;Jabor Valley|Jabor valley|Sungei Jabor;area;3.900;103.350;5000;;Kuantan, W; uncertain
 ;Sungei Bata;S. Bata|The Bata bridge|Bata River|River Bata|Sungei Bata line;river;2.000;103.800;20000;;uncertain (Johore east?)
 ;Sungei Lalang;S. Lalang|Sungei Lalang position;river;2.730;101.900;20000;;uncertain

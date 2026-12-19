@@ -1,0 +1,22 @@
+id,name,lat,lon,acc_m,coord_basis,owner_0,jg_annot,note
+singora,Singora,7.195,100.600,3000,modern_ref (town airfield; not read off HIND),siam,,Siamese airfield; Japanese forward base from 8 Dec
+patani,Patani,6.785,101.155,3000,modern_ref (not read off HIND),siam,,Siamese airfield; Japanese forward base from 8 Dec
+alor_star,Alor Star (Kepala Batas),6.190,100.385,1500,HIND 'Aerodrome' at Kepala Batas N of Alor Star (place id alor_star_aerodrome),C,,RAF station
+sungei_patani,Sungei Patani,5.630,100.490,2000,modern_ref,C,,RAF station
+butterworth,Butterworth,5.466,100.391,1500,modern_ref (RAF Butterworth N of the town),C,,RAF station
+penang,Penang (Bayan Lepas),5.297,100.277,2000,modern_ref,C,,civil airport
+kota_bharu,Kota Bharu (Pengkalan Chepa),6.167,102.292,2000,Wikipedia 'Sultan Ismail Petra Airport',C,JG0068;JG0399,RAF station
+gong_kedah,Gong Kedah,5.799,102.486,1000,HIND 'Gong Kedak Airfield' symbol; 1:1M sheet JG0072 'Yong Kede' + JG0071 hangars,C,,RAF landing ground
+machang,Machang (Labok),5.824,102.218,1500,HIND 'Airfield' by Kg Labok SE of Tanah Merah (= places.csv tanah_merah_airfield),C,,RAF landing ground; JM-54 calls it TANOMERA airfield (identification inferred)
+kuantan,Kuantan,3.775,103.215,2000,modern_ref (RAF Kuantan about 9 miles W of the town; JG0338 is the 1:1M sketch),C,JG0338,RAF station
+ipoh,Ipoh,4.568,101.093,1500,modern_ref,C,JG0187,RAF / civil
+taiping,Taiping,4.865,100.718,2000,modern_ref,C,,landing ground
+kuala_lumpur,Kuala Lumpur (Sungei Besi),3.112,101.703,1500,modern_ref,C,JG0232,civil airport in RAF use
+port_swettenham,Port Swettenham (Klang),3.030,101.390,2500,1:1M sketch JG0236 (about 1.5 km),C,JG0236,landing ground
+kluang,Kluang,2.059,103.298,1000,HIND 'Airfield' NNE of Kluang town,C,JG0444,RAF station
+kahang,Kahang,2.240,103.560,2500,modern_ref (approximate),C,,RAF station
+batu_pahat,Batu Pahat,1.850,103.005,3000,1:1M sketch JG0320 (approximate),C,JG0320,civil landing ground
+tengah,Tengah,1.3875,103.7083,1500,Wikipedia 'Tengah Air Base',C,JG0477,RAF station
+sembawang,Sembawang,1.425,103.815,2000,modern_ref,C,,RNAS / RAF station
+seletar,Seletar,1.4169,103.8678,1500,Wikipedia 'Seletar Airport',C,JG0477,RAF station
+kallang,Kallang,1.3108,103.8656,1000,Wikipedia 'Kallang Airport',C,JG0576,civil airport in RAF use

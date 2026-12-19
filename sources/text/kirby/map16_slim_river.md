@@ -22,7 +22,7 @@
 
 ## Japanese armoured column timeline (blue)
 
-The trunk road milestones count from Kuala Lumpur and are printed 60–80 along the road. The railway mileposts, 167–176, are printed separately.
+The trunk road milestones on this map are the Perak count, from Ipoh, increasing southwards, and are printed 60–80 along the road (Trolak bridge about MS 63¾, Slim River bridge MS 76). The railway mileposts, 167–176, are printed separately. (Corrected 2026-12-19: an earlier note said the count was from Kuala Lumpur. HIND 1035 3B/2 shows MS 54 at Sungkai rising to MS 84 near Behrang; see map/tactical/README.md on branch claude/tactical-sungkai.)
 
 | Time | Place on map | Map annotation | Kirby text (gold) |
 |---|---|---|---|

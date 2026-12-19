@@ -4,87 +4,105 @@
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.css">
 <script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.js"></script>
 <style>
- html,body{margin:0;height:100%;font:13px/1.35 system-ui,sans-serif}
+ html,body{margin:0;height:100%;font:13px/1.35 system-ui,sans-serif;background:#d9e3e6}
  #map{position:absolute;inset:0 0 58px 0;background:#d9e3e6}
  .mosaic canvas.leaflet-tile{width:257px!important;height:257px!important}
  .box{position:absolute;z-index:1000;background:#fffffff2;border-radius:6px;box-shadow:0 1px 4px #0004}
- #panel{top:10px;right:10px;padding:10px 12px;max-width:310px;max-height:calc(100% - 100px);overflow:auto}
- #panel.collapsed{padding:0;overflow:visible} #panel.collapsed > :not(#tog){display:none}
- .tog{float:right;margin:-4px -6px 0 8px;border:0;background:none;font:600 13px system-ui,sans-serif;cursor:pointer;color:#333;padding:4px 6px}
- .collapsed .tog{float:none;margin:0;padding:7px 10px}
- #panel h3{margin:0 0 6px;font-size:14px} #panel label{display:block;margin:3px 0}
+ #panel{top:10px;right:10px;max-width:330px;max-height:calc(100% - 100px);overflow:auto;padding:0 12px 10px}
+ #panel.collapsed{padding:0;overflow:visible} #panel.collapsed > :not(.phead){display:none}
+ .phead{position:sticky;top:0;background:#fffffff2;z-index:2;padding:8px 0 4px;display:flex;align-items:center;gap:6px}
+ .phead h3{margin:0;font-size:14px;flex:1}
+ .collapsed .phead{padding:0} .collapsed .phead h3{display:none}
+ .tog{border:0;background:none;font:600 13px system-ui,sans-serif;cursor:pointer;color:#333;padding:4px 6px}
+ .collapsed .tog{padding:7px 10px}
+ #panel label{display:block;margin:3px 0}
  #panel fieldset{border:1px solid #ccc;border-radius:4px;margin:6px 0;padding:4px 8px} #panel legend{font-size:12px;color:#444}
  .note{color:#555;font-size:12px} .warn{color:#8a4b00;font-weight:600}
  #bar{position:absolute;left:0;right:0;bottom:0;height:58px;background:#20252b;color:#eee;display:flex;align-items:center;gap:8px;padding:0 10px;box-sizing:border-box;z-index:1001}
  #bar button{background:#3a424c;color:#eee;border:0;border-radius:4px;padding:5px 8px;cursor:pointer;font:600 12px system-ui}
+ #bar select{max-width:90px}
  #bar input[type=range]{flex:1;min-width:120px}
  #when{font:600 15px ui-monospace,monospace;min-width:170px;text-align:center}
- #ticks{position:absolute;left:0;right:0;bottom:2px;height:12px;pointer-events:none;font-size:10px;color:#aaa}
  #covbox{top:10px;left:54px;padding:5px 9px;max-width:520px;font-size:12px;pointer-events:none}
  #covbox b{font-weight:600} #covbox .dim{color:#666}
  #force{left:10px;bottom:68px;padding:6px 8px;max-width:440px;font-size:12px}
  #force.collapsed{padding:0} #force.collapsed > :not(.tog){display:none}
+ #force .tog{float:right;margin:-4px -6px 0 8px}
  #force table{border-collapse:collapse} #force td,#force th{padding:1px 5px;text-align:right;white-space:nowrap}
  #force th{font-weight:600;color:#444;border-bottom:1px solid #ccc} #force td:first-child,#force th:first-child{text-align:left}
  #force tr.ax{cursor:pointer} #force tr.ax:hover{background:#eef}
+ #key{right:10px;bottom:68px;width:300px;max-width:calc(100% - 20px);max-height:calc(55% - 40px);overflow:auto;padding:0 10px 8px;font-size:11px}
+ #key.collapsed{padding:0;overflow:visible} #key.collapsed > :not(.phead){display:none}
+ #key h4{margin:8px 0 3px;font-size:12px;color:#333;border-bottom:1px solid #ddd}
+ #key .row{display:flex;align-items:center;gap:6px;margin:2px 0} #key .row svg{flex:none}
+ #key .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1px 4px}
+ #key .grid div{display:flex;align-items:center;gap:4px;font-size:11px}
  .badge{display:inline-block;background:#8a4b00;color:#fff;border-radius:3px;padding:0 4px;font-size:10px;font-weight:700;letter-spacing:.5px}
  .ulbl{background:none;border:0;box-shadow:none;padding:0;font:600 10px system-ui,sans-serif;white-space:nowrap;text-shadow:0 0 2px #fff,0 0 2px #fff,0 0 3px #fff}
  .ulbl.C{color:#123a8c} .ulbl.J{color:#9b0f20} .ulbl.inf{font-style:italic;opacity:.8}
- .ulbl.mod{color:#666;font-weight:500;font-style:italic;opacity:.9}
- .badge.mod{background:#666}
+ .ulbl.mod{color:#666;font-weight:500;font-style:italic;opacity:.9} .ulbl.itp{font-style:italic}
+ .ulbl.af{color:#333;font-weight:500;font-size:9px}
+ .badge.mod{background:#666} .badge.itp{background:#2b6e5a}
  .ulbl::before{display:none}
- .msl{background:none;border:0;font:9px system-ui;color:#7a1a00;white-space:nowrap;text-shadow:0 0 2px #fff}
  .pop{max-width:380px;font-size:12px} .pop h4{margin:0 0 4px;font-size:13px}
  .pop q{display:block;margin:3px 0;padding:3px 6px;background:#f4f1e8;border-left:3px solid #b9a66b;quotes:none;font-style:normal}
  .pop .sid{color:#666;font:10px ui-monospace,monospace} .pop .meta{color:#444} .pop .inf{color:#8a4b00;font-weight:600}
- .pop ul{margin:2px 0;padding-left:16px}
- .sw{display:inline-block;width:18px;height:0;border-top:3px solid;vertical-align:middle;margin-right:4px}
- .dot{display:inline-block;width:10px;height:10px;border-radius:50%;vertical-align:middle;margin-right:4px}
-.badge.inf{background:#fde7e9;color:#c0182b;border:1px solid #c0182b}
-.ulbl.infE{font-style:italic}
-.flagInf{color:#c0182b;font-size:11px}
-.badge.sj{background:#c0182b;color:#fff;border:1px solid #f7b5bd}
-.flagSj{color:#7a1030;font-size:11px}
-.pop .sjq{display:block;margin:3px 0;padding:3px 6px;background:#fbeef0;border-left:3px solid #c0182b}
+ .pop ul{margin:2px 0;padding-left:16px} .pop li.now{font-weight:600}
+ .sw{display:inline-block;width:22px;height:0;border-top:3px solid;vertical-align:middle;margin-right:4px;flex:none}
+ .sym{background:none;border:0} .sym svg{display:block;overflow:visible}
+ .badge.inf{background:#fde7e9;color:#c0182b;border:1px solid #c0182b}
+ .ulbl.infE{font-style:italic}
+ .flagInf{color:#c0182b;font-size:11px}
+ .badge.sj{background:#c0182b;color:#fff;border:1px solid #f7b5bd}
+ .flagSj{color:#7a1030;font-size:11px}
+ .pop .sjq{display:block;margin:3px 0;padding:3px 6px;background:#fbeef0;border-left:3px solid #c0182b}
+ .off{color:#999}
+ @media (max-width:700px){#covbox{left:10px;top:60px;max-width:calc(100% - 20px)} #force{max-width:calc(100% - 20px)} #key{max-width:calc(100% - 20px)}}
+.sgnote{margin-top:48px!important;background:rgba(255,248,225,.92);border:1px solid #b08a3a;padding:3px 6px;font:11px/1.3 sans-serif;max-width:300px;border-radius:3px}
 </style></head><body>
 <div id="map"></div>
 <div id="covbox" class="box"><span id="covtxt">loading...</span></div>
 <div id="panel" class="box collapsed">
- <button id="tog" class="tog" aria-expanded="false" title="Show or hide map options">&#9776; Map</button>
- <h3>Malaya, 8 Dec 1941 &ndash; 15 Feb 1942</h3>
+ <div class="phead"><h3>Malaya, 8 Dec 1941 &ndash; 15 Feb 1942</h3><button id="tog" class="tog" aria-expanded="false" title="Show or hide map options">&#9776; Map</button></div>
  <div class="note">Where each unit was, where the front was, who held which sector. Every element cites its source record and sentences (click it).
-  <span class="warn">Dashed / italic = inferred</span>; fronts and sectors are derived; force ratios are <span class="badge">MODELLED</span>.
+  <span class="warn">Dashed frame / italic = inferred</span>; fronts and sectors are derived; force ratios are <span class="badge">MODELLED</span>.
   Positions come from model-extracted records that have not been hand-checked.</div>
- <fieldset><legend>Layers</legend>
+ <fieldset><legend>Units</legend>
   <label><input type="checkbox" id="lyUnits" checked> Units (latest position, no older than <select id="maxAge"><option value="3" selected>3 days</option><option value="7">7 days</option><option value="14">14 days</option></select>)</label>
   <label style="margin-left:18px"><input type="checkbox" id="lyOrd" checked> incl. positions inferred from orders / relative places</label>
-  <label style="margin-left:18px"><input type="checkbox" id="lyInfE" checked> <span class="badge inf">INFERRED ENEMY</span> generic "the enemy / the Japanese" attributed to a formation by date and place (red hollow dots, "?")</label>
-  <label style="margin-left:18px"><input type="checkbox" id="lyJaW" checked> <span class="badge sj">JA WIKIPEDIA</span> Japanese Wikipedia, after Senshi S&#333;sho: unit events from a secondary source, not hand-checked against the original (solid red dots, pink outline, "w")</label>
-  <label style="margin-left:18px"><input type="checkbox" id="lyMod" checked> <span class="badge mod">MODELLED</span> last known / assigned positions where nothing is stated (hollow dotted rings, "~")</label>
+  <label style="margin-left:18px"><input type="checkbox" id="lyInfE" checked> <span class="badge inf">INFERRED ENEMY</span> generic "the enemy / the Japanese" attributed to a formation by date and place (hollow dashed frame, "?")</label>
+  <label style="margin-left:18px"><input type="checkbox" id="lyJaW" checked> <span class="badge sj">JA WIKIPEDIA</span> Japanese Wikipedia, after Senshi S&#333;sho: secondary source, not hand-checked (pink frame, "w")</label>
+  <label style="margin-left:18px"><input type="checkbox" id="lyMod" checked> <span class="badge mod">MODELLED</span> last known / assigned positions where nothing is stated (dotted frame, "~")</label>
+  <label style="margin-left:18px"><input type="checkbox" id="lyItp" checked> <span class="badge itp">INTERPOLATED</span> between two observations &le; 3 days apart, along the traced roads where both ends are on one (long-dash frame, "&rarr;")</label>
   <label style="margin-left:18px"><input type="checkbox" id="lyLbl" checked> labels (declutter by echelon and zoom)</label>
   <label style="margin-left:18px"><input type="checkbox" id="lyTrk"> tracks (last 3 days)</label>
+  <label style="margin-left:18px">symbols <select id="symMode"><option value="nato" selected>NATO / APP-6 style</option><option value="dot">dots (old style)</option></select></label>
+ </fieldset>
+ <fieldset><legend>Operations</legend>
   <label><input type="checkbox" id="lyFront" checked> Fronts per axis (derived) and stated front lines</label>
-  <label><input type="checkbox" id="lyMove" checked> Movement arrows (last 18 h)</label>
+  <label><input type="checkbox" id="lyMove" checked> Movement arrows (fade over 36 h)</label>
   <label><input type="checkbox" id="lySect" checked> Command sectors (hulls of the formation's located units)</label>
   <label style="margin-left:18px">level <select id="sectLvl"><option value="1">corps</option><option value="2" selected>division</option><option value="3">+ brigade / force</option></select></label>
+  <label><input type="checkbox" id="lyAir" checked> Airfields and their status on the date</label>
   <label><input type="checkbox" id="lyLoc"> Line of communication (distance along the axis from the landing point / to Singapore)</label>
   <label><input type="checkbox" id="lyAxis"> Axis lines</label>
  </fieldset>
- <label>Period map opacity <input id="op" type="range" min="0" max="1" step="0.05" value="0.85"></label>
- <fieldset><legend>Key</legend>
-  <div><span class="dot" style="background:#1f4fbf"></span>Commonwealth &nbsp; <span class="dot" style="background:#c0182b"></span>Japanese</div>
-  <div><span class="dot" style="border:2px dashed #1f4fbf;width:7px;height:7px"></span>position inferred (order / relative place)</div>
-  <div><span class="dot" style="border:2px solid #c0182b;background:#fff;width:7px;height:7px"></span>INFERRED ENEMY: the source says "the enemy" / "the Japanese"; the formation is inferred from date and place (red hollow, label "?", never stated)</div>
-  <div><span class="dot" style="background:#c0182b;border:2px solid #f7b5bd;width:7px;height:7px"></span>JAPANESE WIKIPEDIA, after Senshi S&#333;sho (secondary source; label "w"): a stated or order observation within 24 h wins</div>
-  <div><span class="dot" style="border:2px dotted #666;width:7px;height:7px"></span>MODELLED: last known / assigned / advanced position, no observation in the last 3 days (grey "~" label)</div>
-  <div><span class="dot" style="border:2px solid #e08a00;width:7px;height:7px"></span>contradicts the unit's chronology (&gt; 80 km/day)</div>
-  <div><span class="sw" style="border-color:#c0182b"></span>J front bar &nbsp;<span class="sw" style="border-color:#1f4fbf"></span>C front bar</div>
-  <div><span class="sw" style="border-color:#e08a00;border-top-style:dashed"></span>gap between fronts &nbsp;<span class="sw" style="border-color:#c0182b;opacity:.4"></span>road held by J</div>
-  <div><span class="sw" style="border-color:#1f4fbf;border-top-style:dotted"></span>stated front line (Percival) &nbsp;<span class="sw" style="border-color:#555;border-top-style:dotted"></span>line of communication</div>
-  <div><span class="sw" style="border-color:#333"></span>stated move &nbsp;<span class="sw" style="border-color:#333;border-top-style:dashed"></span>ordered / start inferred</div>
+ <fieldset><legend>Map</legend>
+  <label><input type="checkbox" id="lyRoad" checked> Traced roads and railways (HIND 1076; Singapore on HIND 1035)</label>
+  <label><input type="checkbox" id="lyRiver"> Rivers <span class="note">(modern DEM-derived)</span></label>
+  <label><input type="checkbox" id="lyHill"> Hillshade <span class="note">(Copernicus DEM, modern)</span></label>
+  <label><input type="checkbox" id="lyCont"> Contours <span class="note">(Copernicus DEM, modern)</span></label>
+  <label><input type="checkbox" id="lyLand"> Land cover <span class="badge" style="background:#555">MODERN 2021</span> <span class="note">(ESA WorldCover; not 1941)</span></label>
+  <label><input type="checkbox" id="lySg" checked> Singapore &amp; Johore Bahru, HIND 1035 3L/12 (1945 edn; may show post-1942 features) at island zoom</label>
+  <label>Period map opacity <input id="op" type="range" min="0" max="1" step="0.05" value="0.85"></label>
+  <div class="note" id="layNote"></div>
  </fieldset>
  <div class="note" id="assume"></div>
  <div class="note" id="cov"></div>
+</div>
+<div id="key" class="box">
+ <div class="phead"><h3>Key</h3><button id="ktog" class="tog" aria-expanded="true" title="Show or hide the key">&times;</button></div>
+ <div id="keybody"></div>
 </div>
 <div id="force" class="box">
  <button class="tog" id="ftog" title="Show or hide the force-ratio panel">&times;</button>
@@ -94,32 +112,39 @@
 </div>
 <div id="bar">
  <button id="play" title="Play / pause">&#9654;</button>
- <button id="bday" title="Back one day">&laquo;</button><button id="bhr" title="Back one hour">&lsaquo;</button>
+ <button id="bday" title="Back one day">&laquo;</button><button id="bhr" title="Back one step">&lsaquo;</button>
  <div id="when">&ndash;</div>
- <button id="fhr" title="Forward one hour">&rsaquo;</button><button id="fday2" title="Forward one day">&raquo;</button>
+ <button id="fhr" title="Forward one step">&rsaquo;</button><button id="fday2" title="Forward one day">&raquo;</button>
  <input id="slider" type="range" min="0" max="1" step="1" value="0" aria-label="Date and time">
+ <select id="stepH" title="Step size"><option value="1">1 h</option><option value="3" selected>3 h</option><option value="6">6 h</option><option value="24">1 day</option></select>
  <select id="speed" title="Playback speed"><option value="250">fast</option><option value="600" selected>normal</option><option value="1200">slow</option></select>
 </div>
 <script>
 const q = new URLSearchParams(location.search);
 const esc = s => String(s == null ? '' : s).replace(/[&<>"]/g, c => ({'&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;'}[c]));
 const $ = id => document.getElementById(id);
-const panel = $('panel'), tog = $('tog');
-const setPanel = open => { panel.classList.toggle('collapsed', !open); tog.setAttribute('aria-expanded', String(open)); tog.innerHTML = open ? '&times;' : '&#9776; Map'; };
-tog.onclick = () => setPanel(panel.classList.contains('collapsed'));
+const boxTog = (box, btn, closedHtml) => open => { box.classList.toggle('collapsed', !open); btn.setAttribute('aria-expanded', String(open)); btn.innerHTML = open ? '&times;' : closedHtml; };
+const setPanel = boxTog($('panel'), $('tog'), '&#9776; Map'), setKey = boxTog($('key'), $('ktog'), '&#9638; Key');
+$('tog').onclick = () => setPanel($('panel').classList.contains('collapsed'));
+$('ktog').onclick = () => setKey($('key').classList.contains('collapsed'));
 if (q.get('panel') === 'open') setPanel(true);
+if (q.get('key') === 'closed' || (q.get('key') !== 'open' && innerWidth < 700)) setKey(false);
 $('ftog').onclick = () => { const c = $('force').classList.toggle('collapsed'); $('ftog').innerHTML = c ? '&#9878; Force ratio' : '&times;'; };
 if (q.get('force') === 'closed') $('ftog').click();
 
-const map = L.map('map', {zoomSnap: 0.5, minZoom: 6, maxZoom: 14, preferCanvas: false}).setView([4.4, 102.0], 7);
+const map = L.map('map', {zoomSnap: 0.5, minZoom: 6, maxZoom: 15, preferCanvas: false}).setView([4.4, 102.0], 7);
 map.attributionControl.addAttribution('Period map: HIND 1076 (Survey of India, 1944&ndash;45), ANU Map Collection | Sources: Kirby, Prasad, Percival, Brooke-Popham, Wigmore, JM-54, JM-107');
-[['sectors', 410], ['fronts', 420], ['moves', 430], ['units', 640]].forEach(([n, z]) => { map.createPane(n); map.getPane(n).style.zIndex = z; });
+const ATTR_GEO = 'Relief: Copernicus DEM GLO-30 &copy; DLR e.V. 2010&ndash;2014 and &copy; Airbus Defence and Space GmbH 2014&ndash;2018, provided under COPERNICUS by the EU and ESA';
+const ATTR_LC = 'Land cover (modern): &copy; ESA WorldCover project 2021 / contains modified Copernicus Sentinel data (2021), CC BY 4.0';
+const ATTR_SG = 'Singapore: HIND 1035 3L/12, 4th edn 1945, National Library of Australia';
+[['hill', 205], ['land', 210], ['sg25', 215], ['geo', 380], ['roads', 395], ['sectors', 410], ['fronts', 420], ['moves', 430], ['airf', 600], ['units', 640]]
+  .forEach(([n, z]) => { map.createPane(n); map.getPane(n).style.zIndex = z; });
+['hill', 'land', 'sg25', 'geo', 'roads'].forEach(n => map.getPane(n).style.pointerEvents = 'none');
 
-// ---- period map: packed pyramid (tilepack.json + tp_*.webp, see map/pack_tiles.py)
-let tiles = null;
-const opacity = () => +$('op').value;
-$('op').oninput = () => tiles && tiles.setOpacity(opacity());
-const packLayer = (t, base) => {
+// ---- packed tile pyramids (tilepack.json + tp_*.webp, see map/pack_tiles.py)
+const getJ = u => fetch(u).then(r => { if (!r.ok) throw new Error(u); return r.json(); });
+const getFirst = us => us.reduce((p, u) => p.catch(() => getJ(u).then(j => [j, u.replace(/[^/]*$/, '')])), Promise.reject());
+const packLayer = (t, base, o = {}) => {
   const bufs = {};
   const bundle = i => bufs[i] || (bufs[i] = new Promise((ok, no) => {
     const im = new Image(); im.onload = () => ok(im); im.onerror = no; im.src = base + t.bundles[i].file; }));
@@ -131,12 +156,46 @@ const packLayer = (t, base) => {
     bundle(e[0]).then(im => { cv.getContext('2d').drawImage(im, e[1] * s, e[2] * s, s, s, 0, 0, s, s); done(null, cv); },
                       err => done(err || new Error('tile'), cv));
     return cv; }});
-  return new Pack({minZoom: 5, maxZoom: 14, minNativeZoom: t.zmin, maxNativeZoom: t.zmax, bounds: t.bounds_wgs84,
-                   opacity: opacity(), className: 'mosaic', tileSize: t.tile_size});
+  return new Pack(Object.assign({minZoom: 5, maxZoom: 15, minNativeZoom: t.zmin, maxNativeZoom: t.zmax, bounds: t.bounds_wgs84,
+                   className: 'mosaic', tileSize: t.tile_size}, o));
 };
-const getJ = u => fetch(u).then(r => { if (!r.ok) throw 0; return r.json(); });
-getJ('tilepack.json').then(t => [t, '']).catch(() => getJ('dist/tilepack.json').then(t => [t, 'dist/']))
-  .then(([t, b]) => { tiles = packLayer(t, b).addTo(map); }).catch(() => {});
+let tiles = null;
+const opacity = () => +$('op').value;
+$('op').oninput = () => tiles && tiles.setOpacity(opacity());
+getFirst(['tilepack.json', 'dist/tilepack.json']).then(([t, b]) => { tiles = packLayer(t, b, {opacity: opacity()}).addTo(map); }).catch(() => {});
+
+// optional layers: each loads on first use; a missing file greys out its checkbox
+const LAYNOTE = {};
+const noteLay = (id, txt) => { LAYNOTE[id] = txt; $('layNote').innerHTML = Object.values(LAYNOTE).map(esc).join('<br>'); };
+const lazy = {};
+function optLayer(id, make) {
+  const cb = $(id);
+  const apply = () => {
+    if (!cb.checked) { if (lazy[id] && lazy[id].l) map.removeLayer(lazy[id].l); return; }
+    if (!lazy[id]) lazy[id] = {p: make().then(l => { lazy[id].l = l; return l; }).catch(e => {
+      cb.checked = false; cb.disabled = true; cb.parentElement.classList.add('off'); noteLay(id, (cb.parentElement.textContent.trim().split('(')[0]) + ': not in this build'); })};
+    lazy[id].p.then(l => l && cb.checked && l.addTo(map));
+  };
+  cb.addEventListener('change', apply); apply();
+}
+optLayer('lyHill', () => getFirst(['geodata/hillshade/tilepack.json', '../geodata/hillshade/tilepack.json']).then(([t, b]) => packLayer(t, b, {pane: 'hill', opacity: .55, className: '', attribution: ATTR_GEO})));
+optLayer('lyLand', () => getFirst(['geodata/landcover/tilepack.json', '../geodata/landcover/tilepack.json']).then(([t, b]) => packLayer(t, b, {pane: 'land', opacity: .5, className: '', attribution: ATTR_LC})));
+optLayer('lyCont', () => getFirst(['geodata/contours.geojson', '../geodata/contours.geojson']).then(([g]) => L.geoJSON(g, {pane: 'geo', interactive: false,
+  style: f => { const p = f.properties, e = +(p.elev || 0), mj = p.major != null ? p.major : e % 500 === 0; return {color: '#8a5a2b', weight: mj ? 1.1 : .6, opacity: .7}; }})));
+optLayer('lyRiver', () => getFirst(['geodata/rivers.geojson', '../geodata/rivers.geojson']).then(([g]) => L.geoJSON(g, {pane: 'geo', interactive: false,
+  onEachFeature: (f, l) => f.properties.name && l.bindTooltip(esc(f.properties.name) + ' (modern DEM-derived course)', {sticky: true}),
+  style: f => { const p = f.properties, o = +(p.order || p.strahler || 3), a = +(p.area_km2 || 0);
+    const w = a ? Math.min(3.5, .6 + Math.log10(Math.max(a, 100) / 100) * 1.1) : Math.min(3.5, .4 + o * .4); return {color: '#2c6fb3', weight: w, opacity: .8}; }})));
+// HIND 1035 sheet 3L/12 Singapore & Johore Bahru (4th edn 1945, revised from 1945 air photos), georeferenced in
+// map/hind1035/georef_3L12.py (checkpoint RMS ~53 m): takes over from HIND 1076 at island zoom
+optLayer('lySg', () => getFirst(['hind1035/tiles_3L12/tilepack.json', '../hind1035/tiles_3L12/tilepack.json']).then(([t, b]) => {
+  const l = packLayer(t, b, {pane: 'sg25', minZoom: 11.5, opacity: .95, className: '', attribution: ATTR_SG});
+  const fade = () => tiles && tiles.setOpacity(map.getZoom() >= 11.5 && map.getBounds().intersects(L.latLngBounds(t.bounds_wgs84)) && map.hasLayer(l) ? Math.min(opacity(), .35) : opacity());
+  const note = L.control({position: 'topright'});
+  note.onAdd = () => { const d = L.DomUtil.create('div', 'sgnote'); d.innerHTML = 'Base: HIND 1035 3L/12, 4th edn 1945, revised from 1945 air photos. Airstrips, camps, roads and reclamation may postdate Feb 1942. Position error ~50 m.'; return d; };
+  const fade2 = () => { fade(); const on = map.hasLayer(l) && map.getZoom() >= 11.5 && map.getBounds().intersects(L.latLngBounds(t.bounds_wgs84));
+    if (on && !note._map) note.addTo(map); else if (!on && note._map) note.remove(); };
+  map.on('zoomend moveend', fade2); l.on('add remove', fade2); return l; }));
 
 // ---- time
 const toMs = s => Date.UTC(+s.slice(0, 4), +s.slice(5, 7) - 1, +s.slice(8, 10), +s.slice(11, 13), +s.slice(14, 16));
@@ -146,17 +205,88 @@ const fmt = s => { const d = new Date(toMs(s)); return `${DOW[d.getUTCDay()]} ${
 const fmtD = s => { const d = new Date(toMs(s.slice(0, 10) + 'T00:00')); return `${d.getUTCDate()} ${MON[d.getUTCMonth()]} ${d.getUTCFullYear()}`; };
 const H = 3600e3;
 const STALEH = () => +$('maxAge').value * 24 * H;
+const ITP_MAX_H = 72;        // never interpolate across a gap longer than this
 
-let D = null, T = null, SENT = {};
+let D = null, T = null, SENT = {}, AF = null, ROADS = null;
 const L_sect = L.layerGroup().addTo(map), L_front = L.layerGroup().addTo(map), L_move = L.layerGroup().addTo(map),
-      L_unit = L.layerGroup().addTo(map), L_trk = L.layerGroup().addTo(map), L_loc = L.layerGroup(), L_axis = L.layerGroup();
+      L_unit = L.layerGroup().addTo(map), L_trk = L.layerGroup().addTo(map), L_loc = L.layerGroup(), L_axis = L.layerGroup(),
+      L_air = L.layerGroup().addTo(map), L_road = L.layerGroup().addTo(map);
 const sideCol = {C: '#1f4fbf', J: '#c0182b'};
 const echR = {coy: 5, bty: 5, sqn: 5, bn: 6, regt: 7, det: 7, force: 7, grp: 7, group: 7, bde: 8, hq: 8, fortress: 9, div: 10, corps: 11, fleet: 9, army: 12, command: 12, army_group: 12};
 const AXN = {trunk: 'West-coast trunk', kroh: 'Kroh road', kelantan: 'Kelantan', pahang: 'Pahang', east_coast: 'East coast', coast: 'West coast road', kluang: 'Kluang', singapore: 'Singapore Island'};
 const tqTxt = {clock: 'clock time stated', clock_jm_shifted: 'JM clock time, shifted -1h30 from Tokyo time (assumption; LOW confidence)',
   part: 'part of day stated; default hour', none: 'no time stated; shown at 12:00', ctx_date: 'undated record; date inherited from context'};
-const quotes = ids => ids.map(i => `<q>${esc(SENT[i] || '(sentence text loading or missing)')} <span class="sid">[${esc(i)}]</span></q>`).join('');
+const quotes = (ids, S = SENT) => ids.map(i => `<q>${esc(S[i] || SENT[i] || '(sentence text loading or missing)')} <span class="sid">[${esc(i)}]</span></q>`).join('');
 
+// ---- NATO / APP-6 style unit symbols (inline SVG; no library)
+// Friendly = rectangle (blue), hostile = diamond (red). Branch icon inside, echelon mark above.
+// Provenance is carried by the frame: solid = stated; dashed = inferred from an order / relative place;
+// short dash + hollow = inferred enemy; pink frame = Japanese Wikipedia; dotted + hollow = modelled;
+// long dash = interpolated between two observations; orange halo = contradicts the unit's chronology.
+const SYM = {
+  fill: {C: '#80c8f0', J: '#f39090'}, frame: {C: '#0b2a6b', J: '#6b0010'},
+  ech: {coy: 'I', bty: 'I', sqn: 'I', bn: 'II', regt: 'III', bde: 'X', fortress: 'XX', div: 'XX', corps: 'XXX', army: 'XXXX', command: 'XXXXX', army_group: 'XXXXX', fleet: 'XXX'},
+  tf: {force: 1, det: 1, grp: 1, group: 1},
+  scale: {coy: .62, bty: .62, sqn: .62, bn: .7, regt: .78, det: .78, force: .8, grp: .78, group: .78, bde: .84, fortress: .92, div: .92, corps: 1, army: 1.05, command: 1.05, army_group: 1.05, fleet: .9},
+  prov: {stated: {}, order: {dash: '4 2.5', fo: .55}, rel: {dash: '4 2.5', fo: .55}, inferred_enemy: {dash: '2.5 2', fo: .12, w: 2},
+         secondary_ja: {stroke: '#e8869a', w: 2.6}, modelled: {dash: '.1 3.2', fo: 0, w: 2.2, cap: 'round', grey: 1}, interp: {dash: '7 3', fo: .45}},
+};
+function echMark(e, x0, y0, s) {          // marks centred on x0, bottom at y0
+  const m = SYM.ech[e]; if (!m) return '';
+  const n = m.length, gap = 5, w = (n - 1) * gap, out = [];
+  for (let i = 0; i < n; i++) {
+    const x = x0 - w / 2 + i * gap;
+    out.push(m[i] === 'I' ? `M${x},${y0}v-7` : `M${x - 2.5},${y0}l5,-7M${x - 2.5},${y0 - 7}l5,7`);
+  }
+  return `<path d="${out.join('')}" stroke="${s}" stroke-width="1.3" fill="none"/>`;
+}
+function icon(type, ech, b, s) {          // b = icon box [x0,y0,x1,y1]
+  const [x0, y0, x1, y1] = b, cx = (x0 + x1) / 2, cy = (y0 + y1) / 2, w = x1 - x0, h = y1 - y0;
+  const P = d => `<path d="${d}" stroke="${s}" stroke-width="1.3" fill="none"/>`;
+  const X = P(`M${x0},${y0}L${x1},${y1}M${x0},${y1}L${x1},${y0}`), OV = `<ellipse cx="${cx}" cy="${cy}" rx="${w * .32}" ry="${h * .28}" stroke="${s}" stroke-width="1.3" fill="none"/>`;
+  const SL = P(`M${x0},${y1}L${x1},${y0}`), T = (t, sz = 6.5, dy = 0) => `<text x="${cx}" y="${cy + sz * .36 + dy}" font-size="${sz}" font-family="system-ui,sans-serif" font-weight="700" text-anchor="middle" fill="${s}">${t}</text>`;
+  switch (type) {
+    case 'inf': case 'vol': return X + (type === 'vol' ? T('V', 5.5, h * .28) : '');
+    case 'irreg': return X + T('G', 5.5, h * .28);
+    case 'armour': return OV;
+    case 'mixed': return X + OV;
+    case 'recce': return SL;
+    case 'mg': return X + T('MG', 5.5, h * .3);
+    case 'arty': return `<circle cx="${cx}" cy="${cy}" r="${Math.min(w, h) * .16}" fill="${s}"/>`;
+    case 'coast': return `<circle cx="${cx}" cy="${cy - 1.5}" r="${Math.min(w, h) * .14}" fill="${s}"/>` + P(`M${x0 + 3},${y1 - 3}q${w / 8},-3 ${w / 4 - 1.5},0t${w / 4 - 1.5},0t${w / 4 - 1.5},0`);
+    case 'aa': return P(`M${x0 + 2},${y1}Q${cx},${y0 - 2} ${x1 - 2},${y1}`);
+    case 'eng': return P(`M${cx - w * .3},${cy + 3}v-5h${w * .6}v5M${cx},${cy - 2}v5`);
+    case 'air': return P(`M${cx - w * .3},${cy - 3.5}L${cx + w * .3},${cy + 3.5}V${cy - 3.5}L${cx - w * .3},${cy + 3.5}Z`);
+    case 'naval': return P(`M${cx},${cy - 5}v9.5M${cx - 4},${cy - 2.5}h8M${cx - 5},${cy + 1}q5,6 10,0`);
+    case 'med': return P(`M${cx},${y0 + 1}V${y1 - 1}M${x0 + 2},${cy}H${x1 - 2}`);
+    case 'svc': return P(`M${x0},${y1}L${x1},${y0}`) + T('S', 5.5, -h * .1);
+    case 'hq': return ['div', 'bde', 'fortress', 'force', 'grp', 'group', 'det'].includes(ech) ? X : T('HQ', 7);
+    default: return T('?', 7);
+  }
+}
+const symCache = {};
+function symbol(u, prov, z, extra = {}) {
+  const key = [u.sd, u.type, u.ech, prov, z < 8 ? 's' : z < 10 ? 'm' : 'l', extra.jump ? 1 : 0, extra.op || 1].join('|');
+  if (symCache[key]) return symCache[key];
+  const P = SYM.prov[prov] || {}, sd = u.sd === 'J' ? 'J' : 'C';
+  const k = (SYM.scale[u.ech] || .7) * (z < 7.5 ? .62 : z < 9 ? .8 : z < 11 ? .95 : 1.1);
+  const stroke = P.grey ? '#555' : (P.stroke || SYM.frame[sd]), iconS = P.grey ? '#555' : SYM.frame[sd];
+  const fill = SYM.fill[sd], fo = P.fo == null ? 1 : P.fo, sw = P.w || 1.6;
+  let frame, box, top, hq = '';
+  if (sd === 'C') { frame = `<rect x="-18" y="-12" width="36" height="24"`; box = [-18, -12, 18, 12]; top = -12; }
+  else { frame = `<path d="M0,-17L17,0L0,17L-17,0Z"`; box = [-8.5, -8.5, 8.5, 8.5]; top = -17; }
+  const fr = a => frame + ` fill="${fill}" fill-opacity="${fo}" stroke="${stroke}" stroke-width="${sw}"${P.dash ? ` stroke-dasharray="${P.dash}"` : ''}${P.cap ? ` stroke-linecap="${P.cap}"` : ''}${a || ''}/>`;
+  const halo = extra.jump ? frame + ` fill="none" stroke="#e08a00" stroke-width="6" stroke-opacity=".85"/>` : '';
+  if (u.type === 'hq' && !['div', 'bde', 'fortress', 'force', 'grp', 'group', 'det'].includes(u.ech)) hq = `<path d="M${sd === 'C' ? -18 : -17},${sd === 'C' ? 12 : 0}v12" stroke="${stroke}" stroke-width="1.6"/>`;
+  const tf = SYM.tf[u.ech] ? `<path d="M-9,${top - 2}v-7h18v7" stroke="${stroke}" stroke-width="1.2" fill="none"/>` : '';
+  const em = echMark(u.ech, 0, top - 2.5, stroke);
+  const W = 46 * k, Hh = 58 * k;
+  const svg = `<svg xmlns="http://www.w3.org/2000/svg" width="${W.toFixed(1)}" height="${Hh.toFixed(1)}" viewBox="-23 -29 46 58" style="opacity:${extra.op || 1}">${halo}${fr()}${icon(u.type, u.ech, box, iconS)}${hq}${tf}${em}</svg>`;
+  return symCache[key] = {svg, w: W, h: Hh, r: (sd === 'C' ? 18 : 17) * k};
+}
+const symIcon = s => L.divIcon({className: 'sym', html: s.svg, iconSize: [s.w, s.h], iconAnchor: [s.w / 2, s.h / 2]});
+
+// ---- popups
 function unitPopup(id, o) {
   const u = D.units[id], hist = u.obs.filter(x => x.t <= T && x !== o).slice(-5).reverse();
   if (o.k === 'inferred_enemy') return infPopup(id, u, o, hist);
@@ -169,7 +299,6 @@ function unitPopup(id, o) {
   ${o.note ? `<div class="meta">note: ${esc(o.note)}</div>` : ''}${quotes(o.ctx_s ? o.s.concat([o.ctx_s]) : o.s)}
   <div class="meta"><b>Earlier observations</b><ul>${hist.map(x => `<li>${fmt(x.t)} ${esc(x.pl)} ${x.k !== 'stated' ? '(' + x.k + ')' : ''} <span class="sid">${esc(x.s.join(' '))}</span></li>`).join('')}</ul></div></div>`;
 }
-
 function infPopup(id, u, o, hist) {
   const a = o.inf, ALT = (a.alts || '').split(';').filter(Boolean).map(x => (D.units[x] || {}).short || x).join(', ');
   return `<div class="pop"><h4>${esc(u.name)}? <span class="badge inf">INFERRED ENEMY</span></h4><div class="meta">${esc(id)} &middot; ${esc(u.ech)} ${esc(u.type)}</div>
@@ -179,7 +308,6 @@ function infPopup(id, u, o, hist) {
   ${(o.fl || []).map(f => `<div class="inf">&#9873; ${esc(f)}</div>`).join('')}${quotes(o.ctx_s ? o.s.concat([o.ctx_s]) : o.s)}
   <div class="meta"><b>Earlier observations</b><ul>${hist.map(x => `<li>${fmt(x.t)} ${esc(x.pl)} ${x.k !== 'stated' ? '(' + x.k + ')' : ''}</li>`).join('')}</ul></div></div>`;
 }
-
 function sjPopup(id, u, o, hist) {
   const a = o.sj, cf = {h: 'high', m: 'medium', l: 'low'}[a.conf] || a.conf;
   return `<div class="pop"><h4>${esc(u.name)} <span class="badge sj">JA WIKIPEDIA</span></h4><div class="meta">${esc(id)} &middot; ${esc(u.ech)} ${esc(u.type)}${o.as !== id ? ' &middot; row names it ' + esc(o.as) : ''}</div>
@@ -192,7 +320,6 @@ function sjPopup(id, u, o, hist) {
   ${(o.fl || []).map(f => `<div class="inf">&#9873; ${esc(f)}</div>`).join('')}
   <div class="meta"><b>Earlier observations</b><ul>${hist.map(x => `<li>${fmt(x.t)} ${esc(x.pl)} ${x.k !== 'stated' ? '(' + x.k + ')' : ''}</li>`).join('')}</ul></div></div>`;
 }
-
 const modKind = {carry: 'carried forward from its last stated position', sector: 'assigned to an area / sector', disposition: 'placed at its recorded sector / position (Singapore island dispositions)', parent: 're-anchored to its parent formation (the parent moved on)',
   advance: 'advanced along its axis from its last position (never ahead of the J front)', landing: 'placed at its landing place', centroid: 'formation drawn at the centroid of its located units'};
 function modPopup(id, g) {
@@ -203,6 +330,12 @@ function modPopup(id, g) {
   <div class="meta">anchor ${fmt(g.at)} (${age < 1 ? 'today' : age.toFixed(0) + ' d ago'}); area &plusmn;${(g.acc / 1000).toFixed(1)} km; confidence ${g.cf === 'm' ? 'medium' : 'low'}${g.id ? '; record <span class="sid">' + esc(g.id) + '</span>' : ''}.
   ${g.k === 'disposition' ? 'A recorded disposition held until a newer one or a stated observation (island_dispositions.csv); the point is read off the 1940s sheet, not an observation of this unit.' : 'Not an observation: replaced as soon as the unit is stated or ordered somewhere.'}</div>${quotes(g.s || [])}
   ${hist.length ? `<div class="meta"><b>Latest observations</b><ul>${hist.map(x => `<li>${fmt(x.t)} ${esc(x.pl)} ${x.k !== 'stated' ? '(' + x.k + ')' : ''}</li>`).join('')}</ul></div>` : ''}</div>`;
+}
+function itpPopup(id, a, b, f, via) {
+  const u = D.units[id];
+  return `<div class="pop"><h4>&rarr; ${esc(u.name)} <span class="badge itp">INTERPOLATED</span></h4><div class="meta">${esc(id)} &middot; ${esc(u.ech)} ${esc(u.type)}</div>
+  <div class="inf">Not an observation. Drawn ${Math.round(f * 100)}% of the way from <b>${esc(a.pl)}</b> (${fmt(a.t)}, ${esc(a.k)}) to <b>${esc(b.pl)}</b> (${fmt(b.t)}, ${esc(b.k)}), ${via ? 'along the traced road network (' + via.toFixed(0) + ' km)' : 'on a straight line (no traced road joins the two places)'}; constant speed assumed. Pairs more than ${ITP_MAX_H / 24} days apart are never interpolated.</div>
+  <div class="meta"><b>From</b> record <span class="sid">${esc(a.id)}</span></div>${quotes(a.s || [])}<div class="meta"><b>To</b> record <span class="sid">${esc(b.id)}</span></div>${quotes(b.s || [])}</div>`;
 }
 
 // ---- geometry helpers for axes (chainage in metres along D.fronts[a].line)
@@ -217,6 +350,49 @@ function sliceAx(ax, c0, c1) {
   for (let i = 0; i < ax.cum.length; i++) if (ax.cum[i] > c0 && ax.cum[i] < c1) out.push(ax.line[i]);
   out.push(atCh(ax, c1)); return out;
 }
+const kmBetween = (a, b) => { const k = Math.cos((a[0] + b[0]) / 2 * Math.PI / 180); return Math.hypot((b[0] - a[0]) * 110.6, (b[1] - a[1]) * 111.3 * k); };
+
+// ---- road network (roads_layer.json) for interpolation along roads
+const NET = {nodes: [], adj: [], grid: new Map(), cache: new Map()};
+function buildNet(R) {
+  const key = p => p[0].toFixed(3) + ',' + p[1].toFixed(3);       // ~110 m: joins lines that share junctions
+  const idx = new Map(), node = p => { const k = key(p); if (!idx.has(k)) { idx.set(k, NET.nodes.length); NET.nodes.push(p); NET.adj.push([]); } return idx.get(k); };
+  for (const r of R.lines) {
+    if (r.cls === 'straight') continue;
+    let prev = null;
+    for (const p of r.line) { const n = node(p); if (prev != null && prev !== n) { const d = kmBetween(NET.nodes[prev], p); NET.adj[prev].push([n, d]); NET.adj[n].push([prev, d]); } prev = n; }
+  }
+  NET.nodes.forEach((p, i) => { const g = Math.floor(p[0] * 20) + ':' + Math.floor(p[1] * 20); if (!NET.grid.has(g)) NET.grid.set(g, []); NET.grid.get(g).push(i); });
+}
+function nearNode(p, maxKm) {
+  let best = -1, bd = maxKm; const gy = Math.floor(p[0] * 20), gx = Math.floor(p[1] * 20);
+  for (let dy = -1; dy <= 1; dy++) for (let dx = -1; dx <= 1; dx++) for (const i of NET.grid.get((gy + dy) + ':' + (gx + dx)) || []) {
+    const d = kmBetween(p, NET.nodes[i]); if (d < bd) { bd = d; best = i; } }
+  return best;
+}
+function roadPath(a, b) {           // node path between two points, or null
+  const ck = a.join() + '|' + b.join(); if (NET.cache.has(ck)) return NET.cache.get(ck);
+  let res = null; const s = nearNode(a, 3), t = nearNode(b, 3);
+  if (s >= 0 && t >= 0 && s !== t) {
+    const dist = new Map([[s, 0]]), prev = new Map(), heap = [[0, s]], seen = new Set();
+    while (heap.length) {
+      let bi = 0; for (let i = 1; i < heap.length; i++) if (heap[i][0] < heap[bi][0]) bi = i;
+      const [d, n] = heap.splice(bi, 1)[0]; if (seen.has(n)) continue; seen.add(n); if (n === t) break; if (d > 400) break;
+      for (const [m, w] of NET.adj[n]) { const nd = d + w; if (nd < (dist.has(m) ? dist.get(m) : Infinity)) { dist.set(m, nd); prev.set(m, n); heap.push([nd, m]); } }
+    }
+    if (seen.has(t)) {
+      const pts = [b]; let n = t; while (n !== s) { pts.push(NET.nodes[n]); n = prev.get(n); } pts.push(NET.nodes[s], a); pts.reverse();
+      const len = dist.get(t) + kmBetween(a, NET.nodes[s]) + kmBetween(b, NET.nodes[t]);
+      if (len < 2.5 * kmBetween(a, b) + 3) res = {pts, len};
+    }
+  }
+  NET.cache.set(ck, res); return res;
+}
+function alongPath(pts, f) {
+  const seg = []; let tot = 0; for (let i = 1; i < pts.length; i++) { const d = kmBetween(pts[i - 1], pts[i]); seg.push(d); tot += d; }
+  let goal = f * tot; for (let i = 0; i < seg.length; i++) { if (goal <= seg[i] || i === seg.length - 1) { const t = seg[i] ? Math.min(1, goal / seg[i]) : 0; return [pts[i][0] + t * (pts[i + 1][0] - pts[i][0]), pts[i][1] + t * (pts[i + 1][1] - pts[i][1])]; } goal -= seg[i]; }
+  return pts[pts.length - 1];
+}
 
 // ---- static layers
 function buildStatic() {
@@ -225,6 +401,44 @@ function buildStatic() {
   $('assume').innerHTML = '<b>Assumptions</b><ul style="margin:2px 0;padding-left:16px">' + D.meta.assumptions.map(a => `<li>${esc(a)}</li>`).join('') + '</ul>';
   const c = D.coverage;
   $('cov').innerHTML = `<b>Coverage overall</b>: ${c.records_used} of ${c.position_records_in_window} position-bearing records in the window used; ${c.units_with_positions} units with ${c.observations} positions (${c.observations_order} from orders, ${c.observations_relative} relative); ${c.moves} moves; ${c.jump_flags} positions flagged against the unit's chronology; ${c.generic_places_resolved_from_context} generic places ("the bridge") read from context, ${c.generic_places_dropped} dropped; ${c.g_day_fixed} Kirby OCR days re-read.<br><b>Dropped, by reason</b>: ${Object.entries(c.dropped_by_reason).map(([k, v]) => esc(k) + ' ' + v).join('; ')}.`;
+}
+const ROADSTY = {trunk: {color: '#8c2d04', weight: 2.6, opacity: .75}, main: {color: '#a63603', weight: 1.9, opacity: .7}, minor: {color: '#a63603', weight: 1.2, opacity: .65, dashArray: '5 3'},
+  rail: {color: '#111', weight: 1.6, opacity: .75, dashArray: '8 3'}, straight: {color: '#777', weight: 1.4, opacity: .7, dashArray: '1 4'}};
+function buildRoads() {
+  L_road.clearLayers(); if (!ROADS) return;
+  for (const r of ROADS.lines) L.polyline(r.line, Object.assign({pane: 'roads', interactive: false}, ROADSTY[r.cls] || ROADSTY.main)).addTo(L_road);
+}
+
+// ---- airfields
+const AFST = {C_use: ['in Commonwealth use', '#1f4fbf', 1], C_evac: ['evacuated / denied by the air force (ground still held)', '#1f4fbf', 0], J_capt: ['in Japanese hands', '#c0182b', 0], J_use: ['in Japanese air use', '#c0182b', 1], siam: ['Siamese, neutral', '#777', 0]};
+function afState(f, t) {
+  let st = f.own0 === 'siam' ? 'siam' : 'C_use', ev = null;
+  for (const e of f.ev) if (e.t <= t) { st = e.st; ev = e; }
+  return [st, ev];
+}
+function afSvg(st, inferred, sz = 18) {
+  const [, c, solid] = AFST[st], cross = st === 'J_capt' ? `<path d="M-6,-6L6,6M-6,6L6,-6" stroke="${c}" stroke-width="1.4"/>` : '';
+  const strike = st === 'C_evac' ? `<path d="M-8,7L8,-7" stroke="${c}" stroke-width="1.6"/>` : '';
+  return `<svg xmlns="http://www.w3.org/2000/svg" width="${sz}" height="${sz}" viewBox="-9 -9 18 18"><circle r="8" fill="${solid ? c : '#fff'}" fill-opacity="${solid ? .9 : .85}" stroke="${c}" stroke-width="1.6"${inferred ? ' stroke-dasharray="2.5 2"' : ''}/>
+    <path d="M-5.5,-2.5L5.5,2.5V-2.5L-5.5,2.5Z" fill="${solid ? '#fff' : c}" stroke="${solid ? '#fff' : c}" stroke-width=".8"/>${cross}${strike}</svg>`;
+}
+function afPopup(f) {
+  const [st, ev] = afState(f, T), Sq = AF.sents;
+  const rows = f.ev.map(e => `<li class="${e === ev ? 'now' : ''}">${fmt(e.t)}: ${esc(AFST[e.st][0])} ${e.b === 'inferred' ? '<span class="inf">(INFERRED)</span>' : ''} &mdash; ${esc(e.note)} <span class="sid">${esc(e.s.join(' '))}</span></li>`).join('');
+  return `<div class="pop"><h4>${esc(f.name)} airfield</h4><div><b>${esc(AFST[st][0])}</b> on ${fmt(T)}${ev && ev.b === 'inferred' ? ' <span class="inf">(date inferred: not stated for the airfield)</span>' : ''}</div>
+   <div class="meta">${esc(f.note)}; position ${esc(f.cb)}, &plusmn;${(f.acc / 1000).toFixed(1)} km</div>
+   <div class="meta"><b>Status changes</b><ul>${rows || '<li>none recorded</li>'}</ul></div>${ev ? quotes(ev.s, Sq) : ''}
+   ${f.jg.length ? '<div class="meta"><b>Japanese 1:1M military-geography sheet (Oct 1941)</b><ul>' + f.jg.map(j => `<li>${esc(j.en)} <span lang="ja" class="sid">${esc(j.ja)}</span> <span class="sid">${esc(j.id)}</span></li>`).join('') + '</ul></div>' : ''}</div>`;
+}
+function renderAir(z) {
+  L_air.clearLayers(); if (!AF || !$('lyAir').checked) return;
+  for (const f of AF.fields) {
+    const [st, ev] = afState(f, T), sz = z < 8 ? 13 : z < 10 ? 16 : 19;
+    const m = L.marker(f.ll, {pane: 'airf', icon: L.divIcon({className: 'sym', html: afSvg(st, ev && ev.b === 'inferred', sz), iconSize: [sz, sz], iconAnchor: [sz / 2, sz / 2]}), keyboard: false})
+      .bindPopup(() => afPopup(f), {maxWidth: 420}).addTo(L_air);
+    if (z >= 10) m.bindTooltip(esc(f.name.replace(/ \(.*/, '')), {permanent: true, direction: 'bottom', offset: [0, sz / 2], className: 'ulbl af'});
+    else m.bindTooltip(esc(f.name) + ': ' + AFST[st][0], {direction: 'top', offset: [0, -sz / 2]});
+  }
 }
 
 // ---- declutter
@@ -237,9 +451,34 @@ function arrow(a, b, opts) {
   const w = s => [b[0] - hl * Math.sin(ang + s), b[1] - hl * Math.cos(ang + s) / k];
   return L.layerGroup([L.polyline([a, b], opts), L.polygon([w(0.45), b, w(-0.45)], {...opts, dashArray: null, fill: true, fillOpacity: opts.opacity})]);
 }
+const MOVE_FADE_H = 36;
 
+// which observations count, given the toggles
+const obsOk = x => x.k === 'inferred_enemy' ? $('lyInfE').checked : x.k === 'secondary_ja' ? $('lyJaW').checked : (x.k === 'stated' || $('lyOrd').checked);
+
+function drawUnit(id, u, ll, prov, opts) {
+  const z = opts.z, nato = $('symMode').value === 'nato';
+  let m;
+  if (nato) {
+    const s = symbol(u, prov, z, {jump: opts.jump, op: opts.op});
+    m = L.marker(ll, {pane: 'units', icon: symIcon(s), keyboard: false, zIndexOffset: (echR[u.ech] || 6) * 10});
+    m._lblOff = s.w / 2 - 2;
+  } else {
+    const P = {stated: {}, order: {d: '3 3', fo: .15, inf: 1}, rel: {d: '3 3', fo: .15, inf: 1}, inferred_enemy: {fill: '#fff', fo: .25, inf: 1, w: 2.5}, secondary_ja: {c: '#f7b5bd', w: 2.5},
+               modelled: {d: '1 4.5', fill: '#fff', fo: .3, inf: 1, w: 2.5}, interp: {d: '6 3', fo: .4, inf: 1}}[prov] || {};
+    m = L.circleMarker(ll, {pane: 'units', radius: Math.min(echR[u.ech] || 6, z < 8 ? 6 : 12), color: opts.jump ? '#e08a00' : P.c || (P.inf ? sideCol[u.sd] : '#fff'), weight: opts.jump ? 3 : P.w || (P.inf ? 2 : 1.5),
+      dashArray: opts.jump ? null : P.d, lineCap: 'round', fillColor: P.fill || sideCol[u.sd], fillOpacity: P.fo != null ? P.fo : .85 * opts.op, opacity: opts.op});
+    m._lblOff = 6;
+  }
+  return m.bindPopup(opts.popup, {maxWidth: 400}).addTo(L_unit);
+}
+
+// daily build-time products (modelled positions, force ratios) are computed at 18:00: use the latest 18:00 at or before T
+const snapDay = t => t.slice(11, 16) >= '18:00' ? t.slice(0, 10) : toStr(toMs(t.slice(0, 10) + 'T00:00') - 24 * H).slice(0, 10);
+let CNT = null;
 function render() {
-  const tm = toMs(T), day = T.slice(0, 10), z = map.getZoom();
+  const tm = toMs(T), day = T.slice(0, 10), z = map.getZoom(), sday = snapDay(T);
+  CNT = {t: T, C: {stated: 0, inferred: 0, interp: 0, modelled: 0, infE: 0, sj: 0}, J: {stated: 0, inferred: 0, interp: 0, modelled: 0, infE: 0, sj: 0}, drawn: 0};
   $('when').textContent = fmt(T);
   [L_unit, L_trk, L_front, L_move, L_sect, L_loc].forEach(l => l.clearLayers());
   // sectors: one hull per formation per day
@@ -277,12 +516,12 @@ function render() {
         .bindPopup(`<div class="pop"><h4>${esc(an.label)}</h4><div class="inf">Stated front line (anchor), hand-read.</div><div><b>${esc(p.pl)}</b> &plusmn;${(p.acc / 1000).toFixed(1)} km</div><div class="meta">${esc(an.note)}</div>${quotes(an.s)}</div>`, {maxWidth: 400}).addTo(L_front));
     });
   }
-  // moves
-  if ($('lyMove').checked) D.moves.filter(m => m.t <= T && tm - toMs(m.t) < 18 * H).forEach(m => {
-    const age = (tm - toMs(m.t)) / H, op = Math.max(.35, 1 - age / 24);
+  // moves: arrows fade with age and are gone after MOVE_FADE_H hours
+  if ($('lyMove').checked) D.moves.filter(m => m.t <= T && tm - toMs(m.t) < MOVE_FADE_H * H).forEach(m => {
+    const age = (tm - toMs(m.t)) / H, op = Math.max(.08, .95 * (1 - age / MOVE_FADE_H));
     const dash = m.k === 'order' ? '7 6' : m.frn === 'from_prev' ? '3 4' : null;
-    arrow(m.fr, m.to, {pane: 'moves', color: sideCol[m.sd], weight: 3, opacity: op, dashArray: dash})
-      .eachLayer(l => l.bindTooltip(`${esc(m.lbl)}: ${esc(m.kind)}${m.mode ? ' by ' + esc(m.mode) : ''} to ${esc(m.ton)}`).bindPopup(
+    arrow(m.fr, m.to, {pane: 'moves', color: sideCol[m.sd], weight: age < 6 ? 3.2 : 2.4, opacity: op, dashArray: dash})
+      .eachLayer(l => l.bindTooltip(`${esc(m.lbl)}: ${esc(m.kind)}${m.mode ? ' by ' + esc(m.mode) : ''} to ${esc(m.ton)} (${Math.round(age)} h ago)`).bindPopup(
         `<div class="pop"><h4>${esc(m.lbl)} &mdash; ${esc(m.kind)}${m.mode ? ' (' + esc(m.mode) + ')' : ''}</h4>
          <div>${fmt(m.t)} to <b>${esc(m.ton)}</b> &middot; ${m.k === 'order' ? '<span class="inf">ORDERED, not confirmed as carried out</span>' : 'stated move'} <span class="sid">${esc(m.id)}</span></div>
          <div class="meta">start: ${m.frn === 'stated' ? 'stated' : '<span class="inf">unit\'s previous observed position (inferred)</span>'}; time: ${esc(tqTxt[m.tq] || m.tq)}; text: "${esc(m.as)}"</div>${quotes(m.s)}</div>`, {maxWidth: 400}))
@@ -290,38 +529,48 @@ function render() {
   });
   // units
   if ($('lyUnits').checked) {
-    const shown = [];
+    const shown = [], itpOn = $('lyItp').checked;
     for (const [id, u] of Object.entries(D.units)) {
-      let o = null, osub = null;
-      for (const x of u.obs) { if (x.t > T) break; if (x.k === 'inferred_enemy') { if (!$('lyInfE').checked) continue; } else if (x.k === 'secondary_ja') { if (!$('lyJaW').checked) continue; } else if (x.k !== 'stated' && !$('lyOrd').checked) continue; if (x.sub) osub = x; else o = x; }
+      let o = null, osub = null, nxt = null;
+      for (const x of u.obs) { if (x.t > T) { if (!nxt && !x.sub && !x.jump && obsOk(x)) nxt = x; if (nxt) break; continue; } if (!obsOk(x)) continue; if (x.sub) osub = x; else o = x; }
       if (!o || tm - toMs(o.t) > STALEH()) o = osub;      // a sub-unit's position only when the unit has none of its own
       if (!o || tm - toMs(o.t) > STALEH()) continue;
-      shown.push([id, u, o]);
+      let itp = null;
+      if (itpOn && nxt && o.k === 'stated' && nxt.k === 'stated' && !o.jump && !o.sub && o.t < T) {   // stated -> stated only: other classes keep their own style
+        const gapH = (toMs(nxt.t) - toMs(o.t)) / H, d = kmBetween(o.ll, nxt.ll);
+        if (gapH <= ITP_MAX_H && gapH > 0 && d > 1.5 && d / gapH * 24 <= 80) {
+          const f = (tm - toMs(o.t)) / (toMs(nxt.t) - toMs(o.t)), rp = roadPath(o.ll, nxt.ll);
+          itp = {f, b: nxt, ll: rp ? alongPath(rp.pts, f) : [o.ll[0] + f * (nxt.ll[0] - o.ll[0]), o.ll[1] + f * (nxt.ll[1] - o.ll[1])], via: rp ? rp.len : 0, rp};
+        }
+      }
+      shown.push([id, u, o, itp]);
+      const cc = CNT[u.sd] || (CNT[u.sd] = {}), kk = itp ? 'interp' : o.k === 'stated' ? 'stated' : o.k === 'inferred_enemy' ? 'infE' : o.k === 'secondary_ja' ? 'sj' : 'inferred';
+      cc[kk] = (cc[kk] || 0) + 1;
     }
     const slot = {}, boxes = [];
     shown.sort((a, b) => (echR[b[1].ech] || 6) - (echR[a[1].ech] || 6));
     const rankMin = minDot(z), lblMin = minLbl(z);
-    for (const [id, u, o] of shown) {
+    const place = (ll0, i) => { const r = 0.0045 * Math.sqrt(i - 1) * (z >= 10 ? 0.4 : 1), th = (i - 1) * 2.4; return [ll0[0] + r * Math.sin(th), ll0[1] + r * Math.cos(th)]; };
+    const label = (m, ll, txt, cls) => {
+      const p = map.latLngToContainerPoint(ll), w = 5.6 * txt.length + 14, h = 12, off = m._lblOff || 6, bx = [p.x + off, p.y - h / 2, p.x + off + w, p.y + h / 2];
+      if (!boxes.some(b => bx[0] < b[2] && bx[2] > b[0] && bx[1] < b[3] && bx[3] > b[1])) { boxes.push(bx); m.bindTooltip(txt, {permanent: true, direction: 'right', offset: [off, 0], className: cls}); }
+    };
+    for (const [id, u, o, itp] of shown) {
       const rk = echR[u.ech] || 6;
       if (rk < rankMin) continue;
-      const key = o.ll.join(), i = slot[key] = (slot[key] || 0) + 1;
-      const r = 0.0045 * Math.sqrt(i - 1) * (z >= 10 ? 0.4 : 1), th = (i - 1) * 2.4;
-      const ll = [o.ll[0] + r * Math.sin(th), o.ll[1] + r * Math.cos(th)];
-      const age = (tm - toMs(o.t)) / H, op = age < 12 ? 1 : age < 36 ? .7 : .4;
+      const base = itp ? itp.ll : o.ll, key = base.map(v => v.toFixed(4)).join(), i = slot[key] = (slot[key] || 0) + 1, ll = place(base, i);
+      const age = (tm - toMs(o.t)) / H, op = itp ? .95 : age < 12 ? 1 : age < 36 ? .75 : .5;
       const infE = o.k === 'inferred_enemy', sj = o.k === 'secondary_ja', inf = o.k !== 'stated' && !infE && !sj, jump = !!o.jump;
-      const m = L.circleMarker(ll, {pane: 'units', radius: Math.min(echR[u.ech] || 6, z < 8 ? 6 : 12), color: jump ? '#e08a00' : sj ? '#f7b5bd' : (inf || infE) ? sideCol[u.sd] : '#fff', weight: jump ? 3 : (infE || sj) ? 2.5 : inf ? 2 : 1.5,
-        dashArray: inf && !jump ? '3 3' : null, fillColor: infE ? '#fff' : sideCol[u.sd], fillOpacity: infE ? .25 : inf ? .15 : .85 * op, opacity: op})
-        .bindPopup(() => unitPopup(id, o), {maxWidth: 400}).addTo(L_unit);
+      const prov = itp ? 'interp' : o.k;
+      CNT.drawn++;
+      const m = drawUnit(id, u, ll, prov, {z, jump, op, popup: () => itp ? itpPopup(id, o, itp.b, itp.f, itp.via) : unitPopup(id, o)});
+      if (itp && itp.rp) L.polyline(itp.rp.pts, {pane: 'moves', color: sideCol[u.sd], weight: 1.5, opacity: .45, dashArray: '2 5', interactive: false}).addTo(L_trk);
       if ($('lyLbl').checked && rk >= lblMin) {
-        const txt = esc(u.short) + (age >= 24 ? ` (${Math.round(age / 24)}d)` : '') + (o.tq === 'clock_jm_shifted' ? ' ~' : '') + (o.sub ? ' (pt)' : '') + (infE ? ' ?' : '') + (sj ? ' w' : '');
-        const p = map.latLngToContainerPoint(ll), w = 5.6 * txt.length + 14, h = 12, bx = [p.x + 6, p.y - h / 2, p.x + 6 + w, p.y + h / 2];
-        if (!boxes.some(b => bx[0] < b[2] && bx[2] > b[0] && bx[1] < b[3] && bx[3] > b[1])) {
-          boxes.push(bx);
-          m.bindTooltip(txt, {permanent: true, direction: 'right', offset: [6, 0], className: `ulbl ${u.sd}${inf ? ' inf' : ''}${infE ? ' infE' : ''}${sj ? ' sj' : ''}`});
-        }
+        const txt = (itp ? '→' : '') + esc(u.short) + (!itp && age >= 24 ? ` (${Math.round(age / 24)}d)` : '') + (o.tq === 'clock_jm_shifted' ? ' ~' : '') + (o.sub ? ' (pt)' : '') + (infE ? ' ?' : '') + (sj ? ' w' : '');
+        label(m, ll, txt, `ulbl ${u.sd}${inf ? ' inf' : ''}${infE ? ' infE' : ''}${sj ? ' sj' : ''}${itp ? ' itp' : ''}`);
       }
       if ($('lyTrk').checked) {
-        const tro = u.obs.filter(x => x.t <= T && tm - toMs(x.t) <= STALEH() && (x.k === 'inferred_enemy' ? $('lyInfE').checked : x.k === 'secondary_ja' ? $('lyJaW').checked : ($('lyOrd').checked || x.k === 'stated')) && !x.jump), tr = tro.map(x => x.ll);
+        const tro = u.obs.filter(x => x.t <= T && tm - toMs(x.t) <= STALEH() && obsOk(x) && !x.jump), tr = tro.map(x => x.ll);
         if (tr.length > 1) { const withInf = tro.some(x => x.k === 'inferred_enemy');
           const pl = L.polyline(tr, {pane: 'moves', color: sideCol[u.sd], weight: 1.5, opacity: .5, dashArray: withInf ? '2 4' : null, interactive: withInf}).addTo(L_trk);
           if (withInf) pl.bindTooltip(esc(u.short) + ' track: includes inferred enemy attribution'); }
@@ -331,43 +580,35 @@ function render() {
       const have = new Set(shown.map(x => x[0])), ms = [];
       for (const [id, segs] of Object.entries(D.mod)) {
         if (have.has(id)) continue;
-        const g = segs.find(x => x.d0 <= day && day <= x.d1);
-        if (g && toMs(g.at) <= tm + 12 * H) ms.push([id, D.units[id], g]);
+        const g = segs.find(x => x.d0 <= sday && sday <= x.d1);   // the 18:00 snapshot in force at T
+        if (g && toMs(g.at) <= tm) { ms.push([id, D.units[id], g]); if (CNT[D.units[id].sd]) CNT[D.units[id].sd].modelled++; }
       }
       ms.sort((a, b) => (echR[b[1].ech] || 6) - (echR[a[1].ech] || 6));
       for (const [id, u, g] of ms) {
         const rk = echR[u.ech] || 6;
         if (rk < rankMin) continue;
-        const key = g.ll.join(), i = slot[key] = (slot[key] || 0) + 1;
-        const r = 0.0045 * Math.sqrt(i - 1) * (z >= 10 ? 0.4 : 1), th = (i - 1) * 2.4, ll = [g.ll[0] + r * Math.sin(th), g.ll[1] + r * Math.cos(th)];
-        const age = (tm - toMs(g.at)) / 86400e3, op = age < 3 ? 1 : age < 6 ? .8 : .6;
-        const m = L.circleMarker(ll, {pane: 'units', radius: Math.min(echR[u.ech] || 6, z < 8 ? 6 : 12), color: sideCol[u.sd], weight: 2.5, dashArray: '1 4.5', lineCap: 'round',
-          fill: true, fillColor: '#fff', fillOpacity: .3, opacity: op}).bindPopup(() => modPopup(id, g), {maxWidth: 400}).addTo(L_unit);
-        if ($('lyLbl').checked && rk >= lblMin) {
-          const txt = '~' + esc(u.short) + (age >= 1 ? ` (${Math.round(age)}d)` : '');
-          const p = map.latLngToContainerPoint(ll), w = 5.6 * txt.length + 14, h = 12, bx = [p.x + 6, p.y - h / 2, p.x + 6 + w, p.y + h / 2];
-          if (!boxes.some(b => bx[0] < b[2] && bx[2] > b[0] && bx[1] < b[3] && bx[3] > b[1])) {
-            boxes.push(bx);
-            m.bindTooltip(txt, {permanent: true, direction: 'right', offset: [6, 0], className: `ulbl mod ${u.sd}`});
-          }
-        }
+        const key = g.ll.map(v => v.toFixed(4)).join(), i = slot[key] = (slot[key] || 0) + 1, ll = place(g.ll, i);
+        const age = (tm - toMs(g.at)) / 86400e3, op = age < 3 ? .95 : age < 6 ? .8 : .6;
+        CNT.drawn++;
+        const m = drawUnit(id, u, ll, 'modelled', {z, op, popup: () => modPopup(id, g)});
+        if ($('lyLbl').checked && rk >= lblMin) label(m, ll, '~' + esc(u.short) + (age >= 1 ? ` (${Math.round(age)}d)` : ''), `ulbl mod ${u.sd}`);
       }
     }
   }
-  renderCov(day); renderForce();
+  renderAir(z); renderCov(day); renderForce(sday);
 }
 function renderCov(day) {
-  const c = D.coverage.per_day[day];
-  if (!c) { $('covtxt').textContent = ''; return; }
+  const c = D.coverage.per_day[day] || {}, n = CNT || {C: {}, J: {}}, v = (sd, k) => (n[sd] && n[sd][k]) || 0;
   const why = Object.entries(c.why || {}).slice(0, 3).map(([k, v]) => `${esc(k)} ${v}`).join(', ');
-  $('covtxt').innerHTML = `<b>${fmtD(day)}</b> &middot; units at 18:00 (stated / inferred from orders / <i>modelled</i>) &middot;
-    <b style="color:#1f4fbf">C ${c.stated_C} / ${c.inferred_C} / <i>${c.modelled_C}</i></b>${c.island_disposition_C ? ` <span class="dim">(of which ${c.island_disposition_C} island dispositions, ${c.island_area_C} area centres)</span>` : ''} &middot; <b style="color:#c0182b">J ${c.stated_J} / ${c.inferred_J} / <i>${c.modelled_J}</i></b> &middot; inferred enemy (separate): <b style="color:#c0182b">J ${c.inf_enemy_J}</b> <span class="dim">C ${c.inf_enemy_C}</span> &middot; Japanese Wikipedia (separate): <b style="color:#7a1030">J ${c.secondary_ja_J || 0}</b>
-    <span class="dim">(stated &le; 3 d old; observed that day C ${c.today_C} / J ${c.today_J})</span><br>
-    <span class="dim">position records dated that day: ${c.records}; used ${c.used}, dropped ${c.dropped}${why ? ' (' + why + ')' : ''}</span>`;
+  // counts are of the units placed at the slider time T (all zooms), so header, slider and map agree
+  $('covtxt').innerHTML = `<b id="covwhen">${fmt(T)}</b> &middot; units placed now (stated / inferred from orders / <span style="font-style:normal">&rarr;</span>interpolated / <i>modelled</i>) &middot;
+    <b style="color:#1f4fbf" id="covC">C ${v('C', 'stated')} / ${v('C', 'inferred')} / ${v('C', 'interp')} / <i>${v('C', 'modelled')}</i></b> &middot; <b style="color:#c0182b" id="covJ">J ${v('J', 'stated')} / ${v('J', 'inferred')} / ${v('J', 'interp')} / <i>${v('J', 'modelled')}</i></b> &middot; inferred enemy (separate): <b style="color:#c0182b" id="covIEJ">J ${v('J', 'infE')}</b> <span class="dim" id="covIEC">C ${v('C', 'infE')}</span> &middot; Japanese Wikipedia (separate): <b style="color:#7a1030" id="covSJ">J ${v('J', 'sj') + v('C', 'sj')}</b>
+    <span class="dim">(stated &le; ${$('maxAge').value} d old; modelled from the ${fmtD(snapDay(T))} 18:00 snapshot)</span><br>
+    <span class="dim">position records dated ${fmtD(day)}: ${c.records || 0}; used ${c.used || 0}, dropped ${c.dropped || 0}${why ? ' (' + why + ')' : ''}; observed that day C ${c.today_C || 0} / J ${c.today_J || 0}</span>`;
 }
-function renderForce() {
-  const day = T.slice(0, 10), rows = D.force.filter(f => f.date === day);
-  $('fday').textContent = rows.length ? `${fmtD(day)}, at 18:00` : '';
+function renderForce(sday) {
+  const day = sday || snapDay(T), rows = D.force.filter(f => f.date === day);
+  $('fday').textContent = rows.length ? `as of ${fmtD(day)} 18:00 (latest daily computation)` : '';
   const band = (lo, hi) => lo == null || hi == null ? '&ndash;' : `${lo.toFixed(1)}&ndash;${hi.toFixed(1)}`;
   const k = n => (n / 1000).toFixed(1) + 'k';
   if (!rows.length) { $('ftab').innerHTML = '<tr><td class="note">No axis has located forces on both sides this day.</td></tr>'; $('fdet').innerHTML = ''; return; }
@@ -380,31 +621,77 @@ function renderForce() {
   });
 }
 
+// ---- key (legend): drawn with the same symbol generator as the map
+function buildKey() {
+  const S = (sd, type, ech, prov, extra) => symbol({sd, type, ech}, prov, 11, extra).svg;
+  const row = (sv, txt) => `<div class="row">${sv}<span>${txt}</span></div>`;
+  const ln = (sty, txt) => row(`<svg width="26" height="10"><line x1="1" y1="5" x2="25" y2="5" stroke="${sty.color}" stroke-width="${sty.weight}" stroke-opacity="${sty.opacity == null ? 1 : sty.opacity}"${sty.dashArray ? ` stroke-dasharray="${sty.dashArray}"` : ''}/></svg>`, txt);
+  const small = s => s.replace(/width="[\d.]+" height="[\d.]+"/, 'width="24" height="30"');
+  const br = [['inf', 'infantry'], ['armour', 'armour / tanks'], ['mixed', 'combined arms'], ['recce', 'recce / cavalry'], ['arty', 'artillery'], ['eng', 'engineers'], ['mg', 'machine gun'], ['aa', 'anti-aircraft'], ['air', 'air'], ['naval', 'naval'], ['hq', 'headquarters']];
+  const ec = [['coy', 'I coy'], ['bn', 'II bn'], ['regt', 'III regt'], ['bde', 'X bde'], ['div', 'XX div'], ['corps', 'XXX corps'], ['army', 'XXXX army'], ['force', '[ ] force / det']];
+  $('keybody').innerHTML = `
+   <h4>Sides (NATO / APP-6 style frames)</h4>
+   <div class="grid"><div>${small(S('C', 'inf', 'bn', 'stated'))}Commonwealth</div><div>${small(S('J', 'inf', 'regt', 'stated'))}Japanese</div></div>
+   <h4>Branch</h4><div class="grid">${br.map(([t, n]) => `<div>${small(S('C', t, 'bn', 'stated'))}${n}</div>`).join('')}</div>
+   <h4>Echelon (above the frame)</h4><div class="grid">${ec.map(([e, n]) => `<div>${small(S('C', 'inf', e, 'stated'))}${n}</div>`).join('')}</div>
+   <h4>Provenance (frame)</h4>
+   ${row(small(S('C', 'inf', 'bn', 'stated')), 'stated position (fades after 12 h and 36 h)')}
+   ${row(small(S('C', 'inf', 'bn', 'order')), 'inferred from an order / relative place (dashed)')}
+   ${row(small(S('J', 'inf', 'div', 'inferred_enemy')), 'INFERRED ENEMY: "the Japanese" attributed by date and place (hollow, "?")')}
+   ${row(small(S('J', 'inf', 'regt', 'secondary_ja')), 'Japanese Wikipedia, secondary (pink frame, "w")')}
+   ${row(small(S('C', 'inf', 'bde', 'modelled')), 'MODELLED: no observation in 3 days (dotted, hollow, "~")')}
+   ${row(small(S('C', 'inf', 'bn', 'interp')), 'INTERPOLATED between observations &le; 3 days apart (long dash, "&rarr;")')}
+   ${row(small(S('C', 'inf', 'bn', 'stated', {jump: 1})), 'contradicts the unit\'s chronology (&gt; 80 km/day)')}
+   <h4>Fronts, moves, sectors</h4>
+   ${ln({color: '#c0182b', weight: 5, opacity: .9}, 'J front bar')}${ln({color: '#1f4fbf', weight: 5, opacity: .9}, 'C front bar')}
+   ${ln({color: '#e08a00', weight: 3, dashArray: '6 5'}, 'gap between fronts')}${ln({color: '#c0182b', weight: 5, opacity: .25}, 'road held by J')}
+   ${ln({color: '#1f4fbf', weight: 3, dashArray: '2 5'}, 'stated front line (Percival)')}${ln({color: '#555', weight: 2, dashArray: '1 5'}, 'line of communication')}
+   ${ln({color: '#333', weight: 3}, 'stated move (arrow; fades over 36 h)')}${ln({color: '#333', weight: 3, dashArray: '7 6'}, 'ordered move')}${ln({color: '#333', weight: 3, dashArray: '3 4'}, 'move, start inferred')}
+   ${ln({color: '#1f4fbf', weight: 1.5, dashArray: '5 4'}, 'command sector (derived hull)')}
+   <h4>Airfields</h4>
+   <div class="grid">${Object.entries(AFST).map(([k, v]) => `<div>${afSvg(k, false, 16)}${esc(v[0].replace(/ \(.*/, ''))}</div>`).join('')}<div>${afSvg('J_capt', true, 16)}date inferred</div></div>
+   <h4>Roads and railways (traced on HIND 1076)</h4>
+   ${ln(ROADSTY.trunk, 'trunk road')}${ln(ROADSTY.main, 'main road')}${ln(ROADSTY.minor, 'minor road / estate road')}${ln(ROADSTY.rail, 'railway')}${ln(ROADSTY.straight, 'no road: straight link between towns')}`;
+}
+
 // ---- controls
 const slider = $('slider');
-const setT = s => { T = s; slider.value = Math.round((toMs(s) - toMs(D.meta.t0)) / H); render(); history.replaceState(null, '', '?t=' + s + (q.get('panel') ? '&panel=' + q.get('panel') : '')); };
+const setT = s => { T = s; slider.value = Math.round((toMs(s) - toMs(D.meta.t0)) / H); render();
+  const v = map.getCenter(); history.replaceState(null, '', '?t=' + s + `&view=${v.lat.toFixed(3)},${v.lng.toFixed(3)},${map.getZoom()}` + (q.get('panel') ? '&panel=' + q.get('panel') : '')); };
 const step = h => { const n = Math.min(Math.max(toMs(T) + h * H, toMs(D.meta.t0)), toMs(D.meta.t1)); setT(toStr(n)); };
 slider.oninput = () => setT(toStr(toMs(D.meta.t0) + slider.value * H));
-$('bhr').onclick = () => step(-1); $('fhr').onclick = () => step(1); $('bday').onclick = () => step(-24); $('fday2').onclick = () => step(24);
+const stepH = () => +$('stepH').value;
+$('bhr').onclick = () => step(-stepH()); $('fhr').onclick = () => step(stepH()); $('bday').onclick = () => step(-24); $('fday2').onclick = () => step(24);
 let timer = null;
+const startTimer = () => { clearInterval(timer); timer = setInterval(() => { if (T >= D.meta.t1) { $('play').click(); return; } step(stepH()); }, +$('speed').value); };
 $('play').onclick = () => {
   if (timer) { clearInterval(timer); timer = null; $('play').innerHTML = '&#9654;'; return; }
-  $('play').innerHTML = '&#10074;&#10074;';
-  timer = setInterval(() => { if (T >= D.meta.t1) { $('play').click(); return; } step(1); }, +$('speed').value);
+  $('play').innerHTML = '&#10074;&#10074;'; startTimer();
 };
-['lyUnits', 'maxAge', 'lyOrd', 'lyInfE', 'lyJaW', 'lyMod', 'lyLbl', 'lyTrk', 'lyFront', 'lyMove', 'lySect', 'sectLvl', 'lyLoc'].forEach(i => $(i).onchange = () => D && render());
+$('speed').onchange = () => timer && startTimer();
+document.addEventListener('keydown', e => { if (e.target.tagName === 'INPUT' && e.target.type !== 'range' || e.target.tagName === 'SELECT') return;
+  if (e.key === ' ') { e.preventDefault(); $('play').click(); } else if (e.key === 'ArrowRight' && e.target !== slider) step(stepH()); else if (e.key === 'ArrowLeft' && e.target !== slider) step(-stepH()); });
+['lyUnits', 'maxAge', 'lyOrd', 'lyInfE', 'lyJaW', 'lyMod', 'lyItp', 'lyLbl', 'lyTrk', 'symMode', 'lyFront', 'lyMove', 'lySect', 'sectLvl', 'lyLoc', 'lyAir'].forEach(i => $(i).onchange = () => D && render());
 $('lyAxis').onchange = e => e.target.checked ? L_axis.addTo(map) : map.removeLayer(L_axis);
 $('lyLoc').addEventListener('change', e => e.target.checked ? L_loc.addTo(map) : map.removeLayer(L_loc));
+$('lyRoad').onchange = e => e.target.checked ? L_road.addTo(map) : map.removeLayer(L_road);
 let zt = null; map.on('zoomend', () => { clearTimeout(zt); zt = setTimeout(() => D && render(), 60); });
 
 getJ('sentences.json').catch(() => getJ('dist/sentences.json')).then(s => { SENT = s; }).catch(() => {});
-getJ('campaign.json').then(d => {
-  D = d;
+buildKey();
+Promise.all([
+  getJ('campaign.json'),
+  getFirst(['airfields.json', 'dist/airfields.json']).then(([j]) => j).catch(() => null),
+  getFirst(['roads_layer.json', 'dist/roads_layer.json']).then(([j]) => j).catch(() => null),
+]).then(([d, af, rd]) => {
+  D = d; AF = af; ROADS = rd;
+  if (!AF) { $('lyAir').checked = false; $('lyAir').disabled = true; noteLay('lyAir', 'Airfields: airfields.json not found'); }
+  if (ROADS) { buildNet(ROADS); buildRoads(); } else { $('lyRoad').checked = false; $('lyRoad').disabled = true; $('lyItp').parentElement.title = 'roads_layer.json missing: interpolation is on straight lines'; }
   slider.max = Math.round((toMs(d.meta.t1) - toMs(d.meta.t0)) / H) - 1;
   buildStatic();
+  if (q.get('view')) { const [la, lo, z] = q.get('view').split(',').map(Number); map.setView([la, lo], z, {animate: false}); }
   const t = q.get('t');
   setT(t && /^\d{4}-\d\d-\d\dT\d\d:\d\d$/.test(t) ? t : '1941-12-10T12:00');
-  if (q.get('view')) { const [la, lo, z] = q.get('view').split(',').map(Number); map.setView([la, lo], z); }
   document.body.dataset.ready = '1';
 }).catch(e => { $('when').textContent = 'campaign.json not found'; console.error(e); });
 </script></body></html>
