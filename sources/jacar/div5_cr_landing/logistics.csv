@@ -1,0 +1,14 @@
+item,detail_en,page,conf
+convoy,"Main body 10 ships 7,134-9,258 GRT + hospital ship; Ando side 6 ships 6,872-9,301 GRT",C14110568700@0089-0095; C14110568800@0101,high
+loading density,"1.4-2.6 men per tsubo (main), 2.2-3.1 (Ando); ~1,100-1,700 men per ship",C14110568700@0091; @0095,med
+landing craft,20-60 craft per ship (main 5-60; Ando 30-60),C14110568700@0089; @0093,med
+vehicles first flight,5D 300 + attached 50 + air 30 (main); Ando side 231 incl. air 125; rest by cargo ship in 2nd flight,C14110568700@0083; @0091; @0095,high
+second flight,"5D remainder 1,070 men / 500 vehicles; 6 Tk Regt 148 veh; ~20 + ~17 ships at ~9 kt from Camranh; 2-3 days to unload each round",C14110568700@0083; C14110569000@0129-0130,med
+planned unload,Start X 02:00; 2 lifts before dawn; all men and stores ashore by dawn X+1 (5D 1.5 days),C14110568800@0099; C14110569000@0130; C14110569300@0215,high
+actual unload,"Signal 03:?5, boats 03:40-04:05 Tokyo; heavy equipment unloaded via W-shore pier; Singora vehicles/cargo still being landed noon 9 Dec",C14110568300@0060; @0069; C14110568100@0018,high
+surf,"NE wind >7 m/s, waves >2 m, 2-3 lines of breakers >1.5 m; many craft capsized",C14110568100@0017,high
+tide,Patani: barges beach only at high tide until a channel was dug; 2nd unloading done 15:00,C14110568300@0067,high
+unload order,"bicycles, vehicles, ammo, fuel, rations, other; 3rd lift: 1/3 ammo, fuel, airfield stores + 1 week rations for raiding units",C14110569300@0215-0216,high
+rations carried,"rice 3 days, biscuit 2 days, 2 packed meals, 3 tins meat; trains 2 days; ammunition as much as possible",C14110568900@0118-0119,high
+requisition,Few lorries could be requisitioned at Singora; Hat Yai yielded many vehicles and rolling stock,C14110568100@0020; C14110568300@0065,high
+speeds,1st flight 15/14/12/9 kt; 2nd flight 9/7.5/6 kt; voyage Sanya-Singora X-4 08:00 to X 01:00 (~89 h),C14110569000@0137; @0154,high

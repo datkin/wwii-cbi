@@ -1,0 +1,25 @@
+item,quantity,date,action,page
+J killed: officers,3,1941-11-25/12-08,landing (41i),C14110569500@0228
+J killed: men,30,1941-11-25/12-08,"landing (42i 18, 41i 10, 11i 1, medical 1)",C14110569500@0228
+J died of wounds,0,1941-11-25/12-08,landing,C14110569500@0228
+J died of disease: officers,2,1941-11-25/12-08,voyage (21i),C14110569500@0228
+J died of disease: men,12,1941-11-25/12-08,"voyage (21i 4, 41i 4, 11i 3, 5 FA 1)",C14110569500@0228
+J dead total,47,1941-11-25/12-08,landing operation,C14110569500@0228
+J wounded: officers,4,1941-11-25/12-08,"landing (42i 3, 5 Recon 1)",C14110569500@0228
+J wounded: men,41,1941-11-25/12-08,"landing (42i 34, 11i 4, 5 Transport 2, 5 Recon 1)",C14110569500@0228
+J missing: officers,1,1941-11-25/12-08,21i [?],C14110569500@0228
+J 42i killed+wounded,18 + 37,1941-12-08,Patani vs Thai,C14110569500@0228
+J 41i killed,13 (3 offrs),1941-12-08,Singora / Khao Hong vs Thai,C14110569500@0228
+J lost: bayonets,5,1941-11-15/12-08,landing,C14110569500@0227
+J lost: rifles,5,1941-11-15/12-08,landing,C14110569500@0227
+J lost: pistol,1,1941-11-15/12-08,landing,C14110569500@0227
+J lost: heavy MGs,2,1941-11-15/12-08,landing,C14110569500@0227
+J lost: HMG AA mount,1,1941-11-15/12-08,landing,C14110569500@0227
+J lost: HMG shield/case[?],1,1941-11-15/12-08,landing,C14110569500@0227
+J lost: rifle ammunition,"4,800 rds",1941-11-15/12-08,landing,C14110569500@0227
+J lost: MG ammunition,"3,300 rds",1941-11-15/12-08,landing,C14110569500@0227
+J lost: QF (AT) gun rounds,48,1941-11-15/12-08,landing,C14110569500@0227
+J lost: telephone exchange,1,1941-11-15/12-08,landing,C14110569500@0227
+captured: lorry,1,1941-12-08,Singora (Tomono bn),C14110568300@0062
+captured: motor vehicles and rolling stock,many (not counted),1941-12-08,Hat Yai (Saeki),C14110568300@0065
+Thai disarmed,1 infantry regiment and the police,1941-12-08,Patani (Ando),C14110568300@0066

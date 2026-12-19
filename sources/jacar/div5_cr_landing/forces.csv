@@ -1,0 +1,16 @@
+side,unit,strength_or_equipment,role,date,page,conf
+J,J_5DIV,"Main body 11,622 men (5D 8,180 / 300 veh; attached 2,262 / 40 tanks / 50 veh; others ~1,180) in 10 ships",landing force (Singora),1941-11-10,C14110568700@0093-0095,med
+J,J_42INF,"Ando Det 7,166 men, ~231 vehicles, 10 light tanks in 6 ships; 42i 2,703 men / 44 veh",landing force (Patani/Tepha),1941-11,C14110568700@0089-0091,med
+J,J_9BDE,"Kawamura force: 9 Bde HQ, 11i less II Bn, 41i less I Bn, 1 coy 1 Tk, Indep QF 1,4 Coys, 5 FA less II/III Bns, 1/5 Engr",main body Singora,1941-11-29,C14110568800@0107,high
+J,J_SAEKI,"Saeki force: 5 Recon less 3 Coy, 1 mtn-gun pl, 1 engr pl; 354 men 14 veh 8 armd cars (5 Recon less 3 Coy)",raid to Hat Yai and Sadao,1941-11-29,C14110568800@0107; C14110568700@0093,high
+J,J_41INF,"Railway column (Maj Miyamoto): I/41i less 3,4 Coys and half MG coy, Indep QF 2 Coy",rail raid Hat Yai - Padang Besar,1941-11-29,C14110568800@0108,high
+J,J_42INF,"Ando Det (Col Ando): 42i, 1 Coy 1 Tk, 3/5 Recon, Indep QF 5 Coy, III/5 FA less 1 bty, 3/5 Engr, 3/5 Transport, 27 Bridging Coy",Patani-Betong-Kroh axis,1941-11-29,C14110568800@0109,high
+J,J_III_11,"Ichikawa Det (separate raiding column): III/11i less 1 coy, 2 AT guns, 3 regimental guns, engineers, radio; ~1,000[?] planned",disguised raid for the Perak bridges,1941-12-08,C14110568300@0063; C14110568800@0115,med
+J,J_1TK,"1 Tk Regt less 1 coy: 450 men, 40 tanks (main body); 1 coy with Ando: 73 men, 10 light tanks",armour,1941-11-10,C14110568700@0093; C14110568700@0089,med
+J,J_ATKCOY,"Indep QF Gun Coys 1,2,4 (120 men 4 veh each) main body; 5 Coy (120[143?]) with Ando",AT guns,1941-11-10,C14110568700@0093,med
+J,J_5DIV,"Actually engaged at Singora: 41i less 1 bn, main body 5 Recon, parts of tanks and artillery",combat vs Thai,1941-12-08,C14110568200@0024,high
+J,J_6TK,"2nd flight: 6 Tk Regt (Col Kawamura), 1 heavy arty coy, 4 tank coys; ~20 + ~17 ships at 9 kt from Camranh",follow-up,1941-11-28,C14110569000@0128-0129,med
+J,J_56INF,Takumi Det: 3 ships 16 kt; first line Col Nasu 3 bns + mtn arty coy; reserve 1 bn,Kota Bharu,1941-11-28,C14110569000@0127,high
+Thai,Thai army (south),"2 inf regts ~6,000; arty and tanks ~1,000; police ~1,000 (as estimated)",opposed landing,1941-12-08,C14110568200@0022,med
+Thai,Thai troops Khuan Lang[?],"~1,000 driven off; then ~500-600 with 4-5 mortars[?] near Tonri[?]",delaying Saeki,1941-12-08,C14110568300@0064,med
+C,British mechanised column,Armoured cars; passed Sadao northbound ~noon 8 Dec (intelligence),forward move into Thailand,1941-12-08,C14110568300@0064; C14110568400@0073,low

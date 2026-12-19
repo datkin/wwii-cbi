@@ -1,0 +1,43 @@
+date,time,time_malaya,place,type,detail_en,quantities,page,conf
+1941-11-15,,,Shanghai,embark,"First-flight embarkation begins (Nako, Kansai Maru day 1; to 20 Nov)",,C14110568000@0014,high
+1941-11-18,,,Sanya,logistics,"Ryujo Maru found to have only ~300[?] usable tsubo of rated 1,000; reallocated","300[?] of 1,000 tsubo",C14110568500@0077,med
+1941-11-25,15:00,13:30,Sanya,order,25 Army Order Tomi-shu Saku-mei Ko No.1 issued (Malaya landing),,C14110568300@0027,high
+1941-11-29,,,Sanya,order,"5 Div landing plan (annex to Order 173): X 02:00 start, 2 lifts by dawn, all ashore by dawn X+1",,C14110568800@0099,high
+1941-12-02,,,Sanya,order,X-day fixed as 8 Dec,,C14110568300@0056,high
+1941-12-03,,,Sanya,movement,Kansai and Asakasan Maru sail ahead (too slow for convoy speed),2 ships,C14110568300@0055,high
+1941-12-04,07:20,05:50,Sanya,movement,Main convoy sails from Sanya,,C14110568300@0056,high
+1941-12-07,16:00,14:30,Gulf of Siam,movement,Ando Det's 6 transports diverge for Patani,6 ships,C14110568300@0058,high
+1941-12-07,16:00,14:30,nr Pulo Panjang,air,Escort fighters shoot down an enemy aircraft (Catalina),1 aircraft,C14110568300@0058,high
+1941-12-07,21:30,20:00,at sea,intelligence,Army: no sign of British troops entering S Thailand; Thai PM friendly,,C14110568300@0058,high
+1941-12-07,22:40,21:10,off Singora,movement,Singora light sighted; prepare to enter anchorage,,C14110568300@0059,high
+1941-12-08,00:35,23:05,Singora anchorage,movement,Convoy anchors (planned 01:00); Malaya time is 7 Dec,,C14110568300@0059,high
+1941-12-08,01:57,00:27,Singora anchorage,landing,"All landing craft in the water (Sado Maru last); NE wind >7 m/s, waves 2 m",,C14110568300@0060,high
+1941-12-08,02:00,00:30,Singora,landing,Planned landing time; preparations incomplete,,C14110568300@0060,high
+1941-12-08,02:30,01:00,Kota Bharu,landing,Takumi Det lands (reported by 5 Div),,C14110568300@0071,high
+1941-12-08,03:?5,,Singora anchorage,landing,"Landing signal SEYO SEYO; white light on Kashii Maru (minute digit unclear, 03:05-03:35)",,C14110568300@0060,med
+1941-12-08,03:40,02:10,Singora,landing,Boat groups set off for the beaches (03:40-04:05),,C14110568300@0060,high
+1941-12-08,04:12,02:42,Singora E beach,landing,41 Inf (Okabe) of Kawamura force lands,,C14110568300@0061,high
+1941-12-08,04:30,03:00,Patani / Tepha,landing,Ando Det lands N of Patani and Tepha,,C14110568300@0062,high
+1941-12-08,05:20,03:50,Singora,movement,Saeki force bicycle company leaves for Hat Yai,1 coy,C14110568300@0062,high
+1941-12-08,05:40,04:10,Singora station,movement,Railway raiding column leaves by captured train,,C14110568300@0062,high
+1941-12-08,06:15,04:45,Singora new airfield,movement,Saeki force main body leaves on foot,,C14110568300@0062,high
+1941-12-08,06:40,05:10,Patani,combat,Ando Det meets Thai troops; disarms an infantry regiment and the police,Thai 1 inf regt,C14110568300@0066,high
+1941-12-08,07:20,05:50,Singora new airfield,landing,5 Div battle HQ lands at E end of new airfield,,C14110568300@0061,high
+1941-12-08,09:00,07:30,Saphan Yao / Nam Chai,combat,Thai troops still resisting Kawamura force and railway column,,C14110568300@0063,high
+1941-12-08,09:20,07:50,Singora,movement,"Separate raiding column (III/11 less 1 coy, Ichikawa) leaves in Thai lorries under Thai flag",~1 bn,C14110568300@0063,high
+1941-12-08,11:00,09:30,nr Tonri[?],combat,"Saeki force attacks ~500-600 Thai with 4-5 mortars[?] until after 11:00, having driven ~1,000 from Khuan Lang[?]","Thai ~1,000; ~500-600",C14110568300@0064,med
+1941-12-08,12:00,10:30,Sadao,intelligence,British mechanised unit with armoured cars reported passing Sadao northbound about noon,,C14110568300@0064,med
+1941-12-08,12:00,10:30,Singora,air,Japanese fighters begin landing on Singora airfield (some overturned),,C14110568100@0019,high
+1941-12-08,12:00,10:30,Hat Yai road,combat,Thai cease-fire: Saeki front after 12:00; railway column ceases fire ~12:00,,C14110568300@0065,high
+1941-12-08,13:50,12:20,Hat Yai,capture,Saeki force takes Hat Yai; many vehicles and rolling stock seized,,C14110568300@0065,high
+1941-12-08,14:00,12:30,Patani airfield,capture,Ando Det party takes Patani airfield,,C14110568300@0066,high
+1941-12-08,14:20,12:50,Khao Hong,combat,Thai troops facing Kawamura force hoist white flag,,C14110568300@0064,high
+1941-12-08,15:00,13:30,Patani,logistics,Second unloading at Patani complete (barges only at high tide; channel dug),,C14110568300@0067,high
+1941-12-08,18:00,16:30,Patani,movement,Ando Det first raiding party leaves for Bannang Sata ferry (Betong road),,C14110568300@0067,high
+1941-12-08,18:00,16:30,7 km S of Hat Yai,movement,Saeki force head ~7 km S of Hat Yai; aims for Khuan Lang[?] (25 km N of Sadao) overnight,,C14110568300@0065,high
+1941-12-08,18:00,16:30,Hat Yai,movement,Railway column enters Hat Yai,,C14110568300@0066,high
+1941-12-08,19:00,17:30,Tepha airfield,capture,Ando Det party takes Tepha airfield,,C14110568300@0066,high
+1941-12-08,20:00,18:30,Singora,order,5 Div Order No.185: drive on Ipoh 9 Dec; finish unloading at Singora by noon 9 Dec,,C14110568300@0068,high
+1941-12-08,,,Singora,logistics,Unloading of heavy equipment and vehicles moved to the W-shore pier via the channel (surf),,C14110568100@0018,high
+1941-12-08,,,Singora,logistics,Few lorries could be requisitioned at Singora; this hampered the advance,,C14110568100@0020,high
+1941-12-09,,,Patani,movement,Ando Det main body to leave before dawn for the frontier (plan),,C14110568300@0067,med
