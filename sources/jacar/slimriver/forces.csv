@@ -1,0 +1,29 @@
+side,unit,strength_or_equipment,role,page,conf
+J,42nd Infantry Regiment (歩兵第四十二聯隊; Ando Unit 安藤部隊),3 battalions; strength not stated,attacking regiment; Col. Ando,0879;0882;0885,high
+J,Kobayashi Battalion (小林大隊 = III/42 Inf),1 bn; 9th Coy escorted the tanks,first breakthrough unit with the tanks; main body followed with light tanks from 07:00; reached Slim River 15:00,0875;0876;0881;0882,high
+J,Maruya Battalion (丸谷大隊 = II/42 Inf),1 bn,leading battalion in the pursuit; enveloped round the east through jungle from 07:30 on 6th; blocked road 3 km SE of Trolak 08:00 on 7th,0875;0876;0882;0889,high
+J,Hanawa Battalion (花輪大隊; I/42 Inf[?]),1 bn,enveloped round the west through jungle from 08:30 on 6th; road block S of Trolak 05:30 on 7th,0876;0882;0889,med (bn number not stated)
+J,raiding tank unit (挺進戰車隊) Maj. Shimada: 1st and 4th Coys 6th Tank Regiment (戰車第六聯隊),2 tank companies; total number of tanks not stated,attached to 42 Inf from Kampar; spearhead,0875;0877;0879,high
+J,4th Coy 6th Tank Regt (medium tank coy; 島田中戰車中隊),10 medium tanks (十輛),first thrust group; broke the 7 lines; drove alone from Trolak to the Slim bridge,0880;0881;0882,high
+J,1st Coy 6th Tank Regt (Noguchi light tank coy 野口輕戰車第一中隊),1 light tank coy; number not stated,second thrust group with Kobayashi Bn main body; 1 platoon kept contact between thrust groups; later sent on to Slim bridge,0880;0882,high
+J,first thrust group (第一次突進隊),1 medium tank coy + 1 infantry coy + 1 engineer platoon,break the infantry position before dawn to the three-way junction NW of Trolak,0879;0880,high
+J,second thrust group (第二次突進隊),1 light tank coy + battalion main body,follow and reach the rear edge of the position,0880,high
+J,5th Independent Anti-Tank (quick-firing gun) Company (獨立速射砲第五中隊),1 coy,,0879,high
+J,III Bn 5th Field Artillery Regt less 2 batteries (野砲兵第五聯隊第三大隊 二中隊缺),1 battery,artillery support,0879,high
+J,5th Battery 3rd Medium Artillery Regt (野戰重砲兵第三聯隊第五中隊),1 battery,artillery support,0879,high
+J,mountain guns and regimental guns (山砲及聯隊砲),not stated,fired on first-line emplacements and the concrete obstacle on 6 Jan,0880,high
+J,2nd Platoon 3rd Coy 5th Engineer Regt (工兵第五聯隊第三中隊ノ第二小隊),1 platoon; Lt Oshima's 6 men cleared obstacle; Sugano platoon followed the tanks,obstacle clearance and mine lifting,0877;0879;0881,high
+J,divisional wireless (師團無線二分隊),2 sections,,0879,high
+J,medical unit (衞生隊六分ノ一),1/6 of the divisional medical unit,,0879,high
+J,epidemic-prevention and water-supply unit (防疫給水部ノ一部),part,,0879,high
+J,Watanabe Unit (渡邊部隊 = 11th Infantry Regt),regiment,ordered 20:30 on 7th to pass through 42 Inf at Slim River,0882,high
+C,enemy total (Japanese estimate),2 infantry brigades; about 3 artillery regiments (46 guns per Map 3); about 100 tanks and armoured cars (Map 3); about 3000 men (p.10),defending the Trolak-Slim defile,0878;0883;0890,med (J estimate; 'tanks' are carriers/armoured cars)
+C,12th Infantry Brigade (歩兵第十二旅團),3 battalions (Map 1 and 2 '12B 三大'); dispositions confirmed from captured British sketch,first-line formation in wire belts N of Trolak; 'wholly destroyed',0878;0887;0888;0889,high
+C,28th Infantry Brigade (歩兵第二十八旅團),main body S of Trolak (Map 2 '28iB 主力'),second-line formation preparing its defence; part in position; 'almost wholly destroyed',0878;0882;0888;0890,high
+C,artillery,about 3 regiments; Map 3 46 guns; Map 2 artillery position of 12 guns E of Kampong N[?],intense accurate fire on the straight road 5-6 Jan,0876;0881;0888;0890,med
+C,vehicles,Map 2: vehicle parks of 250 at Slim River and 200 at Kampong N[?]; motor lorries and carriers,transport,0878;0888,med
+C,first line,height N of milestone 60; obstacle of 6 concrete posts; 2 wire belts; covered emplacements,outpost / first line of 12 Bde,0880;0881,high
+C,position in depth,7 lines over 6 km of which 5 with concertina wire; mines at Trolak bridge; AT demolition charges suspected,12 Bde position MS 60 - Trolak,0881;0882,high
+C,Slim River position,covered emplacements at key points and mortars,met by Kobayashi Bn 15:00 7 Jan,0882,high
+C,barracks at Slim River,accommodation for about 1 battalion (Map 3),,0889,med
+C,quality,mixed British and Indian with comparatively many British; quality generally good,,0878,high

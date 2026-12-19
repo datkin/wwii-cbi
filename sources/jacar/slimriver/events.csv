@@ -1,0 +1,38 @@
+date,time,time_malaya,place,type,detail_en,quantities,page,conf
+1941-12-29,,,Kampar,contact,British hold Kampar in a strong position with several lines of wire and covered emplacements and stop the 5th Division main body,,0875,high
+1942-01-02,night,night,Kampar,contact,British at Kampar withdraw in darkness (text 2 Jan night; Part 2 says withdrawal began at dawn 3 Jan); fresh units passed through and Kampar occupied the same midnight with infantry-tank cooperation,,0874;0875,high
+1942-01-05,,,S of Sungkai,enemy_observed,42nd Inf Regt pushing down the Tapah-Bidor-Sungkai road finds enemy in prepared positions about 10 km S of Sungkai and reconnoitres to attack,10 km,0875,high
+1942-01-05,20:00,18:30,Tapah bridge,type,Maj. Shimada (raiding tank unit: 1 and 4 Coys 6th Tank Regt) learns from Army staff officer that 42 Inf is waiting for tanks; sends liaison NCO ahead and hurries south; bridges blown on the way,,0875,high
+1942-01-06,,,S of Sungkai,bridge_repaired,Blown bridge S of Sungkai costs the tanks 12 hours to cross,12 h delay,0875,high
+1942-01-06,07:30,06:00,Trolak (E flank),attack,Map 3: Maruya Bn (II/42) sets off round the east through the jungle belt,1 bn,0889,med (map)
+1942-01-06,08:30,07:00,Trolak (W flank),attack,Map 3: Hanawa Bn sets off round the west through the jungle belt,1 bn,0889,med (map)
+1942-01-06,morning,morning,N of Trolak,enemy_observed,British artillery active since the 5th falls silent from the morning of the 6th; Japanese suspect a withdrawal,,0876,high
+1942-01-06,12:00,10:30,Trolak (E flank),attack,Map 3: Maruya Bn halfway round the east flank,,0889,med (map)
+1942-01-06,16:00,14:30,42 Inf Regt HQ,type,Tanks reach 42 Inf Regt HQ; both tank company commanders meet the regimental commander. Map 2 shows enemy dispositions as at this time,2 tank coys,0875;0888,high
+1942-01-06,16:30[?],15:00,towards Trolak,contact,Sound of Japanese(?) machine-gun fire towards Trolak (printed 一六、ト三〇),,0881,med (time misprinted)
+1942-01-06,16:50,15:20,behind British front,demolition,Loud explosion behind the enemy thought to be a bridge blown; British shelling becomes intense; regimental commander judges the enemy is withdrawing and decides to pursue; 4th Tank Coy commander and engineers come up as the Sungkai bridge is repaired,1 bridge (presumed),0881,med
+1942-01-06,16:00,14:30,Trolak (W flank),attack,Map 3: Hanawa Bn on the west flank,,0889,med (map)
+1942-01-06,18:00,16:30,MS 59,shelled,Pursuit order issued; regimental commander goes forward with III Bn to milestone 59; British guns sweep the straight road and fire on any man who shows himself; tank obstacle still there and AT demolition charges suspected; pursuit halted,,0876;0881,high
+1942-01-06,evening,evening,MS 60,shelled,Japanese mountain and regimental guns fire on first-line emplacements N of MS 60 and on the obstacle of 6 concrete posts; some effect on emplacements but the obstacle is not destroyed by nightfall,6 concrete posts,0880,high
+1942-01-06,evening,evening,42 Inf Regt HQ,type,Infantry tank and artillery commanders agree plan; order: start 05:00 on 7th; tank thrust force to break the whole depth to the rear of the position at Trolak before dawn; both flank battalions to envelop; then drive on Tanjong Malim,,0876;0877;0881,high
+1942-01-06,19:30,18:00,Trolak (W flank),attack,Map 3: Hanawa Bn in position west of the road,,0889,med (map)
+1942-01-07,04:00,02:30,MS 60 (30 m in front of enemy),bridge_repaired,Six attached engineers (Lt Oshima's platoon) clear the tank obstacle and blow two belts of wire 30 m in front of the British position; are surrounded by about 30 enemy and rescued by 9th Coy (Kobayashi Bn); Map 3: obstacle demolition complete 0400,6 engineers; ~30 enemy; 2 wire belts,0881;0889,high
+1942-01-07,04:30,03:00,N of Trolak,attack,Lessons section gives 04:30 as the time of the attack (elsewhere 05:00),,0885,med (conflicts with 05:00)
+1942-01-07,05:00,03:30,MS 60 - Trolak,attack,10 medium tanks (Shimada) advance through concentrated British fire; infantry coy and engineer platoon follow; infantry and engineer sections ahead of tanks cut wire; Map 3: assault begins 0500,10 medium tanks; 1 inf coy; 1 engr platoon,0881;0889,high
+1942-01-07,05:00-08:10,03:30-06:40,Trolak bridge,bridge_repaired,Engineers dig out British mines at the Trolak bridge so the tanks can go forward; bridge passed (not blown),mines lifted,0881;0882,high
+1942-01-07,05:30,04:00,road S of Trolak,attack,Map 3: Hanawa Bn blocks the road south of Trolak; destroys about 3 companies,~3 coys destroyed,0889;0890,med (map)
+1942-01-07,07:00,05:30,N of Trolak,attack,Kobayashi Bn main body with Noguchi 1st Light Tank Coy pushes through the remaining enemy,1 bn; 1 light tank coy,0882,high
+1942-01-07,08:00,06:30,3 km SE of Trolak,attack,Maruya Bn comes out 3 km SE of Trolak behind the enemy and destroys about 2 companies (map); double envelopment and central breakthrough both succeed,~2 coys destroyed,0882;0889,high
+1942-01-07,08:00,06:30,Trolak,type,Commander of Shimada's medium tank coy decides to drive alone for the Slim bridge; infantry and engineers told to hold until the battalion main body arrives,,0882,high
+1942-01-07,08:10,06:40,Trolak,capture,"Seven lines (five with concertina wire) 6 km deep broken in 3 hours; tanks reach Trolak",7 lines; 6 km; 3 h,0882,high
+1942-01-07,10:30,09:00,road between Slim River and Slim,attack,Map 3: tank arrow at 10:30 on the road between Slim River and Slim,,0890,med (map)
+1942-01-07,11:00,09:30,Slim road bridge,capture,Map 3: tanks at the road bridge west of Slim at 11:00; bridge taken intact and held,1 bridge intact,0890,med (map; text says 13:30)
+1942-01-07,13:30,12:00,Slim road bridge,capture,Text: medium tank coy holding the Slim bridge alone since 13:30 after surprising the second-line formation (28 Bde),,0882,med (map says 11:00)
+1942-01-07,,,about 3 km S of Slim,attack,Tank unit reaches about 3 km south of Slim (map: tank main body and parts strung along the road south of the bridge with infantry of 3rd Coy and a quarter MG coy),~3 km,0885;0890,high
+1942-01-07,15:00,13:30,Slim River,attack,Kobayashi Bn main body after passing Trolak breaks positions of 28 Bde in places; at Slim River meets a position with covered emplacements and mortars and breaks it with infantry-tank-artillery cooperation; light tank coy sent on to join the medium coy at the bridge,,0882,high
+1942-01-07,sunset,sunset,road W of Slim,type,Map 3: artillery 3 4MG and light tanks on the road W of Slim at sunset,,0890,med (map)
+1942-01-07,20:00,18:30,Slim River,type,Map 3: 2000/7日 at Slim River (barracks for about one battalion),,0889,med (map)
+1942-01-07,20:30,19:00,Slim River,type,Watanabe Unit (11 Inf) ordered to pass through the Ando Unit (42 Inf); 42 Inf reorganises to avoid mixing at night,,0882,high
+1942-01-08,02:00,00:30,Slim River,type,42 Inf main body in hand; goes over to pursuit,,0882,high
+1942-01-08,05:00,03:30,Slim,type,42 Inf completes concentration near Slim on divisional orders,,0882,high
+1942-01-11,evening,evening,Kuala Lumpur,capture,5th Division leading units occupy Kuala Lumpur,,0874,high
