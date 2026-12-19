@@ -1424,7 +1424,92 @@ EN: 9 Jan, fine (rain); Slim–Tanjong Malim. 1. Enemy: a) Kuala Lumpur is the H
 
 EN: (From this the morale of an enemy repeatedly dealt crushing blows can be judged.) "GOC's instruction on preventing desertion, issued 6 Jan 1942 [time ?], 11th Indian Division battle HQ. Preamble: a) Several cases have recently come to light of soldiers leaving their commanders and withdrawing for no reason other than that they came under fire. If this division is to be a strong fighting force such conduct must cease. b) While the mental strain of surprise and lack of training are fully recognised, the cases known can only be called cowardice."
 
-## C14110572100 pp.4–13, frames 0727–0736: 9 Jan narrative, orders and map (NOT TRANSCRIBED — see coverage statement in README)
+## C14110572100 p.4, frame 0727: captured 11th Indian Division instruction (cont.)
+
+ハ 我々ハ現在戰ヒツツアリ 最近英總司令官ノ最モ有名ナル言葉ニ依レバ「背水ノ陣」ヲ布キテ戰ヒツツアリ 慈悲ヲ以テ容赦スベキ時ニハ非ズ 其ノ行爲ニシテ軍人[?]ラシカラザルハ將校タルト兵タルトヲ問ハズ軍法會議ニ附セラルベシ
+本官ノ言ハントスル行爲トハ一指揮官ノ報告中ヨリ拔萃セル次ノ如キモノナリ
+「本官ハ將校斥候ヲ派遣シ敵情ヲ捜索セシメタリ 彼ハ……ニ到達セル際輕機ニノ攻擊ヲ受ケタル際部下ノ半數ハ銃ヲ捨テ逃避セリト告ク」
+ニ 今後此ノ種行爲ノ絶無ヲ期シ將兵ニ對シ嚴ニ戒ムベシ
+
+EN: c) We are now fighting — in the words, now most famous, of the British Commander-in-Chief — "with our backs to the water" [背水ノ陣, i.e. backs to the wall]. This is no time for merciful leniency. Conduct unbecoming a soldier [reading 軍人 uncertain], whether by officer or man, will be brought before a court martial. The conduct I mean is like the following, taken from one commander's report: "I sent an officer patrol to reconnoitre the enemy. He reports that when it reached …… and came under light-machine-gun fire, half of his men threw away their rifles and ran." d) Such conduct must cease entirely; officers and men are to be strictly warned.
+
+## C14110572100 p.5, frame 0728: instruction (end; distribution); railway unit POWs; Takumi Det; 9 Jan, Watanabe Force
+
+配布先 第十二旅團(總部) 第十五旅團(〃) 第二十八旅團(〃) 近衛砲兵隊(一部) 近衛工兵隊(一部) 勤務隊(〃) 衛生隊(〃) 右ノ外ハ中佐級指揮者トス
+司令官 ……少將
+ホ 鐵道隊ノ線路偵察斥候ハ本日午前「タンジョンマリム」驛北方地區ニ於テ約五〇〇ノ敵ノ俘虜ヲ得タリ
+ヘ 佗美支隊ハ一部ヲ以テ「クワンタン」飛行場ノ整備ニ任ゼシメ主力ヲ以テ逐次「マラン」—「メンタカブ」—「ゲマス」道ヲ「ゲマス」ニ向ヒ前進スル予定ナリ
+二 渡邊部隊當面ノ敵約一五〇ハ道路橋梁ヲ破壊シ所在地
+
+EN: Distribution: 12th Bde (HQ), 15th Bde (do.), 28th Bde (do.), "Guards" [sic, 近衛; probably the translator's rendering of Divisional] Artillery (1 copy), "Guards" [Divisional] Engineers (1), Service units (1), Medical units (1); besides these, commanders of lieutenant-colonel rank. Signed: Commander, …… Major-General [name left blank]. e) A railway-unit line-reconnaissance patrol this morning took about 500 enemy prisoners in the area N of Tanjong Malim station [500 confirmed on frame 0735]. f) Takumi Det, with part, is to prepare Kuantan airfield; its main body is to move in stages by the Maran–Mentakab–Gemas road toward Gemas. 2. The enemy facing Watanabe Force, about 150, is withdrawing, demolishing road bridges and laying mines everywhere, …
+
+## C14110572100 p.6, frame 0729: 9 Jan — Watanabe Force to Kuala Kubu and Ulu Yam; Right Flank Det; Ichikawa Det crosses the Selangor
+
+雷ヲ埋設シツツ退却中ニシテ部隊ハ之ヲ排除シツツ〇九〇〇「ケルリン」ニ進出更ニ一部ノ敵ヲ驅逐シツツ一一二五「クアラクブ」ヲ占領シ更ニ一七〇〇「ウルヤム」ヲ占領シ引續キ「スンゲイテンバヤン」北方地區ニ於テ砲ヲ有スル敵ヲ攻擊中ナリ
+[illeg]隊ノ一部ハ「ウルヤム」北方一粁ニ在リ
+三 右側支隊ハ〇八〇〇「トロラク」ニ進出シ河村部隊長ノ掌握下ニ入レリ
+四 市川支隊ハ「バタンベルジュンタイ」東北方四粁橋梁上流ヨリスル渡河ニ成功シ本朝同橋梁西南方約二粁ニ進出セリ 當面ノ敵ハ迫擊砲ヲ有スル約二〇〇ニシテ敵砲兵ハ射擊セズ敵主力ハ退却セルモノト判斷シアリ
+
+EN: …and the force, clearing them, reached Kerling at 09:00 (07:30 Malaya) [the day's sketch, frame 0736, has "0700/9 占領 11i"], drove off part of the enemy and took Kuala Kubu at 11:25 (09:55), then Ulu Yam ("ウルヤム"; the sketch spells it the same) at 17:00 (15:30), and is attacking an enemy with guns in the area N of Sungei Tempayan ("スンゲイテンバヤン"). Part of [the … unit; first word illegible] is 1 km N of Ulu Yam. 3. The Right Flank Det reached Trolak at 08:00 (06:30) and came under the 2nd Echelon (Kawamura). 4. The Ichikawa Det crossed the river [Sungei Selangor] from upstream of the bridge 4 km NE of Batang Berjuntai and this morning reached about 2 km SW of that bridge. The enemy facing it is about 200 with mortars; the enemy artillery is not firing; the enemy main body is judged to have withdrawn.
+
+## C14110572100 p.7, frame 0730: 9 Jan — Ichikawa Det; dispositions 19:00
+
+渡河點附近ノ敵ハ退路ヲ遮斷セラレ頑強ニ抵抗セシモ逐次「バタン」方面ニ後退セリ 支隊ハ殘敵約五〇ヲ完全ニ掃蕩シ橋梁南方ニ集結シ爾後ノ突進ヲ準備中ナリ
+師團ハ市川支隊ヲ速カニ「ラワン」ニ向ヒ突進シ渡邊部隊當面ノ敵ノ退路ヲ遮斷セシム
+四[sic] 師團ハ敵ノ小抵抗ヲ排除シツツ依然「クアラランプール」ニ向ヒ突進ヲ續行ス 通信第一聯隊無線一小隊ヲ原所屬ニ復歸セシメラル 一九〇〇左ノ如ク部署ス
+イ 渡邊部隊ハ引續キ「クアラランプール」ニ向ヒ追擊ヲ續行ス
+
+EN: The enemy near the crossing point, its retreat cut, resisted stubbornly but fell back by degrees toward Batang [Berjuntai]. The detachment completely mopped up about 50 remaining enemy, concentrated S of the bridge and is preparing its next drive. The division has the Ichikawa Det drive quickly on Rawang to cut the retreat of the enemy facing Watanabe Force. 4. [numbered 四 again in the original] The division, brushing aside light resistance, continues its drive on Kuala Lumpur. A wireless platoon of the 1st Signal Regt was returned to its parent unit. At 19:00 (17:30) disposed as follows: a) Watanabe Force continues the pursuit toward KL.
+
+## C14110572100 p.8, frame 0731: dispositions 19:00 9 Jan (cont.) — tanks, Ichikawa, engineers, folding boats
+
+配屬中ノ戰車第六聯隊第一、第四中隊ハ整備ノ爲現在地ニ殘置シ原所屬ニ復歸ス[?] 新ニ戰車第六聯隊中戰車一中隊ヲ其ノ指揮下ニ入ラシム 市川支隊ハ「ラワン」附近ニ進出後其ノ指揮下ニ復歸セシム
+ロ 市川支隊ハ依然「ラワン」ニ向ヒ敵ノ退路ヲ遮斷ス 「ラワン」附近進出後渡邊部隊長ノ指揮下ニ復歸ス
+ハ 第一第二工兵隊ハ(依然現任務續行 第一工兵隊長ハ)[interlinear] 自今作業擔任箇所ニ關シ渡邊部隊配屬工兵[及?]第二工兵隊ヲ區處ス
+ホ[?] 第六[?]師團第二十一渡河材料中隊折疊舟一〇(所要ノ人員器材共)ハ成ルベク速カニ「ラサ」ニ到リ第二工兵隊長ノ指揮下ニ入ラシム
+
+EN: [Watanabe Force:] the 1st and 4th Coys of 6th Tank Regt attached to it are left where they are for maintenance and revert to their parent unit [reading uncertain; see para (g) on 0732]; a medium-tank company of 6th Tank Regt is newly placed under it; the Ichikawa Det reverts to its command after reaching the Rawang area. b) Ichikawa Det continues to cut the enemy's retreat toward Rawang; after reaching the Rawang area it reverts to Watanabe Force. c) 1st and 2nd Engineer units [continue present tasks; interlinear addition]; the 1st Engineer commander from now on directs (區處) the work sectors of the engineers attached to Watanabe Force and of the 2nd Engineers [reading partly uncertain]. e)[?] Ten folding boats of the 21st River-Crossing Material Coy [of "6th Div", reading 第六 uncertain — the clerk writes 六 like 大], with the personnel and equipment needed, go as fast as possible to Rasa under the 2nd Engineer commander …
+
+## C14110572100 p.9, frame 0732: dispositions 19:00 9 Jan (cont.)
+
+(「ラサ」北方一粁湖水下流ノ河川ヲ折疊舟ニ依ル補助渡河ノ爲メ)
+ヘ 第六[?]師團第二十一渡河材料中隊ノ一部ハ前項兵力ヲ速カニ「ラサ」ニ到リ獨立工兵第十五聯隊長ノ指揮下ニ入ラシム 爾餘ハ依然「タンジョンマリム」ニ向ヒ前進
+ト 第二梯團長河村少將ハ渡邊部隊配屬中ナリシ戰車第一、第四中隊ヲ併セ指揮シ爾後ノ戰斗ヲ顧慮シ整備セシムルト共ニ中戰車一中隊ヲ明日早朝ヨリ超越前進セシメ渡邊部隊長ノ指揮下ニ入ラシム
+チ 通信隊長ハ通信第一聯隊無線一小隊ヲ現在地ニ於テ原所屬ニ復歸セシム
+リ 爾餘ノ諸隊(梯團)ハ破壊橋梁ノ補修ニ伴ヒ現行軍序列ノ儘依
+
+EN: (… for an auxiliary crossing by folding boat of the river below the lake 1 km N of Rasa). f) Part of the 21st River-Crossing Material Coy sends the above quickly to Rasa under the commander of the **15th Independent Engineer Regt** [so the "2nd Engineer unit" = 15 Ind Engr Regt, J_15ENG; the sketches label its work "15Ps" and the 1st Engineers' "5P" = 5th Engr Regt, J_5ENGR]; the rest continues toward Tanjong Malim. g) Maj-Gen Kawamura, 2nd Echelon, takes command also of the 1st and 4th tank coys that had been attached to Watanabe Force and has them maintained for later fighting, and from early tomorrow sends one medium-tank company forward past the column to come under Watanabe Force. h) The signal commander returns the 1st Signal Regt wireless platoon to its parent unit where it stands. i) The remaining units (echelons) continue …
+
+## C14110572100 p.10, frame 0733: 9 Jan — Watanabe night attack; 1st Engineers
+
+然前進ヲ續行スベシ 特ニ大休止ニ方リ地雷ノ捜索排除ニ勉ムルト共ニ徹夜行進ノ勵行ニ勉ムルヲ要ス
+五 渡邊部隊ハ當面ノ敵ヲ夜襲シ其ノ先頭ヲ以テ二三〇〇「スンゲイテンバヤン」ニ進入シ引續キ南下ス
+六 第一工兵隊ハ一中隊ヲ以テ〇七三〇第二工兵隊ノ「タンジョンマリム」橋梁完成ト共ニ第二工兵隊ニ續行シ該隊ノ「カンパル」南方一粁附近橋梁架設作業ヲ超越「ケルリン」北方二粁破壊部ニ前進セシメ一二〇〇作業ニ着手一七〇〇完成ス
+「ケルリン」北方二粁ニ於テ「ケルリン」南方約三粁鐵道交叉點破壊部補
+
+EN: … to advance in the present march order, following the repair of broken bridges. In particular at long halts they must search for and clear mines, and must keep marching through the night. 5. Watanabe Force night-attacked the enemy facing it; its head entered Sungei Tempayan at 23:00 (21:30) and continues south. 6. 1st Engineers: one company, following the 2nd Engineers when their Tanjong Malim bridge was completed at 07:30 (06:00), passed the 2nd Engineers' bridging work ~1 km S of "Kampar" [カンパル; the sketch places カレンパン, i.e. Kalumpang, here] to the demolition 2 km N of Kerling; began work 12:00 (10:30), completed 17:00 (15:30) [sketch: 1730/9 補修 (5P)]. From 2 km N of Kerling, to repair the demolition at the railway crossing ~3 km S of Kerling, …
+
+## C14110572100 p.11, frame 0734: 9 Jan — engineers (cont.); 2nd Engineers; Sugiura Force
+
+修ノ爲同地ヨリ一三〇〇一中隊ヲ以テ超越前進セシメ一四三〇作業ニ着手二〇三〇完成シ引續キ補強作業ヲ實施セシム
+主力ハ一二〇〇「タンジョンマリム」出發「カンパル」—「ケルリン」—「ラサ」道ヲ前進シツツ夜ニ入ル
+七 第二工兵隊ハ「タンジョンマリム」橋梁ヲ〇二三〇「カンポンクリアン」南方橋梁ヲ一二〇〇夫々完成シタル後「ラサ」北方橋梁(湖水下流)ニ到リ架設準備ニ着手セシモ其ノ北方鐵道交叉點附近ニ於ケル自動車ノ推進著シク遲レ架橋材料先頭ノ到着ハ二四〇〇頃トナレリ
+八 杉浦部隊ハ昨八日「シンゴラ」ニ到着シ直ニ師團主力ニ追及スベク處置ス
+
+EN: … one company was sent forward from there at 13:00 (11:30), began work 14:30 (13:00), completed 20:30 (19:00) and then did strengthening work. The engineer main body left Tanjong Malim at 12:00 (10:30) and was moving along the "Kampar"[Kalumpang]–Kerling–Rasa road as night fell. 7. 2nd Engineers completed the Tanjong Malim bridge at 02:30 (01:00) [sketch: 0230/9 完成 (15Ps)] and the bridge S of Kampong Kerian [クリアン] at 12:00 (10:30) [sketch: 1200/9 補修 (15Ps)], then went to the bridge N of Rasa (below the lake) and began preparing to bridge it, but the motor column was badly delayed near the railway crossing north of it and the head of the bridging material arrived only about 24:00 (22:30). 8. Sugiura Force (21 Bde) arrived at Singora yesterday, 8 Jan, and was ordered to catch up with the division's main body at once.
+
+## C14110572100 p.12, frame 0735: 9 Jan — lorries for Sugiura Force and 500 POWs; HQ to Tanjong Malim
+
+師團ハ杉浦部隊ノ師團主力ヘノ追及ト本日鐵道隊偵察斥候ノ捕ヘタル俘虜五百名ノ「イポー」ヘノ輸送ノ爲メ各部隊(梯團)ヨリ差出セル九〇輛ノ自動貨車ヲ以テ各輸送ニ任ゼシム
+九 市川支隊ノ渡邊部隊ヘノ復歸ニ伴ヒ師團戰斗司令所ト該支隊間ノ無線連絡ヲ中止ス
+一〇 師團戰斗司令所ハ一三〇〇「タンジョンマリム」ニ推進ス
+一一 師團朝來ノ戰斗經過要圖ノ如シ
+
+EN: To bring Sugiura Force up to the main body and to carry to Ipoh the 500 prisoners taken today by the railway unit's patrol, the division used **90 lorries contributed by the units (echelons)**. 9. With the Ichikawa Det reverting to Watanabe Force, direct wireless between Div battle HQ and the detachment ends. 10. Div battle HQ moved up to Tanjong Malim at 13:00 (11:30). 11. The day's fighting as in the sketch.
+
+## C14110572100 p.13, frame 0736: sketch map 9 Jan (師團戰斗經過要圖 自一月八日二〇〇〇至九日二〇〇〇)
+
+(map; main annotations only) Title: 5th Div course of battle, 20:00 8 Jan – 20:00 9 Jan (Tokyo). Tanjong Malim with 42i and Div HQ "1300/9 推進"; "0230/9 完成 (15Ps)" at the Tanjong Malim bridge; "1200/9 補修 (15Ps)" at Kampong Kerian (カンポンクリアン); カレンパン (Kalumpang); "1730/9 補修 (5P)" N of Kerling; "0700/9 占領 11i" at Kerling; "2030/9 補…" S of Kerling; "1200/10 補修 (15Ps)" N of Rasa; 3K [3rd Tank Group?] at Rasa. Inset: 市川支隊方面 (Ichikawa Det sector): crossing (河渡) upstream of the bridge, "4粁", Selangor River (セランゴル河), Batang Berjuntai, enemy "破壊準備アリ" (demolition prepared) at a bridge.
 
 ## C14110572100 p.14, frame 0737: 10 Jan, air reports; Watanabe night attack at Serendah
 
@@ -1434,7 +1519,87 @@ EN: (From this the morale of an enemy repeatedly dealt crushing blows can be jud
 
 EN: 10 Jan, fine; Tanjong Malim–Kg Kampar[?]–Rasa. 1. Air reports: a) lorries moving south in strings Rawang–KL (13:30); b) Morib–Kajang road intact, open ground here and there N of it, no movement (16:30); c) at 15:00 the enemy was demolishing KL airfield and railway station; d) enemy transports gathering at Malacca preparing to withdraw; e) Ipoh and Sungei Patani airfields raided before dawn, no great damage. 2. Watanabe Force entered Sungei "Tempayan"[?] and at 06:00 (04:30 Malaya) night-attacked the enemy at Serendah…
 
-## C14110572100 pp.15–23, frames 0738–0746: 10 Jan narrative, Op Order of 10 Jan (p.18) and map (p.23) (NOT TRANSCRIBED)
+## C14110572100 p.15, frame 0738: 10 Jan — Serendah; Ichikawa Det to W of Rawang; Div HQ to Rasa
+
+シ引續キ砲、戰車ヲ有スル同地附近ノ敵ヲ攻擊シテ一三二〇「セレンダ」南端及其ノ南方約七〇〇米ノ線ニ達シタルモ敵ノ十字砲火ノ爲メ戰斗進捗セズ 部隊ハ鋭意攻擊ヲ續行シ當面ノ敵ヲ擊退シ「ラワン」ニ向ヒ追擊中ナリ
+三 市川支隊ハ徒歩部隊ヲ以テ十日朝主力ハ自轉車ノ渡河完了後一三〇〇夫々「バタンベルジュンダイ」東北方橋梁ノ西南方二粁ヲ出發シ「ラワン」ニ向ヒ前進シ一六〇〇「ラワン」西方七粁ノ叉路ニ達シ一七三〇迫擊砲五、戰車五ヲ有スル兵力未詳ノ敵ト交戰中ナリシモ夜半敵ハ退却セルヲ以テ該地破壊橋梁ヲ渡河中ナリ
+四 師團戰斗司令所ハ一〇〇〇「タンジョンマリム」出發一三三〇「カンポンカンパル」ニ達シ一五二五同地發一八二〇「ラサ」ニ推進ス
+
+EN: [Watanabe Force night-attacked the enemy at Serendah at 06:00 (04:30 Malaya)] and went on attacking the enemy near there, who had guns and tanks; at 13:20 (11:50) it reached the S end of Serendah and a line about 700 m S of it, but the fight made no progress because of the enemy's crossfire. The force kept up the attack, drove off the enemy in front and is pursuing toward Rawang. 3. Ichikawa Det: the foot troops on the morning of the 10th and the main body at 13:00 (11:30), after its bicycles had been ferried across, left the point 2 km SW of the bridge NE of Batang Berjuntai and advanced on Rawang; at 16:00 (14:30) it reached the road fork 7 km W of Rawang and from 17:30 (16:00) fought an enemy of unknown strength with **5 mortars and 5 tanks**; the enemy withdrew around midnight and the detachment is crossing the broken bridge there. 4. Div battle HQ left Tanjong Malim 10:00 (08:30), reached Kampong "Kampar" [Kalumpang] 13:30 (12:00), left 15:25 (13:55) and moved up to Rasa at 18:20 (16:50).
+
+## C14110572100 p.16, frame 0739: 10 Jan — intention; 1st Engineers
+
+五 師團ハ「クアラランプール」攻略ノ爲メ一部ヲ以テ「ラワン」ヨリ西南進シ「クアラランプール」南側地區ニ向ヒ前進敵ノ退路ヲ遮斷セシメ主力ハ依然本道ニ沿ヒ突進スベク企圖シ二一〇〇左ノ命令ヲ下達ス
+六 第一工兵隊ハ一中隊ヲ以テ第二工兵隊ノ作業ヲ超越「バタンカリ」南方鐵道交叉點ノ破壊部ヲ一九三〇補修完了ス 主力ハ二〇三〇「スンゲイテンバヤン」ニ到着即時將校斥候ヲ進路上ニ派遣シ偵察ニ任ゼシム 「ケルリン」南方鐵道交叉點ノ補修作業ヲ完了セル一中隊ハ一二〇〇「ラサ」北方三叉ニ於テ工兵隊主力ニ追及ス
+七 第二工兵隊ハ「ラサ」北方湖水下流ノ橋梁架設ハ架橋材料ノ到着
+
+EN: 5. To take Kuala Lumpur the division intends to send a part SW from Rawang toward the area S of KL to cut the enemy's retreat, while the main body keeps driving along the main road; at 21:00 (19:30) it issued the following order. 6. 1st Engineers: one company passed the 2nd Engineers' work and finished repairing the demolition at the railway crossing S of Batang Kali at 19:30 (18:00) [sketch: "1930/10 完成 (5P)" near Ulu Yam]. The main body reached Sungei Tempayan at 20:30 (19:00) and at once sent officer patrols along the route. The company that had finished the railway crossing S of Kerling caught up with the engineer main body at the fork N of Rasa at 12:00 (10:30). 7. 2nd Engineers: the bridge below the lake N of Rasa — the bridging material arrived …
+
+## C14110572100 p.17, frame 0740: 10 Jan — Rasa bridge (2nd Engineers)
+
+遲レ作業順調ニ行ハルルニ至リシハ〇三〇〇頃ニシテ加フルニ架橋材料ハ悉ク之ヲ「タンジョンマリム」ヨリ輸送スル狀況ナリシト徹底的破壊ノ爲メ作業意ノ如クナラザリシモ一三〇〇完成スルヲ得タリ 之ヨリ先一部ヲ「バタンカリ」橋梁ニ派遣シ之ガ補修ニ任ゼシメ主力ハ午後「バタンカリ」南方第一工兵隊ノ作業ヲ超越シ「セレンダ」橋梁ニ向ヒ躍進ス
+八 師團朝來ノ戰斗經過要圖ノ如シ
+
+EN: … late, and work went smoothly only from about 03:00 (01:30); moreover all bridging material had to be carried from Tanjong Malim and the demolition was thorough, so the work did not go as wished, but it was completed at 13:00 (11:30) [sketch: "1300/10 補修完了 (15Ps)"]. Before this a part had been sent to the Batang Kali bridge to repair it; in the afternoon the main body passed the 1st Engineers' work S of Batang Kali and bounded forward toward the Serendah bridge. 8. The day's fighting as in the sketch. [Rasa bridge: material at ~24:00 9 Jan, real work from 03:00, done 13:00 Tokyo = ~10 h of effective work, ~13 h from arrival of material.]
+
+## C14110572100 p.18, frame 0741: 5 Div Op Order Ko 305 (21:00 10 Jan, Rasa)
+
+松作命甲第三〇五號 第五師團命令 一月十日二一〇〇 ラサ
+一 師團主力當面ノ敵ハ依然抵抗ヲ持續シツツアルモ渡邊部隊第一線及市川支隊ハ敵ヲ擊退シツツ「ラワン」ニ向ヒ突進中ナリ
+近衛師團ノ一部ハ本日一六〇〇頃「クラン」北側地區ニ進出シ又其ノ海上機動部隊ノ一部ハ同時頃「モリブ」附近ニ上陸中ナリ
+敵ノ爆擊隊ハ本未明「イポー」及「スンゲイパタニ」ヲ爆擊セルモ我ニ大ナル被害ナシ
+獨立野戰高射砲第三十六中隊ハ自今軍直轄トセラル[ルニ?]
+二 師團ハ明十一日依然「クアラランプール」ニ向ヒ突進セントス
+
+EN: Matsu Op Order Ko No. 305, 5th Division order, 10 Jan 21:00 (19:30 Malaya), Rasa. 1. The enemy facing the division's main body is still resisting, but Watanabe Force's front line and the Ichikawa Det are driving on Rawang, beating the enemy off. Part of the Guards Division reached the area N of Klang about 16:00 (14:30) today, and part of its seaborne force was landing near Morib at about the same time. Enemy bombers raided Ipoh and Sungei Patani before dawn today without great damage. The 36th Independent Field AA Coy now comes under direct army command. 2. Tomorrow, 11 Jan, the division continues its drive on Kuala Lumpur.
+
+## C14110572100 p.19, frame 0742: Op Order 305 (cont.) — Andō Force's hook
+
+三 渡邊部隊及第一第二工兵隊ハ依然現任務ヲ續行スベシ 第二工兵隊長ハ工兵一中隊ヲ「セレンダ」ニ於テ安藤部隊長ノ指揮下ニ入ラシムベシ
+四 砲兵隊ハ依然現任務ヲ續行スルト共ニ一中隊ヲ「セレンダ」ニ於テ安藤部隊長ノ指揮下ニ入ラシムベシ
+五 第一梯團ハ自今安藤部隊トナリ「ラワン」ヨリ分進シ「[クワン?]」—「スンゲイブロー」—「コポン[ケポン]」—「ペンチャラ[?]」—「スンゲイ[ウェイ?]」—「カンポンパウ」(「クアラランプール」南方四粁)道ヨリ「クアラランプール」南側地區ニ向ヒ前進ニ關スル準備ニアルベシ
+捜索第五聯隊、野砲兵第五聯隊ノ一中隊及獨立工兵第十五
+
+EN: 3. Watanabe Force and the 1st and 2nd Engineers continue their present tasks; the 2nd Engineer commander places one engineer company under the Andō Force commander at Serendah. 4. The artillery continues its present task and places one battery under the Andō Force commander at Serendah. 5. The 1st Echelon becomes Andō Force from now; it is to be ready to branch off from Rawang and advance by the [Kuang?]–Sungei Buloh–Kepong–Penchala[?]–Sungei [Way?]–Kampong Pau (4 km S of KL) road toward the area S of Kuala Lumpur [place names partly overwritten in bold — "ラワン" and "スンゲイ ブロー" are corrections; the first name is unclear; the 11 Jan sketch (frame 0771) shows the route as Rawang–Kuang–Sungei Buloh–Kepong Estate–Penchala–Sungei Way–Kg Pau]. The 5th Reconnaissance Regt, one company of 5th Field Artillery Regt and one company of 15th Independent Engineer …
+
+## C14110572100 p.20, frame 0743: Op Order 305 (cont.)
+
+聯隊ノ一中隊ヲ「セレンダ」ニ於テ其ノ指揮下ニ入ラシム
+「ラワン」ヨリ分進ノ時機ニ關シテハ別命ス
+六 第二梯團ハ自今第一梯團トス 安藤部隊分進後渡邊部隊續行部隊ノ後方約三〇〇〇米ヲ續行スベシ
+第二防疫給水部主力及物資蒐集班ノ續行[亦?]如シ
+七 第三梯團ハ自今第二梯團トス
+捜索第五聯隊ハ明早朝ヨリ前方部隊ヲ超越シ「セレンダ」ニ到リ安藤部隊長ノ指揮下ニ入ラシムベシ
+自今第六[?]師團第二十一渡河材料中隊ノ一部及第三戰車團工兵隊
+
+EN: … Regt are placed under it at Serendah. The time to branch off from Rawang will be ordered separately. 6. The 2nd Echelon becomes the 1st Echelon; after Andō Force branches off it follows about 3,000 m behind the tail of Watanabe Force. The main body of the 2nd Epidemic-Prevention and Water-Supply Unit and the Materials Collection Team follow likewise. 7. The 3rd Echelon becomes the 2nd Echelon. The 5th Reconnaissance Regt passes the units ahead from early tomorrow, goes to Serendah and comes under the Andō Force commander. From now part of the 21st River-Crossing Material Coy and of the 3rd Tank Group engineers' …
+
+## C14110572100 p.21, frame 0744: Op Order 305 (cont.) — air defence of columns
+
+重門橋ニハ[?]第二梯團ノ編組ニ入ラシム
+八 第四野戰病院ノ一半部ハ第一梯團ノ後尾ニ他ノ一半部ハ第二梯團ノ後方ニ續行スベシ
+九 第六[?]師團第二十一渡河材料中隊ノ一部及第三戰車團工兵隊重門橋ニハ自今第二梯團長ノ指揮下ニ入ルベシ
+十 防空隊ハ「クブロード」三叉路附近ニ到リ軍直轄タルベシ
+十一 各部隊(梯團)ハ敵ノ爆擊ヲ顧慮シ益々對空遮蔽ニ勉ムルト共ニ停止ニ方リテハ概ネ十車輛毎ニ約三十米ノ距離ヲ間シ以テ爆擊ノ被害ヲ局限スルニ勉ムルヲ要ス
+尚近衛師團爾後ノ轉進ニ鑑ミ各部隊間ノ連繋ヲ密ニシ梯
+
+EN: … heavy-ferry (重門橋) element join the 2nd Echelon. 8. Half the 4th Field Hospital follows at the tail of the 1st Echelon, the other half behind the 2nd Echelon. 9. Part of the 21st River-Crossing Material Coy and the 3rd Tank Group engineers' heavy-ferry element come under the 2nd Echelon commander from now. 10. The air-defence unit goes to the road junction at Kuala Kubu Road and comes under direct army command. 11. Every unit (echelon), mindful of enemy bombing, must take ever more care over concealment from the air, and **when halted must keep a gap of about 30 m about every ten vehicles** to limit bomb damage. In view of the Guards Division's coming move [through the division], units must keep close touch with each other and …
+
+## C14110572100 p.22, frame 0745: Op Order 305 (end)
+
+團(部隊)間ノ距離ヲ長遠ナラシメザルヲ要ス
+十二 爾餘ノ諸隊ハ依然現任務ヲ續行スベシ
+十三 予ハ「ラサ」ニ在リ 明十一日「セレンダ」ヲ經テ「ラワン」ニ向ヒ躍進ス
+第五師團長 松井太久郎
+下達法 要旨電報(口達)後印刷交付
+配布先 隷下指揮下各部隊各一部
+報告先 25A  通報先 GD 飛行團
+
+EN: … must not let the gaps between echelons (units) grow long. 12. Other units continue present tasks. 13. I am at Rasa; tomorrow, 11 Jan, I move forward via Serendah toward Rawang. GOC 5th Division, Matsui Takurō. Issue: gist by telegram (verbally), then printed copies. Distribution: one each to subordinate and attached units. Report to: 25th Army. Copies to: Guards Division, air brigade.
+
+## C14110572100 p.23, frame 0746: sketch map 10 Jan (第五師團戰斗經過要圖 一月十日)
+
+(map; main annotations only) Kerling; Kuala Kubu (クアラクブ) and Kuala Kubu Road (クアラクブロード, with airfield symbol); "1300/10 補修完了 (15Ps)" at the Rasa bridge; Rasa with Div HQ; "完成 (15Ps)" and "1930/10 完成 (5P)" N of Ulu Yam (ウルヤム); "2230/9 進入 (11i)" at Sungei Tempayan; Serendah (セレンダー) attack (11i) with a note "…自轉車ヲ畫ス" [illeg]; Rawang; Kuang (クワン); Selangor River (セランゴル河); Ichikawa Det (市川支隊) "1300/10 出發", "徒歩部隊 朝出發", engaging an enemy "兵力未詳" with mortars (5) and tanks (5), "ホ 30米" [?] at the fork W of Rawang.
 
 ## C14110572100 p.24, frame 0747: 11 Jan, enemy situation
 
@@ -1443,7 +1608,129 @@ EN: 10 Jan, fine; Tanjong Malim–Kg Kampar[?]–Rasa. 1. Air reports: a) lorrie
 
 EN: 11 Jan, fine; Rasa–Serendah. 1. Enemy: air reports — three demolitions on the Rawang–KL road; many streets and bridges in KL destroyed (13:50); bridges destroyed[? reading of negation uncertain] over 50 km S of KL, no enemy seen (14:20). The five bridges in KL on the road to Singapore are destroyed; locals say the British withdrew (on the 10th) and there are no enemy in the city (2nd Engineers officer patrol, 16:00).
 
-## C14110572100 pp.25–37, frames 0748–0760: 11 Jan narrative and orders (NOT TRANSCRIBED; Op Order on p.28 not read)
+## C14110572100 p.25, frame 0748: 11 Jan — KL looting; Guards (Kokushi) at Klang; Left Flank Det formed 02:30
+
+ハ 「クアラランプール」市街ハ土民ノ掠奪放火盛ナリト(渡邊部隊二三〇〇報告)
+ニ[?] 一五〇〇飛行機ノ通報ニ依レバ近衛師團國司支隊主力ハ徒歩及自轉車ヲ以テ「クラン」東北方四粁附近ヨリ「クアラランプール」ニ向ヒ東進中ナリ 該支隊ノ舟艇機動部隊ハ一一〇〇「ポートウエテンハム」附近ニ於テ上陸シツツアリト
+二 砲ヲ有スル敵ハ「ラワン」附近ニ於テ尚抵抗ヲ持續シアリ 師團ハ一部ヲ以テ敵ノ退路ヲ遮斷スベク企圖シ〇二三〇第一梯團長ヲシテ左ノ如ク左側支隊ヲ編成セシメ師團直轄トシ速カニ現在地出發「バタンカリ」
+
+EN: c) Looting and arson by the local people are rife in Kuala Lumpur town (Watanabe Force report, 23:00 [21:30 Malaya, 11 Jan]). d) Air report at 15:00 (13:30): the main body of the Guards Division's Kokushi Det (4 Gds) is moving east on foot and by bicycle from about 4 km NE of Klang toward KL; its boat-borne force was landing near Port Swettenham at 11:00 (09:30). 2. An enemy with guns is still resisting near Rawang. To cut its retreat with a part, at 02:30 (01:00) the division had the 1st Echelon commander form the following Left Flank Det, under direct divisional command, to leave at once by the Batang Kali …
+
+## C14110572100 p.26, frame 0749: Left Flank Det (Tomono Bn) through the jungle; Watanabe at Simpang Sungei Choh
+
+—「ウルヤムバル」—「ウルゴムベク」(十萬分ノ一地圖名)—「カンポンセラヤン」(「クアラランプール」北方約四粁)道ヲ「カンポンセラヤン」ニ突進シ敵ノ退路ヲ遮斷セシム
+左側支隊
+歩兵第四十一聯隊ノ一大隊(約二中隊欠)
+工兵一分隊(「ジャングル」伐採器携行)
+師團通信隊無線一分隊
+救護班ノ一部
+左側支隊ハ本早朝「ウルヤム」ヲ出發シ一六〇〇「ウルヤムバル」南方十粁ヲ通過シ密林ヲ啓開シツツ前進シ一七三〇州境ニ達ス [interlinear: 敵影[?]ヲ認メズ[?]]
+三 渡邊支隊ハ十日夕「シンパンスンゲイチョー」附近ニ於テ遺棄死體
+
+EN: … –Ulu Yam Bharu–"Ulu Gombak" (name on the 1:100,000 map)–Kampong Selayang (about 4 km N of KL) road, to drive to Kampong Selayang and cut the enemy's retreat. Left Flank Det: one battalion of 41st Inf Regt (less about two companies) [the 11 Jan sketch, frame 0771, names it **友野大隊, Tomono Bn**]; one engineer section (carrying jungle-clearing tools); one wireless section of the div signal unit; part of an aid team. The Left Flank Det left Ulu Yam early this morning, passed 10 km S of Ulu Yam Bharu at 16:00 (14:30), advanced cutting its way through dense jungle and reached the state boundary at 17:30 (16:00) [interlinear note, partly illegible: apparently "no enemy seen"]. 3. Watanabe Det, on the evening of the 10th near Simpang Sungei Choh, [counted] abandoned bodies …
+
+## C14110572100 p.27, frame 0750: 11 Jan — Rawang taken 06:00; captures; Ichikawa crosses by raft; Op Order 308 issued 20:00
+
+二七捕虜五ヲ獲テ戰車、砲各六機關銃一〇自動小銃五九其ノ他ヲ鹵獲シ〇六〇〇「ラワン」ヲ占領シ引續キ柴大隊ヲ以テ直路「クアラランプール」ニ向ヒ追擊中ニシテ其ノ先頭ハ一〇〇〇「ラワン」東南方六粁道[路?]破壊點ヲ通過シ「クアラランプール」ニ向ヒ突進中ナリ
+市川支隊ハ「ラワン」西北方三叉路附近ノ橋梁破壊點ヲ筏ニ依リ渡河シ一五〇〇「ラワン」ニ到着部隊主力ニ追及中ナリ
+四 師團ハ引續キ「クアラランプール」ニ突進シテ神速ニ之ヲ占領シ該地附近ニ兵力ヲ集結シ新嘉坡ニ向フ追擊ヲ準備セントシテ二〇〇〇左記命令ヲ下達ス
+
+EN: … 27 and took 5 prisoners, and captured **tanks and guns, 6 each** [各六; the clerk writes 六 like 大], 10 machine guns, 59 automatic rifles and other matériel; it occupied Rawang at 06:00 (04:30), and is pursuing directly on Kuala Lumpur with the Shiba Bn (III/11), whose head passed the road demolition 6 km SE of Rawang at 10:00 (08:30) and is driving on KL. The Ichikawa Det crossed the broken bridge near the road junction NW of Rawang by raft, reached Rawang at 15:00 (13:30) [sketch: "1500/11 到着 (Ⅱ/11i)" — i.e. the Ichikawa Det is **II/11**] and is catching up with the main body. 4. To drive on into KL, take it swiftly, concentrate there and prepare the pursuit toward Singapore, the division issued the following order at 20:00 (18:30).
+
+## C14110572100 p.28, frame 0751: 5 Div Op Order Ko 308 (20:00 11 Jan, Rawang)
+
+松作命甲第三〇八號 第五師團命令 一月十一日二〇〇〇 ラワン
+一 「ラワン」附近ノ敵ハ渡邊部隊ノ攻擊ニ依リ退却シ同部隊ハ「クアラランプール」ニ向ヒ敵ヲ急追中ナリ
+近衛師團國司支隊ハ本日一四〇〇頃「カンポンディンキル」(「クラン」東南方約三十粁)ヲ追擊東進中ナリ
+二 師團ハ明十二日「クアラランプール」ヲ攻略シテ該地附近ニ兵力ヲ集結シ新嘉坡ニ向フ爾後ノ追擊ヲ準備セントス
+三 渡邊支隊ハ依然突進ヲ續行シ「クアラランプール」ヲ攻略スベシ 該地攻略後ハ「クアラランプール」警備隊トナリ聯邦州首都ノ警
+
+EN: Matsu Op Order Ko No. 308, 5th Division order, 11 Jan 20:00 (18:30 Malaya), Rawang. 1. The enemy near Rawang withdrew under Watanabe Force's attack; the force is pursuing hard toward Kuala Lumpur. The Guards' Kokushi Det at about 14:00 (12:30) today was pursuing east through Kampong Dengkil[?] ("カンポンディンキル", about 30 km SE of Klang). 2. The division will take Kuala Lumpur tomorrow, 12 Jan, concentrate there and prepare the subsequent pursuit toward Singapore. 3. Watanabe Det continues its drive and takes Kuala Lumpur; after taking it, it becomes the Kuala Lumpur garrison and guards the Federal capital …
+
+## C14110572100 p.29, frame 0752: Op Order 308 (cont.)
+
+備ニ任ズベシ 配屬憲兵ヲ警備擔任間其ノ指揮下ニ入ラシム 警備ノ細部ニ關シテハ師團參謀長ヲシテ指示セシム
+四 安藤部隊ハ本日一六〇〇以降渡邊部隊自動車部隊ヲ超越シ概ネ所命ノ進路ヨリ「クアラランプール」南側地區ニ向ヒ突進シ渡邊部隊ノ戰斗ニ協力スベシ 「クアラランプール」攻略後ハ成ルベク速カニ別紙要圖位置ニ兵力ヲ集結シ爾後ノ追擊ヲ準備スベシ
+五 左側支隊ハ依然現任務ヲ續行スベシ 「クアラランプール」ニ進入セバ支隊ノ編組ヲ解キ第一梯團長ノ指揮
+
+EN: … The attached military police are under its command while it holds the garrison duty; details of the garrison will be given by the divisional chief of staff. 4. Andō Force, from 16:00 (14:30) today, passes Watanabe Force's motor elements and drives roughly by the route ordered toward the area S of Kuala Lumpur, supporting Watanabe Force's fight. After KL is taken it concentrates as fast as possible at the place shown in the attached sketch and prepares the further pursuit. 5. The Left Flank Det continues its present task; on entering KL it dissolves and reverts to the 1st Echelon commander …
+
+## C14110572100 p.30, frame 0753: Op Order 308 (cont.) — engineers; anti-BW search; requisitioning
+
+下ニ復歸スベシ
+六 第一第二工兵隊ハ渡邊部隊第一線ノ突進ニ伴ヒ逐次躍進シテ破壊橋梁ノ補修ニ任ジ兵團主力ノ「クアラランプール」追[進?]ヲ容易ナラシムベシ
+七 第二防疫給水部主力ハ渡邊部隊ニ續行シテ「クアラランプール」ニ進入シ同地附近ニ於ケル敵ノ細菌及毒物謀略ノ捜索ニ任ズベシ
+八 物資蒐集班ハ第二防疫給水部主力ニ續行シテ「クアラランプール」ニ前進シ同地附近ノ物資蒐集ニ任ズベシ
+九 爾餘ノ諸隊ハ依然現行軍序列ニ依リ渡邊部隊ニ續行シテ「ク
+
+EN: … 6. The 1st and 2nd Engineers bound forward behind Watanabe Force's front line, repair the broken bridges and ease the main body's advance into KL. 7. The main body of the 2nd Epidemic-Prevention and Water-Supply Unit follows Watanabe Force into KL and searches for enemy bacteriological and poison sabotage in the area. 8. The Materials Collection Team follows it to KL and collects matériel there. 9. Other units follow Watanabe Force in the present march order …
+
+## C14110572100 p.31, frame 0754: Op Order 308 (end)
+
+アラランプール」ニ進入シ概ネ別紙要圖ノ位置ニ兵力ヲ集結シ爾後ノ追擊ヲ準備スベシ
+十 各部隊(梯團)ハ「クアラランプール」進入ト共ニ其ノ編組ヲ解ク 配屬中ノ各部隊ハ各々原所屬ニ復歸セシムベシ
+十一 配屬憲兵ハ「クアラランプール」ノ警備間警備司令官渡邊大佐ノ指揮下ニ入ルベシ
+十二 予ハ「ラワン」ニ在リ 明十二日「クアラランプール」ニ到ル
+第五師團長 松井太久郎
+下達法 要旨口達(電報)後印刷交付
+配布先 隷下指揮下各部隊各一部
+報告(通報)先 富集團、GD、飛行隊
+
+EN: … enter KL, concentrate roughly at the places in the attached sketch and prepare the further pursuit. 10. Every unit (echelon) dissolves its grouping on entering KL; attached units revert to their parents. 11. The attached military police are under Col Watanabe, garrison commander, during the garrison of KL. 12. I am at Rawang; tomorrow, 12 Jan, I go to Kuala Lumpur. GOC 5th Division, Matsui Takurō. Issue: gist verbally (by telegram), then printed. Distribution: one each to subordinate and attached units. Report (copies) to: Tomi (25th Army), Guards Division, air unit.
+
+## C14110572100 p.32, frame 0755: chief of staff's instruction on the KL garrison (under Op Order 308)
+
+松作命甲第三〇八号ニ基ク師團參謀長ノ指示 左記
+一 「クアラランプール」警備隊ハ概ネ左記任務ニ服ス
+(イ) 軍人軍屬ノ軍紀風紀ノ取締 特ニ掠奪暴行ノ予防阻止
+(ロ) 土民ノ掠奪防止
+(ハ) 官公署特ニ左記個所ノ立入禁止及警備
+(イ) 第三軍團司令部(驛前ノマゼスティックホテル)
+(ロ) 政廳
+(ハ) 博物館
+
+EN: Instruction of the divisional chief of staff under Op Order 308: 1. The Kuala Lumpur garrison has roughly these tasks: a) discipline of soldiers and army civilians, especially preventing looting and violence; b) preventing looting by the local people; c) barring entry to, and guarding, public buildings, in particular: (i) the [British] III Corps HQ (the Majestic Hotel in front of the station); (ii) the government offices [Secretariat]; (iii) the museum;
+
+## C14110572100 p.33, frame 0756: chief of staff's instruction (end)
+
+(ニ) 圖書館
+(ホ) 印刷所(地圖製作所)等
+(二) 警備隊ハ密ニ藤山[?]機關ト連繋協力ス
+(三) 各部隊長ハ夫々自隊ノ軍紀風紀ノ取締リヲ嚴ニシ警備隊ノ任務達成ヲ補助ス 特ニ部隊宿營地以外ニアリテハ傳令車ノ外將校ノ引率セザル單車ノ行動ヲ嚴禁ス
+四 「クアラランプール」ニ於ケル徴發ハ物資蒐集班一元的ニ之ヲ實施シ警備隊ハ之ガ業務ヲ援助ス 細部ニ關シテハ相互協定スルモノトス 前記以外ノ部隊ノ徴發ハ之ヲ禁ズ
+昭和十七年一月十一日 第五師團參謀長 河越重定
+
+EN: (iv) the library; (v) the printing works (map-production office) etc. 2. The garrison works closely with the "Fujiyama[?] Kikan" [藤山機關 as written; probably the Fujiwara Kikan (F Kikan), reading uncertain]. 3. Each commander enforces discipline in his own unit and helps the garrison; in particular, outside unit billet areas no single vehicle may move without an officer in charge, except dispatch vehicles. 4. Requisitioning in KL is done solely by the Materials Collection Team, helped by the garrison; details by mutual agreement. Requisitioning by any other unit is forbidden. 11 Jan 1942 (Shōwa 17), Chief of Staff 5th Division, Kawagoe Shigesada [reading of the name fair].
+
+## C14110572100 p.34, frame 0757: sketch — concentration areas of the main body at KL (師團主力集結位置概要圖, attached to Op Order 308)
+
+(map; main annotations only) Unit areas around Kuala Lumpur: 軍直 (army troops) on the NW; 5T (5th Transport Regt); 6TK (6th Tank Regt); 21LBK[?]; 5A(-Ⅱ) (5th FA Regt less II Bn) with 4TAS; "55"[?]; 3SA[?]; 11i (11th Inf) in the centre; Div HQ; ⅡP and 1P (engineer units); 飛行隊 (air unit) at the airfield; 41i(-Ⅱ) with 1TAS; 42i with 5TAS reaching S to Kampong Pau (カンポンパウ); "サラクノース"[?] (Salak South). Notes: 1. The concentration areas are approximate; details from the advance staff officer. 2. When concentrated, each unit reports its HQ position [and air-defence posture?]. 3. The concentration of the TAS [motor-transport units, apparently attached one each] is directed by the commanders of 41i, 42i and 5A. 4. Each bivouac guards itself [unit by unit]. 5. Field hospitals … 6. Every unit takes special care over concealment from the air and disperses its vehicles …
+
+## C14110572100 p.35, frame 0758: 11 Jan — Watanabe into KL ~20:00; Ichikawa rejoins; Left Flank Det turned back; 1st Engineers
+
+五 渡邊部隊ハ一六三〇「クアラランプール」北側護謨園ノ線ニ進出シ次デ二〇〇〇頃「クアラランプール」ニ進入シ市内ニ於ケル土民ノ掠奪放火防止ニ勉メツツアリ 又一部ヲ以テ「クアラランプール」飛行場及無電台ヲ占領セリ
+市川支隊ハ二二〇〇部隊主力ニ追及シ其ノ掌握下ニ入レリ
+六 左側支隊ハ州境附近ヨリノ進路ハ眞ノ「ジャングル」ニシテ前進極メテ困難ナリシト渡邊部隊既ニ「クアラランプール」ヲ占領シ其ノ要ナキニ至レルヲ以テ反轉セシメタリ
+七 第一工兵隊ハ一中隊ヲ以テ〇八〇〇「スンゲイテンバヤン」出發「セレンダ」
+
+EN: 5. Watanabe Force reached the line of the rubber estates on the N side of Kuala Lumpur at 16:30 (15:00), then **entered Kuala Lumpur about 20:00 (18:30 Malaya)** [sketch: "2000/11"], and is working to stop looting and arson by the local people in the city; with a part it occupied KL airfield and the wireless station. The Ichikawa Det caught up with the main body at 22:00 (20:30) and came under its command. 6. The Left Flank Det: from about the state boundary its route was true jungle and progress extremely difficult, and as Watanabe Force had already taken KL and it was no longer needed, it was turned back [sketch: Tomono Bn "1130/11", "1300/11" turning back]. 7. 1st Engineers: one company left Sungei Tempayan at 08:00 (06:30) and from Serendah …
+
+## C14110572100 p.36, frame 0759: 11 Jan — engineers: bridges E of Rawang
+
+ヨリ自轉車ヲ以テ第二工兵隊ノ作業ヲ超越前進シ一二三〇ヨリ「ラワン」東南方七粁破壊橋梁ノ補修作業ニ着手シ二一三〇完成ス
+工兵隊主力ハ一〇三〇「スンゲイテンバヤン」出發一一〇〇「セレンダ」橋梁北側ニ達シ同地ニ於テ約一中隊ヲ「ラワン」東南方七粁ニ前進作業中ノ中隊ヲ超越セシメ同地南方一粁破壊部ノ補修ニ任ゼシム 一九〇〇補修ヲ完成ス
+次デ主力ハ「セレンダ」橋梁ノ補修完成ヲ俟テ一三〇〇「ラワン」東南側七粁橋梁ニ達シ同地迂回路ノ完成後一九〇〇出發二四〇〇「クアラランプール」西南側驛附近本道上ニ到着夜ヲ徹ス
+八 第二工兵隊ハ一中隊ヲ安藤部隊ニ配屬シ主力ヲ以テ〇八三〇
+
+EN: … went forward **by bicycle** past the 2nd Engineers' work, began repairing the broken bridge 7 km SE of Rawang at 12:30 (11:00) and finished at 21:30 (20:00) [sketch: "2400/11 補修完了" at this bridge, with the note "this was thoroughly demolished, but the troops went on by a bypass to the north"]. The engineer main body left Sungei Tempayan at 10:30 (09:00), reached the N side of the Serendah bridge at 11:00 (09:30), and there sent about one company past the company working 7 km SE of Rawang to repair the demolition 1 km S of it; finished 19:00 (17:30). Then the main body, after the Serendah bridge was finished, reached the bridge 7 km SE of Rawang at 13:00 (11:30); after the bypass there was finished it left at 19:00 (17:30) and at 24:00 (22:30) reached the main road near the station on the SW side of Kuala Lumpur, where it spent the night. 8. 2nd Engineers: one company attached to Andō Force; the main body at 08:30 (07:00) …
+
+## C14110572100 p.37, frame 0760: 11 Jan — 2nd Engineers; Andō Force via Kuang; Div HQ to Rawang
+
+「セレンダ」橋梁ヲ完成シ一部ヲ以テ其ノ南方約二粁道路破壊部ニ前進セシメ補修ニ着手セシム 短時間ニテ之ヲ完成シ次デ哩標11附近ノ道路破壊部ニ前進シ補修ニ任ズ 茲ニ於テ「クアラランプール」ニ至ル間ノ道路橋梁ノ破壊ハ二三〇〇迄ニ全部完了セリ
+九 安藤部隊ハ「クアラランプール」南方地區ニ進出スル爲一六三〇「セレンダ」ヲ出發「クラン」[「クワン」Kuang]—「スンゲイブロー」—「ケポン」—「スンゲイエステート[?]」道ヲ破壊橋梁ヲ補修シツツ前進中ナリ
+一〇 師團戰斗司令所ハ一七三〇「ラワン」ニ前進ス
+
+EN: … completed the Serendah bridge [sketch: "0830/11 補修完了 (15Ps)"], and sent a part to the road demolition ~2 km S of it, which was repaired in a short time; it then went to the road demolition near milestone 11 [count apparently from KL; the sketch marks "15" and "10" on the Rawang–KL road] and repaired it. With this, **all road and bridge demolitions as far as Kuala Lumpur were repaired by 23:00 (21:30)**. 9. Andō Force, to reach the area S of KL, left Serendah at 16:30 (15:00) and is advancing by the "Klang" [as written; read Kuang, クワン on the sketch]–Sungei Buloh–Kepong–[Kepong] Estate[?] road, repairing broken bridges as it goes [sketch: "自轉車通過可能" (passable by bicycle) on the Rawang–Kuang road; ケポンエステート]. 10. Div battle HQ moved up to Rawang at 17:30 (16:00) [sketch: "1930/11 推進"].
 
 ## C14110572100 p.38, frame 0761: 25th Army Op Order Ko 102 (10 Jan 10:00 Ipoh) received
 
@@ -1454,18 +1741,114 @@ EN: 11 Jan, fine; Rasa–Serendah. 1. Enemy: air reports — three demolitions o
 
 EN: 11. Army order received for the pursuit from KL to Singapore: Tomi Op Order Ko 102, 25th Army, 10 Jan 10:00, Ipoh. 1a) The enemy main force in central Malaya was annihilated near Slim by 5 Div's fierce attack and pursuit; remnants retreating south. 18 Div main body will soon land at "0000" [place blanked in original]. b) The army will pursue toward Singapore. 2. Guards Div will pass part of 5 Div south of Rawang and advance via the coastal road area and Malacca toward Singapore…
 
-## C14110572100 pp.39–43, frames 0762–0766: army order (cont.) and 5 Div order (NOT TRANSCRIBED)
+## C14110572100 p.39, frame 0762: 25th Army Op Order Ko 102 (cont.) — Guards; 5th Division; Mukōda Det
 
-## C14110572100 p.44, frame 0767: 5 Div order 11 Jan (cont.) — tasks after KL
+敵ヲ急追スベシ
+第三戰車團工兵隊ノ一部(重門橋ニ及之ガ使用ニ必要ナル人員資材)ヲ「クブロード」附近ニ於テ其ノ指揮下ニ入ラシム
+三 第五師團ハ「クアラランプール」ヲ攻略シタル後第三飛行集團ノ飛行場整備ニ協力シ爾後本道方面ヨリ「タンピン」「ゲマス」「クルアン」附近ヲ經テ新嘉坡ニ向ヒ敵ヲ急追スベシ
+師團主力ノ追擊發起ノ時機ハ別命ス
+別紙向田支隊所屬ノ部隊ハ成ルベク速カニ「カジャン」ニ於テ向田支隊長ノ指揮下ニ入ラシムベシ
+「ラワン」附近ニ於テ近衛師團主力ノ超越前進ニ協力シ又現ニ其
+
+EN: [2. Guards Division … advance toward Singapore and] pursue the enemy hard. Part of the 3rd Tank Group engineers (the heavy ferry and the personnel and materials needed to use it) comes under its command near Kuala Kubu Road. 3. 5th Division, after taking Kuala Lumpur, helps 3rd Air Group prepare airfields, then pursues hard toward Singapore along the main road via Tampin, Gemas and Kluang. The time for the division's main body to start the pursuit will be ordered separately. The units of the Mukōda Det [向田支隊; written clearly 向田 here — so units.csv's "Mukaide" and JM-54's "Kouda" are both readings of 向田] listed in the annex come under the Mukōda Det commander at Kajang as soon as possible. Near Rawang the division helps the Guards main body pass through, and the part of the 3rd Tank Group engineers now …
+
+## C14110572100 p.40, frame 0763: Army Op Order 102 (cont.) — Takumi Det; Mukōda Det
+
+ノ指揮下ニアル第三戰車團工兵隊ノ一部ヲ「クブロード」附近ニ於テ近衛師團長ノ指揮下ニ入ラシムベシ
+四 佗美支隊ハ依然現任務ヲ續行スベシ
+五 向田支隊(編組別紙ノ如シ)ハ軍直轄トス 近衛師團主力ノ後方ヲ續行シ「クアラランプール」附近ニ於テ第五師團ヲ超越シ「カジャン」「セレンバン」「タンピン」「ゲマス」道ヲ先ヅ「ゲマス」ニ向ヒ敵ヲ急追スベシ
+第五師團關係部隊ハ「カジャン」ニ於テ爾餘ノ部隊ハ「タンジョンマリム」ニ到リ向田支隊長ノ指揮下ニ入ラシム
+六[?] 第三戰車團工兵隊ハ「タンジョンマリム」ニ到リ向田支隊長ノ指揮下ニ
+
+EN: … under it is placed under the Guards GOC near Kuala Kubu Road. 4. Takumi Det continues its present task. 5. Mukōda Det (composition as annexed) is under direct army command. It follows the Guards main body, passes 5th Division near KL, and pursues hard by the Kajang–Seremban–Tampin–Gemas road, first to Gemas. Its 5th Division units come under the detachment commander at Kajang, the others at Tanjong Malim. 6[?]. The 3rd Tank Group engineers go to Tanjong Malim and come under the Mukōda Det commander.
+
+## C14110572100 p.41, frame 0764: Army Op Order 102 (end)
+
+入ルベシ
+8 獨立野戰高射砲第三十六中隊ハ向田支隊ノ後尾ニ續行シ「クアラランプール」飛行場ノ防空ニ協力スベシ 戰斗警備及宿營ニ關シ第三飛行團長ノ區處ヲ受クベシ
+9 第八十三獨立飛行隊ハ現任務ヲ續行シ「クアラランプール」占領後主トシテ近衛師團及向田支隊ノ追擊ニ協力スベシ
+10 爾餘ノ軍直部隊ノ行動ニ關シテハ別命ス
+11 予ハ「イポー」ニ在リ 近ク「クアラランプール」ニ躍進ス
+第二十五軍司令官 山下奉文
+下達法 印刷交付
+
+EN: 8. [no item 7 visible; numbering as written] The 36th Independent Field AA Coy follows the tail of the Mukōda Det and helps defend KL airfield against air attack; for combat, guard and quarters it is directed by the 3rd Air Brigade [飛行團] commander. 9. The 83rd Independent Air Unit continues its task and after KL's capture supports mainly the pursuit by the Guards and the Mukōda Det. 10. Other army troops: orders later. 11. I am at Ipoh and shall soon move to Kuala Lumpur. GOC 25th Army, Yamashita Tomoyuki. Issue: printed copies.
+
+## C14110572100 p.42, frame 0765: Army Op Order 102 — distribution
+
+配布區分 GD 5D 1TK P/3TKB 36[?]AA 83FM[?] 佗美 部内
+報告通報先 總軍 3FD
+
+EN: Distribution: Guards Div, 5th Div, 1st Tank Regt, engineers of the 3rd Tank Brigade [Group], 36th AA [Coy; figure uncertain], 83rd [independent air unit; abbreviation uncertain], Takumi Det, army staff. Report/copies: Southern Army (總軍), 3rd Air Division/Group (3FD).
+
+## C14110572100 p.43, frame 0766: 5 Div Op Order Ko 307 (11:00 11 Jan, Rasa)
+
+一二 師團ハ右軍命令ニ基キ左記師團命令ヲ下達ス
+左記
+松作命甲第三〇七號 第五師團命令 一月十一日一一〇〇 ラサ
+一 中部馬來ノ敵主力ハ我ガ師團ノ猛攻急追ニ依リ「スリム」附近ニ殲滅セラレ敗殘ノ一部ハ逐次抵抗ヲ試ミツツ南方ニ向ヒ退却中ナリ
+軍ハ新嘉坡ニ向ヒ敵ヲ急追ス
+第十八師團主力ハ近ク〇〇〇〇方面ニ上陸ス 近衛師團ハ「ラワン」以南ニ於テ[師團ヲ]超越南進シ海岸道ニ沿フ地區ヨリ「マラッカ」附近ヲ經テ新嘉坡ニ向ヒ敵ヲ急追ス
+
+EN: 12. On the above army order the division issued the following order. Matsu Op Order Ko No. 307, 5th Division order, 11 Jan 11:00 (09:30 Malaya), Rasa. 1. The enemy main force in central Malaya was annihilated near Slim by the division's fierce attack and pursuit; its remnants are withdrawing south, resisting by stages. The army pursues toward Singapore. 18th Division's main body will soon land in the "0000" area [blanked in the original]. Guards Division passes through [the division] south of Rawang and pursues toward Singapore by the coastal-road area via Malacca. [Continues on frame 0767 (already transcribed): Mukōda Det under army; 5 Div after KL helps 3rd Air Group then pursues via Tampin–Gemas–Kluang; 3rd Tank Gp engineers' heavy-ferry element to the Guards at Kuala Kubu Road; para 7 begins the Kobayashi group.]
+
+## C14110572100 p.44, frame 0767: 5 Div Op Order Ko 307 (11:00 11 Jan, Rasa) cont. — tasks after KL
 
 (…)向出[?]支隊ハ軍直轄トナリ「クアラランプール」ニ於テ師團ヲ超越シ「カジャン」「セレンバン」「タンピン」「ゲマス」道ヲ先ヅ「ゲマス」ニ向ヒ敵ヲ急追ス
 五 師團ハ「クアラランプール」ヲ攻略シタル後第三飛行集團ノ飛行場整備ニ協力シ爾後方面ヨリ「タンピン」「ゲマス」「クルアン」附近ヲ經テ新嘉坡ニ向ヒ敵ヲ急追セントス 師團主力ノ「クアラランプール」ヨリノ追撃發起ノ時機ハ別命セラル
 六 第二梯團長ハ第三戦車團工兵隊ノ一部(重門橋ニ要スル所要ノ人員器材)ヲ「クブロード」附近ニ於テ近衛師團長ノ指揮下ニ入ラシムベシ
 七 左記各部隊ハ「クアラランプール」攻略後歩兵第四十一聯隊第三大(隊)…
 
-EN: …the Mukaide Detachment (J_MUKAIDE; 向出, reading of 2nd character uncertain) comes under army command, passes through the division at KL and pursues by the Kajang–Seremban–Tampin–Gemas road, first to Gemas. 5. After taking KL the division helps 3rd Air Group prepare airfields, then pursues toward Singapore via Tampin, Gemas, Kluang; the time to start the main body's pursuit from KL will be ordered separately. 6. 2nd Echelon commander places part of the 3rd Tank Group engineers (personnel and equipment needed for heavy ferry/pontoon bridging) under the Guards GOC near Kuala Kubu Road. 7. The following units after KL's capture (with III/41i)…
+EN: …the Mukaide Detachment (J_MUKAIDE; 向出 [read 向田, Mukōda: the name is written clearly 向田 in the army order on frames 0762-0764 and on 0768]) comes under army command, passes through the division at KL and pursues by the Kajang–Seremban–Tampin–Gemas road, first to Gemas. 5. After taking KL the division helps 3rd Air Group prepare airfields, then pursues toward Singapore via Tampin, Gemas, Kluang; the time to start the main body's pursuit from KL will be ordered separately. 6. 2nd Echelon commander places part of the 3rd Tank Group engineers (personnel and equipment needed for heavy ferry/pontoon bridging) under the Guards GOC near Kuala Kubu Road. 7. The following units after KL's capture (with III/41i)…
 
-## C14110572100 pp.45–49, frames 0768–0772: order (end), distribution, map (p.48), 12 Jan enemy (p.49) (NOT TRANSCRIBED)
+## C14110572100 p.45, frame 0768: Op Order 307 (cont.) — Kobayashi group to the Mukōda Det
+
+隊長小林少佐ノ指揮ヲ以テ成ルベク速カニ「カジャン」ニ向ヒ突進シ該地ニ於テ向田支隊長ノ指揮下ニ入ルベシ
+左記
+歩兵第四十一聯隊第三大隊
+野砲兵第五聯隊ノ一中隊
+獨立速射砲第二中隊
+獨立工兵第十五聯隊ノ一中隊
+師團配屬軍無線一分隊
+衛生隊ノ一救護班
+前項關係各部隊長ハ前記部隊ヲ「クアラランプール」攻略後成
+
+EN: [7. The following units, after the capture of KL, under the III/41i] commander Maj Kobayashi, drive as fast as possible to Kajang and there come under the Mukōda Det commander: III/41st Inf Regt; one battery of 5th FA Regt; 2nd Independent AT Coy; one company of 15th Independent Engineer Regt; one army wireless section attached to the division; one aid team of the medical unit. The commanders concerned send these units, after KL is taken, as …
+
+## C14110572100 p.46, frame 0769: Op Order 307 (end)
+
+ルベク速カニ該地東南側「プドウウル[?]」ニ到リ小林少佐ノ指揮下ニ入ラシムベシ
+八 予ハ「ラサ」ニ在リ
+第五師團長 松井太久郎
+下達法 印刷交付
+配布先 隷下指揮下各部隊各一部
+報告(通報)先 富集團 GD 飛行隊
+
+EN: … quickly as possible to "Pudu Ulu"[?] (プドウウル) on the SE side of KL to come under Maj Kobayashi. 8. I am at Rasa. GOC 5th Division, Matsui Takurō. Issue: printed copies. Distribution: one each to subordinate and attached units. Report (copies) to: Tomi (25th Army), Guards Division, air unit.
+
+## C14110572100 p.47, frame 0770: 11 Jan — wireless net with the Left Flank Det; sketch reference
+
+一三 左側支隊ノ編成ニ伴ヒ該支隊原所屬復歸迄ノ間師團戰斗司令所トノ間ニ無線通信網ヲ構成ス
+一四 師團朝來ノ戰斗經過要圖ノ如シ
+
+EN: 13. With the Left Flank Det formed, a wireless net links it with Div battle HQ until it reverts to its parent unit. 14. The day's fighting as in the sketch.
+
+## C14110572100 p.48, frame 0771: sketch map 11 Jan (第五師團戰斗經過要圖 一月十一日)
+
+(map; main annotations only) Sungei Tempayan; 2nd Echelon (第二梯團) N of Serendah; "0830/11 補修完了 (15Ps)" at Serendah (セレンダー); 1st Echelon (第一梯團) and artillery (砲兵隊) "2000/11"; Rawang "0600/11 占領"; Div HQ "1930/11 推進"; Ichikawa Det (市川支隊) "筏ニヨリ渡河" NW of Rawang, "1500/11 到着 (Ⅱ/11i)"; Andō Force (安藤部隊) leaving Rawang SW by Kuang (クワン) — "自轉車通過可能" — Sungei Buloh (スンゲイブロー), Kepong Estate (ケポンエステート), Penchala (ペンチャラ), Sungei Way[?] (スンゲイワン[?]), Kampong Pau (カンポンパウ); milestones 15 and 10 on the Rawang–KL road; "2400/11 補修完了" at the bridge ~7 km SE of Rawang with note "此ハ徹底的ニ破壊セラレアルモ部隊ハ北方迂回路ニヨリ前進" (thoroughly demolished, troops went on by a bypass to the north); "1800/11 通過 (Ⅲ/11i)"; Tomono Bn (友野大隊) "1130/11", "1300/11" on the jungle route E; Kampong Selayang (カンポンセ…); Watanabe Force (渡邊部隊) S to KL "2000/11".
+
+## C14110572100 p.49, frame 0772: 12 Jan — enemy (air reports); Mukōda Det at Kajang; HQs to KL
+
+一月十二日 晴 「ラワン」—「クアラランプール」
+一 敵情
+イ 飛行機ノ通報ニ依レバ
+イ 「セレンバン」以北ニ敵ヲ認メズ(一四〇〇、一六〇〇)
+ロ 「クアラランプール」—「セレンバン」南方地區ニ亘ル間橋梁ハ殆ンド大破壊セラレアリテ橋脚ナキモノアリ(一四〇〇)
+ロ 軍直轄タル向田支隊ハ本夕刻「カジャン」附近ニ兵力ヲ集結シ先ヅ「セレンバン」ニ向ヒ前進スベク其ノ一部ハ「セメンイ」ニ達ス
+ハ 軍戰斗司令所ハ本夕「クアラランプール」ニ推進セリ
+二 師團戰斗司令所ハ〇九〇〇「ラワン」出發一一〇〇「クアラランプール」ニ推進ス
+
+EN: 12 Jan, fine; Rawang–Kuala Lumpur. 1. Enemy: a) air reports: (i) no enemy N of Seremban (14:00, 16:00 = 12:30, 14:30 Malaya); (ii) the bridges from KL to the area S of Seremban are almost all heavily demolished, some with no piers left (14:00). b) The Mukōda Det, under army, concentrated near Kajang this evening to move first on Seremban; part of it reached Semenyih ("セメンイ"). c) Army battle HQ moved up to KL this evening. 2. Div battle HQ left Rawang 09:00 (07:30) and moved to KL at 11:00 (09:30).
 
 ## C14110572100 p.50, frame 0773: 12 Jan — Andō and Watanabe Forces into Kuala Lumpur
 
