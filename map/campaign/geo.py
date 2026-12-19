@@ -121,6 +121,25 @@ PERAK_ANCHORS = [  # count from Ipoh, increasing southwards
     (80, 3.8080, 101.4900, "HIND 1076 3B label"), (84, 3.7578, 101.4949, "HIND 1076 3B label"),
     (88, 3.7178, 101.5207, "HIND 1076 3B label"),
 ]
+
+# Where the tactical pilot (branch claude/tactical-sungkai, HIND 1035 3B/2 Sungkai at 1:63,360, georef RMS 21.6 m)
+# measured the printed milestones (MS 54-84, all 31 read, snapped to the traced trunk road), they replace the
+# HIND 1076 readings: milestones_sungkai_pilot.geojson. The count runs from Ipoh, increasing southwards
+# (MS 54 S of Sungkai, Trolak bridge ~63.75, Slim road bridge at 76.16, MS 79 Kg S Bil).
+def _pilot_perak(path=os.path.join(os.path.dirname(os.path.abspath(__file__)), "milestones_sungkai_pilot.geojson")):
+    if not os.path.exists(path):
+        return None
+    g = json.load(open(path))
+    out = [(f["properties"]["ms"], f["geometry"]["coordinates"][1], f["geometry"]["coordinates"][0],
+            f"HIND 1035 3B/2 tactical pilot ({f['properties']['conf']}; {f['properties'].get('note', '')[:60]})")
+           for f in g["features"] if f["properties"].get("count") == "perak" and f["properties"].get("class") == "ms"]
+    return sorted(out) or None
+
+
+_PK = _pilot_perak()
+if _PK:
+    PERAK_ANCHORS = _PK + [x for x in PERAK_ANCHORS if x[0] > max(m for m, *_ in _PK)]
+
 KL_ANCHORS = [  # count from Kuala Lumpur, increasing northwards on the trunk road
     (0, 3.1478, 101.6953, "Kuala Lumpur town centre (origin of the count; +-0.5 km)"),
     (8, 3.2450, 101.6600, "HIND 1076 3B label"), (12, 3.2828, 101.6447, "HIND 1076 3B label"),

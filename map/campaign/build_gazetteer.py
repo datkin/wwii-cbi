@@ -408,7 +408,7 @@ def main():
         w.writerows(rows)
     # milestone table for the map layer
     ms_rows = []
-    for count, M, rng in (("perak", G.perak, range(55, 92)), ("kl", G.kl, range(0, 53))):
+    for count, M, rng in (("perak", G.perak, range(54, 92)), ("kl", G.kl, range(0, 53))):
         for ms in rng:
             la, lo = M.point(ms)
             anchor = next((src for m, c, src, d in M.anchors if m == ms), "")

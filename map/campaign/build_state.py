@@ -472,7 +472,8 @@ class Places:
             ll, how = self.B.kl.point(n), "ms_kl_by_date"
         else:
             return None
-        return {"ll": [round(ll[0], 5), round(ll[1], 5)], "acc": 2500, "name": raw, "gm": how + (" (OCR half)" if half else ""),
+        acc = 1000 if how == "ms_perak" and n <= 84 else 2500   # MS 54-84 anchored on the HIND 1035 3B/2 pilot readings
+        return {"ll": [round(ll[0], 5), round(ll[1], 5)], "acc": acc, "name": raw, "gm": how + (" (OCR half)" if half else ""),
                 "conf": "l"}
 
     def get(self, raw, rec, depth=0):

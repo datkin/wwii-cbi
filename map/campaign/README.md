@@ -62,7 +62,7 @@ URL parameters: `?t=1942-01-07T08:30`, `&view=lat,lon,zoom`, `&panel=open`, `&fo
 - **Sectors.** Derived per day (12:00): for each corps, division, fortress, force, group and brigade, the convex hull (2.5 km margin) of the units that belonged to it that day and were located within 36 h. Parents come from `oob_timeline.csv` by date (undated rows are not applied; the units.csv parent is the base). Members further than 40 km from the median are left out; hulls wider than 90 km are not drawn (count in `coverage.sector_hulls_skipped_too_wide`). A selector chooses corps, division, or brigade/force level. These are not stated boundaries.
 - **Force ratio J : C** is MODELLED, at 18:00 per axis within 40 km of the contact point (J front, else C front). Infantry, cavalry, armoured-car and mixed units count; tanks are counted separately. Strength is the latest stated value in `strength_timeline.csv` (men, all, officers+ORs, or a percentage of establishment) at +-15%, else establishment (`units.csv`, else a default for the echelon) at 60-100%. Commonwealth units more than 2 km behind the J front are listed as cut off. Click a row for the units counted. "!" = one side has no located infantry.
 - **Line of communication** (off by default). Only a length: distance along the axis from its start (landing point) to the J front; on the trunk axis also from the C front to Singapore. No supply data. Captured ports, the sea route and rail capacity are not modelled.
-- **Coverage readout** (top left, always visible): units placed at 18:00 per side (observed that day in brackets) and the day's position records used, dropped, and top drop reasons. The panel ("Map", collapsed by default) holds assumptions and overall coverage.
+- **Coverage readout** (top left, always visible): units placed at the slider time per side (stated / inferred / interpolated / modelled) and the day's position records used, dropped, and top drop reasons. The panel ("Map", collapsed by default) holds assumptions and overall coverage.
 
 ## Situation map rebuild (2026-12-19)
 
@@ -116,6 +116,34 @@ URL parameters: `?t=1942-01-07T08:30`, `&view=lat,lon,zoom`, `&panel=open`, `&fo
 - The key is now its own box (bottom right; `?key=open|closed`; closed by default on narrow screens).
 - Its samples are drawn by the same symbol, line and airfield generators as the map.
 - The panel header is sticky.
+
+**Time consistency (fix, 2026-12-19).** The readout used to show the day's precomputed 18:00 counts ("units at 18:00") while the map drew units at the slider time. Modelled positions were a day bucket that could show an anchor up to 12 h ahead of the slider.
+- The readout now counts the units placed at the slider time and shows that time.
+- Modelled positions and the force table use the latest 18:00 snapshot at or before the slider. The force table says which one.
+- The URL `view` is applied without animation, so the first render uses the right zoom.
+- `test_time_sync.js` (Playwright) steps 3 h at a time. It asserts that the header time equals the slider time, that the step is exactly 3 h, that the header counts equal the drawn symbols, and that the force table date is right. Run it with `node map/campaign/test_time_sync.js [dist] [start] [steps]`, and set `LEAFLET_DIR` when cdnjs is unreachable.
+
+**Place fixes (2026-12-19).**
+- `gong_kedah` had RAF Alor Star's coordinates. The seed said "RAF Alor Star = Gong Kedah", which is wrong. It is now at the HIND "Gong Kedak Airfield" symbol (5.799 N 102.486 E), between Pasir Puteh and Kg Raja. The 1:1M sheet's JG0072 "Yong Kede" and JG0071 "hangars" mark the same field, but their placement there is shifted east into the sea.
+- The new `alor_star_aerodrome` takes the Alor Star aerodrome and airfield strings and JM-54's "KEPARA-BATAS airfield".
+- `niyor` moved from 2.18 N 103.75 E to the HIND "Niyor" beside the railway NNW of Kluang (2.095 N 103.285 E).
+- `mengkibol` moved to the HIND Mengkibol estate label S of Kluang (2.008 N 103.300 E).
+- The Kluang airfield in `airfields.csv` moved to the HIND symbol (2.059 N 103.298 E).
+- Records moved:
+  - C_80ATK (pra01:59) and C_FLTSQN (bpp3_02:19), 7 Dec: Gong Kedah, Kedah to Kelantan.
+  - J_9BDE (jma02:375, j_unit_events:77) and C_5_11SIKH (pra06:15/29/31), 22-24 Jan: Niyor, about 47 km west.
+  - C_1_13FFR (pra06:68/106): Mengkibol, 3 km.
+  - C_2_10BAL (pra06:116), "the railway bridge": its context place is now Rengam rather than Mengkibol (both are named in prasad:5425).
+  - No airfield events changed; only the Gong Kedah and Kluang icons moved.
+- `build_places.py` was re-run on all batches, which adds 138 place strings, so 4 more observations are placed.
+
+**Milestones (2026-12-19).**
+- Bare milestones 55-91 are the Perak count: from Ipoh, increasing southwards. This is confirmed by the HIND 1035 3B/2 tactical pilot (branch `claude/tactical-sungkai`).
+- The Perak anchors for MS 54-84 are now the pilot's 31 measured milestones (`milestones_sungkai_pilot.geojson`, read by `geo.py`). MS 88 stays a HIND 1076 reading.
+- `milestones.csv` moved by 0-420 m. On the 1:253k trace the Slim road bridge falls at MS 76.3 (the pilot measures 76.16), and Trolak at MS 63.85 (pilot 63.75).
+- Milestone positions in MS 54-84 now carry 1 km accuracy instead of 2.5 km. 16 observations moved, by a median of 405 m.
+- The KL count (MS 0-52, 8-12 Jan only) is unchanged.
+- The Kirby Map 16 note (`sources/text/kirby/map16_slim_river.md`) wrongly said "count from Kuala Lumpur"; it is corrected.
 
 **Screenshots** (deviceScaleFactor 2, WebP q82) are in `shots/`: overview 7 Jan, Jitra 12 Dec, Slim River 7 Jan, Johore 18 Jan, Singapore 10 Feb on 3L/12, and Perak 2 Jan with hillshade, rivers and contours.
 
@@ -192,7 +220,6 @@ Result on the current inputs: 626 generic references, 182 attributed (h 53, m 76
 - **Overlapping units** at one place are fanned out in a small spiral; dot positions within about 500 m of a place are not meaningful.
 - **Order handling**: orders place a unit only for hold/occupy/etc. within 40 km of its last stated position; move/withdraw orders draw arrows only.
 - Tiles come from the z11 pack (about 75 m/px); Singapore island from the 3L/12 pack to z15 (about 5 m/px source).
-- **places.csv bug**: the row `gong_kedah` carries the Alor Star / Kepala Batas aerodrome coordinates (6.19, 100.385); Gong Kedah is on the Kelantan-Terengganu coast (about 5.8 N, 102.5 E). The airfield layer uses its own coordinates; positions resolved to `gong_kedah` in `campaign.json` are wrong until `places.csv` / `place_fix.csv` is corrected.
 - **Interpolation** is visual only: it never feeds fronts, sectors or force ratios, and a unit whose two stated positions are on different road systems (e.g. across the Johore Strait) moves on a straight line.
 - **Geodata are modern** (2010s DEM, 2021 land cover, DEM-derived river courses that can be km off in flat plains); the HIND sheets are the authority for 1941.
 - **3L/12** checkpoint RMS 53 m from only 3 hill trigs; the sheet shows some 1942-45 works.
@@ -209,7 +236,8 @@ Result on the current inputs: 626 generic references, 182 attributed (h 53, m 76
 | `front_axes.json` (optional) | traced axes from another job, read by `build_state.py` if present |
 | `roads.json`, `roads_waypoints.json`, `trace_roads.py` | roads traced on the HIND tiles (red road ink; thin black railway ink for the Kuala Krai - Temerloh line) between hand-placed waypoints: trunk Sadao - Singapore, Kroh, Kelantan, Pahang, east coast, west coast, Kluang and Singapore roads, plus Buloh and Klang roads. Only Pekan - Endau is straight |
 | `front_axes.json`, `make_front_axes.py` | the eight front axes as single polylines (~300 m spacing) concatenated from `roads.json`, with traced_km / straight_km |
-| `geo.py`, `milestones.csv` | chainage and milestone helpers |
+| `geo.py`, `milestones.csv`, `milestones_sungkai_pilot.geojson` | chainage and milestone helpers; Perak count anchors MS 54-84 from the HIND 1035 3B/2 pilot |
+| `test_time_sync.js` | Playwright check that header, slider and drawn units agree |
 | `gazetteer.csv`, `build_gazetteer.py` | prototype gazetteer; fallback only |
 | `airfields.csv`, `airfield_events.csv`, `build_airfields.py` -> `airfields.json` | aerodromes and their dated, cited statuses |
 | `build_roads_layer.py` -> `roads_layer.json` | display / routing copy of `roads.json` (classes trunk/main/minor/rail/straight) |

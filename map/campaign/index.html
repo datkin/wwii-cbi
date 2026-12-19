@@ -473,8 +473,12 @@ function drawUnit(id, u, ll, prov, opts) {
   return m.bindPopup(opts.popup, {maxWidth: 400}).addTo(L_unit);
 }
 
+// daily build-time products (modelled positions, force ratios) are computed at 18:00: use the latest 18:00 at or before T
+const snapDay = t => t.slice(11, 16) >= '18:00' ? t.slice(0, 10) : toStr(toMs(t.slice(0, 10) + 'T00:00') - 24 * H).slice(0, 10);
+let CNT = null;
 function render() {
-  const tm = toMs(T), day = T.slice(0, 10), z = map.getZoom();
+  const tm = toMs(T), day = T.slice(0, 10), z = map.getZoom(), sday = snapDay(T);
+  CNT = {t: T, C: {stated: 0, inferred: 0, interp: 0, modelled: 0, infE: 0, sj: 0}, J: {stated: 0, inferred: 0, interp: 0, modelled: 0, infE: 0, sj: 0}, drawn: 0};
   $('when').textContent = fmt(T);
   [L_unit, L_trk, L_front, L_move, L_sect, L_loc].forEach(l => l.clearLayers());
   // sectors: one hull per formation per day
@@ -540,6 +544,8 @@ function render() {
         }
       }
       shown.push([id, u, o, itp]);
+      const cc = CNT[u.sd] || (CNT[u.sd] = {}), kk = itp ? 'interp' : o.k === 'stated' ? 'stated' : o.k === 'inferred_enemy' ? 'infE' : o.k === 'secondary_ja' ? 'sj' : 'inferred';
+      cc[kk] = (cc[kk] || 0) + 1;
     }
     const slot = {}, boxes = [];
     shown.sort((a, b) => (echR[b[1].ech] || 6) - (echR[a[1].ech] || 6));
@@ -556,6 +562,7 @@ function render() {
       const age = (tm - toMs(o.t)) / H, op = itp ? .95 : age < 12 ? 1 : age < 36 ? .75 : .5;
       const infE = o.k === 'inferred_enemy', sj = o.k === 'secondary_ja', inf = o.k !== 'stated' && !infE && !sj, jump = !!o.jump;
       const prov = itp ? 'interp' : o.k;
+      CNT.drawn++;
       const m = drawUnit(id, u, ll, prov, {z, jump, op, popup: () => itp ? itpPopup(id, o, itp.b, itp.f, itp.via) : unitPopup(id, o)});
       if (itp && itp.rp) L.polyline(itp.rp.pts, {pane: 'moves', color: sideCol[u.sd], weight: 1.5, opacity: .45, dashArray: '2 5', interactive: false}).addTo(L_trk);
       if ($('lyLbl').checked && rk >= lblMin) {
@@ -573,8 +580,8 @@ function render() {
       const have = new Set(shown.map(x => x[0])), ms = [];
       for (const [id, segs] of Object.entries(D.mod)) {
         if (have.has(id)) continue;
-        const g = segs.find(x => x.d0 <= day && day <= x.d1);
-        if (g && toMs(g.at) <= tm + 12 * H) ms.push([id, D.units[id], g]);
+        const g = segs.find(x => x.d0 <= sday && sday <= x.d1);   // the 18:00 snapshot in force at T
+        if (g && toMs(g.at) <= tm) { ms.push([id, D.units[id], g]); if (CNT[D.units[id].sd]) CNT[D.units[id].sd].modelled++; }
       }
       ms.sort((a, b) => (echR[b[1].ech] || 6) - (echR[a[1].ech] || 6));
       for (const [id, u, g] of ms) {
@@ -582,25 +589,26 @@ function render() {
         if (rk < rankMin) continue;
         const key = g.ll.map(v => v.toFixed(4)).join(), i = slot[key] = (slot[key] || 0) + 1, ll = place(g.ll, i);
         const age = (tm - toMs(g.at)) / 86400e3, op = age < 3 ? .95 : age < 6 ? .8 : .6;
+        CNT.drawn++;
         const m = drawUnit(id, u, ll, 'modelled', {z, op, popup: () => modPopup(id, g)});
         if ($('lyLbl').checked && rk >= lblMin) label(m, ll, '~' + esc(u.short) + (age >= 1 ? ` (${Math.round(age)}d)` : ''), `ulbl mod ${u.sd}`);
       }
     }
   }
-  renderAir(z); renderCov(day); renderForce();
+  renderAir(z); renderCov(day); renderForce(sday);
 }
 function renderCov(day) {
-  const c = D.coverage.per_day[day];
-  if (!c) { $('covtxt').textContent = ''; return; }
+  const c = D.coverage.per_day[day] || {}, n = CNT || {C: {}, J: {}}, v = (sd, k) => (n[sd] && n[sd][k]) || 0;
   const why = Object.entries(c.why || {}).slice(0, 3).map(([k, v]) => `${esc(k)} ${v}`).join(', ');
-  $('covtxt').innerHTML = `<b>${fmtD(day)}</b> &middot; units at 18:00 (stated / inferred from orders / <i>modelled</i>) &middot;
-    <b style="color:#1f4fbf">C ${c.stated_C} / ${c.inferred_C} / <i>${c.modelled_C}</i></b>${c.island_disposition_C ? ` <span class="dim">(of which ${c.island_disposition_C} island dispositions, ${c.island_area_C} area centres)</span>` : ''} &middot; <b style="color:#c0182b">J ${c.stated_J} / ${c.inferred_J} / <i>${c.modelled_J}</i></b> &middot; inferred enemy (separate): <b style="color:#c0182b">J ${c.inf_enemy_J}</b> <span class="dim">C ${c.inf_enemy_C}</span> &middot; Japanese Wikipedia (separate): <b style="color:#7a1030">J ${c.secondary_ja_J || 0}</b>
-    <span class="dim">(stated &le; 3 d old; observed that day C ${c.today_C} / J ${c.today_J})</span><br>
-    <span class="dim">position records dated that day: ${c.records}; used ${c.used}, dropped ${c.dropped}${why ? ' (' + why + ')' : ''}</span>`;
+  // counts are of the units placed at the slider time T (all zooms), so header, slider and map agree
+  $('covtxt').innerHTML = `<b id="covwhen">${fmt(T)}</b> &middot; units placed now (stated / inferred from orders / <span style="font-style:normal">&rarr;</span>interpolated / <i>modelled</i>) &middot;
+    <b style="color:#1f4fbf" id="covC">C ${v('C', 'stated')} / ${v('C', 'inferred')} / ${v('C', 'interp')} / <i>${v('C', 'modelled')}</i></b> &middot; <b style="color:#c0182b" id="covJ">J ${v('J', 'stated')} / ${v('J', 'inferred')} / ${v('J', 'interp')} / <i>${v('J', 'modelled')}</i></b> &middot; inferred enemy (separate): <b style="color:#c0182b" id="covIEJ">J ${v('J', 'infE')}</b> <span class="dim" id="covIEC">C ${v('C', 'infE')}</span> &middot; Japanese Wikipedia (separate): <b style="color:#7a1030" id="covSJ">J ${v('J', 'sj') + v('C', 'sj')}</b>
+    <span class="dim">(stated &le; ${$('maxAge').value} d old; modelled from the ${fmtD(snapDay(T))} 18:00 snapshot)</span><br>
+    <span class="dim">position records dated ${fmtD(day)}: ${c.records || 0}; used ${c.used || 0}, dropped ${c.dropped || 0}${why ? ' (' + why + ')' : ''}; observed that day C ${c.today_C || 0} / J ${c.today_J || 0}</span>`;
 }
-function renderForce() {
-  const day = T.slice(0, 10), rows = D.force.filter(f => f.date === day);
-  $('fday').textContent = rows.length ? `${fmtD(day)}, at 18:00` : '';
+function renderForce(sday) {
+  const day = sday || snapDay(T), rows = D.force.filter(f => f.date === day);
+  $('fday').textContent = rows.length ? `as of ${fmtD(day)} 18:00 (latest daily computation)` : '';
   const band = (lo, hi) => lo == null || hi == null ? '&ndash;' : `${lo.toFixed(1)}&ndash;${hi.toFixed(1)}`;
   const k = n => (n / 1000).toFixed(1) + 'k';
   if (!rows.length) { $('ftab').innerHTML = '<tr><td class="note">No axis has located forces on both sides this day.</td></tr>'; $('fdet').innerHTML = ''; return; }
@@ -681,7 +689,7 @@ Promise.all([
   if (ROADS) { buildNet(ROADS); buildRoads(); } else { $('lyRoad').checked = false; $('lyRoad').disabled = true; $('lyItp').parentElement.title = 'roads_layer.json missing: interpolation is on straight lines'; }
   slider.max = Math.round((toMs(d.meta.t1) - toMs(d.meta.t0)) / H) - 1;
   buildStatic();
-  if (q.get('view')) { const [la, lo, z] = q.get('view').split(',').map(Number); map.setView([la, lo], z); }
+  if (q.get('view')) { const [la, lo, z] = q.get('view').split(',').map(Number); map.setView([la, lo], z, {animate: false}); }
   const t = q.get('t');
   setT(t && /^\d{4}-\d\d-\d\dT\d\d:\d\d$/.test(t) ? t : '1941-12-10T12:00');
   document.body.dataset.ready = '1';
