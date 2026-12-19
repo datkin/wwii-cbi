@@ -1,1 +1,4 @@
 *.webp
+# copies of map/geodata and map/hind1035/tiles_3L12 (made by the build step in ../README.md)
+geodata/
+hind1035/

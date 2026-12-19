@@ -1,0 +1,42 @@
+airfield,t,status,basis,s,note
+singora,1941-12-09T18:00,J_use,stated,kirby1:3599,Japanese operating some 150 aircraft from the Singora-Patani airfields by the evening of 9 Dec
+patani,1941-12-09T18:00,J_use,stated,kirby1:3599,Japanese operating some 150 aircraft from the Singora-Patani airfields by the evening of 9 Dec
+kota_bharu,1941-12-08T16:30,C_evac,stated,perc:1086,RAF station commander evacuates the aerodrome; runways and dumps left intact
+kota_bharu,1941-12-08T23:00,J_capt,stated,jm54:644,Takumi Detachment's left battalion occupies the entire airfield by 2300 (JM time not shifted)
+gong_kedah,1941-12-11T12:00,C_evac,stated,perc:1206;kirby1:3400,abandoned by Kelantan Force; runway left intact
+gong_kedah,1941-12-14T12:00,J_capt,inferred,jm54:651,JM-54 'KUALA PESTO airfield' (= Kuala Besut / Gong Kedah?) occupied by part of the detachment; undated (between 13 and 18 Dec)
+machang,1941-12-11T12:00,C_evac,stated,prasad:2854;perc:1206,evacuated; runway left intact
+machang,1941-12-13T09:00,J_capt,stated,jm54:648,JM-54 'TANOMERA airfield' occupied at 0900 on the 13th (identified with the Labok / Machang landing ground: inferred)
+alor_star,1941-12-10T09:00,C_evac,stated,prasad:3028;perc:1234,evacuated by the RAF and buildings fired (Percival: 9 Dec; Prasad: morning of 10 Dec)
+alor_star,1941-12-13T12:00,J_capt,inferred,,Alor Star occupied after the Jitra withdrawal of 12/13 Dec (date of occupation not stated for the airfield)
+alor_star,1941-12-20T12:00,J_use,stated,kirby1:4191,the Japanese were using the captured north-west airfields from the 20th
+sungei_patani,1941-12-10T12:00,C_evac,stated,perc:1238,evacuated during the day; 100-200 k gallons of petrol left (kirby1:4195)
+sungei_patani,1941-12-15T12:00,J_capt,inferred,,ground lost after the Gurun withdrawal of 14/15 Dec (not stated for the airfield)
+sungei_patani,1941-12-20T12:00,J_use,stated,kirby1:4191;kirby1:4195,in Japanese use from the 20th
+butterworth,1941-12-15T12:00,C_evac,stated,perc:1433;bp:1014,evacuated by the RAF (Percival 15th; Brooke-Popham 16th-17th with demolition)
+butterworth,1941-12-17T12:00,J_capt,inferred,,Province Wellesley given up 16/17 Dec (not stated for the airfield)
+butterworth,1941-12-20T12:00,J_use,stated,kirby1:4191,north-west airfields in Japanese use from the 20th
+penang,1941-12-17T12:00,J_capt,inferred,,Penang evacuated 16/17 Dec (no record names the airfield)
+taiping,1941-12-16T12:00,C_evac,stated,bp:1014,evacuated and demolished 16-17 Dec
+taiping,1941-12-24T12:00,J_capt,inferred,,Taiping area given up about 23-25 Dec (not stated for the airfield)
+kuantan,1941-12-09T15:00,C_evac,stated,perc:1209;perc:1210;prasad:2993,abandoned by the RAF as unserviceable; mostly cratered by Army engineers; ground held by 22 Ind Bde
+kuantan,1942-01-02T12:00,C_evac,stated,kirby1:4707;kirby1:4708,Heath orders the airfield abandoned; buildings and installations demolished
+kuantan,1942-01-03T21:30,J_capt,stated,jm54:881;jm54:882,airfield completely occupied at 2130 (JM-54; date from the preceding sentence)
+ipoh,1941-12-19T12:00,C_evac,stated,wig09:357,abandoned by 19 Dec after heavy bombing
+ipoh,1941-12-28T12:00,J_capt,inferred,,Ipoh occupied about 28 Dec (not stated for the airfield)
+kuala_lumpur,1941-12-23T06:00,C_evac,stated,kirby1:4203,evacuation of the RAF from Kuala Lumpur ordered to begin on the 23rd
+kuala_lumpur,1942-01-10T12:00,C_evac,stated,kirby1:5015,petrol fired; buildings demolished and runways cratered (undated: before the evacuation of KL on 10/11 Jan)
+kuala_lumpur,1942-01-11T12:00,J_capt,stated,jm54:930;jm54:933,"5th Division to occupy Kuala Lumpur and repair the airfield for 3rd Air Group (order of 10 Jan; KL entered 11 Jan)"
+port_swettenham,1942-01-10T12:00,C_evac,stated,kirby1:5015,petrol and oil stocks run to waste or fired
+port_swettenham,1942-01-11T12:00,J_capt,inferred,,Klang area given up 10/11 Jan (not stated for the airfield)
+kahang,1942-01-21T12:00,C_evac,stated,kirby1:5510;wig13:187,ground staff and equipment withdrawn 21st (Kirby); evacuated on the 22nd (Wigmore)
+kahang,1942-01-28T12:00,J_capt,stated,jm54:1054;jm54:1055,Saheki Detachment occupies 'KAHAN airfield' on the 28th
+kluang,1942-01-23T20:00,C_evac,stated,kirby1:5512;wig13:190,abandoned by the air force; denial scheme completed that night
+kluang,1942-01-25T19:00,J_capt,stated,jm54:995,part of the Kawamura Unit occupies the airfield at 1900 on the 25th
+kluang,1942-01-30T12:00,J_use,stated,wig16:796,bombed by Allied aircraft from Sumatra 30 Jan - 13 Feb as a Japanese air base
+batu_pahat,1942-01-27T12:00,J_capt,inferred,,Batu Pahat given up 25-27 Jan (not stated for the landing ground)
+tengah,1942-02-06T12:00,C_evac,stated,wig14:505,abandoned by the air force after shelling and bombing (early February; day not stated: assumed 6 Feb)
+tengah,1942-02-09T20:00,J_capt,stated,jm54:1236;kirby1:6356,5th Division occupies Tengah airfield on the evening of the 9th
+kallang,1942-02-09T18:00,C_use,stated,wig15:511;wig15:520;perc:3340,the only serviceable airfield; fighters withdrawn to Sumatra / NEI and Kallang kept as an advanced landing ground
+sembawang,1942-02-11T18:00,C_evac,stated,kirby1:6806;prasad:6284,front line: 53 Bde / 11 Ind Div withdraw to a line through the aerodrome (11-12 Feb)
+seletar,1942-02-11T18:00,C_evac,inferred,kirby1:6806,the Naval Base next to Seletar evacuated by 6 p.m. on the 11th (the sentence does not name the airfield)

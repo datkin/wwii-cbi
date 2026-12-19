@@ -1,0 +1,5 @@
+name,kind,px,py,lat,lon,ref
+mount_faber,trig,4400,5216,1.27347,103.81819,Copernicus GLO-30 summit; sheet trig 345
+bukit_kalang,trig,4237,3402,1.36153,103.80958,Copernicus GLO-30 summit; sheet trig 326
+bukit_gombak,trig,3163,3339,1.36431,103.75736,Copernicus GLO-30 summit; sheet trig 437
+bukit_chandu,trig?,3846,5014,1.28208,103.79236,Copernicus GLO-30 summit; sheet trig 226

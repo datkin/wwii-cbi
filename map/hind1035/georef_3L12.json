@@ -1,0 +1,58 @@
+{
+ "source": "HIND 1035 3L/12 Singapore & Johore Bahru, 4th edn 1945 (NLA), half-resolution halves in map/hind1035/",
+ "frame": "map/frames/hind1035_3L12.json",
+ "model": "map/georef.py Sheet: corner homography + polyconic (Everest) + Kertau->WGS84",
+ "ground_m_per_px_approx": 5.35,
+ "bounds_wgs84": [
+  [
+   1.199957400879244,
+   103.62329462841048
+  ],
+  [
+   1.4999436663412953,
+   103.99824608476742
+  ]
+ ],
+ "check": {
+  "checkpoints": 3,
+  "rms_m": 53.4,
+  "median_m": 52.0,
+  "max_m": 68.0,
+  "mean_shift_e_m": 11.7,
+  "mean_shift_n_m": 38.7,
+  "per_point": [
+   {
+    "name": "mount_faber",
+    "kind": "trig",
+    "ref": "Copernicus GLO-30 summit; sheet trig 345",
+    "de_m": -31,
+    "dn_m": 42,
+    "d_m": 52
+   },
+   {
+    "name": "bukit_kalang",
+    "kind": "trig",
+    "ref": "Copernicus GLO-30 summit; sheet trig 326",
+    "de_m": 11,
+    "dn_m": 33,
+    "d_m": 35
+   },
+   {
+    "name": "bukit_gombak",
+    "kind": "trig",
+    "ref": "Copernicus GLO-30 summit; sheet trig 437",
+    "de_m": 55,
+    "dn_m": 41,
+    "d_m": 68
+   },
+   {
+    "name": "bukit_chandu",
+    "kind": "trig?",
+    "ref": "Copernicus GLO-30 summit; sheet trig 226",
+    "de_m": -134,
+    "dn_m": 160,
+    "d_m": 209
+   }
+  ]
+ }
+}

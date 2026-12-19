@@ -19,6 +19,8 @@ def main():
     ap.add_argument("--groups", nargs="+", default=["6-10", "11"])
     ap.add_argument("--quality", type=int, default=85)
     ap.add_argument("--grid", type=int, default=16)
+    ap.add_argument("--alpha-quality", type=int, default=100, help="WebP alpha plane quality (100 = lossless)")
+    ap.add_argument("--lossless", action="store_true", help="lossless WebP (flat categorical layers)")
     a = ap.parse_args()
     meta = json.load(open(os.path.join(a.tiles, "tiles.json")))
     os.makedirs(a.out, exist_ok=True)
@@ -44,7 +46,8 @@ def main():
                 atlas.paste(Image.open(path).convert("RGBA"), (c * ts, r * ts))
                 index[key] = [ai, c, r]
             name = f"tp_{g}_{k // (n * n)}.webp"
-            atlas.save(os.path.join(a.out, name), "WEBP", quality=a.quality, method=6)
+            atlas.save(os.path.join(a.out, name), "WEBP", quality=a.quality, method=6,
+                       alpha_quality=a.alpha_quality, lossless=a.lossless)
             size = os.path.getsize(os.path.join(a.out, name))
             bundles.append({"file": name, "zooms": [lo, hi], "bytes": size})
             print(name, atlas.size, round(size / 1e6, 2), "MB")

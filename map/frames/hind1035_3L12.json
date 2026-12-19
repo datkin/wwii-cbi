@@ -1,0 +1,52 @@
+{
+ "image": "cache/hind1035/3L12_halfres.png",
+ "sheet": "HIND 1035 3L/12",
+ "size": [
+  9669,
+  7226
+ ],
+ "corners": {
+  "NW": {
+   "px": [
+    389.0,
+    543.0
+   ],
+   "lonlat": [
+    103.625,
+    1.5
+   ]
+  },
+  "NE": {
+   "px": [
+    8162.5,
+    569.0
+   ],
+   "lonlat": [
+    104.0,
+    1.5
+   ]
+  },
+  "SW": {
+   "px": [
+    361.5,
+    6719.0
+   ],
+   "lonlat": [
+    103.625,
+    1.2
+   ]
+  },
+  "SE": {
+   "px": [
+    8137.0,
+    6757.5
+   ],
+   "lonlat": [
+    104.0,
+    1.2
+   ]
+  }
+ },
+ "lonlat_datum": "sheet graticule (Everest 1830; treated as Kertau 1968, EPSG:4245)",
+ "note": "corner pixels read by eye on 4x crops of the half-resolution assembly; see map/hind1035/georef_3L12.py"
+}

@@ -13,12 +13,15 @@ python3 map/campaign/build_places.py            # places.csv, place_map.csv (re-
 # campaign state
 python3 map/campaign/build_state.py             # -> campaign.json, sentences.json  (about 10 s)
 # publishable bundle (tilepack and tp_*.webp are already in dist/; rebuild with map/pack_tiles.py if needed)
-cp map/campaign/index.html map/campaign/campaign.json map/campaign/sentences.json map/campaign/dist/
+python3 map/campaign/build_airfields.py        # -> airfields.json
+python3 map/campaign/build_roads_layer.py      # -> roads_layer.json (after trace_roads.py)
+cp map/campaign/index.html map/campaign/campaign.json map/campaign/sentences.json map/campaign/airfields.json map/campaign/roads_layer.json map/campaign/dist/
+mkdir -p map/campaign/dist/geodata map/campaign/dist/hind1035 && cp -r map/geodata/{hillshade,landcover,contours.geojson,rivers.geojson} map/campaign/dist/geodata/ && cp -r map/hind1035/tiles_3L12 map/campaign/dist/hind1035/
 ```
 
 `build_state.py [files...] [--seg extract/full/seg] [--out ...] [--sents ...]` takes any `.jsonl` files in the v0.2/v0.3 schema (default: the full run). It is re-runnable: unit aliases, parents, strengths and place maps are read at run time, so later versions of `units/*.csv` and `place_map.csv` are picked up by re-running it. It writes nothing under `extract/` or `units/`.
 
-URL parameters: `?t=1942-01-07T08:30`, `&view=lat,lon,zoom`, `&panel=open`, `&force=closed`. Serve `dist/` (or `map/campaign/`, which falls back to `dist/tilepack.json`) with any static server. `sentences.json` (cited sentence texts, capped at 420 characters) loads lazily.
+URL parameters: `?t=1942-01-07T08:30`, `&view=lat,lon,zoom`, `&panel=open`, `&force=closed`, `&key=open|closed`. Serve `dist/` (or `map/campaign/`, which falls back to `dist/tilepack.json`) with any static server. `sentences.json` (cited sentence texts, capped at 420 characters) loads lazily.
 
 ## What goes in
 
@@ -33,7 +36,7 @@ URL parameters: `?t=1942-01-07T08:30`, `&view=lat,lon,zoom`, `&panel=open`, `&fo
 
 ## Layers
 
-- **Units.** Blue Commonwealth, red Japanese, size by echelon. Latest position no older than 3 days (selectable up to 14); fades after 12 h and 36 h; label suffix "(2d)" is the age. Dashed hollow dot = inferred (order or relative place); orange ring = contradicts the unit's chronology. At low zoom only larger echelons are drawn and labels are placed greedily from the largest echelon down, skipping overlaps.
+- **Units.** NATO-style symbols (see "Situation map rebuild"): blue rectangle Commonwealth, red diamond Japanese, echelon mark above. Latest position no older than 3 days (selectable up to 14); fades after 12 h and 36 h; label suffix "(2d)" is the age. Dashed frame = inferred (order or relative place); orange halo = contradicts the unit's chronology. At low zoom only larger echelons are drawn and labels are placed greedily from the largest echelon down, skipping overlaps.
 - **Modelled positions** (checkbox "MODELLED", on by default). A unit with no stated or order-inferred position in the last 3 days is drawn as a hollow dotted ring, grey "~" label, popup badge MODELLED with its basis. Stated and inferred positions always win; the ring disappears as soon as the unit is observed. Rules, in order of anchor time (latest wins):
   1. **Carry-forward** from the last stated position, up to 10 days (label shows age). If the nearest parent in `oob_timeline.csv` (by date) has a newer stated position more than 30 km from where it was at the unit's last position, the unit is re-anchored to the parent (kind `parent`, low confidence, +5 km). Stopped by a stated loss of all / `eng` out = surrendered or overrun (`ended`). Commonwealth units last seen in Johore are not carried past 31 Jan across the Causeway.
   2. **Island dispositions** (`island_dispositions.csv`, written by `build_dispositions.py`): Commonwealth units on Singapore island are placed at their sector / position from the 8 Feb 1942 reconstruction (`sources/text/reconstructed/oob_1942-02-08.csv`, Percival, Kirby fold, Wigmore ch. 14, Prasad) and then as Wigmore ch. 15-17 / Percival state it changed (9-10 Feb Bulim and Kranji-Jurong lines, 11 Feb Reformatory road, Tomforce, Massy Force, 13 Feb perimeter, 14 Feb Mount Echo / Keppel Golf Links). Rows have unit, from/to date (blank to = until the next row), place, lat/lon read off the 1940s HIND sheet (acc_m 1-4 km, never finer), basis (`stated` / `assigned` sector centre / `derived` from right-left order, orders or inheritance), sentence ids or oob file line (`:L<n>`), conf. A row is an anchor of kind `disposition`: it beats carry-forward and the area table, and a newer stated observation beats it (anchor time = from_date 12:00). Battalions with no row of their own inherit the nearest brigade's row (jittered). Rows dated 1 Feb carry the 8 Feb disposition back to 1 Feb (flagged in `note`); 53 Bde / 15 Bde and Bidadari dates are assumed (5 Feb). A unit whose rows have all lapsed is carried (rule 1) but gets no area placement.
@@ -60,6 +63,95 @@ URL parameters: `?t=1942-01-07T08:30`, `&view=lat,lon,zoom`, `&panel=open`, `&fo
 - **Force ratio J : C** is MODELLED, at 18:00 per axis within 40 km of the contact point (J front, else C front). Infantry, cavalry, armoured-car and mixed units count; tanks are counted separately. Strength is the latest stated value in `strength_timeline.csv` (men, all, officers+ORs, or a percentage of establishment) at +-15%, else establishment (`units.csv`, else a default for the echelon) at 60-100%. Commonwealth units more than 2 km behind the J front are listed as cut off. Click a row for the units counted. "!" = one side has no located infantry.
 - **Line of communication** (off by default). Only a length: distance along the axis from its start (landing point) to the J front; on the trunk axis also from the C front to Singapore. No supply data. Captured ports, the sea route and rail capacity are not modelled.
 - **Coverage readout** (top left, always visible): units placed at 18:00 per side (observed that day in brackets) and the day's position records used, dropped, and top drop reasons. The panel ("Map", collapsed by default) holds assumptions and overall coverage.
+
+## Situation map rebuild (2026-12-19)
+
+**Symbols.** Units are inline-SVG NATO / APP-6-style symbols drawn by the viewer (`symbol()` in `index.html`; no library).
+- Commonwealth: a blue rectangle (friendly). Japanese: a red diamond (hostile).
+- Branch icons: infantry, armour, recce/cavalry, artillery, engineers, machine gun, anti-aircraft, air, naval, HQ, combined arms.
+- Echelon marks above the frame: I coy, II bn, III regt, X bde, XX div, XXX corps, XXXX army. A bracket marks a force / detachment / group.
+- Provenance is shown by the frame:
+  - stated: solid frame, full fill, fading after 12 h and 36 h;
+  - inferred from an order or a relative place: dashed frame, half fill;
+  - inferred enemy: fine dashes, nearly empty;
+  - Japanese Wikipedia: pink frame;
+  - MODELLED: grey dotted hollow frame, "~" label;
+  - interpolated: long dashes, "→" label;
+  - chronology jump: orange halo.
+- "Symbols: dots" in the Map panel restores the old dots.
+
+**Play / step.**
+- ▶ plays; the step selector sets 1, 3, 6 or 24 h per tick; Space plays and the arrow keys step.
+- Between two **stated** positions of the same unit at most **72 h** apart, the unit is interpolated, with a dotted trail.
+  - The path follows the traced road network (`roads_layer.json`, Dijkstra; a junction snaps within 3 km). It falls back to a straight line if no road path is within 2.5 × the straight distance + 3 km.
+  - Pairs implying more than 80 km/day, or less than 1.5 km apart, are not interpolated.
+  - Modelled, inferred and Wikipedia positions are never interpolated and keep their own styles.
+- Move arrows fade linearly over 36 h.
+
+**Airfields** (`airfields.csv`, `airfield_events.csv`, `build_airfields.py` -> `airfields.json`).
+- 21 aerodromes (RAF/RAAF, Japanese targets and the two Siamese fields at Singora and Patani). Positions come from the gazetteer and `map/jp_geog_1m/annotations.csv`.
+- 41 dated status events, each cited by sentence id: in use, evacuated/abandoned, captured, used by the Japanese, Siamese.
+- The icon shows the status on the slider date. A dashed ring marks an event date that is inferred, not stated. The popup quotes the sentences.
+
+**Roads and railways.** See "Roads audit" below. `trace_roads.py` now:
+- writes `parts` (road / rail / straight);
+- takes `--only a,b` to re-trace some roads;
+- reads `"kind": "rail"` for railways;
+- reads `"tiles": "hind1035"` (or a 4th waypoint element `"sg"`) to trace Singapore roads on the 1945 3L/12 sheet at z14.
+
+`build_roads_layer.py` writes `roads_layer.json` (the display / routing copy) with classes trunk / main / minor / rail / straight.
+
+**Singapore detail.** From zoom 11.5 the island base is HIND 1035 sheet 3L/12 "Singapore & Johore Bahru" (4th edn 1945; `map/hind1035/`, checkpoint RMS 53 m).
+- HIND 1076 is dimmed under it.
+- A note warns that the sheet was revised from 1945 air photographs, so airstrips (e.g. Paya Lebar), camps, roads and reclamation may postdate Feb 1942.
+- The JACAR 1:25k pipeline in `map/sg25k/` is tested but not built (optional overlay).
+
+**Geodata** (`map/geodata/`, licences in its README). All are optional layers in the Map panel; a missing file disables its checkbox.
+- Hillshade (Copernicus GLO-30, z6-11).
+- Contours (100 m; 250 m above 500 m).
+- Rivers derived from the DEM: 747 reaches, 16 named.
+- MODERN land cover (ESA WorldCover 2021, labelled "not 1941").
+
+**Legend.** The old key sat at the foot of the long collapsed panel, so it was invisible by default, and the panel's close button scrolled away with it. Many symbols had no entry.
+- The key is now its own box (bottom right; `?key=open|closed`; closed by default on narrow screens).
+- Its samples are drawn by the same symbol, line and airfield generators as the map.
+- The panel header is sticky.
+
+**Screenshots** (deviceScaleFactor 2, WebP q82) are in `shots/`: overview 7 Jan, Jitra 12 Dec, Slim River 7 Jan, Johore 18 Jan, Singapore 10 Feb on 3L/12, and Perak 2 Jan with hillshade, rivers and contours.
+
+### Roads audit (2026-12-19)
+
+The traced network was checked against the routes the campaign used and the HIND 1076 / 1035 sheets.
+
+**Already present**
+- West trunk road Sadao - Singapore.
+- Kroh - Grik - Kuala Kangsar.
+- Kota Bharu - Kuala Krai, with the railway on to Kuala Lipis - Temerloh.
+- Kuantan - Maran - Temerloh - Bentong - KL.
+- East coast Kuantan - Pekan, then Endau - Mersing - Jemaluang - Kluang. Pekan - Endau is straight: there was no road.
+- West coast road.
+- Labis - Kluang - Kulai, and Yong Peng - Kluang.
+- Buloh and Klang roads.
+- Singapore: Ama Keng - Bukit Timah, Jurong Road, Kranji.
+
+**Gaps found and filled.** 30 new traced lines, all with a minimum share of on-ink pixels of 0.44 or more except where noted:
+
+| group | added |
+|---|---|
+| Johore laterals | Muar - Parit Jawa - Semerah - Batu Pahat coast road (`muar_coast_bp`). Bakri - Parit Sulong - Yong Peng (`bakri_yong_peng`; the Parit Sulong - Yong Peng half is printed faint, 0.44 on ink). Batu Pahat - Ayer Hitam. Segamat - Jementah - Tangkak - Muar. Jemaluang - Kota Tinggi - Ulu Tiram - Johore Bahru. |
+| Malacca / N. Sembilan | Tampin - Alor Gajah - Malacca. Seremban - Port Dickson. |
+| Kedah / Perak / Selangor | Kroh - Baling - Kulim - Bukit Mertajam. Jitra - Kodiang - Kangar. Bidor - Telok Anson (0.47 on ink: part unmetalled). Kuala Selangor - Batang Berjuntai. |
+| Pahang | Kuala Lipis - Raub - Bentong. Jerantut - Maran (the Kuala Lipis - Kuantan road). |
+| Singapore (traced on HIND 1035 3L/12 at z14) | Lim Chu Kang Road. Mandai Road (faint, 0.13 on ink between waypoints read off the sheet). Thomson / Upper Thomson / Sembawang Road. Yio Chu Kang Road. Serangoon / Upper Serangoon to Ponggol. Changi Road. Keppel - Pasir Panjang - West Coast Road (0.24 on ink: the West Coast end is faint). Reformatory Road. Holland Road. Re-traced on 3L/12: Woodlands - Mandai - Bukit Panjang - Bukit Timah - Newton (trunk), Choa Chu Kang Road, Jurong Road, Kranji. |
+| Railways (black ink) | West coast main line Padang Besar - Arau - Alor Star - Bukit Mertajam - Taiping - Ipoh - KL - Seremban - Gemas - Kluang - Layang Layang - Kulai - Johore Bahru - Tanjong Pagar (1003 km). Prai branch. East coast line Gemas - Temerloh - Jerantut - Kuala Lipis, and Kuala Krai - Pasir Mas - Tumpat. Branches to Telok Anson, Port Swettenham, Port Dickson and Malacca. |
+
+**Remaining**
+- `coast_road` (a front axis) still runs Muar - Bakri - Parit Sulong - Batu Pahat. It is a printed road, but the 1942 coast road is now `muar_coast_bp`. The axis was not changed, to keep fronts comparable.
+- Pekan - Endau stays straight.
+- Kluang - Paloh: the road beside the railway is faint (0.11 on ink).
+- Minor estate roads, the Kranji - Jurong line tracks, and Singapore town streets are not traced.
+
+The old traces were checked against the re-warped tiles (trunk_perak re-traced: median 38 m between vertices). The front axes were rebuilt with the trunk's new Singapore end and `campaign.json` regenerated (units unchanged; fronts and force rows shift slightly).
 
 ## Provenance classes and inferred enemy attribution
 
@@ -99,7 +191,11 @@ Result on the current inputs: 626 generic references, 182 attributed (h 53, m 76
 - **Force ratio** depends on strength_timeline coverage and on which units are located; an unlocated unit is simply absent.
 - **Overlapping units** at one place are fanned out in a small spiral; dot positions within about 500 m of a place are not meaningful.
 - **Order handling**: orders place a unit only for hold/occupy/etc. within 40 km of its last stated position; move/withdraw orders draw arrows only.
-- Tiles come from the z11 pack (about 75 m/px).
+- Tiles come from the z11 pack (about 75 m/px); Singapore island from the 3L/12 pack to z15 (about 5 m/px source).
+- **places.csv bug**: the row `gong_kedah` carries the Alor Star / Kepala Batas aerodrome coordinates (6.19, 100.385); Gong Kedah is on the Kelantan-Terengganu coast (about 5.8 N, 102.5 E). The airfield layer uses its own coordinates; positions resolved to `gong_kedah` in `campaign.json` are wrong until `places.csv` / `place_fix.csv` is corrected.
+- **Interpolation** is visual only: it never feeds fronts, sectors or force ratios, and a unit whose two stated positions are on different road systems (e.g. across the Johore Strait) moves on a straight line.
+- **Geodata are modern** (2010s DEM, 2021 land cover, DEM-derived river courses that can be km off in flat plains); the HIND sheets are the authority for 1941.
+- **3L/12** checkpoint RMS 53 m from only 3 hill trigs; the sheet shows some 1942-45 works.
 
 ## Files
 
@@ -115,4 +211,7 @@ Result on the current inputs: 626 generic references, 182 attributed (h 53, m 76
 | `front_axes.json`, `make_front_axes.py` | the eight front axes as single polylines (~300 m spacing) concatenated from `roads.json`, with traced_km / straight_km |
 | `geo.py`, `milestones.csv` | chainage and milestone helpers |
 | `gazetteer.csv`, `build_gazetteer.py` | prototype gazetteer; fallback only |
-| `dist/` | `index.html`, `campaign.json`, `sentences.json`, `tilepack.json`; `tp_*.webp` are not committed (rebuild with `map/pack_tiles.py`) |
+| `airfields.csv`, `airfield_events.csv`, `build_airfields.py` -> `airfields.json` | aerodromes and their dated, cited statuses |
+| `build_roads_layer.py` -> `roads_layer.json` | display / routing copy of `roads.json` (classes trunk/main/minor/rail/straight) |
+| `shots/` | screenshots (deviceScaleFactor 2) |
+| `dist/` | `index.html`, `campaign.json`, `sentences.json`, `airfields.json`, `roads_layer.json`, `tilepack.json` (HIND 1076, z6-12); `tp_*.webp` and the `geodata/` and `hind1035/` copies are gitignored (rebuild with `map/pack_tiles.py` and the copy step under Build) |
