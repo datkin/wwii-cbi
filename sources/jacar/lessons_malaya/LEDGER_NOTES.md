@@ -76,3 +76,79 @@ big defeat, but obedient to British officers; Indians handier in jungle (jacar:C
 - "British rearguard: 2-4 lorry-loads of mainly automatic weapons left to blow bridges (jacar:C14110577700@1489)."
 - "British withdrawal bound about 10 miles per night, all by lorry (jacar:C14110577700@1489)."
 - "British wire nets lavish, always two-wire lines, never recovered on withdrawal (jacar:C14110577700@1478)."
+
+---
+
+# Chunk 2: 21st Inf Regt (C14110577800 pp.6-21) and 11th Inf Regt (C14110577900 pp.1-22)
+
+All status **hypothesis**. 21i and 11i largely confirm chunk 1; new material is quantified where noted.
+
+## R-ARTY-1 (artillery output) and R-DISP-1 (dispersion)
+- "21i: British artillery strong, well grouped, few duds, poor steel with very large fragments (gas gangrene common); guns all on rubber tyres;
+  fire mostly at dusk and dawn (jacar:C14110577800@1522-1523). Units dispersed 100 m between platoons on the march because of it
+  (jacar:C14110577800@1513)."
+- "Dug-in infantry lose little: III/21i main body under 3 h concentrated fire at Tengah airfield in a shallow ditch lost 1 killed
+  (jacar:C14110577800@1520); 11i likewise: fear of the guns faded once men learnt digging in and small moves cut losses (jacar:C14110577900@1528)."
+  → Suggests an entrenchment modifier on R-ARTY-1 casualties (large reduction v. dug-in/stationary troops) and that C artillery's main effect is
+  suppression and delay, not attrition. Contrast 21i's warning that infantry charging alone into a prepared fire net is near-reckless (@1514-1515).
+- "British front-line/artillery night signals: green star = call fire, red = shift [?], white = front line withdrawing (jacar:C14110577800@1523)."
+
+## R-MG-1 (MG fire lanes)
+- "21i: British MGs laid on the road and sited for flanking/oblique fire near roads caused very heavy J losses (jacar:C14110577800@1515); platoon
+  commanders often killed by point-blank SMG and grenade fire when approaching carelessly (@1519)." Supports a road-axis MG bonus for C defenders.
+
+## R-AMB-1 / R-CBT-1 (British defence quality)
+- "21i: British field works childish: pillboxes with many dead angles, no flanking fire in front of the wire; river lines held on the bank with dead angles,
+  treated as absolute obstacles, folding-boat crossings astonished them (jacar:C14110577800@1516, 1518-1519)."
+- "Counter-attacks are rare but bold, led by armoured cars/tanks with men firing SMGs from the vehicles; bayonet counter-attacks rare (@1516-1517)."
+
+## New rule proposal R-NIGHT-1 (J night attack bonus) — further support
+- "21i: night attack greatly feared; positions that held by day often fell easily at night, e.g. III/21i N of Ayer Hitam; poor preparation brings losses
+  from enemy night fire (jacar:C14110577800@1515-1516). 11i: the enemy shuns night fighting and often withdrew as soon as attacked at night
+  (jacar:C14110577900@1529)."
+
+## R-CUT-1 / R-VIC-1 (withdrawal and break-out)
+- "21i: British plan withdrawal fully; in the pursuit 21i never once caught the rearguard; Johore Bahru positions S of Kulai abandoned quickly for the
+  island; they always fire their guns before withdrawing and wreck and abandon guns (jacar:C14110577800@1518). After a position fell they sometimes broke
+  out through the J line by lorry, so J must block roads (@1517-1518). In panic they leave marked maps and papers in vehicles (@1509)."
+  → Supports a low R-CUT-1 capture rate for C motorised rearguards, and a small chance that a cut-off motorised C unit breaks out on the road.
+
+## R-C2-1 / R-C2-2 (J signals and C2)
+- "Radio emissions drew shelling (DF) on 21i and 11i HQs; radio restricted (jacar:C14110577800@1512; C14110577900@1537)."
+- "11i: No.5 set useless on its 15 m aerial in forest/rubber, needed 30 m+ strung high; No.6 set nearly useless in jungle (jacar:C14110577900@1535)."
+- "11i on Singapore: wire RHQ-III Bn cut 10+ times over ~500 m by one shelling; too few linemen, the moment was missed (jacar:C14110577900@1538)."
+- "11i: traffic control failures, halted units' lorries pushed ahead of units that had to pass through (jacar:C14110577900@1534)."
+  → Evidence for a J command-delay chance when HQs are under C artillery, and a road-congestion cost when two J units use one road segment.
+
+## R-AIR-1 / R-AIR-2 / R-TIME-1
+- "21i: enemy aircraft almost absent by day, came at dawn and dusk; keeping still defeats observation; cooking smoke drew bombing (jacar:C14110577800@1511,
+  1521). 11i: own air superiority made movement easy; prisoners feared air attack above all (jacar:C14110577900@1529)."
+
+## R-BRG-1 (demolition) / R-LIFT-1 / R-SUP-1
+- "11i medical officer: 'the Malaya operation is not a war of hygiene but a war of roads' — road demolitions stopped water filters and medical resupply
+  in the second half, S of Kuala Lumpur (jacar:C14110577900@1540-1542); demolished bridges are the main obstacle for mounted units and cannot be prevented
+  (@1546)."
+- New R-BIKE-1 support: "bicycle second-line unit passing through after a breakthrough ran into the next position without recon (jacar:C14110577800@1513-1514);
+  21i fought ~1000 km [?] on foot, dismounting for every fight (@1510); 11i asks for motorcycles in bicycle companies and a repair team for ~600
+  bicycles per battalion (jacar:C14110577900@1544-1545)."
+
+## R-WEAR-1 (fatigue and sickness)
+- "21i and 11i: marching easy, few stragglers, water everywhere (jacar:C14110577800@1510-1511). 11i: sickness lower than in China; beriberi 3, night-blindness
+  1, some malaria (jacar:C14110577900@1540-1542). Personal loads (rations, bamboo water tubes) too heavy, slowing movement (C14110577800@1522, 1524)."
+  → Low J sickness attrition is right for the campaign's 70 days.
+
+## Troop quality (for the units module)
+- "21i: Indians and Australians in front, UK troops behind; an internally disunited mixed army easy to make collapse (jacar:C14110577800@1517). Broken British
+  stragglers lose the will to fight; no guerrilla war (@1509) — but large bodies of stragglers can hurt J rear elements (@1510). 11i: after Jitra/Alor Star
+  the Malaya army was held 'not to be feared' (jacar:C14110577900@1528)."
+
+## logistics-evidence.md
+- Lift and vehicles: "11i: RHQ lorries should be pooled and given to whichever battalion needs them; bicycle repair team (NCO, 3 lorries, mechanics) per ~600
+  bicycles (jacar:C14110577900@1545-1546). 21i: man-packed battalion guns could not keep up even on good roads; tow by motorcycle, attach リヤカー trailers
+  (jacar:C14110577800@1521-1522)."
+- Dumps and reserves: "21i cooked three meals at a time after the midday meal; food kept a day without preservative (C14110577800@1511; C14110577900@1541).
+  Living off the land: Chinese houses always had chickens, pigs, vegetables and rice (C14110577800@1512)."
+- Losses / demolitions: "11i: medical stores replenished from the rear in the first half on good roads; after demolitions resupply could not catch up,
+  requisitioned cloth used for bandages (jacar:C14110577900@1542)."
+- Demolitions and route denial: "British let fuel oil down streams and fired it with incendiaries to catch men in culverts; road mines and trench booby traps
+  common (jacar:C14110577800@1523-1524)."

@@ -13,7 +13,7 @@
   | C14110577600 | 9 | 1462-1470 | 歩兵第二十一[?]旅團司令部 21st Inf Bde HQ (pages 1-5) |
   | C14110577700 | 33 | 1471-1503 | 歩兵第四十二聯隊 42nd Inf Regt (Andō) (pages 6-23) |
   | C14110577800 | 21 | 1504-1524 | 歩兵第二十一聯隊 21st Inf Regt (from page 24) |
-  | C14110577900 | 40 | 1525-1564 | 歩兵第?聯隊 (11i or 41i?; title not yet read) |
+  | C14110577900 | 40 | 1525-1564 | 歩兵第十一聯隊 11th Inf Regt (9 Bde) (from page 35; title confirmed) |
   | C14110578000 | 13 | 1565-1577 | 捜索第五聯隊[?] 5th Recon Regt |
   | C14110578100 | 57 | 1578-1634 | 野砲兵第五聯隊 5th Field Artillery Regt |
   | C14110578200 | 29 | 1635-1663 | 工兵第五聯隊 5th Engineer Regt |
@@ -21,14 +21,14 @@
   | C14110578400 | 6 | 1696-1701 | 師團通信隊 5th Div Signal Unit |
   Frames run continuously 1458-1701. The 21st Bde HQ, 42i and 21i sections share one page numbering (1-26...), i.e. the brigade's
   submission was bound as one. The 21 Bde HQ title numeral is compressed (廿一/二十一); 21 Bde is confirmed by its regiments (42i, 21i)
-  following in the same page sequence. Section titles of 577900-578300 are from 30-dpi thumbnails and need confirming.
+  following in the same page sequence. 577900 is 11i (confirmed, chunk 2) and continues the same page numbering (35...). Section titles of 578000-578300 are from 30-dpi thumbnails and need confirming.
 
 ## Files
 
 - `page_map.csv`: all 244 pages (types and summaries; pages not yet read are marked "not yet transcribed" with type from the contact sheets).
 - `transcript.md`: Japanese then English, page by page, for the pages done (see Coverage).
-- `lessons.csv`: 40 lessons (L21B-*, L42-*, L21-*).
-- `events.csv`, `results.csv`: the few dated/placed facts (14 Feb RHQ shelling; AFV captures; enemy position depths).
+- `lessons.csv`: 84 lessons (L21B-*, L42-*, L21-*, L11-*).
+- `events.csv`, `results.csv`: the few dated/placed facts (14 Feb RHQ shelling; AFV captures; enemy position depths; Tengah shelling; 11i wire cuts).
 - `LEDGER_NOTES.md`: proposals for `docs/design/rule-ledger.md` and `logistics-evidence.md`.
 - No STANDS_NOTES: the text is generalised lessons; the dated facts (Lenggong and Trolak depths, AFV captures) are listed in LEDGER_NOTES/events.
 
@@ -43,6 +43,13 @@ Handwritten in pencil/ink, mostly neat kaisho with katakana; good on most pages,
 - Times: the only clock times are Tokyo (23:00 / 03:00-04:00 withdrawal pattern; 12:00 14 Feb); Malayan = Tokyo − 1:30 given alongside.
 - 「昭南島」 Shōnan Island = Singapore (the name was given 17 Feb 1942, so the text was written after that). 「ベトン」 Betong, 「レンゴン」
   Lenggong, 「トロラク」 Trolak, 「ラビス」 Labis, 「ゲマス」 Gemas, 「ブキトパンヂヤン」 Bukit Panjang, 「ブキトテマ」 Bukit Timah.
+- Chunk 2 uncertain readings: 1509 (security lines 3-5, 「宿營部隊ノ如キモ往[?]時[?]...」); 1510 「馬[來ニテ]ハ一[千]キロ」 (~1000 km on foot, digits
+  uncertain); 1512 lower lines (signal wire) speckled; 1516 heading ロ illegible (empty); 1517 heading 「英本國軍ノ[illeg]積[?]」; 1519-1520 sub-item letters
+  (ニ-ト) read from small marks; 1523 「赤吊星 彈着地点ノ要求[?]」; 1526 ch.12 title 「戰[illeg]第[?]十[?]大隊ノ件ニ就テ」; 1530 heading 7 and last line faint;
+  1536 「直距離八[?]十粁」 (Seremban-Malacca); 1541 「[ク]ロール」, 「澤水液[?]」; 1545-1546 last/first three lines faint (bicycle repair team strength).
+- Places (chunk 2): 「ナマジエステート」 Namazie Estate (Singapore Island, Bukit Panjang-Mandai), 「テンガー」 Tengah airfield, 「アイエルヒタム」 Ayer Hitam,
+  「クライ」 Kulai, 「ジヨホールバール」 Johore Bahru, 「三十哩道標」 30-mile post (count not stated), 「クルアン」 Kluang, 「タイピン」 Taiping, 「ルムト」 Lumut,
+  「セレンバン」 Seremban, 「マラッカ」 Malacca. No clock times in chunk 2.
 - Sketches: every annotation transcribed; unit symbols described (MG = Y with circle, artillery = 円-like, hatched blocks = positions).
 
 ## (a) Summary (chunk 1)
@@ -54,6 +61,17 @@ British army: passive, road-bound, artillery-centred, defending by luring at ~10
 withdrawing each night ~10 miles by lorry; the Japanese answer is wedge penetration, deep encirclement through the jungle, night attack by
 battalion+ and HMG fire against AFVs. 21i begins with intelligence (no interpreters, bicycle vans meet the enemy head-on, Chinese fifth-column
 radio OPs).
+
+## (a2) Summary (chunk 2)
+
+21i (pp.27-34) adds field-service and attack lessons: British papers left in abandoned vehicles; no guerrilla war but dangerous straggler bands; easy
+marching and plentiful water; radio DF brings shelling; platoons 100 m apart against the strong British artillery; bicycle units overrunning into the next
+position; Namazie Estate encounter (I/21i), 30-mile post and Ayer Hitam night attack (III/21i); British MGs on roads deadly, field works childish,
+counter-attacks AFV-led; withdrawal always ahead of the pursuit; concentrated artillery survivable when dug in (Tengah: 3 h, 1 killed); bombing not to
+be feared; heavy weapons and personal loads too heavy; British shells good but poor steel; night star-shell signals; burning oil in culverts; mines.
+11i (pp.35-45 so far) is a broader appreciation: battlefield psychology (Jitra/Alor Star set the tone; enemy shuns night fighting), traffic control,
+signals (No.5/No.6 sets defeated by forest; radio silenced on Singapore by DF; a 500 m wire cut in 10+ places), medical (sickness light; "a war of
+roads, not of hygiene"), weapons in the damp, and vehicles (motorcycles for bicycle companies, saws not machetes, one shovel per man).
 
 ## (b) Findings for the game
 
@@ -70,23 +88,31 @@ radio OPs).
 8. Japanese C2 friction: commanders too far back, runners neglected, maps lacking, radios DF'd (RHQ 42i shelled from 12:00 T 14 Feb) (1466,
    1499, 1503).
 
+9. (chunk 2) Dug-in troops survive British concentrations: III/21i 3 h at Tengah, 1 killed (1520); 11i likewise (1528). C artillery = suppression,
+   not attrition, against entrenched J.
+10. British always out-ran the pursuit: 21i "never once" caught the rearguard; positions abandoned before contact (Kulai-Johore Bahru) (1518).
+11. Night attack: British positions held by day fell at night (Ayer Hitam, 1516); 11i: enemy withdraws as soon as attacked at night (1529).
+12. J signals fragile: radio DF'd and silenced on Singapore; No.5/No.6 sets defeated by forest; wire 10+ breaks/500 m from one shelling (1535-1538).
+13. Demolitions were the real brake: "not a war of hygiene but a war of roads" (1540); resupply of medical stores and water filters failed S of KL (1541-1542).
+
 ## Coverage
 
-- Transcribed in full (Japanese + English), 51 pp.: C14110577400 pp.1-3 (2 redacted slips noted), C14110577500 p.1, C14110577600 pp.1-9,
+- Transcribed in full (Japanese + English), 51 pp. in chunk 1: C14110577400 pp.1-3 (2 redacted slips noted), C14110577500 p.1, C14110577600 pp.1-9,
   C14110577700 pp.1-33 (p.6 blank), C14110577800 pp.1-5.
-- Not reached: C14110577800 pp.6-21 and all of C14110577900 to C14110578400 (193 pp.). They are in page_map.csv from contact sheets only.
+- Chunk 2, 38 pp.: C14110577800 pp.6-21 (end of 21i) and C14110577900 pp.1-22 (11i, chapters 1-6 in part). Uncertain words marked; no page summarised.
+- Not reached: C14110577900 pp.23-40 and all of C14110578000 to C14110578400 (155 pp.). They are in page_map.csv from contact sheets only.
 
 ## Progress (for continuation)
 
-- **Last done:** C14110577800 p.5 (frame 1508, the Bukit Timah fifth-column sketch). **Next:** C14110577800 p.6 (frame 1509), still in
-  21i Ch.1 field service (1. intelligence → 2. security, 3. marches, 4. billeting, 5. signals; then Ch.2 attack with 7 items incl.
-  英軍ノ防禦, 英軍ノ退却, 河川戰斗 — likely the richest pages for R-BRG/R-CUT).
-- **Remaining:** 577800 pp.6-21 (16 pp), 577900 (40), 578000 (13), 578100 (57; artillery — expect ammunition and range data for
-  logistics-evidence.md), 578200 (29; engineers — bridges, river crossings, R-BRG-1), 578300 (32; transport — lift, R-LIFT-1/R-SUP-1),
-  578400 (6). Contact sheets flag sketches/tables at 577800 p.8 (?), 578000 p.13, 578100 pp.2, 11, 19, 39, 42, 44, 46 (tables), 578200 pp.2,
-  10, 13, 14, 21, 24, 578300 pp.2, 24 (see page_map types).
-- **What a fresh agent must know:** append to `transcript.md` (headings `## <ref> p.<n>, frame <frame>: ...`); add lessons with new id
-  prefixes per section (e.g. L21-03..., L11-, LREC-, LFA-, LENG-, LTRN-, LSIG-); update `page_map.csv` rows in place (summary/type/legibility;
-  remove "not yet transcribed"); extend LEDGER_NOTES under the same rule headings. Rendering that worked: `pdftoppm -r 100`, crop
-  `760x1060+40+40`, resize to 1000 px wide, two pages side by side per image; zoom single columns at 200 dpi only when needed. Confirm the
-  section titles of 577900-578300 (outline brush lettering) on their p.1 before writing their unit names.
+- **Last done:** C14110577900 p.22 (frame 1546), mid-sentence in 11i Ch.6 item 9 ("...一般歩兵部隊ハ應急架橋" — hasty bridging by infantry when
+  mounted units meet demolitions). **Next:** C14110577900 p.23 (frame 1547). Still to come in 11i: rest of Ch.6, Ch.7 jungle movement, Ch.8 tropical rations,
+  Ch.9 billets, Ch.10 marches, Ch.11 tropical observations, Ch.12 (title partly illegible on the contents page 1526: 「戰[illeg]第[?]十[?]大隊ノ件ニ就テ」 —
+  read it from the chapter heading).
+- **Remaining:** 577900 pp.23-40 (18), 578000 (13), 578100 (57; artillery — expect ammunition and range data), 578200 (29; engineers — bridges, R-BRG-1),
+  578300 (32; transport — R-LIFT-1/R-SUP-1), 578400 (6). Contact sheets flag sketches/tables at 578000 p.13, 578100 pp.2, 11, 19, 39, 42, 44, 46, 578200
+  pp.2, 10, 13, 14, 21, 24, 578300 pp.2, 24.
+- **What a fresh agent must know:** append to `transcript.md` (headings `## <ref> p.<n>, frame <frame>: ...`); lesson ids continue L11-17...; then LREC-,
+  LFA-, LENG-, LTRN-, LSIG-. Note: page_map.csv uses CRLF line endings (python csv default), lessons.csv and events.csv use LF;
+  keep each as is. Update page_map rows in place. Extend LEDGER_NOTES under a new "Chunk 3" heading by rule id. Rendering that worked best in chunk 2:
+  one page at a time, `pdftoppm -r 170`, crop `1150x1400+160+280`, resize to 1000 px wide (about 1.3k tokens a page, legible for this hand); zoom at
+  220-250 dpi only for faint lines. About 38 pages fit in one 120k-token chunk at full transcription.
