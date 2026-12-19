@@ -1,0 +1,45 @@
+side,unit,unit_en,unit_id,location,strength_or_equipment,role,date,page,conf
+C,英國極東總軍司令部,GHQ Far East (Brooke-Popham; CoS Dewing),,Singapore,C-in-C Air Chief Marshal; army/navy/air staff,command,1941-09,C14110610300@0009,high
+C,馬來陸軍司令部,Malaya Command (Percival; relieved Bond),C_MALAYA,Fort Canning Singapore,,command,1941-09,C14110610300@0009,high
+C,新嘉坡要塞司令官,Singapore Fortress (Maj-Gen F. K. Simmons),C_SINGFORT,Singapore,,command,1941-09,C14110610300@0009,high
+C,北部馬來軍司令官,Northern Malaya force (Maj-Gen Murray-Lyon),C_11DIV,Alor Star[?],,command (actually GOC 11 Ind Div; III Corps not shown),1941-09,C14110610300@0009,med
+C,濠洲馬來駐屯軍司令官,AIF Malaya (Maj-Gen Gordon Bennett),C_8AUSDIV,「コーランボ」[?],,command,1941-09,C14110610300@0009,med
+C,南部馬來軍司令官,"Southern Malaya force (""Maj-Gen Smith"", unidentified)",,Kluang(?) normally Singapore,,command (no such officer),1941-09,C14110610300@0009,low
+C,東北部馬來軍司令官,North-eastern Malaya force (estimated),C_KELANTANF,Kota Bharu,,command (estimated),1941-09,C14110610300@0009,low
+C,極東空軍司令部,Far East Air Command (AVM Pulford),C_RAF,Seletar,,air command,1941-09,C14110610300@0009,high
+C,香港空軍,Hong Kong air force,,Hong Kong,about 1 squadron,air,1941-09,C14110610300@0009,med
+C,正規軍(陸軍)全馬來,All regular army in Malaya,,Malaya,"total 60,000-70,000 (standing c.8,000 + reinforcements 50,000-60,000): British 11,000; Indian 30,000-35,000; Australian 20,000-25,000 (Aus 8 Div); Malay some",estimate,1941-09,C14110610300@0011-0012,high
+C,正規軍(陸軍)配備,Army dispositions,,Singapore; northern frontier; central Malaya,weight on Singapore and northern frontier; considerable force held back in central Malaya; see 防備要圖,estimate,1941-09,C14110610300@0011-0012,high
+C,正規軍(陸軍)大戰前,Regular army Aug 1939,,Malaya,"5 inf bns (1 Indian), 8 coast btys, 3 AA btys, 4 engr coys, 1 sigs, 1 RASC, 1 MP, 1 med coy, 2 hospitals; total c.8,000[?] (c.1,300[?] Indian)",estimate (pre-war),1939-08,C14110610300@0011-0012,med
+C,「ロイヤル」聯隊第二大隊,2nd Loyal Regt,C_2LOYALS,Gillman Barracks Singapore,,inf bn (1939),1939-08,C14110610300@0011-0012,high
+C,「マンチェスター」聯隊第一大隊,1st Manchester Regt,C_1MANCH,Singapore,,inf bn (1939),1939-08,C14110610300@0011-0012,high
+C,「ゴードンハイランダー」第二大隊,2nd Gordon Highlanders,C_2GORDON,Selarang Barracks,Scots; ex-Gibraltar,inf bn (1939),1939-08,C14110610300@0011-0012,high
+C,「パンジャブ」第二聯隊第一大隊,1st Bn 2nd Punjab Regt (as written),,Taiping,,inf bn (1939),1939-08,C14110610300@0011-0012,med
+C,馬來聯隊,Malay Regiment,C_1MALAY,Port Dickson,"17 Brit offrs, 11 Malay offrs, 11 Brit NCOs, 732 ORs; A-C rifle coys + MG coy",inf bn,1939-08,C14110610300@0011-0012,high
+C,重砲兵第七聯隊,7th Coast Regt RA,C_7COAST,Blakang Mati (W and central Singapore Is.),"5 btys (2 white, 3 native): 25 cm[?] guns 12, 15 cm 4, disappearing guns 9",coast arty,1939-08,C14110610300@0011-0012;C14110610300@0018,med
+C,重砲兵第九聯隊,9th Coast Regt RA,C_9COAST,Changi (E Singapore Is.),"3 white btys; 45 cm[?] 5, 37 cm[?] 2, 24 cm 1, 15 cm 2; 5 offrs+130 Indian ORs",coast arty,1939-08,C14110610300@0011-0012;C14110610300@0018,med
+C,高射砲第三聯隊,3rd AA Regt,C_3AA,Changi; 6 Bty Singapore,,AA,1939-08,C14110610300@0011-0012,high
+C,香港新嘉坡高射砲第一聯隊,1st HKSRA AA Regt,C_1HAA,Changi,,AA (id match uncertain),1939-08,C14110610300@0011-0012,low
+C,高射砲聯隊,AA regiments,C_AADEF,Singapore,about 6 batteries; c.100 AA guns on Singapore Is. (from c.50 searchlights),AA,1941-09,C14110610300@0019;C14110610300@0020,med
+C,地方軍(義勇軍),Volunteer forces total,,Malaya,"c.10,000 (1939) -> c.20,000 (1941); fighting value low",estimate,1941-09,C14110610300@0013-0014,high
+C,海峽植民地義勇軍,SSVF,C_SSVF,Singapore/Penang/Malacca,"4 inf bns (7 rifle + 4 MG coys); 3.7-in guns 4; AA, engrs, armd car section",volunteers,1939-08,C14110610300@0013-0014,high
+C,海峽植民地義勇歩兵第三大隊,3rd Bn SSVF,,Penang & Province Wellesley,,volunteers,1939-08,C14110610300@0013-0014,high
+C,海峽植民地義勇歩兵第四大隊,4th Bn SSVF,,Malacca,,volunteers,1939-08,C14110610300@0013-0014,high
+C,馬來聯邦州義勇軍,FMSVF,C_FMSVF,HQ Kuala Lumpur,"4 inf bns (15 rifle coys, 1 MG coy+3 pls) + 1 indep coy; HQ units 22 offrs 427 others",volunteers,1939-08,C14110610300@0013-0014,high
+C,第一「ペラク」大隊,1st Perak Bn FMSVF,,Ipoh/Telok Anson/Taiping,46 offrs 830 others,volunteers,1939-08,C14110610300@0013-0014,high
+C,第二「セランゴール」大隊,2nd Selangor Bn FMSVF,C_2SEL,Klang/Kuala Lumpur,46 offrs 871 others,volunteers,1939-08,C14110610300@0013-0014,high
+C,第三「ネグリセンビラン」大隊,3rd Negri Sembilan Bn FMSVF,C_3NS,Seremban,35 offrs 646 others,volunteers,1939-08,C14110610300@0013-0014,high
+C,第四「パハン」大隊,4th Pahang Bn FMSVF,,Pahang,22 offrs 412 others,volunteers,1939-08,C14110610300@0013-0014,high
+C,「ジョホール」土侯正規部隊,Johore Military Forces,C_JOHOREMF,Johore,"612 (3 rifle coys, MG pl, 1 bty)",state forces,1939-08,C14110610300@0013-0014,high
+C,「ジョホール」義勇歩兵隊,Johore Volunteer Forces,,Johore,c.400,volunteers,1939-08,C14110610300@0013-0014,high
+C,「ケダア」州義勇兵隊,Kedah Volunteer Force,,HQ Alor Star; coys Sungei Patani & Kulim,bn of 3 coys (1 Eur + 2 Malay pls each),volunteers,1939-08,C14110610300@0013-0014,med
+C,「ケランタン」州義勇歩兵隊,Kelantan Volunteer Infantry,,Kelantan,1 coy,volunteers,1939-08,C14110610300@0013-0014,med
+C,空軍(1939),RAF Far East Aug 1939,C_RAF,Seletar,"36+100 Sqn 24 a/c; 205+230 Sqn 12; FAA; total 51",air,1939-08,C14110610300@0011-0012,med
+C,空軍(1941),RAF Malaya Sep 1941,C_RAF,Singapore mainly,"c.17 sqns, 200+ a/c: bomber 4/48, fighter 4/48, recce 4/48, flying boat 3/18, torpedo 2/24; Seletar 60, Tengah 40, Kallang 20, Sembawang 20; rest north, Penang, central",air,1941-09,C14110610300@0011-0012,high
+C,空軍(增强豫想),RAF expected reinforcement by end 1941,C_RAF,,"+2 bomber, 3 recce, 2 flying-boat sqns",air estimate,1941-12,C14110610300@0011-0012,med
+C,海軍(1941),RN Malaya Sep 1941,,Singapore,"cruisers 4-5, destroyers 5-6, river gunboats 2, minesweepers 7, others 2[?], AA craft 12; total 34-5",navy,1941-09,C14110610300@0011-0012,med
+C,義勇空軍,Malayan Volunteer Air Force,,Kallang,"c.10 a/c (6 Audax + trainers) 1939",volunteers air,1939-08,C14110610300@0013-0014,high
+C,海軍義勇隊,Malayan RNVR,,Singapore,"50 offrs (Eur), 200 ratings (Malay); 1 sloop, 2 fast launches",volunteers navy,1939-08,C14110610300@0013-0014,high
+C,裝甲車輛,Armoured vehicles,,Malaya,"mostly Bren carriers, c.100-odd; a few light/medium tanks recently",equipment,1941-09,C14110610300@0020,med
+C,對戰車火器,Anti-tank weapons,,Malaya,13 mm AT rifles mainly; few 37 mm AT guns recently,equipment,1941-09,C14110610300@0019,med
+C,野戰火砲,Field artillery,,Malaya,"mountain guns, mortars, old field howitzers; <=100 guns Mar-Apr 1941, increasing",equipment,1941-04,C14110610300@0020,med
