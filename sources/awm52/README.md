@@ -1,7 +1,9 @@
 # AWM52: 8th Australian Division war diaries, Malaya, Dec 1941 – Feb 1942 (audit and fetch)
 
-Audit date 2026-12-19. All 45 relevant items are **digitised** and public on www.awm.gov.au. 22 PDFs were
-downloaded (one as a page range) to `cache/uploads/awm52/<unit>/` (git-ignored): **1.49 GB** in total. The
+Audit date 2026-12-19. All 45 relevant items are **digitised** and public on www.awm.gov.au. The first audit
+downloaded 22 PDFs (1.49 GB); the extraction batch of the same day downloaded the other 38 bundled PDFs in full (about
+8.4 GB, including the full 2/15 Fd Regt item in place of the earlier page range), so **every item is now downloaded** to
+`cache/uploads/awm52/<unit>/` (git-ignored) and **every unit is extracted** (see "Extraction status" below). The
 item-by-item list is `catalogue.csv`: AWM control symbol, collection and PDF URLs, pages, size, kind,
 legibility, sampled content and local file.
 
@@ -21,7 +23,46 @@ legibility, sampled content and local file.
 - The newer PDFs have small page boxes. Render them with `pdftoppm -scale-to 1400` or larger, not `-r 100`.
 - No requests were refused. User-Agent was generic, with 2 s between requests.
 
-## Coverage matrix
+## Extraction status (2026-12-19)
+
+Every unit below has its own folder with `README.md` (sections (a) day-by-day, (b) cross-checks, further sections, open points),
+`transcript.md`, `page_map.csv` (every page of every item), `events.csv`, `strengths.csv` and stand proposals (`STANDS_NOTES.md`,
+or README section (d) for 2/30 Bn). Extra tables: `engagements.csv` (gun/tank/MG actions), `itinerary.csv` (HQ moves),
+`fire_tasks.csv` and `ammunition.csv` (artillery), `demolitions.csv` (engineers), `logistics.csv` (AASC/MT), `lessons.md` (8 Div GS).
+All stand proposals have been applied to `analysis/stands/stands.csv` (one `CHANGELOG_awm52_<tag>.md` per unit; stands v0.3-v0.23).
+**Provenance:** almost every Jan-Feb text is a reconstruction written in captivity or soon after (records destroyed); contemporary
+Jan-Feb records are the exception (2/26 Bn log to 31 Jan, 60 Bty 2/10 Fd Jan log, HQ RAA Jan notes pp.174-229, 2/3 Res MT Coy).
+Each README says which pages are which. `[?]`/`[illeg]` counts below are those in `transcript.md`.
+
+| Unit (folder) | Cite tag | Items (pp) | Pages mapped | Transcribed in full | Contemporary? | [?] / [illeg] |
+|---|---|---|---|---|---|---|
+| 2/29 Bn (`2-29Bn`) | awm52-2-29 | 8/3/29/7 (147) | 147 | Dec log; Jan-Feb log; CO's comments | Dec yes; Jan-Feb from memory (Apr 42) | 25 / 6 |
+| 2/30 Bn (`2-30Bn`) | awm52-2-30 | 8/3/30/7-11 | (in README) | Jan-Feb log, Narratives 1-4 | Log near-contemporary; narratives later | 16 / 0 |
+| 2/4 A-Tk Regt (`2-4ATkRegt`) | awm52:4/4/4/12 | 4/4/4/12 (164) | 164 | Dec-Feb diary and App C | Fair copy | 4 / 1 |
+| 2/19 Bn (`2-19Bn`) | awm52-2-19 | 8/3/19/5-9 (1,075) | 254 + 821 (messages index) | Jan-Feb C.2118, appendices, citations | Written up after 13 Feb; Dec contemporary; messages Dec 41 only | 69 / 8 |
+| 2/26 Bn (`2-26Bn`) | awm52-2-26 | 8/3/26/7 (184) | 184 | Jan log, Narratives 1-5, Feb log | Nov-Jan yes; Feb typed at Changi | 8 / 1 |
+| 2/18 Bn (`2-18Bn`) | awm52-2-18 | 8/3/18/12-14 (207) | 207 | Jan-Feb narrative; Op Order No.1 | Jan-Feb reconstruction | 56 / 11 |
+| 2/20 Bn (`2-20Bn`) | awm52-2-20 | 8/3/20/10-11 (229) | 229 | Jan Versions A/B, Endau Force, Feb narrative; Dec log | Jan-Feb Changi; Oct-Dec yes | 12 / 1 |
+| HQ 27 Bde (`HQ27Bde`) | awm52-27bde | 8/2/27/11-13 (349) | 349 | Log 14 Jan-15 Feb, Gordons extracts, App C | Jan fair copy; Feb reconstruction | 12 / 3 |
+| HQ 22 Bde (`HQ22Bde`) | awm52-22bde | 8/2/22/9 (173) | 173 | Jan-Feb log, X Bn App A, Taylor App B, casualty returns | Fair copy at Changi | 33 / 4 |
+| 2/4 MG Bn (`2-4MGBn`) | awm52-2-4mg | 8/5/4/8 (47) | 47 | Whole diary | Reconstruction from memory | 3 / 5 |
+| HQ 8 Div GS (`HQ8DivGS`) | awm52-8divgs | 1/5/17/4-5 (206) | 206 | Jan-Feb log, App B-C; all "Notes and reports" (lessons.md) | Reconstruction (original burnt 15 Feb) | 94 / 46 |
+| 2/10 Fd Regt (`2-10FdRegt`) | awm52-2-10fd | 4/2/10/6-7 (196) | 196 | Jan-Feb typescripts, 60 Bty log, position tables | Typescripts 29 Mar 42; 60 Bty log yes | 51 / 10 |
+| 2/15 Fd Regt (`2-15FdRegt`) | awm52-2-15fd | 4/2/15/4 (215) | 215 | Regimental narrative, battery diaries, appendices | Captivity reconstruction | 31 / 54 |
+| HQ RAA (`HQRAA`) | awm52-raa | 4/1/15/3-5 (654) | 654 | Jan log (artillery), Jan notes, Feb log, App B, E | Changi reconstruction; Jan notes yes | 82 / 6 |
+| HQ RAE (`HQRAE`) | awm52-rae | 5/5/12/5-6 (168) | 168 | Jan-Feb | Reconstruction; Dec yes | 8 / 3 |
+| 2/12 Fd Coy (`2-12FdCoy`) | awm52-2-12fdcoy | 5/13/12/5-6 (199) | 199 | Jan-Feb (51 demolitions) | Captivity fair copy | 6 / 2 |
+| 2/10 Fd Coy (`2-10FdCoy`) | awm52-2-10fdcoy | 5/13/10/4 (57) | 57 | All but nominal rolls (43 demolitions) | Reconstruction (Selarang) | 14 / 4 |
+| HQ 8 Div AASC (`HQ8DivAASC`) | awm52-aasc | 10/2/23/5-7 (134) | 134 | Jan-Feb; Dec logs and supply papers | Jan-Feb fair copy ~Apr 42 | 10 / 1 |
+| 2/3 Res MT Coy (`2-3ResMTCoy`) | awm52-2-3mt | 10/11/3/3-4 (150) | 150 | Jan; Dec III Corps lifts | Yes | 8 / 1 |
+| Admin HQ AIF Malaya (`AdminHQAIFMalaya`) | awm52-adminhq | 1/5/19/7-8 (484) | 484 | Dec supply entries; 16-19 Feb | Dec yes; no Jan or 1-15 Feb item | 6 / 1 |
+| 8 Div Amn Sub Park (`8DivAmmSubPark`) | awm52-asp | 10/32/28/3-4 (509) | 509 | Malaya Jan-Feb (two reconstructions) | C Section was in Australia; Jan original lost | 5 / 3 |
+
+**Gaps that remain:** no AWM52 item exists for the 8 Div AASC sub-units (supply column, petrol, ammunition and brigade companies)
+after mid-1941; Admin HQ has no January or 1-15 Feb item; 2/3 Res MT Coy has no February item. Cross-unit syntheses live in
+`analysis/stands/STANDS.md`, `docs/design/rule-ledger.md` and `docs/design/logistics-evidence.md`.
+
+## Coverage matrix (audit, before the extraction batch)
 
 D = downloaded, A = digitised online but not downloaded (size or priority), – = no item exists in AWM52.
 
@@ -96,9 +137,7 @@ or in Australia (2/19, 2/18, 2/20, and part of 2/30), not contemporary daily log
    `HQ8DivGS/RCDIG1022707.pdf`: the brigade and division timeline from Gemas to the Causeway, and the 10 Feb
    Western Area/Kranji line. These are the frame for the **Singapore summary** (`sources/jacar/singapore_summary/`).
 
-## Suggested next pulls (not downloaded)
+## Further pulls
 
-- HQ RAA 8 Div Jan–Feb (C2658988, 1.52 GB): fetch a page range of `large/` JPEGs after probing with `screen/` images.
-- 2/10 Fd Regt Jan–Feb (C2659369, 275 MB), HQ RAE Jan–Feb (C2712137, 48 MB), HQ 22 Bde (C1366261, 43 MB).
-- The Dec pages of 2/3 Res MT Coy Oct–Dec (C2874061) and 2/12 Fd Coy Aug–Dec (C2712996), as page ranges.
+- All AWM52 items in `catalogue.csv` are now downloaded and extracted.
 - AWM54 written records and the AWM Transcribe project, for transcriptions of these diaries. Not checked.
