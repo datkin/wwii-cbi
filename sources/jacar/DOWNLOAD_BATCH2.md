@@ -1,7 +1,7 @@
 # JACAR batch 2: battle summaries and maps
 
 Download each item, including all of its sub-items, as PDFs. Name each file by its reference code, as in batch 1.
-For any code, the link `https://www.jacar.archives.go.jp/aj/meta/listPhoto?LANG=default&REFCODE=<code>` should open the item; if it does not, paste the code into the JACAR search box.
+To find an item, search JACAR for its code. (A guessed `listPhoto?REFCODE=` link returns 404.) PDF links follow the pattern `https://www.jacar.archives.go.jp/content/item/aj12/<folder id>/raw/<code>.<file id>.<reel>.<reel>_<image>_01.pdf`. The folder id, file id and image number cannot be worked out from the code. If you paste the PDF links, the session can fetch them, because this host is reachable from here.
 
 ## A. Battle summaries (戦闘経過概要); these become calibration rows in the stands table
 
