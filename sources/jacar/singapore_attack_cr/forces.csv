@@ -1,0 +1,22 @@
+side,unit,strength_or_equipment,role,date,page,conf
+J,J_114INF,"114i (Col Kohisa 小久[?]): I, II, III Bns, regimental-gun coy, AT coy, signal coy; Left Wing of 18 Div for the crossing",Left Wing,1942-02-07,jacar:C14110616400@0587-0594,h
+J,J_114INF,"III/114i (Maj Kamemoto 亀本) less 11 Coy (attached to II Bn); 9, 10 Coys, 3 MG Coy, bn-gun platoon; 12 Coy detached during the move",Left Wing reserve for the crossing; then the battalion of this report,1942-02-07,jacar:C14110616400@0578;jacar:C14110616400@0592;jacar:C14110616400@0594,h
+J,J_114INF,"III/114i for 9 Feb: less 11 Coy; + 1 pl 12th Indep AT Coy; main body of 114i regimental-gun coy",crossing fight Pt 140,1942-02-09,jacar:C14110616400@0560,h
+J,J_114INF,"III/114i for 10 Feb: + 5th Indep AT Coy; 2 Coy 12 Engr Regt (less 3 Pl); 1 pl regimental guns; part of regimental wireless",Pt 85 Jurong Rd,1942-02-10,jacar:C14110616400@0561,h
+J,J_114INF,"III/114i (less 12 Coy) for 11 Feb: + 5th Indep AT Coy; 2/12 Engr (less 3 Pl); part regt signals",Pt 145[?]/45 SW of Bukit Timah,1942-02-11,jacar:C14110616400@0562,h
+J,J_114INF,"III/114i (less 11 Coy) for 12 Feb: + main body regimental-gun coy; 2/12 Engr (less 3 Pl); 1 wire section regt signals",Pt 200 SE of Reformatory School,1942-02-12,jacar:C14110616400@0563,h
+J,J_114INF,III/114i for 15 Feb: + 5th Indep AT Coy; 2/12 Engr (less 3 Pl),Pt 135 NW of Empire Dock,1942-02-15,jacar:C14110616400@0564,h
+J,J_114INF,"Right first line: II/114i (less 6 Coy, + 11 Coy), 1 AT pl, 4 Type-6 + 1 Type-5 radios, 2 Engr Coy less 2 pl",assault crossing E of Pt 52 to Pts 105 and 150,1942-02-07,jacar:C14110616400@0589;jacar:C14110616400@0592-0593,h
+J,J_114INF,"Left first line: 1 Coy (I/114i), 1 Type-5 radio, 1 engr section",assault crossing E of Pt 90 to Pt 140,1942-02-07,jacar:C14110616400@0589;jacar:C14110616400@0593,h
+J,J_114INF,"Second-line attack unit: I/114i less 1 Coy, 3 Type-6 radios, 1 engr pl less 1 section",land after right first line; to W of Tengah airfield,1942-02-07,jacar:C14110616400@0590;jacar:C14110616400@0593,h
+J,J_18DIV,"Crossing-cover unit: 4th Bty 18th Mountain Artillery Regt (Lt Takahashi) + 114i regimental-gun coy, between Pts 70 and 90",crossing cover,1942-02-07,jacar:C14110616400@0590;jacar:C14110616400@0593,h
+J,J_18DIV,"Division artillery: main body ~7 km W of 'Tsuri-an'[?], part near 'Botteri'[?]; one bn of Army artillery on counter-battery from early X day; fire planned 12:00 Tokyo",artillery,1942-02-07,jacar:C14110616400@0591-0592,m
+J,J_18DIV,"Air: 75th Air Regiment (飛行第七十五戦隊) and 71st Independent Air Company in direct support of the division",air support,1942-02-07,jacar:C14110616400@0587,h
+J,J_18DIV,"Echelons of 114i for the motor move 26-31 Jan: 1st (part RHQ, part heavy weapons, lorries), 2nd (Maj Bise: RHQ, I Bn less 4 Coy, regt guns, AT coy, signal coy), 3rd (Maj Sumukai[?]: II Bn less 6 Coy), 4th (Maj Kamemoto: III Bn less 12 Coy)",move,1942-01-31,jacar:C14110616400@0577-0578,h
+C,C_MALAYA,"British army ~70,000 on Singapore island",garrison (J estimate),1942-02,jacar:C14110616400@0557,m
+C,C_22AUSBDE,"~5,000 British/Australian/Indian in the defences at the battalion's landing area 9 km SW of the causeway; torchkas, continuous position belt, mobile counter-attack",beach defence (J estimate),1942-02-08,jacar:C14110616400@0557-0558,m
+C,C_22AUSBDE,"~400 British/Australian/Indian with several mountain guns",at Pt 140 (J estimate),1942-02-09,jacar:C14110616400@0560,m
+C,,"~1,000 British/Australian/Indian with mountain guns and many HMG/LMG",at Pt 85 Jurong Rd (J estimate),1942-02-10,jacar:C14110616400@0561,m
+C,,"~700 British/Australian with field/mountain guns and mortars",at Pt 145[?]/45 SW of Bukit Timah (J estimate),1942-02-11,jacar:C14110616400@0562,m
+C,,"~1,000 British/Australian with tens of field/mountain guns, several heavy guns, some AT guns; counter-attack mostly Australian",at Pt 200 SE of Reformatory School (J estimate),1942-02-12,jacar:C14110616400@0563;jacar:C14110616400@0565,m
+C,,"~200 British with mountain guns and AT guns",at Pt 135 NW of Empire Dock (J estimate),1942-02-15,jacar:C14110616400@0564,m

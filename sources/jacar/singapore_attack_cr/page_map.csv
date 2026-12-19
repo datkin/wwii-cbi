@@ -1,0 +1,230 @@
+ref,pdf_page,frame,date,type,legibility,summary_en
+C14110616200,1,0552,,cover,good handwritten,"Archive folder cover: 新嘉坡攻略作戦戦闘詳報, 歩兵第百十四聯隊第三大隊 (III/114i), 1-15 Feb 1942; NIDS library, received 23 May 1956"
+C14110616200,2,0553,,provenance,illegible,"Provenance sheet, redacted (black)"
+C14110616200,3,0554,,title,good handwritten,"Title sheet: (小松史料) donor note 31.5.23, 新嘉坡攻略作戦戦闘詳報, 戦史室 stamp"
+C14110616300,1,0555,1942-02-01/15,title,good handwritten,"Report title page: Singapore capture operation combat report, III/114i, 1-15 Feb 1942"
+C14110616400,1,0556,,title,good handwritten,Part title: 戦闘前ニ於ケル彼我ノ形勢 (situation before the fighting)
+C14110616400,2,0557,1942-01-31,narrative,fair handwritten,"Part 1: strategic situation; Singapore ~70,000 British; defences at Pts 10[?]/105 9 km SW of causeway"
+C14110616400,3,0558,1941-10-12/1942-01-22,narrative,good handwritten,"Part 1: enemy at landing area ~5,000 BAI; battalion history Tamsui-Beizha-Humen-Cam Ranh-Singora (landed 22 Jan)"
+C14110616400,4,0559,1942-01-31/02-08,narrative,good handwritten,Part 1: detrained Ayer Hitam 31 Jan; concentrated E of Pt 153 6 Feb; to crossing point night 8 Feb
+C14110616400,5,0560,1942-02-09,narrative,good handwritten,"Part 2: forces engaged, (1) strait crossing, Pt 140: enemy ~400, 82 dead; own III/114 less 11 Coy + attachments (Maj Kamemoto)"
+C14110616400,6,0561,1942-02-10,narrative,good handwritten,"Part 2: (2) Bukit Timah, Pt 85 (Jurong Rd 12-mile post): enemy ~1,000, 218 dead; own III/114 + 5 Indep AT Coy + 2/12 Engr"
+C14110616400,7,0562,1942-02-11/12,narrative,good handwritten,"Part 2: Pt 145[?]/45 SW of Bukit Timah: enemy ~700, 102 dead; Pt 200 SE of Reformatory School heading"
+C14110616400,8,0563,1942-02-12/15,narrative,good handwritten,"Part 2: Pt 200: enemy ~1,000 with tens of guns, 214 dead; Pt 135 3 km NW of Empire Dock heading"
+C14110616400,9,0564,1942-02-15,narrative,good handwritten,"Part 2: Pt 135: enemy ~200, 13 dead; enemy commanders unknown"
+C14110616400,10,0565,,narrative,good handwritten,"Part 2: enemy quality: British, Australian (stubborn; Pt 200 counter-attack mostly Australian), Indian"
+C14110616400,11,0566,,narrative,fair handwritten,"Part 2: enemy quality cont. (Indians; motley army, weak cohesion); organisation and tactics heading"
+C14110616400,12,0567,,narrative,good handwritten,"Part 2: enemy tactics: fire-reliance, prepared artillery fire zones, no combined arms; mortars effective"
+C14110616400,13,0568,,narrative,good handwritten,"Part 2: enemy tactics: avoid close combat, skilful snipers; immediate counter-attacks with close artillery support"
+C14110616400,14,0569,,narrative,good handwritten,Part 2: special equipment: none notable; many guns; anti-gas equipment prepared
+C14110616400,15,0570,1942-02,narrative,good handwritten,"Part 3: weather (dry, >90F, few squalls; water scarce; glare) and terrain heading"
+C14110616400,16,0571,1942-02,narrative,good handwritten,"Part 3: terrain: rubber, no jungle on island; south-coast ridge with ferns; no obstructing streams; roads"
+C14110616400,17,0572,1942-02,narrative,good handwritten,Part 3: roads registered by enemy artillery; inhabitants: Chinese aiding enemy
+C14110616400,18,0573,1942-02,narrative,good handwritten,Part 3: inhabitants cont.: Indians and Malays pro-Japanese but opportunist
+C14110616400,19,0574,1941-11-15/1942-01-22,narrative,good handwritten,"Part 4 (15 Nov-7 Feb): training at Beizha; Humen 2 Jan, Cam Ranh 10-20 Jan, Singora 22 Jan"
+C14110616400,20,0575,1942-01-23/31,order,good handwritten,Concentration at Singora airfield 23 Jan; motor move 26 Jan as 4th echelon; Ayer Hitam 31 Jan 15:20; 114i order Ko 35 begins
+C14110616400,21,0576,1942-01-31,order,good handwritten,114i order Ko 35 cont.: concentrate S of Kulai via Simpang Renggam; half ration extra; Col Kohisa
+C14110616400,22,0577,1942-01-31,order,good handwritten,"Annex to Ko 35: echelon organisation (1st, 2nd echelons)"
+C14110616400,23,0578,1942-01-31,order,good handwritten,"Echelons 3-4; battalion order Kame 15 (16:00, Ayer Hitam): echelon dissolved, de-bus at Simpang Renggam"
+C14110616400,24,0579,1942-01-31,order,good handwritten,Kame 15 cont.; battalion order Kame 16 (16:30) begins
+C14110616400,25,0580,1942-01-31,order,good handwritten,"Kame 16: march order, departure 20:30; MG and bn-gun platoon by motor"
+C14110616400,26,0581,1942-01-31/02-02,order,good handwritten,"Kame 16 cont. (meals, billeting); concentration S of Kulai completed 2 Feb"
+C14110616400,27,0582,1942-02-04,order,good handwritten,114i order Ko 41 (4 Feb): move to grouped village 1 km N of Pt 151 on 5 Feb; echelons
+C14110616400,28,0583,1942-02-04,order,good handwritten,"Ko 41 cont.: departure times, baggage guards, billeting; Col Kohisa"
+C14110616400,29,0584,1942-02-04,order,good handwritten,Battalion order Kame 21: III Bn as 3rd echelon depart 11:00 5 Feb
+C14110616400,30,0585,1942-02-04,order,good handwritten,Kame 21 cont.; detailed instructions (cash box escort etc.)
+C14110616400,31,0586,1942-02-05/06,order,good handwritten,Detailed instructions cont.; concentration completed 06:00 6 Feb
+C14110616400,32,0587,1942-02-07,order,fair handwritten,Left Wing attack order 114i Ko 45 (7 Feb 09:00): division crossing at X day Y hour; 75th Air Regt and 71 Indep Air Coy cooperate
+C14110616400,33,0588,1942-02-07,order,fair handwritten,"Ko 45 cont.: objectives Pts 150, 105; right wing; 5/18 Div boundary (Sarimbun river mouth - W end Tengah airfield)"
+C14110616400,34,0589,1942-02-07,order,good handwritten,Ko 45 cont.: inter-wing boundary; right first-line bn and left first-line coy tasks
+C14110616400,35,0590,1942-02-07,order,good handwritten,"Ko 45 cont.: crossing-cover unit, second line, reserve, regimental troops"
+C14110616400,36,0591,1942-02-07,order,fair handwritten,Ko 45 cont.: artillery positions and tasks; fire planned 12:00
+C14110616400,37,0592,1942-02-07,order,good handwritten,Ko 45 cont.: army artillery bn; signals; password 山/川; task organisation begins
+C14110616400,38,0593,1942-02-07,order,good handwritten,Ko 45 task organisation cont.: left first line = 1st Coy; crossing cover; second-line attack unit = I Bn
+C14110616400,39,0594,1942-02-07,order,good handwritten,Task organisation: reserve = III Bn (less 11 Coy); battalion order Kame 23 (13:00) begins
+C14110616400,40,0595,1942-02-07,order,good handwritten,Kame 23 cont.: III Bn as reserve to cross after second line from E of Pt 52 night 8 Feb
+C14110616400,41,0596,1942-02-06,map,fair handwritten,"Sketch map (A3): enemy situation on the division front 6 Feb, 1/25,000, Kiku intelligence report 2"
+C14110616400,42,0597,1942-02-07,table,fair handwritten,Annex 1 Left Wing crossing order by wave; Annex 2 brevity signal code
+C14110616400,43,0598,1942-02,sketch,fair handwritten,"Panorama: enemy positions S of ""Perpat"" river mouth, recon unit front"
+C14110616400,44,0599,1942-02,sketch,fair handwritten,Panorama: enemy situation near Pt 105 across the Johore Strait from OPs at Pts 90 and 52
+C14110616500,1,0600,1942-02-08/09,title,good handwritten,"Chapter title: 各期ニ於ケル戦闘経過概要, ジョホール水道渡河戦闘 (一四〇高地附近戦闘) 二月九日"
+C14110616500,2,0601,1942-02-08/09,title,not yet assessed,Note page: 前章並陣中日誌参照 (see previous chapter and field diary) for the preparation period
+C14110616500,3,0602,1942-02-08/09,narrative,not yet assessed,Narrative/orders of the day (not yet transcribed)
+C14110616500,4,0603,1942-02-08/09,narrative,not yet assessed,Narrative/orders of the day (not yet transcribed)
+C14110616500,5,0604,1942-02-08/09,narrative,not yet assessed,Narrative/orders of the day (not yet transcribed)
+C14110616500,6,0605,1942-02-08/09,narrative,not yet assessed,Narrative/orders of the day (not yet transcribed)
+C14110616500,7,0606,1942-02-08/09,narrative,not yet assessed,Narrative/orders of the day (not yet transcribed)
+C14110616500,8,0607,1942-02-08/09,narrative,not yet assessed,Narrative/orders of the day (not yet transcribed)
+C14110616500,9,0608,1942-02-08/09,narrative,not yet assessed,Narrative/orders of the day (not yet transcribed)
+C14110616500,10,0609,1942-02-08/09,narrative,not yet assessed,Narrative/orders of the day (not yet transcribed)
+C14110616500,11,0610,1942-02-08/09,narrative,not yet assessed,Narrative/orders of the day (not yet transcribed)
+C14110616500,12,0611,1942-02-08/09,narrative,not yet assessed,Narrative/orders of the day (not yet transcribed)
+C14110616500,13,0612,1942-02-08/09,narrative,not yet assessed,Narrative/orders of the day (not yet transcribed)
+C14110616500,14,0613,1942-02-08/09,narrative,not yet assessed,Narrative/orders of the day (not yet transcribed)
+C14110616500,15,0614,1942-02-08/09,narrative,not yet assessed,Narrative/orders of the day (not yet transcribed)
+C14110616500,16,0615,1942-02-08/09,narrative,not yet assessed,Narrative/orders of the day (not yet transcribed)
+C14110616500,17,0616,1942-02-08/09,narrative,not yet assessed,Narrative/orders of the day (not yet transcribed)
+C14110616500,18,0617,1942-02-08/09,narrative,not yet assessed,Narrative/orders of the day (not yet transcribed)
+C14110616500,19,0618,1942-02-08/09,narrative,not yet assessed,Narrative/orders of the day (not yet transcribed)
+C14110616500,20,0619,1942-02-08/09,narrative,not yet assessed,Narrative/orders of the day (not yet transcribed)
+C14110616500,21,0620,1942-02-08/09,narrative,not yet assessed,Narrative/orders of the day (not yet transcribed)
+C14110616500,22,0621,1942-02-08/09,narrative,not yet assessed,Narrative/orders of the day (not yet transcribed)
+C14110616500,23,0622,1942-02-08/09,narrative,not yet assessed,Narrative/orders of the day (not yet transcribed)
+C14110616500,24,0623,1942-02-08/09,narrative,not yet assessed,Narrative/orders of the day (not yet transcribed)
+C14110616500,25,0624,1942-02-08/09,narrative,not yet assessed,End of chapter: closing note and reference to annexed tables (not yet transcribed)
+C14110616500,26,0625,1942-02-08/09,map,not yet assessed,Sketch map of the action (not yet transcribed)
+C14110616500,27,0626,1942-02-08/09,table,not yet assessed,Annex table (personnel/losses/ammunition?; not yet transcribed)
+C14110616500,28,0627,1942-02-08/09,table,not yet assessed,Annex table (personnel/losses/ammunition?; not yet transcribed)
+C14110616500,29,0628,1942-02-08/09,table,not yet assessed,Annex table (personnel/losses/ammunition?; not yet transcribed)
+C14110616500,30,0629,1942-02-08/09,table,not yet assessed,Annex table (personnel/losses/ammunition?; not yet transcribed)
+C14110616600,1,0630,1942-02-10,title,good handwritten,Chapter title: ブキテマ附近戦闘 (一)八五高地(Jurong道十二哩道標東方二八〇米)附近戦闘 二月十日
+C14110616600,2,0631,1942-02-10,narrative,not yet assessed,Narrative/orders of the day (not yet transcribed)
+C14110616600,3,0632,1942-02-10,narrative,not yet assessed,Narrative/orders of the day (not yet transcribed)
+C14110616600,4,0633,1942-02-10,narrative,not yet assessed,Narrative/orders of the day (not yet transcribed)
+C14110616600,5,0634,1942-02-10,narrative,not yet assessed,Narrative/orders of the day (not yet transcribed)
+C14110616600,6,0635,1942-02-10,narrative,not yet assessed,Narrative/orders of the day (not yet transcribed)
+C14110616600,7,0636,1942-02-10,narrative,not yet assessed,Narrative/orders of the day (not yet transcribed)
+C14110616600,8,0637,1942-02-10,narrative,not yet assessed,Narrative/orders of the day (not yet transcribed)
+C14110616600,9,0638,1942-02-10,narrative,not yet assessed,Narrative/orders of the day (not yet transcribed)
+C14110616600,10,0639,1942-02-10,narrative,not yet assessed,Narrative/orders of the day (not yet transcribed)
+C14110616600,11,0640,1942-02-10,narrative,not yet assessed,Narrative/orders of the day (not yet transcribed)
+C14110616600,12,0641,1942-02-10,narrative,not yet assessed,Narrative/orders of the day (not yet transcribed)
+C14110616600,13,0642,1942-02-10,narrative,not yet assessed,Narrative/orders of the day (not yet transcribed)
+C14110616600,14,0643,1942-02-10,narrative,not yet assessed,Narrative/orders of the day (not yet transcribed)
+C14110616600,15,0644,1942-02-10,narrative,not yet assessed,Narrative/orders of the day (not yet transcribed)
+C14110616600,16,0645,1942-02-10,narrative,not yet assessed,Narrative/orders of the day (not yet transcribed)
+C14110616600,17,0646,1942-02-10,narrative,not yet assessed,Narrative/orders of the day (not yet transcribed)
+C14110616600,18,0647,1942-02-10,narrative,not yet assessed,Narrative/orders of the day (not yet transcribed)
+C14110616600,19,0648,1942-02-10,narrative,not yet assessed,Narrative/orders of the day (not yet transcribed)
+C14110616600,20,0649,1942-02-10,narrative,not yet assessed,Narrative/orders of the day (not yet transcribed)
+C14110616600,21,0650,1942-02-10,narrative,not yet assessed,Narrative/orders of the day (not yet transcribed)
+C14110616600,22,0651,1942-02-10,narrative,not yet assessed,Narrative/orders of the day (not yet transcribed)
+C14110616600,23,0652,1942-02-10,narrative,not yet assessed,Narrative/orders of the day (not yet transcribed)
+C14110616600,24,0653,1942-02-10,narrative,not yet assessed,Narrative/orders of the day (not yet transcribed)
+C14110616600,25,0654,1942-02-10,narrative,not yet assessed,Narrative/orders of the day (not yet transcribed)
+C14110616600,26,0655,1942-02-10,narrative,not yet assessed,Narrative/orders of the day (not yet transcribed)
+C14110616600,27,0656,1942-02-10,narrative,not yet assessed,Narrative/orders of the day (not yet transcribed)
+C14110616600,28,0657,1942-02-10,narrative,not yet assessed,Narrative/orders of the day (not yet transcribed)
+C14110616600,29,0658,1942-02-10,narrative,not yet assessed,Narrative/orders of the day (not yet transcribed)
+C14110616600,30,0659,1942-02-10,narrative,not yet assessed,Narrative/orders of the day (not yet transcribed)
+C14110616600,31,0660,1942-02-10,narrative,not yet assessed,Narrative/orders of the day (not yet transcribed)
+C14110616600,32,,1942-02-10,slip,good typeset,Split-filming target sheet (分割撮影ターゲット): next item filmed in 2 parts (A3+)
+C14110616600,33,0661,1942-02-10,map,not yet assessed,"Sketch map of the action, filmed in two halves (not yet transcribed)"
+C14110616600,34,0662,1942-02-10,map,not yet assessed,"Sketch map of the action, filmed in two halves (not yet transcribed)"
+C14110616600,35,0663,1942-02-10,table,not yet assessed,Annex table (personnel/losses/ammunition?; not yet transcribed)
+C14110616600,36,0664,1942-02-10,table,not yet assessed,Annex table (personnel/losses/ammunition?; not yet transcribed)
+C14110616600,37,0665,1942-02-10,table,not yet assessed,Annex table (personnel/losses/ammunition?; not yet transcribed)
+C14110616600,38,0666,1942-02-10,table,not yet assessed,Annex table (personnel/losses/ammunition?; not yet transcribed)
+C14110616700,1,0667,1942-02-11,title,good handwritten,Chapter title: (二)四五高地附近(ブキテマ西南方)戦闘 二月十一日
+C14110616700,2,0668,1942-02-11,narrative,not yet assessed,Narrative/orders of the day (not yet transcribed)
+C14110616700,3,0669,1942-02-11,narrative,not yet assessed,Narrative/orders of the day (not yet transcribed)
+C14110616700,4,0670,1942-02-11,narrative,not yet assessed,Narrative/orders of the day (not yet transcribed)
+C14110616700,5,0671,1942-02-11,narrative,not yet assessed,Narrative/orders of the day (not yet transcribed)
+C14110616700,6,0672,1942-02-11,narrative,not yet assessed,Narrative/orders of the day (not yet transcribed)
+C14110616700,7,0673,1942-02-11,narrative,not yet assessed,Narrative/orders of the day (not yet transcribed)
+C14110616700,8,0674,1942-02-11,narrative,not yet assessed,Narrative/orders of the day (not yet transcribed)
+C14110616700,9,0675,1942-02-11,narrative,not yet assessed,Narrative/orders of the day (not yet transcribed)
+C14110616700,10,0676,1942-02-11,narrative,not yet assessed,Narrative/orders of the day (not yet transcribed)
+C14110616700,11,0677,1942-02-11,narrative,not yet assessed,Narrative/orders of the day (not yet transcribed)
+C14110616700,12,0678,1942-02-11,narrative,not yet assessed,Narrative/orders of the day (not yet transcribed)
+C14110616700,13,0679,1942-02-11,narrative,not yet assessed,Narrative/orders of the day (not yet transcribed)
+C14110616700,14,0680,1942-02-11,narrative,not yet assessed,Narrative/orders of the day (not yet transcribed)
+C14110616700,15,0681,1942-02-11,narrative,not yet assessed,Narrative/orders of the day (not yet transcribed)
+C14110616700,16,0682,1942-02-11,narrative,not yet assessed,Narrative/orders of the day (not yet transcribed)
+C14110616700,17,0683,1942-02-11,narrative,not yet assessed,Narrative/orders of the day (not yet transcribed)
+C14110616700,18,0684,1942-02-11,narrative,not yet assessed,Narrative/orders of the day (not yet transcribed)
+C14110616700,19,0685,1942-02-11,narrative,not yet assessed,Narrative/orders of the day (not yet transcribed)
+C14110616700,20,0686,1942-02-11,narrative,not yet assessed,Narrative/orders of the day (not yet transcribed)
+C14110616700,21,0687,1942-02-11,narrative,not yet assessed,Narrative/orders of the day (not yet transcribed)
+C14110616700,22,0688,1942-02-11,map,not yet assessed,Sketch map of the action (not yet transcribed)
+C14110616700,23,0689,1942-02-11,table,not yet assessed,Annex table (personnel/losses/ammunition?; not yet transcribed)
+C14110616700,24,0690,1942-02-11,table,not yet assessed,Annex table (personnel/losses/ammunition?; not yet transcribed)
+C14110616700,25,0691,1942-02-11,table,not yet assessed,Annex table (personnel/losses/ammunition?; not yet transcribed)
+C14110616700,26,0692,1942-02-11,table,not yet assessed,Annex table (personnel/losses/ammunition?; not yet transcribed)
+C14110616800,1,0693,1942-02-12,title,good handwritten,Chapter title: 新嘉坡西方要塞攻略戦闘 (一)二〇〇高地附近(Reformatory School東南五百米)戦闘 二月十二日
+C14110616800,2,0694,1942-02-12,narrative,not yet assessed,Narrative/orders of the day (not yet transcribed)
+C14110616800,3,0695,1942-02-12,narrative,not yet assessed,Narrative/orders of the day (not yet transcribed)
+C14110616800,4,0696,1942-02-12,narrative,not yet assessed,Narrative/orders of the day (not yet transcribed)
+C14110616800,5,0697,1942-02-12,narrative,not yet assessed,Narrative/orders of the day (not yet transcribed)
+C14110616800,6,0698,1942-02-12,narrative,not yet assessed,Narrative/orders of the day (not yet transcribed)
+C14110616800,7,0699,1942-02-12,narrative,not yet assessed,Narrative/orders of the day (not yet transcribed)
+C14110616800,8,0700,1942-02-12,narrative,not yet assessed,Narrative/orders of the day (not yet transcribed)
+C14110616800,9,0701,1942-02-12,narrative,not yet assessed,Narrative/orders of the day (not yet transcribed)
+C14110616800,10,0702,1942-02-12,narrative,not yet assessed,Narrative/orders of the day (not yet transcribed)
+C14110616800,11,0703,1942-02-12,narrative,not yet assessed,Narrative/orders of the day (not yet transcribed)
+C14110616800,12,0704,1942-02-12,narrative,not yet assessed,Narrative/orders of the day (not yet transcribed)
+C14110616800,13,0705,1942-02-12,narrative,not yet assessed,Narrative/orders of the day (not yet transcribed)
+C14110616800,14,0706,1942-02-12,narrative,not yet assessed,Narrative/orders of the day (not yet transcribed)
+C14110616800,15,0707,1942-02-12,narrative,not yet assessed,Narrative/orders of the day (not yet transcribed)
+C14110616800,16,0708,1942-02-12,narrative,not yet assessed,Narrative/orders of the day (not yet transcribed)
+C14110616800,17,0709,1942-02-12,narrative,not yet assessed,Narrative/orders of the day (not yet transcribed)
+C14110616800,18,0710,1942-02-12,narrative,not yet assessed,Narrative/orders of the day (not yet transcribed)
+C14110616800,19,0711,1942-02-12,narrative,not yet assessed,Narrative/orders of the day (not yet transcribed)
+C14110616800,20,0712,1942-02-12,narrative,not yet assessed,Narrative/orders of the day (not yet transcribed)
+C14110616800,21,0713,1942-02-12,narrative,not yet assessed,Narrative/orders of the day (not yet transcribed)
+C14110616800,22,0714,1942-02-12,narrative,not yet assessed,Narrative/orders of the day (not yet transcribed)
+C14110616800,23,0715,1942-02-12,narrative,not yet assessed,Narrative/orders of the day (not yet transcribed)
+C14110616800,24,0716,1942-02-12,narrative,not yet assessed,Narrative/orders of the day (not yet transcribed)
+C14110616800,25,0717,1942-02-12,narrative,not yet assessed,Narrative/orders of the day (not yet transcribed)
+C14110616800,26,0718,1942-02-12,narrative,not yet assessed,Narrative/orders of the day (not yet transcribed)
+C14110616800,27,0719,1942-02-12,narrative,not yet assessed,Narrative/orders of the day (not yet transcribed)
+C14110616800,28,0720,1942-02-12,map,not yet assessed,Sketch map of the action (not yet transcribed)
+C14110616800,29,0721,1942-02-12,table,not yet assessed,Annex table (personnel/losses/ammunition?; not yet transcribed)
+C14110616800,30,0722,1942-02-12,table,not yet assessed,Annex table (personnel/losses/ammunition?; not yet transcribed)
+C14110616800,31,0723,1942-02-12,table,not yet assessed,Annex table (personnel/losses/ammunition?; not yet transcribed)
+C14110616800,32,0724,1942-02-12,table,not yet assessed,Annex table (personnel/losses/ammunition?; not yet transcribed)
+C14110616900,1,0725,1942-02-13/15,title,good handwritten,"Chapter title: (二)一三五高地附近(エンパイアドック西北[?])戦闘 二月十五日, 附 二月十三日至十五日行動概要"
+C14110616900,2,0726,1942-02-13/15,narrative,not yet assessed,Narrative/orders of the day (not yet transcribed)
+C14110616900,3,0727,1942-02-13/15,narrative,not yet assessed,Narrative/orders of the day (not yet transcribed)
+C14110616900,4,0728,1942-02-13/15,narrative,not yet assessed,Narrative/orders of the day (not yet transcribed)
+C14110616900,5,0729,1942-02-13/15,narrative,not yet assessed,Narrative/orders of the day (not yet transcribed)
+C14110616900,6,0730,1942-02-13/15,narrative,not yet assessed,Narrative/orders of the day (not yet transcribed)
+C14110616900,7,0731,1942-02-13/15,narrative,not yet assessed,Narrative/orders of the day (not yet transcribed)
+C14110616900,8,0732,1942-02-13/15,narrative,not yet assessed,Narrative/orders of the day (not yet transcribed)
+C14110616900,9,0733,1942-02-13/15,narrative,not yet assessed,Narrative/orders of the day (not yet transcribed)
+C14110616900,10,0734,1942-02-13/15,table,not yet assessed,Annex table (personnel/losses/ammunition?; not yet transcribed)
+C14110616900,11,0735,1942-02-13/15,table,not yet assessed,Annex table (personnel/losses/ammunition?; not yet transcribed)
+C14110616900,12,0736,1942-02-13/15,narrative,not yet assessed,Narrative/orders of the day (not yet transcribed)
+C14110616900,13,0737,1942-02-13/15,narrative,not yet assessed,Narrative/orders of the day (not yet transcribed)
+C14110616900,14,0738,1942-02-13/15,narrative,not yet assessed,Narrative/orders of the day (not yet transcribed)
+C14110616900,15,0739,1942-02-13/15,narrative,not yet assessed,Narrative/orders of the day (not yet transcribed)
+C14110616900,16,0740,1942-02-13/15,narrative,not yet assessed,Narrative/orders of the day (not yet transcribed)
+C14110616900,17,0741,1942-02-13/15,narrative,not yet assessed,Narrative/orders of the day (not yet transcribed)
+C14110616900,18,0742,1942-02-13/15,narrative,not yet assessed,Narrative/orders of the day (not yet transcribed)
+C14110616900,19,0743,1942-02-13/15,narrative,not yet assessed,Narrative/orders of the day (not yet transcribed)
+C14110616900,20,0744,1942-02-13/15,narrative,not yet assessed,Narrative/orders of the day (not yet transcribed)
+C14110616900,21,0745,1942-02-13/15,narrative,not yet assessed,Narrative/orders of the day (not yet transcribed)
+C14110616900,22,0746,1942-02-13/15,table,not yet assessed,Annex table (personnel/losses/ammunition?; not yet transcribed)
+C14110616900,23,0747,1942-02-13/15,table,not yet assessed,Annex table (personnel/losses/ammunition?; not yet transcribed)
+C14110616900,24,0748,1942-02-13/15,narrative,not yet assessed,Narrative/orders of the day (not yet transcribed)
+C14110616900,25,0749,1942-02-13/15,narrative,not yet assessed,Narrative/orders of the day (not yet transcribed)
+C14110616900,26,0750,1942-02-13/15,narrative,not yet assessed,Narrative/orders of the day (not yet transcribed)
+C14110616900,27,0751,1942-02-13/15,narrative,not yet assessed,Narrative/orders of the day (not yet transcribed)
+C14110616900,28,0752,1942-02-13/15,narrative,not yet assessed,Narrative/orders of the day (not yet transcribed)
+C14110616900,29,0753,1942-02-13/15,narrative,not yet assessed,Narrative/orders of the day (not yet transcribed)
+C14110616900,30,0754,1942-02-13/15,narrative,not yet assessed,Narrative/orders of the day (not yet transcribed)
+C14110616900,31,0755,1942-02-13/15,narrative,not yet assessed,Narrative/orders of the day (not yet transcribed)
+C14110616900,32,0756,1942-02-13/15,narrative,not yet assessed,Narrative/orders of the day (not yet transcribed)
+C14110616900,33,0757,1942-02-13/15,narrative,not yet assessed,Narrative/orders of the day (not yet transcribed)
+C14110616900,34,0758,1942-02-13/15,narrative,not yet assessed,Narrative/orders of the day (not yet transcribed)
+C14110616900,35,0759,1942-02-13/15,narrative,not yet assessed,Narrative/orders of the day (not yet transcribed)
+C14110616900,36,0760,1942-02-13/15,map,not yet assessed,Sketch map of the action (not yet transcribed)
+C14110616900,37,0761,1942-02-13/15,table,not yet assessed,Annex table (personnel/losses/ammunition?; not yet transcribed)
+C14110616900,38,0762,1942-02-13/15,table,not yet assessed,Annex table (personnel/losses/ammunition?; not yet transcribed)
+C14110616900,39,0763,1942-02-13/15,table,not yet assessed,Annex table (personnel/losses/ammunition?; not yet transcribed)
+C14110616900,40,0764,1942-02-13/15,table,not yet assessed,Annex table (personnel/losses/ammunition?; not yet transcribed)
+C14110617000,1,0765,1942-02-15,title,good handwritten,Part title: 戦闘後ニ於ケル彼我ノ態勢 / 本作戦ニ於ケル[?]過失及将来参考 (situation after the fighting; lessons)
+C14110617000,2,0766,1942-02-15,narrative,not yet assessed,Narrative/orders of the day (not yet transcribed)
+C14110617000,3,0767,1942-02-15,narrative,not yet assessed,Narrative/orders of the day (not yet transcribed)
+C14110617000,4,0768,1942-02-15,narrative,not yet assessed,Narrative/orders of the day (not yet transcribed)
+C14110617000,5,0769,1942-02-15,narrative,not yet assessed,Narrative/orders of the day (not yet transcribed)
+C14110617000,6,0770,1942-02-15,narrative,not yet assessed,Narrative/orders of the day (not yet transcribed)
+C14110617000,7,0771,1942-02-15,narrative,not yet assessed,Narrative/orders of the day (not yet transcribed)
+C14110617000,8,0772,1942-02-15,narrative,not yet assessed,Narrative/orders of the day (not yet transcribed)
+C14110617000,9,0773,1942-02-15,narrative,not yet assessed,Narrative/orders of the day (not yet transcribed)
+C14110617000,10,0774,1942-02-15,narrative,not yet assessed,Narrative/orders of the day (not yet transcribed)
+C14110617000,11,0775,1942-02-15,narrative,not yet assessed,Narrative/orders of the day (not yet transcribed)
+C14110617000,12,0776,1942-02-15,narrative,not yet assessed,Narrative/orders of the day (not yet transcribed)
+C14110617000,13,0777,1942-02-15,table,not yet assessed,Annex table (personnel/losses/ammunition?; not yet transcribed)
+C14110617000,14,0778,1942-02-15,table,not yet assessed,Annex table (personnel/losses/ammunition?; not yet transcribed)
+C14110617000,15,0779,1942-02-15,table,not yet assessed,Annex table (personnel/losses/ammunition?; not yet transcribed)

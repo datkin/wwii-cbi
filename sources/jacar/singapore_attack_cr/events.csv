@@ -1,0 +1,26 @@
+date,time,time_malaya,place,type,detail_en,quantities,page,conf
+1941-10-12,,,"Tamsui (淡水), Huiyang county, Kwangtung",move,III/114i relieved of garrison duty with regimental main body; concentrates near Beizha (北柵) Dongguan,,jacar:C14110616400@0558,h
+1941-11-15,,,"Beizha, Dongguan",order,battalion ordered to prepare for the operation; training,,jacar:C14110616400@0558;jacar:C14110616400@0574,h
+1942-01-02,,,Humen (虎門) fortress,move,embarked,,jacar:C14110616400@0558;jacar:C14110616400@0574,h
+1942-01-08,08:00,06:30,off Humen,move,sailed,,jacar:C14110616400@0574,h
+1942-01-10,,,"Cam Ranh Bay, French Indochina",move,entered first assembly anchorage; waited and trained,,jacar:C14110616400@0574,h
+1942-01-20,16:00,14:30,Cam Ranh Bay,move,sailed with 18 Div main body,,jacar:C14110616400@0574,h
+1942-01-22,17:00,15:30,"off Singora, Thailand",landing,anchored; landing by stages from 20:00 (18:30 Malaya),,jacar:C14110616400@0558;jacar:C14110616400@0574,h
+1942-01-23,,,Singora airfield,move,battalion concentration completed,,jacar:C14110616400@0575,h
+1942-01-26,,,Alor Star - Taiping - Tapah[?] - Kuala Lumpur[?] - Gemas - Kulai road,move,motor move south as 4th echelon of 114i,,jacar:C14110616400@0575,h
+1942-01-31,15:20,13:50,Ayer Hitam (アエルヒタム),move,arrived/de-bussed; received 114i Op Order Ko 35,,jacar:C14110616400@0559;jacar:C14110616400@0575,h
+1942-01-31,16:00,14:30,Ayer Hitam,order,Kame Op Order 15: motor echelon dissolved; de-bus at Simpang Renggam,,jacar:C14110616400@0578,h
+1942-01-31,20:30,19:00,Simpang Renggam,move,4th echelon (III Bn less 12 Coy) marches off: HQ-10Coy-11Coy-3MG Coy-bn guns-9Coy,,jacar:C14110616400@0580,h
+1942-02-02,,,area south of Kulai,move,concentration completed,,jacar:C14110616400@0581,h
+1942-02-04,19:20,17:50,4 km N of Pt [?]17,order,114i Op Order Ko 41: regiment to move up towards the strait on 5 Feb,,jacar:C14110616400@0582,m
+1942-02-05,11:30,10:00,from 4 km N of Pt [?]17,move,III Bn departs as 3rd echelon (order Kame 21 set 11:00 assembly) for grouped village 1 km N of Pt 151,,jacar:C14110616400@0583;jacar:C14110616400@0584,m
+1942-02-06,06:00,04:30,grouped village ~1 km N of Pt 317[?]/151; E side of isolated Pt 153 3 km NE of Tebing Runtoh[?],move,battalion concentration for the crossing completed,,jacar:C14110616400@0559;jacar:C14110616400@0586,m
+1942-02-07,09:00,07:30,E side of isolated Pt 153,order,114i (Left Wing) attack order Ko 45 issued; received by bn 11:20[?] (09:50 Malaya),,jacar:C14110616400@0587,h
+1942-02-07,13:00,11:30,E side of Pt 153,order,Kame Op Order 23: III Bn (less 11 Coy) is Left Wing reserve; to help first-line crossing preparations the night of 7 Feb,,jacar:C14110616400@0594;jacar:C14110616400@0595,h
+1942-02-08,,,billets E of Pt 153,move,left billets at dusk for the crossing point,,jacar:C14110616400@0559,h
+1942-02-08,,,"crossing point, Johore shore near Tebing Runtoh[?] / E of Pt 52",move,reached crossing point late at night; waited amid shellfire of both sides for the landing,,jacar:C14110616400@0559;jacar:C14110616400@0595,h
+1942-02-09,,,"Pt 140, 2 km SE of the mouth of the 'Karanji' river (Singapore NW coast)",landing,strait-crossing fight (detail in C14110616500); enemy ~400 with mountain guns; 82 enemy dead found,enemy ~400; bodies 82,jacar:C14110616400@0560,h
+1942-02-10,,,"Pt 85, 180[?]/280 m E of 12-mile post Jurong Road",attack,fight near Pt 85 (detail in C14110616600); enemy ~1000; 218 enemy dead,enemy ~1000; bodies 218,jacar:C14110616400@0561,h
+1942-02-11,,,"Pt 145[?]/45, 1 km SW of Bukit Timah",attack,fight (detail in C14110616700); enemy ~700 Br/Aus with field/mountain guns and mortars; 102 dead,enemy ~700; bodies 102,jacar:C14110616400@0562,h
+1942-02-12,,,"Pt 200, 500 m SE of the Reformatory School",attack,fight (detail in C14110616800); enemy ~1000 Br/Aus with tens of guns; counter-attack mostly Australian; 214 dead,enemy ~1000; bodies 214,jacar:C14110616400@0562-0563;jacar:C14110616400@0565,h
+1942-02-15,,,"Pt 135, ~3 km NW of Empire Dock",attack,fight (detail in C14110616900); enemy ~200 British with mountain and AT guns; 13 dead,enemy ~200; bodies 13,jacar:C14110616400@0563-0564,h
