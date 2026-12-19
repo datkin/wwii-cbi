@@ -1,13 +1,14 @@
 #!/usr/bin/env python3
 """Query the corpus index (search/corpus.sqlite). See search/README.md.
 
-  q.py text "<fts query>" [--src S] [--from D --to D] [-n 20]
-  q.py unit <unit_id|name> [--from D --to D] [--unextracted]
-  q.py near <place|lat,lon> --km K [--from D --to D] [--side J|C]
+  q.py text "<fts query>" [--src S] [--from D --to D] [-n 20] [--books-only]   # book sentences, then document passages
+  q.py doc "<fts query>" [--src PREFIX] [--from D --to D] [-n 20]             # document passages only (awm52:, jacar:, uk_ind:, text:)
+  q.py unit <unit_id|name> [--from D --to D] [--unextracted] [--books-only]
+  q.py near <place|lat,lon> --km K [--from D --to D] [--side J|C] [--books-only]
   q.py gaps [--side J|C] [--from D --to D] [--src S]
   q.py conflicts [--from D --to D] [--km 30]
   q.py ctx <src> <n> [-k 5]
-Add --json for machine output. Importable: text_search, unit_sentences, near, gaps, conflicts, ctx.
+Add --json for machine output. Importable: text_search, doc_search, unit_sentences, unit_docs, near, gaps, conflicts, ctx.
 """
 import argparse
 import json
@@ -78,12 +79,101 @@ def text_search(con, query, src=None, frm=None, to=None, n=20):
     params = ([src] if src else []) + p
     sql = f"""SELECT s.*, bm25(sentences_fts) AS score FROM sentences_fts f JOIN sentences s ON s.rowid=f.rowid
               WHERE sentences_fts MATCH ?{extra} ORDER BY score LIMIT ?"""
-    try:
-        rows = con.execute(sql, [query] + params + [n]).fetchall()
-    except sqlite3.OperationalError:
-        rows = con.execute(sql, ['"' + query.replace('"', '""') + '"'] + params + [n]).fetchall()
-    return [sent_row(r) for r in rows]
+    return [sent_row(r) for r in _fts(con, sql, query, params + [n])]
 
+
+
+# ---------------------------------------------------------------------------------------------------- documents
+def _terms(query):
+    return [a or b for a, b in re.findall(r'"([^"]+)"|(\S+)', query) if (a or b).upper() not in ("AND", "OR", "NOT")]
+
+
+def _fts(con, sql, query, params):
+    """Run an FTS5 MATCH query; a query that is not valid FTS syntax is retried as one quoted phrase. The trigram tokenizer cannot
+    match a term shorter than 3 characters (two-kanji words such as 戦車), so such a query becomes an AND of LIKE '%term%' scans."""
+    terms = _terms(query)
+    if terms and min(len(t) for t in terms) < 3:
+        tab, alias = re.search(r"JOIN (\w+) (\w+) ON", sql).groups()
+        like = " AND ".join(f"{alias}.text LIKE ?" for _ in terms)
+        sql2 = re.sub(r"FROM \w+_fts f JOIN (\w+ \w+) ON \S+", r"FROM \1", sql).replace(r"bm25(" + tab + "_fts)", "0")
+        sql2 = re.sub(r"WHERE \w+_fts MATCH \?", "WHERE " + like, sql2)
+        return con.execute(sql2, [f"%{t}%" for t in terms] + params).fetchall()
+    try:
+        return con.execute(sql, [query] + params).fetchall()
+    except sqlite3.OperationalError:
+        return con.execute(sql, ['"' + query.replace('"', '""') + '"'] + params).fetchall()
+
+
+def snippet(text, query, width=240):
+    """Text around the first query term found (case-insensitive), whitespace collapsed."""
+    t = " ".join(text.split())
+    terms = _terms(query)
+    hits = [i for i in (t.lower().find(x.lower()) for x in terms) if i >= 0]
+    i = max(0, min(hits) - width // 3) if hits else 0
+    out = t[i:i + width]
+    return ("…" if i else "") + out + ("…" if i + width < len(t) else "")
+
+
+def doc_row(r):
+    return dict(id=r["id"], src=r["src"], path=r["path"], item=r["item"], ref=r["ref"], frame_or_page=r["frame_or_page"], date_lo=r["date_lo"],
+                date_hi=r["date_hi"], date_basis=r["date_basis"], lang=r["lang"], heading=r["heading"], text=r["text"])
+
+
+def doc_search(con, query, src=None, frm=None, to=None, n=20):
+    """Document passages matching an FTS5 (trigram) query; src is a prefix ('jacar:', 'awm52:2-29Bn')."""
+    w, p = _win(frm, to, "d")
+    extra = (" AND d.src LIKE ?" if src else "") + w
+    params = ([src + "%"] if src else []) + p + [n]
+    sql = f"""SELECT d.*, bm25(doc_passages_fts) AS score FROM doc_passages_fts f JOIN doc_passages d ON d.id=f.rowid
+              WHERE doc_passages_fts MATCH ?{extra} ORDER BY score LIMIT ?"""
+    out = []
+    for r in _fts(con, sql, query, params):
+        d = doc_row(r)
+        d["snippet"] = snippet(r["text"], query)
+        out.append(d)
+    return out
+
+
+def unit_docs(con, unit_ids, frm=None, to=None, persons=False, limit=None):
+    """Document passages with a mention of one of the units."""
+    w, p = _win(frm, to, "d")
+    ph = ",".join("?" * len(unit_ids))
+    sql = f"""SELECT d.*, m.id AS uid, group_concat(DISTINCT m.surface) AS surf FROM doc_mentions m JOIN doc_passages d ON d.id=m.pid
+              WHERE m.kind='unit' AND m.id IN ({ph}){'' if persons else " AND m.conf!='p'"}{w}
+              GROUP BY d.id, m.id ORDER BY d.date_lo IS NULL, d.date_lo, d.src, d.id{' LIMIT ?' if limit else ''}"""
+    out = []
+    for r in con.execute(sql, list(unit_ids) + p + ([limit] if limit else [])):
+        d = doc_row(r)
+        d.update(unit=r["uid"], surface=r["surf"], snippet=snippet(r["text"], f'"{r["surf"].split(",")[0]}"'))
+        out.append(d)
+    return out
+
+
+def near_docs(con, pl, frm=None, to=None, side=None):
+    """Document passages naming a place of pl ({place id: (km, name)}); with side, only those that also name a unit of that side."""
+    w, p = _win(frm, to, "d")
+    ph = ",".join("?" * len(pl))
+    sql = f"""SELECT d.*, group_concat(DISTINCT m.id) AS pids FROM doc_mentions m JOIN doc_passages d ON d.id=m.pid
+              WHERE m.kind='place' AND m.id IN ({ph}){w} GROUP BY d.id ORDER BY d.date_lo IS NULL, d.date_lo, d.src, d.id"""
+    out = []
+    for r in con.execute(sql, list(pl) + p):
+        us = [(x["id"], x["side"]) for x in con.execute(
+            "SELECT DISTINCT m.id, u.side FROM doc_mentions m JOIN units u ON u.id=m.id WHERE m.kind='unit' AND m.conf!='p' AND m.pid=?", (r["id"],))]
+        if side and not any(s == side for _, s in us):
+            continue
+        d = doc_row(r)
+        d["places"] = [f"{pl[i][1]} {pl[i][0]:.0f}km" for i in r["pids"].split(",")]
+        d["units"] = [u for u, s in us if not side or s == side]
+        d["snippet"] = snippet(r["text"], " ".join(f'"{pl[i][1]}"' for i in r["pids"].split(",")))
+        out.append(d)
+    return out
+
+
+def fmt_doc(d, width=240, full=False):
+    where = " ".join(x for x in (d["ref"] and d["ref"].split(";")[0], d["frame_or_page"]) if x)
+    t = " ".join(d["text"].split()) if full else d.get("snippet") or snippet(d["text"], "", width)
+    basis = f" {d['date_basis'][:3]}" if d.get("date_basis") and d.get("date_lo") else ""
+    return f"{d['src']}#{d['id']} {where} [{fmt_date(d)}{basis}] {(d['heading'] or '')[:70]}\n      {t}"
 
 # ---------------------------------------------------------------------------------------------------- units
 def find_units(con, arg):
@@ -126,12 +216,14 @@ def resolve_point(con, arg):
     return r["lat"], r["lon"], r["name"]
 
 
-def near(con, arg, km, frm=None, to=None, side=None, limit=None):
+def near(con, arg, km, frm=None, to=None, side=None, limit=None, docs=True):
     lat, lon, label = resolve_point(con, arg)
     pl = {r["id"]: (hav(lat, lon, r["lat"], r["lon"]), r["name"]) for r in con.execute("SELECT * FROM places WHERE lat IS NOT NULL")
           if hav(lat, lon, r["lat"], r["lon"]) <= km}
     w, p = _win(frm, to)
     out = {"centre": label, "lat": lat, "lon": lon, "places": len(pl), "records": [], "sentences": []}
+    if docs:
+        out["docs"] = []
     if not pl:
         return out
     ph = ",".join("?" * len(pl))
@@ -162,9 +254,12 @@ def near(con, arg, km, frm=None, to=None, side=None, limit=None):
         if uids:
             out["records"].append(dict(rid=r["rid"], type=r["type"], d=r["d"], units=uids, place=r["raw"], km=round(hav(lat, lon, r["lat"], r["lon"]), 1), src=r["src"], s=r["s"]))
     out["records"].sort(key=lambda x: (x["d"] or "9", x["km"]))
+    if docs:
+        out["docs"] = near_docs(con, pl, frm, to, side)
     if limit:
-        out["sentences"] = out["sentences"][:limit]
-        out["records"] = out["records"][:limit]
+        for k in ("sentences", "records", "docs"):
+            if k in out:
+                out[k] = out[k][:limit]
     return out
 
 
@@ -318,9 +413,12 @@ def main(argv=None):
     def window(sp):
         sp.add_argument("--from", dest="frm")
         sp.add_argument("--to")
-    sp = add("text"); sp.add_argument("query"); sp.add_argument("--src"); window(sp); sp.add_argument("-n", type=int, default=20)
-    sp = add("unit"); sp.add_argument("unit"); window(sp); sp.add_argument("--unextracted", action="store_true"); sp.add_argument("--persons", action="store_true"); sp.add_argument("-n", type=int, default=100)
-    sp = add("near"); sp.add_argument("place"); sp.add_argument("--km", type=float, default=10); window(sp); sp.add_argument("--side", choices="JC"); sp.add_argument("-n", type=int, default=30)
+    def books(sp):
+        sp.add_argument("--books-only", action="store_true", help="book sentences only, no document passages (the old behaviour)")
+    sp = add("text"); sp.add_argument("query"); sp.add_argument("--src"); window(sp); sp.add_argument("-n", type=int, default=20); books(sp)
+    sp = add("doc"); sp.add_argument("query"); sp.add_argument("--src", help="src prefix: awm52:, jacar:, jacar:bakri, uk_ind:, text:"); window(sp); sp.add_argument("-n", type=int, default=20)
+    sp = add("unit"); sp.add_argument("unit"); window(sp); sp.add_argument("--unextracted", action="store_true"); sp.add_argument("--persons", action="store_true"); sp.add_argument("-n", type=int, default=100); books(sp)
+    sp = add("near"); sp.add_argument("place"); sp.add_argument("--km", type=float, default=10); window(sp); sp.add_argument("--side", choices="JC"); sp.add_argument("-n", type=int, default=30); books(sp)
     sp = add("gaps"); sp.add_argument("--side", choices="JC"); window(sp); sp.add_argument("--src"); sp.add_argument("-n", type=int, default=40); sp.add_argument("--max-per-unit", type=int); sp.add_argument("--no-plans", action="store_true", help="drop sentences with plan/order/intention words")
     sp = add("conflicts"); window(sp); sp.add_argument("--km", type=float, default=30); sp.add_argument("-n", type=int, default=30); sp.add_argument("--same-src", action="store_true"); sp.add_argument("--sents", action="store_true", help="also use single-unit single-place stated-date sentences")
     sp = add("ctx"); sp.add_argument("src"); sp.add_argument("n", type=int); sp.add_argument("-k", type=int, default=5)
@@ -331,10 +429,23 @@ def main(argv=None):
     J = lambda o: print(json.dumps(o, ensure_ascii=False, indent=1))
     if a.cmd == "text":
         r = text_search(con, a.query, a.src, a.frm, a.to, a.n)
+        if a.books_only:
+            return J(r) if a.json else [print(fmt_sent(d, full=a.full)) for d in r]
+        dr = doc_search(con, a.query, a.src, a.frm, a.to, a.n)
+        if a.json:
+            return J(dict(sentences=r, docs=dr))
+        print(f"## book sentences ({len(r)})")
+        for d in r:
+            print(fmt_sent(d, full=a.full))
+        print(f"## document passages ({len(dr)})")
+        for d in dr:
+            print(fmt_doc(d, full=a.full))
+    elif a.cmd == "doc":
+        r = doc_search(con, a.query, a.src, a.frm, a.to, a.n)
         if a.json:
             return J(r)
         for d in r:
-            print(fmt_sent(d, full=a.full))
+            print(fmt_doc(d, full=a.full))
     elif a.cmd == "unit":
         ids = find_units(con, a.unit)
         if not ids:
@@ -343,14 +454,19 @@ def main(argv=None):
             print("several units match; using the 3 most senior:", ", ".join(ids[:8]), file=sys.stderr)
             ids = ids[:3]
         r = unit_sentences(con, ids, a.frm, a.to, a.unextracted, a.persons, a.n)
+        dr = [] if a.books_only else unit_docs(con, ids, a.frm, a.to, a.persons, a.n)
         if a.json:
-            return J(r)
+            return J(r if a.books_only else dict(sentences=r, docs=dr))
         print(f"# {', '.join(ids)}: {len(r)} sentences (* = record places the unit)")
         for d in r:
             print(fmt_sent(d, full=a.full), f"  «{d['surface']}»")
             print(fmt_marks(d["records"]))
+        if not a.books_only:
+            print(f"## document passages ({len(dr)}; no records are extracted from these)")
+            for d in dr:
+                print(fmt_doc(d, full=a.full), f"  «{d['surface']}»")
     elif a.cmd == "near":
-        r = near(con, a.place, a.km, a.frm, a.to, a.side, a.n)
+        r = near(con, a.place, a.km, a.frm, a.to, a.side, a.n, docs=not a.books_only)
         if a.json:
             return J(r)
         print(f"# within {a.km} km of {r['centre']} ({r['lat']:.3f},{r['lon']:.3f}): {r['places']} gazetteer places")
@@ -360,6 +476,10 @@ def main(argv=None):
         print("## sentences")
         for d in r["sentences"]:
             print(fmt_sent(d, full=a.full), "  places:", "; ".join(d["places"]), " units:", ",".join(d["units"]))
+        if "docs" in r:
+            print("## document passages")
+            for d in r["docs"]:
+                print(fmt_doc(d, full=a.full), "\n      places:", "; ".join(d["places"]), " units:", ",".join(d["units"]))
     elif a.cmd == "gaps":
         r = gaps(con, a.side, a.frm, a.to, a.src, a.n, a.max_per_unit, no_plans=a.no_plans)
         if a.json:

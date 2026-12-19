@@ -26,6 +26,13 @@ Phase 0 is done; phase 1 (extraction) and phase 2 (map) have been piloted.
   Milestones on these sheets use the Perak count from Ipoh (increasing southward); resolve source positions by milestone number.
 - Design notes: `docs/design/2026-12-18-*.md` (framing and decisions, trial extraction, JM-54 reconciliation, map pilot and mosaic, book maps).
 
+## Search index
+
+`search/corpus.sqlite` (git-ignored) indexes the book sentences, the extracted records and every transcript, extract and appendix
+under `sources/` (AWM52, JACAR, uk_ind, sources/text). After any new transcript or source batch lands, rebuild it with
+`python3 search/build_index.py` (about 25 s), then `python3 search/make_reports.py`. Query with `search/q.py` (`text`, `doc`, `unit`, `near`);
+see `search/README.md`.
+
 ## Network
 
 Sessions should use the personal "wwii-cbi" cloud environment. It allows HyperWar (ibiblio), archive.org,

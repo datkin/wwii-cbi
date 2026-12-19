@@ -62,7 +62,7 @@ Units most often missing (sentences in which the unit is mentioned and flagged):
 | J_3AIR | 3rd Air Group / Air Division (Lt-Gen Sugawara) | 4 |
 | J_9BDE | 9th Infantry Brigade HQ (Kawamura Unit) | 4 |
 | J_41INF | 41st Infantry Regiment | 4 |
-| J_55INF | 55th Infantry Regiment (Koba / JM-54 'Kiniwa' Detachment) | 4 |
+| J_55INF | 55th Infantry Regiment (Kiba [木庭] Detachment; JM-54 'KIBA'/'Kiniwa'; Prasad 'Koba') | 4 |
 | J_ESCORTGP | Escort Group, Malay Force (V.Adm Kurita, C in C Cruiser Div 7) | 3 |
 | J_ARMYART | 25th Army directly controlled artillery (Army Artillery Unit) | 3 |
 | J_4GDS | 4th Guards Infantry Regiment (Kokushi Detachment) | 3 |
@@ -477,46 +477,46 @@ Score = unit echelon weight + 6 x (mean over the date window of 1/(1+J units alr
 
 ### 1942-01-21
 
-- **perc:2502** [1942-01-21..1942-01-23 carried, score 6.99] unit: J_IGD (Japanese Imperial Guards) | place: Segamat (Segamat)
+- **perc:2502** [1942-01-21..1942-01-23 carried, score 6.49] unit: J_IGD (Japanese Imperial Guards) | place: Segamat (Segamat)
   > Our small untried force, in spite of its handicaps, had held at bay a division of the Japanese Imperial Guards and by doing so had saved the Segamat Force which would otherwise inevitably have been lost.
   records citing it: none
-- **jm107:544** [1942-01-21..1942-01-23 carried, score 6.99] unit: J_18DIV (18th Div) | place: Singora (Singora)
+- **jm107:544** [1942-01-21..1942-01-23 carried, score 6.49] unit: J_18DIV (18th Div) | place: Singora (Singora)
   > Escort of the convoy (11 transports) carrying the main body of 18th Div to Singora.
   records citing it: jmb02:182 ord u=- pl=Singora d=-
-- **jm54:965** [1942-01-21..1942-01-26 carried, score 6.09] unit: J_5DIV (5th Division) | place: Rawang (RAWANG)
+- **jm54:965** [1942-01-21..1942-01-26 carried, score 5.84] unit: J_5DIV (5th Division) | place: Rawang (RAWANG)
   > The KONOYE Division, following the Army orders overtook the 5th Division south of RAWANG and advanced along the BATAGACHIYA JINKERU (TN-?) and SEBAN (TN-?)
   records citing it: jma02:337 mv u=The KONOYE Division pl=the SEBAN River d=-
-- **jm54:964** [1942-01-21..1942-01-26 carried, score 6.09] unit: J_IGD (KONOYE) | place: Muar (MUAR)
+- **jm54:964** [1942-01-21..1942-01-26 carried, score 5.84] unit: J_IGD (KONOYE) | place: Muar (MUAR)
   > [hw: F] [struck: A-6] The KONOYE Divisions advance to MUAR.
   records citing it: none
-- **jm54:968** [1942-01-21..1942-01-26 carried, score 6.09] unit: J_IGD (KONOYE Division) | place: Sungei Muar (MUAR River)
+- **jm54:968** [1942-01-21..1942-01-26 carried, score 5.84] unit: J_IGD (KONOYE Division) | place: Sungei Muar (MUAR River)
   > The KOKUSHI Pursuit Unit (nucleous 4 GI) of the KONOYE Division from the Coast Road, the IWASE Pursuit Unit (nucleous 5 GI) also of the KONOYE Division from the areas of SEPAN (TN-?), RUBOKUCHINA (TN-?) and KARORUKAJIYA (TN-?), pursued the enemy thru the northwest area of MALACCA towards the MUAR R…
   records citing it: jma02:338 oob u=The KOKUSHI Pursuit Unit pl=- d=-; jma02:339 oob u=the IWASE Pursuit Unit pl=- d=-; jma02:340 mv u=The KOKUSHI Pursuit Unit pl=the MUAR River d=-; jma02:341 mv u=the IWASE Pursuit Unit pl=the MUAR River d=-
 
 ### 1942-01-22
 
-- **wig13:531** [1942-01-22..1942-01-23 stated, score 7.78] unit: J_IGD (Guards) | place: Mersing (Mersing area)
+- **wig13:531** [1942-01-22..1942-01-23 stated, score 7.03] unit: J_IGD (Guards) | place: Mersing (Mersing area)
   > The progress of the 5th and Guards Divisions having made unnecessary the earlier plan to land the 18th Division in the Mersing area, this formation had landed at Singoraon 22nd and 23rd January and had been brought south, bringing the Japanese strength on the west of the peninsula to three division…
   records citing it: wgm07:72 mv u=the 18th Division pl=Singora d=1942-01-22
 - **jm54:1009** [1942-01-22 stated, score 6.86] unit: J_IGD (KONOYE Division) | place: Bakri (BAKURI); Parit Sulong (PARIT SULONG); Yong Peng (YONPEN (TN); Gemas (GEMAS)
   > The KONOYE Division fought for several days in the vicinities of BAKURI (TN-?) and PARIT SULONG, while the 5th during this period had advanced to the northside of YONPEN (TN-?) on the 22nd after penetrating enemy position in the vicinity of GEMAS.
   records citing it: jma02:395 pos u=the 5th pl=the northside of YONPEN (TN-?) d=1942-01-22
-- **wig12:792** [1942-01-22..1942-01-24 carried, score 6.49] unit: J_IGD (Japanese Imperial Guards) | place: Segamat (Segamat)
+- **wig12:792** [1942-01-22..1942-01-24 carried, score 5.99] unit: J_IGD (Japanese Imperial Guards) | place: Segamat (Segamat)
   > Our little force by dogged resistance had held up a division of the Japanese Imperial Guards attacking with all the advantages of air and tank support for nearly a week, and in doing so had saved the Segamat force from encirclement and probable annihilation .
   records citing it: none
-- **jm54:1012** [1942-01-22..1942-01-24 carried, score 5.49] unit: J_4GDS (4th Regiment) | place: Batu Pahat (BATU PAHAT)
+- **jm54:1012** [1942-01-22..1942-01-24 carried, score 4.99] unit: J_4GDS (4th Regiment) | place: Batu Pahat (BATU PAHAT)
   > The main body of the KONOYE Division (nucleous 4th Regiment) attacked an enemy force in the vicinity of BATU PAHAT.
   records citing it: jma02:396 eng u=- pl=the vicinity of BATU PAHAT d=-; supp-jm54/supp01:39 mv u=The 2nd Battalion pl=SENGGARANG d=1942-01-16; supp-jm54/supp01:40 pos u=The 2nd Battalion pl=BATU PAHAT d=1942-01-16; supp-jm54/supp01:41 pos u=The main body of the KONOYE Division (nucleous 4th Regiment) pl=BATU PAHAT d=1942-01-25
 
 ### 1942-01-23
 
-- **wig12:890** [1942-01-23..1942-01-25 carried, score 6.6] unit: J_5DIV (5th Division) | place: Batu Pahat (Batu Pahat); Yong Peng (Yong Peng)
+- **wig12:890** [1942-01-23..1942-01-25 carried, score 6.1] unit: J_5DIV (5th Division) | place: Batu Pahat (Batu Pahat); Yong Peng (Yong Peng)
   > In his hour of triumph when the struggle ended, he contemplated leaving the battalion he had disposed in concealment south of Batu Pahat to fend for itself while the rest of his division stole a march on the 5th Division by continuing the pursuit to Yong Peng and taking the lead along the trunk roa…
   records citing it: none
-- **prasad:5203** [1942-01-23..1942-01-25 carried, score 6.6] unit: J_IGD (Imperial Guards) | place: Muar (Muar)
+- **prasad:5203** [1942-01-23..1942-01-25 carried, score 6.1] unit: J_IGD (Imperial Guards) | place: Muar (Muar)
   > As the operations developed in the Muar sector, General Nishimura, the Commander of the Imperial Guards
   records citing it: none
-- **prasad:5205** [1942-01-23..1942-01-25 carried, score 6.6] unit: J_IGD (Guards) | place: Batu Pahat (Batu Pahat)
+- **prasad:5205** [1942-01-23..1942-01-25 carried, score 6.1] unit: J_IGD (Guards) | place: Batu Pahat (Batu Pahat)
   > He had already sent 1/4 Guards Battalion to land on the coast south of Batu Pahat.
   records citing it: none
 

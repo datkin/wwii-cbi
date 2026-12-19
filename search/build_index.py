@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Build search/corpus.sqlite from the segmented source corpus + extracted records + unit/place tables.
 
-    python3 search/build_index.py            # about 5 seconds
+    python3 search/build_index.py            # about 5 seconds for the books, plus the docs layer (search/docs.py)
     python3 search/build_index.py --cands    # + noisy phrase-pattern unit mentions via units/build_aliases rules (about 2.5 minutes)
 
 Read-only on extract/, units/ and map/campaign/ (units/runs_io.materialise writes its usual git-ignored units/_runs/ shadow copies).
@@ -18,6 +18,7 @@ from datetime import date, timedelta
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, HERE)
+import docs  # noqa: E402
 from common import DB, ROOT, SEG, WIN_HI, WIN_LO, has_month, hav, is_heading, iso, parse_dates, tokens  # noqa: E402
 
 sys.path.insert(0, os.path.join(ROOT, "units"))
@@ -49,6 +50,9 @@ CREATE TABLE places(id TEXT PRIMARY KEY, name TEXT, alt TEXT, kind TEXT, lat REA
 CREATE TABLE units(id TEXT PRIMARY KEY, side TEXT, short TEXT, name TEXT, echelon TEXT, type TEXT, parent TEXT, ech_w REAL);
 CREATE TABLE oob_timeline(unit_id TEXT, parent_id TEXT, rel TEXT, from_date TEXT, to_date TEXT, src TEXT, conf TEXT, note TEXT);
 CREATE TABLE meta(k TEXT, v TEXT);
+CREATE TABLE doc_passages(id INTEGER PRIMARY KEY, src TEXT, path TEXT, item TEXT, ref TEXT, frame_or_page TEXT, date_lo TEXT, date_hi TEXT,
+  lang TEXT, heading TEXT, text TEXT, date_basis TEXT);
+CREATE TABLE doc_mentions(pid INTEGER, kind TEXT, id TEXT, surface TEXT, conf TEXT, method TEXT, start INTEGER);
 """
 INDEXES = """
 CREATE INDEX i_sent_date ON sentences(date_lo, date_hi);
@@ -60,6 +64,10 @@ CREATE INDEX i_ru ON record_units(unit_id);
 CREATE INDEX i_ru_r ON record_units(rid);
 CREATE INDEX i_rp ON record_places(rid);
 CREATE INDEX i_rec_d ON records(d);
+CREATE INDEX i_doc_src ON doc_passages(src);
+CREATE INDEX i_doc_date ON doc_passages(date_lo, date_hi);
+CREATE INDEX i_dm ON doc_mentions(kind, id);
+CREATE INDEX i_dm_p ON doc_mentions(pid);
 """
 
 
@@ -354,6 +362,86 @@ def build_place_matcher(places, pmap):
     return M
 
 
+
+# ------------------------------------------------------------------------------------------------ mention tagging
+def mid_date(lo, hi):
+    """Middle of a date window of <= 10 days (for date-scoped unit rules), else None."""
+    if not (lo and hi):
+        return None
+    a, b = date.fromisoformat(lo), date.fromisoformat(hi)
+    return iso(a + (b - a) / 2) if (b - a).days <= 10 else None
+
+
+class Tagger:
+    """Unit and place mentions of one text: tag(text, src, n, d) -> [(kind, id, surface, conf, method, start)]."""
+
+    def __init__(self, R, UM, PM, CD, units, places):
+        self.R, self.UM, self.PM, self.CD, self.units, self.places = R, UM, PM, CD, units, places
+
+    def tag(self, t, src, n, d):
+        out = self.unit_mentions(t, src, n, d)
+        taken = [(m[5], m[5] + len(m[2])) for m in out]
+        for st, en, surf, (ids, meth, conf, sub) in self.CD.find(t, src, n, taken):
+            for uid in ids:
+                out.append(("unit", uid, surf, "l" if (conf == "l" or len(ids) > 1) else "m", "cand:" + meth, st))
+        return out + self.place_mentions(t)
+
+    def unit_mentions(self, t, src, n, d):
+        out, seen = [], set()
+        for st, en, pls, surf in self.UM.find(t):
+            for kind_, val in pls:
+                if kind_ == "direct":
+                    ids, conf, meth = [val], "h", "unit_name"
+                else:
+                    res = self.R.name(val, src, n, None, d)
+                    ids = [i for i in res.ids if not i.endswith("_GEN")]
+                    conf = res.conf or "m"
+                    meth = res.method
+                    if res.sub and conf == "h":
+                        conf = "m"
+                    if meth == "person":
+                        conf = "p"
+                for uid in ids:
+                    if uid in self.units and (uid, st) not in seen:
+                        seen.add((uid, st))
+                        out.append(("unit", uid, surf, conf, meth, st))
+                if ids:
+                    break
+        return out
+
+    def place_mentions(self, t):
+        out, seen = [], set()
+        for st, en, pls, surf in self.PM.find(t, upper_first=True):
+            pid = pls[0]
+            if (pid, st) in seen:
+                continue
+            seen.add((pid, st))
+            p = self.places[pid]
+            acc = float(p["acc_m"] or 99999)
+            conf = "h" if acc <= 3000 and p["kind"] not in PLACE_BIG else "m" if acc <= 10000 and p["kind"] not in PLACE_BIG else "l"
+            out.append(("place", pid, surf, conf, p["kind"], st))
+        return out
+
+
+# ------------------------------------------------------------------------------------------------ documents
+DOC_COLS = ("src", "path", "item", "ref", "frame_or_page", "date_lo", "date_hi", "lang", "heading", "text", "date_basis")
+
+
+def load_docs(con, tagger):
+    """doc_passages (+ trigram FTS) from search/docs.py, and doc_mentions tagged on the English text only."""
+    fam = defaultdict(int)
+    ments = []
+    for pid, p in enumerate(docs.passages(), 1):
+        con.execute(f"INSERT INTO doc_passages VALUES (?,{','.join('?' * len(DOC_COLS))})", (pid,) + tuple(p[k] for k in DOC_COLS))
+        fam[p["src"].split(":")[0] + (":fulltext" if p["src"].endswith(":fulltext") else "")] += 1
+        view = docs.tag_view(p["text"], p["lang"])
+        ments += [(pid,) + m for m in tagger.tag(view, p["src"], None, mid_date(p["date_lo"], p["date_hi"]))]
+    con.executemany("INSERT INTO doc_mentions VALUES (?,?,?,?,?,?,?)", ments)
+    con.execute("CREATE VIRTUAL TABLE doc_passages_fts USING fts5(heading, text, content='doc_passages', content_rowid='id', tokenize='trigram')")
+    con.execute("INSERT INTO doc_passages_fts(rowid, heading, text) SELECT id, heading, text FROM doc_passages")
+    log(f"doc passages {sum(fam.values())} ({', '.join(f'{k} {v}' for k, v in sorted(fam.items()))}); "
+        f"doc mentions {len(ments)} (unit {sum(1 for m in ments if m[1] == 'unit')}, place {sum(1 for m in ments if m[1] == 'place')})")
+
 # ------------------------------------------------------------------------------------------------ records
 def read_records():
     """-> list of dict(rid, file, line, rec, superseded). Uses units/runs_io (landed + supersession)."""
@@ -449,50 +537,15 @@ def main():
             CD.cache = dict(pool.map(_cls, list(CD.gather.items()), chunksize=200))
         CD.gather = None
         log(f"candidate phrases classified: {len(CD.cache)}, resolved {sum(1 for v in CD.cache.values() if v)}")
+    tagger = Tagger(R, UM, PM, CD, units, places)
     ments = []
-    nsent_u = nsent_p = 0
     for src, n, t, _pg, _ch, _h, lo, hi, basis, _hd in srows:
-        d = None
-        if lo and hi:
-            a, b = date.fromisoformat(lo), date.fromisoformat(hi)
-            if (b - a).days <= 10:
-                d = iso(a + (b - a) / 2)
-        seen = set()
-        for st, en, pls, surf in UM.find(t):
-            for kind_, val in pls:
-                if kind_ == "direct":
-                    ids, conf, meth = [val], "h", "unit_name"
-                else:
-                    res = R.name(val, src, n, None, d)
-                    ids = [i for i in res.ids if not i.endswith("_GEN")]
-                    conf = res.conf or "m"
-                    meth = res.method
-                    if res.sub and conf == "h":
-                        conf = "m"
-                    if meth == "person":
-                        conf = "p"
-                for uid in ids:
-                    if uid in units and (uid, st) not in seen:
-                        seen.add((uid, st))
-                        ments.append((src, n, "unit", uid, surf, conf, meth, st))
-                if ids:
-                    break
-        taken = [(m[7], m[7] + len(m[4])) for m in ments[-1000:] if m[0] == src and m[1] == n and m[2] == "unit"]
-        for st, en, surf, (ids, meth, conf, sub) in CD.find(t, src, n, taken):
-            for uid in ids:
-                ments.append((src, n, "unit", uid, surf, "l" if (conf == "l" or len(ids) > 1) else "m", "cand:" + meth, st))
-        pseen = set()
-        for st, en, pls, surf in PM.find(t, upper_first=True):
-            pid = pls[0]
-            if (pid, st) in pseen:
-                continue
-            pseen.add((pid, st))
-            p = places[pid]
-            acc = float(p["acc_m"] or 99999)
-            conf = "h" if acc <= 3000 and p["kind"] not in PLACE_BIG else "m" if acc <= 10000 and p["kind"] not in PLACE_BIG else "l"
-            ments.append((src, n, "place", pid, surf, conf, p["kind"], st))
+        ments += [(src, n) + m for m in tagger.tag(t, src, n, mid_date(lo, hi))]
     con.executemany("INSERT INTO mentions VALUES (?,?,?,?,?,?,?,?)", ments)
     log(f"mentions {len(ments)} (unit {sum(1 for m in ments if m[2] == 'unit')}, place {sum(1 for m in ments if m[2] == 'place')})")
+
+    # --- documents (transcripts, extracts, appendices)
+    load_docs(con, tagger)
 
     # --- records
     recs = read_records()
