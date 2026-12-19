@@ -28,3 +28,12 @@ NOT read: 29000 p34-39 tables, 29100 p46-57 tables, 29300 p29-41 tables, all Feb
 1. C14110629100 p8-44 (daily vehicle/fuel/load blocks): the Jan series; and 29100 p50-57 totals.
 2. 29000 p34-39 and 29300 p33-41 (monthly summary tables incl. 其四 fuel statistics) to resolve the fuel unit; then 29400-29500 for Singapore-period tasks.
 Outputs: page_map.csv, logistics.csv (6 rows), LEDGER_NOTES.md.
+
+## Progress (2026-12-19, low-hanging-fruit pass)
+- **Fuel settled: 0.26 L per vehicle-km.** Frame 0604 re-read at 250 dpi: 輸送延距離 二八〇〇粁, 所要燃料 七二八立 (728 L, not 7280).
+  All 14 daily blocks read give fuel/veh-km = 0.259, so it is a planning norm, not measured. logistics.csv and LEDGER_NOTES.md corrected.
+- `transport_daily.csv`: C14110629100 pp.13-35 (frames 0603-0625) read at reduced scale: daily blocks 6-24 Jan 1942 (14 blocks,
+  1st Pl / Yamamoto platoon of 299th Ind MT Coy, Taiping base, shuttles Sungei Patani ↔ Taiping, plus Ipoh, Port Weld, Bukit Mertajam).
+  Totals: 193.5 t in 123 truck-days = **1.57 t per truck-day**, 272 km per truck-day (round trip ~280 km).
+- Remaining: pp.36-44 (frames 0626-0634, 25-31 Jan blocks; the 27 Jan block is in logistics.csv, its fuel 6555 should read ~655);
+  task text for 6, 11, 13 Jan is on the facing pages 0602, 0608, 0611 (not read).

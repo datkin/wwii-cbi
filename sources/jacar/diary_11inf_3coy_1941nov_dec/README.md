@@ -16,10 +16,11 @@ The company commander is Lt Umemura Hisashi (梅村尚); the company is part of 
 | C14110583800 | 50 | | | not started |
 | C14110583900 | 50 | | | not started |
 | C14110584000 | 50 | | | not started |
-| C14110584100 | 50 | | | not started |
+| C14110584100 | 50 | 1288-1289 | | strength return 12.25 transcribed (C14110584100/strength_return_1288-1289.md); rest not started |
 | C14110584200 | 18 | | | not started |
 
 ## Progress (for continuation)
+- 2026-12-19: frames 1288-1289 (梅村隊編成表, 25 Dec 1941) transcribed: roll 145, present 85 (HQ 13 + two platoons of 36), absent 60 (37 in hospital incl. coy cdr Lt Umemura, battle wound). Merged 3 Coy strength series → `../11inf_3coy_1942/strength_series.csv`. Platoon name lists and some absentee categories not read.
 
 - Done: C14110583400 p.1, C14110583500 pp. 1–50 (frames 0979–1029) and **C14110583600 pp. 1–50 (frames 1030–1079)**. Last page done:
   C14110583600 PDF p.50 (frame 1079), 26 Nov 1941, which ends with the day's duties and the strength line (111) — the next entry

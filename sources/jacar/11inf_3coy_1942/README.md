@@ -22,6 +22,8 @@ The company belonged to the 1st Battalion (Maj. Ōmoto), 11th Infantry Regiment 
 
 ## Strength series (men present unless stated)
 
+Merged daily series Nov 1941 - Feb 1942 (84 rows) in `strength_series.csv` (2026-12-19), including the 25 Dec 1941 return (85 present / 145 roll, frame 1289). Gap: 27 Nov - 24 Dec 1941 (segments 583700-584100 not transcribed).
+
 | Date | Present | Roll | Note |
 |---|---|---|---|
 | 7 Jan | 91 | 146 | |

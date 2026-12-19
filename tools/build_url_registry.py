@@ -14,6 +14,9 @@ Sources read:
   sources/uk_ind/catalogue.csv                  (archive.org identifiers)
   map/sheets.csv                                (ANU / NLA period map sheets)
   sources/jacar/user_links.csv                  (every JACAR PDF link pasted in chat, plus reconstructed Jitra links)
+JACAR URL pattern (for guessing a missing sub-item): .../aj12/<folder>/raw/<ref>.<fileid>.<reel>.<reel>_<frame4>_<sfx>.pdf
+  where <folder> rises by 100 per sub-item within a run (C14110762400 -> C200131881300, 762500 -> C200131881400),
+  <frame4> is the sub-item's first frame (a repeated frame counts), and <sfx> is 01, 00 (maps) or 01_01.
 Re-run after any new download:  python3 -I tools/build_url_registry.py
 """
 import csv, glob, hashlib, os, re, subprocess, sys

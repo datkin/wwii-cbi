@@ -47,16 +47,16 @@ resume point); **map+fig** = page map plus logistics figures; **map** = page map
 | | sa_lessons_1942aug | 164 | partial | good 163, illeg 1 | ~78 pp done, ~86 left |
 | | weapons_opinions | 106 | map | typeset | Singapore heavy-mortar section (items 94-106) first |
 | Intelligence | intel_br_malaya_1941 | 274 | partial | fair 149, good 124 | frames 0001-0029 and part of the 610700 map |
-| Unit diaries | diary_11inf_3coy_1941nov_dec | 339 | partial | | segments 583500-583600 transcribed; 583700-584200 (238 pp) page map only |
+| Unit diaries | diary_11inf_3coy_1941nov_dec | 339 | partial | | segments 583500-583600 transcribed; strength return 1288-1289 transcribed; 583700-584200 otherwise page map only; merged strength series in 11inf_3coy_1942/strength_series.csv |
 | | diary_11inf_1bn_gun_1942jan | 545 | partial | | segment 596700 transcribed; 596800-597800 (494 pp) thumbnail placeholders, undated |
 | MT diaries | mt42_1coy_1941oct_dec | 550 | map+fig | handwritten | 28 logistics rows |
-| | mt42_1coy_1942jan_feb | 304 | map+fig | typed/handwritten | 6 logistics rows (sample) |
+| | mt42_1coy_1942jan_feb | 304 | map+fig | typed/handwritten | 6 logistics rows; transport_daily.csv 6-24 Jan (14 blocks, frames 0603-0625); fuel settled 0.26 L/veh-km |
 | Orders, planning | sa_orders | 251 | map | handwritten | |
 | | sa_important_docs_1 / _2 / _3 | 191 / 189 / 109 | map | handwritten | |
 | | sa_special_reports_1 / _2 | 330 / 257 | map | typeset | |
 | | joint_agreement_1941nov | 113 | map | handwritten | key landing figures in README |
 | | shipping_tonnage_charts | 76 | map | handwritten | |
-| | sa_oob_1941nov | 159 | map | typeset | |
+| | sa_oob_1941nov | 159 | map+25A | typeset | 25th Army OOB (別冊第四, 0476-0494) transcribed: oob_25army.csv, proposals_oob.md |
 | | sa_offensive_narrative | 126 | map | typeset | postwar; Malaya section items 4-33 |
 | | sa_weather_forecast | 16 | map | handwritten | 5 Feb aviation forecast in README |
 | | army_navy_coop | 396 | map | handwritten; postwar Q&A typeset | Malaya Force escort orders 11 Dec 41 (items 196-213), Nakhon landing (214-225) first |
@@ -76,12 +76,11 @@ resume point); **map+fig** = page map plus logistics figures; **map** = page map
 
 1. Completion passes on the five div5 reports for the pages summarised in the first pass.
 2. lessons_malaya (88 pp), sa_lessons_1942aug (~86 pp), intel_br_malaya_1941 (~245 pp), sa_offensive_maps sheet K and the rest.
-3. Unit diaries: date and transcribe the gun-diary segments; 3 Coy 583900 (8-12 Dec landing) and 584100 (strength return,
-   frame 1289) first; then merge the 3 Coy strength series into `11inf_3coy_1942`.
-4. MT diaries: the daily transport blocks in C14110629100 pp.8-44 and the fuel tables (the 2.6 L/vehicle-km figure is probably a
-   misreading).
+3. Unit diaries: date and transcribe the gun-diary segments; 3 Coy 583900 (8-12 Dec landing) first (strength return
+   1288-1289 and the merged series done 2026-12-19; the Dec daily lines 583700-584200 would fill the series gap).
+4. MT diaries: blocks for 25-31 Jan (C14110629100 pp.36-44). Fuel settled 2026-12-19: 0.26 L/veh-km (7280 was a misread of 728).
 5. Everything marked **map**: each README lists the pages worth transcribing first.
-6. C14110709300 (cr5_klang, frame 1361) is not in the registry and was not fetched.
+6. ~~C14110709300~~ fetched 2026-12-19 from a user link; frame 1361 is sketch 3 (Klang, described in cr5_klang).
 
 ## Earlier catalogue note (2026-12-18, superseded: the items were later fetched through /content/ URLs)
 

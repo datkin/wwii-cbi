@@ -1,0 +1,17 @@
+date,task,from,to,trucks,men,load_t,veh_km,fuel_l,frame,note
+1942-01-06,(task on frame 602),,,8,19,20,2000,520,0603,block 本日ノ輸送概況; 2.5 t/truck
+1942-01-07,road recon Taiping-Ipoh (Lt Yamamoto),Taiping,Ipoh,1,3,,,,0603,no block; back 17:00
+1942-01-08,ammunition: field ordnance depot Sungei Patani -> Taiping ordnance depot (299 Coy order 32),Sungei Patani,Taiping,10,22,15,2800,728,0604,445 boxes ammunition; back 21:30
+1942-01-09,explosive cans etc 64 boxes+: Sungei Patani field ordnance depot -> Taiping (Sgt Watanabe),Sungei Patani,Taiping,9,20,14,2520,657,0606,out 10:00 back 17:00
+1942-01-11,(task on frame 608),,,8,20,12,2240,584,0609,
+1942-01-12,vehicle maintenance at Taiping for the move south,Taiping,,,,,,,0609,no block
+1942-01-13,(task on frame 611),,,5,12,7.5,1400,364,0612,
+1942-01-14,"Sgt Tada 6 trucks: bedding to Taiping, polished rice both ways (field freight depot); Lt Yamamoto 6 trucks: 38 wounded/sick + 4 British POW patients Ipoh -> Sungei Patani, night stop, return with hardtack to Taiping",Taiping / Ipoh,Sungei Patani,12,31,18,4440,1157,0612-0613,two tasks combined in one block
+1942-01-15,military stores Taiping <-> Sungei Patani for field freight depot (Sgt Fukai),Taiping,Sungei Patani,9,21,14,2520,658,0614-0615,08:50-20:30
+1942-01-16,"Cpl Nakamura 4 trucks: tabi/stores Sungei Patani freight depot -> Taiping; Sgt Watanabe 6 trucks: captured beer, milk etc + 10 men Taiping <-> Port Weld",Taiping,Sungei Patani / Port Weld,10,22,15,1408,366,0615-0616,
+1942-01-19,"field freight depot: type 93 flame-throwers, type 95 telegraph sets, type 95 light pontoons, type 91 inflatable boats (Sgt Fukai) -> Taiping station",Sungei Patani,Taiping,10,22,15,2800,720,0619,fuel read 七二〇 (norm gives 728); date inferred from order 54 recd 19 Jan
+1942-01-20,"field freight depot: dried noodles, malt[?], office stores (Sgt Watanabe, Cpl Nakamura)",Sungei Patani,Taiping,10,21,15,2800,720,0620,08:40-20:20
+1942-01-21,field MT depot: motor vehicle parts packages (Sgt Tada),Sungei Patani,Taiping,6,14,9,1680,437,0621,08:30-19:00
+1942-01-22,field ordnance depot: type 89 heavy grenade dischargers etc (Lt Yamamoto),Sungei Patani,Taiping,10,20,15,2800,720,0622,08:50-20:00
+1942-01-23,"flour, sugar, oil, plums[?] from Bukit Mertajam to Taiping field freight depot",Bukit Mertajam,Taiping,10,20,15,2380,619,0623-0624,return 19:00; task start on 0623 not read
+1942-01-24,field ordnance depot: type 96 15 cm howitzer shells to Taiping ordnance depot (Sgt Watanabe),Sungei Patani,Taiping,6,14,9,1680,424,0625,fuel 四二四 read at reduced scale [?] (norm 437); 08:50-21:00
