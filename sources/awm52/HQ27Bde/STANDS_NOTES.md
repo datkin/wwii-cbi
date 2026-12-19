@@ -1,6 +1,10 @@
 # Proposed changes to `analysis/stands/stands.csv` from the HQ 27 Aus Inf Bde war diary (AWM52 8/2/27/11-13)
 
-**Status: PROPOSALS ONLY.** `stands.csv`, `units/*` and `docs/design/*` have not been edited. The proposals are checked against
+**Status: APPLIED 2026-12-19** to `analysis/stands/stands.csv`, `units/strength_manual.csv`, `docs/design/rule-ledger.md` and
+`docs/design/logistics-evidence.md` (stands v0.9); see `analysis/stands/CHANGELOG_awm52_27bde.md` for every change, the options chosen and
+the proposals not applied. The text below is the proposal as written.
+
+(Original status: proposals only.) The proposals are checked against
 `stands.csv` as it stood on 2026-12-19, *after* the 2/26, 2/29 and 2/30 passes were applied (S24 end 06:00, S33 start 15:00, S36 with C_2_4MG, S54 new).
 
 **Citations.**

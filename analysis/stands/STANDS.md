@@ -1,4 +1,4 @@
-# Commonwealth defensive stands, Malaya and Singapore 1941-42 (calibration table, v0.8)
+# Commonwealth defensive stands, Malaya and Singapore 1941-42 (calibration table, v0.9)
 
 `stands.csv`: 54 stands, one row per position held, from Kota Bharu (8 Dec) to the Singapore perimeter (15 Feb).
 `analyse.py` prints the tables below (`python3 analysis/stands/analyse.py`). Built 2026-12-19; same day, v0.1 applied the JACAR
@@ -8,7 +8,7 @@ unit histories (`CHANGELOG_uk_ind.md`: 65 field changes in 16 stands, 3 new stan
 war diary (`CHANGELOG_awm52_2-30.md`: 39 field changes in 7 stands, 1 new stand S53 Mandai Rd 11 Feb); v0.5 applied the 2/19 Bn AIF war diary
 (`CHANGELOG_awm52_2-19.md`: 32 field changes in 6 stands, no new stands, no time changed; C.2118 written up after 13 Feb, I.O. summaries a day late for 18-23 Jan); v0.6 applied the 2/18 Bn AIF war diary (`CHANGELOG_awm52_2-18.md`: 39 field changes in 7 stands,
 no new stands; S31 start 00:00 → 00:15 and S41 end 20:00 → 23:00 from Varley's reconstruction, whose times 'cannot be guaranteed'); v0.7 applied the 2/26 Bn AIF
-war diary (`CHANGELOG_awm52_2-26.md`: 37 field changes in 9 stands, 1 new stand S54 at 30 MP 29 Jan; S24 end 00:00 → 06:00 and S33 start 08:00 → 15:00 replace codings; contemporary Jan log, Feb log typed at Changi from daily notes); v0.8 applied the 2/20 Bn AIF war diary (`CHANGELOG_awm52_2-20.md`: 35 field changes in 7 stands, no new stands, no time changed; Jan-Feb narratives all written at Changi, weekly returns contemporary).
+war diary (`CHANGELOG_awm52_2-26.md`: 37 field changes in 9 stands, 1 new stand S54 at 30 MP 29 Jan; S24 end 00:00 → 06:00 and S33 start 08:00 → 15:00 replace codings; contemporary Jan log, Feb log typed at Changi from daily notes); v0.8 applied the 2/20 Bn AIF war diary (`CHANGELOG_awm52_2-20.md`: 35 field changes in 7 stands, no new stands, no time changed; Jan-Feb narratives all written at Changi, weekly returns contemporary); v0.9 applied the HQ 27 Aus Bde war diary (`CHANGELOG_awm52_27bde.md`: 33 field changes in 10 stands, no new stand, no time changed; Jan log a fair copy compiled after the records burnt 22 Jan, Feb log reconstructed from recollections).
 
 ## Method
 
@@ -155,6 +155,17 @@ unchanged and only the `c_losses` fill rises (37 → 40: S35, S41, S47). All its
 identifies Merrett as Maj R.O. Merrett of 2/20 (the C_MERRETT note in `units.csv` is wrong). S41 end 23:00 (from the 2/18 pass) was
 kept; 2/20's ~21:30 withdrawal order is in `notes`.
 
+The HQ 27 Aus Bde diary pass (v0.9) also changed text only, in ten stands (S23, S24, S33, S36, S38, S42, S46, S48, S53, S54): no time,
+duration, outcome, tank/AT or flank coding moved and no field went from empty to filled, so `analyse.py` prints the same tables. The
+January log is a fair copy compiled after the brigade's records burnt on 22 Jan; the February log says it was 'compiled entirely from
+recollections'. Its value is the order chain as Brigade understood it: for S36 the 9 Feb sequence (11:00 request, 14:00 conditional
+orders for a line on the railway, 16:00 and 22:30 Force HQ permission, 04:00 demolition and withdrawal), which has no trace of the 2/26
+log's 24:00 order or Oakes's ~03:00 change of line (recorded, not resolved); for S53 the 11 Feb counter-attack whose artillery had been
+taken away without notice. It also gives brigade casualty returns that differ from the battalion logs (S24 2/26 withdrawal: 2 killed
+3 wounded against 'without casualties'; S54: 8 killed or missing and 28 wounded, between the 2/26 log and narrative), the lost
+withdrawal-plan maps of 29 Jan (S54) and second-hand tank kills at Gemas (S23, 7-9 claimed). A 49 MP stand (2 Gordons, 26 Jan) was not
+added because the two accounts disagree on whether the Gordons were ordered back; its facts are in S33 `notes`.
+
 ## First look at relationships
 
 Small samples: read these as hypotheses, not estimates.
@@ -248,6 +259,7 @@ were not what decided most stands. Tanks against no AT, night, and the rear bein
 | S31/S34/S47 Nithsdale - Sarimbun - Mersing (v0.6) | 2/18 diary: Nithsdale claim of 600 J casualties for 98 own vs J Koba Det 'broke a stubbornly resisting enemy' 6 km N of Jemaluang (Kirby 'so mauled'); Sarimbun bombardment from 07:00 vs J fire for effect from 07:30; Mersing: 2/20 in contact N of the river 21 Jan vs J at the NW side of Mersing 24 Jan (probably different events). Diary in `alt_ja`, fields kept; diary reconstructed, times not guaranteed. Within the diary: cease-fire ORs 330 (p.34) vs 339 (p.35) |
 | S34/S47 Sarimbun - Mersing (v0.8) | 2/20 diary (written at Changi): Mersing contact 21 Jan and the bridge approaches rushed 05:00 22 Jan vs J Koba Det at the NW side of Mersing 24 Jan; Sarimbun 'definite reports of enemy landings in strength' 22:00 vs J 5 Div ashore 22:50 (start 22:30 kept). Diary in `alt_ja`, fields kept. Between diaries: Mersing Br blown 04:00 24 Jan (2/20) vs 23:00 23 Jan (2/18); Assheton killed 11:30 (2/20) vs after ~12:00 (2/18); Merrett's party ~50 (2/20) vs ~25 (2/18), on 2/29's left (2/20, Wigmore) vs right (2/19 App D) |
 | S24/S33/S36 Fort Rose - Simpang Rengam - Kranji (v0.7) | 2/26 diary: Fort Rose surrounded but not attacked until it left 04:00-06:00 19 Jan vs J withdrawal from the afternoon of 18 Jan (fits 1/13 FFR on its right); Simpang Rengam first ground attack 15:00 27 Jan vs J broke in 14:30 (and D Coy 2/29 14:00, from memory), J's night attack at milestone 49 vs a quiet night in the log; Kranji landing 20:00 (2/26 log) / 21:00 (2/30 log) vs J 20:15 and Kirby 21:00 (start kept). Diary in `alt_ja`, fields kept. Within the diary: 29 Jan losses 6 killed 25 wounded (log) vs 12 killed 51 wounded (narrative); Shell depot blown 04:30 (2/26) vs oil tanks ~05:30 (2/30) |
+| S24/S33/S36/S54 Fort Rose - Kranji (v0.9) | HQ 27 Bde diary: no JACAR conflict entered (its 14:30 first attack at Simpang Rengam agrees with J; its 21:30 first Kranji entry is a report time in a reconstruction). Between diaries: 2/26 withdrawal 19 Jan 2 killed 3 wounded (Bde) vs 'without casualties' (2/26); 29 Jan 2/26 losses 8 killed or missing 28 wounded (Bde) vs 6/25 (2/26 log) and 12/51 (narrative); 9/10 Feb no 24:00 order and no Oakes 03:00 change in the Bde log, Bde's line on the railway well N of the line 2/26 took; demolition 04:00 (Bde) / 04:30 (2/26) / ~05:30 (2/30); Oakes took over 08:30 8 Feb (Bde) vs 07:45 9 Feb (2/26); Gordons withdrawal from 49 MP 26 Jan ordered 18:30 (Gordons) vs unauthorised 19:00 (Bde) |
 | S23/S24 Gemas - Fort Rose (v0.4) | J 11 Inf 3 Coy has the enemy ~4 km W of Gemas at 12:55 16 Jan, a day after the 2/30 diary has the battalion gone (15:15 15 Jan); J '3 counter-attacks repulsed' 16-17 Jan vs two 2/30 patrol clashes. Diary in `alt_ja`, fields kept. Within the diary: Gemencheh blow 16:10 (log) / 16:15 / ~16:20 (narrative), first tank 09:15 (log) / ~08:00 (narrative) / 07:30 (2/4 A-Tk); narrative times used |
 
 ## Gaps (what the next pass needs)
