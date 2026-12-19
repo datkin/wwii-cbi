@@ -1,0 +1,30 @@
+date,time,place,type,detail_en,quantities,page,conf
+1941-12-08,dawn,Singora (S Thailand),landing,5th Division main body lands at Singora; brushes aside Thai troops and police and drives south,,0999,high
+1941-12-09,night,Sadao,night_attack,British mechanised force that had crossed the frontier northwards is broken up by night attack near Sadao,,0999,high
+1941-12-10,04:30,Thai-Malay frontier,attack,Saeki Detachment (5th Recon Regt; under Maj-Gen Kawamura from night of 9th) breaks through the frontier then advances against road demolitions and successive delaying resistance,,0999,high
+1941-12-10,14:00,frontier area,type,Saeki Det. reinforced with a tank company and an engineer platoon and made the raiding column (挺進隊): pursue mingled with the enemy and dash for the Perak River bridge,1 tank coy; 1 engr platoon,0999,high
+1941-12-10,24:00,frontier area,type,Saeki Det. reorganisation as raiding column complete,,0999,high
+1941-12-11,12:00,Changlun,attack,Saeki Det. follows the night attack of Tomono Bn (II/41 Inf); passes through Changlun and begins pursuit through a tropical squall,,0999,high
+1941-12-11,18:50,Asun,attack,"Saeki Det. catches British mechanised force with AT guns on the road and crews/troops sheltering from the squall in the rubber; tanks and light armoured cars lead, overrunning armoured cars and lorries on the road (map gives 18:50-19:10)",,1000;1001;1012,high
+1941-12-11,19:10,Asun,capture,"Whole depth broken through in about 20 minutes; enemy flees into rubber abandoning many tanks and vehicles. Map spoils: 100 lorries, 40 light armoured cars, 20 motorcycles, 12 grenade-throwers, 15 QF (AT) guns, 30 LMG, 9 light mortars, 100 rifles",J losses at Asun 1 killed 4 wounded (1010),1001;1010;1012,high
+1941-12-11,19:20,Chichi-pachang defile,enemy_observed,Saeki Det. reaches Chichi-pachang defile (Jitra advanced position); about 8 demolition charges on defile/bridges/road not yet fired; enemy of unknown strength with guns beyond,8 demolition sites,1002,high
+1941-12-11,19:20,Chichi-pachang defile,bridge_repaired,Tank company fires on enemy in front while 4th Coy and part of 2nd Coy remove the demolition charges under fire (map: charges and firing wire cut),8 demolition sites cleared,1002;1012,high
+1941-12-11,19:20,Chichi-pachang defile,shelled,Heavy British shellfire on HQ behind the defile; Asun stragglers fire into the rear; 2 light armoured cars sent back to attack them,2 light armoured cars,1002,high
+1941-12-11,19:30,Chichi-pachang,attack,Map: fighting at Chichi-pachang (Jitra advanced position) 19:30-20:40,,1012,high
+1941-12-11,19:40,Chichi-pachang defile,attack,1st and 2nd[?] Coys and artillery/engineers break through and catch up; mountain battery goes into action on the road to neutralise British guns; 2nd Coy sent round the west through jungle and shoulder-deep swamp (map: neck-deep; about 1 company) against the enemy left,,1002;1003;1012,high
+1941-12-11,20:20,Chichi-pachang,contact,Enemy main body begins to withdraw by stages towards Jitra; 2nd Coy pursues through rubber; strong counter-attack repulsed with mounting casualties,,1003,high
+1941-12-11,20:20,Chichi-pachang,enemy_observed,Withdrawing enemy sets fire to 6 ammunition vehicles; area extremely dangerous; wounded collected; main body pushes on towards Jitra in darkness,6 ammunition vehicles burnt,1003;1012,high
+1941-12-11,22:10[?],N of Jitra (1500 m),shelled,Tank company leading reaches the north end of the defile ~1500 m N of Jitra; fierce simultaneous fire from 20-odd guns and automatic weapons. Map dates the Jitra fight from 22:10[?] on 11th,20+ guns,1003;1012,med (time from map; reading uncertain)
+1941-12-12,03:50,Jitra (east of road),night_attack,Saeki decides to make the night attack alone; 1st Coy to attack enemy position east of the road,,1004,high
+1941-12-12,04:10,Jitra,night_attack,2nd Coy and medical unit catch up just after 04:00; all units move off at 04:10,,1004,high
+1941-12-12,05:00,Jitra (east of road; hollow),capture,1st Coy main body takes fire-point east of road; Yoshihiro Platoon takes pillbox (tochka) fire-point east of the hollow; ordered to hold,2 fire-points incl. 1 concrete pillbox,1004;1012,high
+1941-12-12,05:00,Jitra,casualty,Accurate heavy British shelling of front line and HQ; 1st Coy commander and many others killed or wounded,,1004,high
+1941-12-12,05:30,Jitra,shelled,2nd Coy commander with 2 platoons sent to support 1st Coy; concentrated fire from 20-odd British guns,20+ guns,1004,high
+1941-12-12,06:30,Jitra,type,Saeki decides to hold and expand gains to ease the main infantry's entry; reports to Okabe Unit (41 Inf) assembling 4 km to the rear,4 km,1004,high
+1941-12-12,06:30,Jitra (main road),attack,Several British counter-attacks with tanks (map: armoured vehicles) against the front line on the main road; held without food water or sleep until daybreak,several counter-attacks,1004;1012,high
+1941-12-12,09:00,Jitra,shelled,A little after 09:00 Okabe Unit artillery comes up and opens fire; British concentrated fire grows fiercer; 4th Coy reinforces the line to support 1st Coy (map: British gun position fired on ~09:20),,1005;1012,high
+1941-12-12,12:20,Jitra (east of road),attack,II/41 Infantry newly committed attacks from east of road; British artillery fire fiercer still (text reads 1220 or 1320; map 1220),1 bn,1005;1012,med (time)
+1941-12-12,12:35,Jitra,type,Maj-Gen Kawamura arrives at the front; attack stalled; orders Okabe (41 Inf) to relieve Saeki east of road and Watanabe (11 Inf) to night-attack west of road (text 1235 or 1335; map 1235),,1005;1012,med (time)
+1941-12-12,13:40,Jitra (hollow E of road),attack,About 300 British counter-attack Yoshihiro Platoon's fire-point with artillery support smoke candles and grenades; 4th Coy commander takes command and drives them south (map: 200-300),~300 (map 200-300),1005;1012,high
+1941-12-12,17:30,Jitra,contact,Enemy makes a general withdrawal while the Okabe/Watanabe attack is being prepared (map: about 17:30 enemy withdrew),,1005;1012,high
+1941-12-12,19:30,Jitra,type,Map: end of the Jitra fight (11th 22:10[?] to 12th 19:30),,1012,med

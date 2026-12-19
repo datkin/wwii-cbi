@@ -1,0 +1,30 @@
+side,unit,strength_or_equipment,role,page,conf
+J,Saeki Detachment (佐伯部隊) HQ: Lt-Col Saeki CO 5th Recon Regt,581 all ranks took part 11-12 Dec (29 officers + 552 WO/NCO/men),raiding column (挺進隊) leading 5th Div down the trunk road; under Maj-Gen Kawamura,1001;1017,high
+J,5th Reconnaissance Regiment (搜索第五聯隊) less 3rd Coy,21 officers + 353 men; companies 1 2 4 named; light armoured cars; signal platoon,core of detachment; 1st Coy made the Jitra night attack; 2nd Coy swamp flanking at Chichi-pachang; 4th Coy cleared demolitions and later reinforced the line,1001;1000;1017,high
+J,3rd Company 1st Tank Regiment (戰車第一聯隊第三中隊),4 officers + 92 men; number of tanks not stated,leading element of the advanced guard; led the Asun charge; fire support at Chichi-pachang; head of column at Jitra,1001;1000;1017,high
+J,9th Battery 5th Field Artillery Regt (野砲兵第五聯隊第九中隊) less 1 platoon,2 officers + 43 men (shown as 山砲中隊 mountain gun company in order of march and Table 2),direct fire from the road at Chichi-pachang; counter-battery,1001;1000;1017,high
+J,1 platoon 5th Engineer Regiment (工兵第五聯隊一小隊),1 officer + 43 men,demolition clearance (arrived after 19:40 at Chichi-pachang),1001;1002;1017,high
+J,divisional wireless section (師團無線一分隊),1 section,rear communications,1002,high
+J,part of medical unit (衞生隊ノ一部; combat aid group 1),1 officer + 18 men,casualty collection,1002;1017,high
+J,epidemic-prevention and water-supply section (防疫給水部),3 men,with main body,1000;1017,high
+J,order of march - advanced guard (尖兵),tank company; 4th Coy; 1 platoon of 2nd Coy,lead,1000,high
+J,order of march - main body (本隊),regimental HQ; signal platoon; 2nd Coy (less 1 platoon); mountain artillery company; 1st Coy; engineer platoon; medical unit; water-supply section,follow-on,1000,high
+J,II Battalion 41st Infantry Regt (Tomono Bn 友野大隊),1 bn; strength not stated; not in Table 2,night attack at Changlun 10/11 Dec; committed east of road at Jitra ~12:20 12 Dec,0999;1002;1005;1012,high
+J,41st Infantry Regt artillery (仝砲兵隊) / Okabe Unit artillery,not stated,opened fire a little after 09:00 12 Dec,1002;1005,high
+J,Okabe Unit (岡部部隊 = 41st Infantry Regt),regiment; assembling 4 km behind at 06:30 12 Dec,ordered to relieve Saeki east of road (afternoon 12 Dec),1004;1005,high
+J,Watanabe Unit (渡邊部隊 = 11th Infantry Regt),regiment; not engaged,preparing night attack west of road when British withdrew,1005,high
+J,Kawamura Unit (河村部隊 = 9th Inf Bde),Maj-Gen Kawamura,commander arrived at front ~12:35 12 Dec,0999;1005;1012,high
+C,Indian 11th Division (6th and 15th Brigades),about 9 infantry battalions plus supporting arms; about 5400 men; about 90 tanks; about 54 AT guns; '10 tanks and 6 AT guns per infantry battalion'; all arms mechanised,defending Jitra (Japanese estimate),1001,med (J estimate; 'tanks' are carriers/armoured cars)
+C,British mechanised force at Asun,AT guns on road; armoured cars and lorries; at Asun captured 100 lorries 40 light armoured cars 20 motorcycles 12 grenade-throwers 15 QF guns 30 LMG 9 light mortars 100 rifles,outpost / covering force caught sheltering from squall,1000;1012,med
+C,Chichi-pachang advanced position (Jitra forward position),strength unknown; guns; demolition charges at ~8 places; ammunition lorries,delaying position in defile,1002;1003;1012,med
+C,artillery,20-odd guns firing concentrations; positions mostly in rubber; hard to locate; zone of fire 3 km deep x 1-2 km wide in front of demolition points,Jitra main position fire plan,1003;1004;1008;1012,high
+C,Indian Army 1 bn (Punjab) (印度軍一大 パンヂヤブ),1 bn,front line west of road at Sungei Bata (Map 2),1014,high
+C,British Army 1 bn (Leicester) (英軍一大 レスター),1 bn,west of road behind the Punjabis (Map 2),1014,high
+C,British Army 1 bn (East Surrey) (英軍一大 イーストサーリー),1 bn,depth near Jitra village west of road (Map 2),1015,high
+C,1 bn (Gurkha) (一大 グルカ),1 bn,rear south of Jitra (Map 2),1015,high
+C,1 bn from Alor Star (一大 アロールスターヨリ),1 bn,reinforcement on the road south of Jitra (Map 2),1015,med
+C,1 bn withdrawn from the advanced position (一大 前進陣地ヨリ後退ス),1 bn,south-east (Map 2),1015,med
+C,companies east of road,4 x 1 coy (一中) plus '4/9[?]' at HQ flag; '(4)' at Bata river crossing,east sector along Sungei Bata to the jungle,1014;1015,med
+C,forward small parties,1 coy NW of road junction + gun positions,'small units sent forward resist in turn and fall back',1014,high
+C,AT obstacles,AT ditch (triangular-section water-filled) across the road; AT minefield east of road; camouflaged tank-trap pits; 2 concrete pillboxes,main line at Jitra (Map 1),1012;1013,high
+C,counter-attack force,about 300 (map 200-300) with smoke candles and grenades; earlier several counter-attacks with tanks/armoured vehicles,local counter-attacks 12 Dec,1004;1005;1012,high
