@@ -16,7 +16,7 @@ date,time,time_malaya,place,type,detail_en,quantities,page,conf
 1942-02-13,14:00,12:30,SW of Mental Hospital,surrender,~150 Indian troops surrender; 1 white POW,POW ~151,jacar:C14110712400@1521,B
 1942-02-13,14:30,13:00,Paya Lebar,capture,Kawabata bicycle officer patrol captures a lorry (18 men) a car and an armoured car,POW 18; lorry 1; car 1; armoured car 1,jacar:C14110712400@1521; jacar:C14110712900@1599,A
 1942-02-13,16:00,14:30,S of Paya Lebar-Changi road,halt,Halts under shellfire,,jacar:C14110712400@1523,B
-1942-02-14,08:00,06:30,500 m NE of Bidadari,contact,"Contact with wired main position on a cliff",,jacar:C14110712400@1527,B
+1942-02-14,08:00,06:30,500 m NE of Bidadari,contact,Contact with wired main position on a cliff,,jacar:C14110712400@1527,B
 1942-02-14,10:30,09:00,Bidadari,attack,First enemy line broken,,jacar:C14110712400@1528,B
 1942-02-14,11:00,09:30,Bidadari,breakoff,Breaks off by regimental order after boundary with 5 Div is extended,"enemy shot 40; POW 300 (3 white officers); own killed 1 off + 2, wounded 2",jacar:C14110712400@1528; jacar:C14110712900@1605,B
 1942-02-14,15:30,14:00,1.5 km E of Macpherson road,contact,Meets strong enemy position (~500 [?]); fight bogs down; battalion digs in,enemy ~500 [?],jacar:C14110712400@1532,C
@@ -34,3 +34,15 @@ date,time,time_malaya,place,type,detail_en,quantities,page,conf
 1942-02-15,12:00,10:30,Macpherson road,order,Tank unit main body to work with the right attack unit (I/4 Gds); one tank coy with the left attack unit,,jacar:C14110713000@1612-1613,high
 1942-02-15,18:30,17:00,Bidadari △85,order,Order 358: artillery 5-3-1 min concentration on Bidadari 85 and the pond S of it planned 18:30 Tokyo with time from division; 2-min concentration on junction 1.2 km E of Kallang bridge,,jacar:C14110713000@1614-1615,high
 1942-02-15,20:15,18:45,Geylang Serai,ceasefire,Left wing order 359: enemy has surrendered; stop attack; hold positions overnight; guard against fifth column,,jacar:C14110713000@1616,high
+1942-02-11,13:00,11:30,Mandai,intel,Bn order 199: enemy on Mandai hill seems Australian and shows signs of withdrawal,,jacar:C14110713100@1623,high
+1942-02-11,18:20,16:50,Bukit Timah road junction,order,Order 200: 3 Coy detached as auxiliary military police at the Bukit Timah junction under 2nd Field MP Unit,1 coy,jacar:C14110713100@1625-1626,high
+1942-02-12,19:00,17:30,Ang Mo Kio,intel,Order 201: enemy position with guns near Ang Mo Kio; Yamamoto Det attacking rear of Nee Soon position since morning,,jacar:C14110713100@1627,med
+1942-02-13,08:30,07:00,Paya Lebar,move,Order 202: regiment becomes Inf Gp advance detachment; bn passes through III Bn and thrusts on Paya Lebar through rubber,,jacar:C14110713100@1630,high
+1942-02-13,14:30,13:00,Mental Hospital,withdrawal,Order 203: enemy at the Mental Hospital has withdrawn; Kawabata bicycle officer patrol sent to Paya Lebar,,jacar:C14110713100@1632,med
+1942-02-14,01:00,23:30,Paya Lebar,order,Order 204: move-off for the advance on the Kallang bridge set at 01:00 14 Feb (narrative and order 353 give 06:00),4 km,jacar:C14110713100@1634,med
+1942-02-14,08:40,07:10,Bidadari △85-△75,attack,Order 205: attack on enemy first line △85-△75; AT gun platoon posted at junction against tanks,,jacar:C14110713100@1635-1636,high
+1942-02-14,11:30,10:00,S of Paya Lebar,withdrawal,Order 206: bn breaks off the attack and concentrates on △110 because the boundary with 5 Div was extended; 1 Coy screens,,jacar:C14110713100@1637-1638,high
+1942-02-14,16:00,14:30,Paya Lebar rd - Macpherson rd junction,attack,Order 208: attack on strong position; covered (bunkered) MGs; engineer platoon to use flamethrowers,,jacar:C14110713100@1641-1642,high
+1942-02-14,20:00,18:30,W of Malay Settlement,order,Order 209: stubborn resistance; first-line companies close up at dusk for a dawn attack,,jacar:C14110713100@1643,high
+1942-02-15,18:30,17:00,Bidadari △85,attack,"Order 210: 5-3-1 min artillery concentration on △85 and pond S; attack time 18:30 planned, by separate order; tanks support left wing",,jacar:C14110713100@1645-1647,high
+1942-02-15,20:30,19:00,E end of Macpherson road,ceasefire,Order 212: enemy has surrendered; attack stopped; Kawabata platoon sent to stop the right first line E of Bidadari,,jacar:C14110713100@1648,high
