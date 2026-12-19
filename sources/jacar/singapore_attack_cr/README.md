@@ -153,31 +153,63 @@ Parts 2-3 also assess the enemy's quality and tactics, the weather, terrain and 
 9. **Officers:** annexes 1-1 and 1-2 list the company and platoon commanders by name. The Kimura (10 Coy), Mōri (11 Coy) and
    Takani (12 Coy) platoons named in the narrative are identified there.
 
+## (d) Findings from chunk 3 (11-12 Feb, C14110616700 and C14110616800)
+
+1. **11 Feb, Pt 145 (not Pt 45):** the chapter title reads 一四五高地 (0667). After a night of counter-attacks on Pts 155/186,
+   114i (Ko 57, 02:30 [01:00]) made III Bn regimental reserve E of Pt 186; at ~11:00 [09:30] 114i passed under Maj Gen Takumi
+   (23 Bde) beside a battalion of 55i (Ko 58), and III Bn became the centre front line to cut the retreat S of Bukit Timah
+   (0668-0678).
+2. **11 Feb attack:** from 11:35 [10:05] III Bn attacked past Pt 145; enemy guns near Bukit Timah fired concentrations and a
+   covering barrage that stopped the main body; 10 Coy's Kimura platoon alone took Pt 125 NE of Pt 120 (~12:20 [10:50]); shells
+   hit the battalion command group and killed the adjutant. A "friendly unit" broke into Bukit Timah village first; at 15:00
+   [13:30] 114i Ko 60 ordered pursuit towards Keppel Harbour, naming the Tiger Beer brewery, Ayer Rajah Rd and the Alexandra
+   stream; III Bn night-marched through rubber to I Bn's position (~23:00 [21:30]) (0679-0686).
+3. **11 Feb results:** enemy ~700 with field/mountain guns and mortars, 102 bodies, PW 31; own killed 1/3/6, wounded 2/10/33[?]
+   (0687-0692). The 1:25,000 map matched the ground; the Land Survey 1:50,000-1:100,000 did not (0687).
+4. **12 Feb, Pt 200 (Reformatory School):** III Bn was shelled all night 11/12 in its assembly area W of Pt 158 (peak 04:00
+   [02:30]). Ordered at 16:50 [15:20] to take Pt 200 by a dusk attack as the jump-off for the division's dawn attack (Ko 62),
+   10 Coy and 2/12 Engr Coy crossed the saddle at 19:50 [18:20], took the plateau NW of Pt 200 with the bayonet ~20:30 [19:00]
+   and Pt 200 ~21:00 [19:30] (0694-0706).
+5. **12 Feb night:** Australian/British counter-attacks of 300-600 from 21:15 [19:45], hand-to-hand and grenade fighting, enemy
+   mines; the 10 Coy commander was shot and the 12 Coy commander killed; the wire to the regiment was cut and a runner took
+   an hour; 8 Coy (II Bn) and medics were sent (Ko 63); the enemy withdrew after 02:00 [00:30] on 13 Feb (0708-0717).
+6. **12 Feb results:** enemy ~1,000 British/Australian with strong artillery, "counter-attacks of unprecedented tenacity",
+   214 bodies, PW 16; own killed 2/10/21, wounded (3)4/12/(3)30. Captures included 50 telephones, 3 searchlights, a sound
+   locator, 1,000 [coils] of wire and 500 [cans] of heavy oil (0718-0724).
+7. **Ammunition per battalion-day:** 11 Feb rifle 1,743, LMG 1,970, HMG 1,200; 12 Feb rifle 2,760, LMG 4,430, HMG 3,610, grenades
+   115, discharger 121, bn gun 54, regt gun 14 (0691, 0723). Rifle rounds were fed to the LMGs (0691).
+8. **Orders:** full text of 114i Ko 57-63 and Kame 35-41.
+9. **Spot heights:** the 114i/56i heights 120/125/127/200 match the Commonwealth feature numbers (S41's feature 127): both sides
+   used the British 1:25,000 sheets.
+
 ## Coverage
 
 - **Transcribed in full:** C14110616200 pp.1-3, C14110616300 p.1, C14110616400 pp.1-44 (frames 0552-0599);
-  C14110616500 pp.1-30 (frames 0600-0629); C14110616600 pp.1-38 (frames 0630-0666, plus the unnumbered target sheet p.32).
-  116 pages in total. Page 0553 is a blank redacted sheet (one line).
-- **Partly legible:** annex table 2-2 (0664). A dark gutter band hides most of the strength rows; the loss rows are read.
-  Uncertain readings are marked `[?]` throughout, mainly some order times (the minute digits) and some personal names.
-- **Typed only (page_map from contact sheets):** C14110616700 to C14110617000 (113 pages, frames 0667-0779).
+  C14110616500 pp.1-30 (frames 0600-0629); C14110616600 pp.1-38 (frames 0630-0666, plus the unnumbered target sheet p.32);
+  C14110616700 pp.1-26 (frames 0667-0692); C14110616800 pp.1-32 (frames 0693-0724). 174 pages in total. Page 0553 is a blank
+  redacted sheet (one line).
+- **Partly legible:** annex table 2-2 (0664). A dark gutter band hides most of the strength rows; the loss rows are read. The
+  men's strength cells of tables 2-3 (0690) and 2-4 (0722) are faint and marked `[?]`; the HQ cell of table 1-3 (0689) is under
+  the gutter. Uncertain readings are marked `[?]` throughout, mainly some order times (the minute digits, often written
+  between the lines) and some personal names.
+- **Typed only (page_map from contact sheets):** C14110616900 and C14110617000 (55 pages, frames 0725-0779).
 
 ## Progress (for continuation)
 
-- **Last done:** C14110616600 p.38 (frame 0666). Chunk 2 is complete: transcript, page_map rows, events/forces/results/orders/
-  strength CSVs, and STANDS_NOTES additions for 616500 and 616600.
-- **Next:** C14110616700 p.1 (frame 0667: the chapter on the fight near Pt 45/145 SW of Bukit Timah, 11 Feb), then 616800,
-  616900 and 617000. Suggested chunks:
-  - chunk 3: 616700 (26 pp) + 616800 (32 pp);
-  - chunk 4: 616900 (40 pp) + 617000 (15 pp), then STANDS_NOTES and LEDGER_NOTES in full.
+- **Last done:** C14110616800 p.32 (frame 0724). Chunk 3 is complete: transcript, page_map rows, events/forces/results/orders/
+  strength CSVs, README (d), and the chunk-3 section of STANDS_NOTES for 616700 and 616800.
+- **Next:** C14110616900 p.1 (frame 0725), then 617000. Chunk 4: 616900 (40 pp) + 617000 (15 pp), then STANDS_NOTES and
+  LEDGER_NOTES in full (turn the preliminary chunk 1-3 notes into `field: current -> proposed` proposals with priorities).
 - **What a fresh agent must know:**
-  - **Workflow:** chunk 2 used `/tmp/claude-0/s/046771463014/scratchpad/work/sgatk2/`. `prep4.sh <dir> <out> n1 n2 n3 n4`
-    makes a 4-page row; it works for the large hand of the early pages. `prep2.sh <ref> n1 n2 <out>` makes 2 pages at 150 dpi,
-    1150 px tall; use it for denser pages. Tables are landscape with the table in the left half: render at 220 dpi, trim, then
-    crop about 9-45 % of the width and 0-75 % of the height, and `-normalize` the faint ones.
-  - **Each chapter has the same structure:** a narrative with Kame orders, then a map, then annexes 1-n (officers), 2-n
-    (strength taking part and killed/wounded; parenthesised figures beside the numbers, meaning not stated), 3-n (ammunition
-    and weapons lost) and 4-n (captures). The 11 Feb annexes should be 1-3 to 4-3.
-  - **Names:** the battalion's orders are 亀作命 (Kame) Nos. 24-34 so far; the regimental orders are 歩一一四作命(甲) Nos. 48-56.
-    The writer gives the imperial year as 二六〇三 (sic, for 2602).
-  - **Repeated uncertain term:** 「兩[?]兵[?]線路」 (0616, 0647), possibly a railway or a track.
+  - **Workflow:** chunk 3 used `/tmp/claude-0/s/046771463014/scratchpad/work/sgatk3/` (`prep4.sh <dir> <out> n1 n2 n3`, three
+    portrait pages at 100 dpi in a row, was legible for all narrative pages of this hand; zoom at 150 dpi only for between-the-
+    lines insertions). Tables: render at 200 dpi, crop ~45-50 % of the width from x≈250 px and 80 % of the height, `-normalize`;
+    the titles sit in the right-hand columns, sometimes under the gutter band.
+  - **Chapter structure** unchanged (narrative with orders, sketch map, annexes 1-n to 4-n). The 13-15 Feb annexes should be
+    1-5 to 4-5 (and possibly -6).
+  - **Names:** battalion orders 亀作命 (Kame) Nos. 24-41 so far; regimental orders 歩一一四作命(甲) Nos. 48-63; the regimental
+    commander signs 小久大佐. From 11 Feb 114i is under Maj Gen Takumi (侘美, 23 Bde). Company commanders by 12 Feb: 9 Coy 代
+    田中一宏, 10 Coy 西頭武一 (wounded 12 Feb), 12 Coy 阿保助九郎 (killed 12 Feb), 3 MG 稲田伸夫; the adjutant was killed 11 Feb.
+  - **Repeated uncertain term:** 「兩[?]兵[?]線路」 (0616, 0647), 「[illeg]線路」 (0679), 「炎[鐵?]線路」 (0702-0703): probably 鐵線路,
+    the railway.
+  - **Times** written between the lines of order headings are often only partly legible; cross-check them with the narrative.

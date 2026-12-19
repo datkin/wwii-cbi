@@ -114,3 +114,100 @@ Times Tokyo, Malaya in brackets. Everything below is to be turned into `field: c
   Kranji. Still open.
 - **Missing ids:** 5th and 7th Independent Anti-tank Companies, 2nd Coy 12th Engineer Regt, II/18th Mountain Artillery, 56i
   (check `units/units.csv`).
+
+## Chunk 3 additions (C14110616700, C14110616800; 11-12 Feb) — still preliminary
+
+Times are Tokyo with Malaya (−1:30) in brackets. Final `field: current -> proposed` wording is left to chunk 4.
+
+### 11 Feb: Pt 145 / Pt 186, SW of Bukit Timah (S39, S40, S41)
+
+- **Chapter title settled:** the 11 Feb fight is at **Pt 145** (一四五高地), not Pt 45 (jacar:C14110616700@0667). Pt 145 is
+  ~1 km SW of Bukit Timah village (annex titles, 0690-0692).
+- **Night 10/11:** "repulsing several enemy counter-attacks" under shellfire all night on Pts 155/186 (0668). This fits S39
+  (X Bn's perimeter N of Jurong trig, attacked 03:00 Malaya; Merrett's force surrounded N of Reformatory Rd 23:00) from the
+  other side: III/114i was plausibly one of the forces the X Bn/Merrett parties ran into (not proven). Candidate S39 `notes`/`alt_ja`: "J (III/114i)
+  report several counter-attacks on Pts 155/186 SW of Bukit Timah in the night 10/11 Feb, all repulsed"
+  (jacar:C14110616700@0668; jacar:C14110616600@0659). Priority B.
+- **Command change:** from ~11:00 [09:30] 11 Feb 114i came under Maj Gen Takumi (23 Bde) as the left front line, with a
+  battalion of 55i on its right (114i Ko 58, 0674). S41/S40 `att_units` could add J_23BDE / J_55INF (ids exist). Priority B.
+- **Attack and artillery (S41 / S40 boundary):** III Bn attacked from the plateau E of Pt 186 at 11:35 [10:05] toward the S side
+  of Pt 145; enemy guns near Bukit Timah put down concentrations and then a withdrawal barrage that stopped the main body;
+  10 Coy's Kimura platoon took **Pt 125 NE of Pt 120** at ~12:20 [10:50] (0679-0680). The 2/18 diary in S41 has feature 127
+  (756130) attacked "shortly after 08:00 and ~13:00" (Malaya) on 11 Feb: the 114i/56i numbering (Pts 120/125/127) matches
+  the Commonwealth feature 127, so Japanese spot heights here are the British 1:25,000 heights (feet). Candidate S41 note.
+  Priority B.
+- **Bukit Timah village:** III Bn was about to break into the village (with 11 Coy, the engineers and heavy weapons) when "a
+  friendly unit that had pushed close to Bukit Timah overnight" broke in first (~13:00-14:30 [11:30-13:00]); 114i Ko 60 at
+  15:00 [13:30] states the Bukit Timah enemy "almost entirely surrounded and destroyed" and orders pursuit to Keppel Harbour
+  (0681-0682). Useful for S40 (Racecourse/Bukit Timah Rd) timing. Priority C.
+- **J force (S41 `att_*` or S40):** III/114i less 12 Coy (regimental reserve) + 1 pl regt-gun coy + 2/12 Engr Coy + 5th
+  Independent AT Coy + part regt signals; officers (3)25 (annex 2-3, 0690). Men totals illegible.
+- **C (alt_ja):** enemy ~700 British/Australian[?] with field and mountain guns and mortars; 102 bodies; PW 1 offr, 3 NCOs,
+  27 men (0687, 0692). Captures small (2 LMG, 16 rifles, 2,400 AA shells).
+- **J losses:** killed 1 offr (the adjutant), 3 NCOs, 6 men; wounded 2 offrs, 10 NCOs, 33[?] men (narrative 0687; table 2-3:
+  (3)1 / 10 / (3)29) (0687, 0690). Mostly to shellfire, including a direct hit on the battalion command group (0680).
+- **Ammunition (11 Feb):** rifle 1,743, LMG 1,970, HMG 1,200, grenades 32, discharger 69, bn gun 17 (0691); rifle rounds were
+  fed to the LMGs. For LEDGER_NOTES (chunk 4).
+
+### 12 Feb: Pt 200, 500 m SE of the Reformatory School (S41)
+
+- **Place:** 「二〇〇高地」, 500 m SE of the Reformatory School, near the Reformatory Rd 10-mile post fork; the battalion gun was
+  sited "left of the 炎[鐵?] line" (probably 鐵線路, the railway), and the bn HQ was 900 m NW of Pt 200 (0693, 0702, 0706-0707).
+  S41's `place` ("Holland Road / railway / Point 200") fits. 56i was to take tri. pt 127 (Ko 62, 0699).
+- **Timeline for S41 (Tokyo [Malaya]):** III Bn shelled all night 11/12 in its assembly area 500 m W of Pt 158 (24:00-08:30
+  [22:30-07:00], peak 04:00 [02:30]) (0694). Dusk attack ordered 16:50 [15:20] (Ko 62); 10 Coy moved 19:00 [17:30], saddle N
+  of Pt 200 19:40 [18:10]; the assault went in 19:50 [18:20]; plateau NW of Pt 200 taken with the bayonet ~20:30 [19:00]; Pt
+  200 itself ~21:00[?] [19:30] (0703-0706). Counter-attacks from 21:15 [19:45] (Bn report 0715), the main one ~22:35 [21:05],
+  hand-to-hand until about midnight; enemy withdrew after 02:00 [00:30] 13 Feb (0717). S41 has the 22 Aus Bde withdrawal ordered
+  ~22:00 and 2/18 moving at 23:00 Malaya: the Japanese counter-attacks at 19:45-~22:30 Malaya are then the Australian rearguard
+  fight before the withdrawal, and "after 02:00 Tokyo" = 00:30 Malaya is the last contact. Candidate S41 `notes`; consider
+  whether `end` 23:00 should note the J last contact at 00:30 13 Feb (Malaya) in `alt_ja`. Priority A.
+- **J force (S41 `att_men`):** III/114i less 11 Coy + regt-gun coy (less 1 pl) + 2/12 Engr Coy (less pls) + 5th Independent
+  AT Coy + part regt signals; officers (3)22; III Bn officers (3)14 (annex 2-4, 0722). III Bn had been through three days of
+  fighting (killed 3+1+2 officers so far) and both its 10 and 12 Coy commanders fell on Pt 200. Men totals faint; a
+  reasonable reading of the cells is a few hundred men. Reinforced in the night by 8 Coy (II Bn) under 114i Ko 63 (0716-0717).
+  Priority B, with the figures marked faint.
+- **C (alt_ja):** at 19:40 [18:10] only snipers and sentries, main body "in barracks to the rear"; at least 200 on Pt 200 when
+  the assault went in; counter-attacks put at 300-400 (10 Coy), ~500 (12 Coy) and 500-600 (Bn report); day total "about 1,000
+  British and Australian with strong artillery", "the tenacity of their counter-attacks unlike anything seen before" (0704,
+  0710, 0714-0715, 0718). Enemy mines on Pt 200 (0712-0713). 214 bodies; PW 4 NCOs, 12 men (0718, 0724). Priority A for the
+  `alt_ja` (J view of the Pt 200 counter-attack), B for the mines (`prep`/`notes`).
+- **Captures (S41 notes):** 69 rifles, 1 mortar, 9 automatic rifles/SMGs, 18[?] LMG, 50 telephones, 2 switchboards, 3
+  searchlights, a generator, a sound locator, 1,000 [coils] of barbed wire, 500 [cans] of heavy oil (0724): a signals/AA/stores
+  area, consistent with the Reformatory/Holland Rd depots.
+- **J losses (S41 `j_losses`):** killed 2 offrs, 10 NCOs, 21 men; wounded (3)4 offrs (narrative 5), 12 NCOs, (3)30 men
+  (0718, 0722). S41 currently has only "'heavy casualties' admitted (kirby1:6816)". Priority A.
+- **Artillery:** III Bn was shelled heavily and accurately on both nights; its own support was the regimental-gun coy (14
+  rounds of Type 41 on 12 Feb) and the battalion gun (54 rounds); the "mountain artillery" opened on the enemy guns only after
+  midnight (0716-0717, 0723). Consistent with S41 `att_arty_note` (only one mountain artillery bn of 18 Div across). Priority B.
+- **Ammunition (12 Feb):** rifle 2,760, LMG 4,430, HMG 3,610, grenades 115, discharger 121, bn gun 54, regt gun 14 (0723).
+
+### Proposed `units/strength_manual.csv` rows (draft; final in chunk 4)
+
+| unit_id | date | src | action | men | kind | basis | conf | note | unit_raw |
+|---|---|---|---|---|---|---|---|---|---|
+| J_114INF | 1942-02-11 | jacar:C14110616700@0690 | Pt 145 SW of Bukit Timah | | engaged | officers (3)25 incl. attachments; men illegible | l | III Bn only; no battalion id | III/114i + attachments |
+| J_114INF | 1942-02-12 | jacar:C14110616800@0722 | Pt 200 (Reformatory) | | engaged | officers (3)22 incl. attachments; men faint | l | III Bn only; no battalion id | III/114i + attachments |
+
+(The `men` cells are left blank because the men's columns are not reliably legible; a re-read at 300 dpi of the III Bn cells
+of 0690 and 0722 might recover them.)
+
+### Readings settled / still open (chunk 3)
+
+- **荻野竜馬** belongs to the 5th AT Coy (table 1-4, 0721), not the engineers (0689 reading).
+- **「炎[鐵?]線路」** (0702-0703): probably 鐵線路 (railway); compare 「兩[?]兵[?]線路」 at 0616/0647 and 0679.
+- **Kame 36 time:** the insertion reads 12[?]3[?]0 but the order sets the advance for 11:40 and the attack began 11:35; the
+  insertion is probably 一一[?]〇〇 or similar.
+- **Pt 200 timings:** 0708 reads the first counter-attack at 2[?]1[?]:25, which conflicts with Pt 200 being taken ~21:00 and
+  Kame 40 at 21[?]5[?]0; the Bn report gives 21:15 for the start of the counter-attacks (0715).
+- **Unidentified captured item** 「[コンニテ?]彈」 2,000 rounds (0724).
+- **Missing ids (add to chunk-1 list):** none new; J_23BDE, J_55INF, J_56INF exist.
+
+### For the user (chunk 3)
+
+- **S41 end time:** the Japanese record contact on Pt 200 until 00:30 13 Feb (Malaya), after S41's 23:00 end. Options: (a) keep
+  23:00 and put the J time in `alt_ja`; (b) extend `end`. Recommendation: (a), since the later contact may be with units other
+  than 22 Aus Bde (e.g. the Gordons on its left).
+- **Japanese spot heights = British 1:25,000 heights:** 127, 200 etc. match the Commonwealth feature numbers. Should a
+  gazetteer of 18 Div "Pt nnn" be built from the 1:25,000 sheet (punch-list item 2)? Recommendation: yes, it would locate
+  every 114i order.
