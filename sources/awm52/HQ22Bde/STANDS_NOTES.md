@@ -1,5 +1,9 @@
 # Proposed changes to `analysis/stands/stands.csv` from the HQ 22 Aust Inf Bde war diary (AWM52 8/2/22/9)
 
+**Status: APPLIED 2026-12-19** to `analysis/stands/stands.csv`, `units/strength_manual.csv`, `docs/design/rule-ledger.md` and
+`docs/design/logistics-evidence.md` (stands v0.11); see `analysis/stands/CHANGELOG_awm52_22bde.md` for every change, the options chosen and
+the proposals not applied (X1 went into S39; the C2 perimeter was declined; S47 and S41 starts kept, questions open). The text below is the proposal as written.
+
 These are proposals only. **Neither `stands.csv` nor `units/*` has been edited.** Citations use `awm52-22bde:pNN` (PDF page
 numbers; see `README.md` and `transcript.md`). Times are Malayan local. Each item gives **field: current -> proposed**,
 followed by the evidence.
