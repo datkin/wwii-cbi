@@ -7,7 +7,7 @@ JACAR PDF URLs look like
 Within one item (one film reel):
   - the folder id (C200131880900) rises in step with the reference code (both by 100);
   - the file id (c1228300006) and the reel name (nansei-malayjava-024) are constant;
-  - the last two digits are _01 for text items and _00 for map sheets (both are tried);
+  - the last two digits are _01 for text items and _00 for map sheets (both are tried); one item used _01_01, which is tried too;
   - the image number (0995) is the reel frame of the first image of that sub-item.
     It roughly follows the CSV image counts but can drift by a frame or two,
     so the script probes a small window around the expected value.
@@ -41,7 +41,7 @@ def url_for(m, folder, ref, img, sfx="01"):
             f"{m['reel']}_{img:04d}_{sfx}.pdf")
 
 
-SFX = ("01", "00")
+SFX = ("01", "00", "01_01")  # _01_01 seen once (C14110707800)
 
 
 def get(url):
