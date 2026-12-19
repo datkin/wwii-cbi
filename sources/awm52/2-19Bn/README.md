@@ -6,7 +6,7 @@
   It is cited as `awm52-2-19:pNN`, where NN is the PDF page. **This file is transcribed in full**, apart from the repeats noted below.
 - **AWM52 8/3/19/5**, October–December 1941. **RCDIG1021334** (189 pp.), cited as `awm52-2-19:dec-pNN`. Every page is in
   page_map, the December log is summarised day by day, and the field returns are entered in strengths.csv. No other part is transcribed.
-- I did not open the three message-file volumes, RCDIG1025880, RCDIG1021335 and RCDIG1021336.
+- The three message-file volumes, RCDIG1025880, RCDIG1021335 and RCDIG1021336, were indexed later (see "Message files" below).
 - The scans are greyscale, one embedded JPEG per page (about 2048 px wide). I extracted the images with `pdfimages -j`, applied
   autocontrast and gamma, and read them in 2–3 horizontal strips. Some passages were cropped and enlarged, for example the
   overwritten times on p.24. The PDFs live in `cache/uploads/awm52/2-19Bn/`, which git ignores.
@@ -22,6 +22,7 @@
 | `engagements.csv` | 10 fire actions: Bakri 19–20 Jan, Parit Sulong 21–22 Jan (tanks), the landing 8–9 Feb, and Jurong trig 11 Feb. Same header as 2/29 and 2/4 A-Tk; the `battery`/`troop` columns name the unit or sub-unit. |
 | `strengths.csv` | Diary and field-return strengths Oct–Dec 1941, the strength going into action on 18 Jan, casualties, the re-formed battalion 25 Jan, and the remnants on 9 and 13 Feb. |
 | `STANDS_NOTES.md` | Proposals for `analysis/stands/stands.csv` and `units/strength_manual.csv`. These are proposals only; neither file has been edited. |
+| `messages_page_map.csv` | One row per page of the three message-file volumes (821 pages): `msg1-pNN` = RCDIG1025880, `msg2-pNN` = RCDIG1021335, `msg3-pNN` = RCDIG1021336. Header `file,page,kind,date,time_local,from_to,note`. |
 
 ## What the file contains
 
@@ -249,5 +250,50 @@ and 6 Pl. D Coy repulsed 5 boats at the S. Berih. This is the junction of JACAR'
 - Tate's citation date, typed over (p.58); the hour of the night tank attacks (App B 2200 against 2/29's 1930/2030).
 - The award citations pp.52–57 and 59–61 were summarised, not transcribed; the names should be checked letter by letter before use.
 - The Oct–Nov orders and returns are page-mapped from contact sheets only; the officer figure for 2 Nov (3[?]9) is unclear.
-- The message-file volumes (RCDIG1025880, RCDIG1021335, RCDIG1021336) were not opened. They may hold the original signals for
-  19–22 Jan and 8–9 Feb.
+- Answered: the message-file volumes (RCDIG1025880, RCDIG1021335, RCDIG1021336) cover 29 Nov – 29 Dec 1941 only; they hold no
+  signals for 19–22 Jan or 8–9 Feb (see "Message files" below).
+
+## Message files (AWM52 8/3/19/6-8)
+
+- **What they are.** Three volumes of signals: 8/3/19/6 "Messages 1" (RCDIG1025880, 370 pp), 8/3/19/7 "Messages 2"
+  (RCDIG1021335, 299 pp) and 8/3/19/8 "Messages 3" (RCDIG1021336, 152 pp).
+  - The first two are almost all Army Form C.2128 message forms and V/E (verbal) slips.
+  - Messages 3 is mostly "G and I Messages Log" sheets, IN and OUT (87 pp). It also has battalion Op, Adm and Routine Orders
+    for 30 Nov–23 Dec, an Intelligence Summary for 9 Dec, an abbreviations list and a few loose forms.
+- **How they were mapped.** Each page was read once from contact sheets; nothing was transcribed. Dates come from each form's
+  date box or each log sheet's header, one page at a time, not by batch. `[?]` marks an uncertain reading (293 rows).
+- **Dates.** All three volumes run from 29 Nov to 29 Dec 1941 and are not in strict order:
+  - Messages 1: 6–29 Dec, mostly 10–17 Dec.
+  - Messages 2: 29 Nov–27 Dec.
+  - Messages 3: 29 Nov–28 Dec. One D Coy report is dated "13 Oct. 41" as written (msg3-p48–50).
+- **Nothing bears on Jan–Feb 1942.** There is no page for 17–22 Jan (Bakri, Parit Sulong) or 8–9 Feb, so I wrote no events file.
+  The open point below about these volumes is answered in the negative.
+- **Call-signs.**
+  - To 6/7 Dec: LIXA = 2/19 Bn; BOBU, PAPA and FANI are brigade and higher.
+  - 7–17 Dec: LINU = 2/19 Bn, MUBO = 22 Bde, KILI then SOXA/DUFI = higher HQ, GELU = X Bty 2/10 Fd Regt, DELA = A/Tk.
+  - c.17–28 Dec: HOFI = 2/19 Bn, LAMA = 22 Bde, WEFO = higher HQ, DUSO = artillery.
+  - About 29 Dec: MURA = 2/19 Bn, JIBU = 22 Bde.
+- **December items of interest:**
+  - 29 Nov–1 Dec: ARMOUR and AWAKE ordered, then SEAVIEW (msg2-p151–167, msg3-p106).
+  - 6 Dec:
+    - BOBU warning order RAFFLES, "zero hour not before 1800 hrs" (msg2-p124).
+    - PAPA's 1300 air report: two groups of vessels 290 miles NE of Kota Bharu, sailing west (msg2-p131, msg3-p103).
+    - The companies in position at Mersing by 2205–2315 (msg3-p101).
+  - 8 Dec:
+    - 0225, MUBO: "Fighting started KOTA BAHRU … attack may be expected anywhere … stand to" (msg2-p95, msg3-p105).
+    - 0515: distant gunfire NE and SE of Mersing, "NO enemy landing reported yet", 100 rounds a rifle, grenades fused
+      (msg2-p78, msg3-p124).
+    - Two A/Tk guns go with convoy FUBI to Endau (msg2-p58).
+    - The civilian population north of Mersing is evacuated to Jemaluang (msg3-p125).
+  - 10–11 Dec:
+    - The paratroop alarm, 2020–2200 (msg1-p115–124, msg3-p90).
+    - In the event of a landing, one coy goes to Unnamed Estate 8533 (msg3-p90, p115).
+    - Mine allotment of 1000 A/Tk and 360 shrapnel by company (msg3-p115, p138).
+    - C Coy in position at Hill 167 by 1833 on 11 Dec (msg1-p103).
+    - "NO LANDING at KUANTAN" (msg3-p47).
+  - 14 Dec:
+    - Six cruisers 255 miles NE of Kuantan, "could arrive ENDAU 0430 MERSING 0530".
+    - 2240: "One hundred enemy vessels moving general direction MERSING". Unconfirmed at 2345 (msg1-p75–76, p370; msg3-p75).
+  - 15 Dec: shoot on sight armed Japanese in civilian clothes (msg1-p35, msg3-p71).
+  - 19/20 Dec: false report of fighting near Kota Tinggi at the harbour gate (msg3-p148–149).
+  - 21 Dec: a Dutch submarine survivor brought in from Tenggaroh (msg3-p68, p70, p152).
