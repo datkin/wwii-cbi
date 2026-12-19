@@ -1,0 +1,47 @@
+date,time_local,place,type,detail,quantities,page,conf
+1941-12-02,1450,Kota Tinggi,alert,SPRING EAST received; Kota Tinggi bridge to be handed to JVE,,dec-p130,high
+1941-12-06,1715,Kluang,alert,RAFFLES; Coy moved to Kluang 2000-2230; 1 Sec to Lenggor,,dec-p130,high
+1941-12-08,,Kluang-Jemaluang,demolition,road patrol; orders to load bridge demolition canisters; news of Kota Bharu landing,,dec-p130,high
+1941-12-11,0215,Kahang aerodrome,demolition,2 Sec with explosives to Kahang to mine aerodrome after 0130 airborne-landing warning; RAF later authorised aerial bombs,,dec-p131,high
+1941-12-16,,Kluang,equipment,200 A/T mines delivered by 2/6 Fd Pk Coy,200 A/T mines,dec-p131,high
+1941-12-19,,Kahang-Jemaluang rd,demolition,1 Sec completed demolition plans for all bridges Kahang-Jemaluang rd; 3 Sec plan for Melantire[?] rly bridge,,dec-p131,high
+1941-12-22,,Kluang-Jemaluang rd,roadblock,CRE orders 20 road blocks (concrete drums),20 blocks,dec-p131,high
+1941-12-29,,Kluang,air,"Kluang aerodrome bombed, 3 aircraft down",,dec-p132,high
+1941-12-30,,Parit Sulong,demolition,Lt Watson recce of Parit Sulong bridge and demolition scheme; OC recce Muar area,,dec-p132,high
+1941-12-31,,Kluang,strength,Coy strength 5 offrs 228 o.r.,5 off / 228 OR,dec-p132,high
+1942-01-10,1600,Batu Anam,roadblock,"OC, CRE and 36 Fortress Coy RE plan concrete-cylinder road blocks from 8 m W of Gemas to Buloh Kasap",,3,high
+1942-01-11,0900,Gemas,demolition,"1 Sec to prepare four timber bridges Gemas-Tampin rd (47.5, 49.0, 50.4, 56.7 from Seremban) and R.C. br Buloh Kasap",4 bridges,4,high
+1942-01-12,1620,Gemencheh,demolition,"Plan reduced to one bridge: 56.7 S.Gemencheh, charges concealed, firing party Cpl Fittock + 4 under B Coy 2/30",1+4 men,5,high
+1942-01-13,0940,Segamat-Muar rd,demolition,percussion charges removed from half the width of Segamat-Muar bridges for 11 Ind Div withdrawal,,6,high
+1942-01-14,~1600,Gemencheh,demolition,Gemencheh road bridge blown (per Maj Ramsay 2/30 next day),,7,high
+1942-01-15,2400,Gemas,demolition,"Gemas rd and rly bridges blown (Capt Peach 2/30); S.Gemencheh rly br blown by Cpl Pedvin on own appreciation, no covering party",3 bridges,7,high
+1942-01-17,1600,Londah Halt,demolition,Cpl Gray + 5 report complete demolition of S.Muar rly bridge,,8,high
+1942-01-19,1935,Bukit Siput,demolition,ammunition and explosives dump blown; ~100 tons supplies burnt 20 Jan 1300-1600,~100 tons,9; 10,high
+1942-01-20,morning,Segamat-Tenang,demolition,rly bridges 114.7 and 103.2 blown with Brig Maxwell's approval,2 rly bridges,10,high
+1942-01-20,2200,Segamat-Labis,demolition,"114.7 rd br, 111.2 level crossing, 108.8 rly br blown under Capt Peach 2/30",3,10,high
+1942-01-21,0030,Genuang,demolition,"110.7 causeway blown after last troops; half the detonators failed, second firing; no enemy close",,11,high
+1942-01-21,0230,Tenang-Labis,demolition,demolitions to 102.3 complete; Tenang rubber stocks fired; south of 101.8 handed to RE 9 Ind Div,,11,high
+1942-01-22,1620,Paloh rd 81.5m,casualty,premature demolition: Sprs J.H. Smith and F. Reid killed; temporary bridge in 5 h,2 killed,12,high
+1942-01-22,,Socfin Estate 91.0m,demolition,78 tons food and 5000 gal oil/petrol burnt,78 t; 5000 gal,12,high
+1942-01-24,0400,S.Sedi 65.8m,demolition,S.Sedi R.C. bridge blown on Capt Peach's order,,13,high
+1942-01-24,,Paloh rd ~84m,contact,Lt Watson's party ambushed; escaped to Kluang 24-26 Jan (17 sappers),17,14; 16,med
+1942-01-25,2030,Ayer Hitam,demolition,Watchorn reports Sembrong bridge blown in face of the enemy,,15,high
+1942-01-26,0400,Ayer Bembam,demolition,"54.0, 52.9 craters and 50.2 R.C. br blown; 49.5 R.C. br NOT blown (Gordons withdrew early)","3 blown, 1 failed",15,high
+1942-01-27,0130,Simpang Rengam,demolition,last two bridges north of Simpang Rengam blown,2,17,high
+1942-01-28,,34.4m,contact,demolition party mortared (12 bursts); six demolitions done that evening,6,18; 19,med
+1942-01-29,1200,Kulai,orders,CRE: all demolitions loaded but NOT armed; no cylinder blocks or flame traps,,19,high
+1942-01-30,0800,Kulai-Senai,orders,all rly bridges Kulai-Senai unloaded for an FMS Rys train that never ran,,20,high
+1942-01-31,0100,Senai,demolition,13.9 bridge blown; all troops clear of 14.0m,,21,high
+1942-01-31,0550,Johore Causeway,withdrawal,Coy demolition party crossed Causeway after estate-road demolitions to Tebrau,,21,high
+1942-01-31,,Singapore Is.,strength,7 offrs 206 ORs present + 19 at GBD + 13 in hospital,7 / 206 (+32),22,high
+1942-02-02,,Singapore Is.,reinforcement,86 OR reinforcements,86,25,med
+1942-02-03,1330,Woodlands,demolition,Woodlands rly-overbridge demolition cancelled (no purpose),,26,high
+1942-02-05,0800,Yew Tee,air,Yew Tee oil tank fired by bombing,,27,high
+1942-02-09,1230,Yew Tee camp,air,"27 aircraft, 20 bombs on camp: 2 killed, 3 badly wounded, 2 vehicles destroyed",2 k / 3 w,30,high
+1942-02-09,1400,Kranji,demolition,stored depth charges destroyed by shellfire; Kranji ammunition store not blown (keys; road cut by fire ~1530),,30,high
+1942-02-09,1930,Yew Tee,demolition,eight naval W/T towers demolished,8 towers,31,high
+1942-02-10,0400,Woodlands,demolition,Woodlands oil depot blown by Sgt Wilstencroft's firing party,,31,high
+1942-02-11,,Nee Soon rd 9m,other,"HQ destroyed records, books, messages, war diary copies",,32,high
+1942-02-13,,Tanglin,deployment,Coy in infantry role on Tanglin perimeter,,33; 34,high
+1942-02-15,2030,Tanglin,surrender,cease fire; Sgt H.B. Brown and 3 ORs wounded that day,4 w,35,high
+1942-02-16,,Singapore,strength,7 offrs 206 ORs,7 / 206,36,med

@@ -1,0 +1,44 @@
+date,time_local,place,milepost_or_grid,object,object_type,length_or_span,charge,ordered_by,fired_by,result,last_troops_over,notes,page,conf
+1942-01-06,2300,"Tenglu, 4 M N of Mersing",,bridge prepared for demolition,road bridge,,crater charges,,,failed,,"PREMATURE: one crater charge detonated, charge connected to telephone lines, possibly lightning; bridge repaired by 1100 7 Jan",3,high
+1942-01-15,,S. Endau,5667,boom of barges (broken by floods),other,,,,1 Sec,blown,,,4,high
+1942-01-16,,Endau rd,"100.4 M (646,698)",timber bridge,road bridge,,,Cdr 22 Bde,1 Sec,blown,,on false report (2/20 Bn) of landing at Wireless Point; repaired 2300 16 Jan,4,high
+1942-01-18,0001-0700,Endau-Mersing rd,100.4; 100.3; 98; 97.7; 96.4,five 2-span/1-span wooden bridges,road bridge,2 spans,"part of 2,000 lb total",Cdr 22 Bde,1 Sec,blown,,'completely demolished'; work began 2000 17 Jan,4,high
+1942-01-18,0001-0700,Endau-Mersing rd,99.3; 96.6; 94.4; 91.4,"road craters 100x8, 60x8, 90x8 ft",other,,,Cdr 22 Bde,1 Sec,blown,,93.5 road blocked with large logs,4,high
+1942-01-19,,Tenglu,"789,555",Tenglu bridge,road bridge,,crater charges near abutments,Cdr 22 Bde,1 Sec,blown,,complete demolition,5,high
+1942-01-24,0500,Mersing,,"Mersing bridge, 5-span R.C., 320 ft",road bridge,320 ft (5 spans),"4,000 lb gelignite (pier chambers 200/250 lb; 1,400 lb deck cutting)",Lt Col Asheton (2/20 Bn),"1 Sec (Lt Heathcote); L/Cpl Main, Spr Pratt",blown,,"gap at least 150 ft clear (night inspection, north bank held by enemy); loaded 2300 6 Dec-0700 7 Dec, primers out 7 Dec, back in 0300 8 Dec, left 6.5 weeks; tested hourly",6; 27,high
+1942-01-25,0230,Kahang,,"Kahang bridge, 5-span R.C., 265 ft",road bridge,265 ft (5 x 55 ft),"piers 2 x 1,200 lb gel; abutments 1,600 lb gel each; deck 712 lb guncotton (34-83% of calculated)",Cdr 22 Bde (2300 24 Jan),"3 Sec (Lt Dobbie, Sgt Caygill); L/Cpl Cheek",blown,,"S&M party had left without preparing it; 2/10 prepared 23-24 Jan (ready 0530 24 Jan); crater 120 ft x 20 ft, 2 piers and deck gone",7; 30-31,high
+1942-01-25,0600-2130,Kluang-Jemaluang rd,97.95-110.3,"nine wooden bridges (1-3 spans), one burnt; PWD quarry machinery",road bridge,up to 66 ft,abutment charges 50-70 lb,Cdr 22 Bde,3 Sec,blown,,"plus 12 road blocks 100.5-110.9 (logs, trees, coffins, cylinders, shrapnel mines) and telephone line gapped",7; 32,high
+1942-01-25,2130,Lenggor,113.2,"Lenggor bridge group: main 5-bay timber 110 ft + 21 ft + 2-span 30 ft, road between cratered",road bridge,450 ft gap,70 lb per crater; 100 lb borehole; 6 slabs guncotton per pile,Cdr 22 Bde (general plan),3 Sec (Lt Dobbie),partial,,"first firing: 3 piers stood, wet guncotton failed after submersion; reloaded, one faulty No 33 det found; second firing complete, 450 ft gap 'could not be bye-passed', best obstacle on the road",7; 25-26,high
+1942-01-25,2000,Mersing rd,76 M,timber bridge and road crater,road bridge,,1 crater charge each abutment + 4 road craters,Lt Col Asheton,1 Sec,blown,,crater 80[?] ft x 8 ft; water point 72.75 M demolished,8,high
+1942-01-26,1530,Kluang rd,115.75; 116.5; 120.75,"wooden bridges (1-, 2-, 3-span) and crater; water point 116.75",road bridge,,,22 Bde,3 Sec,blown,,,8,high
+1942-01-26,2100,Jemaluang bypass,"853,317",small wooden bridge + 8 craters on bypass road,road bridge,,,Lt Col Varley 2/18 Bn,2 Sec,blown,,,8,high
+1942-01-27,1100,Kluang rd,122.4,2-span wooden bridge,road bridge,2 spans,,Capt Carter 2/20 Bn,3 Sec,blown,,party under fire from enemy advancing from north,9,high
+1942-01-27,1300,Mersing rd,73.5,road craters 200 ft x 8 ft,other,,,Lt Col Varley 2/18 Bn,2 Sec,blown,,,9,high
+1942-01-27,1330,Mersing rd,72.75,road craters 60 ft x 8 ft,other,,,Capt Oakie 2/18,2 Sec,blown,,,9,high
+1942-01-27,1400,Jemaluang Police Station,"71.5 (863,292)",R.C. bridge,road bridge,,3 craters each abutment,Capt Oakie 2/18,2 Sec,blown,,complete,9,high
+1942-01-27,2230,Jemaluang-Kota Tinggi rd,68.4,wooden bridge,road bridge,,,Lt Chave 2/20 Bn,2 Sec,blown,,water point 67.2 destroyed 2300,9,high
+1942-01-28,0100,Jemaluang-Kota Tinggi rd,64.4,"road crater 40 ft, full width",other,,,Lt Chave 2/20,2 Sec,blown,,,9,high
+1942-01-28,0130,Jemaluang-Kota Tinggi rd,59.4,2-span wooden bridge,road bridge,2 spans,,Lt Miller (own responsibility),2 Sec,blown,after D.R. confirmed all clear,ordering officer Maj O'Brien had gone south without waiting,9-10,high
+1942-01-28,0200,S. Smagot Kanan,56.4,5-span wooden bridge,road bridge,5 spans,,Lt Cohen 2/18 Bn,2 Sec,blown,,,10,high
+1942-01-28,1930,S. Smagot Kiri,54.2,wooden bridge,road bridge,,,Maj O'Brien,1 Sec,blown,,,10,high
+1942-01-28,2100,S. Sedili,52,wooden bridge + two small adjacent bridges,road bridge,,,Maj O'Brien,1 Sec,blown,,,10,high
+1942-01-28,2230,Kota Tinggi rd,46.25,wooden bridge,road bridge,,,Maj O'Brien,1 Sec,blown,,,10,high
+1942-01-29,1000,S. Dohol,40 M,"10-span timber trestle bridge, 220 ft + 17 road craters",road bridge,10 x 22 ft,auger holes 8 oz; craters 60-80 lb; 17 x 60 lb road craters,Capt Oakie 2/18,"Cpl Dancey, 2 Sec",blown,,"abutments, 2 piers each end, bearers in 3 spans cut; 17 craters 12 ft over 200 ft of road",10; 57,high
+1942-01-29,1600,Mt Austin Estate,,steel bridge over S. Tebrau; rubber factory burnt,road bridge,,,,1 Sec,blown,,,11,high
+1942-01-29,2330,Mawai rd,,R.C. bridge E of Mawai cross-roads,road bridge,,,officer 2/17 Dogra Bn,3 Sec,blown,,,11,high
+1942-01-30,0030,S of Mawai,31 M,bridge,road bridge,,,"Lt Court, 2/17 Dogra",3 Sec,blown,,green Verey lights seen towards Mawai immediately after,11,high
+1942-01-30,0145 (App 9: 0115),Kota Tinggi,,"Kota Tinggi bridge over S. Johore, steel truss 320 ft",road bridge,100-120-100 ft,"gelignite 2,020 lb; guncotton 496 lb; 72 No 33 dets","Lt Col Scott, 2/17 Dogra","3 Sec (Lt Dobbie, Sgt Caygill); L/Cpl Cheek",blown,,"complete: centre span in water, shore spans off piles; floating bridge destroyed 0200 by JVE",13; 34,high
+1942-01-30,0430,R.E.M. Estate,23 M,"6 tons explosives (14,000 lb gelignite) at dump",other,,,,1 Sec,blown,,no transport to move it,13; 14,high
+1942-01-30,1500,Tebrau,8; 8.4; 7.9 M,petrol dumps near Tebrau aerodrome,oil/petrol,,,22 Bde,"Capt Dolamore, 3 Sec party",blown,,"~200,000 gal destroyed",13,high
+1942-01-30,1900,Tampoi,,"railway viaduct over road, 3 RSJ spans of 28 ft",rail bridge,3 x 28 ft,boreholes 28 per pier x 1.5 lb; abutment craters 60 lb; RSJ cuts 6 lb,Lt Col Anderson,"Cpl Savage, 1 Sec (Lt Heathcote)",blown,,road blocked by fallen superstructure,13; 35,high
+1942-01-30,2300,Tebrau village,,bridge over S. Tebrau on loop road,road bridge,,,Maj O'Brien,1 Sec,blown,,much shouting and whistles in village afterwards,13,high
+1942-01-30,2400,Kota Tinggi,,R.E. dump,other,,fire,,,blown,,,13,med
+1942-01-31,0050,Kota Tinggi rd,18 M,crater charge,other,,"1,300 lb gelignite",rearguard (Lt Col Scott's instruction),3 Sec,blown,after rearguard (armoured cars + demolition party),prepared 29-30 Jan,13,high
+1942-01-31,0130,Kota Tinggi rd,15.5 M,crater charge,other,,900 lb gelignite,rearguard (Lt Col Scott's instruction),3 Sec,blown,after rearguard,,13,high
+1942-01-31,0300,Tebrau,6.9 M,petrol dump,oil/petrol,,fire,22 Bde,Lt Dobbie,blown,,"200,000 gal destroyed",13,high
+1942-01-31,0315,Tebrau,,"Tebrau bridge, 9 R.C. beam spans of 30 ft",road bridge,270 ft,abutments 100+2x75 lb gel each; deck 7 x 56 lb guncotton,Maj O'Brien,1 Sec,partial,,"first firing: abutment charge failed (dets wired in parallel), 30% guncotton failed; reconnected and fired, abutments destroyed, deck damaged; 'not a complete success'",13; 37,high
+1942-01-31,~0500,Johore Bahru rd,4.75 M,road crater,other,,,,3 Sec (Lt Dobbie),blown,after W Force rearguard passed,,13,high
+1942-01-31,0530,Johore Bahru rd,3 M,concrete culvert,culvert,,,Maj O'Brien,"1 Sec (Lt Heathcote, Sgt Newman + 8)",blown,party were extreme rear of E Force with 2 armoured cars,'Final demolition on mainland'; party crossed Causeway 0630,14,high
+1942-02-07,,S. Berih,"625,202","flame trap: 12 boats with oil, kero, petrol, guncotton",oil/petrol,,42/14 lb guncotton per boat,,3 Sec (from 17 Coy S&M),prepared only,,complete except 400 yds cable on 7 Feb; firing not recorded,16; 38,med
+1942-02-13,0600,Holland Rd,"783,118","A/T minefield, 64 mines in 2 belts",other,,64 A/T mines,CRE,"Lt Dobbie, 3 Sec",prepared only,,"4 mines set off by a Chinese lorry, replaced 0600 14 Feb",22; 23,high
+1942-02-14,0700,Buona Vista Rd,"780,112",bridge over railway (incompletely demolished by S&M),road bridge,,,Brig Varley 22 Bde,Lt Dobbie,blown,20 infantry covering party,'Rd & railway beneath it blocked'; no armoured car,22; 23,high
