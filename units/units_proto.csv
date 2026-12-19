@@ -63,10 +63,10 @@ C_80ATK,C,80 A/Tk,80th Anti-Tank Regiment,regt,arty,C_11DIV,,,kirby/app10_oob.md
 C_215ATK,C,215 A/Tk Bty,215th Anti-Tank Battery (80 A/Tk Regt),bty,arty,C_80ATK,,,gold kirby/prasad,
 C_272ATK,C,272 A/Tk Bty,272nd Anti-Tank Battery,bty,arty,C_LOC,,,gold kirby 4735,
 C_2ATK,C,2 A/Tk Bty,2nd Anti-Tank Battery,bty,arty,C_11DIV,,,gold prasad 4638,parent not in OOBs
-C_16ATK,C,16 A/Tk Bty,16th Anti-Tank Battery,bty,arty,C_11DIV,,,gold prasad,parent not in OOBs
+C_16ATK,C,16 A/Tk Bty,16th Anti-Tank Battery,bty,arty,C_11DIV,,,gold prasad,"parent not in OOBs; not the Australian 16 A/Tk Bty of 2/4 A-Tk Regt (Jemaluang, Dec 41; awm52-2-19 dec-p.119, dec-p.148), which is C_4ATKAUS"
 C_16LAA,C,16 LAA Bty,16th Light Anti-Aircraft Battery H.K.S.R.A.,bty,arty,C_IIICORPS,,,gold kirby 4853,
 C_73BTY,C,73 Fd Bty,73rd Field Battery,bty,arty,C_LOC,,,gold kirby 4719,
-C_350BTY,C,350 Fd Bty,350th Field Battery,bty,arty,C_11DIV,,,gold kirby 4863,
+C_350BTY,C,350 Fd Bty,350th Field Battery,bty,arty,C_11DIV,,,gold kirby 4863,"HQ RAA has 350 Fd Bty as ""135[sic] Fd Regt RA"" (awm52-raa:feb-p79) and ""7[?] Fd Regt RA"" (awm52-raa:p.144); regiment unresolved, parent kept"
 C_352BTY,C,352 Fd Bty,352nd Field Battery (88 Fd Regt),bty,arty,C_88FD,,,gold prasad 4818/4836,
 C_464BTY,C,464 Fd Bty,464th Field Battery,bty,arty,C_LOC,,,gold prasad 4700,
 C_23FDCOY,C,23 Fd Coy,23rd Field Company S. & M.,coy,eng,C_11DIV,,,kirby/app10_oob.md,

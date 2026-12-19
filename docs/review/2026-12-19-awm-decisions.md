@@ -1,5 +1,7 @@
 # AWM52 diary passes: decisions for the user (2026-12-19)
 
+**Applied 2026-12-19 (stands v0.24): all 26 recommendations approved by the user and applied; see `analysis/stands/CHANGELOG_review_2026-12-19.md`.**
+
 Compiled from section 3 (and any "for the user", "question" or "review" text) of the 20 files `analysis/stands/CHANGELOG_awm52_*.md`, plus
 `CHANGELOG_uk_ind.md` and `sources/awm52/*/STANDS_NOTES.md`. Duplicates raised by several passes are merged; the changelogs that raised each
 item are named. Before values were read from `units/units.csv`, `analysis/stands/stands.csv` and `units/strength_timeline.csv` on

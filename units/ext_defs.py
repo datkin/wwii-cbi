@@ -56,7 +56,7 @@ DEFS = [
 ("C_BANCOL","C","Bancol","Bancol","force","inf","C_11DIV","","","extract","",r"bancol"),
 ("C_MASSY","C","Massy Force","Massy Force (55th Bde, Brig Massy-Beresford)","force","inf","C_18DIV","","","extract (kirby/prasad)","",r"massy ?force|massy-?beresford|massy"),
 ("C_TOM","C","Tomforce","Tomforce","force","inf","C_MALAYA","","","extract","",r"tom ?force|tom's force"),
-("C_MERRETT","C","Merrett's Force","Merrett's Force","force","inf","C_8AUSDIV","","","extract","Lt-Col Merrett (2/26 Bn)",r"merrett"),
+("C_MERRETT","C","Merrett's Force","Merrett's Force","force","inf","C_8AUSDIV","","","extract","Maj R.O. Merrett (2/20 Bn, OC A Coy); composite 2/19-2/20 force, 9-11 Feb 1942; wounded night 10/11 Feb (awm52-2-20:p25-26)",r"merrett"),
 ("C_MURRAY","C","Murray Force","Murray Force","force","inf","C_MALAYA","","","extract","",r"murray force"),
 ("C_MACFORCE","C","Macforce","Macforce","force","inf","C_MALAYA","","","extract","",r"macforce"),
 ("C_HOLMES","C","Holmes Force","Holmes Force (Lt-Col Holme)","force","inf","C_MALAYA","","","extract","",r"holmes? ?force|lieut\.?-colonel holme|force under lieut.?-colonel holme"),
@@ -356,7 +356,7 @@ CONTEXT_EXT = [
 
 # ------------------------------------------------------------------------------------------------ round-1 additions (2)
 DEFS += [
-("C_65BTY","C","65 Bty","65th Battery (Australian anti-tank/field battery with the 2/29th at Bakri)","bty","arty","C_8AUSDIV","","","wig12:113","supported 2/29th Bn at Bakri 17-19 Jan 1942",r"65th (?:australian )?battery|65 battery"),
+("C_65BTY","C","65 Bty","65th Field Battery, 2/15th Field Regiment AIF (25-pdr)","bty","arty","C_2_15FD","","","wig12:113","formed 30 Dec 41 from B Tp 29 Bty and D Tp 30 Bty (awm52-2-15fd:p184); under 45 Ind Bde at Muar, Bakri and Parit Sulong 15-22 Jan 1942; supported 2/29th Bn at Bakri 17-19 Jan 1942",r"65th (?:australian )?battery|65 battery"),
 ("J_LOCTPS","J","25 Army L of C","25th Army line-of-communication, duty and service units (motor transport, land/sea duty, construction, airfield, anchorage, hospital, ordnance...)","grp","svc","J_25ARMY","","","kirby/app15.md B; jm54:269","36,719 men (Kirby App.15 B)",
     r"duty unit|duty company|motor transport|land duty|sea ?duty|construction duty|water purification|military police|field hospital|medical unit|ordnance|balloon|airfield (?:company|battalion)|meteorolog|anchorage|shipping|salvage|water supply|signal group|independent transport|field air|air signal|mobile workshop"),
 ("J_21CAV","J","21 Cav","21st Cavalry Regiment (6th Division)","regt","recce","J_25ARMY","","","jm54:1132-1137","attached to 5th Division, then Army Crossing Operations Unit",r"21st cavalry|21 cavalry"),
@@ -387,6 +387,8 @@ ALIAS_EXT += [
     (r"(?<![\d/])22(?:nd)? (?:australian )?(?:imperial force |infantry |a\.?i\.?f\.? )*(?:brigade|bde)(?: of the australian)?", "C_22AUSBDE", "m", "reads 'Australian'/'AIF' printed", "C"),
     (r"(?<![\d/])8(?:th)? (?:indian )?(?:infantry )?(?:brigade|bde)", "C_8BDE", "h", "", "C"),
     (r"^16 punjab regiment|16th punjab", "C_2_16PJB;C_3_16PJB", "l", "'16 Punjab Regiment': 2/16 or 3/16", "C"),
+    (r"(?<![\d/])2/ ?10(?:th)?[ -]*(?:australian )?(?:field |fd\.? )?(?:company|coy)", "C_2_10FDCOY", "h", "", "C"),
+    (r"(?<![\d/])2/ ?12(?:th)?[ -]*(?:australian )?(?:field |fd\.? )?(?:company|coy)", "C_2_12FDCOY", "h", "", "C"),
     (r"(?<![\d/])2/ ?12(?:th)?(?![\d/])", "C_2_12FF", "h", "", "C"),
     (r"(?<![\d/])1/ ?18(?:th)? punjab", "C_1_14PJB", "l", "'1/18 Punjab': OCR; probably 1/14 Punjab", "C"),
     (r"(?<![\d/])2/ ?9 punjab", "C_JATPJB", "l", "'2/9 Punjab': Jat/Punjab Battalion (Prasad)", "C"),
@@ -554,3 +556,11 @@ CONTEXT_EXT += [
     _cx(r"^const party 4", "J_BORNEOBASE", "m", "Chart 2c"),
 ]
 NONUNIT += [(r"^one subchaser|seaplane from the sendai|attack planes and search planes", "anonymous vessel / aircraft / formation in JM-107")]
+
+# ------------------------------------------------------------------------------------------------ AWM52 review 2026-12-19 (items 8, 9)
+DEFS += [
+("C_8DIVAASC","C","8 Div AASC","HQ AASC 8 Aust Div (CASC Westforce)","hq","svc","C_8AUSDIV","","","awm52-aasc","",_NIL),
+("C_8DIVAMSP","C","8 Div Amn Sub Park","8 Div Ammunition Sub Park (1 Aust Corps Amn Park)","coy","svc","C_8DIVAASC","","","awm52-asp","",_NIL),
+("C_2_3RESMT","C","2/3 Res MT Coy","2/3 Reserve MT Company AASC","coy","svc","C_IIICORPS","","","awm52-2-3mt","worked for III Corps to 15 Jan 1942, then AIF/Westforce",_NIL),
+("C_JVE","C","JVE","Johore Volunteer Engineers","coy","eng","C_MALAYA","","","awm52-22bde:p118","parent not verified",_NIL),
+]
