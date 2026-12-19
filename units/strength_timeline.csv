@@ -71,6 +71,10 @@ C_2_12FF,,800,,,,,,,,,establishment,stated,kirby/app10_oob.md,m,units.csv est_me
 C_2_12FF,1942-01-03,40,,,,,,,,,after_loss,stated,kirby1:4709,m,"Cumming and forty men fought their way back; remainder left behind; loss cat survivors; = Sub Mehr Khan's party (rejoined at Maran 5 Jan), not the battalion: 2/12 FF was 220 all ranks after Kuantan (condon:p371; condon:p373; see 1942-01-04)",the 2/12th
 C_2_12FF,1942-01-04,220,,,,,,,,,after_loss,stated,condon:p372-373,h,"2/12 FF total 220 all ranks after Kuantan, incl. D Coy (not engaged)",2/12 FF
 C_2_12FF,1942-02-06,150,,,,,,,,,after_loss,stated,prasad:5925,h,'only 150 strong',2/12 Frontier Force Regiment
+C_2_15FD,1941-11-30,579,,,,,,,,,reported,stated,awm52-2-15fd:p38,h,"AF W.3008/W.3009 field return: 30 offrs + 549 ORs effective (est 33 + 560), 28 ORs detached (awm52-2-15fd:p38; awm52-2-15fd:p40); contemporary weekly return",2/15 Fd Regt
+C_2_15FD,1941-12-07,585,,,,,,,,,reported,stated,awm52-2-15fd:p86,h,"field return: 35 offrs + 550 ORs (3 Lts surplus, 1 Maj deficit); first return at war stations, Kluang/Jemaluang (awm52-2-15fd:p86; awm52-2-15fd:p89); contemporary weekly return",2/15 Fd Regt
+C_2_15FD,1941-12-07,593,,,,,,,,,establishment,stated,awm52-2-15fd:p86,h,"establishment 33 offrs + 560 ORs on the field returns (awm52-2-15fd:p86; awm52-2-15fd:p89); 65 Bty formed 30 Dec 41 from B Tp 29 Bty and D Tp 30 Bty (awm52-2-15fd:p184), so the regiment then had 3 btys of 2 tps",2/15 Fd Regt
+C_2_15FD,1941-12-28,592,,,,,,,,,reported,stated,awm52-2-15fd:p74,m,"field return: 35 offrs + 557 [?] ORs (OR figure in manuscript, uncertain); last return in the file; +3 offrs +64 ORs reinforcements 6/7 Jan (awm52-2-15fd:p74; awm52-2-15fd:p75; awm52-2-15fd:p90); contemporary weekly return",2/15 Fd Regt
 C_2_16PJB,,800,,,,,,,,,establishment,stated,kirby/app10_oob.md (6 Bde),m,units.csv est_men/est_tanks: with 28 Bde at Serendah (prasad 4684-4685); parent corrected from C_28BDE: Kirby,
 C_2_16PJB,1941-12-16,500,,,,,,,,,reported,approx,prasad:3626,h,nq=approx,2/16 Punjab
 C_2_17DOG,,800,,,,,,,,,establishment,stated,kirby/app10_oob.md,m,units.csv est_men/est_tanks: Singapore Fortress,

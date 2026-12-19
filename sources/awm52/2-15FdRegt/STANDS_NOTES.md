@@ -1,6 +1,9 @@
 # Proposed changes to `analysis/stands/stands.csv` from the 2/15 Fd Regt war diary (AWM52 4/2/15/4)
 
-**Status: PROPOSALS ONLY.** `stands.csv` and `units/strength_manual.csv` have **not** been edited.
+**Status: APPLIED 2026-12-19** to `analysis/stands/stands.csv`, `units/strength_manual.csv`, `docs/design/rule-ledger.md` and
+`docs/design/logistics-evidence.md` (stands v0.14); see `analysis/stands/CHANGELOG_awm52_2-15fd.md` for every change, the options chosen and
+the proposals not applied (the 14 Jan Gemencheh item went to S22, not S23; the J '8 x 25-pdr' to S26 `def_atk_guns`, not `alt_ja`; C_65BTY added
+to S25-S27; the 600 'average' strength row and the S46 friendly-fire note not applied). The text below is the proposal as written.
 
 Citations use `awm52-2-15fd:pNN`, where NN is the PDF page (see `README.md` and `transcript.md`). Times are Malayan local time. Each item
 gives **field: current → proposed** and then the evidence.
