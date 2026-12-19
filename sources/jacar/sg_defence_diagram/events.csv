@@ -1,0 +1,7 @@
+date,time,time_malaya,place,type,detail_en,quantities,page,conf
+1942-02-08,,,Changi,move,"British: 1 battalion shown arriving/located at Changi (arrow labelled 八日)",1 bn,C14110645900@1584,low
+1942-02-09,night,,Choa Chu Kang - W of Bt Timah,withdrawal,"British 22 Bde [22 Aust Bde] and line W of Bt Timah: 九日夜退却 'withdrew night of 9th'",,C14110645900@1582,med
+1942-02-10,,,Kranji -> Bt Panjang,withdrawal,"British: 1 bn of 27 Bde [27 Aust Bde] 十日退却 'withdrew on the 10th' toward Bt Panjang / Mandai road",1 bn,C14110645900@1583,med
+1942-02-12,,,Nee Soon,withdrawal,"British 8 Bde [8 Ind Bde] 十二日退却 'withdrew on the 12th' from Nee Soon area",,C14110645900@1583,med
+1942-02-13,,,N of Singapore town,move,"British 18 Div 十三日移動 'moved on the 13th' into the final perimeter N of the town",,C14110645900@1583,med
+1942-02,,,Singapore Island,intel,"Japanese reading of British plan: main attack expected at Seletar, weight of defence in the east; attack from W of Causeway to be stopped on Kranji-Jurong line; last stand on line NE of town - reservoirs - race course - Pasir Panjang",,C14110645900@1578-1584,high

@@ -1,0 +1,27 @@
+item,ref,frame,sheet,date,time_as_written,time_malaya,side,unit_as_written,unit_en,unit_id,kind,place_as_written,place_en,position_desc,conf
+sg_defence_diagram,C14110645900,1579,1,1942-02-08,,,C,22iB,22 Aust Inf Bde,C_22AUSBDE,enemy_position,,Sarimbun - Lim Chu Kang,"NW coast of Singapore Island W of Kranji, comb-arc localities along the shore; boundary to S just N of Choa Chu Kang",high
+sg_defence_diagram,C14110645900,1582,1,1942-02-09,九日夜退却,,C,22iB,22 Aust Inf Bde,C_22AUSBDE,front_line,,Choa Chu Kang - Bt Timah,"curve marked 'withdrew night of 9th' running from Choa Chu Kang area SE toward the Jurong head / W of Bt Timah",med
+sg_defence_diagram,C14110645900,1579,1,1942-02-08,,,C,27iB,27 Aust Inf Bde,C_27AUSBDE,enemy_position,,Kranji - Causeway,"between Kranji river mouth and the Causeway, W of Mandai",high
+sg_defence_diagram,C14110645900,1582,1,1942-02-08,,,C,豫想主抵抗線,anticipated main line of resistance (Kranji-Jurong line),,defence_work,「クランジ」「ジュロン」川ノ線,Kranji - Jurong line,"N-S line of heavy comb-arcs from Kranji river S across Bt Panjang road W side to the head of the Jurong river",high
+sg_defence_diagram,C14110645900,1583,1,1942-02-10,十日退却,,C,1大,one battalion (27 Aust Bde),,arrow_from_to,,Kranji -> Bt Panjang / Mandai road,"arrow from 27iB E/SE past Bt Panjang; 'withdrew on the 10th'",med
+sg_defence_diagram,C14110645900,1583,1,1942-02-10,,,C,担任地境,sector boundary,,front_line,,Jurong head - Bt Panjang - Nee Soon,"heavy curve from Jurong river head NE across Bt Panjang toward Nee Soon; boundary of responsibility",med
+sg_defence_diagram,C14110645900,1582,1,1942-02-08,,,C,8D,8 Aust Div,C_8AUSDIV,enemy_position,,western sector,"W of the Kranji-Jurong line, between Choa Chu Kang and Jurong",high
+sg_defence_diagram,C14110645900,1582,1,1942-02-08,,,C,44iB,44 Ind Inf Bde,C_44BDE,enemy_position,,Jurong - Pasir Laba - Tg Gul,"SW of island, comb arcs on SW coast and at Tg Gul",high
+sg_defence_diagram,C14110645900,1580,1,1942-02-08,,,C,28iB,28 Ind Inf Bde,C_28BDE,enemy_position,,Woodlands - Causeway,"E of the Causeway, short arrow N toward Woodlands",high
+sg_defence_diagram,C14110645900,1580,1,1942-02-08,,,C,主,main position symbol,,defence_work,,Causeway east,"bar symbol lettered 主 just E of Causeway at Woodlands",low
+sg_defence_diagram,C14110645900,1580,1,1942-02-08,,,C,11D,11 Ind Div,C_11DIV,enemy_position,,Nee Soon - Seletar,"N of Nee Soon road junction, between Causeway and Seletar",high
+sg_defence_diagram,C14110645900,1580,1,1942-02-08,,,C,53iB,53 Inf Bde,C_53BDE,enemy_position,,Seletar shore,"Kg K. Seletar, N coast W of Seletar river",high
+sg_defence_diagram,C14110645900,1583,1,1942-02-12,十二日退却,,C,8iB,8 Ind Inf Bde,C_8BDE,withdrawal,,Nee Soon,"oval round Nee Soon road junction; 'withdrew on the 12th'",med
+sg_defence_diagram,C14110645900,1580,1,1942-02-08,,,C,3C,III Ind Corps,C_IIICORPS,hq,,S of Nee Soon,"large label S of Nee Soon; corps sector = N and NE of island",high
+sg_defence_diagram,C14110645900,1581,1,1942-02-08,,,C,55iB,55 Inf Bde,C_55BDE,enemy_position,,Seletar - Punggol,"NE shore between Seletar river and Punggol, HQ flag to S",high
+sg_defence_diagram,C14110645900,1584,1,1942-02-08,,,C,54iB,54 Inf Bde,C_54BDE,enemy_position,,Serangoon,"near Serangoon Village / Paya Lebar, label partly broken",med
+sg_defence_diagram,C14110645900,1584,1,1942-02-08,,,C,18D,18 Div,C_18DIV,hq,,Serangoon,"HQ flag near Serangoon Village / Singapore United Plantation",high
+sg_defence_diagram,C14110645900,1584,1,1942-02-08,八日,,C,1大,one battalion,,arrow_from_to,,-> Changi,"arrow ending at Changi (Kg Batu Puteh); dated 8th",med
+sg_defence_diagram,C14110645900,1583,1,1942-02-13,十三日移動,,C,18D,18 Div,C_18DIV,position,,N edge of Singapore town,"oval with HQ flag N of town (Thomson - Braddell area); 'moved on the 13th'",med
+sg_defence_diagram,C14110645900,1586,1,1942-02-13,,,C,11D,11 Ind Div,C_11DIV,position,,NE edge of town,"oval with HQ flag NE of town (Paya Lebar - Geylang)",med
+sg_defence_diagram,C14110645900,1586,1,1942-02-13,,,C,8D,8 Aust Div,C_8AUSDIV,position,,W edge of town,"oval with HQ flag W of town (Tanglin - Holland Road)",med
+sg_defence_diagram,C14110645900,1586,1,1942-02-13,,,C,44iB,44 Ind Inf Bde,C_44BDE,position,,SW of town,"oval S of 8D (Buona Vista - Alexandra)",med
+sg_defence_diagram,C14110645900,1586,1,1942-02-13,,,C,Singapore F,Singapore Fortress,C_SINGFORT,position,,Pasir Panjang - Keppel Harbour,"long oval along S coast from Buona Vista Village to Keppel Harbour",med
+sg_defence_diagram,C14110645900,1581,1,1942-02-13,,,C,最後ノ抵抗線,last resistance line (text para 二),,front_line,新嘉坡東北側～貯水池競馬場東側～パシールパンジャン,NE of town - reservoirs - race course - Pasir Panjang,"line from NE of Singapore town S past E sides of reservoirs and race course to Pasir Panjang",med
+sg_defence_diagram,C14110645900,1577,1,1942-02-08,,,J,(arrows),Japanese main attacks as drawn,,arrow_from_to,,NW coast and Kranji,"thin arrows from Skudai river mouths SE across Johore Strait into 22iB sector and from Johore Bahru E to Causeway east",med
+sg_defence_diagram,C14110645900,1580,1,1942-02-08,,,J,(arrows),Japanese attack expected by British,,arrow_from_to,,Kg Wan Taeng / Punggol -> Seletar,"two very heavy arrows from the N (Johore shore at Kg Wan Taeng, and Pulau Ubin side) onto Seletar-Punggol shore; the attack the British expected",med

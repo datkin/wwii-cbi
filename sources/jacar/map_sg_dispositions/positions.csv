@@ -1,0 +1,13 @@
+item,ref,frame,sheet,date,time_as_written,time_malaya,side,unit_as_written,unit_en,unit_id,kind,place_as_written,place_en,position_desc,conf
+map_sg_dispositions,C14110769400,p10,1,1941-10,,,C,探照燈（一米級）,1-m searchlight with generator in shelters,,defence_work,,Bedok - Tanah Merah,"high ground N side of coast road between Bedok Village and Tanah Merah",med
+map_sg_dispositions,C14110769400,p10,1,1941-10,,,C,要塞施設,fortress works (nature unknown),,defence_work,,Tanah Merah - Changi road,"vicinity E of Bedok toward Tanah Merah Besar",low
+map_sg_dispositions,C14110769400,p10,1,1941-10,,,C,火藥庫,ammunition magazine,,defence_work,,Tanah Merah powder magazine,"Tanah Merah powder magazine, E coast",med
+map_sg_dispositions,C14110769400,p10,1,1941-10,,,C,防禦施設,defence works,,defence_work,,Kg Siglap shore,"arrow to the shore at Kg Siglap",low
+map_sg_dispositions,C14110769400,p10,1,1941-10,,,C,兵營,barracks,,enemy_position,「アタップ」,Bedok,"atap hutted barracks near Bedok / Kalapang",low
+map_sg_dispositions,C14110769400,p10,1,1941-10,,,C,機雷敷設地帯,minefield zone,,defence_work,,offshore SE of Changi - Tanah Merah,"hatched box offshore E coast",med
+map_sg_dispositions,C14110769400,p6,1,1941-10,,,C,水源地四周ニ一米ノ有刺鐵條網,1-m barbed wire round reservoirs,,defence_work,,central reservoirs,"around MacRitchie / Peirce reservoirs",med
+map_sg_dispositions,C14110769400,p6,1,1941-10,,,C,高射砲座,AA gun site,,defence_work,,between reservoirs,"symbol between the two central reservoirs",low
+map_sg_dispositions,C14110769400,p6,1,1941-10,,,C,油地下貯所（工事中）,underground oil store under construction,,defence_work,,Mandai - Woodlands road,"W side of Woodlands road S of Mandai",med
+map_sg_dispositions,C14110769400,p6,1,1941-10,,,C,油送管 中径一二吋,12-in oil pipeline 1 m deep,,defence_work,,Woodlands road,"along Woodlands road / railway N-S",med
+map_sg_dispositions,C14110769400,p6,1,1941-10,,,C,飛行場 格納庫,Seletar airfield and hangars,,defence_work,,Seletar,"Seletar, hatched zone with buildings",high
+map_sg_dispositions,C14110769400,p6,1,1941-10,,,C,兵營,barracks,,enemy_position,,Woodlands road / Seletar,"several boxed 兵營 along Woodlands road and at Seletar",med

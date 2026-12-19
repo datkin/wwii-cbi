@@ -1,0 +1,36 @@
+item,ref,frame,sheet,date,time_as_written,time_malaya,side,unit_as_written,unit_en,unit_id,kind,place_as_written,place_en,position_desc,conf
+map_sg_island_progress,C14110793700,1859,1,1942-02-08,,,J,松井,5 Div HQ (Matsui),J_5DIV,hq,,Johore shore W of Skudai,"HQ star on Johore shore near S. Malayu, opposite Sungei Buloh",med
+map_sg_island_progress,C14110793700,1859,1,1942-02-09,0020 9/2月,22:50 8 Feb,J,河村（三大）,9 Inf Bde (Kawamura) 3 bns,J_9BDE,crossing,,Johore Strait opposite S. Buloh,"crossing bar mid-Strait opposite Sungei Buloh F.R. / Lim Chu Kang shore",med
+map_sg_island_progress,C14110793700,1859,1,1942-02-09,0020 9/2月,22:50 8 Feb,J,杉浦,21 Inf Bde (Sugiura),J_21BDE,crossing,,Johore Strait W of S. Buloh,"long bar across Strait from Pendas/Melayu toward Lim Chu Kang - Sungei Buloh shore",med
+map_sg_island_progress,C14110793700,1862,1,1942-02-08,,,J,牟田口,18 Div HQ (Mutaguchi),J_18DIV,hq,,W Johore shore opposite Tg Murai,"HQ star on Johore shore W of S. Melayu, opposite Sarimbun",med
+map_sg_island_progress,C14110793700,1862,1,1942-02-09,,,J,小久（三大）,114 Inf (Kohisa) 3 bns,J_114INF,crossing,,Tg Kliang - Sarimbun,"bar across Strait near Tg Kliang to Sarimbun shore",med
+map_sg_island_progress,C14110793700,1862,1,1942-02-09,0010 9/2 [?],22:40 8 Feb,J,侘美（四大）,23 Inf Bde (Takumi) 4 bns,J_23BDE,crossing,,Tg Murai - Sarimbun,"bar across Strait at Tg Murai / S. Murai F.R.",low
+map_sg_island_progress,C14110793700,1859,1,1942-02-09,2245 9/2月,21:15 9 Feb,J,西村主力,Guards Div main body (Nishimura),J_IGD,crossing,,Kranji - Causeway,"open hatched bar in Strait W of the Causeway, Johore Bahru to Kranji/Woodlands shore",med
+map_sg_island_progress,C14110793700,1864,1,1942-02-08,00?5 8/2月,c.23:05-23:25 7 Feb,J,衛 西村 陽動,Guards feint to Pulau Ubin,J_UBIN,crossing,,Tg Gemok -> Pulau Ubin,"bar from Tg Gemok (Johore) S to Bt Tinggi on W Ubin; arrow across Ubin E to Kg Che Jawah",med
+map_sg_island_progress,C14110793700,1864,1,1942-02-08,?/2月 攻略完了,,J,(Guards det),Pulau Ubin captured,J_UBIN,objective,,Pulau Ubin,"E end of Ubin near Kg Malayu / P. Sekudu; day of month unclear (8 or 9)",low
+map_sg_island_progress,C14110793700,1865,1,1942-02-09,?/9日,,J,,Japanese front 9 Feb,,front_line,,Choa Chu Kang,"bars across Lim Chu Kang road at Choa Chu Kang village; British hatched bar just E",med
+map_sg_island_progress,C14110793700,1865,1,1942-02-10,?/10日,,J,,Japanese front 10 Feb,,front_line,,Bt Panjang,"bar at Bt Panjang village / Bt Panjang rubber factory on Woodlands road",med
+map_sg_island_progress,C14110793700,1865,1,1942-02-11,?/1?日,,J,,Japanese front 11 [?] Feb,,front_line,,Ulu Pandan,"bar near Kg Ulu Pandan, S of Bt Timah road; day digit unclear",low
+map_sg_island_progress,C14110793700,1863,1,1942-02-11,?/11日 [?],,J,衛,Guards,J_IGD,front_line,,Woodlands - Mandai,"Guards bars E of Causeway, Woodlands to Mandai road; date unclear",low
+map_sg_island_progress,C14110793700,1863,1,1942-02-12,,,J,部,detachment,,position,,Nee Soon (Sembawang Est),"bar at end of arrow E along Mandai road, at Nee Soon road junction",low
+map_sg_island_progress,C14110793700,1863,1,1942-02-13,13/2月,,J,一部,detachment,,front_line,,Yio Chu Kang Village,"bar at Yio Chu Kang village with arrow E toward Serangoon",med
+map_sg_island_progress,C14110793700,1863,1,1942-02-13,?/13日,,J,衛（六大[?]）,Guards,J_IGD,front_line,,Thomson Road Village,"bar across Thomson road at Thomson Road Village, N of MacRitchie",med
+map_sg_island_progress,C14110793700,1866,1,1942-02-14,?/14日,,J,部,detachment,,front_line,,NE of MacRitchie,"hatched bar SE of Thomson Road Village toward Braddell road",low
+map_sg_island_progress,C14110793700,1866,1,1942-02-15,?/15日,,J,,Japanese front 15 Feb,,front_line,,Braddell - Kallang,"bar S of the 14th line, N of Kallang river",low
+map_sg_island_progress,C14110793700,1867,1,1942-02-14,?/14日,,J,衛,Guards,J_IGD,front_line,,Paya Lebar,"bar at Paya Lebar W of Malay Settlement",med
+map_sg_island_progress,C14110793700,1867,1,1942-02-15,?/15日,,J,,Guards,J_IGD,front_line,,Geylang,"bar at Geylang / Kallang airport side, E edge of town",low
+map_sg_island_progress,C14110793700,1866,1,1942-02-13,?/13日,,J,,18 Div [inferred],J_18DIV,front_line,,Pasir Panjang Village / Buona Vista,"bar on coast road at Pasir Panjang village",med
+map_sg_island_progress,C14110793700,1866,1,1942-02-14,?/14日,,J,,18 Div [inferred],J_18DIV,front_line,,Pasir Panjang Est,"bar on coast road E of Pasir Panjang village",med
+map_sg_island_progress,C14110793700,1866,1,1942-02-15,?/15日,,J,,18 Div [inferred],J_18DIV,front_line,,Tg Berlayer,"bar at Tg Berlayer, W of Keppel Harbour",med
+map_sg_island_progress,C14110793700,1866,1,1942-02-15,二月十五日一九五〇,18:20 15 Feb,J,降伏停戦,surrender / cease-fire,,other,,Singapore town,"note written E of the town",high
+map_sg_island_progress,C14110793700,1862,1,1942-02-08,,,C,22iB,22 Aust Inf Bde,C_22AUSBDE,enemy_position,,Sarimbun - Lim Chu Kang,"label twice, W sector N of Choa Chu Kang",high
+map_sg_island_progress,C14110793700,1862,1,1942-02-08,,,C,27iB,27 Aust Inf Bde,C_27AUSBDE,enemy_position,,Kranji - Causeway,"W of Causeway",high
+map_sg_island_progress,C14110793700,1865,1,1942-02-08,,,C,8D,8 Aust Div,C_8AUSDIV,enemy_position,,W of Jurong head,"label E of Lim Chu Kang road",high
+map_sg_island_progress,C14110793700,1865,1,1942-02-08,,,C,44iB,44 Ind Inf Bde,C_44BDE,enemy_position,,Pasir Laba - Jurong road,"SW, S of Ulu Jurong",high
+map_sg_island_progress,C14110793700,1860,1,1942-02-08,,,C,28iB,28 Ind Inf Bde,C_28BDE,enemy_position,,Woodlands - Sembawang,"N shore E of Causeway",high
+map_sg_island_progress,C14110793700,1863,1,1942-02-08,,,C,11D,11 Ind Div,C_11DIV,enemy_position,,N of Nee Soon,"label (partly hidden) N of Nee Soon",med
+map_sg_island_progress,C14110793700,1864,1,1942-02-08,,,C,55iB,55 Inf Bde,C_55BDE,enemy_position,,Yio Chu Kang - Seletar,"box symbol S of Seletar",high
+map_sg_island_progress,C14110793700,1864,1,1942-02-08,,,C,54iB,54 Inf Bde,C_54BDE,enemy_position,,Serangoon - Punggol,"box symbol near Serangoon Village",high
+map_sg_island_progress,C14110793700,1864,1,1942-02-08,,,C,18D,18 Div,C_18DIV,enemy_position,,Yio Chu Kang - Serangoon,"label S of 55iB",high
+map_sg_island_progress,C14110793700,1865,1,1942-02-08,,,C,[illeg]要塞,coast fort (Pasir Laba [?]),,defence_work,,Tuas - Pasir Laba,"vertical text on SW coast between Tuas and Tg Pasir Laba",low
+map_sg_island_progress,C14110793700,1867,1,1942-02-08,,,C,要[塞],Changi fortress,,defence_work,,Changi,"large character over Changi village",med
