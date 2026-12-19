@@ -1,7 +1,7 @@
 item,ref,frame,sheet,date,time_as_written,time_malaya,side,unit_as_written,unit_en,unit_id,kind,place_as_written,place_en,position_desc,conf
 map_campaign_progress,C14110770000,0096,A,1941-12-08,,,J,5D主力,5 Div main body,J_5DIV,landing,シンゴラ,Singora,Singora beaches,high
-map_campaign_progress,C14110770000,0096,A,1941-12-08,0?30,,J,安藤隊(5D),Ando unit (42 Inf),J_42INF,landing,パタニ,Patani,Patani beaches,high
-map_campaign_progress,C14110770000,0096,A,1941-12-08,0?00,,J,佗美支隊,Takumi Det,J_56INF,landing,コタバル,Kota Bharu,Kota Bharu beaches,high
+map_campaign_progress,C14110770000,0096,A,1941-12-08,0?30,?:00 (Tokyo 0?30 -1:30; hour digit illegible),J,安藤隊(5D),Ando unit (42 Inf),J_42INF,landing,パタニ,Patani,Patani beaches,high
+map_campaign_progress,C14110770000,0096,A,1941-12-08,0?00,?:30 (Tokyo 0?00 -1:30; hour digit illegible),J,佗美支隊,Takumi Det,J_56INF,landing,コタバル,Kota Bharu,Kota Bharu beaches,high
 map_campaign_progress,C14110770000,0094,A,1941-12-08,1200 (正午),10:30,J,GD(15A)主力,Guards Div main,J_IGD,arrow_from_to,フノムペン→国境,Phnom Penh to Thai frontier,"from Phnom Penh NW via Kompong Chhnang, Pursat to the frontier near Sisophon/Aranyaprathet",high
 map_campaign_progress,C14110770000,0096,A,1941-12-10,1[4?].00,12:30,C,レパルス プリンスオブウエールス,Repulse and Prince of Wales,,enemy_position,,off Kuantan,"sea east of Kuantan, where sunk",med
 map_campaign_progress,C14110770200,0103,C,1941-12-10,,,J,5D,5 Div,J_5DIV,front_line,國境,Thai-Kedah frontier,"trunk road at the frontier (Changlun)",med

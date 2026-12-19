@@ -12,6 +12,8 @@ What is stated and what is not (every element carries a 'k' kind and the record 
                 k=order    an ord record (hold/occupy/...) puts it there: INFERRED from the order
                 k=rel      the place slot names another unit ("left of 4 Norfolk"): INFERRED, placed at that unit
                 k=inferred_enemy  generic 'the enemy' attributed to a formation (units/enemy_attribution.csv): INFERRED
+                k=stated / order  also JACAR progress-map points (sources/jacar/*/positions.csv; 'jm' = item, ref, frame, conf;
+                                  objective marks are k=order)
                 k=secondary_ja    Japanese Wikipedia unit events after Senshi Sosho (sources/jawiki/j_unit_events.csv): SECONDARY
                                   source, not hand-checked against the original; a stated/order observation within 24 h wins
                 tq         time quality: clock | clock_jm_shifted (low confidence) | part | none (12:00) | ctx_date
@@ -53,6 +55,7 @@ T0 = datetime(1941, 12, 8, 0, 0)          # slider start
 T1 = datetime(1942, 2, 16, 0, 0)          # slider end (end of 15 Feb)
 SEED0 = datetime(1941, 12, 1)             # records from here on seed positions
 DAYS = [T0 + timedelta(days=i) for i in range((T1 - T0).days)]
+JACAR_CONFLICT_KM = 10                    # km: JACAR map point vs another position of the unit on the same day
 MAX_ACC = 10000                           # metres: places vaguer than this are not used as positions
 FRONT_ACC = 5000                          # metres: places vaguer than this do not set fronts
 STALE = timedelta(days=3)
@@ -370,6 +373,164 @@ def load_jawiki(units, path=JAWIKI):
             continue
         obs[uid].append(ob)
     return obs, skipped, sents
+
+
+# ---- JACAR progress-map positions (sources/jacar/*/positions.csv): dated unit positions read off Japanese operations maps.
+# Primary sources (contemporary Japanese maps), imported as k=stated (k=order for 'objective' marks), each with its provenance
+# (item, ref, frame, conf) in ob["jm"]. Japanese units with a unit_id only; Commonwealth rows and unit-less marks (axes, fronts,
+# ships) are not imported. Tokyo time = Malayan time + 1:30.
+JACAR_POS = os.path.join(ROOT, "sources", "jacar", "*", "positions.csv")
+JACAR_CONF = {"high": "h", "med": "m", "medium": "m", "low": "l"}
+# Hand decisions for map labels the gazetteer cannot settle: place_en -> (place string or None to skip, reason)
+JACAR_PLACE = {
+    "Kota Bharu airfield": ("Kota Bharu (Pengkalan Chepa) airfield", "airfields.csv kota_bharu (the places.csv alias would put it at the town, ~7 km SW)"),
+    "Geylang": ("Kallang", "position_desc 'bar at Geylang / Kallang airport side, E edge of town': Kallang airfield (places.csv)"),
+    "Johore Strait opposite S. Buloh": ("Lim Chu Kang", "position_desc: bar toward the Lim Chu Kang - Sungei Buloh shore (the gazetteer's Sungei Buloh is the Selangor one)"),
+    "Johore Strait W of S. Buloh": ("Lim Chu Kang", "position_desc: bar toward the Lim Chu Kang - Sungei Buloh shore (the gazetteer's Sungei Buloh is the Selangor one)"),
+    "creek island": (None, "creek island off the Kota Bharu beaches: not identified (the gazetteer would match Singapore island)"),
+    "Nasu creek": (None, "'Nasu' creek (island ニ) near Sabak: not in the gazetteer"),
+    "Tg Berlayer": (None, "Tanjong Berlayer (W of Keppel Harbour): not in the gazetteer"),
+}
+JACAR_LL = {"Kota Bharu (Pengkalan Chepa) airfield": (6.167, 102.292, 2000, "airfields.csv:kota_bharu")}
+JACAR_PART = [("黎明", 6, 30, "dawn"), ("早朝", 6, 0, "early morning"), ("夜半", 0, 0, "midnight"), ("夕", 18, 30, "evening"), ("夜", 22, 0, "night")]
+JACAR_MON = {"Dec": 12, "Jan": 1, "Feb": 2}
+
+
+def jacar_time(r):
+    """-> (datetime or None, tq, notes). time_malaya (already Malayan) wins: 'HH:MM', 'HH:MM D Mon', 'YYYY-MM-DD HH:MM', 'c.HH:MM-...',
+    'HHMM/HHMM'; else a clock in time_as_written is Tokyo time and shifted -1h30; else a part of the day in time_as_written
+    (黎明 dawn 06:30, 早朝 06:00, 夕 18:30, 夜 22:00, 夜半 00:00); else 12:00. Illegible digits ('[4?]') are read as written and flagged."""
+    d = r["date"].strip()
+    if not re.fullmatch(r"\d{4}-\d{2}-\d{2}", d):
+        return None, "", ["no day (month only)" if re.fullmatch(r"\d{4}-\d{2}", d) else "unparsed date"]
+    day = datetime.strptime(d, "%Y-%m-%d")
+    notes = []
+    tm = r["time_malaya"].strip()
+    if tm:
+        if "?" in tm:
+            notes.append(f"time partly illegible ('{tm}')")
+        s = re.sub(r"\[(\d)\??\]", r"\1", tm)
+        m = re.match(r"^(?:c\.\s*)?(?:(\d{4}-\d{2}-\d{2})\s+)?(\d{1,2}):?(\d{2})", s)
+        if m and int(m.group(2)) < 24 and int(m.group(3)) < 60:
+            dd = day
+            if m.group(1):
+                dd = datetime.strptime(m.group(1), "%Y-%m-%d")
+            md = re.search(r"\b(\d{1,2}) (Dec|Jan|Feb)\b", s)
+            if md:
+                dd = datetime(1941 if md.group(2) == "Dec" else 1942, JACAR_MON[md.group(2)], int(md.group(1)))
+            if dd.date() != day.date():
+                notes.append(f"Malayan time falls on {dd:%d %b} (row date {day:%d %b}, Tokyo time)")
+            return dd.replace(hour=int(m.group(2)), minute=int(m.group(3))), "clock", notes
+    tw = r["time_as_written"].strip()
+    m = re.match(r"^(\d{2})[.:]?(\d{2})\b", tw)
+    if m and int(m.group(1)) < 24 and int(m.group(2)) < 60:
+        notes.append(f"Tokyo {tw} shifted -1h30")
+        return day.replace(hour=int(m.group(1)), minute=int(m.group(2))) - timedelta(hours=1, minutes=30), "clock", notes
+    if re.match(r"^\d[?\d]{3}", tw):
+        notes.append(f"clock '{tw}' (Tokyo) has an illegible digit: not converted, time of day unknown")
+    for k, h, mi, en in JACAR_PART:
+        if k in tw:
+            return day.replace(hour=h, minute=mi), "part", notes
+    return day.replace(hour=12), "none", notes
+
+
+def load_jacar_positions(units, pattern=JACAR_POS):
+    """-> (observations by unit, skipped rows, sentence texts, row count). Places through the gazetteer (build_places.Resolver:
+    place_alias.csv, places.csv), place_en first, then place_as_written; nothing is written."""
+    import build_places as BPL
+    PR = BPL.Resolver()
+    obs, skipped, sents, nrows = defaultdict(list), [], {}, 0
+    for path in sorted(glob.glob(pattern)):
+        item = os.path.basename(os.path.dirname(path))
+        for n, r in enumerate(csv.DictReader(open(path, encoding="utf-8")), start=2):
+            nrows += 1
+            line = f"jacar:{r['ref']}@{r['frame']} ({item}/positions.csv:{n})"
+            raw = r["place_en"].strip()
+            def skip(why, cat):
+                skipped.append({"item": item, "line": n, "ref": r["ref"], "frame": r["frame"], "side": r["side"], "unit": r["unit_id"],
+                                "unit_as_written": r["unit_as_written"], "date": r["date"], "kind": r["kind"], "place": raw,
+                                "place_as_written": r["place_as_written"], "conf": r["conf"], "why": why, "cat": cat})
+            if r["side"] != "J":
+                skip("not a Japanese unit (side %s)" % (r["side"] or "blank"), "not Japanese")
+                continue
+            uid = r["unit_id"].strip()
+            if not uid:
+                skip("no unit id (axis, front line, ship or event mark)", "no unit id")
+                continue
+            if uid not in units:
+                skip("unit not in units.csv", "unit not in units.csv")
+                continue
+            if r["kind"] == "arrow_from_to":
+                skip("route arrow (from - to), not a point", "route arrow")
+                continue
+            hand = JACAR_PLACE.get(raw)
+            fl = []
+            if hand:
+                if hand[0] is None:
+                    skip(hand[1], "unplaced")
+                    continue
+                pl = hand[0]
+                fl.append("place: " + hand[1])
+            else:
+                pl = re.sub(r"\s*\[\?\]", "", raw)
+            if pl in JACAR_LL:
+                la, lo, acc, pid = JACAR_LL[pl]
+                g = {"lat": la, "lon": lo, "acc_m": acc, "place_id": pid, "how": "hand", "relation": "at", "note": ""}
+            else:
+                g = PR.resolve(pl)
+                if not g["lat"] and r["place_as_written"].strip():
+                    g2 = PR.resolve(r["place_as_written"].strip())
+                    if g2["lat"]:
+                        g = g2
+                        fl.append("place from place_as_written")
+            if not g["lat"]:
+                skip("place not in the gazetteer (" + (g["note"] or "unresolved") + ")", "unplaced")
+                continue
+            ll, acc = (float(g["lat"]), float(g["lon"])), int(float(g["acc_m"]))
+            if item.startswith(("map_sg", "sg_")) and not (1.15 <= ll[0] <= 1.65 and 103.4 <= ll[1] <= 104.2):
+                skip(f"gazetteer match '{g['place_id']}' is outside the Singapore / south Johore map", "unplaced")
+                continue
+            if acc > MAX_ACC:
+                skip(f"place too vague ({acc / 1000:.0f} km: {g['place_id']})", "unplaced")
+                continue
+            t, tq, tnotes = jacar_time(r)
+            if t is None:
+                skip("; ".join(tnotes), "no day")
+                continue
+            if not (T0 <= t < T1):
+                skip("outside the map window (8 Dec 1941 - 15 Feb 1942)", "outside window")
+                continue
+            if "?" in raw:
+                fl.append(f"place reading uncertain ('{raw}')")
+            if g["relation"].startswith("between:"):
+                fl.append("midpoint of a line between two named places")
+            if g.get("note"):
+                fl.append("place: " + g["note"])
+            cf = JACAR_CONF.get(r["conf"], "m")
+            if cf == "l":
+                fl.append("low-confidence map reading")
+            fl += tnotes
+            k = "order" if r["kind"] == "objective" else "stated"
+            sents[line] = (f"{r['unit_as_written']} @ {r['place_as_written']}" + (f" ({r['time_as_written']})" if r["time_as_written"] else "")
+                           + f" \u2014 {r['unit_en']}: {r['kind']}, {r['position_desc']} [JACAR map {r['ref']} frame {r['frame']}"
+                           + (f" sheet {r['sheet']}" if r["sheet"] else "") + f", {item}; reading conf {r['conf']}]")
+            ob = {"t": t.strftime("%Y-%m-%dT%H:%M"), "ll": [round(ll[0], 5), round(ll[1], 5)], "acc": acc, "pl": raw,
+                  "gm": f"jacar map: {g['place_id']} ({g['how']}, {g['relation'] or 'at'})", "k": k, "r": r["kind"], "tq": tq,
+                  "s": [line], "as": r["unit_en"], "um": "jacar unit_id", "rel": g["relation"], "sd": "J", "id": f"jacar:{r['ref']}@{r['frame']}",
+                  "cf": cf, "note": (r["position_desc"] or "")[:120],
+                  "jm": {"item": item, "ref": r["ref"], "frame": r["frame"], "sheet": r["sheet"], "conf": r["conf"], "kind": r["kind"],
+                         "unit_as_written": r["unit_as_written"], "place_as_written": r["place_as_written"],
+                         "time_as_written": r["time_as_written"], "time_malaya": r["time_malaya"], "row": f"{item}/positions.csv:{n}"}}
+            if fl:
+                ob["fl"] = fl
+            dup = next((o for o in obs[uid] if o["t"][:10] == ob["t"][:10] and o["gm"] == ob["gm"] and o["k"] == ob["k"]), None)
+            if dup:
+                dup["s"].append(line)
+                dup.setdefault("jm_also", []).append(ob["jm"]["row"])
+                skip("same unit, day and place as " + dup["jm"]["row"] + " (provenance added to that point)", "duplicate")
+                continue
+            obs[uid].append(ob)
+    return obs, skipped, sents, nrows
 
 
 def load_sents(segdir):
@@ -772,7 +933,7 @@ class Strength:
 
 # ------------------------------------------------------------------------------------------------------------ build
 class Builder:
-    def __init__(self, recs, sents, inferred="auto", jawiki=True):
+    def __init__(self, recs, sents, inferred="auto", jawiki=True, jacar_maps=True):
         """inferred: {(rid, role, surface): attribution row} from units/enemy_attribution.csv ('auto' loads it; {} or None = none).
         jawiki: load sources/jawiki/j_unit_events.csv as the secondary_ja class (False = baseline without it)."""
         self.R = Resolver()
@@ -780,6 +941,9 @@ class Builder:
         self.sj_pending, self.sj_skipped, sj_sents = load_jawiki(self.R.units) if jawiki else ({}, [], {})
         sents.update(sj_sents)
         self.sj_stats = Counter()
+        self.jm_pending, self.jm_skipped, jm_sents, self.jm_rows = load_jacar_positions(self.R.units) if jacar_maps else ({}, [], {}, 0)
+        sents.update(jm_sents)
+        self.jm_stats, self.jm_conflicts = Counter(), []
         self.inf_pending = defaultdict(list)      # unit -> inferred_enemy observations awaiting the 24 h rule
         self.inf_dropped = Counter()
         self.org = Org(self.R)
@@ -974,8 +1138,37 @@ class Builder:
             self.obs[u].sort(key=lambda o: (o["t"], o["k"] != "stated"))
         self.generic.sort(key=lambda o: o["t"])
         self.relative(deferred)
+        self.merge_jacar_maps()
         self.merge_secondary_ja()
         self.merge_inferred()
+
+    def merge_jacar_maps(self):
+        """Add the JACAR progress-map points (k=stated / order, provenance in 'jm'). They are primary sources and are not dropped
+        against the extraction; a point more than JACAR_CONFLICT_KM from another stated / order / secondary_ja position of the same
+        unit on the same day is listed in coverage.jacar_maps.conflicts (both are kept; flag_jumps still applies). Stated points
+        of conf high / med may set the J front."""
+        st = self.jm_stats
+        sj = {u: list(v) for u, v in self.sj_pending.items()}
+        for uid, lst in self.jm_pending.items():
+            for ob in sorted(lst, key=lambda o: o["t"]):
+                day = ob["t"][:10]
+                for o in self.obs.get(uid, []) + sj.get(uid, []):
+                    if o["t"][:10] != day or o["k"] not in ("stated", "order", "secondary_ja") or o.get("jm"):
+                        continue
+                    d = hav(o["ll"], ob["ll"]) / 1000
+                    if d > JACAR_CONFLICT_KM:
+                        self.jm_conflicts.append({"unit": uid, "day": day, "jacar": ob["jm"]["row"], "jacar_ref": ob["id"], "jacar_place": ob["pl"],
+                                                  "other_k": o["k"], "other_id": o["id"], "other_place": o["pl"], "km": round(d, 1)})
+                        ob.setdefault("fl", []).append(f"{d:.0f} km from '{o['pl']}' ({o['k']} {o['id']}) on the same day")
+                self.obs[uid].append(ob)
+                st["imported"] += 1
+                st["imported_" + ob["k"]] += 1
+                st["imported_conf_" + ob["cf"]] += 1
+                self.cited.update(ob["s"])
+                if ob["k"] == "stated" and ob["cf"] in ("h", "m"):
+                    self.generic.append(dict(ob, u=uid))
+            self.obs[uid].sort(key=lambda o: (o["t"], o["k"] != "stated"))
+        self.generic.sort(key=lambda o: o["t"])
 
     def merge_secondary_ja(self):
         """Add secondary_ja observations (Japanese Wikipedia, after Senshi Sosho). A separate provenance class: a stated or
@@ -1780,6 +1973,7 @@ def main():
     ap.add_argument("--sents", default=os.path.join(HERE, "sentences.json"))
     ap.add_argument("--no-inferred", action="store_true", help="ignore units/enemy_attribution.csv (baseline without inferred enemy observations)")
     ap.add_argument("--no-jawiki", action="store_true", help="ignore sources/jawiki/j_unit_events.csv (baseline without the secondary_ja class)")
+    ap.add_argument("--no-jacar-maps", action="store_true", help="ignore sources/jacar/*/positions.csv (JACAR progress-map positions)")
     a = ap.parse_args()
     AXES_FILE = a.axes
     if a.files:
@@ -1794,7 +1988,7 @@ def main():
     sents = load_sents(a.seg)
     dstats = Counter()
     assign_dates(recs, dstats)
-    B = Builder(recs, sents, inferred={} if a.no_inferred else "auto", jawiki=not a.no_jawiki)
+    B = Builder(recs, sents, inferred={} if a.no_inferred else "auto", jawiki=not a.no_jawiki, jacar_maps=not a.no_jacar_maps)
     B.observations()
     B.flag_jumps()
     moves = B.build_moves()
@@ -1875,6 +2069,9 @@ def main():
                          "placed": sum(len(v) for v in B.sj_pending.values()), **dict(B.sj_stats),
                          "skipped": len(B.sj_skipped), "skipped_by_reason": dict(Counter(jawiki_cat(x["why"]) for x in B.sj_skipped).most_common()),
                          "skipped_rows": B.sj_skipped},
+        "jacar_maps": {"source": "sources/jacar/*/positions.csv", "rows": B.jm_rows, **dict(B.jm_stats),
+                       "skipped": len(B.jm_skipped), "skipped_by_reason": dict(Counter(x["cat"] for x in B.jm_skipped).most_common()),
+                       "conflicts_over_%d_km" % JACAR_CONFLICT_KM: len(B.jm_conflicts), "conflicts": B.jm_conflicts, "skipped_rows": B.jm_skipped},
         "time_quality": dict(Counter(o["tq"] for v in B.obs.values() for o in v)), "obs_place_accuracy": dict(acc),
         "used_by_source": dict(srcs), "per_day": per_day, "moves": len(moves), "moves_dropped_too_long": B.long_moves,
         "unplaced_strings": B.unplaced.most_common(40),
@@ -1896,6 +2093,7 @@ def main():
                      "Command sectors are hulls of the located units of a formation on that day (parents by date from oob_timeline.csv); they are not stated boundaries.",
                      "Force ratios are MODELLED: stated strengths (+-15%) from strength_timeline.csv, else establishment (60-100%). From 9 Feb Singapore island is one area count (own position, else modelled position); a Japanese division on the island brings its combat sub-units not located elsewhere (assumed).",
                      "JAPANESE WIKIPEDIA (k=secondary_ja, solid red dot with a light pink outline, 'w' suffix): unit events from Japanese Wikipedia articles (CC BY-SA), which summarise Senshi Sosho (the Japanese official history); sources/jawiki/j_unit_events.csv. A SECONDARY source, quote-checked against the article but NOT hand-checked against Senshi Sosho itself. A stated or order observation of the same unit within 24 h wins; it beats inferred_enemy and the modelled layer; only conf h rows may advance the J front; fronts, force rows and sectors that use one carry a 'uses Japanese Wikipedia' flag. Date-only rows at 12:00 ('night' 22:00); places through the gazetteer, rows outside the theatre, multi-place or unidentified are skipped (coverage.secondary_ja.skipped_rows). The panel toggle hides them.",
+                     "JACAR PROGRESS MAPS (sources/jacar/*/positions.csv): dated Japanese unit positions read off contemporary Japanese operations maps, imported as stated points (objective marks as order points); each carries its JACAR ref, frame and reading confidence in 'jm'. Clock times are Malayan time (Tokyo - 1h30). Low-confidence readings do not set the J front.",
                      "INFERRED ENEMY (k=inferred_enemy, red hollow dot, '?' suffix): a generic Japanese reference ('the enemy', 'the Japanese', 'enemy tanks') attributed to a formation by record date and place -> front axis -> units/j_axis_formations.csv (units/enemy_attribution.py). Not stated by any source; never overrides a stated observation of the same unit within 24 h; only conf h may advance the J front; fronts, force rows and sectors that use one carry an 'includes inferred enemy attribution' flag. The panel toggle hides them.",
                  ]},
         "units": U, "mod": mod, "moves": moves, "fronts": fr, "anchors": anchors, "sectors": sectors, "force": force,
@@ -1915,7 +2113,7 @@ def main():
     print(f"wrote {a.out}: {len(U)} units, {cov['observations']} obs, {len(moves)} moves, "
           f"{sum(len(v['keys']) for v in fr.values())} front keys, {len(sectors)} sector-days, {len(force)} force rows, "
           f"{os.path.getsize(a.out) // 1024} KB; {a.sents}: {len(cites)} sentences, {os.path.getsize(a.sents) // 1024} KB")
-    print(json.dumps({k: ({kk: vv for kk, vv in v.items() if kk != "skipped_rows"} if k == "secondary_ja" else v)
+    print(json.dumps({k: ({kk: vv for kk, vv in v.items() if kk not in ("skipped_rows", "conflicts")} if k in ("secondary_ja", "jacar_maps") else v)
                       for k, v in cov.items() if k not in ("unplaced_strings", "per_day")}, indent=1))
 
 
