@@ -1,3 +1,10 @@
 unit_id,date,src,action,men,kind,basis,conf,note,unit_raw
 C_2_12FF,1942-01-04,condon:p372-373,add,220,after_loss,stated,h,"2/12 FF total 220 all ranks after Kuantan, incl. D Coy (not engaged)",2/12 FF
 C_2_12FF,1942-01-03,kirby1:4709,annotate,,,,,"= Sub Mehr Khan's party (rejoined at Maran 5 Jan), not the battalion: 2/12 FF was 220 all ranks after Kuantan (condon:p371; condon:p373; see 1942-01-04)",
+C_2_29AIF,1941-12-06,awm52-2-29:p36,add,878,reported,stated,h,"AF W.3008/3009 field return: 37 offrs, 841 ORs; incl. 69 reinfs marched in 6 Dec (awm52-2-29:p36; awm52-2-29:p38)",2/29 Bn
+C_2_29AIF,1941-12-28,awm52-2-29:p88,add,793,reported,stated,h,"AF W.3008 (27 Dec) / W.3009 (28 Dec) field return: 35 offrs, 758 ORs (awm52-2-29:p88; awm52-2-29:p90)",2/29 Bn
+C_2_29AIF,1941-12-31,awm52-2-29:p22,add,792,reported,stated,h,"diary end of month: 33 offrs, 759 ORs, plus 3 offrs and 7 ORs attached (awm52-2-29:p22)",2/29 Bn
+C_2_29AIF,1942-01-19,awm52-2-29:p114,add,197,reported,stated,m,"Maher group only, after the break-up 19 Jan: 7 offrs, 190 ORs inside 2/19 Bn perimeter; corroborates wig12:392; Jan-Feb log written from memory, signed 1 Apr 42 (awm52-2-29:p104)",2/29 Bn (Maher group)
+C_2_29AIF,1942-01-19,awm52-2-29:p114,add,157,reported,stated,m,"Morgan group only, across country towards Yong Peng 19 Jan: 7 offrs, 150 ORs; Jan-Feb log written from memory, signed 1 Apr 42 (awm52-2-29:p104)",2/29 Bn (Morgan group)
+C_2_29AIF,1942-01-24,awm52-2-29:p119,add,130,after_loss,stated,m,"'total all ranks excluding B Ech 130' at G.B.D.; excludes D Coy (5 offrs 71 ORs) and B Ech; casualties 'over 500' (awm52-2-29:p133); dates and corroborates wig12:884; Jan-Feb log written from memory, signed 1 Apr 42 (awm52-2-29:p104)",2/29 Bn
+C_2_29AIF,1942-01-28,awm52-2-29:p120,add,746,reported,approx,m,"'strength approx 746 all ranks'; reformed with ~540 reinfs landed 24 Jan and D Coy (5/71) rejoined (awm52-2-29:p120; awm52-2-29:p134); Jan-Feb log written from memory, signed 1 Apr 42 (awm52-2-29:p104)",2/29 Bn

@@ -82,8 +82,15 @@ C_2_20AIF,1942-02-11,90,,,,,,,,,reported,approx,wig16:610,m,nq=approx,about nine
 C_2_26AIF,,900,,,,,,,,,establishment,stated,kirby/app10_oob.md,m,units.csv est_men/est_tanks: ,
 C_2_29AIF,,900,,,,,,,,,establishment,stated,kirby/app10_oob.md,m,units.csv est_men/est_tanks: ,
 C_2_29AIF,,130,,,,,,,,,after_loss,stated,wig12:884,h,only 130 men mustered,the 2/29th Battalion
+C_2_29AIF,1941-12-06,878,,,,,,,,,reported,stated,awm52-2-29:p36,h,"AF W.3008/3009 field return: 37 offrs, 841 ORs; incl. 69 reinfs marched in 6 Dec (awm52-2-29:p36; awm52-2-29:p38)",2/29 Bn
+C_2_29AIF,1941-12-28,793,,,,,,,,,reported,stated,awm52-2-29:p88,h,"AF W.3008 (27 Dec) / W.3009 (28 Dec) field return: 35 offrs, 758 ORs (awm52-2-29:p88; awm52-2-29:p90)",2/29 Bn
+C_2_29AIF,1941-12-31,792,,,,,,,,,reported,stated,awm52-2-29:p22,h,"diary end of month: 33 offrs, 759 ORs, plus 3 offrs and 7 ORs attached (awm52-2-29:p22)",2/29 Bn
+C_2_29AIF,1942-01-19,197,,,,,,,,,reported,stated,awm52-2-29:p114,m,"Maher group only, after the break-up 19 Jan: 7 offrs, 190 ORs inside 2/19 Bn perimeter; corroborates wig12:392; Jan-Feb log written from memory, signed 1 Apr 42 (awm52-2-29:p104)",2/29 Bn (Maher group)
+C_2_29AIF,1942-01-19,157,,,,,,,,,reported,stated,awm52-2-29:p114,m,"Morgan group only, across country towards Yong Peng 19 Jan: 7 offrs, 150 ORs; Jan-Feb log written from memory, signed 1 Apr 42 (awm52-2-29:p104)",2/29 Bn (Morgan group)
 C_2_29AIF,1942-01-19,,,,,,,,,,after_loss,stated,prasad:5060,m,'only a few hundred' rejoined their units; nq=several_hundred; loss cat survivors,2/29 Australian Imperial Force
 C_2_29AIF,1942-01-19,,7,190,,,,,,,reported,stated,wig12:392,h,,the 2/29th Battalion
+C_2_29AIF,1942-01-24,130,,,,,,,,,after_loss,stated,awm52-2-29:p119,m,"'total all ranks excluding B Ech 130' at G.B.D.; excludes D Coy (5 offrs 71 ORs) and B Ech; casualties 'over 500' (awm52-2-29:p133); dates and corroborates wig12:884; Jan-Feb log written from memory, signed 1 Apr 42 (awm52-2-29:p104)",2/29 Bn
+C_2_29AIF,1942-01-28,746,,,,,,,,,reported,approx,awm52-2-29:p120,m,"'strength approx 746 all ranks'; reformed with ~540 reinfs landed 24 Jan and D Coy (5/71) rejoined (awm52-2-29:p120; awm52-2-29:p134); Jan-Feb log written from memory, signed 1 Apr 42 (awm52-2-29:p104)",2/29 Bn
 C_2_2GR,,800,,,,,,,,,establishment,stated,kirby/app10_oob.md,m,units.csv est_men/est_tanks: ,
 C_2_2GR,1942-01-08,,,,400,,,,,,reported,approx,kirby1:4894,h,approximate strength on the 8th; nq=approx,2/2nd Gurkha Rifles
 C_2_30AIF,,900,,,,,,,,,establishment,stated,kirby/app10_oob.md,m,units.csv est_men/est_tanks: ,

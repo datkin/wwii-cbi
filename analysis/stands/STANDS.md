@@ -1,9 +1,10 @@
-# Commonwealth defensive stands, Malaya and Singapore 1941-42 (calibration table, v0.2)
+# Commonwealth defensive stands, Malaya and Singapore 1941-42 (calibration table, v0.3)
 
 `stands.csv`: 52 stands, one row per position held, from Kota Bharu (8 Dec) to the Singapore perimeter (15 Feb).
 `analyse.py` prints the tables below (`python3 analysis/stands/analyse.py`). Built 2026-12-19; same day, v0.1 applied the JACAR
 25th Army battle summaries and the 11 Inf 3rd Coy diary (`CHANGELOG_jacar.md`: 103 field changes, 1 new stand, 18 conflicts); v0.2 applied the 2/1 GR (Bellers) and 2/12 FF (Condon)
-unit histories (`CHANGELOG_uk_ind.md`: 65 field changes in 16 stands, 3 new stands S50-S52).
+unit histories (`CHANGELOG_uk_ind.md`: 65 field changes in 16 stands, 3 new stands S50-S52); v0.3 applied the 2/29 Bn AIF war diary
+(`CHANGELOG_awm52_2-29.md`: 54 field changes in 10 stands, no new stands; Jan-Feb part written from memory, see there).
 
 ## Method
 
@@ -61,8 +62,8 @@ by plan 16** (the 6 `held` stands included).
 
 ## Duration (hours from first contact to loss or departure), n = 52
 
-min 1, quartiles 12 / 29 / 50.5, max 174 (v0.1: n = 49, 12 / 30 / 52; the same 49 after the v0.2 field changes 12 / 30 / 51.5;
-v0: n = 48, 12 / 30 / 50). The three new stands are short (S51 1 h, S50 5 h, S52 10 h).
+min 1, quartiles 12 / 28 / 51.75, max 174 (v0.2: 12 / 29 / 50.5; v0.1: n = 49, 12 / 30 / 52; the same 49 after the v0.2 field changes 12 / 30 / 51.5;
+v0: n = 48, 12 / 30 / 50). v0.3 moved four durations, none across a bin edge: S26 Bakri 49 → 60, S27 Parit Sulong 33 → 26, S35 Tengah-Bulim 20 → 22, S38 Bukit Panjang 4 → 5. The three new stands are short (S51 1 h, S50 5 h, S52 10 h).
 
 | bin | n |
 |---|---|
@@ -81,15 +82,15 @@ turns; 24 h turns would lose the distinction between a night break-in and a two-
 
 `analyse.py` prints these first ("## Headline").
 
-| statistic | v0 (48 stands) | v0.1 (49 stands) | v0.2 (52 stands) |
-|---|---|---|---|
-| outcomes | held 3, withdrew 31, broken 7, cut off 5, surrendered 2 | held 3, withdrew 31, broken 7, cut off 5, surrendered 3 | held 6, withdrew 31, broken 7, cut off 5, surrendered 3 |
-| duration, median (IQR) | 30 h (12-50) | 30 h (12-52); 30 h (12-50.5) without the new S49 | 29 h (12-50.5); 30 h (12-51.5) without the new S50-S52 |
-| J tanks present, AT guns recorded (`def_atk_guns` filled) | 13 stands, 6 broken/cut off/surrendered | 15 stands, 8 | 15 stands, 8 |
-| J tanks present, no AT guns recorded | 4 stands, 3 | 3 stands, 2 | 3 stands, 2 |
-| J tanks absent | 12 stands, 1 | 12 stands, 1 | 15 stands, 1 |
-| broken positions broken at night | 6 of 7 | 6 of 7 | 6 of 7 |
-| attacker strength known (`att_men_lo` or `_hi`) | 16 of 48 | 21 of 49 | 21 of 52 |
+| statistic | v0 (48 stands) | v0.1 (49 stands) | v0.2 (52 stands) | v0.3 (52 stands) |
+|---|---|---|---|---|
+| outcomes | held 3, withdrew 31, broken 7, cut off 5, surrendered 2 | held 3, withdrew 31, broken 7, cut off 5, surrendered 3 | held 6, withdrew 31, broken 7, cut off 5, surrendered 3 | unchanged |
+| duration, median (IQR) | 30 h (12-50) | 30 h (12-52); 30 h (12-50.5) without the new S49 | 29 h (12-50.5); 30 h (12-51.5) without the new S50-S52 | 28 h (12-51.75) |
+| J tanks present, AT guns recorded (`def_atk_guns` filled) | 13 stands, 6 broken/cut off/surrendered | 15 stands, 8 | 15 stands, 8 | 15 stands, 8 |
+| J tanks present, no AT guns recorded | 4 stands, 3 | 3 stands, 2 | 3 stands, 2 | 3 stands, 2 |
+| J tanks absent | 12 stands, 1 | 12 stands, 1 | 15 stands, 1 | 15 stands, 1 |
+| broken positions broken at night | 6 of 7 | 6 of 7 | 6 of 7 | 6 of 7 |
+| attacker strength known (`att_men_lo` or `_hi`) | 16 of 48 | 21 of 49 | 21 of 52 | 21 of 52 |
 
 The JACAR pass corrected times more than it moved the distributions: three ends were Tokyo-time values (S01, S03, S21, each about
 1-1.5 h too late) and the S01, S04 and S06 time conflicts were largely the time zone. The counts move only by the new stand S49
@@ -102,6 +103,13 @@ broke out; S19 Kuantan 3 Jan 20:00 → 4 Jan 03:00, the Gambang defile ambushes;
 the 2/1 GR and 2/12 FF added to six stands' `def_units`. The headline shifts come from the three new stands, all `held`, all
 without tanks and all short: `held` doubles (3 → 6), tanks-absent rises to 15 stands with still only 1 bad outcome, and the median
 slips 30 → 29 h. Without them the distribution is unchanged (median 30 h).
+
+The 2/29 Bn diary pass (v0.3) changed only times and text. Five times move to the diary's first contact or last act: S26 Bakri start
+18 Jan 06:00 → 17 Jan 19:00 (mortared in the perimeter the evening before the tank attack), S27 Parit Sulong 21 Jan 00:00-22 Jan 09:00
+→ 07:30-09:30, S35 Tengah-Bulim 9 Feb 10:00-10 Feb 06:00 → 07:15-05:35, S38 Bukit Panjang 20:00 → 19:15. The S26/S27 times rest on a
+log written from memory (signed 1 Apr 42). Outcomes and the tank/AT split are unchanged; the median slips 29 → 28 h and the upper quartile
+rises 50.5 → 51.75 h. The diary sides with Kirby against JACAR on the Bakri tank attack (18 Jan morning) and on tanks at Parit Sulong,
+and puts road blocks behind 2/29 on 18 Jan.
 
 ## First look at relationships
 
@@ -191,11 +199,12 @@ were not what decided most stands. Tanks against no AT, night, and the rear bein
 | S07 Gurun (v0.2) | break-through: Bellers 03:00 at the defile front, Gurun by 07:00 (bellers:p91) vs the 01:30 night attack (kept as the start of the attack); in `alt_ja` |
 | S13 Trolak (v0.2) | Bellers 15 medium tanks, 7 knocked out at the 5/2 Punjab mine (bellers:p116) vs JACAR 10 medium, Kirby 3 knocked out; Bellers in `alt_ja` as the high value |
 | S19 Kuantan (v0.2) | Kirby 'Cumming + 40 back' vs Condon 220 all ranks after Kuantan (the 40 are Sub Mehr Khan's party; condon:p371-373); Condon used, `strength_timeline.csv` corrected |
+| S26/S27 Bakri - Parit Sulong (v0.3) | 2/29 diary: tank attack 06:45-07:15 18 Jan, 8 tanks (with Kirby and the 2/4 A-Tk diary, against J's night 19/20); road blocks behind 2/29 from 10:00 18 Jan (Kirby dawn 19th, J 20th); three tank attacks at Parit Sulong 21 Jan (with Kirby, against J's none). Diary in `alt_ja`, fields kept; the Jan-Feb log was written from memory |
 
 ## Gaps (what the next pass needs)
 
 Fill rate by field (of 52; v0.1 of 49 in brackets): def_men_lo 17 (16), def_men_hi 32 (31), def_atk_guns 17 (17), att_men_lo 18 (18),
-att_men_hi 20 (20), att_tanks 33 (30), att_arty_note 19 (18), air 18 (18), demolition 23 (21), c_losses 32 (29), j_losses 25 (21),
+att_men_hi 20 (20), att_tanks 33 (30), att_arty_note 19 (18), air 18 (18), demolition 23 (21), c_losses 32 (29), j_losses 26 (21; S35 added in v0.3),
 cut_off_men 18 (17), alt_ja 19 (18). The three v0.2 stands have no `att_units` (the histories do not name the Japanese unit).
 
 1. **Japanese strength and losses per stand.** The main gap, now partly filled for Kota Bharu, Jitra and Bakri-Parit Sulong from the
