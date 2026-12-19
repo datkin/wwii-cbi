@@ -1,0 +1,47 @@
+date,time,time_malaya,place,type,detail_en,quantities,page,conf
+1942-02-07,24:00,22:30,"causeway, S of milestone 5 Johore",feint,Sasaki bn (21i) feint fire S of causeway; enemy replied with HMG and artillery ~1 h 30 min,"2 feints (24:00, 03:00)",jacar:C14110574900@1130,h
+1942-02-08,03:00,01:30,causeway,feint,second feint fire; bn then rejoins Sugiura force 06:00,,jacar:C14110574900@1130,h
+1942-02-08,15:00,13:30,Johore shore,artillery,registration fire for effect all units 15:00-17:00; heavy rain and fog,,jacar:C14110574900@1130,h
+1942-02-08,18:00,16:30,Johore Strait NW shore,artillery,"attack-preparation fire on enemy artillery, obstacles and bank positions until 20:45",,jacar:C14110574900@1130,h
+1942-02-08,23:30,22:00,Johore Strait NW shore,artillery,"10-min covering fire for launching and embarkation; II/5FA on Sugiura front, I/5FA on Kawamura front",10 min,jacar:C14110574900@1131,h
+1942-02-08,23:50,22:20,Johore Strait NW shore,artillery,"assault-support fire: 2 min burst, 5 pause, 3 min, 2 pause, 4 min, then lift","3 bursts, 9 min of fire",jacar:C14110574900@1131,h
+1942-02-09,00:00,22:30 (8 Feb),"Johore Strait, Sugiura front",crossing,Ando force (42i) first wave sets off together behind the assault-support fire,first wave 2 bns,jacar:C14110574900@1134,h
+1942-02-09,00:20,22:50 (8 Feb),W of Sungei Malayu mouth,landing,42i right then left bn land; second wave off 01:00; shuttle running thereafter,,jacar:C14110574900@1134,h
+1942-02-09,00:40,23:10 (8 Feb),E of Sungei Chi[?] mouth,landing,"Kawamura first wave from Tanga river mouth delayed by sandbars, reached shore 20 min after lift, under heavy fire with losses mounting, forced landing",,jacar:C14110574900@1134,h
+1942-02-09,02:00,00:30,"spot height 60, 1.5 km SW of Malayu mouth",landing,Sugiura HQ ashore; loses contact with Ando main body in the dark,,jacar:C14110574900@1134,h
+1942-02-09,04:30,03:00,Chi river mouth,crossing,division reserve crosses after Kawamura,,jacar:C14110574900@1148,h
+1942-02-09,05:00,03:30,hill 130 NW of ...,attack,Ando main body breaks several bank lines and takes hill 130,,jacar:C14110574900@1135,m
+1942-02-09,06:00,04:30,"N of Namazai Estate, height 60",move,Div battle CP lands (embarked 05:20),,jacar:C14110574900@1134,h
+1942-02-09,11:00,09:30,Namazi Estate E end,attack,Harada force (21i) with Hanawa bn (II/42i) annihilate enemy,,jacar:C14110574900@1135,h
+1942-02-09,13:00,11:30,milestone 18 (Lim Chu Kang rd),attack,Ichikawa bn (III/11i) attacks superior enemy with several mortars and several tanks; drives it S at 16:00; swamp forces turn S,,jacar:C14110574900@1135,h
+1942-02-09,sunset,~18:00,Tengah airfield,attack,"Sasaki bn (III/21i) dashes onto Tengah airfield and occupies it, ahead of orders",,jacar:C14110574900@1146,h
+1942-02-09,19:30,18:00,Namazai Estate,order,"Order Ko 375: advance S of Tengah, prepare dusk 10th attack on Bukit Panjang",,jacar:C14110574900@1140,h
+1942-02-10,11:30,10:00,"Pengsiang bridge, 1 km E of ms13",attack,Sasaki bn with tanks secures the Pengsiang river bridge; hill 156 at 13:00,,jacar:C14110574900@1150,h
+1942-02-10,14:30,13:00,500 m SW of ms16,order,Order Ko 376: dusk attack to Bukit Panjang and Mandai heights; main effort Sugiura with 1TK main body,,jacar:C14110574900@1152,h
+1942-02-10,18:00,16:30,"hills 65, 75, 80 W of Bukit Panjang",attack,Kawamura attack then night attack breaks heights W of Bukit Panjang,,jacar:C14110574900@1160,h
+1942-02-10,18:40,17:10,Tengah - Bukit Panjang,attack,reports enemy wavering; attack started without waiting for dusk,,jacar:C14110574900@1159,h
+1942-02-10,20:30,19:00,crossroads 1 km E of hill 80 S of ms12,attack,Sasaki bn reaches crossroads line; Harada main body takes 155 at 22:10 and Bukit Panjang 22:30 [time per earlier read],,jacar:C14110574900@1166,m
+1942-02-11,00:30,23:00 (10 Feb),Bukit Panjang to Bukit Timah road,pursuit,Hanawa bn (II/42i) advance guard with tanks breaks three Bren positions of 50-60 men each near ms 8.9 and 8.7,3 x 50-60 men,jacar:C14110575000@1170,h
+1942-02-11,04:30,03:00,Bukit Timah road junction,pursuit,advance-guard point reaches Bukit Timah junction; AT guns; counter-attacks from 05:00,,jacar:C14110575000@1170,m
+1942-02-11,10:00,08:30,Bukit Timah,artillery,from ~10:00 enemy artillery and mortar fire grows violent; Ando attack stalls until night,,jacar:C14110575000@1174,h
+1942-02-11,20:00,18:30,Bukit Timah,order,deployment for attack at dawn 12th toward the Kallang; 30 folding boats to 18 Div,,jacar:C14110575000@1179,h
+1942-02-12,02:00,00:30,"hills 130, 120 (Golf course)",attack,night attack takes 130 and 120; ~700 enemy with tanks counter-attack repeatedly; ~400 with tanks on Ichikawa front repelled,~700 + ~400 with tanks,jacar:C14110575000@1185,m
+1942-02-12,09:40,08:10,1.5 km NW of Bukit Timah,order,"Order Ko 381 shifts main effort to Kawamura (41i, 3TKGP attached)",,jacar:C14110575000@1187,h
+1942-02-12,18:30,17:00,hill 85,attack,Tomono bn (II/41i) passes Ichikawa at 110 (17:00) and takes 85 and height 400 m NE,,jacar:C14110575000@1192,h
+1942-02-13,08:00,06:30,Club House (golf),attack,11/11i takes the Club House; stalemate (交綏) under violent artillery and mortar fire,,jacar:C14110575000@1199,h
+1942-02-13,,,△312,artillery,coast gun enfilading the division destroyed by one FHA and one FA bn,1 gun position,jacar:C14110575000@1200-1201,h
+1942-02-13,21:00,19:30,hill 300 N of race course,order,"Order Ko 384: take strongpoints 160, 125, 100 in turn",,jacar:C14110575000@1203,h
+1942-02-14,16:00,14:30,"hill 75, girls school",attack,Hanawa bn faces enemy at 50-100 m,,jacar:C14110575000@1212,h
+1942-02-14,19:50,18:20,"hills 130, 160, △138",artillery,"assault-support fire (~2 bns) 3 min / 4 min interval / 3 min, lift 20:00",,jacar:C14110575000@1218,h
+1942-02-14,21:45,20:15,hill 130,attack,"Ichikawa bn (III/11i) takes 130, then 160 at 24:00",,jacar:C14110575000@1219,h
+1942-02-14,22:00,20:30,Sugiura front,counterattack,superior enemy counter-attacks Hanawa bn; repelled,,jacar:C14110575100@1220,h
+1942-02-14,23:30,22:00,"hill 80, barracks S of reservoir",attack,Marutani bn assaults barracks with 3 lines of wire behind mountain-gun fire; stubborn,,jacar:C14110575100@1220,h
+1942-02-15,01:30,00:00,hill 125,attack,Omoto bn (I/11i) takes enemy position on 125,,jacar:C14110575100@1221,h
+1942-02-15,02:00,00:30,barracks W of hill 80,attack,Marutani bn breaks into corner of barracks position; heights W of 80 at 04:00; brigade-wide counter-attack from 02:00 repelled,,jacar:C14110575100@1222,h
+1942-02-15,05:20,03:50,△138,attack,"Miyamoto bn (I/41i) passes Tomono 03:00, takes △138; part takes 130 heights 08:00",,jacar:C14110575100@1221,h
+1942-02-15,07:00,05:30,hill 85,attack,Ichikawa bn completes capture of 85; push toward city met strong counter-attack,,jacar:C14110575100@1221,h
+1942-02-15,09:30,08:00,hill 300,order,Order Ko 388: thrust to the Kallang river line,,jacar:C14110575100@1223,h
+1942-02-15,14:00,12:30,Sugiura front,surrender,first enemy envoy (軍使) reported; reported to Army; attack continued,,jacar:C14110575100@1227,h
+1942-02-15,18:00,16:30,hill 125,surrender,white flag on 125 (Kawamura front); 18:30 second envoy,,jacar:C14110575100@1227,h
+1942-02-15,19:30,18:00,hill 80,attack,"Harada force (21i) takes hill 80 (left 95 at 12:30, passed Ando 16:00)",,jacar:C14110575100@1227,m
+1942-02-15,~20:00,~18:30,hill 300,ceasefire,"25 Army order: enemy has surrendered, stop at once; Order Ko 389 at 20:00",,jacar:C14110575100@1228,h

@@ -1,0 +1,49 @@
+item,quantity,date,action,page
+"5 Div killed in action, officers",29,1942-02-02/15,Singapore operation,jacar:C14110575400@1257
+"5 Div killed in action, NCOs and men",518,1942-02-02/15,Singapore operation,jacar:C14110575400@1257
+"5 Div died of wounds, NCOs and men",16,1942-02-02/15,Singapore operation,jacar:C14110575400@1257
+"5 Div died of disease, men",1,1942-02-02/15,Singapore operation,jacar:C14110575400@1257
+5 Div total dead,564,1942-02-02/15,Singapore operation,jacar:C14110575400@1257
+"5 Div wounded, officers",66,1942-02-02/15,Singapore operation,jacar:C14110575400@1257
+"5 Div wounded, NCOs and men",1206,1942-02-02/15,Singapore operation,jacar:C14110575400@1257
+"5 Div missing, men",6,1942-02-02/15,Singapore operation,jacar:C14110575400@1257
+11i dead (8 off),194,1942-02-02/15,Singapore operation,jacar:C14110575400@1257
+11i wounded (17 off),375,1942-02-02/15,Singapore operation,jacar:C14110575400@1257
+41i dead (4 off),51,1942-02-02/15,Singapore operation,jacar:C14110575400@1257
+41i wounded (8 off),138,1942-02-02/15,Singapore operation,jacar:C14110575400@1257
+21i dead (7 off),116,1942-02-02/15,Singapore operation,jacar:C14110575400@1257
+21i wounded (12 off),253,1942-02-02/15,Singapore operation,jacar:C14110575400@1257
+42i dead (9 off),137,1942-02-02/15,Singapore operation,jacar:C14110575400@1257
+42i wounded (18 off),355,1942-02-02/15,Singapore operation,jacar:C14110575400@1257
+5 Eng dead / wounded,25 / 63,1942-02-02/15,Singapore operation,jacar:C14110575400@1257
+5FA dead / wounded,10 / 24,1942-02-02/15,Singapore operation,jacar:C14110575400@1257
+prisoners: officers,112,1942-02-02/15,"captures, 5 Div incl. attached",jacar:C14110575400@1258
+prisoners: WOs and NCOs,375,1942-02-02/15,captures,jacar:C14110575400@1258
+prisoners: men,2888,1942-02-02/15,captures,jacar:C14110575400@1258
+rifles captured,21450,1942-02-02/15,captures,jacar:C14110575400@1258
+sub-machine guns (自動小銃) captured,187,1942-02-02/15,captures,jacar:C14110575400@1258
+light MGs captured,198,1942-02-02/15,captures,jacar:C14110575400@1258
+heavy MGs captured,129,1942-02-02/15,captures,jacar:C14110575400@1258
+anti-tank rifles captured,9,1942-02-02/15,captures,jacar:C14110575400@1258
+anti-tank guns captured,36,1942-02-02/15,captures,jacar:C14110575400@1258
+mortars captured,68,1942-02-02/15,captures,jacar:C14110575400@1258
+field (mountain) guns captured,40,1942-02-02/15,captures,jacar:C14110575400@1258
+heavy guns captured,9,1942-02-02/15,captures,jacar:C14110575400@1258
+fortress guns captured,4,1942-02-02/15,captures,jacar:C14110575400@1258
+AA guns captured,23,1942-02-02/15,captures,jacar:C14110575400@1258
+tanks (装甲車?) captured [?],84,1942-02-02/15,captures,jacar:C14110575400@1258
+armoured cars captured,28,1942-02-02/15,captures,jacar:C14110575400@1258
+lorries captured,600,1942-02-02/15,captures,jacar:C14110575400@1258
+cars / motorcycles captured,81 / 100,1942-02-02/15,captures,jacar:C14110575400@1258
+aircraft captured,60,1942-02-02/15,captures,jacar:C14110575400@1258
+small-arms ammunition captured (rifle + SMG + MG),19055730,1942-02-02/15,captures,jacar:C14110575400@1258
+mortar bombs captured,388534,1942-02-02/15,captures,jacar:C14110575400@1258
+field (mountain) gun rounds captured,295990,1942-02-02/15,captures,jacar:C14110575400@1258
+petrol captured (180-l drums [?]),6200,1942-02-02/15,captures,jacar:C14110575400@1258
+"rice captured (100 kg units; 1,000 used for supply)",1900,1942-02-06/15,captures,jacar:C14110575400@1259
+J weapons lost: rifles,31,1942-02-02/15,losses,jacar:C14110575400@1260
+J weapons lost: LMG / HMG,8 / 2,1942-02-02/15,losses,jacar:C14110575400@1260
+J weapons lost: 37 mm gun / Type 90 field gun / Type 41 mountain gun,1 / 2 / 1,1942-02-02/15,losses,jacar:C14110575400@1260
+J medium tanks lost,2,1942-02-02/15,losses,jacar:C14110575400@1260
+J lorries / cars lost,4 / 3,1942-02-02/15,losses,jacar:C14110575400@1260
+J wireless sets lost,15,1942-02-02/15,losses,jacar:C14110575400@1260

@@ -1,0 +1,18 @@
+side,unit,strength_or_equipment,role,date,page,conf
+J,J_5DIV,GOC Lt Gen Matsui Takuro; CoS Kawagoe Shigesada,division,1942-02-02,jacar:C14110574800@1091-1096,h
+J,J_21BDE,"Sugiura force: 42i (Ando; bns Marutani I, Hanawa II, Kobayashi III) and 21i (Harada; Sasaki III bn) + mountain-gun bn; 14 Indep Mortar Bn main body from 9 Feb",right (main) first-line brigade,1942-02-09,jacar:C14110574900@1140,h
+J,J_9BDE,"Kawamura force: 11i (Watanabe; bns Omoto I, Ichikawa III) + 41i (Okabe; Tomono II, Miyamoto I, Misawa [?]); from 12 Feb 3rd Tank Group main body attached",left first-line brigade; main effort from 12 Feb,1942-02-12,jacar:C14110575000@1187,h
+J,J_5FA,"I, II, III Bns 5FA; III Bn split to brigades on 9 Feb; II Bn fired from Johore until ~12 Feb",artillery,1942-02-09,jacar:C14110574900@1134,h
+J,J_3HFA,II/3 Field Heavy Arty Regt under 5 Div from 9 Feb; only one coy across by 18:00 10 Feb,heavy artillery,1942-02-10,jacar:C14110574900@1160,h
+J,J_1TK,1TK less medium coy; 5P (one medium coy less 2 pl) with Sugiura; main body to Sugiura for 10 Feb dusk attack,tanks,1942-02-10,jacar:C14110574900@1149,h
+J,J_6TK,6TK (less coy) attached 11 Feb; with 3TKGP behind Sugiura then Kawamura,tanks,1942-02-11,jacar:C14110575000@1179,m
+J,J_MUKAIDE,"Mukaida (向田) force = medium tanks less one coy, under 3TKGP from 12 Feb",tanks,1942-02-12,jacar:C14110575000@1187,m
+J,J_MORTAR,"14 Indep Mortar Bn: main body Sugiura, one pl Kawamura (9 Feb); released 12 Feb",mortars,1942-02-09,jacar:C14110574900@1140,h
+J,J_5ENGR,5 Eng Regt (Col Tamura); crossing-work unit; 30 folding boats handed to 18 Div 11 Feb; 2 pls to supply-road repair 13 Feb,engineers,1942-02-11,jacar:C14110575000@1179,h
+J,J_5RECON,5 Recon Regt in division reserve; 2 inf coys + 1 light armoured car coy as auxiliary MPs (11 Feb),reserve,1942-02-10,jacar:C14110574900@1162,h
+J,J_ARMYXING,"crossing equipment: Type 96 large outboard motors 58, Type 100 rafts 13, Type 96 heavy rafts 5; ~33 small motor boats via Pontian Kechil; 25A held 30 folding boats per div",crossing,1942-02-04,jacar:C14110574700@1066,m
+C,(island garrison opposite 5 Div),"~3,000 troops, ~10 guns, many armoured cars near Sarimbun height 110",J estimate,1942-02-06,jacar:C14110574900@1124,m
+C,(Bukit Timah road),three Bren positions of 50-60 men each,J observation,1942-02-11,jacar:C14110575000@1170,m
+C,"(counter-attacks, Golf course / race course)",~700 with tanks; ~400 with tanks,J estimate,1942-02-12,jacar:C14110575000@1185,m
+C,(Singapore garrison at surrender),"~70,000 (七萬ノ軍隊; 敗殘ノ軍約七萬 to Changi)",J estimate,1942-02-15,jacar:C14110575100@1230;jacar:C14110575200@1234,m
+J,J_9BDE,"Kawamura first landing wave about 1,500 men",first wave,1942-02-07,jacar:C14110574800@1097-1098,m
