@@ -13,6 +13,11 @@ Within one item (one film reel):
 
 Usage:
   python3 -I tools/fetch_jacar.py SUBITEMS.csv SAMPLE_URL OUTDIR [--pause 2]
+  python3 -I tools/fetch_jacar.py --scan PARENT_REF SAMPLE_URL OUTDIR
+In --scan mode no sub-item CSV is needed: sub-item refs are taken as PARENT+100,
+PARENT+200, ... up to (not including) the next item in
+sources/jacar/folder_malaya_java_241.csv, and each sub-item's first frame is found
+by stepping forward (or, before the sample, backward) one frame at a time.
 SUBITEMS.csv is the JACAR search export for the item's sub-items (columns
 レファレンスコード, 画像数). SAMPLE_URL is the PDF URL of any one sub-item.
 """
@@ -41,7 +46,10 @@ def get(url):
 
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument("csv"); ap.add_argument("sample_url"); ap.add_argument("outdir")
+    ap.add_argument("csv", help="sub-item CSV, or the parent ref with --scan")
+    ap.add_argument("sample_url"); ap.add_argument("outdir")
+    ap.add_argument("--scan", action="store_true")
+    ap.add_argument("--max-gap", type=int, default=120)
     ap.add_argument("--pause", type=float, default=2.0)
     ap.add_argument("--window", type=int, default=4)
     a = ap.parse_args()
@@ -49,6 +57,8 @@ def main():
     if not m:
         sys.exit("sample URL does not match the expected JACAR PDF pattern")
     s_ref, s_folder, s_img = int(m["ref"]), int(m["folder"]), int(m["img"])
+    if a.scan:
+        return scan(a, m, s_ref, s_folder, s_img)
     rows = [r for r in csv.DictReader(open(a.csv, encoding="utf-8-sig"))
             if r.get("レファレンスコード", "").startswith("C")]
     rows.sort(key=lambda r: r["レファレンスコード"])
@@ -92,6 +102,50 @@ def main():
         w = csv.writer(f)
         for r in log:
             w.writerow([f"C{r[0]}", r[1], r[2], r[3]])
+
+
+def scan(a, m, s_ref, s_folder, s_img):
+    parent = int(a.csv.lstrip("C"))
+    cat = Path(__file__).resolve().parent.parent / "sources/jacar/folder_malaya_java_241.csv"
+    tops = sorted(int(r["レファレンスコード"][1:])
+                  for r in csv.DictReader(open(cat, encoding="utf-8")))
+    nxt = min([t for t in tops if t > parent], default=parent + 100 * 100)
+    refs = list(range(parent + 100, nxt, 100))
+    if s_ref not in refs:
+        sys.exit(f"sample C{s_ref} is not a sub-item of C{parent} (next item C{nxt})")
+    out = Path(a.outdir); out.mkdir(parents=True, exist_ok=True)
+    found = {s_ref: s_img}
+    k = refs.index(s_ref)
+
+    def fetch(ref, img):
+        data = get(url_for(m, s_folder + (ref - s_ref), ref, img))
+        time.sleep(a.pause)
+        if data:
+            (out / f"C{ref}.pdf").write_bytes(data)
+        return data is not None
+
+    fetch(s_ref, s_img)
+    for order, step in ((refs[k + 1:], 1), (refs[:k][::-1], -1)):
+        prev = s_img
+        for ref in order:
+            hit = None
+            for d in range(1, a.max_gap + 1):
+                img = prev + step * d
+                if img < 0:
+                    break
+                if fetch(ref, img):
+                    hit = img; break
+            if hit is None:
+                print(f"C{ref}: not found within {a.max_gap} frames; stopping this direction", flush=True)
+                break
+            found[ref] = hit; prev = hit
+            print(f"C{ref}: frame {hit}", flush=True)
+    with open(out / "fetch_log.csv", "a", newline="", encoding="utf-8") as f:
+        w = csv.writer(f)
+        for ref in refs:
+            w.writerow([f"C{ref}", "", "ok" if ref in found else "missing",
+                        url_for(m, s_folder + (ref - s_ref), ref, found[ref]) if ref in found else ""])
+    print(f"{len(found)}/{len(refs)} sub-items fetched")
 
 
 if __name__ == "__main__":
