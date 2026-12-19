@@ -1,0 +1,114 @@
+unit_id,date,place_ja,place_en,event,detail_en,commander,article,quote_ja,cites,conf
+J_25ARMY,1941-12-08,シンゴラ,Singora,landed,Yamashita lands and opens battle command post at Singora,山下奉文,マレー作戦,第25軍司令官山下奉文中将はシンゴラに上陸して戦闘司令所を開設して,戦史叢書1 (1966) p.309,h
+J_25ARMY,1941-12-16,アロルスター,Alor Star,advanced_to,Army command post moved forward to Alor Star,山下奉文,マレー作戦,16日に同地へ司令所を推進してケダー平地の作戦を指導した,戦史叢書1 (1966) p.309,h
+J_56INF,1941-12-08,コタバル,Kota Bharu,landed,"Takumi Det. (56th Inf + 1 mtn arty bn, ~5,500) lands at Kota Bharu; 1st wave ~1,300 left at 01:35",佗美浩,マレー作戦,1941年12月8日午前1時35分、第一回上陸部隊約1300名は約20隻の舟艇で隊形を整えてコタバル陸岸へ進発した,戦史叢書24 (1969) pp.398-399,h
+J_56INF,1941-12-08,コタバル,Kota Bharu,other,Takumi Det. composition: 18th Div 56th Inf Regt and one mountain artillery battalion,佗美浩,マレー作戦,佗美支隊（18師団隷下歩兵第56連隊、山砲兵一コ大隊基幹）で、兵力は約5500名,戦史叢書24 (1969) pp.395-396,h
+J_56INF,1941-12-08,コタバル,Kota Bharu,landed,2nd wave under regimental commander Nasu left ships 02:45,那須義雄,マレー作戦,午前2時45分、那須歩兵連隊長以下が出発した,戦史叢書24 (1969) pp.398-399,h
+J_56INF,1941-12-08,コタバル飛行場,Kota Bharu airfield,captured,Airfield taken night of 8th after 800+ casualties,佗美浩,マレー作戦,佗美支隊は800名以上の死傷者を出す激戦ののち、8日夜半占領に成功,戦史叢書24 (1969) p.399 (nearest preceding note),h
+J_56INF,1941-12-09,コタバル,Kota Bharu,captured,"Entered Kota Bharu town on morning of 9th, pursued south",佗美浩,マレー作戦,9日午前にはコタバル市街に突入し、英軍を急追して南進を続けた,,h
+J_56INF,1941-12-13,タナメラ飛行場,Tanah Merah airfield,captured,Advance guard (main body III/56) occupied Tanah Merah airfield 03:00 13th,佗美浩,マレー作戦,先遣隊（第3大隊主力）をタナメラ飛行場に向け追撃させ,戦史叢書1 (1966) pp.271-273,h
+J_56INF,1941-12-15/1941-12-16,マーチャン,Machang,attacked,Engaged strong British force on 15th; British withdrew 13:00 16th,佗美浩,マレー作戦,15日有力な英軍と戦闘になり、16日午後1時ごろ英軍は退却を開始した,戦史叢書1 (1966) p.273,m
+J_56INF,1941-12-18,ナール河南岸,Nal River south bank (N of Kuala Krai),captured,Took position on S bank of Nal River afternoon of 18th,佗美浩,マレー作戦,18日午後ナール河南岸陣地を攻略,戦史叢書1 (1966) pp.273-274,h
+J_56INF,1941-12-20,クワラクライ,Kuala Krai,captured,Occupied Kuala Krai 08:00 20th; then ordered to turn toward Kuantan,佗美浩,マレー作戦,夜にはクワラクライに迫り、20日午前8時市街を占領した,戦史叢書1 (1966) pp.273-274,h
+J_56INF,1941-12-22,クワラクライ→クワンタン,Kuala Krai to Kuantan,advanced_to,Began move toward Kuantan before dawn 22nd,佗美浩,マレー作戦,佗美支隊は12月22日未明からクワンタンへ転進を開始した,戦史叢書1 (1966) p.277,h
+J_56INF,1941-12-27,クワンタン北方,north of Kuantan,advanced_to,Reached area N of Kuantan,佗美浩,マレー作戦,27日にはクワンタン北方地区に進出し,戦史叢書1 (1966) p.279,h
+J_56INF,1941-12-31,クワンタン,Kuantan,captured,Took Kuantan town area from three directions; airfield on far bank not yet taken,佗美浩,マレー作戦,12月31日には軍の要求通り同市付近一帯を奪取したが,戦史叢書1 (1966) p.282,h
+J_56INF,1942-01-03,クワンタン飛行場,Kuantan airfield,captured,"Advanced 1 Jan, took airfield night of 3rd",佗美浩,マレー作戦,1942年1月1日、クワンタン飛行場攻撃のため前進を開始、3日夜半飛行場占領,戦史叢書1 (1966) pp.282-284,h
+J_56INF,1941-12-08,コタバル,Kota Bharu,landed,Regiment article: landed at Kota Bharu 8 Dec,,歩兵第56連隊,1941年（昭和16年）12月8日 - コタバルに上陸、マレー作戦に参加,,h
+J_55INF,1941-12-28,コタバル,Kota Bharu,landed,Koba Det. (2 bns of 18th Div; Q-operation landing at Kuantan cancelled) landed at Kota Bharu and went overland to Kuantan,木庭大,マレー作戦,木庭支隊はQ作戦の中止に伴い、計画が変更されて12月28日コタバルに上陸し、陸路でクワンタンに到着した,戦史叢書1 (1966) p.285,h
+J_55INF,1941-12-14,,(planned Kuantan landing),other,Kuantan operation planned: Koba Det. = two battalions of 18th Div,木庭大,マレー作戦,クワンタン作戦は、木庭支隊（第18師団二個大隊）をクワンタンに上陸させる作戦で,"戦史叢書1 (1966) pp.313-314, 383",h
+J_55INF,1941-12-28,コタバル,Kota Bharu,landed,Regiment article: arrived Kota Bharu 28 Dec; after campaign garrisoned Johore,,歩兵第55連隊,1941年（昭和16年）12月28日 - コタバルに到着、マレー作戦に参加、終了後はジョホール州の警備に就く,,h
+J_55INF,1942-01-08,クワンタン→メルシン,Kuantan to Mersing,other,Ordered overland toward Mersing to support 18th Div landing,木庭大,マレー作戦,第25軍は1月8日にQ作戦が中止になった木庭支隊に第18師団の上陸支援のために陸路メルシン方面に急行するように命じていた,戦史叢書1 (1966) pp.391-392,h
+J_55INF,1942-01-22,エンドウ,Endau,advanced_to,Reached Endau position; enemy had withdrawn,木庭大,マレー作戦,22日エンドウ陣地に進出したが敵は退却,戦史叢書1 (1966) pp.391-392,h
+J_55INF,1942-01-26,メルシン,Mersing,captured,Entered Mersing; enemy already gone,木庭大,マレー作戦,26日メルシンも市街に突入したがすでに敵はすでに退却していた,戦史叢書1 (1966) pp.391-392,h
+J_18DIV,1942-01-22,シンゴラ,Singora,landed,S-operation (Endau landing) cancelled; 18th Div landed at Singora and followed overland,牟田口廉也,マレー作戦,第18師団はシンゴラに上陸した後、陸路から軍主力に追及せよと命じられた。22日午後6時シンゴラに到着,戦史叢書1 (1966) p.390,h
+J_18DIV,1942-01-23,シンゴラ,Singora,landed,OOB list: 114th Inf and division main body reached Singora 23 Jan (date differs by 1 day from text),牟田口廉也,マレー作戦,歩兵第114連隊と師団主力は1/23シンゴラ着,,m
+J_114INF,1942-01-09,広東・虎門,Canton (Humen),other,"Sailed from Humen, Canton",,歩兵第114連隊,1月9日 - 広東・虎門を出港,,h
+J_114INF,1942-01-22,シンゴラ,Singora,landed,Landed at Singora; after the campaign garrisoned Johore,,歩兵第114連隊,1月22日 - シンゴラに上陸、マレー作戦に参加。同地を占領後はジョホール州の警備に就く,,h
+J_18DIV,1941-11,,,other,Kawaguchi Det. (35th Bde HQ + 124th Inf) detached from 18th Div,川口清健,第18師団 (日本軍),歩兵第35旅団司令部および歩兵第124連隊基幹の川口支隊（川口清健少将指揮）が編成され、師団の指揮下を離れ,,h
+J_KAWAGUCHI,1941-12-16,ミリ・セリア,"Miri, Seria (British Borneo)",landed,Kawaguchi Det. (35th Bde HQ) landed Miri/Seria,川口清健,英領ボルネオ作戦,1941年12月16日の夜明けに2つの上陸部隊はイギリス軍からごくわずかな抵抗を受けただけでミリとセリアを確保した,,h
+J_KAWAGUCHI,1941-12-13,カムラン湾,Cam Ranh Bay,other,10 transports carrying 35th Inf Bde HQ under Kawaguchi sailed for Borneo,川口清健,英領ボルネオ作戦,10隻の兵員輸送船が川口清健少将指揮する日本第35歩兵旅団本部を搭載した,,h
+J_KAWAGUCHI,1941-12-25,クチン飛行場,Kuching airfield (Sarawak),captured,Kuching airfield taken ~16:40,川口清健,英領ボルネオ作戦,12月25日16時40分ごろ、日本軍はクチン飛行場の占領に成功した,,h
+J_5DIV,1941-12-08,シンゴラ・パタニ,"Singora, Patani",landed,5th Div landed at Singora and Patani,松井太久郎,第5師団 (日本軍),シンゴラとパッターニー県パタニから上陸して,,h
+J_SAEKI,1941-12-08,サダオ,Sadao,captured,Saeki unit (5th Recon Regt) took Sadao by night attack,佐伯静夫,マレー作戦,佐伯部隊（佐伯静夫中佐）を国境に向かわせ、夜襲で敵を撃破し8日夜サダオを占領,戦史叢書1 (1966) pp.289-290,h
+J_KAWAMURA,1941-12-09,サダオ,Sadao,advanced_to,Kawamura Force (9th Bde) concentrated and pushed to Sadao to break the border,河村参郎,マレー作戦,河村部隊（河村参郎少将）は上陸後部隊の集結を図ってサダオに急進して国境突破の準備をさせた,戦史叢書1 (1966) pp.289-290,h
+J_41INF,1941-12-11/1941-12-12,ジットラ,Jitra,attacked,Half of 41st Inf brought up from Sadao; Jitra position attacked; British withdrew 17:30 12th,,マレー作戦,逐次サダオの歩兵第41連隊の半部を追及させ、敵陣地への攻撃を始め,戦史叢書1 (1966) pp.290-294,h
+J_41INF,1941-12-12,ジットラ,Jitra,captured,Regiment article: broke Jitra line 12 Dec,岡部貫一,歩兵第41連隊,12月12日 - ジットラ線を突破,,h
+J_41INF,1941-12-08,シンゴラ,Singora,landed,Regiment article: landed Singora,岡部貫一,歩兵第41連隊,12月8日 - シンゴラに上陸,,h
+J_5DIV_RAIL,1941-12-12,アロー駅付近,"""Aro"" station (unidentified, N of Alor Star)",captured,"5th Div railway thrust unit took station area 08:30 12th, pursued toward Alor Star",,マレー作戦,12日午前8時30分ごろアロー駅付近を攻略,戦史叢書1 (1966) pp.294-297,l
+J_KAWAMURA,1941-12-13,アロルスター,Alor Star,captured,Reached and occupied Alor Star ~11:00 13th,河村参郎,マレー作戦,13日午前11時ごろアロルスターに達し、一部の敵を撃破して占領した,戦史叢書1 (1966) p.300,h
+J_42INF,1941-12-08,パタニ・ターベ,"Patani, Tepha",landed,"Ando Det. (42nd Inf, ~7,200) landed Patani and Tepha 03:00",安藤忠雄,マレー作戦,8日午前3時、パタニ・ターベ部隊ともに上陸開始に成功する,戦史叢書24 (1969) p.406,h
+J_42INF,1941-12-08,パタニ・ターベ飛行場,Patani and Tepha airfields,captured,Both airfields taken by evening,安藤忠雄,マレー作戦,夕刻までに両飛行場ともに占領に成功した,戦史叢書24 (1969) p.406,h
+J_42INF,1941-12-15,クロウ,Kroh,crossed,Crossed Thai-Malaya border into Kroh,安藤忠雄,マレー作戦,12月15日タイとマレーの国境を突破し英領クロウに進入し,戦史叢書1 (1966) pp.286-289,h
+J_42INF,1941-12-23,カンポンボクメルバウ付近,"Kampong ""Bokumerubau"" (approach to Perak River bridge; unidentified)",other,Heard Perak River bridge blown before arrival,安藤忠雄,マレー作戦,23日カンポンボクメルバウ付近を前進中に大きな爆発が聞こえた,戦史叢書1 (1966) pp.286-289,m
+J_4GDS,1941-12-08,タイ／バンコク,Thailand (overland) / Bangkok (III Bn by sea),advanced_to,Main body entered Thailand overland; III Bn by sea to Bangkok,,近衛歩兵第4連隊,連隊主力は陸路でタイ王国へ進攻、第3大隊は海上機動しバンコクに進出,,h
+J_4GDS,1941-12-17,ベトン,Betong,advanced_to,Masaki Det. (cmdr 4th Gds Regt) reached Betong,正木宣儀,マレー作戦,安藤支隊の進路をベトン（タイ、マレー国境の部落）まで前進せよと命じられ、17日ベトンに到着した,戦史叢書1 (1966) pp.269-270,h
+J_5DIV,1941-12-19,ペナン島,Penang,captured,Penang detachment (~2 inf companies of 5th Div) occupied Penang 16:30,,マレー作戦,ペナン支隊は19日午後4時30分ペナン島を占領した,戦史叢書1 (1966) p.304,h
+J_IGD,1941-12-21/1942-01-10,タイ→マレー,Thailand to Malaya,advanced_to,Guards main body moved progressively into Malaya and rejoined 25th Army,西村琢磨,マレー作戦,12月21日から1月上旬の間、逐次マレーに転進をはじめ第25軍に復帰した,,m
+J_4GDS,1941-12-25,タイピン,Taiping,advanced_to,Masaki Det. entered Taiping 18:00 ahead of Guards main body; then dissolved,正木宣儀,マレー作戦,12月25日午後6時に正木支隊が主力に先行してタイピンに進入し,戦史叢書1 (1966) pp.356-357,h
+J_KAWAMURA,1941-12-26,ブランジャ,Blanja (Perak River),crossed,Advance battalion crossed Perak River under fire and reached E Blanja,河村参郎,マレー作戦,河村部隊の先遣大隊が砲火を冒して渡河に成功し,戦史叢書1 (1966) p.355,h
+J_5DIV,1941-12-27,ブランジャ,Blanja (Perak River),crossed,Most of 5th Div combat units across the Perak,松井太久郎,マレー作戦,27日、第五師団の戦列部隊の大部が渡河を終える,戦史叢書1 (1966) p.355,h
+J_4GDS,1941-12-26,クワラカンサル,Kuala Kangsar (Perak River),crossed,4th Gds as crossing-cover force crossed first; Guards main body followed 26th,,マレー作戦,渡河掩護隊（近衛歩兵第4連隊）を先に渡河させて主力の渡河を掩護させることにした,戦史叢書1 (1966) pp.356-357,m
+J_4GDS,1941-12-29,イボウ,Ipoh,captured,Pursued to Ipoh; Ipoh and Kampong Kepayang taken by 03:00 29th,,マレー作戦,近衛歩兵第4連隊はイボウに向かい敗敵を追撃し、29日午前3時までにイボウ及びカンポンケパヤンを占領した,戦史叢書1 (1966) p.357,h
+J_25ARMY,1942-01-02,イボウ,Ipoh,advanced_to,Guards Div HQ and 25th Army HQ moved to Ipoh,山下奉文,マレー作戦,1月2日、師団司令部、第25軍司令部はイボウに進出した,戦史叢書1 (1966) p.357,h
+J_41INF,1941-12-30,カンポンクアラデイパン,Kampong Kuala Dipang (Kampar River),attacked,41st Inf held up by British on heights S of Kampar River,,マレー作戦,歩兵第41連隊がカンポンクアラデイパンを通ずるカンパル河南方高地による英軍に阻止され,戦史叢書1 (1966) p.359,h
+J_42INF,1941-12-30/1941-12-31,カンパル方面（迂回）,Kampar (outflanking),other,II/42 (Hanawa) sent on outflanking march; blocked and failed to reach Kampar,花輪逸市,マレー作戦,花輪大隊は途中敵に阻止され前進目標のカンパル方面に進出することができなかった,戦史叢書1 (1966) p.359,h
+J_11INF,1941-12-31,スンゲイシプト方面,"""Sungei Siput"" (as printed; near Kampar R.)",attacked,I/11 (Omoto) attacked ~17:00 31st,大本清人,マレー作戦,31日、大本大隊は午後5時ごろスンゲイシプト方面で攻撃前進に移り,戦史叢書1 (1966) p.359,m
+J_KAWAMURA,1942-01-01,カンパル,Kampar,attacked,Kawamura Force ordered to attack until Kampar taken,河村参郎,マレー作戦,師団長は河村部隊にカンパル占領まで攻撃させ,戦史叢書1 (1966) p.360,m
+J_42INF,1942-01-02,カンパル,Kampar,advanced_to,British left Kampar; Ando force pursued,安藤忠雄,マレー作戦,1942年1月2日に英軍がカンパルから退却すると安藤部隊に追撃させた,戦史叢書1 (1966) p.362,h
+J_42INF,1942-01-06,トロラック,Trolak,attacked,Met heavy resistance at Trolak ~18:00 6th; daylight attack abandoned,安藤忠雄,マレー作戦,6日午後6時ごろトロラックで英軍の激しい抵抗を受け,戦史叢書1 (1966) pp.369-370,h
+J_6TK,1942-01-07,トロラック・スリム,"Trolak, Slim River",attacked,"Tank company (Shimada) led attack from 05:00 7th; Trolak 08:10, Slim 11:00",島田豊作,マレー作戦,7日午前5時から戦車中隊（隊長は島田豊作少佐）を先頭に攻撃を開始,戦史叢書1 (1966) pp.369-370,h
+J_6TK,1942-01-07,スリム,Slim River,captured,Broke into Trolak 08:10 and Slim ~11:00,島田豊作,マレー作戦,午前8時10分ごろトロラックに突入し、午前11時ごろスリムに突入した,戦史叢書1 (1966) pp.369-370,h
+J_6TK,1942-01-06/1942-01-07,トロラク・スリムリバー・スリム,"Trolak, Slim River, Slim",attacked,"Shimada was OC 4th Coy, 6th Tank Regt; night tank attack with ~100 inf/engineers",島田豊作,島田豊作,トロラク、スリム・リバー、スリムの陣地に対し戦史上稀な戦車による夜襲を決行,,m
+J_41INF,1942-01-06,スリム川,Slim River,attacked,"Div. article credits 41st Inf with tank support at Slim River (conflicts with MK, which names Ando=42nd)",,第5師団 (日本軍),戦車の支援を受けた第5師団歩兵第41連隊が、16マイルにわたって英軍の防御陣地を前進し,,l
+J_11INF,1942-01-08,タンジヨンマリン,Tanjong Malim,advanced_to,Watanabe force replaced Ando; first line entered Tanjong Malim 16:00 8th,渡辺綱彦,マレー作戦,1月8日午後4時第一線はタンジヨンマリンに進入し,戦史叢書1 (1966) p.372,m
+J_11INF,1942-01-11,クアラルンプール,Kuala Lumpur,captured,Watanabe force entered Kuala Lumpur ~20:00 11th,渡辺綱彦,マレー作戦,渡辺部隊は11日午後8時ごろクアラルンプールに進入した,戦史叢書1 (1966) p.373,h
+J_41INF,1942-01-11,クアラルンプール,Kuala Lumpur,captured,Regiment article: took Kuala Lumpur 11 Jan,岡部貫一,歩兵第41連隊,1月11日 - クアラルンプールを占領,,m
+J_4GDS,1942-01-02,テロクアンソン,Telok Anson,captured,Yoshida Det. (III/4th Gds) took Telok Anson before dawn 2nd,,マレー作戦,吉田支隊（近衛歩兵第4連隊第三大隊）を編成してテロクアンソン攻略に向かわせ、2日未明に占領した,戦史叢書1 (1966) p.361,h
+J_4GDS,1942-01-09,セランゴール,Selangor (Kuala Selangor),captured,Kokushi Det. occupied Selangor,国司憲太郎,マレー作戦,近衛師団は国司支隊を進撃させ、9日セランゴールを占領,戦史叢書1 (1966) p.374,h
+J_4GDS,1942-01-11,クラン,Klang,captured,"Kokushi Det. took Klang 12:00 11th, cutting KL sea exit",国司憲太郎,マレー作戦,11日午前12時、クアラルンプールの外港の背後にあるクランを占領し,戦史叢書1 (1966) p.374,h
+J_1TK,1942-01-14,テカーペツサル河,"Gemencheh River bridge (as printed ""Tekapessaru""; identification inferred)",attacked,Mukaida Det. (1st Tank Regt nucleus) ambushed at bridge by Australians; heavy losses 14-15th,向田宗彦,マレー作戦,向田支隊の先頭の歩兵二中隊がテカーペツサル河を通過したときに橋梁が爆破され,戦史叢書1 (1966) pp.409-410,m
+J_1TK,1942-01-12,クアラルンプール以南,south of Kuala Lumpur,advanced_to,Mukaida Det. formed on 1st Tank Regt to pursue along trunk road,向田宗彦,マレー作戦,戦車第一連隊を基幹とする向田支隊を編成し,戦史叢書1 (1966) p.407,m
+J_5DIV,1942-01-15,ゲマス,Gemas,captured,Dusk attack broke into Gemas 22:00,松井太久郎,マレー作戦,同日午後10時、薄暮攻撃でオーストラリア軍が抵抗を続けていたゲマスへの突入に成功した,戦史叢書1 (1966) p.411,h
+J_KAWAMURA,1942-01-19,バツナム,Batu Anam,captured,Took Batu Anam 10:30 19th,河村参郎,マレー作戦,19日午前10時30分バツナムを占領,戦史叢書1 (1966) p.414,h
+J_KAWAMURA,1942-01-20,セガマット,Segamat,captured,Entered Segamat 11:30 20th; took Segamat River heights that night,河村参郎,マレー作戦,河村部隊はこの敵を追撃し20日午前11時30分セガマットに突入した,戦史叢書1 (1966) p.415,h
+J_SUGIURA,1942-01-22,ラビス,Labis,captured,"Sugiura force (21st Bde, Ando force leading) took Labis before dawn 22nd",杉浦英吉,マレー作戦,杉浦少将は安藤部隊を第一線として追撃を始め、22日未明、ラビスを占領し,戦史叢書1 (1966) p.416,h
+J_21INF,1942-01-24,ヨンペン,Yong Peng,captured,Harada force (21st Inf) entered Yong Peng 08:30 24th,原田憲義,マレー作戦,原田部隊は24日午前8時30分ヨンペンに進入し,戦史叢書1 (1966) p.418 (nearest note),h
+J_KAWAMURA,1942-01-24,ニョル,Niyor,captured,Took Niyor 16:20 24th,河村参郎,マレー作戦,河村部隊は24日午後4時20分ニョルを占領した,戦史叢書1 (1966) p.417,h
+J_KAWAMURA,1942-01-25,クルアン,Kluang,captured,"Kluang airfield 19:00, Kluang town 23:15 on 25th",河村参郎,マレー作戦,25日午後7時、クルアン飛行場を占領、午後11時15分、クルアンを占領,戦史叢書1 (1966) p.418,h
+J_SUGIURA,1942-01-26,アエルヒタム,Ayer Hitam,captured,Night attack took Ayer Hitam area 05:30 26th,杉浦英吉,マレー作戦,26日午前5時30分、夜襲でアエルヒタム付近を占領し、追撃に移った,,h
+J_SUGIURA,1942-01-30,クライ,Kulai,advanced_to,"Passed Ayer Bemban, joined Kawamura force at Kulai 02:00 30th",杉浦英吉,マレー作戦,30日午前2時、杉浦部隊はアイエルベンハン通過後、クライで河村部隊に合一し,戦史叢書1 (1966) p.427,h
+J_5DIV,1942-01-31,ジョホール・バル,Johore Bahru,captured,Sugiura force broke into Johore Bahru evening 31st,杉浦英吉,マレー作戦,31日夕、ジョホール・バルに突入した,戦史叢書1 (1966) p.427,h
+J_IGD,1942-01-17,ムアル河以南,south of Muar River,held,Guards finished clearing area S of Muar River,西村琢磨,マレー作戦,17日にムアル河以南地区の掃討を終わってさらに前進していた,戦史叢書1 (1966) p.413,h
+J_5GDS,1942-01-18,ムアル→パリットスロン→ヨンペン,Muar - Parit Sulong - Yong Peng road,advanced_to,Iwakuro pursuit unit (5th Gds) sent along Muar-Parit Sulong-Yong Peng road,岩畔豪雄,マレー作戦,岩畔追撃隊（隊長・岩畔豪雄大佐）をもってムアル、バリットスロン、ヨンペン、ジョホール道を,戦史叢書1 (1966) pp.419-420,m
+J_4GDS,1942-01-18,ムアル→パリットスロン→バトパハ,Muar - Parit Sulong - Batu Pahat road,advanced_to,Kokushi pursuit unit (4th Gds) sent on parallel route,国司憲太郎,マレー作戦,国司追撃隊（隊長・国司憲太郎大佐）をもってムアル、バリットスロン、バトパハ道を,戦史叢書1 (1966) pp.419-420,m
+J_4GDS,1942-01-19,バクリ,Bakri,other,"After hard fighting near Bakri, Nishimura ordered Kokushi unit to break off toward coast road, Batu Pahat and Ayer Hitam",西村琢磨,マレー作戦,西村師団長は19日国司追撃隊に対し、戦線を離脱して海岸道方向に転進し,戦史叢書1 (1966) p.422,h
+J_IGD,1942-01-22,パリットスロン,Parit Sulong,attacked,"Bakri force, holding W of Parit Sulong, almost destroyed 22nd",西村琢磨,マレー作戦,バクリの英軍はバリットスロンの西方に陣地を占領して抵抗を続けたが、22日殲滅戦でほとんど潰滅した,,h
+J_5GDS,1942-01-23,センガラン,Senggarang,attacked,Iwakuro unit redirected toward Senggarang by div order,岩畔豪雄,マレー作戦,岩畔追撃隊はヨンペン方向に前進予定だったが、師団命令によってセンガラン方向に攻撃前進した,戦史叢書1 (1966) pp.428-429,m
+J_4GDS,1942-01-25,バトパハ,Batu Pahat,captured,"Kokushi unit broke into Batu Pahat 12:00, took town by evening",国司憲太郎,マレー作戦,25日午前12時、国司追撃隊はバトパハに突入し、夕刻同市を占領した,戦史叢書1 (1966) pp.428-429,h
+J_5GDS,1942-01-31,ジョホール水道,Johore Strait,advanced_to,Iwakuro unit reached Johore Strait evening 31st,岩畔豪雄,マレー作戦,岩畔追撃隊は31日夕刻ジョホール水道に到達し,戦史叢書1 (1966) p.429,h
+J_4GDS,1942-01-31,カンカルチョウ,"""Kangkar Chou"" (as printed; unidentified, NW of Johore Bahru)",advanced_to,Kokushi unit reached place 23:00 31st,国司憲太郎,マレー作戦,国司追撃隊は31日午後11時カンカルチョウに進出し,戦史叢書1 (1966) p.429,m
+J_IGD,1942-02-01/1942-02-07,ジョホールバル西北方,NW of Johore Bahru,reserve,Guards concentrated NW of Johore Bahru preparing the Singapore attack,西村琢磨,マレー作戦,以後近衛師団はジョホールバル西北方地区に兵力を集中してシンガポール攻撃を準備した,戦史叢書1 (1966) p.429,m
+J_5GDS,1942-01-08,マレー国境,Thai-Malaya border,crossed,Regiment article: crossed into Malaya 8 Jan,岩畔豪雄,近衛歩兵第5連隊,1月8日 - マレー国境突破,,h
+J_5GDS,1942-02-25,シンガポール,Singapore,other,Regiment article dates participation in battle of Singapore to 25 Feb (probably an error; battle ended 15 Feb),岩畔豪雄,近衛歩兵第5連隊,2月25日 - シンガポールの戦いに参加,,l
+J_3GDS,1942-01,サイゴン,Saigon (French Indochina),reserve,Regiment garrisoned Saigon; III Bn as nucleus took part in the Singapore battle,生沼吉郎,近衛歩兵第3連隊,1月 - 仏印サイゴンに駐屯、第3大隊を基幹にシンガポールの戦いに参加する。,,m
+J_25ARMY,1942-01-31,クルアン,Kluang,other,"Army issued Singapore attack-preparation order at Kluang command post to staffs of 5th, 18th and Guards Divs",山下奉文,マレー作戦,クルアンの戦闘司令所に第五師団、第十八師団、近衛師団の参謀らを集めて,戦史叢書1 (1966) pp.488-489,h
+J_25ARMY,1942-02-04,スクダイ,Skudai,advanced_to,Army battle command post moved to Skudai,山下奉文,マレー作戦,2月4日、第25軍は戦闘司令所をスクダイに前進させ,戦史叢書1 (1966) p.505,h
+J_25ARMY_ARTY,1942-02-04,ジョホール,south Johore (vs Singapore Island),attacked,Army artillery ready; preparatory fire against the island began,,マレー作戦,2月4日朝、軍砲兵隊は射撃準備を終え、以後逐次射撃を開始し,戦史叢書1 (1966) p.544,h
+J_25ARMY,1942-02-08,ジョホール水道,Johore Strait,crossed,Army main body began crossing,山下奉文,マレー作戦,8日、軍主力の渡航開始,戦史叢書1 (1966) p.545,h
+J_5DIV,1942-02-08,ジョホール海峡,Johore Strait / NW Singapore Island (Sarimbun),crossed,6 bns of 5th Div crossed with 18th Div on night of 8 Feb,松井太久郎,第5師団 (日本軍),1942年2月8日夜、第5師団の6個大隊が、第18師団とともに上陸用舟艇を用いてジョホール海峡を渡った,,h
+J_18DIV,1942-02-08,シンガポール島北西部,NW Singapore Island,landed,"First wave of 5th and 18th Divs (4,000) came under Australian MG fire 20:30",牟田口廉也,シンガポールの戦い,オーストラリア機関銃兵が第5、第18師団のシンガポール侵攻第1波4000名の将兵を搭載した舟艇に砲火を開いた,,h
+J_5DIV,1942-02-09,Ama Keng,Ama Keng,captured,Broke Australian line; red flare fired at Ama Keng to signal success,松井太久郎,第5師団 (日本軍),第5師団は Ama Keng 村へ突入し,,m
+J_5DIV,1942-02-09,テンガー飛行場,Tengah airfield,captured,Took Tengah airfield 9 Feb,松井太久郎,第5師団 (日本軍),2月9日にはテンガー飛行場を占領した,,h
+J_5DIV,1942-02-11,ブキティマ通り,Bukit Timah Road,captured,Took Bukit Timah Road after hard fighting,松井太久郎,第5師団 (日本軍),2月11日には激戦の末、シンガポールを南北に貫くブキティマ通りを占領した,,h
+J_IGD,1942-02-09,クランジ（北地区）,Kranji,landed,Guards landed 22:00 9 Feb in 27 Aust Bde sector; heavy loss incl. burning oil,西村琢磨,シンガポールの戦い,北地区の第27旅団は2月9日午後10時の近衛師団の上陸まで戦闘にさらされていなかった,,h
+J_IGD,1942-02-10,クランジ,Kranji,captured,Capture of Kranji let Guards land tanks and push south,西村琢磨,シンガポールの戦い,クランジを占領したことで、近衛師団は戦車の揚陸と第18英本国師団を迂回して急速に南方へ前進することが可能となった,,m
+J_25ARMY,1942-02-10,パンジャン付近,"""Panjang"" line (probably Bukit Panjang / Jurong-Kranji line)",captured,"Expected main Allied position near ""Panjang"" taken easily night of 10th",山下奉文,マレー作戦,10日夜、連合軍の主陣地と予想されていたパンジャン付近の要線は大きな抵抗もなく予想外にたやすく攻略できた,戦史叢書1 (1966) pp.582-583,l
+J_25ARMY,1942-02-11,ブキッ・ティマ,Bukit Timah (Ford factory),other,Bukit Timah area taken with Allied stores; Ford factory became 25th Army HQ,山下奉文,シンガポールの戦い,第25軍の司令部とした,,m
+J_25ARMY,1942-02-15,シンガポール,Singapore,other,British surrendered afternoon 15 Feb; ceasefire 22:00,山下奉文,マレー作戦,15日午後、英軍は降伏した,戦史叢書1 (1966) p.618,h
+J_IGD,1942-02-08,,(Singapore attack OOB),other,Article (no cite) says a tank brigade of Type 95 light tanks was attached to the Guards,,シンガポールの戦い,近衛師団には九五式軽戦車からなる戦車旅団が配属されていた,,l
+J_3TKBDE,1941-12,,,other,"3rd Tank Group = Tank Regts 1, 2, 6, 14 (OOB list)",,マレー作戦,第3戦車団 - 戦車第1、第2、第6、第14連隊,,l
+J_1TK,1941-12,,,other,"Regiment article: under 3rd Tank Group, 25th Army, Malaya and Singapore",向田宗彦,戦車第1連隊,1941年（昭和16年）12月 - 第25軍第3戦車団隷下。マレー作戦・シンガポール攻略に参加。,,l
+J_143INF,1941-12-08,バンドン,Bandon (Surat Thani),captured,"Uno Det. (143rd Inf, 55th Div, 15th Army) element entered Bandon, took airfield same day",宇野節,マレー作戦,午前10時頃、バンドン市に突入し、同日中に飛行場を占領した,戦史叢書24 (1969) p.409,h
+J_143INF,1941-12-08,チュンポン,Chumphon,landed,"Uno Det. commander landed Chumphon 03:00, disarmed Thai troops, took airfield",宇野節,マレー作戦,宇野支隊長の直率するチュンポン船団は8日午前3時頃に泊地に侵入し,戦史叢書24 (1969) p.409,h
+J_5DIV,1941-12-11/1942-01-06,ジットラ・カンパル・スリム川,"Jitra, Kampar, Slim River",attacked,"Div. article summary: won Jitra 11 Dec, heavy losses at Kampar 30 Dec, won Slim River 6 Jan (likely from English sources)",松井太久郎,第5師団 (日本軍),12月30日のカンパルの戦いではかなりの損害を受け,,l

@@ -1,0 +1,31 @@
+unit_id,rank,name_ja,name_romaji,from,to,article
+J_25ARMY,中将 (Lt-Gen),山下奉文,Yamashita Tomoyuki,1941-11-06,1942-07-01,第25軍 (日本軍)
+J_25ARMY,"中将 (Lt-Gen), chief of staff",鈴木宗作,Suzuki Sōsaku,1941-11-06,1942-10-07,第25軍 (日本軍)
+J_5DIV,中将 (Lt-Gen),松井太久郎,Matsui Takurō,1940-10-15,1942-05-11,第5師団 (日本軍)
+J_5DIV,"大佐 (Col), chief of staff",河越重定,Kawagoe Shigesada,1941-07-07,1942-04-01,第5師団 (日本軍)
+J_IGD,中将 (Lt-Gen),西村琢磨,Nishimura Takuma,1941-06-28,1942-04-20,近衛師団
+J_18DIV,中将 (Lt-Gen),牟田口廉也,Mutaguchi Ren'ya,1941-04-10,1943-03-18,第18師団 (日本軍)
+J_18DIV,"大佐 (Col), chief of staff",武田寿,Takeda Hisashi,1939-09-01,1942-12-10,第18師団 (日本軍)
+J_11INF,大佐 (Col),渡辺綱彦,Watanabe Tsunahiko,1941-06-30,1942-05-14,歩兵第11連隊
+J_21INF,大佐 (Col),原田憲義,Harada Noriyoshi,1940-10-15,,歩兵第21連隊
+J_41INF,大佐 (Col),岡部貫一,"Okabe Kan'ichi (Prasad: ""Toru Okabe"")",1940-08-01,1942-02-08,歩兵第41連隊
+J_41INF,大佐 (Col),矢沢清美,Yazawa Kiyomi,1942-02-08,1943-02-05,歩兵第41連隊
+J_42INF,大佐 (Col),安藤忠雄,Andō Tadao,1940-12-01,1942-04-01,歩兵第42連隊
+J_3GDS,大佐 (Col),生沼吉郎,Oinuma Yoshio (Prasad) / Yoshirō,1940-05-11,,近衛歩兵第3連隊
+J_4GDS,大佐 (Col),正木宣儀,Masaki Nobuyoshi (reading unconfirmed),1941-03-01,1942-01-02,近衛歩兵第4連隊
+J_4GDS,大佐 (Col),国司憲太郎,Kokushi Kentarō,1942-01-02,,近衛歩兵第4連隊
+J_5GDS,大佐 (Col),岩畔豪雄,Iwakuro Hideo,1941-08-10,,近衛歩兵第5連隊
+J_55INF,大佐 (Col),木庭大,Koba Hiroshi (Prasad; 大 reading unconfirmed),1941-07-04,,歩兵第55連隊
+J_56INF,大佐 (Col),那須義雄,Nasu Yoshio,1941-10-15,1942-02-18,歩兵第56連隊
+J_56INF,大佐 (Col),藤村益蔵,Fujimura Masuzō,1942-02-18,,歩兵第56連隊
+J_114INF,大佐 (Col),小久 久,Kohisa Hisashi (Prasad),1941-08-25,1943-03-27,歩兵第114連隊
+J_1TK,大佐 (Col),向田宗彦,Mukaida Munehiko,1941-08-01,1942-06-26,戦車第1連隊
+J_6TK,"少佐 (Maj), OC 4th Coy",島田豊作,Shimada Toyosaku,1940-06,1942-04,島田豊作
+J_56INF,"少将 (Maj-Gen), 23rd Inf Bde / Takumi Det.",佗美浩,Takumi Hiroshi,1941-12-08,,マレー作戦
+J_KAWAMURA,"少将 (Maj-Gen), 9th Inf Bde / Kawamura Force",河村参郎,Kawamura Saburō,1941-12-08,,マレー作戦
+J_SUGIURA,"少将 (Maj-Gen), 21st Inf Bde",杉浦英吉,Sugiura Eikichi (Prasad: Hidekichi),1942-01-20,,マレー作戦
+J_SAEKI,"中佐 (Lt-Col), 5th Recon Regt / Saeki unit",佐伯静夫,Saeki Shizuo,1941-12-08,,マレー作戦
+J_42INF,"battalion cdr, II/42",花輪逸市,Hanawa Itsuichi (reading unconfirmed),1941-12-30,,マレー作戦
+J_11INF,"battalion cdr, I/11",大本清人,Ōmoto Kiyoto (reading unconfirmed),1941-12-30,,マレー作戦
+J_KAWAGUCHI,"少将 (Maj-Gen), 35th Inf Bde / Kawaguchi Det.",川口清健,Kawaguchi Kiyotake,1941-11,,第18師団 (日本軍)
+J_143INF,"大佐 (Col), 143rd Inf / Uno Det.",宇野節,Uno Takashi (reading unconfirmed),1941-12-08,,マレー作戦

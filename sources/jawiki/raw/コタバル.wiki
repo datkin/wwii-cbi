@@ -1,0 +1,118 @@
+{{世界の市
+|正式名称 =コタ・バル<br>Kota Bharu
+|愛称 =
+|標語 =
+|画像 =Jalan Temenggong, Kota Bharu.jpg
+|画像サイズ指定 =
+|画像の見出し =
+|市旗 =
+|市章 =
+|位置図 =
+|位置図サイズ指定 =
+|位置図の見出し =
+|位置図B = {{Location map|Malaysia West#Malaysia|relief=1|float=center|label=コタバル}}
+|位置図2B = {{Maplink2|zoom=10|frame=yes|plain=yes|frame-align=center|frame-width=270|frame-height=180|type=line|stroke-color=#cc0000|stroke-width=2|frame-latitude=6.13|frame-longitude=102.25}}
+|下位区分名 = {{MYS}}<!--必須-->
+|下位区分種類1 = 州
+|下位区分名1 = {{Flagicon|Kelantan}} [[クランタン州]]
+|下位区分種類2 =
+|下位区分名2 =
+|最高行政執行者称号 =
+|最高行政執行者名 =
+|成立区分 =
+|成立日 =
+|規模 =
+|総面積(平方キロ) =394
+|総面積(平方マイル) =152.1
+|陸上面積(平方キロ) =
+|陸上面積(平方マイル) =
+|水面面積(平方キロ) =
+|水面面積(平方マイル) =
+|水面面積比率 =
+|市街地面積(平方キロ) =
+|市街地面積(平方マイル) =
+|都市圏面積(平方キロ) =
+|都市圏面積(平方マイル) =
+|人口の時点 =2011年
+|人口に関する備考 =
+|総人口 =491,237 
+|人口密度(平方キロ当たり)=
+|人口密度(平方マイル当たり)=
+|都市圏人口 =
+|都市圏人口密度(平方キロ)=
+|都市圏人口密度(平方マイル)=
+|市街地人口 =
+|等時帯 =
+|協定世界時との時差 =+8
+|夏時間の等時帯 =
+|夏時間の協定世界時との時差=
+|緯度度=6 |緯度分=08 |緯度秒=00 |N(北緯)及びS(南緯)=N
+|経度度=102 |経度分=15 |経度秒=00 |E(東経)及びW(西経)=E
+|標高(メートル) =
+|標高(フィート) =
+|公式ウェブサイト =https://www.mpkb.gov.my/
+|備考 =
+}}
+
+{{coord|6|8|N|102|15|E||display=title}}
+'''コタ・バル''' ({{lang-ms|Kota Bharu}}) は、[[マレーシア]]の都市。[[マレー半島]]北東部[[クランタン州]]の州都で、[[南シナ海]]・[[タイランド湾]]に面する。2011年の人口は約49.1万人、総面積 394km<sup>2</sup>。コタ・バルとは[[マレー語]]で「新しい町」または、「新しい城」を意味する。
+
+マレーシア国内で最も[[イスラーム|イスラム]]色が濃く、住民は大多数が[[マレー人|マレー系]]であるが、タイ国境に近いため、タイのテレビ放送も見ることができる。ただし、街中で[[タイ語]]は通じない。数多くの[[モスク]]があり、拡声器で[[アザーン|コーランの詠唱]]を流している。
+
+== 歴史 ==
+コタバルから 10km 程離れた パンタイ・ダサール・サパという地点が、[[1941年]][[12月8日]]の日本軍による[[マレー作戦|マレー半島上陸作戦]]の舞台となった。上陸地点には記念碑がある。
+
+==地理==
+===気候===
+タイとの国境に近いため、気候もタイ南部と似ている。雨季の終わりである11月と12月は非常に多くの雨が降ることが最大の特徴であり、この短期間に1年の半分近い降水量を観測する。
+{{Weather box
+|location = コタバル|metric first = Yes|single line = yes|temperature colour = |Jan high C = 29.3|Feb high C = 30.2|Mar high C = 31.3|Apr high C = 32.6|May high C = 32.9|Jun high C = 32.6|Jul high C = 32.2|Aug high C = 32.0|Sep high C = 31.7|Oct high C = 31.2|Nov high C = 29.6|Dec high C = 28.9|Jan mean C = 26.1|Feb mean C = 26.6|Mar mean C = 27.3|Apr mean C = 28.3|May mean C = 28.7|Jun mean C = 28.3|Jul mean C = 28.0|Aug mean C = 27.8|Sep mean C = 27.6|Oct mean C = 27.4|Nov mean C = 26.5|Dec mean C = 26.1|Jan low C = 22.8|Feb low C = 22.9|Mar low C = 23.3|Apr low C = 24.0|May low C = 24.4|Jun low C = 24.0|Jul low C = 23.7|Aug low C = 23.6|Sep low C = 23.4|Oct low C = 23.5|Nov low C = 23.4|Dec low C = 23.3|precipitation colour = green|Jan precipitation mm = 79.9|Feb precipitation mm = 53.9|Mar precipitation mm = 117.9|Apr precipitation mm = 89.9|May precipitation mm = 103.8|Jun precipitation mm = 114.0|Jul precipitation mm = 157.8|Aug precipitation mm = 171.2|Sep precipitation mm = 189.9|Oct precipitation mm = 256.4|Nov precipitation mm = 690.3|Dec precipitation mm = 580.1|Jan precipitation days = 8|Feb precipitation days = 5|Mar precipitation days = 6|Apr precipitation days = 6|May precipitation days = 8|Jun precipitation days = 9|Jul precipitation days = 11|Aug precipitation days = 13|Sep precipitation days = 14|Oct precipitation days = 15|Nov precipitation days = 20|Dec precipitation days = 17|unit precipitation days = 1 mm|Jan sun = 213.9|Feb sun = 228.8|Mar sun = 260.4|Apr sun = 267.0|May sun = 241.8|Jun sun = 210.0|Jul sun = 223.2|Aug sun = 213.9|Sep sun = 201.0|Oct sun = 186.0|Nov sun = 141.0|Dec sun = 148.8|source 1 = World Meteorological Organisation.<ref name="WMO">[http://worldweather.wmo.int/020/c00079.htm Climate Data for Kota Bharu], World Weather Information Service accessed 24 April 2012.</ref>|source 2 = Hong Kong Observatory.<ref name="sunshine hours">[http://www.weather.gov.hk/wxinfo/climat/world/eng/asia/se_asia/kota_bharu_e.htm Climatological Information for Kota Bharu, Malaysia], Hong Kong Observatory accessed 24 April 2012.</ref>|date = December 2010}}
+
+===観光===
+* ムルデカ広場
+* [[第二次世界大戦]]記念館
+* イスラム博物館
+* イスタナ・バライ・ブザール
+* クランタン州立博物館
+* グランガン・セニ
+* イスタナ・ジャハール
+* イスタナ・バトゥ
+* ハンディクラフト博物館
+
+=== ビーチ ===
+* パンタイ・チンタ・ベラヒ
+* パンタイ・イラマ
+* パンタイ・ダサール・サパ
+
+==交通==
+===航空===
+*[[スルタン・イスマイル・プトラ空港]]
+
+===バス===
+* [[クアラ・ルンプール]]、[[クアラ・トレンガヌ]]や[[タイ王国|タイ]]との国境（[[:en:Malaysia–Thailand border|Malaysia–Thailand border]]）の街{{仮リンク|ランタウ・パンジャン|en|Rantau Panjang}}などからの中・長距離バスがある。ランタウ・パンジャンよりタイの{{仮リンク|スンガイコーロック郡|en|Su-ngai Kolok District}}に陸路で抜けることができる。
+
+=== 鉄道 ===
+コタバル市内には鉄道は乗り入れていない。[[マレー鉄道|マレー鉄道東海岸線]]の[[ワカフ・バル駅]]、[[パシール・マス駅]]駅などが最寄駅である。
+
+== その他 ==
+タイ[[領事館]]があり、タイの長期滞在者が[[査証|ビザ]]を取りに来ることがある。国境付近の治安が悪いため、[[ペナン島]]のタイ領事館の方が一般的であるが、イスラム色の強い街であるため、[[イスラム暦]]を採用しており、日曜日に変わり金曜日が休日となっている。そのため、領事館も日曜日に開館している。
+
+== 姉妹都市 ==
+* {{flagicon|IDN}} [[プカンバル]]（[[インドネシア]]）
+* {{flagicon|JPN}} [[笠岡市]]（[[日本国]] [[中国地方]] [[岡山県]]）
+* {{Flagicon|JPN}} [[新城市]]（[[日本国]] [[中部地方]] [[愛知県]]）
+* {{flagicon|PRK}} [[開城市]]（[[北朝鮮]]）
+
+==脚注==
+{{reflist}}
+
+== 外部リンク ==
+{{Commonscat|Kota Bharu}}
+* [https://www.mpkb.gov.my/ コタバル市公式サイト]
+
+{{Normdaten}}
+{{DEFAULTSORT:こたはる}}
+[[Category:マレーシアの都市]]
+[[Category:クランタン州]]
+[[Category:マレーシアの州都]]
+{{malaysia-stub}}
