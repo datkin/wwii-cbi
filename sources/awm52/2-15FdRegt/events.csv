@@ -1,0 +1,44 @@
+date,time_local,place,type,detail,quantities,page,conf
+1941-11-02,18:50,Tampin,casualty,CO Lt-Col J.C. O'Neill dies after a motor accident; Maj J.W. Wright Admin Comd (CO from 11 Nov),1 offr,29-32,high
+1941-11-23/1941-11-28,,Tampin - BOD Alexandra,equipment,Convoys collect 24 x 25-pdr in two lifts; regiment trained on 3-in mortars until end Nov,24 x 25-pdr,31-33,high
+1941-12-08,,Jemaluang / Kluang,equipment,"24 x 25-pdr arrive at RHQ; troops convert A, E 12 Dec; B 14 Dec; D 15 Dec; F 23 Dec; C 28 Dec",24 guns,71-72,high
+1941-12-30,,Kluang,reorganisation,"65 Bty formed (Maj W.W. Julius): E Tp ex B Tp 29 Bty, F Tp ex D Tp 30 Bty; regiment now 3 btys of 2 troops x 4 guns",,184; 90,high
+1942-01-06/1942-01-07,,Kluang,reinforcement,3 officers and 64 ORs marched in,3 + 64,90,high
+1942-01-10,06:00,Kluang,move,"RHQ, 29 and 30 Btys to Segamat under 27 Aus Bde; 65 Bty to Muar under 45 Ind Bde",,90; 208,high
+1942-01-14,afternoon,S. Gemencheh,comms_failure,Bridge blown but FOO line cut; repair parties ambushed at breaks by MGs; no fire on the bridge,,90-91; 139,high
+1942-01-15,,Gemas,gun_loss,"C Tp loses 3 x 25-pdr bogged in flooded pits; tractor, BS van and MC destroyed",3 guns,91; 140,high
+1942-01-16,,Gemas / Batu Anam,equipment,C Tp re-armed with 4 x 18-pdr,4 x 18-pdr,91; 140,high
+1942-01-16,~03:00,Batu Anam,shelled,First enemy shelling of 29 Bty CP and troops; OPs heavily shelled,,130,high
+1942-01-16,,Segamat,comms_failure,W/T and R/T never worked (jamming; short range); wireless never through to batteries for more than a few minutes during the mainland campaign,,91,high
+1942-01-16,08:00,Muar-Bakri road,ambush,Sgt Buckman's gun and 3 men lost in an ambush,1 gun,210,high
+1942-01-17,,Batu Anam,mechanical,C Tp 18-pdrs: 3 of 4 out of action with mechanical faults after 15 rds (repaired 18 Jan),3 guns,91; 140,high
+1942-01-18,night,Batu Anam - Segamat,orders,"Repeated contradictory orders from Bde (withdraw / reoccupy / withdraw); 1 tractor, 2 trailers, 1 MC stuck in mud and abandoned",,92; 130,high
+1942-01-19,11:00,"45 Ind Bde HQ, Bakri",air_attack,Dive bomber direct hit on Bde HQ; Maj Julius (BC 65 Bty) badly injured; escort killed trying to pass the road block,,212,high
+1942-01-19,,Bakri,road_block,Road block at 98 MP behind the force discovered at first light,,212,high
+1942-01-21,last light,Parit Sulong,surrender_demand,Ambulance convoy refused passage unless the force capitulated; refused by Lt-Col Anderson,,214,high
+1942-01-22,10:00,Parit Sulong,dispersal,65 Bty disables all guns and breaks out in groups; wounded left in trucks,8 x 25-pdr lost in all (16-22 Jan),215,high
+1942-01-23,to 23:00,Yong Peng,stragglers,65 Bty parties reach Yong Peng until the bridge is blown 23:00; ~40 fail to arrive,~40 missing,215,high
+1942-01-26,,Sempang Rengam,air_attack,Capt Rabett wounded (DOW); 2 A Tp guns out of action for some time (slides and mechanisms showered with dirt by near misses),2 guns temp,132,high
+1942-01-27,afternoon,Namazie Estate (41 MP),air_attack,"30 BHQ and C Tp wagon lines bombed: Lt Hingst killed, 3 ORs wounded (Moffat DOW 3 Feb)",1 + 3,142; 156,high
+1942-01-27,,27 MP,orders,Recce of an alternate route to the Causeway,,93,high
+1942-01-27,,Johore Bahru,reorganisation,65 Bty reformed (Maj L.H. Hellyer) with 4 x 4.5-in how (E) and 3 x 25-pdr (F); 4th 25-pdr 31 Jan,7 guns,184; 94,high
+1942-01-29,,30 1/4 MP,loss_documents,29 Bty LO truck overrun; No.7 director and a map marked with CP and troop positions lost; enemy apparently did not use it,,132,high
+1942-01-29,,26 MP,ammunition_defect,"AASC charges wet: rounds short, +500 yd added to all ranges",,132; 93,high
+1942-01-29,,Kulai,mechanical,2 C Tp 18-pdrs out of action (mechanical faults) after the 28 Jan firing,2 guns,93; 141,high
+1942-01-30,,Senai,ammunition_defect,"Wet charges again (short round near a B Tp gun); D Tp Nos 1 and 3 guns muzzle prematures, 1 wounded; both lots discarded",1 wounded,93; 143; 103,high
+1942-01-30,20:30-22:30,Senai - Johore Bahru - island,withdrawal,"B Tp out 20:30, D Tp 22:30 by Senai Estate - Pineapple Plantation - Kota Tinggi Rd; all cable recovered",,93-94; 143,high
+1942-02-03,,Jurong,reorganisation,"G Tp formed: 6 x 4.5-in how, nucleus of trained men plus reinforcements; attached 65 Bty, then 30 Bty ~6 Feb",6 hows,95; 186; 144,high
+1942-02-04,,Ama Keng,procedure,Mobile section instituted in each troop of 29 and 30 Btys; ammunition restricted by higher authority to 10 rds per gun per day,10 rds/gun/day,95; 144,high
+1942-02-06,,Ama Keng,procedure,Bn Comds limited to 4 DF tasks each; DF calls = red Very lights preceded by green warning; Verey pistols too few; direct lines Bty HQ - Bn HQ; resident LOs,,107-109; 157-158,high
+1942-02-08,09:00 / 12:00,NW sector,shelled,Intense bombardment from ~09:00 (30 Bty) / ~12:00 (29 Bty) to night; lines cut constantly; by nightfall communications with batteries mainly by DR,,96; 133; 145,high
+1942-02-08,22:00-24:00,NW sector,landing,"Enemy landings; 29 Bty sees green then red flare ~22:00; 30 Bty never receives a general DF call; ""BELS did not function""",,96; 137; 158,high
+1942-02-09,~03:00-05:00,Ama Keng,gun_loss,"Withdrawal ordered (29 Bty appx 03:00, narrative 05:00, regt ~04:00); 30 Bty loses 4 x 25-pdr, 3 x 18-pdr; G Tp 1 x 4.5; most cable lost",8 guns,96; 123; 134; 137; 146,high
+1942-02-09,18:00,Bukit Panjang,reorganisation,"E and F Tps under 30 Bty; F to 29 Bty ~11:00 10 Feb (29 Bty = 12 x 25-pdr; 30 Bty = E + G, 9 x 4.5-in how); C and D Tp men become perimeter guards",,123; 96-97; 148,high
+1942-02-10,~18:00,12 Ind Bde HQ (mosque near Panjang village),orders,Orders to support a 12 Ind Bde attack arrive minutes before zero; the situation was false and the attack never took place; 30 BHQ driven out by SA fire,,97; 148-149,high
+1942-02-11,early,Bukit Timah,withdrawal,Bukit Timah village overrun; regiment back to Farrer and Orchard Rds; snipers in unit areas,,97; 149,high
+1942-02-11,,Tanglin,supply,AASC stops delivering; gunners collect ammunition from BOD with own trucks,,97; 135,high
+1942-02-13,,Tanglin,orders,"Observed shooting only, to conserve ammunition; AIF perimeter laid down",,98; 135; 151,high
+1942-02-14,,Tanglin,water,Water supply cut,,151,high
+1942-02-14,,Tanglin Hill,casualty,"G Tp: Lt J.L. Phillips and Gnr McKnight killed, 4 wounded; 2 trucks destroyed; 19 30 Bty men posted missing this day (incl Lts Bull and Lester)",2 KIA,190; 156,high
+1942-02-15,19:00 / 20:30,Tanglin,ceasefire,Cease fire ordered 19:00 to operate from 20:30; guns parked on Tanglin Golf Course 21:30,,98; 152; 190,high
+1942-02-17,15:30,Tanglin - Changi,march,Regiment marches ~16 mi to Selarang (arrives early 18 Feb); watches to Tokyo time (+1 1/2 h),,98; 153,high

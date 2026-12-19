@@ -1,0 +1,42 @@
+date,time_local,place,unit,activity,mode,detail,page,conf
+1942-01-01,,Kluang area (Mengkibol Estate),RHQ; 29 Bty; 30 Bty,position,,A Tp Kluang aerodrome; B Tp harbour (Kahang drome from 5 Jan); C Tp W of Kluang; D Tp harbour,90; 129; 139,high
+1942-01-01,,Mawai / Kahang,65 Bty,position,,"E Tp Mawai X-rds (with B Coy 2/26 Bn); F Tp Kahang aerodrome, to Kluang 5 Jan",90; 184,high
+1942-01-10,06:00,"Kluang -> Segamat (110 MP harbour, Genuang)",RHQ; 29 Bty; 30 Bty,move,vehicle,30 Bty into action at Batu Anam last light under 2/30 Bn,90; 139,high
+1942-01-10,06:00-20:00,"Kluang -> Muar (via Yong Peng, Parit Sulong, Bakri)",65 Bty,move,vehicle,BHQ on padang near the waterfront; E Tp L Sec at the river mouth; R Sec 2 mi S of Bukit Pasir; F Tp 2000 yd S of the river,208,high
+1942-01-12,after dark,"W of Gemas (BHQ 721285, C 693290, D 719288)",30 Bty,move,vehicle,outpost position with 2/30 Bn,90; 139,high
+1942-01-12,,Segamat-Jementah / Batu Anam-Jementah rd junction,29 Bty,move,vehicle,under 2/26 Bn; A Tp under 30 Bty,90; 129,high
+1942-01-14,22:00,forward of Batu Anam covering Gemas,29 Bty,move,vehicle,ready by first light; 2 tractors and an armoured OP bogged,91; 129,high
+1942-01-15,midday,Batu Anam (862276),30 Bty BHQ; D Tp,move,vehicle,C Tp remnants to harbour E of Batu Anam,91; 139,high
+1942-01-16,20:30,Muar -> Bakri road junction / Parit Jawa,65 Bty,move,vehicle,Muar evacuated; 2 guns to the Bakri road junction road block; rest 3 mi N of Parit Jawa,210,high
+1942-01-17,before first light,Bakri (Police Station; road S of junction),65 Bty,move,vehicle,F Tp at Bakri Police Station; BHQ perimeter with 45 Bde HQ at 98 1/2 MP,211,high
+1942-01-18,after dark,"E of Segamat (BHQ 609554, C 597562, D 613551)",30 Bty,move,vehicle,,92; 140,high
+1942-01-19,02:00,Genuang (110 MP),29 Bty,move,vehicle,"A Tp in rubber works, B on a padang",131,high
+1942-01-19,dusk,"Genuang (BHQ 685545, C 681540)",30 Bty,move,vehicle,,92; 140,high
+1942-01-20,08:00-20:00,Bakri -> 97 1/2 MP road blocks,65 Bty,withdrawal,vehicle,walking pace with the 45 Bde column; overnight march to Parit Sulong,213,high
+1942-01-20,21:00-24:00,"Genuang -> Socfin Estate, Labis",RHQ; 29 Bty; 30 Bty,withdrawal,vehicle,"30 Bty left 21:00, 29 Bty 21:45",92; 131,high
+1942-01-21,early,Labis -> Yong Peng,RHQ; 29 Bty; 30 Bty,move,vehicle,"A, B, C in action; D harbour; RHQ Paloh Rd",92; 131; 140,high
+1942-01-21,before first light,2 mi W of Parit Sulong,65 Bty,halt,vehicle,perimeter 1/2 mi W of the bridge,214,high
+1942-01-22,10:00,Parit Sulong -> across country,65 Bty,dispersal,foot,in groups across the river; parties reach Yong Peng 23 Jan until 23:00,215,high
+1942-01-22,afternoon/last light,S of Ayer Hitam,29 Bty; 30 Bty,move,vehicle,30 Bty covering 2/30 Bn on the Muar rd; 29 Bty from Mengkibol harbour,92; 131; 141,high
+1942-01-23,after dark,"Ayer Hitam X-rds (C SE of X-rds; D, BHQ 57 MP)",30 Bty,move,vehicle,,92; 141,high
+1942-01-24,after dark,"S of Sempang Rengam (B 42 MP, A 1000 yd fwd)",29 Bty,move,vehicle,,92; 131,high
+1942-01-25,after dark,Simpang Rengam (~45 MP),30 Bty,move,vehicle,one C Tp section at 56 MP covering,92; 141,high
+1942-01-26,after dark,"Namazie Estate (C 41 MP, D 40 MP)",30 Bty,move,vehicle,roadside positions in a jungle defile,93; 141,high
+1942-01-27,20:00,pineapple plantation; then Bukit Tigah Estate (32 MP) before first light 28 Jan,29 Bty,withdrawal,vehicle,,132; 93,high
+1942-01-27,after dark,C 36 1/2 MP; D 35 MP (after covering 2/26 and Gordons),30 Bty,withdrawal,vehicle,traffic control by the battery,93; 142,high
+1942-01-28,last light,26 MP,29 Bty,move,vehicle,,93; 132,high
+1942-01-28,night,28-30 MP (Ayer Bemban),30 Bty,withdrawal,vehicle,D Tp after covering the 38-40 MP defile,93; 142,high
+1942-01-29,before dawn,"Kulai harbours (D 19 MP, C 17 1/2, BHQ 18)",30 Bty,move,vehicle,C Tp to the island after dark; D into action 16 MP,93; 141-143,high
+1942-01-29,last light-22:00,Lee Pineapple (22 MP) / main road; then island,29 Bty (less B),withdrawal,vehicle,B Tp to 17 1/2 MP under 30 Bty,93; 132-133,high
+1942-01-29,,Mandai village (N),65 Bty,move,vehicle,"30 Jan to Jurong Rd W of Jurong village (44 Ind Bde, SW sector)",184; 94,high
+1942-01-30,20:30 / 22:30,Senai -> Ama Keng (island),29 Bty B Tp; 30 Bty,withdrawal,vehicle,alternate route via Kota Tinggi Rd,93-94; 143,high
+1942-01-31,,"Ama Keng: 29 Bty W of Tengah (A 671214, B 670207); 30 Bty (C 675243, D 667247)",29 Bty; 30 Bty,position,,support 22 Aus Bde; G Tp near S. Kranji (693255) from ~6 Feb,94; 113; 133; 144,high
+1942-02-08,before first light,NW sector (F 683246 E of 18 MP; E 663216 at last light),65 Bty,move,vehicle,from Jurong,95; 113; 186,high
+1942-02-09,~03:00-05:00,Ama Keng -> E of Bulim / Panjang Rd,RHQ; 29 Bty; 30 Bty; 65 Bty,withdrawal,vehicle,G Tp 13 MP covering Tengah; 30/65 Bty S of Jurong Rd by afternoon,96; 134; 147; 188,high
+1942-02-09,after dark,Bukit Panjang / Singapore Dairy Farm (W of Bukit Timah Rd),29 Bty; 30 Bty,move,vehicle,,96; 134; 148,high
+1942-02-10,~11:00 / afternoon,"Tanglin: A Stevens Rd, B Cuscaden Rd, F Tanglin Hill padang; 30 Bty S side Farrer Rd",29 Bty; 30 Bty,withdrawal,vehicle,,97; 134; 148,high
+1942-02-11,,"30 Bty Hospital Hill, then Holland Rd S of Newton Circus; 29 Bty Tanglin",30 Bty; 29 Bty,move,vehicle,hows out of range,97; 149,high
+1942-02-12,morning,"Pierce / Holland Rds (E), G 400 yd S",30 Bty,move,vehicle,guns moved singly at long intervals,97; 150,high
+1942-02-13,early / midday,"Jervois Rd, then Tanglin Barracks",30 Bty,move,vehicle,BC as LO at HQ 22 Aus Bde,97-98; 150-151,high
+1942-02-15,21:30,Tanglin Golf Course,Regt,assemble,vehicle,capitulation,98; 135; 152,high
+1942-02-17,15:30,"Tanglin -> Selarang Barracks, Changi",Regt,march,foot,~16 mi; arrived early 18 Feb,98; 153-154,high

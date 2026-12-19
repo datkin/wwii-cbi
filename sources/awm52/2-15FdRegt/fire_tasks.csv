@@ -1,0 +1,78 @@
+date,time_local,battery,troop,guns,target,grid_ref,task_type,rounds,ammo_type,observed_effect,supported_unit,page,conf
+1942-01-14,afternoon,30 Bty,C;D,,CP and HF tasks on S. Gemencheh bridge after its demolition (planned),,concentration,0,25-pdr HE,not fired: FOO line to Adv BHQ cut by enemy advance guard; repair parties ambushed at the breaks,2/30 Bn (B Coy ambush),90-91; 139,high
+1942-01-15,morning,30 Bty,C,4,support of counter-attack by B Coy (regt diary; D Coy in 30 Bty diary) 2/30 Bn,,concentration,,25-pdr HE,counter-attack successful (30 Bty diary),2/30 Bn,91; 139,med
+1942-01-15,~11:30,30 Bty,C,4,"approx 16 tanks attacking 2/30 Bn and C Tp positions, engaged with the A/Tk guns on the road",,anti-tank,150,25-pdr,"""approx 6 tanks destroyed or seriously damaged"" (joint claim with the A/Tk guns); tasks engaged over open sights",2/30 Bn,91; 139-140,med
+1942-01-15,night,29 Bty,A;B,8,"Gemas road and town, Gemas bridges, W bank of the river N and S of Gemas",,harassing,200;200,25-pdr HE,withdrawing troops reported shells falling on the road and bridge at Gemas,27 Aus Bde (2/26 Bn),129-130; 91,high
+1942-01-15,night,30 Bty,D,4,HF tasks (predicted),,harassing,200,25-pdr HE,,2/30 Bn,140; 91,high
+1942-01-16,day and night,29 Bty,A;B,8,"Gemas area, road and river; zone registration W of the 80 grid line",,harassing,600;700,25-pdr HE,,27 Aus Bde,130; 91,high
+1942-01-16,day and night,30 Bty,D,4,HF and counter-preparation on Gemas and S. Gemencheh,,harassing,1035,25-pdr HE,,2/30 Bn,140; 91,high
+1942-01-17,,30 Bty,C,4,HF (first shoot with 18-pdrs),,harassing,15,18-pdr,3 of 4 guns out of action with mechanical faults after 15 rds,27 Aus Bde,140; 91,high
+1942-01-17,,29 Bty,A;B,8,"HF and CP tasks, Gemas area (predicted only)",,harassing,400;300,25-pdr HE,,27 Aus Bde,130; 91,high
+1942-01-17,,30 Bty,D,4,HF,,harassing,466,25-pdr HE,,2/30 Bn,140; 91,high
+1942-01-18,first light,30 Bty,D,4,"DF tasks in front of 2/30 Bn, then HF and opportunity tasks",,DF/SOS,1243,25-pdr HE,,2/30 Bn,140; 91,high
+1942-01-18,,30 Bty,C,4,HF (18-pdrs repaired),,harassing,56,18-pdr,,27 Aus Bde,140,high
+1942-01-18,after 11:00,29 Bty,A;B,8,registration of zone in infantry patrol areas E of Batu Anam; HF on Gemas,,registration,,25-pdr HE,,27 Aus Bde,130; 91,high
+1942-01-18,17:00,29 Bty,B,4,enemy motor cyclists advancing on the main road from Gemas,,other,,25-pdr HE,"""repulsed by our Artillery and M.G. fire""",27 Aus Bde,130,med
+1942-01-18,~22:00,29 Bty,A;B,8,"Gemas area, gunfire before withdrawal",,harassing,100,25-pdr HE,,27 Aus Bde,130,med
+1942-01-19,day,29 Bty,A;B,8,targets in and near Segamat including the Segamat bridge after the last infantry had crossed (map shooting),,harassing,350;400,25-pdr HE,,27 Aus Bde,131; 92,high
+1942-01-20,day to 21:45,29 Bty,A;B,8,"Segamat area, HF covering the infantry withdrawal from the E bank of the river",,harassing,650;600,25-pdr HE,troops fired on by enemy patrols at last light; 2/26 Bn armoured cars patrolled,27 Aus Bde,131; 92,high
+1942-01-20,day to 21:00,30 Bty,C;D,8,HF covering the infantry withdrawal,,harassing,390;570,18-pdr (C); 25-pdr (D),,27 Aus Bde,140; 92,high
+1942-01-23,,29 Bty,A;B,8,predicted shooting on the Batu Pahat road (LO Lt Watson with 2/26 Bn),,harassing,200;200,25-pdr HE,,2/26 Bn,131; 92,high
+1942-01-23,,30 Bty,D,4,HF forward of 2/30 Bn,,harassing,240,25-pdr HE,,2/30 Bn,141; 92,high
+1942-01-24,,29 Bty,A;B,8,map shooting N and W of Ayer Hitam,,harassing,300;240,25-pdr HE,,27 Aus Bde,131; 92,high
+1942-01-24,,30 Bty,C;D,8,HF on 2/30 Bn front on the main road,,harassing,31;476,18-pdr (C); 25-pdr (D),,2/30 Bn,141; 92,high
+1942-01-25,,29 Bty,A;B,8,heavy and constant predicted shooting; R Sec B Tp forward for the Gordons,,harassing,400;400,25-pdr HE,,2 Gordons; 27 Aus Bde,132; 92,high
+1942-01-25,after dark,30 Bty,C,2,covering fire for the infantry withdrawal from 56 MP (one section),,harassing,46,18-pdr,,27 Aus Bde,141,high
+1942-01-25,,30 Bty,D,4,limited HF,,harassing,30,25-pdr HE,regt table has 36,27 Aus Bde,141; 92; 99,high
+1942-01-26,,29 Bty,A;B,8,constant fire in support of 2/26 Bn (LO at Bn HQ),,concentration,350;360,25-pdr HE,"""inflicted heavy casualties on advancing enemy infantry"" (claim)",2/26 Bn,132; 93,med
+1942-01-27,,29 Bty,A;B,8,tasks from the map on infantry request,,harassing,400;400,25-pdr HE,,2/26 Bn; 2 Gordons,132; 93,high
+1942-01-27,after dark,30 Bty,D,4,covering fire on Simpang Rengam road junction for the 2/26 Bn and Gordons withdrawal; battery traffic control on the road,,harassing,227,25-pdr HE,,2/26 Bn; 2 Gordons,142; 93,high
+1942-01-28,day,30 Bty,C;D,8,considerable firing from open positions at 35-36 1/2 MP,,harassing,136;355,18-pdr (C); 25-pdr (D),guns not discovered by enemy aircraft,27 Aus Bde,142,high
+1942-01-28,after dark,30 Bty,D,4,"enemy field gun located by LO with 2/26 Bn, range 12,875 yd (super charge)",,counter-battery,10,25-pdr HE super,result not seen; no further fire from that position,2/26 Bn,142,high
+1942-01-29,08:00-19:00,29 Bty,A;B,8,request tasks from 2/26 Bn; fire on the abandoned LO truck at 30 1/4 MP,30 1/4 MP,concentration,,25-pdr HE,"an enemy attack ""in brigade strength"" repulsed in a few minutes (claim); some rounds short from wet charges, +500 yd added to all ranges",2/26 Bn,132; 93,med
+1942-01-29,dusk-22:00,29 Bty,A;B,8,"timed programme of predicted tasks covering the infantry withdrawal, from Lee Pineapple (22 MP) and the main road",,harassing,250;250,25-pdr HE,,27 Aus Bde,132-133; 93,med
+1942-01-30,day-20:30,29 Bty,B,4,regimental HF and CP tasks under 30 Bty,,harassing,920,25-pdr HE,a short round from a wet charge landed almost on a B Tp gun,2/30 Bn,133; 143; 93-94,high
+1942-01-30,day-22:30,30 Bty,D,4,regimental tasks; covering fire for the final withdrawal to the island,,harassing,533,25-pdr HE,"Nos 1 and 3 guns: almost simultaneous premature muzzle bursts, 1 wounded; ammunition lot discarded",2/30 Bn,143; 93-94,high
+1942-01-13,16:00,65 Bty,F,1,targets W of the Muar river mouth (from E Tp night position),,registration,10,25-pdr HE,,45 Ind Bde,209,high
+1942-01-13,,65 Bty,E,2,"registration, one gun over open sights from the river bank",,registration,35,25-pdr HE,,45 Ind Bde,209,high
+1942-01-14,,65 Bty,E;F,,further registration on similar targets,,registration,45;40,25-pdr HE,,45 Ind Bde,209,high
+1942-01-15,11:00,65 Bty,F,4,enemy moving S towards the Muar ferry,,concentration,,25-pdr HE,FOO line cut by shellfire,7/6 Raj Rif; 45 Ind Bde,209,high
+1942-01-15,day and night,65 Bty,E;F,,observed and harassing fire; boats on the N bank and abandoned transport at the N ferry approach (Sgt Buckman gun over open sights),,harassing,100;920,25-pdr HE,,45 Ind Bde,209-210,high
+1942-01-16,,65 Bty,F;E,5,about 40 power landing craft off Muar; 2 guns to the river mouth over open sights,,other,,25-pdr HE,"craft ""successfully turned"" and driven out to the horizon",45 Ind Bde,210,med
+1942-01-16,,65 Bty,E,2,"E Tp R Sec from Jorak supporting the 4/9 Jats counter-attack, then 64 rds on the position just vacated from Bukit Pasir",,concentration,64,25-pdr HE,counter-attack unsuccessful,4/9 Jats,210-211,high
+1942-01-16,night,65 Bty,E;F,2,harassing bursts on likely landing and forming-up areas N of Parit Jawa,,harassing,,25-pdr HE,"day total E 514, F 1400",45 Ind Bde,210-211,high
+1942-01-17,15:00,65 Bty,E,2,"enemy at Bukit Pasir, over open sights at 1000 yd",,other,,25-pdr HE,"""good results""",4/9 Jats,211,med
+1942-01-17,day and night 17/18,65 Bty,E;F,5,targets W and S of Bakri; calls for fire by 2/29 Bn advance guard attacked 1 mi W of X-rds,,DF/SOS,320;496,25-pdr HE,,2/29 Bn,211,high
+1942-01-18,day and night,65 Bty,E;F,,"predicted series from the padang at BHQ (Sgt Thompson gun, then Sgt Tate); F Tp intermittent tasks on 2/29 Bn front",,harassing,305;610,25-pdr HE,Thompson gun out of action (mechanical),2/29 Bn,212,high
+1942-01-19,~01:00,65 Bty,F,1,HF task; troop then hit by enemy counter-battery fire,,harassing,,25-pdr HE,"enemy CB fire: one gun knocked out by direct hit, trailer burnt, 4 casualties; troop withdrew 01:30",2/29 Bn,212,high
+1942-01-19,day,65 Bty,E,2,predicted shooting from the padang inside the perimeter at 98 1/2 MP,,harassing,300 (E day),25-pdr HE,,45 Ind Bde; 2/19 Bn,212,high
+1942-01-19,18:30,65 Bty,E;F,4,predicted task covering the withdrawal of 2/29 Bn from W of the Bakri X-rds,,concentration,374 (F day),25-pdr HE,task completed,2/29 Bn,213,high
+1942-01-19,17:00,65 Bty,,2 x 3-in mortar,enemy thrust on the left flank (borrowed Indian 3-in mortars manned by gunners),,other,~200,3-in mortar,helped Lt Quinlan (2/19) break up the thrust,2/19 Bn,212,med
+1942-01-20,day,65 Bty,E,1,enemy at the road blocks (Sgt Tate gun at head of column),,anti-tank,~50,25-pdr HE,"day total E 100, F 240",2/19 Bn; 45 Ind Bde,213,med
+1942-01-21,day and night,65 Bty,E;F,,"perimeter defence, Parit Sulong",,other,120;400,25-pdr,,45 Ind Bde column,214,high
+1942-01-22,morning,65 Bty,E;F,,tanks firing down the road into the perimeter,,anti-tank,40;150,25-pdr,one gun knocked out from the flank; all guns disabled 10:00,45 Ind Bde column,214-215,high
+1942-01-31,night 31/1-1/2,65 Bty,F,4,"Kampong Pendas area, S Johore, and the Strait (predicted)",,harassing,300,25-pdr HE,"diary claims the first shots in defence of the island (pencil ""No"")",44 Ind Bde,184; 94,high
+1942-02-02,,65 Bty,E,4,part of zone,,registration,8,4.5-in how,F Tp not allowed to register by shooting,44 Ind Bde,184,high
+1942-02-05,,65 Bty,E,4,zone,,registration,11,4.5-in how,,44 Ind Bde,186,high
+1942-02-01/1942-02-07,,29 Bty,A;B,2 (mobile sections),"opportunity targets in Johore; A Tp an enemy battery position; B Tp a landing stage, vehicle concentration and working parties",,counter-battery,154;234,25-pdr HE,"A Tp ""successfully engaged"" the battery (claim)",22 Aus Bde (2/19 Bn),133; 95,med
+1942-02-01/1942-02-07,,30 Bty,C;D,,registration by shooting 10 rds per troop + 4 rds parallelism; mobile-section opportunity tasks,,registration,,18-pdr (C); 25-pdr (D),many 2/18 and 2/20 Bn requests refused: limit 10 rds per gun per day,2/18 Bn; 2/20 Bn,144; 95,high
+1942-02-08,day,30 Bty,C;D,,"numerous targets, mainly observed fire from OPs",,concentration,,18-pdr (C); 25-pdr (D),,2/18 Bn; 2/20 Bn,145; 96,high
+1942-02-08,~22:00,29 Bty,A;B,8,CDF serial 1 (right flank incl S. Murai) on a green then a red flare from the 2/19 right flank,633237-636234,DF/SOS,,25-pdr HE,,2/19 Bn,137,high
+1942-02-08,22:00-~03:00 9 Feb,29 Bty,A;B,8,"CDF belts 100-200 yd offshore and request tasks; one call ""bring fire down everywhere""; fire held on the 4 CDF tasks after the LO line failed ~02:00",623232-622223; 622220-620215; 620214-627202; 620200-623194,DF/SOS,1624;1560,25-pdr HE,"OPs neutralised; ""BELS did not function""",2/19 Bn,133-134; 137,high
+1942-02-08,~20:00-03:00 9 Feb,30 Bty,C;D,,"DF areas on request through LOs, CP and HF tasks ordered by RHQ (no general DF call received)",705285-633237 (DF line); 682304; 675317; 655291; 647303; 633276; 634261; 609233 (CP),DF/SOS,550;800 (1-9 Feb; ~75% on 8/9),18-pdr (C); 25-pdr (D),"guns fired ""almost continuously""; D Tp mobile section overrun before 02:30",2/18 Bn; 2/20 Bn,146-147; 157-158,high
+1942-02-08,day,65 Bty,F,4,enemy landing (from 1000 yd E of 18 MP),683246,DF/SOS,100,25-pdr HE,troop heavily shelled from Johore,2/20 Bn,186; 113,high
+1942-02-09,02:30-05:30,65 Bty,G,6,DF and request tasks; mobile section in action ~04:00,693255,DF/SOS,700,4.5-in how,troop cut off by landing parties down S. Kranji; broke out losing 1 how,2/20 Bn; 22 Aus Bde,188; 146,high
+1942-02-09,day,29 Bty,A;B,8,predicted fire on the Tengah area,,harassing,100;80,25-pdr HE,,22 Aus Bde,134; 96,high
+1942-02-09,night 9/10,65 Bty,E;F;G,,tasks from Bukit Panjang / Dairy Farm area (F Tp by running guns forward onto Dairy Farm Rd),,harassing,450;160;400,"4.5-in how (E, G); 25-pdr (F)",,22 Aus Bde,188; 149,high
+1942-02-10,morning to ~11:00,29 Bty,A;B,8,targets in and about Tengah and Bulim,,harassing,140;100,25-pdr HE,,22 Aus Bde,134; 96,high
+1942-02-10,18:00 (planned),30 Bty,E;G,9,fire plan for the 12 Ind Bde attack W of the Bukit Timah rd,,concentration,0,4.5-in how,not fired: orders arrived minutes before zero; the attack never took place; BHQ driven out by SA fire,12 Ind Bde,148-149; 97,high
+1942-02-11,morning onward,29 Bty,A;B;F,12,targets in front of 22 Aus Bde in the Reformatory Rd area; constant calls,,concentration,"1700;1800;2000 (regt table, 11 Feb)",25-pdr HE,,22 Aus Bde,135; 97,high
+1942-02-11,day,30 Bty,E;G,9,none: hows out of range at Hospital Hill and Holland Rd,,other,0,4.5-in how,,,149,high
+1942-02-12,all day,29 Bty,A;B;F,12,"Reformatory Rd area, ""gradually approaching Singapore""; NW front",,concentration,"1800;1600;1800 (regt table, 12 Feb)",25-pdr HE,"29 Bty total for ~40 h 11-12 Feb: A 3500, B 3400, F 3800",22 Aus Bde,135; 97,high
+1942-02-12,mainly after dark,30 Bty,E;G,9,several tasks from Pierce/Holland Rds,,concentration,492;400,4.5-in how,G Tp mortared twice after being lit by a white flare,22 Aus Bde,150; 190,high
+1942-02-12,,30 Bty,C,1,18-pdr in the anti-tank role at the corner of Holland and Pierce Rds,,anti-tank,4 [?],18-pdr,,,150,low
+1942-02-13,,30 Bty,E,4,one task from Jervois Rd,,other,30,4.5-in how,,,150-151,high
+1942-02-13,,29 Bty,A;B;F,12,"observed shooting only, own zone",,concentration,420;440;280,25-pdr HE,,22 Aus Bde,135; 98,high
+1942-02-14,,29 Bty,A;B;F,12,observed shooting; Capt Lindgren engaged enemy infantry outside the zone with an English battery until the line was cut,,concentration,48;64;168,25-pdr HE,many infantry requests refused (predicted fire not permitted),22 Aus Bde,135; 98,high
+1942-02-14/1942-02-15,,30 Bty,E;G,9,observed shooting only,,concentration,64;50,4.5-in how,,22 Aus Bde,152; 190,high
+1942-02-09,21:00-07:00 10 Feb,2/10 Fd Regt? (troops C-G as listed),C;D;E;F;G,,"Kranji pier; mouth of S. Mandai; N end of the Causeway; Mandai Kechil (DF table filed with this diary; ""subsequent to Diary compiled by 2/10 Fd Regt"")",,DF/SOS,350;400;300;400;600 (total 2050),,,27 Aus Bde,119; 121,low
