@@ -7,6 +7,7 @@ JACAR PDF URLs look like
 Within one item (one film reel):
   - the folder id (C200131880900) rises in step with the reference code (both by 100);
   - the file id (c1228300006) and the reel name (nansei-malayjava-024) are constant;
+  - the last two digits are _01 for text items and _00 for map sheets (both are tried);
   - the image number (0995) is the reel frame of the first image of that sub-item.
     It roughly follows the CSV image counts but can drift by a frame or two,
     so the script probes a small window around the expected value.
@@ -25,13 +26,17 @@ import argparse, csv, re, sys, time, urllib.request, urllib.error
 from pathlib import Path
 
 PAT = re.compile(r"^(?P<base>https://www\.jacar\.archives\.go\.jp/content/item/aj12/)"
-                 r"C(?P<folder>\d+)/raw/C(?P<ref>\d+)\.(?P<fid>c\d+)\.(?P<reel>[^.]+)\.(?P=reel)_(?P<img>\d{4})_01\.pdf$")
+                 r"C(?P<folder>\d+)/raw/C(?P<ref>\d+)\.(?P<fid>c\d+)\.(?P<reel>[^.]+)\.(?P=reel)_(?P<img>\d{4})_(?P<sfx>\d\d)\.pdf$")
 UA = "jacar-research-fetch/1.0 (stdlib urllib)"
 
 
-def url_for(m, folder, ref, img):
+def url_for(m, folder, ref, img, sfx="01"):
+    # multi-page text items end _01; map sheets end _00
     return (f"{m['base']}C{folder}/raw/C{ref}.{m['fid']}.{m['reel']}."
-            f"{m['reel']}_{img:04d}_01.pdf")
+            f"{m['reel']}_{img:04d}_{sfx}.pdf")
+
+
+SFX = ("01", "00")
 
 
 def get(url):
@@ -50,6 +55,7 @@ def main():
     ap.add_argument("sample_url"); ap.add_argument("outdir")
     ap.add_argument("--scan", action="store_true")
     ap.add_argument("--max-gap", type=int, default=120)
+    ap.add_argument("--max-misses", type=int, default=3)
     ap.add_argument("--pause", type=float, default=2.0)
     ap.add_argument("--window", type=int, default=4)
     a = ap.parse_args()
@@ -87,9 +93,12 @@ def main():
             img = exp[i] + shift + d
             if img < 0:
                 continue
-            u = url_for(m, folder, ref, img)
-            data = get(u)
-            time.sleep(a.pause)
+            for sfx in SFX:
+                u = url_for(m, folder, ref, img, sfx)
+                data = get(u)
+                time.sleep(a.pause)
+                if data:
+                    break
             if data:
                 dest.write_bytes(data); got = (img, u); shift += d; break
         if got:
@@ -114,19 +123,25 @@ def scan(a, m, s_ref, s_folder, s_img):
     if s_ref not in refs:
         sys.exit(f"sample C{s_ref} is not a sub-item of C{parent} (next item C{nxt})")
     out = Path(a.outdir); out.mkdir(parents=True, exist_ok=True)
-    found = {s_ref: s_img}
+    found = {s_ref: s_img}; urls = {}
     k = refs.index(s_ref)
 
     def fetch(ref, img):
-        data = get(url_for(m, s_folder + (ref - s_ref), ref, img))
-        time.sleep(a.pause)
-        if data:
-            (out / f"C{ref}.pdf").write_bytes(data)
-        return data is not None
+        for sfx in SFX:
+            u = url_for(m, s_folder + (ref - s_ref), ref, img, sfx)
+            data = get(u)
+            time.sleep(a.pause)
+            if data:
+                (out / f"C{ref}.pdf").write_bytes(data)
+                urls[ref] = u
+                return True
+        return False
 
-    fetch(s_ref, s_img)
+    data = get(a.sample_url.strip()); time.sleep(a.pause)
+    if data:
+        (out / f"C{s_ref}.pdf").write_bytes(data); urls[s_ref] = a.sample_url.strip()
     for order, step in ((refs[k + 1:], 1), (refs[:k][::-1], -1)):
-        prev = s_img
+        prev = s_img; misses = 0
         for ref in order:
             hit = None
             for d in range(1, a.max_gap + 1):
@@ -136,15 +151,20 @@ def scan(a, m, s_ref, s_folder, s_img):
                 if fetch(ref, img):
                     hit = img; break
             if hit is None:
-                print(f"C{ref}: not found within {a.max_gap} frames; stopping this direction", flush=True)
-                break
+                misses += 1
+                print(f"C{ref}: not found within {a.max_gap} frames (container or gap?)", flush=True)
+                if misses >= a.max_misses:
+                    print(f"{misses} misses in a row; stopping this direction", flush=True)
+                    break
+                continue
+            misses = 0
             found[ref] = hit; prev = hit
             print(f"C{ref}: frame {hit}", flush=True)
     with open(out / "fetch_log.csv", "a", newline="", encoding="utf-8") as f:
         w = csv.writer(f)
         for ref in refs:
             w.writerow([f"C{ref}", "", "ok" if ref in found else "missing",
-                        url_for(m, s_folder + (ref - s_ref), ref, found[ref]) if ref in found else ""])
+                        urls.get(ref, "")])
     print(f"{len(found)}/{len(refs)} sub-items fetched")
 
 
