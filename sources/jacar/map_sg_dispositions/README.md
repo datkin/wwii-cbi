@@ -1,49 +1,68 @@
-# map_sg_dispositions: 新嘉坡兵力配置並軍事施設図 1/5万 (Oct 1941) - PARTIAL
+# map_sg_dispositions: 新嘉坡兵力配置並軍事施設図 1/5万 (2 Oct 1941)
 
 ## What it is
 - Title (cover): 新嘉坡兵力配置並軍事施設図 五万分之一 - "Singapore: force dispositions and military installations,
-  1:50,000". Prepared (cover) 昭和十六、十[?] (Oct 1941) by 富集團司令部 (Tomi Group = 25th Army HQ). Wrapper slip:
+  1:50,000". Prepared (cover) 昭和十六、十[?] (Oct 1941; the sheet itself gives 2 Oct) by 富集團司令部 (Tomi Group = 25th Army HQ). Wrapper slip:
   from Staff Officer Ogata (緒方参謀), together with a 1:1,000,000 British Malaya force-disposition map (not in this item).
   Donated (donor masked).
-- Overlay title on the sheet: 新嘉坡爆撃目標圖 [?] and the legend heading 凡例 主爆撃目標 ("principal bombing targets"):
-  the sheet is in effect a target map of installations, drawn on a British 1:50,000 sheet (F.M.S. & S.S. Surveyor
+- On the sheet two titles are printed over each other, 新嘉坡兵力配置並軍事施設図 and 新嘉坡爆撃目標圖 ("Singapore
+  bombing-target map"); sheet no. 第二十一; dated 昭和十六年十月二日調製 富集團司令部 (2 Oct 1941, part 7). With the legend
+  heading 凡例 主爆撃目標 ("principal bombing targets") the sheet is in effect a target map of installations, drawn on a British 1:50,000 sheet (F.M.S. & S.S. Surveyor
   General, "Surveys up to November 1925").
-- JACAR: C14110769300 (cover, slip; frames 1920-1921), C14110769400 (target + 9 map parts, pp.1-10; frame numbers of
-  the parts not read). Series: Nansei, Malaya-Java 400 (12/17).
+- JACAR: C14110769300 (cover, slip; frames 1920-1921), C14110769400 (target + 9 map parts, pp.1-10; frames 1922-1930
+  for parts 1-9, from the frame list printed in the margin of part 1). Series: Nansei, Malaya-Java 400 (12/17).
 
 ## Files
-page_map.csv (all 12 pages), transcript.md (partial), positions.csv (12 rows, side C, defence_work / enemy_position).
-No events/forces/results: the sheet is undated intelligence with no unit identities read so far.
+page_map.csv (all 12 pages), transcript.md (complete), positions.csv (54 rows, side C, defence_work / enemy_position / hq /
+other; date 1941-10-02 = date of compilation). No events/forces/results/STANDS_NOTES: pre-war intelligence with no unit identities.
 
 ## Legibility and conventions
 Hand-lettered ink on a 1-bit scan of a busy contoured base; the boxed labels are legible at 220-300 dpi crops,
-small notes need 300 dpi. Uncertain: overlay title (read only from the 30-dpi triage sheet); 約五六[?]米平方; 二十[粁?];
-「エーカー」; oil-tank counts on the insets (二四/一八/一〇 [?]).
+small notes need 300 dpi. The scan is binarised (1-bit), so small vertical notes inside the hatched zones
+(Woodlands, Sembawang estate, Kallang) are illegible even at 300 dpi; they are marked [illeg]. Uncertain: 約五六[?]米平方;
+二十[粁?]; 中徑七〇[粍?] (water main); oil-tank counts on the insets (二四/一八/一〇 [?]); the gun figures 15K/25K/37.5K/45K
+(recorded as written; "K" = カノン gun, bracket = number of guns; the numbers are not consistently cm). 「エーカー」 in part 9 is
+the tail of 要塞用地七〇〇「エーカー」 (Pengerang, part 6). Pipeline diameter is 一二吋 in part 5 but 一〇吋 in part 8.
 
 ## (a) Summary
-A pre-war (Oct 1941) Japanese target and installation map of Singapore Island. What has been read shows installations,
-not formations: airfields (Seletar with hangars), barracks (several along the Woodlands road, Seletar, Bedok "atap"
-huts), an underground oil store under construction near Mandai, a 12-inch oil pipeline 1 m deep along the Woodlands
-road, 1-m barbed wire round the reservoirs, an AA site, a 1-metre searchlight with a concrete-roofed generator shelter
-on the E coast (said to light ships 20 [km?] out), the Tanah Merah magazine, unspecified fortress works E of Bedok,
-an offshore minefield zone, and the oil islands Sambu, Bukum and Sebarok. The legend lists pillbox, sandbag and
-MG positions and wire, so the unread parts (W coast, town, Keppel, Changi) probably carry beach defences.
+A Japanese intelligence and bombing-target map of Singapore Island and the S tip of Johore, compiled by 25th Army HQ
+on 2 Oct 1941 on a British 1:50,000 base (1925 survey). It shows installations, not formations: fortress zones
+(Changi, Pulau Tekong, Pengerang, Blakang Mati, the naval base, the SW corner at Pasir Laba), coast batteries with gun
+counts and a calibre figure (Changi 15K(2) and 45K(3); Tekong 37.5K(2); Pengerang 45K(2) disappearing guns; Blakang
+Mati 15K(2), 25K(4) x2; Pasir Panjang 25K(2); Labrador 15K(2) disappearing), airfields (Seletar, Tengah, Kallang -
+the civil field partly in military use, Sembawang not marked as such), HQs (Far East Command + Army; Navy + Air Force;
+naval HQ at the base), barracks (Changi with a motor-transport tent camp, Pasir Panjang European and Malay Regiment
+barracks, Johore Bahru), the naval base (dock, floating dock, magazines, mine and torpedo stores, seaplane hangar,
+submarine pool, catapult), oil tanks (Woodlands 9+3, Batu Berlayar 3 x 2,000 t, Asiatic Petroleum at Pasir Panjang,
+the oil islands), oil pipeline and Pulai water main, a boom across the E strait and minefield zones off the S and E
+coasts. Beach defences are recorded only on the S coast: pillboxes every 150 m from Pasir Panjang to Labrador firing
+SW, defence works along Pasir Panjang, wire along the Changi E coast, many pillboxes on Blakang Mati, and weak
+pillboxes at road junctions in town "to overawe the natives". The N and NW shores (where the Japanese landed on
+8-9 Feb 1942) carry no beach defences on this sheet. Also noted: Japanese residents S of the 16-mile point of the
+Johore Bahru - Kota Tinggi road were ordered out within two weeks from 17 Aug 1941; the Pasir Panjang coast is
+"muddy but landing not impossible"; Blakang Mati "suitable for landing".
 
-## (b) Comparison with our OOB / stands
-- No British formation or unit identities have been read on the sheet so far, so there is nothing yet to set against
-  units/units.csv or the 8 Feb OOB. Comparable items once read: Changi and Blakang Mati fortress zones and batteries
-  (vs C_SINGFORT, coast regiments), Tengah/Seletar/Kallang/Sembawang airfields, pillbox lines on the N and W shores
-  (vs stands S34/S36 prep = beach pillboxes and wire in the Commonwealth record and the singapore_summary Map 1).
-- The reservoir wire and the Woodlands-road pipeline bear on S53 (D Coy 2/30 "at the Pipeline").
+## (b) What it adds for the campaign map (map/campaign)
+- A 25th Army picture, four months before the assault, of the fixed defences and installations: fortress zones,
+  batteries with arcs (arrows), airfields, HQs, oil and water points. Usable as a layer of named point targets and
+  of "fortress zone" areas; positions.csv gives place descriptions for georeferencing against the HIND 1076 mosaic.
+- It shows what the Japanese believed: a S-facing fortress with the S coast defended and the N shore (Kranji -
+  Woodlands - Sembawang) open apart from the naval-base zone and the reservoir wire. That fits the choice of the NW
+  shore for the landing.
+- Strategic bombing targets (naval base, oil, airfields, HQs) for any air/logistics layer.
+
+## (c) Comparison with our OOB / stands
+- No British unit identities beyond "Malay [Regiment] barracks" and an MT unit's tents at Changi, so nothing to set
+  against units/units.csv. No clear conflict with stands.csv timings (the map predates the campaign), so no
+  STANDS_NOTES.md. Relevant context: S34/S36 preparation (beach pillboxes and wire) - the Japanese knew of the S coast
+  pillbox line but recorded none on the NW shore in Oct 1941; S53 (D Coy 2/30 "at the Pipeline") - the pipeline
+  along the Woodlands road (12-in, 1 m deep) is drawn.
+- Calibres: the 15-inch guns at Changi (Johore Battery) and Buona Vista, 9.2-inch at Tekong and Blakang Mati, 6-inch
+  at Pasir Laba, Labrador, Siloso and Pengerang (as commonly given in Commonwealth accounts; not checked here against
+  the repo sources); the map's 15K/25K/37.5K/45K do not map
+  cleanly onto these and should not be used for gun types.
 
 ## Coverage
-Transcribed: cover, slip, target, legend and all notes of part 9 (p10), the notes of part 5 (p6) in part.
-Not transcribed: parts 1-4 and 6-8 (pp.2-5, 7-9).
-
-## Progress (for continuation)
-- Last done: C14110769400 p10 (part 9) notes and legend; p6 (part 5) the clusters at Mandai, the reservoirs and Seletar.
-- Remaining: C14110769400 pp.2-5, 7-9 (parts 1-4, 6-8) and the rest of p6 (SE quarter: Paya Lebar boxes).
-  The parts overlap by about a third; p3 carries the title. Render at 220 dpi (A3 landscape pages, 3640 px wide),
-  view each part at 1400 px, then crop the boxed labels at 220-300 dpi (factor 2.6 from the 1400-px view).
-- Add rows to positions.csv (side C, kind defence_work / enemy_position, date 1941-10) and extend the transcript
-  sections "Notes, part n". Confirm the overlay title on p3.
+All 12 pages transcribed: cover, slip, target, and every legible annotation of parts 1-9 (frames 1922-1930).
+Illegible: some small vertical notes in parts 1, 2, 4 and 8 (marked [illeg]). Part 4 (Tengah/Kranji) read at view
+resolution only, without zoom crops (its notes overlap parts 5 and 7).

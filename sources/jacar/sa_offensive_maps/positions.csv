@@ -1,0 +1,26 @@
+item,ref,frame,sheet,date,time_as_written,time_malaya,side,unit_as_written,unit_en,unit_id,kind,place_as_written,place_en,position_desc,conf
+sa_offensive_maps,C14060143600,1029-1032,F,1941-12-26,,,J,,Japanese W axis,,crossing,ペラ河 タイピン,Perak River / Taiping,"Perak river crossing near Kuala Kangsar, arrow from Taiping",med
+sa_offensive_maps,C14060143600,1029-1032,F,1941-12-28,,,J,,Japanese W axis,,position,イポー,Ipoh,Ipoh town,high
+sa_offensive_maps,C14060143600,1029-1032,F,1941-12-30,,,J,,Japanese W axis (battle 30 Dec - 2 Jan),,front_line,カンパル,Kampar,"engagement symbol and arc at Kampar, 自十二月三十日至一月二日",high
+sa_offensive_maps,C14060143600,1029-1032,F,1941-12-31,,,J,,seaborne detachment,,arrow_from_to,ルムト → ウタンメラン / テロクアンソン,Lumut to Utan Melintang / Telok Anson,dashed seaborne arrow down the Perak coast; date 十二月三十[一?]日 at Lumut uncertain,low
+sa_offensive_maps,C14060143600,1029-1032,F,1942-01-07,,,J,,Japanese W axis,,position,スリム タンジョンマリム,Slim / Tanjong Malim,arrow through Slim to Tanjong Malim,high
+sa_offensive_maps,C14060143600,1029-1032,F,1942-01-11,,,J,,Japanese W axis,,position,クアラルンプール,Kuala Lumpur,Kuala Lumpur,high
+sa_offensive_maps,C14060143600,1029-1032,F,1942-01-15,,,J,,Japanese W axis,,position,ゲマス / ムアル河,Gemas / Muar River,arrow head near Gemas-Segamat; date 一月十[五?]日,med
+sa_offensive_maps,C14060143600,1029-1032,F,1942-01-15,,,J,,coastal / seaborne,,arrow_from_to,マラッカ,Malacca,dashed arrow with boats along the coast to Malacca,med
+sa_offensive_maps,C14060143600,1029-1032,F,1942-01-15,夜,,J,,Japanese W axis,,position,ムアル,Muar,"Muar town, night 15 Jan",high
+sa_offensive_maps,C14060143600,1029-1032,F,1942-01-16,,,J,,seaborne detachment,,landing,バトパハ,Batu Pahat,landing arrow from the sea W of Batu Pahat; date 一月十六日 [?],low
+sa_offensive_maps,C14060143600,1029-1032,F,1941-12-23,,,J,,Japanese E axis,,arrow_from_to,コタバル → クアラトレンガヌ,Kota Bharu to Kuala Trengganu,十二月二十三日行動開始 (movement began),high
+sa_offensive_maps,C14060143600,1029-1032,F,1941-12-31,,,J,,Japanese E axis,,position,クアンタン,Kuantan,engagement symbol at Kuantan; date 十二月[三]十一日 [?],med
+sa_offensive_maps,C14060143600,1029-1032,F,1942-01-15,,,J,,Japanese E axis,,position,エンダウ メルシン,Endau / Mersing,"two arrows down the coast to Endau, 一月十五日",med
+sa_offensive_maps,C14060143600,1029-1032,F,1942-01-15,,,J,,Japanese main axis,,objective,ジョホールバール シンガポール,Johore Bahru / Singapore,"main arrow drawn on to the Causeway, no date",med
+sa_offensive_maps,C14060143600,1053-1054,L,1942-02-07,夜,,J,,landing force (feint),,landing,ウビン島,Pulau Ubin,二月七日夜奇襲上陸ニ成功ス,high
+sa_offensive_maps,C14060143600,1053-1054,L,1942-02-09,00:[4?]0,1942-02-08 23:[1?]0,J,,W landing (3 arrows),,crossing,ジョホール水道 西岸,Johore Strait W of Kranji,three arrows across the strait between the Skudai estuary and the Kranji river; 二月九日零時[四?]十分奇襲渡過ニ成功ス,high
+sa_offensive_maps,C14060143600,1054,L,1942-02-09,22:45,21:15,J,,Causeway crossing,,crossing,ジョホールバール → ウッドランヅ,Causeway / Woodlands,二月九日二十二時四十五分强行渡過ニ成功ス,high
+sa_offensive_maps,C14060143600,1054,L,1942-02-09,19:00,17:30,J,,W force,,position,テンガー飛行場,Tengah airfield,二月九日十九時進出,high
+sa_offensive_maps,C14060143600,1054,L,1942-02-10,夕,,J,,W force,,position,ブキテマ山,Bukit Timah,"二月十日夕奪取, arrow onto hill 581",high
+sa_offensive_maps,C14060143600,1054,L,1942-02-11,早朝,,J,,W force,,position,ブキテマ,Bukit Timah village,二月十一日早朝進出; 降伏ヲ勸告ス,high
+sa_offensive_maps,C14060143600,1054,L,1942-02,,,J,,main force,,objective,フォートカンニング砲台,Fort Canning,"arrow SE from Bukit Timah to Fort Canning, undated",med
+sa_offensive_maps,C14060143600,1054,L,1942-02-15,19:50,18:20,J,,(pencil),,other,,Singapore,pencil 十五日午后七時五十分 [illeg] (surrender),low
+sa_offensive_maps,C14060143600,1051-1052,K,1942-02,,,C,ジョホール州ニ面セル沿岸 陣地及障碍物（水中及地上）照明設備,"positions, underwater and land obstacles, lights along the N coast",,defence_work,,Johore Strait shore,whole N and NW coast facing Johore,high
+sa_offensive_maps,C14060143600,1051-1052,K,1942-02,,,C,要塞砲台 (ウビン テコン ペンゲラン チャンギー ブラカンマチ ブラニ フォートカンニング),fortress batteries,,defence_work,,"Ubin, Tekong, Pengerang, Changi, Blakang Mati, Brani, Fort Canning",boxed labels,med
+sa_offensive_maps,C14060143600,1051-1052,K,1942-02,,,C,陣地 arcs,"perimeter positions round Bukit Timah, Mandai and the reservoirs",,defence_work,,Bukit Timah - Mandai - reservoirs,"heavy hachured arcs on the hills 581, 422, 327",med

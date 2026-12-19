@@ -1,13 +1,55 @@
 item,ref,frame,sheet,date,time_as_written,time_malaya,side,unit_as_written,unit_en,unit_id,kind,place_as_written,place_en,position_desc,conf
-map_sg_dispositions,C14110769400,p10,1,1941-10,,,C,探照燈（一米級）,1-m searchlight with generator in shelters,,defence_work,,Bedok - Tanah Merah,"high ground N side of coast road between Bedok Village and Tanah Merah",med
-map_sg_dispositions,C14110769400,p10,1,1941-10,,,C,要塞施設,fortress works (nature unknown),,defence_work,,Tanah Merah - Changi road,"vicinity E of Bedok toward Tanah Merah Besar",low
-map_sg_dispositions,C14110769400,p10,1,1941-10,,,C,火藥庫,ammunition magazine,,defence_work,,Tanah Merah powder magazine,"Tanah Merah powder magazine, E coast",med
-map_sg_dispositions,C14110769400,p10,1,1941-10,,,C,防禦施設,defence works,,defence_work,,Kg Siglap shore,"arrow to the shore at Kg Siglap",low
-map_sg_dispositions,C14110769400,p10,1,1941-10,,,C,兵營,barracks,,enemy_position,「アタップ」,Bedok,"atap hutted barracks near Bedok / Kalapang",low
-map_sg_dispositions,C14110769400,p10,1,1941-10,,,C,機雷敷設地帯,minefield zone,,defence_work,,offshore SE of Changi - Tanah Merah,"hatched box offshore E coast",med
-map_sg_dispositions,C14110769400,p6,1,1941-10,,,C,水源地四周ニ一米ノ有刺鐵條網,1-m barbed wire round reservoirs,,defence_work,,central reservoirs,"around MacRitchie / Peirce reservoirs",med
-map_sg_dispositions,C14110769400,p6,1,1941-10,,,C,高射砲座,AA gun site,,defence_work,,between reservoirs,"symbol between the two central reservoirs",low
-map_sg_dispositions,C14110769400,p6,1,1941-10,,,C,油地下貯所（工事中）,underground oil store under construction,,defence_work,,Mandai - Woodlands road,"W side of Woodlands road S of Mandai",med
-map_sg_dispositions,C14110769400,p6,1,1941-10,,,C,油送管 中径一二吋,12-in oil pipeline 1 m deep,,defence_work,,Woodlands road,"along Woodlands road / railway N-S",med
-map_sg_dispositions,C14110769400,p6,1,1941-10,,,C,飛行場 格納庫,Seletar airfield and hangars,,defence_work,,Seletar,"Seletar, hatched zone with buildings",high
-map_sg_dispositions,C14110769400,p6,1,1941-10,,,C,兵營,barracks,,enemy_position,,Woodlands road / Seletar,"several boxed 兵營 along Woodlands road and at Seletar",med
+map_sg_dispositions,C14110769400,1930,1,1941-10-02,,,C,探照燈（一米級）,1-m searchlight with generator in shelters,,defence_work,,Bedok - Tanah Merah,"high ground N side of coast road between Bedok Village and Tanah Merah",med
+map_sg_dispositions,C14110769400,1930,1,1941-10-02,,,C,要塞施設,fortress works (nature unknown),,defence_work,,Tanah Merah - Changi road,"vicinity E of Bedok toward Tanah Merah Besar",low
+map_sg_dispositions,C14110769400,1930,1,1941-10-02,,,C,火藥庫,ammunition magazine,,defence_work,,Tanah Merah powder magazine,"Tanah Merah powder magazine, E coast",med
+map_sg_dispositions,C14110769400,1930,1,1941-10-02,,,C,防禦施設,defence works,,defence_work,,Kg Siglap shore,"arrow to the shore at Kg Siglap",low
+map_sg_dispositions,C14110769400,1930,1,1941-10-02,,,C,兵營,barracks,,enemy_position,「アタップ」,Bedok,"atap hutted barracks near Bedok / Kalapang",low
+map_sg_dispositions,C14110769400,1930,1,1941-10-02,,,C,機雷敷設地帯,minefield zone,,defence_work,,offshore SE of Changi - Tanah Merah,"hatched box offshore E coast",med
+map_sg_dispositions,C14110769400,1926,1,1941-10-02,,,C,水源地四周ニ一米ノ有刺鐵條網,1-m barbed wire round reservoirs,,defence_work,,central reservoirs,"around MacRitchie / Peirce reservoirs",med
+map_sg_dispositions,C14110769400,1926,1,1941-10-02,,,C,高射砲座,AA gun site,,defence_work,,between reservoirs,"symbol between the two central reservoirs",low
+map_sg_dispositions,C14110769400,1926,1,1941-10-02,,,C,油地下貯所（工事中）,underground oil store under construction,,defence_work,,Mandai - Woodlands road,"W side of Woodlands road S of Mandai",med
+map_sg_dispositions,C14110769400,1926,1,1941-10-02,,,C,油送管 中径一二吋,12-in oil pipeline 1 m deep,,defence_work,,Woodlands road,"along Woodlands road / railway N-S",med
+map_sg_dispositions,C14110769400,1926,1,1941-10-02,,,C,飛行場 格納庫,Seletar airfield and hangars,,defence_work,,Seletar,"Seletar, hatched zone with buildings",high
+map_sg_dispositions,C14110769400,1926,1,1941-10-02,,,C,兵營,barracks,,enemy_position,,Woodlands road / Seletar,"several boxed 兵營 along Woodlands road and at Seletar",med
+map_sg_dispositions,C14110769400,1922,1,1941-10-02,,,C,精神病院地下ニ火藥庫アリ,powder magazine under the mental hospital,,defence_work,,Johore Bahru W (Tampoi),"Johore lunatic asylum NW of Tg Danga, Johore shore W of Johore Bahru",med
+map_sg_dispositions,C14110769400,1922,1,1941-10-02,,,C,水道鐵管暴露セル部分,"exposed water main (2 pipes, ~200 m); Pulai reservoir ~10 mi NW",,other,「プライ」水源地,Pulai,"pipeline from Pulai reservoir, Johore, exposed stretch S of Ulu Ayer Molek est.",med
+map_sg_dispositions,C14110769400,1922,1,1941-10-02,,,C,鐵道橋,railway bridge (Causeway),,defence_work,,Johore Bahru - Woodlands,Causeway across the Johore Strait,med
+map_sg_dispositions,C14110769400,1922,1,1941-10-02,,,C,輸油タンク 地下九 地上三,"oil tanks (9 underground, 3 above ground)",,defence_work,,Woodlands,Singapore end of the Causeway,med
+map_sg_dispositions,C14110769400,1922,1,1941-10-02,,,C,兵營 / 建築中,barracks (one under construction),,enemy_position,,Johore Bahru,N and E of Johore Bahru along Kota Tinggi road,low
+map_sg_dispositions,C14110769400,1923,1,1941-10-02,,,C,海軍本部,naval HQ,,hq,,Sembawang naval base,inside the hatched naval-base fortress zone,high
+map_sg_dispositions,C14110769400,1923,1,1941-10-02,,,C,泊地 ドック / 浮ドック,"anchorage, dock and floating dock",,defence_work,,Sembawang naval base,"Johore Strait off the naval base, Seletar side",high
+map_sg_dispositions,C14110769400,1923,1,1941-10-02,,,C,彈藥 貯藏所 / 浮遊機雷貯藏所[?],"ammunition store, floating-mine store [?]",,defence_work,,Sembawang naval base W,"W end of the naval base, near Woodlands",med
+map_sg_dispositions,C14110769400,1923,1,1941-10-02,,,C,要塞地帯,fortress zone (naval base and W oval),,defence_work,,Sembawang - Woodlands,hatched zones along the N shore from Woodlands to Sembawang,high
+map_sg_dispositions,C14110769400,1923,1,1941-10-02,,,C,工事中ナル大ナルモノ (砲台？),large work under construction (battery?),,defence_work,,Punggol,Punggol point,low
+map_sg_dispositions,C14110769400,1924,1,1941-10-02,,,C,防材,boom/obstacles across the E strait,,defence_work,,Johore Strait E entrance,dashed rectangles Tg Kopok - Pulau Ubin - Tg Lunchoo,med
+map_sg_dispositions,C14110769400,1924,1,1941-10-02,,,C,兵營 / 砲台 / 要塞地帯,"Pulau Tekong fortress zone: barracks, batteries",,defence_work,,Pulau Tekong,"whole island hatched; barracks N, batteries W",high
+map_sg_dispositions,C14110769400,1924,1,1941-10-02,,,C,砲台 (×2),batteries E Pulau Ubin,,defence_work,,Pulau Ubin E,"hatched zone at E end of Pulau Ubin, arrow E",med
+map_sg_dispositions,C14110769400,1925,1,1941-10-02,,,C,飛行場,Tengah airfield,,defence_work,,Tengah,airfield symbol at Tengah,high
+map_sg_dispositions,C14110769400,1925,1,1941-10-02,,,C,要塞地帯,fortress zone W coast,,defence_work,,Pasir Laba - Tg Gul,large hatched zone over the SW corner W of Jurong,med
+map_sg_dispositions,C14110769400,1927,1,1941-10-02,,,C,機雷倉庫 魚雷倉庫 水上機格納庫 倉庫,"mine store, torpedo store, seaplane hangar, stores",,defence_work,,Changi N shore,"Kg Batu Puteh / Loyang, N shore W of Changi point",med
+map_sg_dispositions,C14110769400,1927,1,1941-10-02,,,C,棧橋約一〇〇米 潜水艦用プール カタパルト,"100-m pier, submarine pool, seaplane catapult",,defence_work,,Changi N shore,"pier on N shore, Loyang",med
+map_sg_dispositions,C14110769400,1927,1,1941-10-02,,,C,砲台 15K(2),"battery 15K, 2 guns",,defence_work,,Changi,"Changi point, fire E",med
+map_sg_dispositions,C14110769400,1927,1,1941-10-02,,,C,砲台 45K(3),"battery 45K, 3 guns",,defence_work,,Changi,"Changi E, fire E",med
+map_sg_dispositions,C14110769400,1927,1,1941-10-02,,,C,兵營 天幕（自動車部隊）,barracks; tents of a motor-transport unit,,enemy_position,,Changi,"Changi cantonment, S part toward Tanah Merah Besar",med
+map_sg_dispositions,C14110769400,1927,1,1941-10-02,,,C,將校村[?],officers' quarters,,enemy_position,,Changi,two places inside Changi fortress zone,low
+map_sg_dispositions,C14110769400,1927,1,1941-10-02,,,C,鐵條網 (wavy line),wire along the E coast,,defence_work,,Changi - Tanah Merah Besar,coastal edge of the Changi fortress zone,med
+map_sg_dispositions,C14110769400,1927,1,1941-10-02,,,C,砲台 37.5K(2) / 軍用棧橋一〇〇呎,Tekong battery 37.5K 2 guns; military pier 100 ft,,defence_work,,Pulau Tekong,"S shore of Pulau Tekong, fire S",med
+map_sg_dispositions,C14110769400,1927,1,1941-10-02,,,C,要塞用地七〇〇エーカー / 隠顕砲台 45K(2),Pengerang fortress land 700 acres; disappearing battery 45K 2 guns,,defence_work,,Pengerang,"Tg Pengelih, SE Johore, fire SW",med
+map_sg_dispositions,C14110769400,1927,1,1941-10-02,,,C,機雷敷設地帯,minefield zone,,defence_work,,off Changi,offshore S of Changi,med
+map_sg_dispositions,C14110769400,1928,1,1941-10-02,,,C,汎亞細亞石油會社油槽,Asiatic Petroleum Co. oil tanks,,defence_work,,Pasir Panjang,shore near Keramat Datok,med
+map_sg_dispositions,C14110769400,1928,1,1941-10-02,,,C,防禦施設,defence works (×3),,defence_work,,Pasir Panjang,along Pasir Panjang shore,med
+map_sg_dispositions,C14110769400,1928,1,1941-10-02,,,C,此附近泥濘ナルモ上陸不可能ナラズ,muddy but landing not impossible,,other,,Pasir Panjang Village,coast at Keramat Datok / Pasir Panjang Village,med
+map_sg_dispositions,C14110769400,1928,1,1941-10-02,,,C,白人兵舎（コンクリート三階建）,"European barracks (concrete, 3 storeys)",,enemy_position,,Pasir Panjang / Alexandra,inland of Pasir Panjang Village,med
+map_sg_dispositions,C14110769400,1928,1,1941-10-02,,,C,馬来軍兵舎（アタップ葺）,Malay Regiment barracks (atap),,enemy_position,,Buona Vista / Pasir Panjang,near Buona Vista Village,med
+map_sg_dispositions,C14110769400,1928,1,1941-10-02,,,C,油槽二千屯（三基）,"oil tanks 2,000 t (3)",,defence_work,,Batu Berlayar,Batu Berlayar / Labrador,med
+map_sg_dispositions,C14110769400,1928,1,1941-10-02,,,C,トーチカ 一五〇米置キ 射線西南,"pillboxes every 150 m, firing SW",,defence_work,,Pasir Panjang - Labrador,coast road stretch Pasir Panjang to Batu Berlayar,high
+map_sg_dispositions,C14110769400,1928,1,1941-10-02,,,C,砲台 25K(2),battery 25K 2 guns,,defence_work,,Pasir Panjang ridge,"S of Pasir Panjang ridge, fire S",med
+map_sg_dispositions,C14110769400,1928,1,1941-10-02,,,C,隠顕砲台 15K(2),disappearing battery 15K 2 guns,,defence_work,,Labrador,Labrador / Keppel W,med
+map_sg_dispositions,C14110769400,1928,1,1941-10-02,,,C,機雷敷設地帯,minefield zones (2),,defence_work,,off Jurong / Keppel,offshore W and S of the SW coast,med
+map_sg_dispositions,C14110769400,1929,1,1941-10-02,,,C,民間飛行場 一部軍用,"Kallang civil airfield, part military; several military aircraft",,defence_work,,Kallang,Kallang airfield,high
+map_sg_dispositions,C14110769400,1929,1,1941-10-02,,,C,極東軍司令部並陸軍司令部,Far East Command HQ and Army HQ,,hq,,Singapore town,town centre,med
+map_sg_dispositions,C14110769400,1929,1,1941-10-02,,,C,海軍・空軍司令部,Navy and Air Force HQ,,hq,,Singapore town,"town, S of centre / Keppel side",med
+map_sg_dispositions,C14110769400,1929,1,1941-10-02,,,C,市中トーチカ,pillboxes at key traffic points in town (weak),,defence_work,,Singapore town,road junctions in town,med
+map_sg_dispositions,C14110769400,1929,1,1941-10-02,,,C,「ブラカンマチ」要塞 / トーチカ多數 / 砲台 15K(2) 25K(4) 25K(4),"Blakang Mati fortress, many pillboxes, batteries",,defence_work,,Blakang Mati,Blakang Mati island; landing suitable on its W/N shore,high
+map_sg_dispositions,C14110769400,1929,1,1941-10-02,,,C,要塞施設 内容不明,"fortress works, nature unknown",,defence_work,,Katong,Tanjong Katong shore,low
+map_sg_dispositions,C14110769400,1929,1,1941-10-02,,,C,油送管 中徑一〇吋,"oil pipeline 10 in, 1 m deep",,other,,Bukit Timah side,NW of town along the road,low
