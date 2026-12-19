@@ -7,7 +7,7 @@
   (國司支隊, orders 錦作命 signed **國司大佐 Col KOKUSHI**).
 - **Archive:** 防衛研究所, 南西 マレー・ジャワ 273, folder C14110708400 "クラン付近戦闘詳報 第５号 昭和17年1月10日～11日", 69 pp.
   JACAR items C14110708500 to C14110709900, frames **1336-1402**. Local PDFs: `cache/uploads/jacar/cr5_klang/` (14 files, 66 PDF pages).
-- **Missing:** **C14110709300 (frame 1361, one page)** is not in the download set; the mirrored page numbers jump 0606 → 0608. It held the middle of
+- **Formerly missing, now held (2026-12-19, user link):** **C14110709300 (frame 1361)**, PDF of 3 pp (1360-1362; pp.1 and 3 duplicate the neighbours). Frame 1361 is sketch 3, the left pursuit unit's combat north of Klang, 10-11 Jan, at 1:50,000: part holds on the main road while the main body envelops from the enemy's right rear and destroys it north of the Klang River (deployment 10th 16:30). See page_map.csv. Original note: the mirrored page numbers jump 0606 → 0608. It held the middle of
   the "intelligence" lesson (section 6). The folder lists 69 pp against 66 held; the other two are probably archive slips.
 - **Scope:** the battalion (less 4 Coy and one MG platoon) as the detachment's **left pursuit unit** from the Sungei Selangor crossing at Kuala
   Selangor (23:20, 9 Jan) via Kapar and Meru to Klang; the fight north of Klang (Hill 104, Kampong Sungei Pinang, Rasau) on 10 Jan; the night
@@ -71,4 +71,4 @@ hundred" casualties. The battalion assembled at Rasau at 09:00; 4 Coy was sent t
 
 ## Coverage
 
-All 66 PDF pages held were read and transcribed in full (orders, tables, citations, narrative); sketches 1-2 described. Frame 1361 (C14110709300) not held.
+All 66 PDF pages held were read and transcribed in full (orders, tables, citations, narrative); sketches 1-2 described. Frame 1361 (C14110709300) was added later from a user link and described (sketch).
