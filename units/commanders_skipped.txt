@@ -12,3 +12,16 @@ wig16	110	Captain Bowring	unit 'the forward battalion' unresolved
 wig16	155	Air Vice-Marshal Maltby	unit 'the R .A .F . and R .A .A .F. units' unresolved
 wig16	697	Lieut-Colonel Varley	unit 'the brigade' unresolved
 wig17	344	Brigadier Callaghan	unit 'the 8th Division' unresolved
+maltby	1022	Mr. Duff Cooper	unit 'War Council, Malaya' unresolved
+maltby	1206	Air Vice Maishal P. C. Maltby	unit 'A.H.Q.' unresolved
+maltby	1308	General Sir Archibald Wavell	unit 'Supreme Allied Command, South West Pacific' unresolved
+maltby	1315	Major General Brereton	unit 'Abdair' unresolved
+maltby	1513	Group Captain G. E. Nicholetts	unit 'Group Captain, Operations, A.H.Q.' unresolved
+maltby	1514	Air Commodore W.E. Staton	unit 'S.A.S.O.' unresolved
+maltby	1609	Air Vice Marshal Maltby	unit 'Westgroup' unresolved
+maltby	1761	Group Captain McCauley	unit 'P.II' unresolved
+maltby	1778	Air Commodore H. J. F. Hunter	unit 'No. 225 Group' unresolved
+maltby	1876	Air Vice-Marshal P. C. Maltby	unit 'Westgroup' unresolved
+bp	89	Air Vice-Marshal Pulford	unit 'Far East air command' unresolved
+bp	1209	Mr. Duff Cooper	unit 'War Council' unresolved
+perc	923	Air Vice-Marshal Pulford	unit 'Far East air command' unresolved

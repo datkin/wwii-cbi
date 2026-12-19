@@ -1,20 +1,21 @@
 # OOB and unit-normalisation report
 
-Generated 2026-12-19 from 42 landed batches (bpo01, jma01, jma02, jma03, kir01, kir02, kir03, kir04, kir05, kir06, kir07, kir08, per01, per02, per03, per04, per05, per06, pra01, pra02, pra03, pra04, pra05, pra06, pra07, pra08, wgm01, wgm02, wgm03, wgm04, wgm05, wgm06, wgm07, wgm08, wgm09, wgm10, wgm11, wgm12, jmb01, jmb02, supp01, fix01); 10577 records; 317 units (209 Commonwealth, 108 Japanese). Rebuild: `python3 units/rebuild.py`.
+Generated 2026-12-19 from 57 landed batches (bpo01, jma01, jma02, jma03, kir01, kir02, kir03, kir04, kir05, kir06, kir07, kir08, per01, per02, per03, per04, per05, per06, pra01, pra02, pra03, pra04, pra05, pra06, pra07, pra08, wgm01, wgm02, wgm03, wgm04, wgm05, wgm06, wgm07, wgm08, wgm09, wgm10, wgm11, wgm12, jmb01, jmb02, supp01, fix01, mal01, mal02, mal03, mal04, mal05, bpp1_01, bpp1_02, bpp3_01, bpp3_02, percp1_01, percp1_02, percp1_03, percp4_01, percp4_02, percp4_03); 11747 records; 317 units (209 Commonwealth, 108 Japanese). Rebuild: `python3 units/rebuild.py`.
 
 ## 1. Coverage of unit names
 
-13139 non-empty unit-name occurrences. **Resolved to a unit: 9207 (70.1%)**; generic side-level 843 (6.4%); anaphoric 1059 (8.1%); not a unit 915 (7.0%); unresolved 1115 (8.5%). Of the names that could in principle resolve (resolved + unresolved), **89.2%** do.
+14054 non-empty unit-name occurrences. **Resolved to a unit: 9685 (68.9%)**; generic side-level 850 (6.0%); anaphoric 1065 (7.6%); not a unit 1056 (7.5%); unresolved 1398 (9.9%). Of the names that could in principle resolve (resolved + unresolved), **87.4%** do.
 
 By source (occurrences):
 
 | src | names | resolved | generic | anaphoric | not a unit | unresolved | resolved of resolvable |
 |---|---:|---:|---:|---:|---:|---:|---:|
-| bp | 144 | 47.2% | 16.0% | 6.2% | 26.4% | 4.2% | 91.9% |
+| bp | 202 | 52.5% | 11.9% | 4.5% | 21.3% | 9.9% | 84.1% |
 | jm107 | 872 | 67.9% | 0.2% | 1.9% | 29.9% | 0.0% | 100.0% |
 | jm54 | 1440 | 73.1% | 6.0% | 9.4% | 2.6% | 9.0% | 89.0% |
 | kirby1 | 2907 | 75.4% | 5.2% | 7.0% | 6.5% | 6.0% | 92.6% |
-| perc | 1530 | 61.9% | 9.8% | 11.2% | 9.0% | 8.1% | 88.4% |
+| maltby | 426 | 34.5% | 1.2% | 0.5% | 28.4% | 35.4% | 49.3% |
+| perc | 1961 | 63.2% | 7.7% | 9.0% | 7.8% | 12.3% | 83.7% |
 | prasad | 3251 | 73.2% | 8.1% | 8.1% | 3.2% | 7.4% | 90.9% |
 | wig07 | 172 | 73.3% | 1.2% | 5.2% | 10.5% | 9.9% | 88.1% |
 | wig08 | 200 | 66.5% | 3.5% | 9.5% | 12.5% | 8.0% | 89.3% |
@@ -32,11 +33,12 @@ By record type (records whose primary unit names all resolve / records with a pr
 
 | src | cmd | dem | eng | eq | loss | mv | oob | ord | pos | ud | x | all |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
-| bp | 100.0% (1) | 66.7% (3) | 69.2% (13) | 0.0% (1) | 50.0% (6) | 57.1% (42) | 30.0% (10) | 100.0% (12) | 82.6% (23) | 28.6% (7) | - | 63.6% (118) |
+| bp | 71.4% (7) | 66.7% (3) | 69.2% (13) | 0.0% (1) | 50.0% (6) | 54.0% (50) | 30.0% (10) | 86.7% (15) | 81.5% (27) | 78.3% (23) | 40.0% (10) | 64.2% (165) |
 | jm107 | 100.0% (4) | - | 0.0% (8) | 0.0% (9) | 0.0% (1) | 43.9% (82) | 59.3% (258) | 73.4% (128) | 47.8% (67) | 50.0% (4) | 50.0% (20) | 57.0% (581) |
 | jm54 | 66.7% (3) | 95.5% (22) | 56.5% (69) | 0.0% (2) | 64.0% (25) | 76.9% (208) | 72.9% (236) | 63.6% (272) | 87.2% (141) | 77.8% (27) | 100.0% (4) | 72.4% (1009) |
 | kirby1 | 83.9% (31) | 45.7% (35) | 67.0% (182) | 53.3% (30) | 70.1% (67) | 69.1% (314) | 71.4% (304) | 80.2% (529) | 83.2% (369) | 75.9% (79) | 100.0% (18) | 75.1% (1958) |
-| perc | 95.8% (24) | 55.6% (9) | 58.6% (133) | 11.8% (17) | 61.3% (62) | 56.2% (185) | 62.5% (136) | 73.7% (213) | 70.6% (252) | 55.6% (63) | 66.7% (3) | 64.4% (1097) |
+| maltby | 28.6% (14) | 33.3% (3) | 0.0% (6) | 35.7% (14) | 0.0% (1) | 48.2% (56) | 0.0% (16) | 50.0% (44) | 40.3% (67) | 45.2% (62) | 36.7% (49) | 39.8% (332) |
+| perc | 92.9% (28) | 55.6% (9) | 58.6% (133) | 11.8% (17) | 61.3% (62) | 57.1% (203) | 55.5% (263) | 73.5% (257) | 67.4% (291) | 54.2% (72) | 33.3% (12) | 62.3% (1347) |
 | prasad | 73.1% (26) | 59.3% (27) | 62.9% (267) | 57.1% (7) | 70.0% (110) | 81.6% (510) | 80.3% (269) | 82.8% (471) | 88.8% (678) | 71.9% (64) | 57.1% (7) | 80.4% (2436) |
 | wig07 | - | - | 50.0% (2) | 0.0% (9) | 0.0% (1) | 30.0% (10) | 86.0% (43) | 72.2% (18) | 87.5% (24) | 60.0% (15) | - | 68.9% (122) |
 | wig08 | 100.0% (1) | 60.0% (5) | 35.7% (14) | 21.4% (14) | 50.0% (4) | 58.6% (29) | 60.0% (20) | 65.5% (29) | 85.2% (27) | 100.0% (2) | - | 60.0% (145) |
@@ -49,7 +51,7 @@ By record type (records whose primary unit names all resolve / records with a pr
 | wig15 | 100.0% (3) | 0.0% (1) | 13.8% (29) | 0.0% (5) | 35.7% (28) | 40.7% (27) | 90.0% (10) | 44.7% (47) | 72.9% (48) | 66.7% (12) | 50.0% (8) | 48.2% (218) |
 | wig16 | 40.0% (5) | 0.0% (1) | 40.0% (40) | 60.0% (5) | 57.1% (14) | 48.9% (47) | 73.0% (37) | 72.7% (88) | 68.5% (73) | 72.7% (22) | 100.0% (2) | 63.2% (334) |
 | wig17 | 0.0% (1) | - | 55.6% (9) | - | 38.5% (13) | 50.0% (10) | 100.0% (3) | 66.7% (15) | 66.7% (12) | - | - | 57.1% (63) |
-| **all** | 78.4% (139) | 62.8% (113) | 55.8% (917) | 27.3% (110) | 58.8% (391) | 68.8% (1614) | 70.5% (1506) | 75.3% (2106) | 81.0% (1944) | 66.7% (351) | 68.9% (74) | 70.9% (9265) |
+| **all** | 73.6% (163) | 62.1% (116) | 55.5% (923) | 28.2% (124) | 58.7% (392) | 68.0% (1696) | 68.0% (1649) | 74.7% (2197) | 79.0% (2054) | 64.4% (438) | 52.8% (142) | 69.4% (9894) |
 
 ## 2. Units added this round
 
@@ -63,12 +65,17 @@ By record type (records whose primary unit names all resolve / records with a pr
 
 | n | name | first seen |
 |---:|---|---|
+| 50 | A.H.Q. | maltby:309 |
 | 42 | the battalion | kirby1:3661 |
+| 12 | G.H.Q. | maltby:232 |
 | 11 | his headquarters | kirby1:4839 |
 | 11 | D Company | prasad:3165 |
 | 10 | one company | kirby1:5723 |
+| 10 | 11 Indian Div | perc:4287 |
 | 9 | The battalion | kirby1:5335 |
+| 9 | A I.F. Malaya | perc:4280 |
 | 7 | B Company | prasad:3399 |
+| 7 | 9 Indian Div. | perc:4287 |
 | 6 | this party | kirby1:4825 |
 | 6 | the forward troops | perc:1710 |
 | 5 | the main force | jm54:218 |
@@ -77,6 +84,9 @@ By record type (records whose primary unit names all resolve / records with a pr
 | 5 | the station and squadron maintenance staff | kirby1:3376 |
 | 5 | this detachment | kirby1:4838 |
 | 5 | a field battery | kirby1:5182 |
+| 5 | Matador | bp:440 |
+| 5 | MATADOR | perc:303 |
+| 5 | 22 Ind. Inf Bde. | perc:4294 |
 | 4 | The secondary landing forces | jm54:233 |
 | 4 | an anti-tank battery | kirby1:3854 |
 | 4 | The column | kirby1:5348 |
@@ -88,28 +98,22 @@ By record type (records whose primary unit names all resolve / records with a pr
 | 4 | Okey's company | wig13:513 |
 | 4 | the 6th/15th Indian Brigade | wig14:323 |
 | 4 | the 1st Malay a Brigade | wig17:141 |
+| 4 | radar station | maltby:420 |
+| 4 | C.-in-C. Far East | perc:111 |
+| 4 | one Infantry battalion | perc:264 |
+| 4 | 2 Malaya Inf Bde. | perc:4270 |
+| 4 | 22 A.I F. Bde. | perc:4285 |
+| 4 | 27 A I.F. Bde. | perc:4285 |
 | 3 | 3 Infantry battalions | jm54:245 |
-| 3 | Units landing on the enemy coast | jm54:1188 |
-| 3 | two field batteries | kirby1:4881 |
-| 3 | The party | perc:1675 |
-| 3 | cyclists | perc:2396 |
-| 3 | A Company | prasad:3157 |
-| 3 | Infantry Brigade still on the ground | prasad:3576 |
-| 3 | Sir Shenton Thomas | prasad:3925 |
-| 3 | A force of some 5,500 men | wig07:360 |
-| 3 | The train party | wig08:84 |
-| 3 | The spearhead of the attack | wig10:628 |
-| 3 | "B" Company | wig11:378 |
-| 3 | Melville's company | wig11:533 |
-| 3 | gunners under Lieutenant McLeod | wig12:62 |
-| 3 | A troop of the gunners | wig12:135 |
 
-(853 distinct unresolved names, 1115 occurrences; the full list: `python3 units/resolve.py <batches> --all`.)
+(1010 distinct unresolved names, 1398 occurrences; the full list: `python3 units/resolve.py <batches> --all`.)
 
 ## 4. OOB conflicts
 
-32 conflicts in `units/oob_conflicts.csv`: 16 where a dated `oob` record contradicts the parent in force (a real reorganisation or a mis-coded record), 16 where the 8 Feb 1942 reconstruction disagrees with the state built from the records. Examples:
+33 conflicts in `units/oob_conflicts.csv`: 17 where a dated `oob` record contradicts the parent in force (a real reorganisation or a mis-coded record), 16 where the 8 Feb 1942 reconstruction disagrees with the state built from the records. Examples:
 
+- C_FMSVF: C_LOC (kirby/app10_oob.md (H.Q. F.M.S.V.F. under L. of C. Area)) vs C_IIICORPS (perc:531) on 1941-12-08: oob record changes the Dec-1941 parent
+- C_2_12FF: C_22BDE (kirby/app10_oob.md) vs C_8BDE (perc:4278) on 1941-12-08: oob record changes the Dec-1941 parent
 - C_12BDE: C_MALAYA (kirby/app10_oob.md) vs C_11DIV (kirby1:4116) on 1941-12-18: oob record changes the Dec-1941 parent
 - J_15ENG: J_25ARMY (kirby/app15.md) vs J_11INF (jm54:779) on 1941-12-26: oob record changes the Dec-1941 parent
 - J_5FA: J_5DIV (kirby/app15.md) vs J_11INF (jm54:779) on 1941-12-26: oob record changes the Dec-1941 parent
@@ -118,10 +122,8 @@ By record type (records whose primary unit names all resolve / records with a pr
 - C_EASTFORCE: C_MALAYA (gold perc 2174) vs C_IIICORPS (wig11:192) on 1942-01-09: oob record changes the Dec-1941 parent
 - C_22AUSBDE: C_8AUSDIV (kirby/app10_oob.md) vs C_IIICORPS (perc:2172) on 1942-01-10: oob record changes the Dec-1941 parent
 - C_FMSVF_AC: C_FMSVF (gold prasad 4652) vs C_28BDE (prasad:4932) on 1942-01-14: oob record changes the Dec-1941 parent
-- C_FMSVF: C_LOC (kirby/app10_oob.md (H.Q. F.M.S.V.F. under L. of C. Area)) vs C_28BDE (prasad:4932) on 1942-01-14: oob record changes the Dec-1941 parent
 - C_53BDE: C_18DIV (gold kirby 4974-4982) vs C_11DIV (perc:2520) on 1942-01-21: oob record changes the Dec-1941 parent; EXPLAINED: kirby1:5385 puts 53 Bde under 11th Div only for the counter-attack ('would revert' to 18th Div): temporary under_command, not a change of parent
 - C_3_16PJB: C_15BDE (kirby/app10_oob.md) vs C_53BDE (prasad:5308) on 1942-01-24: oob record changes the Dec-1941 parent
-- C_2_29AIF: C_27AUSBDE (kirby/app10_oob.md) vs C_12BDE (kirby1:6682) on 1942-02-10: oob record changes the Dec-1941 parent
 
 Reference-vs-reference disagreements, found while seeding (not in the CSV):
 
@@ -194,7 +196,7 @@ Criteria: fewer than 5 mentions, no establishment strength, no commander row, no
 | `J_UNODET` | Uno Detachment, 15th Army (3 inf bns of 55th Div, 1 arty coy | no strength; no commander; no reported strength |
 | `J_25SIG` | 25th Army Signal Unit | no strength; no commander; no reported strength |
 
-Commonwealth battalion/regiment-level units never named in the landed batches (13): `C_2SSVFBDE`, `C_NORFOLKS`, `C_9NF`, `C_118FD`, `C_148FD`, `C_9COAST`, `C_16DEF`, `C_3AA`, `C_1HAA`, `C_2HAA`, `C_3LAA`, `C_1AAIA`, `C_5SL`
+Commonwealth battalion/regiment-level units never named in the landed batches (7): `C_2SSVFBDE`, `C_NORFOLKS`, `C_9NF`, `C_118FD`, `C_148FD`, `C_2HAA`, `C_1AAIA`
 
 Known data gaps: Japanese battalions below regiment are not separate units (only the III/11, III/4 Gds, I/II/III 4 Gds ids of the prototype); Japanese tank-regiment company numbers, Guards Division regiment commanders other than Kirby's names, and all brigade/regiment strengths after 8 Dec are not in the sources read; Japanese engineer, bridging, mortar, anti-tank and L-of-C units are lumped (J_BRIDGE, J_MORTAR, J_ATKCOY, J_LOCTPS) because JM-54 numbers them only in tabulations.
 

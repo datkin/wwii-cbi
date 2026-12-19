@@ -167,3 +167,39 @@ unit_id,date,men,off,ors,all,fmen,guns,tanks,pct,strw,kind,basis,src,conf,note,u
 ,1942-02-12,60,,,,,,,,,reported,approx,wig16:751,m,in the vicinity of the ridge; nq=approx,O ' Brien' s men
 ,,9000,,,,,,,,,reported,reported,jm107:92,m,"'a force of approximately 9,000'; nq=approx",A large number of ground troops
 ,,20000,,,,,,,,,reported,reported,jm107:92,m,"'20,000'; nq=approx",A large number of ground troops
+,1941-12-08,,,,,,,,,six Hudsons remaining,after_loss,stated,maltby:838,m,,Hudsons at Kota Bahru
+,1941-12-08,,,,,,,,,some 8 transports covered by one cruiser and several destroyers,reported,approx,maltby:841,m,,Japanese landing force
+,1941-12-08,,,,,,,,,"about 60 aircraft, mainly fighters",reported,approx,maltby:886,h,,Japanese aircraft
+,1941-12-10,,,,,,,,,"daily average of over 120 aircraft on 8th, 9th and 10th December",reported,estimated,maltby:1014,h,mostly against R.A.F. aerodromes; day-range 8-10 Dec,Japanese aircraft
+,1941-12-10,,,,,,,,,over 100 aircraft,reported,estimated,maltby:1016,h,,Japanese aircraft
+,1941-12-10,,,,,,,,,at least 280 aircraft,reported,estimated,maltby:1016,h,,Japanese aircraft
+,1941-12-24,,,,,,,,,15 serviceable,reported,stated,maltby:1148,m,,Two Dutch Glenn Martin Squadrons
+,1941-12-24,,,,,,,,,6 serviceable,reported,stated,maltby:1148,m,,One Flight Wirraways
+,1941-12-24,,,,,,,,,5 serviceable,reported,stated,maltby:1150,m,,One Flight Albacores
+,1941-12-24,,,,,,,,,9 serviceable Buffaloes,reported,stated,maltby:1152,m,,Dutch Squadron
+,,,,,,,,,,5 Blenheim I serviceable,reported,stated,maltby:1283,h,reorganised at Kallang; failed to intercept night raids,No. 27 (NF) Squadron
+,1942-01-18,,,,,,,,,estimated 150 fighters and 250 bombers,reported,estimated,maltby:1329,h,,Japanese air forces in Malaya
+,1942-01-19,,,,,,,,,some twenty fighters,reported,approx,maltby:1376,h,,Japanese fighters
+,1942-01-28,,,,,,,,,average daily serviceability 16 from 21 to 28 January,reported,stated,maltby:1468,h,,Hurricanes
+,1942-01-28,,,,,,,,,"17 destroyed, 2 repairable at unit, 7 repairable at depot, 21 available + 4 in 24 hours",reported,stated,maltby:1468,h,,51 crated Hurricanes
+,1942-01-29,,,,,,,,,20 available on 29th and 30th January,reported,stated,maltby:1473,h,,Hurricanes
+,1942-01-30,,,,,,,,,all remaining Buffaloes concentrated in No. 453 (F) Squadron,after_loss,stated,maltby:1475,m,,Buffaloes
+,1942-01-31,,,,,,,,,3 Swordfish,reported,stated,maltby:1508,h,under Army control for coast defence spotting,aircraft left in Singapore apart from fighters
+,1942-01-31,,,,,,,,,8 Hurricanes of No. 232(F) Squadron and 6 Buffaloes taken over by No. 453 (F) Squadron,reported,stated,maltby:1567,h,,fighter strength of Singapore
+,,,,,,,,,,average daily strength of 10 aircraft maintained from Sumatra,reported,stated,maltby:1569,h,,Hurricanes at Singapore
+,1942-01-30,,,,,,,,,16 Hudson II,reported,stated,maltby:1780,m,strength table of bomber squadrons in Sumatra scrambled in seg; read from layout,"No. i Squadron, R A.A.F."
+,1942-02-01,,,,,,,,,about 50 Hurricanes available when Group formed,reported,approx,maltby:1836,m,,Hurricanes of No. 226 (F) Group
+,1941-11-22,,,,,,,,,12 Vildebeestes serviceable,reported,stated,maltby:3086,m,,No. 36(TB) Squadron
+,1941-11-22,,,,,,,,,15 Vildebeestes serviceable,reported,stated,maltby:3087,m,,No. 100(TB) Squadron
+,1941-11-22,,,,,,,,,3 Catalinas serviceable,reported,stated,maltby:3088,m,,No. 205 (GR) Squadron
+,1941-11-22,,,,,,,,,2 Buffaloes serviceable,reported,stated,maltby:3089,m,,P R Flight
+,1941-11-22,,,,,,,,,8 Hudson II serviceable,reported,stated,maltby:3091,m,,"No. 8(GR) Squadron, R A A F"
+,1941-11-22,,,,,,,,,"5 Sharks, 5 Swordfish, 2 Blenheim I",reported,stated,maltby:3096,m,,No. 4 A A C U
+,1941-11-22,,,,,,,,,7 Hudson II serviceable,reported,stated,maltby:3103,m,,"No. 1(GR) Squadron, R A A F"
+,1941-11-22,,,,,,,,,10 Blenheim I serviceable,reported,stated,maltby:3110,m,,No. 27(NF) Squadron
+,1941-11-22,,,,,,,,,maintenance unit,reported,stated,maltby:3119,m,,No. 151 MU
+,1941-11-22,,,,,,,,,maintenance unit,reported,stated,maltby:3120,m,,No. 152 M U
+,1941-11-22,,,,,,,,,maintenance unit,reported,stated,maltby:3121,m,,No. 153 M.U.
+,1941-11-22,,,,,,,,,maintenance unit,reported,stated,maltby:3122,m,,No. 81 R. & S U
+,1941-12-08,,70,,,,,,,,reported,stated,perc:167,m,'less than 70 officers' incl. HQs of the Services; about a Corps HQ war establis; nq=at_most,Headquarters Malay Command
+,1941-12-08,,,,,,60,,,,reported,stated,perc:413,h,"60 of 104 authorised: two 4.5 in., thirty-eight 3.7 in., twenty 3 in.; majority ",Heavy Anti-Aircraft

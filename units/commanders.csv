@@ -40,6 +40,7 @@ C_23FDCOY,the Commander,1941-12-11,1941-12-11,wounded,prasad:3054,h,"by Japanese
 C_23FDCOY,the officer commanding 23rd Field Company S. & M.,1941-12-11,1941-12-11,killed,kirby1:3668,h,,23rd Field Company S. & M.
 C_27AUSBDE,Brig D. S. Maxwell,1941-12-07,,in_command,kirby/app10_oob.md (7 Dec 1941),h,stated as commanding at the chart date,
 C_27AUSBDE,Brig D. S. Maxwell,1942-02-08,,in_command,reconstructed/oob_1942-02-08.csv,h,stated as commanding at the chart date,
+C_27AUSBDE,Lt.-Col. Maxwell,,,assumed,perc:507,h,appointed to command as brigade commander medically prevented from accompanying; date not given,27 Australian Infantry Brigade
 C_28BDE,Brig W. St. J. Carpendale,1941-12-07,1941-12-23,in_command,kirby/app10_oob.md (7 Dec 1941),h,stated as commanding at the chart date,
 C_28BDE,Brigadier Carpendale,1941-12-14,1941-12-23,assumed,kirby1:3863,h,'had reverted to the command',28th Brigade
 C_28BDE,Lieut Colonel Selby,1941-12-23,,assumed,wig09:300,h,appointed,28th Brigade
@@ -114,15 +115,19 @@ C_ASRB,Maj A. E. Saggers,1942-02-08,,in_command,reconstructed/oob_1942-02-08.csv
 C_ASRB,Major Saggers,,,assumed,wig14:541,h,command given; date not given,the Special Reserve Battalion
 C_COASTAL,Brigadier Moorhead,1942-01-05,,assumed,kirby1:4734,m,"unit from CMD_FIX (record's u empty/unresolved); whole coastal area including Kuala Selangor, Batang Berjuntai, Rawang and Kapar",the coastal area
 C_DALFORCE,Lt-Col J. D. Dalley,1942-02-08,,in_command,reconstructed/oob_1942-02-08.csv,h,stated as commanding at the chart date,
+C_EASTFLEET,Admiral Sir Tom Phillips,1941-12-02,1941-12-10,assumed,perc:906,h,,Eastern Fleet
 C_EASTFLEET,Admiral Sir Tom Phillips,1941-12-03,1941-12-10,assumed,jm107:89,h,,the Eastern Fleet
+C_EASTFLEET,Admiral Sir Tom Phillips,1941-12-06,1941-12-10,assumed,bp:1200,h,replaced Admiral Sir Geoffrey Layton on 6 Dec,Eastern Fleet
 C_EASTFLEET,"The Commander-in-Chief, Eastern Fleet",1941-12-10,1941-12-10,killed,perc:1229,h,'was lost',Eastern Fleet
 C_EASTFLEET,Vice-Admiral Layton,1941-12-10,,assumed,wig08:219,h,,the Eastern Fleet
 C_EASTFLEET,Admiral Sir Tom Phillips,,,assumed,bp:914,h,'was taking over from Sir Geoffrey Layton as Commander-in-Chief'; date not given,Eastern Fleet
 C_EASTFLEET,Vice-Admiral Sir Geoffrey Layton,,,assumed,perc:1229,h,succeeded the lost Commander-in-Chief; date not given,Eastern Fleet
 C_EASTFORCE,Taylor,1942-01-19,,assumed,wig13:32,h,'to be commanded by Taylor',Eastforce
 C_FEC,Lt.-Gen. Sir Henry Pownall,1941-12-23,,assumed,perc:1755,h,arrived to succeed Air Chief Marshal Sir Robert Brooke Popham,Commander-in-Chief Far East
+C_FEC,Air Chief Marshal Sir Robert Brooke Popham,1941-12-27,1941-12-27,relieved,maltby:1197,h,,Far East Command
 C_FEC,Air Chief Marshal Sir Robert Brooke-Popham,1941-12-27,1941-12-27,relieved,prasad:3923,m,unit from CMD_FIX (record's u empty/unresolved),"Gommander-in-Chief, Far East"
 C_FEC,Lieut.-General Sir Henry Pownall,1941-12-27,,assumed,kirby1:4239,m,unit from CMD_FIX (record's u empty/unresolved); took over from Air Chief Marshal Sir Robert Brooke-Popham four days after 23rd December,the Far East
+C_FEC,Air Chief Marshal Sir Robert Brooke-Popham,,,assumed,maltby:91,h,"appointed Commander-in-Chief, Far East, November 1941 [sic: 1940]; date not given; ended by an undated relieved event",Far East Command
 C_IIICORPS,Lt-Gen Sir Lewis Heath,1941-12-07,,in_command,kirby/app10_oob.md (7 Dec 1941),h,stated as commanding at the chart date,
 C_IIICORPS,Heath,1942-01-14,,assumed,prasad:4796,m,unit from CMD_FIX (record's u empty/unresolved),south and east Johore
 C_KROHCOL,Heath,1941-12-12,1941-12-14,assumed,kirby1:3812,h,took over direct command of Krohcol and responsibility for the Kroh—Baling road,Krohcol
@@ -133,7 +138,9 @@ C_LOC,Brig R. G. Moir,1941-12-07,1942-01-05,in_command,kirby/app10_oob.md (7 Dec
 C_LOC,Brigadier Moir,1942-01-05,1942-01-05,relieved,kirby1:4730,m,unit from CMD_FIX (record's u empty/unresolved),Brigadier Moir's force
 C_MALAYA,Lt-Gen A. E. Percival,1941-12-07,,in_command,kirby/app10_oob.md (7 Dec 1941),h,stated as commanding at the chart date,
 C_MALAYA,General Percival,1942-01-31,,assumed,kirby1:6176,m,unit from CMD_FIX (record's u empty/unresolved); operational command; gist read as 31st,all troops on the island
+C_MALAYA,Lieutenant-General Percival,,,assumed,bp:89,h,date 1941-05-16; from Bond; date not given,Malaya Command
 C_MALAYA,"the G.O.C., Malaya",,,assumed,perc:3145,m,"unit from CMD_FIX (record's u empty/unresolved); duties passed from the Commander, Singapore Fortress to the G.O.C., Malaya; date not given",Martial Law Administrator
+C_NORGROUP,Wing Commander R. G. Forbes,1941-11-24,,assumed,maltby:686,h,in absence of Commander designate Group Captain A. G. Bishop in South China,Headquarters Norgroup
 C_NORTHAREA,Lt-Gen Sir Lewis Heath,1942-02-08,1942-02-11,in_command,reconstructed/oob_1942-02-08.csv,h,stated as commanding at the chart date,
 C_NORTHAREA,III Indian Corps,1942-02-11,,assumed,prasad:6309,h,took over command of all troops as far left as the Bukit Timah Road inclusive,the Northern Area
 C_PENANG,Brig C. A. Lyon,1941-12-07,,in_command,kirby/app10_oob.md (7 Dec 1941),h,stated as commanding at the chart date,

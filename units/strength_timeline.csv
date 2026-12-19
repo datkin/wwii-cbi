@@ -147,9 +147,46 @@ C_BRITBN,1942-02-11,400,,,,,,,,,reported,approx,wig16:389,h,nq=approx,the Punjab
 C_CMDRESERVE,,,,,,,,,,One Brigade Group,reported,stated,perc:2335,h,,Command Reserve
 C_DALFORCE,,2000,,,,,,,,,establishment,stated,reconstructed/oob_1942-02-08.csv,m,"units.csv est_men/est_tanks: 'initial 2,000 planned'; companies attached to Area commands",
 C_EASTFORCE,,,,,,,,,,One Brigade Group at full strength,reported,approx,perc:2330,h,,Eastforce
+C_FLTSQN,,,,,,,,,,establishment raised from 4 I.E. Singapore III to 6 I.E. Catalinas; no additional crews,reported,stated,maltby:455,h,,No. 205 Squadron
+C_FLTSQN,1941-11-22,,,,,,,,,10 Buffaloes serviceable,reported,stated,maltby:3092,m,,"No. 21(F) Squadron, R A A F"
+C_FLTSQN,1941-11-22,,,,,,,,,12 Buffaloes serviceable,reported,stated,maltby:3093,m,,No. 453 (F) Squadron
+C_FLTSQN,1941-11-22,,,,,,,,,17 Blenheim IV serviceable,reported,stated,maltby:3095,m,,No. 34(B) Squadron
+C_FLTSQN,1941-11-22,,,,,,,,,12 Buffaloes serviceable,reported,stated,maltby:3098,m,,No. 243(F) Squadron
+C_FLTSQN,1941-11-22,,,,,,,,,9 Buffaloes serviceable,reported,stated,maltby:3099,m,,No. 488(F) Squadron
+C_FLTSQN,1941-11-22,,,,,,,,,7 Blenheim I serviceable (from Rangoon for armament practice camp),reported,stated,maltby:3105,m,,No. 60(B) Squadron
+C_FLTSQN,1941-11-22,,,,,,,,,10 Blenheim I serviceable,reported,stated,maltby:3108,m,,No. 62(B) Squadron
+C_FLTSQN,1941-12-07,,,,,,,,,"11 Blenheim I (B) aircraft (Appendix J, 7 Dec)",reported,stated,bp:1645,m,Appendix J dispositions; names from OCR-scrambled table read from layout; aircra,No. 62 Squadron
+C_FLTSQN,1941-12-07,,,,,,,,,"12 Buffalo aircraft (Appendix J, 7 Dec)",reported,stated,bp:1645,m,Appendix J dispositions; names from OCR-scrambled table read from layout; Royal ,No. 21 Squadron
+C_FLTSQN,1941-12-07,,,,,,,,,"12 Blenheim I (F) aircraft (Appendix J, 7 Dec)",reported,stated,bp:1645,m,Appendix J dispositions; names from OCR-scrambled table read from layout,No. 27 Squadron
+C_FLTSQN,1941-12-07,,,,,,,,,"12 Hudson aircraft (Appendix J, 7 Dec)",reported,stated,bp:1645,m,Appendix J dispositions; names from OCR-scrambled table read from layout; Royal ,No. 1 Squadron
+C_FLTSQN,1941-12-07,,,,,,,,,"6 Vildebeeste aircraft (Appendix J, 7 Dec)",reported,stated,bp:1645,m,Appendix J dispositions; names from OCR-scrambled table read from layout,No. 36 Squadron
+C_FLTSQN,1941-12-07,,,,,,,,,"6 Vildebeeste aircraft (Appendix J, 7 Dec)",reported,stated,bp:1645,m,Appendix J dispositions; names from OCR-scrambled table read from layout,No. 100 Squadron
+C_FLTSQN,1941-12-07,,,,,,,,,"8 Blenheim I (B) aircraft (Appendix J, 7 Dec)",reported,stated,bp:1645,m,Appendix J dispositions; names from OCR-scrambled table read from layout,No. 60 Squadron
+C_FLTSQN,1941-12-07,,,,,,,,,"8 Hudson aircraft (Appendix J, 7 Dec)",reported,stated,bp:1645,m,Appendix J dispositions; names from OCR-scrambled table read from layout; Royal ,No. 8 Squadron
+C_FLTSQN,1941-12-07,,,,,,,,,"6 Vildebeeste aircraft (Appendix J, 7 Dec)",reported,stated,bp:1645,m,Appendix J dispositions; names from OCR-scrambled table read from layout,No. 36 Squadron
+C_FLTSQN,1941-12-07,,,,,,,,,"16 Blenheim IV aircraft (Appendix J, 7 Dec)",reported,stated,bp:1645,m,Appendix J dispositions; names from OCR-scrambled table read from layout,No. 34 Squadron
+C_FLTSQN,1941-12-07,,,,,,,,,"32 Buffalo aircraft (Appendix J, 7 Dec)",reported,stated,bp:1645,m,Appendix J dispositions; names from OCR-scrambled table read from layout,No. 243 and 488 Squadron
+C_FLTSQN,1941-12-07,,,,,,,,,"4 Hudson aircraft (Appendix J, 7 Dec)",reported,stated,bp:1645,m,Appendix J dispositions; names from OCR-scrambled table read from layout; Royal ,No. 8 Squadron
+C_FLTSQN,1941-12-07,,,,,,,,,"16 Buffalo aircraft (Appendix J, 7 Dec)",reported,stated,bp:1645,m,Appendix J dispositions; names from OCR-scrambled table read from layout,No. 453 Squadron
+C_FLTSQN,1941-12-07,,,,,,,,,"6 Vildebeeste aircraft (Appendix J, 7 Dec)",reported,stated,bp:1645,m,Appendix J dispositions; names from OCR-scrambled table read from layout,No. 100 Squadron
+C_FLTSQN,1941-12-07,,,,,,,,,"3 Catalina aircraft (Appendix J, 7 Dec)",reported,stated,bp:1645,m,Appendix J dispositions; names from OCR-scrambled table read from layout,No. 205 Squadron
+C_FLTSQN,1941-12-08,,,,,,,,,two serviceable aircraft left,reported,stated,maltby:868,h,,No. 62 (B) Squadron
+C_FLTSQN,1941-12-24,,,,,,,,,10 serviceable Blenheims,reported,stated,maltby:1147,m,order of battle table scrambled in seg; read from layout text,No. 34 Squadron
+C_FLTSQN,1941-12-24,,,,,,,,,9 serviceable Blenheims,reported,stated,maltby:1147,m,,No. 62 Squadron
+C_FLTSQN,1941-12-24,,,,,,,,,16 serviceable Vildebeestes,reported,stated,maltby:1149,m,,No. 36 Squadron
+C_FLTSQN,1941-12-24,,,,,,,,,13 serviceable Vildebeestes,reported,stated,maltby:1150,m,,No. 100 Squadron
+C_FLTSQN,1941-12-24,,,,,,,,,15 serviceable Buffaloes,reported,stated,maltby:1152,m,,No. 243 Squadron
+C_FLTSQN,1941-12-24,,,,,,,,,14 serviceable Buffaloes,reported,stated,maltby:1152,m,,No. 488 Squadron
+C_FLTSQN,1942-01-30,,,,,,,,,6 Hudson III,reported,stated,maltby:1782,m,"not available until 2 February (printed R.A.F., a R.A.A.F. unit)",No. 8 Squadron
+C_FLTSQN,1942-01-30,,,,,,,,,6 Blenheim IV,reported,stated,maltby:1782,m,,No. 34 Squadron
+C_FLTSQN,1942-01-30,,,,,,,,,10 Hudson III and 5 Blenheim I,reported,stated,maltby:1782,m,Blenheim I in particularly poor condition,No. 62 Squadron
+C_FLTSQN,1942-01-30,,,,,,,,,3 Blenheim I,reported,stated,maltby:1782,m,,No. 27 Squadron
+C_FLTSQN,1942-01-30,,,,,,,,,10 Blenheim IV,after_loss,stated,maltby:1782,m,aircraft required inspection and minor repairs after flight from Middle East,No. 84 Squadron
+C_FLTSQN,1942-01-30,,,,,,,,,4 Blenheim IV,reported,stated,maltby:1782,m,,No. 211 Squadron
 C_FMSVF,1941-12-17,500,,,,,,,,,after_loss,approx,kirby1:3926,m,"about 500 Asians chose to remain to protect their families, with arms and equipm; nq=approx",Straits Settlements Volunteers
 C_FMSVF_AC,,100,,,,,,,,,establishment,stated,gold prasad 4652,m,units.csv est_men/est_tanks: parent corrected from C_LOC: FMSVF armoured car company,
 C_INDCOY,,250,,,,,,,,,establishment,stated,gold kirby 4732,m,units.csv est_men/est_tanks: ,
+C_INDCOY,1941-12-08,300,,,,,,,,,reported,approx,perc:582,h,"formed early 1941, partly British partly Indian; at Kuantan then Kedah; nq=approx",an Independent Company
 C_JATPJB,,800,,,,,,,,,establishment,stated,gold kirby 4735,m,units.csv est_men/est_tanks: Prasad names it by its 2/9 Jat element; parent corrected from C_LOC: Kirby App.1,
 C_JATPJB,,,15,680,,,,,,,reported,stated,prasad:5923,m,15 British officers,the new Jat battalion
 C_JATPJB,1942-01-19,,6,200,,,,,,,after_loss,approx,wig12:377,l,'six officers and about 200 men' who mustered at Bakri; nq=approx; ids ambiguous: C_JATPJB;C_4_9JAT,the Jats
@@ -157,9 +194,16 @@ C_MALAYA,1942-02-10,100000,,,,,,,,,reported,reported,wig16:175,m,"reported to Ca
 C_MERRETT,1942-02-10,200,,,,,,,,,reported,approx,wig16:315,h,nq=approx,Merrett Force
 C_MERRETT,1942-02-10,500,,,,,,,,,reported,approx,wig16:68,m,total strength at this stage; nq=approx,the 2/18th and Merrett Force
 C_MUARFORCE,,4000,,,,,,,,,reported,stated,prasad:5092,h,total,the Muar force
+C_PENANG,,,,,,,2,,,,reported,stated,perc:266,m,"one Infantry Volunteer battalion, two 6-in. batteries with searchlights; fixed-d",The Penang Garrison
 C_PERAKFLOT,,,,,,,,,,only two motor launches,after_loss,stated,kirby1:4743,h,,the Perak Flotilla
+C_RAAF,1941-12-08,,,,,,,,,each reduced to 4 serviceable aircraft,after_loss,stated,maltby:869,h,,Nos. 21 (F) R.A.A.F. and 27 (NF) Squadrons
+C_RAAF,1941-12-09,,,,,,,,,two aircraft serviceable only,after_loss,stated,maltby:920,h,,"No. 21 (F) Squadron, R.A.A.F."
+C_RAAF,1941-12-12,,,,,,,,,two or three Buffaloes available; rest being re-equipped at Singapore,reported,stated,maltby:1061,h,,"No. 21 (F) Squadron, R.A.A.F."
+C_RAAF,1941-12-22,,,,,,,,,combined four operationally serviceable aircraft,reported,stated,maltby:1082,h,,Nos. 21 (F) R.A.A.F. and 453 (F) Squadrons
 C_RAF,,,,,,,,,,reduced to about a hundred aircraft,after_loss,approx,kirby1:4102,m,including the Dutch reinforcements,Allied air forces
+C_RAF,,,,,,,,,,"about 30 aircraft: two Rapides, one Dragonfly, Moths and Cadets",reported,approx,maltby:465,h,,Malayan Volunteer Air Force
 C_RAF,,,,,,,,,,a little over 100,reported,approx,perc:1515,m,including the Dutch reinforcements; aircraft implied; about one quarter of Japan; nq=approx,our Air Force
+C_RAF,1942-01-18,,,,,,,,,74 bomber and G.R. aircraft and 28 fighters serviceable,reported,stated,maltby:1327,h,all on Singapore except small detachment at Kahang; many obsolete,Air Forces in Malaya
 C_ROSE,,150,,,,,,,,,establishment,stated,gold kirby 4735,m,units.csv est_men/est_tanks: small raiding force; strength assumed,
 C_ROSE,,50,,,,,,,,,reported,stated,kirby1:4116,m,"fifty Australians, to be based on Port Swettenham; nq=exact",Roseforce
 C_ROSE,,40,,,,,,,,,reported,approx,perc:1675,h,nq=approx,Rose Force

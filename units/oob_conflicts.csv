@@ -1,4 +1,6 @@
 unit_id,parent_in_timeline,parent_in_other,src_timeline,src_other,date,what
+C_FMSVF,C_LOC,C_IIICORPS,kirby/app10_oob.md (H.Q. F.M.S.V.F. under L. of C. Area),perc:531,1941-12-08,oob record changes the Dec-1941 parent
+C_2_12FF,C_22BDE,C_8BDE,kirby/app10_oob.md,perc:4278,1941-12-08,oob record changes the Dec-1941 parent
 C_12BDE,C_MALAYA,C_11DIV,kirby/app10_oob.md,kirby1:4116,1941-12-18,oob record changes the Dec-1941 parent
 J_15ENG,J_25ARMY,J_11INF,kirby/app15.md,jm54:779,1941-12-26,oob record changes the Dec-1941 parent
 J_5FA,J_5DIV,J_11INF,kirby/app15.md,jm54:779,1941-12-26,oob record changes the Dec-1941 parent
@@ -7,7 +9,6 @@ J_42INF,J_21BDE,J_TKBN5,kirby/app15.md; prasad/appH,kirby1:4882,1942-01-07,"oob 
 C_EASTFORCE,C_MALAYA,C_IIICORPS,gold perc 2174,wig11:192,1942-01-09,oob record changes the Dec-1941 parent
 C_22AUSBDE,C_8AUSDIV,C_IIICORPS,kirby/app10_oob.md,perc:2172,1942-01-10,oob record changes the Dec-1941 parent
 C_FMSVF_AC,C_FMSVF,C_28BDE,gold prasad 4652,prasad:4932,1942-01-14,oob record changes the Dec-1941 parent
-C_FMSVF,C_LOC,C_28BDE,kirby/app10_oob.md (H.Q. F.M.S.V.F. under L. of C. Area),prasad:4932,1942-01-14,oob record changes the Dec-1941 parent
 C_53BDE,C_18DIV,C_11DIV,gold kirby 4974-4982,perc:2520,1942-01-21,"oob record changes the Dec-1941 parent; EXPLAINED: kirby1:5385 puts 53 Bde under 11th Div only for the counter-attack ('would revert' to 18th Div): temporary under_command, not a change of parent"
 C_3_16PJB,C_15BDE,C_53BDE,kirby/app10_oob.md,prasad:5308,1942-01-24,oob record changes the Dec-1941 parent
 C_2_29AIF,C_27AUSBDE,C_12BDE,kirby/app10_oob.md,kirby1:6682,1942-02-10,oob record changes the Dec-1941 parent

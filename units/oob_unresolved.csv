@@ -2,14 +2,78 @@ src,s,date,u_raw,rel,par_raw,side_unresolved
 jm107,118,1941-11-10,Eleven (11) attached Artillery Battalions,attached,25th Army (Malaya),u
 jm54,179,1941-11-14,each unit,under_command,the 25th Army,u
 jm54,317,1941-11-23,The second wave unit,under_command,the 6th Tank regiment commander,u
+maltby,685,1941-11-24,Headquarters Norgroup,attached,Illrd Indian Corps,par
 jm107,237,1941-12-04,the 1st Escort Unit,support,19 transports,par
 jm107,237,1941-12-04,the 7th Cruiser Division,support,19 transports,par
 jm107,237,1941-12-04,the 11th Destroyer Division of the Escort Group,support,19 transports,par
 jm107,252,1941-12-06,the Asaka Maru,attached,the 1st Escort Unit,u
 jm107,252,1941-12-06,the Kansai Maru,attached,the 1st Escort Unit,u
+maltby,761,1941-12-06,No. 62 (B) Squadron,under_command,A.H.Q.,par
 jm107,269,1941-12-08,part of the 3d Destroyer Squadron,attached,the Kota Bharu-bound escort groups,par
 kirby1,3483,1941-12-08,three destroyer divisions,support,The convoys,u
 kirby1,3483,1941-12-08,Vice-Admiral Kurita’s 7th Crutser Squadron,support,The convoys,u
+maltby,829,1941-12-08,No. 2^ (NF),under_command,A.H.Q.,u
+perc,531,1941-12-08,Lines of Communication Area,part_of,3 Indian Corps,u
+perc,538,1941-12-08,The A.I.F.,part_of,Johore and Malacca,par
+perc,545,1941-12-08,Field troops of two Infantry Brigades,part_of,The Singapore Fortress,u
+perc,552,1941-12-08,Four Heavy Anti-Aircraft Regiments,part_of,The Anti-Aircraft Defences,u
+perc,552,1941-12-08,One Light Anti-Aircraft Regiment,part_of,The Anti-Aircraft Defences,u
+perc,552,1941-12-08,One Searchlight Regiment,part_of,The Anti-Aircraft Defences,u
+perc,4269,1941-12-08,1 Malaya Inf. Bde.,part_of,Singapore Fortress,u
+perc,4269,1941-12-08,i Hy. A A Regt.,part_of,A A Defences,u
+perc,4269,1941-12-08,2 Hy. A A Regt.,part_of,A A Defences,u
+perc,4269,1941-12-08,One Bty. 8u A/'Tk. Regt,part_of,9 Indian Div.,u
+perc,4269,1941-12-08,One Sec. 21 Mtn. Bty,part_of,22 Ind. Inf Bde.,u
+perc,4269,1941-12-08,4 A Tk. Regt. (less one bty.),part_of,A I.F. Malaya,u
+perc,4270,1941-12-08,2 Malaya Inf Bde.,part_of,Singapore Fortress,u
+perc,4270,1941-12-08,S S.V.F,part_of,Singapore Fortress,u
+perc,4270,1941-12-08,2 Loyals,part_of,1 Malaya Inf. Bde.,par
+perc,4270,1941-12-08,i Malaya Regt.,part_of,1 Malaya Inf. Bde.,par
+perc,4270,1941-12-08,i Manchester (M G.),part_of,2 Malaya Inf Bde.,u
+perc,4270,1941-12-08,2 Gordons,part_of,2 Malaya Inf Bde.,par
+perc,4270,1941-12-08,2/17 Dogras,part_of,2 Malaya Inf Bde.,par
+perc,4275,1941-12-08,H Q. F.M S.V F.,part_of,3 Indian Corps,u
+perc,4277,1941-12-08,8 Ind. Inf. Bde.,part_of,9 Indian Div.,par
+perc,4277,1941-12-08,21 Mtn Bty. (less one section),part_of,8 Ind. Inf. Bde.,u
+perc,4279,1941-12-08,R.A. Det.,part_of,O.C. Troops Sarawak and Brunei,u
+perc,4279,1941-12-08,A I.F. Malaya,part_of,HQ MALAYA COMMAND,u
+perc,4280,1941-12-08,2/10 Fd. Regt.,part_of,A I.F. Malaya,par
+perc,4280,1941-12-08,122 Fd. Regt,part_of,12 Ind. Inf. Bde.,u
+perc,4281,1941-12-08,5 Fd Regt,part_of,9 Indian Div.,par
+perc,4281,1941-12-08,2/15 Fd. Regt.,part_of,A I.F. Malaya,u
+perc,4281,1941-12-08,15 Fd Coy. S. & M.,part_of,12 Ind. Inf. Bde.,u
+perc,4282,1941-12-08,2 A. & S H.,part_of,12 Ind. Inf. Bde.,u
+perc,4284,1941-12-08,2/io Fd. Coy.,part_of,A I.F. Malaya,u
+perc,4284,1941-12-08,2/15 Fd. Coy.,part_of,A I.F. Malaya,u
+perc,4284,1941-12-08,2/5 Fd. Park Coy.,part_of,A I.F. Malaya,u
+perc,4285,1941-12-08,22 A.I F. Bde.,part_of,A I.F. Malaya,u
+perc,4285,1941-12-08,27 A I.F. Bde.,part_of,A I.F. Malaya,u
+perc,4285,1941-12-08,2/1 8 Bn.,part_of,22 A.I F. Bde.,u
+perc,4285,1941-12-08,2/26 Bn.,part_of,27 A I.F. Bde.,par
+perc,4286,1941-12-08,2/19 Bn.,part_of,22 A.I F. Bde.,par
+perc,4286,1941-12-08,2/20 Bn.,part_of,22 A.I F. Bde.,par
+perc,4286,1941-12-08,2/29 Bn.,part_of,27 A I.F. Bde.,par
+perc,4286,1941-12-08,2/30 Bn.,part_of,27 A I.F. Bde.,par
+perc,4287,1941-12-08,9 Indian Div.,part_of,3 Indian Corps,u
+perc,4287,1941-12-08,11 Indian Div,part_of,3 Indian Corps,u
+perc,4287,1941-12-08,3 Cav. (less one sqn.),part_of,11 Indian Div,par
+perc,4289,1941-12-08,88 Fd Regt,part_of,9 Indian Div.,par
+perc,4289,1941-12-08,137 Fd. Regt.,part_of,11 Indian Div,u
+perc,4291,1941-12-08,155 Fd Regt.,part_of,11 Indian Div,u
+perc,4292,1941-12-08,42 Fd. Park Coy.,part_of,9 Indian Div.,par
+perc,4292,1941-12-08,80 A.Tk Regt (less one bty ),part_of,11 Indian Div,par
+perc,4293,1941-12-08,23 Fd. Coy.,part_of,11 Indian Div,u
+perc,4293,1941-12-08,43 Fd. Park Coy.,part_of,11 Indian Div,par
+perc,4294,1941-12-08,22 Ind. Inf Bde.,part_of,9 Indian Div.,u
+perc,4296,1941-12-08,6Ind Inf Bde,part_of,11 Indian Div,par
+perc,4296,1941-12-08,15 Ind Inf. Bde.,part_of,11 Indian Div,par
+perc,4296,1941-12-08,28 Ind Inf Bde.,part_of,11 Indian Div,par
+perc,4296,1941-12-08,22 Fd Coy. S & M,part_of,22 Ind. Inf Bde.,par
+perc,4296,1941-12-08,5/11 Sikhs,part_of,22 Ind. Inf Bde.,par
+perc,4296,1941-12-08,2/18 R Garhwal Rif,part_of,22 Ind. Inf Bde.,par
+perc,4296,1941-12-08,22 Mountaiin Regt. (less 21 Btftn. Bty ),part_of,6Ind Inf Bde,u
+perc,4296,1941-12-08,3 Fd. Coy. S & M.,part_of,15 Ind Inf. Bde.,u
+perc,4296,1941-12-08,2/i Gurkhas,part_of,28 Ind Inf Bde.,u
 prasad,2972,1941-12-08,two companies 1/8 Punjab,part_of,a mechanised column,par
 wig08,123,1941-12-08,Prince of Wales,part_of,"""Z"" Force",u
 wig08,123,1941-12-08,Repulse,part_of,"""Z"" Force",u
@@ -31,6 +95,7 @@ jm54,464,1941-12-11,2nd Company (less one platoon),part_of,Main Body,u
 jm54,464,1941-12-11,Mountain artillery company,part_of,Main Body,u
 jm54,464,1941-12-11,1st company,part_of,Main Body,u
 kirby1,4405,1941-12-11,one anti-tank regiment,attached,General Sir Archibald Wavell,u
+maltby,1035,1941-12-11,one squadron of (9) Glenn Martins and one flight of (4) Buffaloes,under_command,A.H.Q.,u
 wig08,215,1941-12-11,some anti-tank and anti-aircraft regiments,under_command,General Wavell,u
 perc,1337,1941-12-12,i-| battalions,attached,the Commander 15 Brigade,u
 perc,1435,1941-12-12,Fortress Headquarters and Signals,part_of,The garrison,par
@@ -42,6 +107,7 @@ perc,1435,1941-12-12,Detachment of 3 Indian Cavalry,part_of,The garrison,par
 perc,1435,1941-12-12,The 3 (Penang and Province Wellesley) Battalion S.S.V.F.,part_of,The garrison,par
 prasad,3357,1941-12-12,501 Field Battery,support,the 28th Indian Infantry Brigade,u
 jm107,400,1941-12-13,The destroyer Sagiri,part_of,the Main Force of the Escort Group,u
+maltby,1065,1941-12-13,Ipoh,attached,Observer Corps Operations Room at Kuala Lumpur,u
 prasad,3478,1941-12-14,D Company,under_command,1/8 Punjab,u
 prasad,3486,1941-12-14,The 88th Field Regiment,support,the two forward brigades,par
 prasad,3486,1941-12-14,G Battery of the 155th Field Regiment,support,the two forward brigades,par
@@ -60,6 +126,7 @@ kirby1,4165,1941-12-21,a mountain battery,support,2/1st Gurkha Rifles,u
 kirby1,4165,1941-12-21,a troop of anti-tank guns,support,2/1st Gurkha Rifles,u
 perc,1619,1941-12-21,all troops west of the River Perak,under_command,the Commander ii Indian Division,u
 prasad,3832,1941-12-21,278 Field Battery,support,the battalions on the Grik road,par
+maltby,1090,1941-12-23,Norgroup,detached,A.H.Q.,par
 perc,1639,1941-12-23,all combatant troops north of the Rivers Slim and Bernam,under_command,The Commander n Indian Division,u
 jm107,446,1941-12-25,Army transports Ryujo Maru,attached,the 1st Escort Unit,u
 jm107,446,1941-12-25,Asaka Maru,attached,the 1st Escort Unit,u
@@ -79,6 +146,7 @@ perc,1717,1941-12-29,The force,under_command,the local Dutch commander,u
 jm54,744,1941-12-30,A part of the force required for the sea operation,under_command,the 5th Division Commander,u
 prasad,4461,1941-12-30,one troop of armoured cars,attached,the Brigade Commander,par
 jm107,498,1941-12-31,Sagara Maru (XAV),part_of,2d Air Gp (Cmdr of 12th Seaplane Tender Div),u
+maltby,1202,1942-01-01,Fighter Control H.Q. in Singapore,same_as,No. 224 (F) Group,u
 prasad,3933,1942-01-01,the smaller Fighter Control Headquarters in Singapore,same_as,No. 224(F) Group,u
 jm54,771,1942-01-02,the two units,under_command,Colonel WATANABE,u
 kirby1,4353,1942-01-02,J///4th Guards Battalion,attached,The Japanese force which had landed at Utan Melintang,par
@@ -92,11 +160,15 @@ jm107,546,1942-01-09,four converted picket boats,part_of,"AM Unit (Cmdr of 1st A
 jm107,546,1942-01-09,Fubuki (DD),part_of,Direct Escort Unit (Cmdr of DesDiv 20 under cmdr of DesDiv 11),u
 jm107,552,1942-01-09,Sagara Maru (XAV) (with six recon planes),part_of,2d Air Unit (Cmdr of 12th Seaplane Tender Div),u
 jm107,552,1942-01-09,10 shipboard recon planes dispatched from Chokai (CA) and 7th CruDiv's cruisers,part_of,2d Air Unit (Cmdr of 12th Seaplane Tender Div),u
+perc,4364,1942-01-09,45 Ind Inf Bde Gp,under_command,A.I.F. Malaya,u
+perc,4370,1942-01-09,9 Ind Div,under_command,Comd A.I.F. Malaya,u
+perc,4370,1942-01-09,one twelve gun bty 80 A.Tk Regt,under_command,Comd A.I.F. Malaya,u
 wig11,305,1942-01-13,the 29th Field Battery,under_command,The 2/26th Battalion,u
 kirby1,5174,1942-01-14,a battalion of infantry mounted on bicycles,part_of,the Mukatde Detachment,u
 kirby1,5174,1942-01-14,some artillery and engineer units,support,the Mukatde Detachment,u
 wig11,359,1942-01-14,Royal Artillery units,support,Other Indian units,u
 wig11,651,1942-01-15,it,under_command,the 9th Brigade,u
+maltby,1655,1942-01-16,H.Q. 225 (B) Group,part_of,A.H.Q.,par
 kirby1,5290,1942-01-18,the Muar front,under_command,III Corps,u
 perc,2447,1942-01-18,the whole of the Muar front,under_command,the Commander 3 Indian Corps,u
 perc,2448,1942-01-18,the whole of the Muar front,under_command,the Commander 3 Indian Corps,u
@@ -108,6 +180,7 @@ perc,2552,1942-01-19,II Heavy Anti-Aircraft Battery,under_command,the 6/15 Infan
 wig13,32,1942-01-19,the 2/9th Field Ambulance,part_of,Eastforce,u
 jm107,555,1942-01-20,Hakaze (DD),part_of,"3d Air Unit (R. Adm K. Kakuda, Cmdr of CarDiv 4)",u
 jm107,555,1942-01-20,Shikinami (DD),part_of,"3d Air Unit (R. Adm K. Kakuda, Cmdr of CarDiv 4)",u
+maltby,1349,1942-01-20,Hurricane force at Seletar and Kallang,part_of,No. 232 (F) Squadron,u
 wig12,447,1942-01-20,two companies of Jats,attached,The force,par
 wig12,447,1942-01-20,a composite force of Rajputs and Garhwalis,attached,The force,par
 jm107,540,1942-01-21,Yura (CL),part_of,"Main Force (V. Adm T. Kurita, Cmdr of CruDiv 7)",u
@@ -133,10 +206,12 @@ kirby1,5724,1942-01-27,one company,amalgamated,an amalgamated battalion,par
 kirby1,5724,1942-01-27,2/18th Garhwalis,amalgamated,an amalgamated battalion,par
 prasad,5607,1942-01-29,four 4:5-Howitzers,support,The Gurkhas,u
 wig07,330,1942-01-29,The 2nd (Medium) Tank Regiment,detached,XVI Army,par
+maltby,1534,1942-01-30,No. 226 (F) Group,under_command,Air Commodore Vincent,u
 prasad,5689,1942-01-30,344 Field Battery,support,3 Cavalry,u
 jm54,1131,1942-01-31,Missing Units Remaining in SAIGON,detached,KONOYE Division,u
 jm54,1133,1942-01-31,Engineers of the 21st Base Force,attached,18th Division,u
 jm54,1137,1942-01-31,Engineers of the 21st Independent Brigade,part_of,Army Crossing Operations Unit,u
+maltby,1825,1942-02-01,H.Q. No. 226 (F) Group,under_command,Air Commodore Vincent,u
 prasad,6045,1942-02-01,Hertfordshire Yeomanry,support,the 28th Indian Infantry Brigade,u
 prasad,6046,1942-02-01,A Company Manchester Regiment,attached,2/2 Gurkha,u
 jm54,1225,1942-02-04,Division Artillery,under_command,The Army Artillery Unit commander,u
