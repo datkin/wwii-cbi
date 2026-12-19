@@ -32,3 +32,18 @@ The company commander is Lt Umemura Hisashi (梅村尚); the company is part of 
   Engineers = 鯉5180). Daily strength is the "中隊長以下 N名" line at the end of each day (111 on 26 Nov). The company is aboard the
   **Nago Maru at anchor off Haikou**; expect the NCO-candidate exam (27 Nov), more shipboard routine, the move to Samah and the
   convoy to Singora/Patani (4–8 Dec). The deck-exercise tables' time cells are cramped; only transcribe what is legible and mark the rest.
+
+## Page map of remaining segments (prioritised cut 2026-12-19)
+
+`page_map_remainder.csv` maps 238 pages (C14110583700-584200, frames 1080-1317) at thumbnail level, with day headers read on sampled pages only; blank date = not read. NOT transcribed.
+
+| Segment | Frames | Date (read/inferred) | Contents |
+|---|---|---|---|
+| C14110583700 (20 pp) | 1080-1099 | 27-30 Nov 1941; Nago Maru off Haikou, then Sanya (Hainan) | shipboard routine; two dense tables at pp.16-17 (frames 1095-1096) |
+| C14110583800 (50 pp) | 1100-1149 | 1-~7 Dec (1 Dec p.2; 5 Dec p.34) | cover of diary No.2 (第二號); order pages; sketch map p.12 (1111); ship-berth table p.33 (1132); I Bn order signed Maj. Omoto p.49 |
+| C14110583900 (50 pp) | 1150-1199 | ~8-~12 Dec (10 Dec Wed at p.19, frame 1168) | landing/advance orders (大作命), Kawamura Detachment named; 戦闘経過 sheet p.5 |
+| C14110584000 (50 pp) | 1200-1249 | ~13-~21 Dec (orders mention end of 15 Dec) | runs of 大作命, timed combat-progress table p.12 (1211), start of 渡作命 river-crossing orders p.46 |
+| C14110584100 (50 pp) | 1250-1299 | ~20-~28 Dec (22 Dec Mon at p.16, frame 1265) | 渡作命, regimental daily orders; strength return 總員/現在員/事故 p.40 (frame 1289) |
+| C14110584200 (18 pp) | 1300-1317 | late Dec to 31 Dec | 渡作命 and diary entries, end of volume |
+
+Notable for the game: the 3coy strength series (daily 中隊長以下N名 lines, and the return at frame 1289); Malaya place names (Singora/Patani, Jitra/Alor Star, Perak crossings) appear in orders and the 戦闘経過 tables; place names were not read. Suggested next transcription: 583900 (8-12 Dec landing and first action) and 584100 pp.14-40 (late-Dec crossings and strength return). Contact sheets were viewed only for 583700 and 583800; other segments' page types are placeholders.

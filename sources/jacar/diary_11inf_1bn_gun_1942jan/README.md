@@ -67,3 +67,23 @@ whose diaries are in `sources/jacar/diary_11inf_3coy_1941nov_dec/` and `sources/
     on 1 Jan, through Telok Anson, Sungkai, Slim, Tanjong Malim and Rasa (9 Jan), to Rawang and Serendah (10–11 Jan) and onward.
   - Things to watch for: ammunition fired per action, how the guns moved (lorry or manhandled, given the demolished bridges), whether
     the mortar section stayed attached, and whether the "E" operation reading is confirmed.
+
+## Page map of remaining segments (prioritised cut 2026-12-19)
+
+`page_map_remainder.csv` lists all 494 pages of C14110596800-597800 (frames 0052-0545) with placeholder rows only: sampled crops showed no readable day headers, so dates are NOT established and no page was individually classified. Not transcribed.
+
+| Segment | Pages | Frames |
+|---|---|---|
+| C14110596800 | 50 | 0052-0101 (continues 15 Nov 1941 embarkation) |
+| C14110596900 | 22 | 0102-0123 |
+| C14110597000 | 50 | 0124-0173 |
+| C14110597100 | 50 | 0174-0223 |
+| C14110597200 | 50 | 0224-0273 |
+| C14110597300 | 50 | 0274-0323 |
+| C14110597400 | 20 | 0324-0343 |
+| C14110597500 | 50 | 0344-0393 |
+| C14110597600 | 50 | 0394-0443 |
+| C14110597700 | 50 | 0444-0493 |
+| C14110597800 | 52 | 0494-0545 |
+
+Sampled observations: printed diary forms with section headings 教育/會報/患者/人員/行事 (597000, 597200); duty-roster/personnel tables naming NCOs Yasuda (保田) and Yoshida (吉田) (597400, 597500); 大作命 operation orders in 597200, 597600-597800; 下達法 distribution lines. Expected order follows the 3coy diary (voyage and landing, 8 Dec; advance down Malaya; Jan 1942 as in 11inf_3coy_1942/itinerary.csv) but this is inference. Suggested next step: sample day headers to date each segment, then transcribe the segments covering Jan 1942.
