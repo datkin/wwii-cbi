@@ -56,6 +56,8 @@ def main():
     ap.add_argument("--scan", action="store_true")
     ap.add_argument("--max-gap", type=int, default=120)
     ap.add_argument("--max-misses", type=int, default=3)
+    ap.add_argument("--forward-only", action="store_true",
+                    help="scan only sub-items after the sample (earlier ones already fetched)")
     ap.add_argument("--pause", type=float, default=2.0)
     ap.add_argument("--window", type=int, default=4)
     a = ap.parse_args()
@@ -141,7 +143,8 @@ def scan(a, m, s_ref, s_folder, s_img):
     data = get(a.sample_url.strip()); time.sleep(a.pause)
     if data:
         (out / f"C{s_ref}.pdf").write_bytes(data); urls[s_ref] = a.sample_url.strip()
-    for order, step in ((refs[k + 1:], 1), (refs[:k][::-1], -1)):
+    dirs = [(refs[k + 1:], 1)] + ([] if a.forward_only else [(refs[:k][::-1], -1)])
+    for order, step in dirs:
         prev = s_img; misses = 0
         for ref in order:
             hit = None
