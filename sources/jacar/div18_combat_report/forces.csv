@@ -1,0 +1,20 @@
+side,unit,strength_or_equipment,role,date,page,conf
+J,Takumi Det (56 Inf Regt base; Maj-Gen Takumi),,Kota Bharu landing; Kuala Krai; Kuantan,1941-12-08,C14110723800@0548,high
+J,Koba Det (55 Inf Regt main body; Col Koba),,Kuantan (cancelled) then Endau-Mersing-Jemaluang,1942-01-11,C14110723800@0548;C14110724000@0553,high
+J,18 Div right wing (Maj-Gen Takumi; 23 Inf Bde),4 inf bns,strait crossing,1942-02-09,C14110724100@0554,high
+J,18 Div left wing (Col Kohisa; 114 Inf Regt),3 inf bns,strait crossing,1942-02-09,C14110724100@0554,high
+J,new left wing (Col Nasu; 56 Inf Regt base),,Bukit Timah W positions,1942-02-10,C14110724100@0555,high
+J,reserve 55 Inf Regt (less 1 bn),,committed 10:00 11 Feb,1942-02-11,C14110724100@0556,high
+J,18 Div artillery,only 1 mountain arty bn landed by night 11 Feb; Army artillery attached by 13 Feb,support,1942-02-11,C14110724100@0557-0558,high
+C,enemy N of Kuala Krai,~6000,J estimate,1941-12-12,C14110723900@0551;C14110724100@0561,med
+C,enemy at Kuantan,~4000 with strong artillery (map 1500),J estimate,1941-12-28,C14110723900@0552;C14110724100@0562,med
+C,enemy at Endau,~200 (map 300),J estimate,1942-01-19,C14110724000@0553;C14110724100@0563,med
+C,enemy at Mersing,~500,J estimate,1942-01-26,C14110724000@0553;C14110724100@0563,med
+C,enemy N of Jemaluang,~600 (map 300),J estimate,1942-01-28,C14110724000@0553;C14110724100@0563,med
+C,enemy at the shore opposite 18 Div,~1500,J estimate,1942-02-09,C14110724100@0555,med
+C,counter-attacks 9 Feb,~2000 with guns and tanks,J estimate,1942-02-09,C14110724100@0555,med
+C,enemy E of Tengah,~2000,J estimate,1942-02-10,C14110724100@0556,med
+C,enemy facing right wing at Bukit Timah,~2000,J estimate,1942-02-11,C14110724100@0556,med
+C,counter-attack from SE,~3000 fresh troops,J estimate,1942-02-11,C14110724100@0557,low
+C,enemy W fortress 13 Feb,~1500,J estimate,1942-02-13,C14110724100@0558,med
+C,counter-attack at Hill 226,~1000 with tanks,J estimate,1942-02-14,C14110724100@0559,med

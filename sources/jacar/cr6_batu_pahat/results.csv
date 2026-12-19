@@ -1,0 +1,62 @@
+item,quantity,date,action,page
+enemy dead left (white),10,1942-01-16,road near Banang,C14110710700@1416
+prisoners (white),5,1942-01-16,road near Banang,C14110710700@1416
+mortar captured,1,1942-01-16,road near Banang,C14110710700@1416
+machine guns captured (light; tel 29: 1 heavy + 2 light),3,1942-01-16,road near Banang,C14110710700@1416;C14110710700@1420
+rifles captured,10,1942-01-16,road near Banang,C14110710700@1416
+military lorries captured,3,1942-01-16,road near Banang,C14110710700@1416
+cars captured (tel 29: 3),2,1942-01-16,road near Banang,C14110710700@1416
+own seriously wounded,1,1942-01-16,road near Banang,C14110710700@1416
+enemy killed,1,1942-01-18,outpost fight,C14110710700@1425
+prisoner,1,1942-01-18,outpost fight,C14110710700@1425
+sub-machine gun captured,1,1942-01-18,outpost fight,C14110710700@1425
+own wounded,2,1942-01-18,outpost fight,C14110710700@1426
+enemy aircraft shot down by J fighters,3,1942-01-19,air battle,C14110710700@1431
+enemy killed (at least),15,1942-01-19,Hill 160 recce in force,C14110710700@1431
+own wounded,2,1942-01-19,Hill 160 recce in force,C14110710700@1431
+enemy dead left,5,1942-01-19,W of position,C14110710700@1432
+LMGs and rifles left (2 each),4,1942-01-19,W of position,C14110710700@1432
+enemy dead (day total per tel 42),20,1942-01-19,all actions 19 Jan,C14110710700@1435
+LMG captured (tel 42),1,1942-01-19,all actions 19 Jan,C14110710700@1435
+own wounded (tel 42),2,1942-01-19,all actions 19 Jan,C14110710700@1435
+prisoner (Australian pilot),1,1942-01-20,,C14110710700@1435
+enemy bayoneted,50,1942-01-21,front of 1st Coy,C14110710700@1437
+enemy dead left,50,1942-01-21,front of 1st Coy,C14110710700@1437
+own killed,3,1942-01-21,front of 1st Coy,C14110710700@1437
+own wounded,2,1942-01-21,front of 1st Coy,C14110710700@1437
+enemy killed and wounded (at least),200,1942-01-22,Hill 160,C14110710700@1447
+heavy gun destroyed (10 cm),1,1942-01-22,Hill 160,C14110710700@1447;C14110710800@1449
+tanks destroyed,3,1942-01-22,Hill 160,C14110710700@1447
+lorries destroyed,2,1942-01-22,Hill 160,C14110710700@1447
+own killed officers,1,1942-01-22,Hill 160,C14110710700@1447
+own killed NCOs and men,2,1942-01-22,Hill 160,C14110710700@1447
+own wounded officers,1,1942-01-22,Hill 160,C14110710700@1447
+own wounded NCOs and men,12,1942-01-22,Hill 160,C14110710700@1447
+TOTAL own killed (1 offr + 5),6,1942-01-16/26,all (Table),C14110711100@1461
+TOTAL own wounded (1 offr + 16),17,1942-01-16/26,all (Table),C14110711100@1461
+TOTAL own missing,2,1942-01-16/26,all (Table),C14110711100@1461
+TOTAL prisoners officers,2,1942-01-16/26,all (Table),C14110711100@1463
+TOTAL prisoners other ranks,78,1942-01-16/26,all (Table),C14110711100@1463
+TOTAL rifles captured,99,1942-01-16/26,all (Table),C14110711100@1463
+TOTAL machine guns captured,4,1942-01-16/26,all (Table),C14110711100@1463
+TOTAL heavy gun captured,1,1942-01-16/26,all (Table),C14110711100@1463
+TOTAL motor vehicles captured,5,1942-01-16/26,all (Table),C14110711100@1463
+TOTAL rounds captured,2100,1942-01-16/26,all (Table),C14110711100@1463
+TOTAL shells captured,50,1942-01-16/26,all (Table),C14110711100@1463
+TOTAL bayonets captured,70,1942-01-16/26,all (Table),C14110711100@1463
+TOTAL hand grenades captured,60,1942-01-16/26,all (Table),C14110711100@1463
+TOTAL tank captured,1,1942-01-16/26,all (Table),C14110711100@1463
+EXPENDED Type 92 Bn gun HE,24,1942-01-16/26,all,C14110711100@1462
+EXPENDED Type 92 HMG AP rounds,2500,1942-01-16/26,all,C14110711100@1462
+EXPENDED Type 92 HMG ball,10,1942-01-16/26,all,C14110711100@1462
+EXPENDED Type 92 HMG tracer,123,1942-01-16/26,all,C14110711100@1462
+EXPENDED 6.5 mm rifle/LMG ball,6000,1942-01-16/26,all,C14110711100@1462
+EXPENDED Type 89 discharger HE,70,1942-01-16/26,all,C14110711100@1462
+EXPENDED hand grenades,32,1942-01-16/26,all,C14110711100@1462
+EXPENDED special item びち[?],10,1942-01-16/26,all,C14110711100@1462
+LOST Type 92 HMG (repairable),1,1942-01-22,prob. Hill 160 direct hit,C14110711100@1462;C14110710700@1442
+LOST rifles,3,1942-01-16/26,all,C14110711100@1462
+LOST bayonets,2,1942-01-16/26,all,C14110711100@1462
+LOST binoculars,2,1942-01-16/26,all,C14110711100@1462
+AIR-DROPPED rifle rounds,8640,1942-01-19,resupply,C14110711600@1494
+AIR-DROPPED MG rounds,3510,1942-01-19,resupply,C14110711600@1494

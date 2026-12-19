@@ -1,0 +1,37 @@
+date,time,time_malaya,place,type,detail_en,quantities,page,conf
+1941-11-15,,,Canton,other,18 Div transferred from 23rd to 25th Army,,C14110723800@0548,high
+1941-12-08,02:15,00:45,Sabak (10 km NE of Kota Bharu),landing,Takumi Det lands under heavy fire,,C14110723800@0550;C14110724100@0561,high
+1941-12-08,22:00,20:30,Kota Bharu airfield,attack,Night attack takes airfield before demolition,,C14110723800@0550,high
+1941-12-09,12:00,10:30,Kota Bharu,capture,Town completely occupied (about),,C14110723800@0550,med
+1941-12-10,20:00,18:30,Tumpat,capture,Detachment at Tumpat (Map 1),,C14110724100@0561,med
+1941-12-12,,,Kota Bharu,move,Takumi Det sets out against ~6000 enemy N of Kuala Krai,~6000 enemy,C14110723900@0551,high
+1941-12-13,05:00,03:30,Tanah Merah airfield,capture,Airfield taken at dawn (Map 1 05:00),,C14110723900@0551;C14110724100@0561,high
+1941-12-13,11:00,09:30,Machang,capture,Machang (Map 1),,C14110724100@0561,med
+1941-12-17,,,Kuala Besut airfield,capture,Detachment takes Kuala Besut airfield,,C14110723900@0551;C14110724100@0561,high
+1941-12-19,22:30,21:00,Kuala Krai,capture,Broke into Kuala Krai and took it (Map 1 has 21:00),,C14110723900@0551;C14110724100@0561,high
+1941-12-23,,,Trengganu,move,Advance guard leaves Trengganu for Kuantan,,C14110724100@0562,high
+1941-12-27,night,,N of Kuantan,move,Takumi Det concentrated; holding attack by 1 coy + bn gun on coast 27-30 Dec,,C14110724100@0562,high
+1941-12-28,,,W of Kuantan (swamp and jungle),move,Wide hook against left flank and rear of ~4000 enemy (Map 2: 1500),~4000 / 1500 enemy,C14110723900@0552;C14110724100@0562,high
+1941-12-31,dawn,,Kuantan,capture,Kuantan town taken,,C14110723900@0552,high
+1942-01-03,21:30,20:00,Kuantan airfield,capture,Airfield taken by night surprise,,C14110723900@0552;C14110724100@0562,high
+1942-01-04,21:00,19:30,Gambang; road to Pekan,move,One bn each at Gambang and toward Pekan,,C14110724100@0562,high
+1942-01-08,,,Canton,move,Div main body sails for an Endau landing (later cancelled; landed Singora late Jan),,C14110723800@0549,high
+1942-01-11,,,Kuantan,move,Koba Det leaves Kuantan (day read [?]),,C14110724000@0553,med
+1942-01-19,10:00,08:30,Endau,attack,Koba Det beats ~200 (map 300) and takes Endau,~200-300 enemy,C14110724000@0553;C14110724100@0563,high
+1942-01-21,evening,,N bank Mersing river,contact,Koba Det arrives N of Mersing; halted 21-25 Jan,~500 enemy,C14110724100@0563,high
+1942-01-26,11:30,10:00,Mersing,attack,Enveloping attack from W; ~500 enemy beaten,~500 enemy,C14110724000@0553;C14110724100@0563,high
+1942-01-28,,,N of Jemaluang,attack,~600 enemy destroyed N of Jemaluang (map 300 at Jemaluang; date not given),~600 enemy,C14110724000@0553;C14110724100@0563,med
+1942-02-01,,,Kluang,move,Koba Det rejoins Div (Takumi Det rejoined 29 Jan),,C14110724000@0553;C14110723900@0552,high
+1942-02-03,,,SW of Skudai,move,Div main body moves up; reconnaissance of the strait,,C14110723800@0549,high
+1942-02-08,12:00,10:30,Johore Strait,bombardment,Div artillery opens fire with air support,,C14110724100@0554,high
+1942-02-09,00:00,22:30 (8 Feb),Johore Strait S of Perpat[?] river,crossing,Both wings (4 + 3 bns) cross; ~1500 enemy at shore beaten,~1500 enemy,C14110724100@0555,high
+1942-02-09,,,S shore,counterattack,Several counter-attacks by ~2000 with guns and tanks broken; 3 km deep by dawn; SW of Tengah airfield by evening,~2000 enemy,C14110724100@0555,high
+1942-02-10,13:00,11:30,S of Tengah airfield,attack,Advance on Bukit Timah positions; ~2000 beaten E of Tengah,~2000 enemy,C14110724100@0555-0556,high
+1942-02-10,night,,Hill 186 / Hill 160 W of Bukit Timah,attack,Right wing Hill 186 (1 km WSW Bukit Timah); left wing Hill 160 (2 km WNW),,C14110724100@0556,high
+1942-02-11,10:00,08:30,Hill 186,order,Div cdr commits reserve 55 Inf (less 1 bn); ~2000 opposite right wing,~2000 enemy,C14110724100@0556,high
+1942-02-11,,,S/SE of Bukit Timah,counterattack,~3000 fresh troops counter-attack from SE under heavy artillery; routed,~3000 enemy,C14110724100@0557,med
+1942-02-11,night,,S of Bukit Timah,other,Only 1 mountain arty bn landed; attack postponed to 13th for artillery and ammunition; heavy British shelling of assembly area,,C14110724100@0557-0558,high
+1942-02-13,13:00,11:30,W fortress (Pasir Panjang ridge),attack,Attack after artillery; ~1500 beaten; right wing (56 Inf) Hill 270 by evening; left wing (114 Inf) NE of it,~1500 enemy,C14110724100@0558,high
+1942-02-14,,,Hill 226,attack,Right wing (114 Inf) breaks ~1000 with tanks and takes Hill 226 fortress; left wing (55 Inf) to Hill 135 toward Keppel barracks,~1000 enemy + tanks,C14110724100@0558-0559,high
+1942-02-15,afternoon,,Hill 150 (Keppel/Alexandra),attack,After a day and a night against pillboxes and houses Hill 150 taken; evening line Hill 312[?],,C14110724100@0560,high
+1942-02-15,22:00,20:30,Hill 312[?] line,ceasefire,Surrender reported; attack halted,,C14110724100@0560,high

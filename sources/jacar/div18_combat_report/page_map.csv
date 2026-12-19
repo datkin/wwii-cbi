@@ -1,0 +1,24 @@
+ref,pdf_page,frame,date,type,legibility,summary_en
+C14110723400,1,0544,,cover,good,"Photocopy (写真複写) of the binding cover: 大東亜戦争戦闘詳報 第十八師団馬来作戦 8 Dec 1941 - 15 Feb 1942; name strip 佐藤不二雄 (Satō Fujio)"
+C14110723500,1,0544,,cover,partly redacted,"Second photocopy of the cover and spine (昭16.12.8~17.2.15 第十八師団); archive stamp 防衛研修所戦史室, 南西 マレー・ジャワ 300; stamped 0544, handwritten 0545"
+C14110723500,2,0545-2,,provenance,redacted,Archive provenance sheet labelled 0545-2; fully redacted
+C14110723600,1,0546,1941-12-08/1942-02-15,title,good,"Title page: 馬來作戰戰鬪經過ノ概要, 8 Dec 1941 - 15 Feb 1942, 18th Division; brush owner's note 佐藤[?]; undated"
+C14110723700,1,0547,,contents,good,"Contents: 1 situation before operations; 2 Takumi Det (Kota Bharu, Kuala Krai, Kuantan); 3 Koba Det; 4 Singapore (preparation, strait crossing, W of Bukit Timah, W fortress)"
+C14110723800,1,0548,1941-11-15,narrative,good,"Part 1: Div under 23rd Army at Canton; to 25th Army 15 Nov 41; Takumi Det (56 Inf) at Samah for Kota Bharu; Koba Det (55 Inf main body) for Kuantan airfield"
+C14110723800,2,0549,1942-01-08/1942-02-03,narrative,good,"Main body sailed Canton 8 Jan for an Endau landing (cancelled), waited Camranh Bay; landed Singora late Jan; concentrated Kluang[?] end Jan; took back both Dets; to SW of Skudai 3 Feb"
+C14110723800,3,0550,1941-12-08/1941-12-09,narrative,good,"Part 2, 1 Kota Bharu landing: 02:15 8 Dec at Sabak under heavy fire; airfield by night attack 22:00; Kota Bharu town ~12:00 9 Dec"
+C14110723900,1,0550,,repeat,good,repeat of frame 0550 (overlap with previous item)
+C14110723900,2,0551,1941-12-12/1941-12-19,narrative,good,"2 Kuala Krai: ~6,000 enemy; left KB 12 Dec; Tanah Merah airfield dawn 13 Dec; Kuala Krai entered 22:30 19 Dec; Kuala Besut airfield by a detachment"
+C14110723900,3,0552,1941-12-20/1942-01-29,narrative,good,"3 Kuantan: concentrated Trengganu/Kemaman; ~4,000 enemy with strong artillery; attack from the 2?th; Kuantan dawn 31 Dec; airfield by night surprise 3 Jan; rejoined Div at Kluang 29 Jan; Part 3 heading"
+C14110724000,1,0552,,repeat,good,repeat of frame 0552 (overlap with previous item)
+C14110724000,2,0553,1941-12-31/1942-02-01,narrative,good,"Part 3 Koba Det: landed KB end Dec, marched to Kuantan; left Kuantan 11 Jan[?]; ~200 beaten, Endau 19 Jan; ~500 at Mersing beaten 26 Jan; ~600 annihilated N of Jemaluang; rejoined Div at Kluang 1 Feb"
+C14110724100,1,0554,1942-02-08,narrative,good,"Part 4 Singapore, 1 preparation: Army right wing, S of the Perpat[?] river; right wing Takumi (4 bns), left wing Col Kohisa 114 Inf (3 bns); artillery opened 12:00 8 Feb"
+C14110724100,2,0555,1942-02-09/1942-02-10,narrative,good,"2 crossing: 00:00 9 Feb; ~1,500 at the shore; counter-attacks ~2,000 with guns and tanks; 3 km deep by dawn; SW of Tengah airfield by evening. 3 W of Bukit Timah: wings re-formed; advance 13:00 10 Feb"
+C14110724100,3,0556,1942-02-10/1942-02-11,narrative,good,"~2,000 beaten E of Tengah; night 10th Hill 186 (1 km WSW Bukit Timah) and Hill 160 (2 km WNW); 11th div cdr at Hill 186, ~2,000 opposite; reserve 55 Inf (-1 bn) committed 10:00"
+C14110724100,4,0557,1942-02-11/1942-02-13,narrative,fair (speckled),"~3,000 fresh troops counter-attack from the SE under heavy artillery, routed. 4 W fortress 12-15 Feb: only 1 mountain arty bn landed; waited for artillery and ammunition; attack set for 13th"
+C14110724100,5,0558,1942-02-11/1942-02-14,narrative,good,"British shelling of assembly area from night 11th; attack 13:00 13 Feb; ~1,500 beaten; right wing (Takumi, 56 Inf) Hill 270; left wing (114 Inf) NE of it; 14th wings re-formed for Hill 226[?]; Koba 55 Inf as left wing"
+C14110724100,6,0559,1942-02-14,narrative,fair,"14 Feb: left wing toward Keppel barracks; right wing breaks ~1,000 with tanks, takes Hill 226 fortress; left wing to Hill 135; last line Hills 130[?]/150: Keppel barracks, depots, hospital, pillboxes"
+C14110724100,7,0560,1942-02-15,narrative,good,"Heavy losses; 15 Feb afternoon Hill 150 taken; evening line of Hill 312[?]; about to push S of 'Adein'[?] when surrender reported; attack stopped 22:00"
+C14110724100,8,0561,1941-12-08/1941-12-20,map,good,"Map 1: Takumi Det Kota Bharu - Kuala Krai 8-20 Dec, 1/380,000; landing 02:15 8th Sabak; Tumpat 20:00 10th; Tanah Merah 05:00 13th; Machang 11:00 13th; ~6,000; Kuala Besut 17th; Kuala Krai 21:00 1?th; move 22nd"
+C14110724100,9,0562,1941-12-27/1942-01-04,map,good,"Map 2: Takumi Det Kuantan 27 Dec - 4 Jan; adv guard left Trengganu 23 Dec; concentrated night 27th; manoeuvre from 28th via swamp and jungle; 1 coy + bn gun feint 27-30 Dec; ~1,500 enemy; airfield 21:30 3 Jan; Gambang and toward Pekan 21:00 4 Jan"
+C14110724100,10,0563,1942-01-15/1942-02-01,map,good,"Map 3: Koba Det 15 Jan - 1 Feb; Endau 15-18 Jan, ~300 enemy, attack 10:00 19 Jan; Mersing arrived evening 21 Jan, halted to 25th, ~500 enemy, enveloping attack 11:30 26 Jan; ~300 S of Mersing; ~300 Jemaluang; Kluang 1 Feb"
