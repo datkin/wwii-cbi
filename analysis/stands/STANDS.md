@@ -1,13 +1,14 @@
-# Commonwealth defensive stands, Malaya and Singapore 1941-42 (calibration table, v0.6)
+# Commonwealth defensive stands, Malaya and Singapore 1941-42 (calibration table, v0.7)
 
-`stands.csv`: 53 stands, one row per position held, from Kota Bharu (8 Dec) to the Singapore perimeter (15 Feb).
+`stands.csv`: 54 stands, one row per position held, from Kota Bharu (8 Dec) to the Singapore perimeter (15 Feb).
 `analyse.py` prints the tables below (`python3 analysis/stands/analyse.py`). Built 2026-12-19; same day, v0.1 applied the JACAR
 25th Army battle summaries and the 11 Inf 3rd Coy diary (`CHANGELOG_jacar.md`: 103 field changes, 1 new stand, 18 conflicts); v0.2 applied the 2/1 GR (Bellers) and 2/12 FF (Condon)
 unit histories (`CHANGELOG_uk_ind.md`: 65 field changes in 16 stands, 3 new stands S50-S52); v0.3 applied the 2/29 Bn AIF war diary
 (`CHANGELOG_awm52_2-29.md`: 54 field changes in 10 stands, no new stands; Jan-Feb part written from memory, see there); v0.4 applied the 2/30 Bn AIF
 war diary (`CHANGELOG_awm52_2-30.md`: 39 field changes in 7 stands, 1 new stand S53 Mandai Rd 11 Feb); v0.5 applied the 2/19 Bn AIF war diary
 (`CHANGELOG_awm52_2-19.md`: 32 field changes in 6 stands, no new stands, no time changed; C.2118 written up after 13 Feb, I.O. summaries a day late for 18-23 Jan); v0.6 applied the 2/18 Bn AIF war diary (`CHANGELOG_awm52_2-18.md`: 39 field changes in 7 stands,
-no new stands; S31 start 00:00 → 00:15 and S41 end 20:00 → 23:00 from Varley's reconstruction, whose times 'cannot be guaranteed').
+no new stands; S31 start 00:00 → 00:15 and S41 end 20:00 → 23:00 from Varley's reconstruction, whose times 'cannot be guaranteed'); v0.7 applied the 2/26 Bn AIF
+war diary (`CHANGELOG_awm52_2-26.md`: 37 field changes in 9 stands, 1 new stand S54 at 30 MP 29 Jan; S24 end 00:00 → 06:00 and S33 start 08:00 → 15:00 replace codings; contemporary Jan log, Feb log typed at Changi from daily notes).
 
 ## Method
 
@@ -47,7 +48,7 @@ no new stands; S31 start 00:00 → 00:15 and S41 end 20:00 → 23:00 from Varley
 | outcome | n |
 |---|---|
 | held (position never lost to attack; later left by plan) | 6 (S20, S41, S42; v0.2 adds S50 Tapah rearguard, S51 Labis ambush, S52 Paloh) |
-| withdrew_ordered | 32 (v0.4 adds S53 Mandai Rd) |
+| withdrew_ordered | 33 (v0.4 adds S53 Mandai Rd; v0.7 adds S54 30 MP) |
 | broken | 7 |
 | cut_off | 5 |
 | surrendered | 3 (Layang Layang; Singapore perimeter S45 and Paya Lebar S49 at capitulation) |
@@ -58,20 +59,20 @@ no new stands; S31 start 00:00 → 00:15 and S41 end 20:00 → 23:00 from Varley
 |---|---|
 | forced: front penetrated or about to go, withdrawal to save the force | S01, S02, S04, S05, S06, S08, S10, S16, S17, S18, S19, S35, S40, S43, S44 (15) |
 | front intact, flank or rear threatened (coastal landing, infiltration, neighbour collapse) or fatigue | S09, S11, S12, S23, S24, S29, S53 (7) |
-| by plan or command decision, little or no pressure | S15, S21, S22, S31, S33, S36, S37, S46, S47, S48 (10) |
+| by plan or command decision, little or no pressure | S15, S21, S22, S31, S33, S36, S37, S46, S47, S48, S54 (11) |
 
 Together with the 16 that were broken, cut off or surrendered, this gives roughly: **forced or destroyed 31, held until the flank went 7, left
-by plan 16** (the 6 `held` stands included).
+by plan 17** (the 6 `held` stands included).
 
-## Duration (hours from first contact to loss or departure), n = 53
+## Duration (hours from first contact to loss or departure), n = 54
 
-min 1, quartiles 12 / 28 / 51.5, max 174 (v0.3: n = 52, 12 / 28 / 51.75; v0.2: 12 / 29 / 50.5; v0.1: n = 49, 12 / 30 / 52; the same 49 after the v0.2 field changes 12 / 30 / 51.5;
-v0: n = 48, 12 / 30 / 50). v0.3 moved four durations, none across a bin edge: S26 Bakri 49 → 60, S27 Parit Sulong 33 → 26, S35 Tengah-Bulim 20 → 22, S38 Bukit Panjang 4 → 5. v0.4 moved two durations: S23 Gemas 6 → 7 (same bin) and S46 Ayer Hitam 11 → 13 (6-12 h → 12-24 h), and added S53 Mandai Rd (4 h, 0-6 h). v0.5 moved none. v0.6 moved one: S41 Holland Road 32 → 35 (same bin; S31's new start leaves it at 12 h). The three v0.2 new stands are short (S51 1 h, S50 5 h, S52 10 h).
+min 1, quartiles 11.75 / 28 / 51.25, max 174 (v0.6: n = 53, 12 / 28 / 51.5; v0.3: n = 52, 12 / 28 / 51.75; v0.2: 12 / 29 / 50.5; v0.1: n = 49, 12 / 30 / 52; the same 49 after the v0.2 field changes 12 / 30 / 51.5;
+v0: n = 48, 12 / 30 / 50). v0.3 moved four durations, none across a bin edge: S26 Bakri 49 → 60, S27 Parit Sulong 33 → 26, S35 Tengah-Bulim 20 → 22, S38 Bukit Panjang 4 → 5. v0.4 moved two durations: S23 Gemas 6 → 7 (same bin) and S46 Ayer Hitam 11 → 13 (6-12 h → 12-24 h), and added S53 Mandai Rd (4 h, 0-6 h). v0.5 moved none. v0.6 moved one: S41 Holland Road 32 → 35 (same bin; S31's new start leaves it at 12 h). v0.7 moved two, both within 24-48 h: S24 Batu Anam 34 → 40, S33 Namazie 37 → 30, and added S54 30 MP (11 h, 6-12 h); without S54 the quartiles are unchanged. The three v0.2 new stands are short (S51 1 h, S50 5 h, S52 10 h).
 
 | bin | n |
 |---|---|
 | 0-6 h | 6 |
-| 6-12 h | 6 |
+| 6-12 h | 7 |
 | 12-24 h | 12 |
 | 24-48 h | 15 |
 | 48-96 h | 10 |
@@ -85,15 +86,15 @@ turns; 24 h turns would lose the distinction between a night break-in and a two-
 
 `analyse.py` prints these first ("## Headline").
 
-| statistic | v0 (48 stands) | v0.1 (49 stands) | v0.2 (52 stands) | v0.3 (52 stands) | v0.4 (53 stands) | v0.5 (53 stands) | v0.6 (53 stands) |
-|---|---|---|---|---|---|---|---|
-| outcomes | held 3, withdrew 31, broken 7, cut off 5, surrendered 2 | held 3, withdrew 31, broken 7, cut off 5, surrendered 3 | held 6, withdrew 31, broken 7, cut off 5, surrendered 3 | unchanged | held 6, withdrew 32, broken 7, cut off 5, surrendered 3 | unchanged | unchanged |
-| duration, median (IQR) | 30 h (12-50) | 30 h (12-52); 30 h (12-50.5) without the new S49 | 29 h (12-50.5); 30 h (12-51.5) without the new S50-S52 | 28 h (12-51.75) | 28 h (12-51.5); 28 h (12-51.75) without the new S53 | unchanged | unchanged (quartiles 12 / 28 / 51.5) |
-| J tanks present, AT guns recorded (`def_atk_guns` filled) | 13 stands, 6 broken/cut off/surrendered | 15 stands, 8 | 15 stands, 8 | 15 stands, 8 | 15 stands, 8 | 15 stands, 8 | 15 stands, 8 |
-| J tanks present, no AT guns recorded | 4 stands, 3 | 3 stands, 2 | 3 stands, 2 | 3 stands, 2 | 3 stands, 2 | 3 stands, 2 | 3 stands, 2 |
-| J tanks absent | 12 stands, 1 | 12 stands, 1 | 15 stands, 1 | 15 stands, 1 | 15 stands, 1 | 15 stands, 1 | 15 stands, 1 |
-| broken positions broken at night | 6 of 7 | 6 of 7 | 6 of 7 | 6 of 7 | 6 of 7 | 6 of 7 | 6 of 7 |
-| attacker strength known (`att_men_lo` or `_hi`) | 16 of 48 | 21 of 49 | 21 of 52 | 21 of 52 | 22 of 53 | 22 of 53 | 22 of 53 |
+| statistic | v0 (48 stands) | v0.1 (49 stands) | v0.2 (52 stands) | v0.3 (52 stands) | v0.4 (53 stands) | v0.5 (53 stands) | v0.6 (53 stands) | v0.7 (54 stands) |
+|---|---|---|---|---|---|---|---|---|
+| outcomes | held 3, withdrew 31, broken 7, cut off 5, surrendered 2 | held 3, withdrew 31, broken 7, cut off 5, surrendered 3 | held 6, withdrew 31, broken 7, cut off 5, surrendered 3 | unchanged | held 6, withdrew 32, broken 7, cut off 5, surrendered 3 | unchanged | unchanged | held 6, withdrew 33, broken 7, cut off 5, surrendered 3 |
+| duration, median (IQR) | 30 h (12-50) | 30 h (12-52); 30 h (12-50.5) without the new S49 | 29 h (12-50.5); 30 h (12-51.5) without the new S50-S52 | 28 h (12-51.75) | 28 h (12-51.5); 28 h (12-51.75) without the new S53 | unchanged | unchanged (quartiles 12 / 28 / 51.5) | 28 h (11.75-51.25); 28 h (12-51.5) without the new S54 |
+| J tanks present, AT guns recorded (`def_atk_guns` filled) | 13 stands, 6 broken/cut off/surrendered | 15 stands, 8 | 15 stands, 8 | 15 stands, 8 | 15 stands, 8 | 15 stands, 8 | 15 stands, 8 | 15 stands, 8 |
+| J tanks present, no AT guns recorded | 4 stands, 3 | 3 stands, 2 | 3 stands, 2 | 3 stands, 2 | 3 stands, 2 | 3 stands, 2 | 3 stands, 2 | 3 stands, 2 |
+| J tanks absent | 12 stands, 1 | 12 stands, 1 | 15 stands, 1 | 15 stands, 1 | 15 stands, 1 | 15 stands, 1 | 15 stands, 1 | 15 stands, 1 |
+| broken positions broken at night | 6 of 7 | 6 of 7 | 6 of 7 | 6 of 7 | 6 of 7 | 6 of 7 | 6 of 7 | 6 of 7 |
+| attacker strength known (`att_men_lo` or `_hi`) | 16 of 48 | 21 of 49 | 21 of 52 | 21 of 52 | 22 of 53 | 22 of 53 | 22 of 53 | 23 of 54 |
 
 The JACAR pass corrected times more than it moved the distributions: three ends were Tokyo-time values (S01, S03, S21, each about
 1-1.5 h too late) and the S01, S04 and S06 time conflicts were largely the time zone. The counts move only by the new stand S49
@@ -136,6 +137,16 @@ enemy' against the diary's claim of 600 J casualties for 98; S47: J dates at Mer
 crossing (~22:30) against 2/19's corrected 20:30. The proposed AIF perimeter stand (Buona Vista, 13-15 Feb) was not added: no assault fell
 on the 2/18 front and the diary gives neither a first-contact time nor the Japanese unit; its facts are in S45 `notes`.
 
+The 2/26 Bn diary pass (v0.7) replaced two codings with the contemporary January log's times and added one stand. S24 Batu Anam end
+19 Jan 00:00 (coded from 'withdrawal decided evening 18 Jan') → 06:00, the battalion's withdrawal from Fort Rose (04:00-06:00, carriers
+in contact at first light; 34 → 40 h), and S33 Namazie start 27 Jan 08:00 (a 'morning' coding) → 15:00, the first ground attack at
+44 MP (37 → 30 h; D Coy 2/29 14:00 and J 14:30 recorded). S54, 27 Aus Bde at 30 MP on 29 Jan (Kirby's 'Kulai'; 11 h, withdrew_ordered,
+conf m), is a full day's defence against about a battalion with every attack repulsed and an ordered night withdrawal; it adds an
+attacker strength (867, the log's 'approx one Bn') and lowers the lower quartile to 11.75 h. Outcomes other than the new
+`withdrew_ordered` and the tank/AT split are unchanged. The Kranji landing (S36) gains the 2/26 side: landing 20:00 (J 20:15, Kirby
+21:00), no artillery DF, withdrawal keyed to a demolition blown 5 1/2 h late. A Farrer Rd - Tyersall perimeter stand (12-15 Feb) was not
+added, for the same reasons as the 2/18 Buona Vista candidate; its facts are in S45 `notes`.
+
 ## First look at relationships
 
 Small samples: read these as hypotheses, not estimates.
@@ -168,7 +179,7 @@ command ordered the force to stay put while its rear was being cut.
 Jurong Line (abandoned under misread orders). The best-held positions (Kampar S11 81 h, Kota Bharu S01 23 h against a landing, Mersing,
 Kuantan beaches) were prepared or fortified, and every `none`-prep stand bar one ended cut off or surrendered. Preparation looks like it
 matters mainly through AT obstacles and depth, and the field to code next is "AT guns and mines sited and covering the road" (`def_atk_guns`
-is only 17/53 filled).
+is only 17/54 filled).
 
 **Night.** 6 of the 7 broken positions were broken at night (Gurun 01:30; Trolak 03:30; Muar river crossing night 15/16; Bukit Pelandok
 counter-attack 04:00; Sarimbun 22:30; Bukit Timah 20:00-24:00); the exception, Asun, broke at 16:30 (Kirby) or 17:20-17:40 (J) in rain
@@ -176,16 +187,16 @@ and failing light. Jitra (S04) was also broken in at night (02:40-03:30, J), tho
 lessons say it outright: attack at night, between the second half of the night and dawn. Night
 favoured the attacker clearly.
 
-**By month and axis.** December: 14 stands, 2 broken, none cut off; January: 25 stands, 3 broken, 4 cut off, 1 surrendered, 3 held (the v0.2 stands S50-S52) (Muar and
+**By month and axis.** December: 14 stands, 2 broken, none cut off; January: 26 stands (S54 added in v0.7), 3 broken, 4 cut off, 1 surrendered, 3 held (the v0.2 stands S50-S52) (Muar and
 Batu Pahat on the coast axis, where the Guards combined frontal pressure with landings and road blocks); February (island): 14 stands,
-median 12 h, short and confused. The coast axis has the highest cut-off share (3 of 8). The trunk road gives 19 stands, mostly ordered
+median 12 h, short and confused. The coast axis has the highest cut-off share (3 of 8). The trunk road gives 20 stands, mostly ordered
 withdrawals after 1-2 days.
 
-**Defender state.** Fresh units (17) mostly withdrew in order (13); exhausted units (14) supply 5 of the 12 broken or cut-off outcomes.
+**Defender state.** Fresh units (17) mostly withdrew in order (13); exhausted units (15, S54 added in v0.7) supply 5 of the 12 broken or cut-off outcomes.
 The fresh failures are the untrained 45 Ind Bde at Muar (S25), 53 Bde at Bukit Pelandok (S28), 22 Aus Bde at Sarimbun (S34, odds ~5:1)
 and the Bakri force (S26, fresh AIF battalions with shattered Indian ones).
 
-**Odds.** Still not computable as a series. Attacker strength is filled in 22/53 rows (v0.3: 21/52; v0.1: 21/49; v0: 16/48; v0.4 adds S23 coded from the 2/30 estimates), mostly as battalions × 800. The
+**Odds.** Still not computable as a series. Attacker strength is filled in 23/54 rows (v0.3: 21/52; v0.1: 21/49; v0: 16/48; v0.4 adds S23 coded from the 2/30 estimates, v0.7 S54 from the 2/26 log), mostly as battalions × 800. The
 JACAR loss and strength tables give the first primary figures: Kota Bharu 5,318 attacking 2,400-4,000 (J loss 858, 16%); Jitra
 broken at night by the 581-man Saeki Detachment against ~5,400 (about 1:9; J loss 110, 19%); Bakri 2,400-4,245 against 3,000-4,000
 (J loss over the whole Muar-Parit Sulong battle 601 of 5,694, 10.6%). The ratio figures
@@ -227,13 +238,14 @@ were not what decided most stands. Tanks against no AT, night, and the rear bein
 | S26/S27 Bakri - Parit Sulong (v0.3) | 2/29 diary: tank attack 06:45-07:15 18 Jan, 8 tanks (with Kirby and the 2/4 A-Tk diary, against J's night 19/20); road blocks behind 2/29 from 10:00 18 Jan (Kirby dawn 19th, J 20th); three tank attacks at Parit Sulong 21 Jan (with Kirby, against J's none). Diary in `alt_ja`, fields kept; the Jan-Feb log was written from memory |
 | S26/S27/S34 Bakri - Parit Sulong - Sarimbun (v0.5) | 2/19 diary: 45 Bde briefing 09:45 18 Jan already knew of 9 tanks destroyed by 2/29 (a third Australian diary against J's night 19/20); tanks at Parit Sulong 21-22 Jan, 'total for the force 11' claimed (against J's none); Sarimbun: first report of the crossing 20:30, corrected in the same ink from 22:30 (J 22:30, Kirby 22:30; start kept). Within the diaries: Capt Maher (2/29) wounded 08:00 22 Jan (2/19) vs killed 22:00 21 Jan (2/29); night tank attack 22:00 (2/19) vs 19:30/20:30 (2/29); I.O. summaries date 18-23 Jan a day late |
 | S31/S34/S47 Nithsdale - Sarimbun - Mersing (v0.6) | 2/18 diary: Nithsdale claim of 600 J casualties for 98 own vs J Koba Det 'broke a stubbornly resisting enemy' 6 km N of Jemaluang (Kirby 'so mauled'); Sarimbun bombardment from 07:00 vs J fire for effect from 07:30; Mersing: 2/20 in contact N of the river 21 Jan vs J at the NW side of Mersing 24 Jan (probably different events). Diary in `alt_ja`, fields kept; diary reconstructed, times not guaranteed. Within the diary: cease-fire ORs 330 (p.34) vs 339 (p.35) |
+| S24/S33/S36 Fort Rose - Simpang Rengam - Kranji (v0.7) | 2/26 diary: Fort Rose surrounded but not attacked until it left 04:00-06:00 19 Jan vs J withdrawal from the afternoon of 18 Jan (fits 1/13 FFR on its right); Simpang Rengam first ground attack 15:00 27 Jan vs J broke in 14:30 (and D Coy 2/29 14:00, from memory), J's night attack at milestone 49 vs a quiet night in the log; Kranji landing 20:00 (2/26 log) / 21:00 (2/30 log) vs J 20:15 and Kirby 21:00 (start kept). Diary in `alt_ja`, fields kept. Within the diary: 29 Jan losses 6 killed 25 wounded (log) vs 12 killed 51 wounded (narrative); Shell depot blown 04:30 (2/26) vs oil tanks ~05:30 (2/30) |
 | S23/S24 Gemas - Fort Rose (v0.4) | J 11 Inf 3 Coy has the enemy ~4 km W of Gemas at 12:55 16 Jan, a day after the 2/30 diary has the battalion gone (15:15 15 Jan); J '3 counter-attacks repulsed' 16-17 Jan vs two 2/30 patrol clashes. Diary in `alt_ja`, fields kept. Within the diary: Gemencheh blow 16:10 (log) / 16:15 / ~16:20 (narrative), first tank 09:15 (log) / ~08:00 (narrative) / 07:30 (2/4 A-Tk); narrative times used |
 
 ## Gaps (what the next pass needs)
 
-Fill rate by field (of 53; v0.1 of 49 in brackets): def_men_lo 17 (16), def_men_hi 33 (31), def_atk_guns 17 (17), att_men_lo 19 (18),
-att_men_hi 21 (20), att_tanks 33 (30), att_arty_note 20 (18), air 19 (18), demolition 23 (21), c_losses 33 (29), j_losses 27 (21; S35 added in v0.3, S53 in v0.4),
-cut_off_men 20 (17), alt_ja 23 (18; S34 added in v0.5, S31 and S47 in v0.6). The three v0.2 stands and S53 (v0.4) have no `att_units` (the sources do not name the Japanese unit).
+Fill rate by field (of 54; v0.1 of 49 in brackets): def_men_lo 17 (16), def_men_hi 34 (31), def_atk_guns 17 (17), att_men_lo 20 (18),
+att_men_hi 21 (20), att_tanks 33 (30), att_arty_note 21 (18), air 20 (18), demolition 23 (21), c_losses 37 (29; S24, S33, S36 and S54 added in v0.7), j_losses 29 (21; S35 added in v0.3, S53 in v0.4, S33 and S54 in v0.7),
+cut_off_men 20 (17), alt_ja 24 (18; S34 added in v0.5, S31 and S47 in v0.6, S33 in v0.7). The three v0.2 stands and S53 (v0.4) have no `att_units` (the sources do not name the Japanese unit).
 
 1. **Japanese strength and losses per stand.** The main gap, now partly filled for Kota Bharu, Jitra and Bakri-Parit Sulong from the
    25th Army summaries (loss tables by unit); the island losses are by division only, and Slim River has none. JM-54 names the attacking units but rarely numbers; *Senshi Sōsho* vols 1 and 24
@@ -246,8 +258,8 @@ cut_off_men 20 (17), alt_ja 23 (18; S34 added in v0.5, S31 and S47 in v0.6). The
 4. **Number of tanks** in each tank attack (only Gemas, Slim River, Bukit Timah, Gopeng, Gurun are counted).
 5. **Air**: whether J close air support was used at the stand (18/48 mentioned).
 6. Stands still missing or thin: Krohcol at Betong/Kroh 12-15 Dec; Kuala Kangsar and Perak river (unopposed); Kampar Sahum road; Slim
-   River detail from Prasad; Rawang/Serendah 8-10 Jan (S17, l; the 11 Inf diary now times Serendah, a split candidate); Niyor and Kluang 24-25 Jan (counter-attacks rather than stands; Paloh 24 Jan added as S52, conf l); Kulai 29 Jan;
-   island: 2/26 Bn Kranji detail, 11 Div Mandai 10-11 Feb (2/30 Bn's 11 Feb fight added as S53; the 11 Div side still missing), Opium Hill (Malay Regt) from Wigmore/Prasad, the Thomson Road battalions.
+   River detail from Prasad; Rawang/Serendah 8-10 Jan (S17, l; the 11 Inf diary now times Serendah, a split candidate); Niyor and Kluang 24-25 Jan (counter-attacks rather than stands; Paloh 24 Jan added as S52, conf l); Kulai 29 Jan (added as S54 in v0.7, from 2/26 only);
+   island: 2/26 Bn Kranji detail (in S36 since v0.7), 11 Div Mandai 10-11 Feb (2/30 Bn's 11 Feb fight added as S53; the 11 Div side still missing), Opium Hill (Malay Regt) from Wigmore/Prasad, the Thomson Road battalions.
 7. Japanese-side view of each stand's end (when they judged the position taken), to check end times: JM-54 gives it for about a third of
    the stands, the JACAR summaries for most of the stands they cover. Remember they are in Tokyo time.
 8. An `at_cover` column (AT weapons sited, manned, obstacles intact: y/n/partial) to replace the `def_atk_guns` proxy; Asun, Jitra,

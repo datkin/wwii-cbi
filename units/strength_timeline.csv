@@ -101,6 +101,11 @@ C_2_1GR,,,,,,,,,,one company,after_loss,stated,wig08:344,h,'reduced to one compa
 C_2_1GR,1941-12-16,300,,,,,,,,,after_loss,stated,prasad:3632,h,"""mustered only three hundred men""; nq=exact",2/1 Gurkha Rifles
 C_2_20AIF,1942-02-11,90,,,,,,,,,reported,approx,wig16:610,m,nq=approx,about ninety men under Major Robertson of the 2/20th Battalion
 C_2_26AIF,,900,,,,,,,,,establishment,stated,kirby/app10_oob.md,m,units.csv est_men/est_tanks: ,
+C_2_26AIF,1941-11-01,862,,,,,,,,,reported,stated,awm52-2-26:p38,h,"AF W.3008/3009 field return, week ending 1 Nov: 38 offrs (1 Lt-Col, 3 Maj, 8 Capt, 25 Lt, QM) + 824 ORs incl 1st reinfs; W.E. 900 ORs, 78 deficit (awm52-2-26:p38; awm52-2-26:p58)",2/26 Bn
+C_2_26AIF,1941-11-29,833,,,,,,,,,reported,stated,awm52-2-26:p54,h,"field return, week ending 29 Nov: 39 offrs + 794 ORs; 108 OR deficit on W.E. 900 (awm52-2-26:p54; awm52-2-26:p74)",2/26 Bn
+C_2_26AIF,1941-12-13,767,,,,,,,,,reported,stated,awm52-2-26:p102,m,"field return 13 Dec: 34 offrs + 733 ORs (W.E. 776, 46 deficit); the 34 offrs are from an undated W.3008 assigned to this date by page order (awm52-2-26:p102; awm52-2-26:p117)",2/26 Bn
+C_2_26AIF,1941-12-20,798,,,,,,,,,reported,stated,awm52-2-26:p105,m,"field return 20 Dec: 34 offrs + 764 ORs (W.E. 776, 15 deficit); officer return's date assumed from page order (awm52-2-26:p105; awm52-2-26:p121)",2/26 Bn
+C_2_26AIF,1941-12-27,805,,,,,,,,,reported,stated,awm52-2-26:p108,m,"field return 27 Dec, last before contact: 35 offrs + 770 ORs (W.E. 776, 12 deficit); officer return's date assumed from page order (awm52-2-26:p108; awm52-2-26:p125)",2/26 Bn
 C_2_29AIF,,900,,,,,,,,,establishment,stated,kirby/app10_oob.md,m,units.csv est_men/est_tanks: ,
 C_2_29AIF,,130,,,,,,,,,after_loss,stated,wig12:884,h,only 130 men mustered,the 2/29th Battalion
 C_2_29AIF,1941-12-06,878,,,,,,,,,reported,stated,awm52-2-29:p36,h,"AF W.3008/3009 field return: 37 offrs, 841 ORs; incl. 69 reinfs marched in 6 Dec (awm52-2-29:p36; awm52-2-29:p38)",2/29 Bn
