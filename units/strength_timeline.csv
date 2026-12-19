@@ -51,6 +51,7 @@ C_2ASH,1942-02-10,400,,,,,,,,,reported,stated,wig16:230,h,"'less than 400 strong
 C_2ESURREY,1941-12-14,15,,,,,,,,,after_loss,stated,prasad:3507,m,"""only fifteen men left""; the battalion's only reserve; nq=exact; sub-unit of C_2ESURREY",A Company
 C_2ESURREY,1941-12-16,,10,260,,,,,,,reported,stated,prasad:3626,h,"""ten officers and two hundred and sixty men""",2 East Surrey
 C_2LOYALS,,800,,,,,,,,,establishment,stated,kirby/app10_oob.md (1 Malaya Bde),m,units.csv est_men/est_tanks: sent to Segamat 12 Jan (kirby 5187); parent corrected from C_MALAYA: Kirby App.1,
+C_2LOYALS,1942-01-24,240,,,,,,,,,reported,stated,awm52-2-30:p14,m,"3 coys only, under comd 2/30 Bn at Ayer Hitam: A Coy 90, C Coy 30, HQ Coy 120, + 1 mortar and 5 carriers (awm52-2-30:p14; awm52-2-30:p78-79)",2 Loyals
 C_2LOYALS,1942-02-15,,,,,130,,,,,after_loss,approx,perc:3627,h,'totalling only about 130 fighting men'; nq=approx,the 2 Loyal Regt.
 C_2MALAY,,800,,,,,,,,,establishment,stated,gold prasad 4656,m,units.csv est_men/est_tanks: only companies on the mainland; parent corrected from C_MALAYA: reconstructed/oo,
 C_2SEL,,500,,,,,,,,,establishment,stated,gold prasad 4756,m,units.csv est_men/est_tanks: volunteers; parent corrected from C_LOC: FMSVF battalion (prototype: L of C),
@@ -94,7 +95,12 @@ C_2_29AIF,1942-01-28,746,,,,,,,,,reported,approx,awm52-2-29:p120,m,"'strength ap
 C_2_2GR,,800,,,,,,,,,establishment,stated,kirby/app10_oob.md,m,units.csv est_men/est_tanks: ,
 C_2_2GR,1942-01-08,,,,400,,,,,,reported,approx,kirby1:4894,h,approximate strength on the 8th; nq=approx,2/2nd Gurkha Rifles
 C_2_30AIF,,900,,,,,,,,,establishment,stated,kirby/app10_oob.md,m,units.csv est_men/est_tanks: ,
+C_2_30AIF,1941-12-06,853,,,,,,,,,reported,stated,awm52-2-30:dec-p45,h,"AF W.3008/3009 field return: 36 offrs (1 Lt-Col, 3 Maj, 9 Capt, 23 Lt), 817 ORs; 29 OR reinfs required (awm52-2-30:dec-p45; awm52-2-30:dec-p47)",2/30 Bn
+C_2_30AIF,1941-12-13,806,,,,,,,,,reported,stated,awm52-2-30:dec-p50,h,"field return: 34 offrs, 772 ORs; 3 OR reinfs required (awm52-2-30:dec-p50; awm52-2-30:dec-p52)",2/30 Bn
+C_2_30AIF,1941-12-20,800,,,,,,,,,reported,stated,awm52-2-30:dec-p55,h,"field return: 33 offrs, 767 ORs; 9 OR reinfs required (awm52-2-30:dec-p55; awm52-2-30:dec-p58)",2/30 Bn
+C_2_30AIF,1941-12-27,791,,,,,,,,,reported,stated,awm52-2-30:dec-p60,h,"field return, last before contact: 35 offrs, 756 ORs (prev. 767 ORs), 37 on detachment, 20 OR reinfs required; Bn brought to W.E. 9 Jan from 30 reinfs training with it, figure not stated (awm52-2-30:dec-p60; awm52-2-30:dec-p62-63; awm52-2-30:p4)",2/30 Bn
 C_2_30AIF,1942-01-14,38,,,,,,,,,reported,stated,wig11:462,m,the party with Duffy,Duffy
+C_2_30AIF,1942-02-15,1160,,,,,,,,,after_loss,stated,awm52-2-30:app-p4,m,"PW-camp summary (~1945): 1,160 PW (57 offrs) of 1,300 ever on strength in Malaya (60 offrs); battle casualties (dead + missing) 97 (2 offrs); 43 repatriated; PW total, not a field strength at the cease-fire (awm52-2-30:app-p4)",2/30 Bn
 C_2_4MG,,2000,,,,,,,,,reported,quoted,prasad:5280,m,"'From Australia came a machine-gun battalion and 2,000 reinforcements'; nq=exact","a machine-gun battalion and 2,000 reinforcements"
 C_2_4MG,1942-01-24,,,,942,,,,,,reported,stated,wig13:206,h,arrived 24 January,the 2/4th Australian Machine Gun Battalion
 C_2_4MG,1942-02-12,400,,,,,,,,,reported,stated,wig16:718,m,'including 400 in',the 2/4th Machine Gun Battalion

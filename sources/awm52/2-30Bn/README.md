@@ -148,6 +148,8 @@ Sources: `sources/jacar/campaign_summary_to_31jan` and `sources/jacar/11inf_3coy
 
 ## (d) Stand-table proposals (analysis/stands/stands.csv). PROPOSALS ONLY; not applied.
 
+**Status: APPLIED 2026-12-19** to `analysis/stands/stands.csv` (v0.4: S22, S23, S24, S33, S36, S42, S46, and the Mandai fight of 11 Feb as new stand S53) and `units/strength_manual.csv`; see `analysis/stands/CHANGELOG_awm52_2-30.md` for every change, the options chosen and the proposals applied differently. The table below is kept as proposed. Note: the bridge-repair passage cited as p.65 below and in (b) and (e) is on p.61.
+
 | Stand | Field | Current | Proposed | Cite |
 |---|---|---|---|---|
 | S22 Gemencheh | start | 1942-01-14T16:00 | 1942-01-14T16:10 (first sighting ~16:00, phone 16:02, blow 16:10 log / ~16:20 narrative) | 059:p.7, 45–46, 57 |
