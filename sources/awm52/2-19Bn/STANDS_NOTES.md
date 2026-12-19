@@ -1,7 +1,8 @@
 # Proposed changes to `analysis/stands/stands.csv` from the 2/19 Bn war diary (AWM52 8/3/19/9, 8/3/19/5)
 
-**Status: PROPOSED (not applied).** These are proposals only. Nothing has been edited in `analysis/stands/stands.csv`,
-`units/*` or `docs/design/*`.
+**Status: APPLIED 2026-12-19** to `analysis/stands/stands.csv`, `units/strength_manual.csv`, `docs/design/rule-ledger.md` and
+`docs/design/logistics-evidence.md` (stands v0.5); see `analysis/stands/CHANGELOG_awm52_2-19.md` for every change, the options chosen and
+the proposals not applied. The text below is the proposal as written.
 
 **How to read this file**
 - Citations use `awm52-2-19:pNN` (PDF pages of RCDIG1021337) and `awm52-2-19:dec-pNN` (RCDIG1021334); see `README.md` and
