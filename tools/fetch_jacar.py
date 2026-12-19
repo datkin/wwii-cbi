@@ -115,9 +115,10 @@ def main():
 
 def scan(a, m, s_ref, s_folder, s_img):
     parent = int(a.csv.lstrip("C"))
-    cat = Path(__file__).resolve().parent.parent / "sources/jacar/folder_malaya_java_241.csv"
-    tops = sorted(int(r["レファレンスコード"][1:])
-                  for r in csv.DictReader(open(cat, encoding="utf-8")))
+    tops = sorted({int(r["レファレンスコード"][1:])
+                   for cat in (Path(__file__).resolve().parent.parent / "sources/jacar").glob("folder_*.csv")
+                   for r in csv.DictReader(open(cat, encoding="utf-8-sig"))
+                   if r.get("レファレンスコード", "").startswith("C")})
     nxt = min([t for t in tops if t > parent], default=parent + 100 * 100)
     refs = list(range(parent + 100, nxt, 100))
     if s_ref not in refs:
