@@ -653,8 +653,7 @@ C_XBN,C_22AUSBDE,part_of,1942-02-10,,kirby1:6682,h,CHANGE from C_WESTAREA (a REF
 C_XBN,C_22AUSBDE,under_command,1942-02-10,,wig16:62,m,
 C_ZFORCE,C_ABDA,part_of,1941-12-08,,extract,m,parent at start (units.csv); start = first dated mention
 J_114INF,J_35BDE,part_of,,,wig07:307,l,undated record: not applied to state
-J_114INF,J_35BDE,part_of,1941-12-08,,kirby/app15.md,h,parent at start (units.csv)
-J_114INF,J_18DIV,detached,1942-01-31,,jm54:1133,h,
+J_114INF,J_18DIV,part_of,1941-12-08,,kirby/app15.md,h,parent at start (units.csv)
 J_11INF,J_9BDE,part_of,,,jm54:754,l,undated record: not applied to state
 J_11INF,J_9BDE,part_of,,,wig07:305,l,undated record: not applied to state
 J_11INF,J_9BDE,part_of,1941-12-08,,kirby/app15.md; prasad/appH,h,parent at start (units.csv)
@@ -782,7 +781,6 @@ J_55INF,C_18DIV,part_of,,,kirby1:5699,l,undated record: not applied to state
 J_55INF,J_23BDE,under_command,,,jm54:1042,l,undated record: not applied to state
 J_55INF,J_25ARMY,under_command,,,jm54:1042,l,undated record: not applied to state
 J_55INF,J_23BDE,part_of,1941-12-28,,prasad/appH,m,parent at start (units.csv); start = first dated mention
-J_55INF,J_18DIV,detached,1942-01-31,,jm54:1133,h,
 J_56DIV,J_25ARMY,part_of,,,jm54:178,l,undated record: not applied to state
 J_56DIV,J_25ARMY,part_of,1941-12-08,,kirby/app15.md note 2,h,parent at start (units.csv)
 J_56INF,J_23BDE,part_of,,,jm54:607,l,undated record: not applied to state

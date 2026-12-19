@@ -169,7 +169,7 @@ C_WESTFORCE,,,,,,,,,,The equivalent of one strong division,reported,approx,perc:
 C_XBN,1942-02-10,200,,,,,,,,,after_loss,approx,wig16:258,h,about 200 Australians mustered by Lieut Colonel Boyes; nq=approx,"""X"" Battalion"
 C_XBN,1942-02-11,,,,,,,,,,after_loss,stated,kirby1:6727,m,'Only a few survivo[rs] succeeded in finding their way back to Reformatory Road'; nq=few; loss cat survivors,‘X’ Battalion
 J_114INF,,3500,,,,,,,,,reported,stated,wig07:307,h,"each regiment 3,500 strong",114th and 124th Regts
-J_114INF,1941-12-08,3525,,,,,,,,,establishment,stated,kirby/app15.md,h,units.csv est_men/est_tanks: not yet in Malaya; parent corrected from J_18DIV: Kirby App.15: 35th Inf Bde (Ka,
+J_114INF,1941-12-08,3525,,,,,,,,,establishment,stated,kirby/app15.md,h,"units.csv est_men/est_tanks: 18th Division (Mutaguchi), in Malaya and on Singapore Island, NOT Borneo: sailed",
 J_11INF,,2600,,,,,,,,,reported,stated,wig07:305,h,"each regiment 2,600 strong",11th and 41st Regts
 J_11INF,1941-12-08,2600,,,,,,,,,establishment,stated,kirby/app15.md; prasad/appH,h,units.csv est_men/est_tanks: main body landed at Telok Anson; III Bn detached as Ichikawa Det,
 J_14TK,1941-12-08,,,,,,,45,,,establishment,stated,kirby/app15.md note 3,h,units.csv est_men/est_tanks: 45 light tanks; with the Guards Division from Feb 1942,

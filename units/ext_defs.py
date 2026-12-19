@@ -185,7 +185,7 @@ DEFS = [
 ("J_143INF","J","143 Inf","143rd Infantry Regiment (55th Division)","regt","inf","J_55DIV","","","kirby p.3184","",r"143rd (?:infantry )?regt|143rd regiment|143rd infantry"),
 ("J_23BDE","J","23 Inf Bde","23rd Infantry Brigade (Takumi Detachment)","bde","hq","J_18DIV","","","kirby/app15.md; prasad/appH","Maj-Gen H. Takumi; 55th + 56th Inf; Kota Bharu landing",
     r"23rd infantry (?:brigade|group)|23rd brigade|kota ?bharu detachment|takumi|23 inf"),
-("J_35BDE","J","35 Inf Bde","35th Infantry Brigade (Kawaguchi Detachment; Borneo)","bde","hq","J_18DIV","","","kirby/app15.md; prasad/appH","Maj-Gen K. Kawaguchi; 114th + 124th Inf; Borneo",r"35th infantry brigade|kawaguchi"),
+("J_35BDE","J","35 Inf Bde","35th Infantry Brigade (Kawaguchi Detachment; Borneo)","bde","hq","J_18DIV","","","kirby/app15.md; prasad/appH","Maj-Gen K. Kawaguchi; Kawaguchi Det = 35 Bde HQ + 124th Inf only, to Borneo (Miri 16 Dec 1941; ja.wikipedia 第18師団 / 英領ボルネオ作戦). The 114th Inf stayed with 18th Div and fought in Malaya (see J_114INF)",r"35th infantry brigade|kawaguchi"),
 ("J_124INF","J","124 Inf","124th Infantry Regiment (Borneo)","regt","inf","J_35BDE","","","kirby/app15.md","not in Malaya",r"124th (?:infantry )?reg"),
 ("J_3GDS","J","3 Gds","3rd Guards Infantry Regiment","regt","inf","J_IGD","","","kirby/app15.md; prasad/appH","Col Oinuma; guard duty in French Indo-China; one bn (III/3) crossed to Singapore",r"3rd guards?|3 gi\b|\biii/3rd guard|3rd konoye"),
 ("J_GDSINFGP","J","Gds Inf Gp","Guards Infantry Group Headquarters","bde","hq","J_IGD","","","kirby/app15.md","Maj-Gen Kobayashi",r"guards infantry group|infantry group headquarter|assault group"),

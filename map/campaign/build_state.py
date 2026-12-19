@@ -11,6 +11,9 @@ What is stated and what is not (every element carries a 'k' kind and the record 
   observations  k=stated   pos/mv/eng/dem/ud record puts the unit at a place at a date (and time where given)
                 k=order    an ord record (hold/occupy/...) puts it there: INFERRED from the order
                 k=rel      the place slot names another unit ("left of 4 Norfolk"): INFERRED, placed at that unit
+                k=inferred_enemy  generic 'the enemy' attributed to a formation (units/enemy_attribution.csv): INFERRED
+                k=secondary_ja    Japanese Wikipedia unit events after Senshi Sosho (sources/jawiki/j_unit_events.csv): SECONDARY
+                                  source, not hand-checked against the original; a stated/order observation within 24 h wins
                 tq         time quality: clock | clock_jm_shifted (low confidence) | part | none (12:00) | ctx_date
                 fl         flags: jump (contradicts the unit's chronology), g_fixed (Kirby OCR day), ...
   fronts        DERIVED per axis: J front = furthest point along the axis any Japanese observation has reached so
@@ -214,6 +217,159 @@ def load_inferred(path=os.path.join(ROOT, "units", "enemy_attribution.csv")):
     if not os.path.exists(path):
         return {}
     return {(r["rid"], r["role"], r["surface"]): r for r in csv.DictReader(open(path)) if r["inferred_unit_id"]}
+
+
+# ------------------------------------------------------------------- secondary source: Japanese Wikipedia (k=secondary_ja)
+JAWIKI = os.path.join(ROOT, "sources", "jawiki", "j_unit_events.csv")
+JAWIKI_LABEL = "Japanese Wikipedia, after Senshi S\u014dsho"
+JAWIKI_UNIT = {"J_KAWAMURA": "J_9BDE", "J_KAWAGUCHI": "J_35BDE"}   # article names for the detachment -> its HQ in units.csv
+JAWIKI_BBOX = (1.1, 10.7, 99.0, 104.6)        # Malaya, Singapore and southern Thailand (Chumphon - Singapore)
+# Hand decisions for place strings the generic cleaner cannot settle: (unit, date, place_en) or place_en -> (use, reason).
+# use = a single place string (the endpoint justified by the event) or None (skip, with the reason logged).
+JAWIKI_PLACE = {
+    ("J_6TK", "1942-01-07", "Trolak, Slim River"): ("Trolak", "attack from Trolak (08:10) to Slim (11:00): the start of the attack"),
+    ("J_6TK", "1942-01-06/1942-01-07", "Trolak, Slim River, Slim"): (None, "duplicate of the 7 Jan Trolak-Slim row, less precise (night 6/7, conf m)"),
+    ("J_56INF", "1941-12-22", "Kuala Krai to Kuantan"): (None, "multi-place range: the move only began that day; Kuantan was reached 31 Dec"),
+    ("J_55INF", "1942-01-08", "Kuantan to Mersing"): (None, "multi-place range: ordered toward Mersing (an order, not a position)"),
+    ("J_5DIV", "1941-12-08", "Singora, Patani"): (None, "two simultaneous landing places; 41st/42nd rows give each"),
+    ("J_42INF", "1941-12-08", "Patani, Tepha"): (None, "two simultaneous landing places (Tepha not in the gazetteer)"),
+    ("J_42INF", "1941-12-08", "Patani and Tepha airfields"): (None, "two places (Tepha not in the gazetteer)"),
+    ("J_5DIV", "1941-12-11/1942-01-06", "Jitra, Kampar, Slim River"): (None, "multi-place summary over four weeks (conf l)"),
+    ("J_5GDS", "1942-01-18", "Muar - Parit Sulong - Yong Peng road"): (None, "multi-place route: sent along the road, endpoint not reached that day"),
+    ("J_4GDS", "1942-01-18", "Muar - Parit Sulong - Batu Pahat road"): (None, "multi-place route: sent along the road, endpoint not reached that day"),
+    ("J_5DIV", "1942-02-08", "Johore Strait / NW Singapore Island (Sarimbun)"): ("Sarimbun", "crossing: the landing area named in the row (Sarimbun)"),
+    "Selangor (Kuala Selangor)": ("Kuala Selangor", "the state name stands for the town given in brackets"),
+    "\"Sungei Siput\" (as printed; near Kampar R.)": (None, "place as printed (Sungei Siput, 50 km N of Kampar) contradicts the stated location"),
+    "Thailand (overland) / Bangkok (III Bn by sea)": (None, "outside Malaya / southern Thailand (Bangkok)"),
+    "Thailand to Malaya": (None, "multi-place range, country level"),
+    "Thai-Malaya border": (None, "frontier line, not a point"),
+    "(planned Kuantan landing)": (None, "planned, not carried out: no position"),
+    "(Singapore attack OOB)": (None, "order of battle, no place"),
+    "Johore Strait": (None, "water line, not a point (too vague)"),
+    "south Johore (vs Singapore Island)": (None, "region, not a point (too vague)"),
+}
+
+
+def jawiki_cat(why):
+    """skip reason -> category for the coverage counts"""
+    for k, c in (("outside Malaya", "outside the theatre"), ("outside the map window", "outside the map window"), ("duplicate", "duplicate row"),
+                 ("multi-place", "multi-place / range"), ("simultaneous", "multi-place / range"), ("two places", "multi-place / range"),
+                 ("not identified", "place unidentified"), ("contradicts", "place unidentified"), ("too vague", "place too vague"),
+                 ("not a point", "place too vague"), ("unit not in", "unit not in units.csv"), ("date range", "date range, event not landed/attacked/captured/advanced_to"),
+                 ("month only", "no day (month only)"), ("no place", "no place"), ("planned", "no place")):
+        if k in why:
+            return c
+    return "other"
+
+
+def jawiki_clean(s):
+    """Strip quotes, '(as printed ...)' notes and other bracketed notes; keep the bare place name."""
+    s = s.replace("\u201c", '"').replace("\u201d", '"')
+    s = re.sub(r"\((?:as printed|probably|identification|unidentified)[^)]*\)", "", s)
+    s = re.sub(r"\([^)]*\)", "", s)
+    s = s.replace('"', "").replace("'", "")
+    return re.sub(r"\s+", " ", s).strip(" ,;")
+
+
+def jawiki_time(r):
+    """-> (datetime or None, tq, note). Date only -> 12:00 (as other untimed records); 'night of <that day>' in the detail -> 22:00
+    (the default for 'night'). Clock times in the detail are not used (Senshi Sosho keeps Tokyo time; unconverted). A range uses its start for landed / attacked, its end for captured / advanced_to; other events with a range are skipped."""
+    d, ev = r["date"].strip(), r["event"]
+    if re.fullmatch(r"\d{4}-\d{2}", d) or not d:
+        return None, "", "month only, no day"
+    if "/" in d:
+        a, b = d.split("/", 1)
+        if ev in ("landed", "attacked"):
+            d, note = a, "date range: start used (" + ev + ")"
+        elif ev in ("captured", "advanced_to"):
+            d, note = b, "date range: end used (" + ev + ")"
+        else:
+            return None, "", f"date range with event '{ev}' (neither start nor end justified)"
+    else:
+        note = ""
+    try:
+        day = datetime.strptime(d, "%Y-%m-%d")
+    except ValueError:
+        return None, "", "unparsed date"
+    m = re.search(r"\bnight of (?:the )?(\d{1,2})(?:st|nd|rd|th)?\b", r["detail_en"], re.I)
+    if "/" not in r["date"] and m and int(m.group(1)) == day.day:      # 'night of 8th' / 'night of 8 Feb' on the row's own day
+        return day.replace(hour=22), "part", note
+    return day.replace(hour=12), "none", note
+
+
+def load_jawiki(units, path=JAWIKI):
+    """sources/jawiki/j_unit_events.csv -> (observations by unit, skipped rows, sentence texts). Places through the gazetteer
+    (build_places.Resolver: place_alias.csv, places.csv); nothing is written."""
+    import build_places as BPL
+    if not os.path.exists(path):
+        return {}, [], {}
+    PR = BPL.Resolver()
+    obs, skipped, sents = defaultdict(list), [], {}
+    for n, r in enumerate(csv.DictReader(open(path, encoding="utf-8")), start=2):
+        line = f"j_unit_events.csv:{n}"
+        def skip(why):
+            skipped.append({"line": n, "unit": r["unit_id"], "date": r["date"], "place": r["place_en"], "event": r["event"], "conf": r["conf"], "why": why})
+        uid = JAWIKI_UNIT.get(r["unit_id"], r["unit_id"])
+        if uid not in units:
+            skip("unit not in units.csv")
+            continue
+        raw = r["place_en"].strip()
+        if not raw:
+            skip("no place")
+            continue
+        hand = JAWIKI_PLACE.get((r["unit_id"], r["date"], raw)) or JAWIKI_PLACE.get(raw)
+        hand_note = ""
+        if hand:
+            if hand[0] is None:
+                skip(hand[1])
+                continue
+            pl, hand_note = hand
+        else:
+            pl = jawiki_clean(raw)
+        if not pl:
+            skip("no place")
+            continue
+        if re.search(r",|\s/\s|\bto\b|\s-\s|\band\b", pl):
+            skip("multi-place string")
+            continue
+        g = PR.resolve(pl)
+        if not g["lat"]:
+            skip("place not identified / not in the gazetteer (" + (g["note"] or "unresolved") + ")")
+            continue
+        ll, acc = (float(g["lat"]), float(g["lon"])), int(float(g["acc_m"]))
+        if not (JAWIKI_BBOX[0] <= ll[0] <= JAWIKI_BBOX[1] and JAWIKI_BBOX[2] <= ll[1] <= JAWIKI_BBOX[3]):
+            skip("outside Malaya / Singapore / southern Thailand")
+            continue
+        if g["relation"].startswith(("between:", "along_road:")):
+            skip("multi-place string")
+            continue
+        if acc > MAX_ACC:
+            skip(f"place too vague ({acc / 1000:.0f} km)")
+            continue
+        t, tq, tnote = jawiki_time(r)
+        if t is None:
+            skip(tnote)
+            continue
+        if not (T0 <= t < T1):
+            skip("outside the map window (8 Dec 1941 - 15 Feb 1942)")
+            continue
+        fl = [x for x in (tnote, ("place: " + hand_note) if hand_note else "", ("place: " + g["note"]) if g["note"] else "") if x]
+        if re.search(r"identification inferred|as printed", raw):
+            fl.append("place identification inferred by the researcher (" + raw + ")")
+        sents[line] = f"{r['quote_ja']} \u2014 {r['detail_en']} [ja.wikipedia \u300c{r['article']}\u300d, citing {r['cites']}]"
+        ob = {"t": t.strftime("%Y-%m-%dT%H:%M"), "ll": [round(ll[0], 5), round(ll[1], 5)], "acc": acc, "pl": raw,
+              "gm": f"jawiki:{g['place_id']} ({g['how']}, {g['relation'] or 'at'})", "k": "secondary_ja", "r": r["event"], "tq": tq,
+              "s": [line], "as": r["unit_id"], "um": "jawiki unit_id" + (" (mapped)" if uid != r["unit_id"] else ""), "rel": g["relation"],
+              "sd": "J", "id": line, "cf": r["conf"],
+              "sj": {"article": r["article"], "detail": r["detail_en"], "quote": r["quote_ja"], "cites": r["cites"], "conf": r["conf"],
+                     "place_ja": r["place_ja"], "commander": r["commander"], "event": r["event"], "date": r["date"]}}
+        if fl:
+            ob["fl"] = fl
+        if any(o["t"] == ob["t"] and o["ll"] == ob["ll"] for o in obs[uid]):
+            skip("duplicate of an earlier row (same unit, day and place)")
+            continue
+        obs[uid].append(ob)
+    return obs, skipped, sents
 
 
 def load_sents(segdir):
@@ -615,10 +771,14 @@ class Strength:
 
 # ------------------------------------------------------------------------------------------------------------ build
 class Builder:
-    def __init__(self, recs, sents, inferred="auto"):
-        """inferred: {(rid, role, surface): attribution row} from units/enemy_attribution.csv ('auto' loads it; {} or None = none)."""
+    def __init__(self, recs, sents, inferred="auto", jawiki=True):
+        """inferred: {(rid, role, surface): attribution row} from units/enemy_attribution.csv ('auto' loads it; {} or None = none).
+        jawiki: load sources/jawiki/j_unit_events.csv as the secondary_ja class (False = baseline without it)."""
         self.R = Resolver()
         self.inf_attr = load_inferred() if inferred == "auto" else (inferred or {})
+        self.sj_pending, self.sj_skipped, sj_sents = load_jawiki(self.R.units) if jawiki else ({}, [], {})
+        sents.update(sj_sents)
+        self.sj_stats = Counter()
         self.inf_pending = defaultdict(list)      # unit -> inferred_enemy observations awaiting the 24 h rule
         self.inf_dropped = Counter()
         self.org = Org(self.R)
@@ -813,7 +973,30 @@ class Builder:
             self.obs[u].sort(key=lambda o: (o["t"], o["k"] != "stated"))
         self.generic.sort(key=lambda o: o["t"])
         self.relative(deferred)
+        self.merge_secondary_ja()
         self.merge_inferred()
+
+    def merge_secondary_ja(self):
+        """Add secondary_ja observations (Japanese Wikipedia, after Senshi Sosho). A separate provenance class: a stated or
+        order observation of the same unit within 24 h wins (the row is dropped, counted); it beats inferred_enemy (see
+        merge_inferred) and the modelled layer; only conf h ones may set the J front."""
+        st = self.sj_stats
+        for uid, lst in self.sj_pending.items():
+            have = [datetime.strptime(o["t"], "%Y-%m-%dT%H:%M") for o in self.obs.get(uid, []) if o["k"] in ("stated", "order")]
+            for ob in sorted(lst, key=lambda o: o["t"]):
+                t = datetime.strptime(ob["t"], "%Y-%m-%dT%H:%M")
+                if any(abs((t - x).total_seconds()) <= 86400 for x in have):
+                    st["dropped_stated_or_order_within_24h"] += 1
+                    ob["_dropped"] = 1
+                    continue
+                self.obs[uid].append(ob)
+                st["kept"] += 1
+                st["kept_conf_" + ob["cf"]] += 1
+                self.cited.update(ob["s"])
+                if ob["cf"] == "h":
+                    self.generic.append(dict(ob, u=uid))
+            self.obs[uid].sort(key=lambda o: (o["t"], o["k"] != "stated"))
+        self.generic.sort(key=lambda o: o["t"])
 
     def merge_inferred(self):
         """Add inferred_enemy observations (units/enemy_attribution.csv). A separate provenance class: one never overrides a
@@ -824,6 +1007,7 @@ class Builder:
                 self.inf_stats["unit_unknown"] += len(lst)
                 continue
             stated = [datetime.strptime(o["t"], "%Y-%m-%dT%H:%M") for o in self.obs.get(uid, []) if o["k"] == "stated"]
+            sjt = [datetime.strptime(o["t"], "%Y-%m-%dT%H:%M") for o in self.obs.get(uid, []) if o["k"] == "secondary_ja"]
             seen = set()
             for iob in sorted(lst, key=lambda o: o["t"]):
                 key = (iob["t"], iob["pl"], iob["id"], iob["inf"]["surface"])
@@ -833,6 +1017,9 @@ class Builder:
                 seen.add(key)
                 if any(abs((t - st).total_seconds()) <= 86400 for st in stated):
                     self.inf_stats["dropped_stated_within_24h"] += 1
+                    continue
+                if any(abs((t - st).total_seconds()) <= 86400 for st in sjt):
+                    self.inf_stats["dropped_secondary_ja_within_24h"] += 1    # secondary_ja beats inferred_enemy
                     continue
                 self.obs[uid].append(iob)
                 self.inf_stats["kept"] += 1
@@ -1020,7 +1207,8 @@ class Builder:
                 while ptr < len(pa) and pa[ptr][0]["t"] <= ts:
                     o, c = pa[ptr]
                     ptr += 1
-                    if o["sd"] == "J" and (o["k"] == "stated" or o["k"] == "inferred_enemy" and o["inf"]["conf"] == "h"):
+                    if o["sd"] == "J" and (o["k"] == "stated" or o["k"] == "inferred_enemy" and o["inf"]["conf"] == "h"
+                                           or o["k"] == "secondary_ja" and o["cf"] == "h"):
                         ot = datetime.strptime(o["t"], "%Y-%m-%dT%H:%M")
                         if jmax is None:
                             ok = c <= ENTRY.get(a, 60000)
@@ -1049,6 +1237,8 @@ class Builder:
                                    "bar": self.bar(L, f[0])}
                         if f[1]["k"] == "inferred_enemy":
                             k[side]["inf"] = 1          # this front point rests on an inferred enemy attribution
+                        if f[1]["k"] == "secondary_ja":
+                            k[side]["sj"] = 1           # this front point rests on Japanese Wikipedia (secondary source)
                 if jmax and cfront and cfront[0] > jmax[0]:
                     k["gap_km"] = round((cfront[0] - jmax[0]) / 1000, 1)
                 keys.append(k)
@@ -1112,12 +1302,14 @@ class Builder:
                 u = units[f]
                 mem = []
                 for m in sorted(ms)[:14]:
-                    mem.append([m, located[m]["pl"], located[m]["t"][5:16], located[m]["s"][:2]] + ([1] if located[m]["k"] == "inferred_enemy" else []))
+                    mem.append([m, located[m]["pl"], located[m]["t"][5:16], located[m]["s"][:2]] + ([1] if located[m]["k"] == "inferred_enemy" else [2] if located[m]["k"] == "secondary_ja" else []))
                     self.cited.update(located[m]["s"][:2])
                 row = {"d": d, "u": f, "name": u["short"], "sd": u["side"], "ech": u["echelon"], "lvl": SECT_ECH[u["echelon"]],
                        "n": len(ms), "poly": blob(pts, 2500), "mem": mem}
                 if any(located[m]["k"] == "inferred_enemy" for m in ms):
                     row["inf"] = 1                          # hull includes a unit placed only by an inferred enemy attribution
+                if any(located[m]["k"] == "secondary_ja" for m in ms):
+                    row["sj"] = 1                           # hull includes a unit placed by Japanese Wikipedia (secondary source)
                 out.append(row)
         return out
 
@@ -1166,6 +1358,8 @@ class Builder:
                            "s": o["s"][:2], "k": o["k"], "km": round((c - contact) / 1000, 1)}
                     if o["k"] == "inferred_enemy":
                         ent["inf"] = 1
+                    if o["k"] == "secondary_ja":
+                        ent["sj"] = 1
                     if self.str.is_combat(uid):
                         lo, hi, basis, src = self.str.band(uid, t)
                         ent.update(lo=round(lo), hi=round(hi), basis=basis)
@@ -1194,6 +1388,8 @@ class Builder:
                     infflag = {"inf": 1}
                 else:
                     infflag = {}
+                if any(e.get("sj") for e in J["units"] + C["units"]) or key.get("j", {}).get("sj"):
+                    infflag["sj"] = 1
                 out.append({**infflag, "axis": a, "date": d, "t": t.strftime("%Y-%m-%dT%H:%M"),
                             "contact": key.get("j", key.get("c"))["at"], "J": J, "C": C,
                             "ratio_lo": None if rlo is None else round(rlo, 2), "ratio_hi": None if rhi is None else round(rhi, 2),
@@ -1235,6 +1431,8 @@ class Builder:
                    "s": (o.get("s") or [])[:2], "k": o["k"] if src == "obs" else "modelled (" + o["k"] + ")", "km": 0}
             if o.get("k") == "inferred_enemy":
                 ent["inf"] = 1
+            if o.get("k") == "secondary_ja":
+                ent["sj"] = 1
             if self.str.is_combat(uid):
                 lo, hi, basis, fs = self.str.band(uid, t)
                 ent.update(lo=round(lo), hi=round(hi), basis=basis)
@@ -1267,6 +1465,8 @@ class Builder:
                     if uid == "J_1TK" and "J_MUKAIDE" in counted:
                         continue        # Mukaide Det is built round 1 Tank Regt: do not count its tanks twice
                     add(uid, dict(o, pl=(o.get("pl") or "") + " (with its division, assumed)"), src, via=div)
+                    if all(x["k"] == "secondary_ja" for x in self.obs[uid]):
+                        sides["J"]["units"][-1]["sj"] = 1   # known to be in Malaya only from Japanese Wikipedia (e.g. 114 Inf)
                     counted.add(uid)
         if not sides["J"]["units"] and not sides["C"]["units"]:
             return None
@@ -1284,6 +1484,8 @@ class Builder:
                "modelled": True, "gap": gap, "cutoff": []}
         if any(e.get("inf") for e in J["units"] + C["units"]):
             row["inf"] = 1
+        if any(e.get("sj") for e in J["units"] + C["units"]):
+            row["sj"] = 1
         return row
 
     # -- modelled layer: last known / assigned position -----------------------------------------------------------
@@ -1576,6 +1778,7 @@ def main():
     ap.add_argument("--axes", default=AXES_FILE, help="front_axes.json: {axis_id: {desc, pts: [[lat, lon], ...]}} overriding AXES_DEF per axis (optional)")
     ap.add_argument("--sents", default=os.path.join(HERE, "sentences.json"))
     ap.add_argument("--no-inferred", action="store_true", help="ignore units/enemy_attribution.csv (baseline without inferred enemy observations)")
+    ap.add_argument("--no-jawiki", action="store_true", help="ignore sources/jawiki/j_unit_events.csv (baseline without the secondary_ja class)")
     a = ap.parse_args()
     AXES_FILE = a.axes
     if a.files:
@@ -1590,7 +1793,7 @@ def main():
     sents = load_sents(a.seg)
     dstats = Counter()
     assign_dates(recs, dstats)
-    B = Builder(recs, sents, inferred={} if a.no_inferred else "auto")
+    B = Builder(recs, sents, inferred={} if a.no_inferred else "auto", jawiki=not a.no_jawiki)
     B.observations()
     B.flag_jumps()
     moves = B.build_moves()
@@ -1625,12 +1828,12 @@ def main():
         t = day.replace(hour=18)
         cur = {"C": 0, "J": 0}
         curs = {"C": 0, "J": 0}
-        kinds = {s: {"stated": 0, "inferred": 0, "inferred_enemy": 0, "modelled": 0} for s in "CJ"}
+        kinds = {s: {"stated": 0, "inferred": 0, "inferred_enemy": 0, "secondary_ja": 0, "modelled": 0} for s in "CJ"}
         for u in B.obs:
             o, via = B.position(u, t, parent_fallback=False)
             if o:
                 cur[u[0]] += 1
-                kinds[u[0]]["stated" if o["k"] == "stated" else "inferred_enemy" if o["k"] == "inferred_enemy" else "inferred"] += 1
+                kinds[u[0]]["stated" if o["k"] == "stated" else o["k"] if o["k"] in ("inferred_enemy", "secondary_ja") else "inferred"] += 1
                 if o["t"][:10] == d:
                     curs[u[0]] += 1
         for u in B.mod_counts[d][1]:
@@ -1638,7 +1841,7 @@ def main():
                 kinds[u[0]]["modelled"] += 1
         per_day[d] = {"placed_C": cur["C"], "placed_J": cur["J"], "today_C": curs["C"], "today_J": curs["J"],
                       "stated_C": kinds["C"]["stated"], "stated_J": kinds["J"]["stated"], "inferred_C": kinds["C"]["inferred"],
-                      "inferred_J": kinds["J"]["inferred"], "inf_enemy_C": kinds["C"]["inferred_enemy"], "inf_enemy_J": kinds["J"]["inferred_enemy"], "modelled_C": kinds["C"]["modelled"], "modelled_J": kinds["J"]["modelled"],
+                      "inferred_J": kinds["J"]["inferred"], "inf_enemy_C": kinds["C"]["inferred_enemy"], "inf_enemy_J": kinds["J"]["inferred_enemy"], "secondary_ja_J": kinds["J"]["secondary_ja"], "modelled_C": kinds["C"]["modelled"], "modelled_J": kinds["J"]["modelled"],
                       "island_disposition_C": B.mod_kinds[d].get("disposition", 0), "island_area_C": B.mod_kinds[d].get("sector", 0),
                       "records": len(rs), "used": len(used), "dropped": len(rs) - len(used),
                       "why": dict(why.most_common(5)),
@@ -1665,6 +1868,12 @@ def main():
         "observations_relative": sum(1 for v in B.obs.values() for o in v if o["k"] == "rel"),
         "observations_inferred_enemy": sum(1 for v in B.obs.values() for o in v if o["k"] == "inferred_enemy"),
         "inferred_enemy": {"attribution_rows_attributed": len(B.inf_attr), **dict(B.inf_stats)},
+        "observations_secondary_ja": sum(1 for v in B.obs.values() for o in v if o["k"] == "secondary_ja"),
+        "secondary_ja": {"source": "sources/jawiki/j_unit_events.csv", "label": JAWIKI_LABEL,
+                         "rows": len(B.sj_skipped) + sum(len(v) for v in B.sj_pending.values()),
+                         "placed": sum(len(v) for v in B.sj_pending.values()), **dict(B.sj_stats),
+                         "skipped": len(B.sj_skipped), "skipped_by_reason": dict(Counter(jawiki_cat(x["why"]) for x in B.sj_skipped).most_common()),
+                         "skipped_rows": B.sj_skipped},
         "time_quality": dict(Counter(o["tq"] for v in B.obs.values() for o in v)), "obs_place_accuracy": dict(acc),
         "used_by_source": dict(srcs), "per_day": per_day, "moves": len(moves), "moves_dropped_too_long": B.long_moves,
         "unplaced_strings": B.unplaced.most_common(40),
@@ -1685,6 +1894,7 @@ def main():
                      "Fronts are derived, not stated; axes are straight segments between towns except Tapah-Labis (traced road).",
                      "Command sectors are hulls of the located units of a formation on that day (parents by date from oob_timeline.csv); they are not stated boundaries.",
                      "Force ratios are MODELLED: stated strengths (+-15%) from strength_timeline.csv, else establishment (60-100%). From 9 Feb Singapore island is one area count (own position, else modelled position); a Japanese division on the island brings its combat sub-units not located elsewhere (assumed).",
+                     "JAPANESE WIKIPEDIA (k=secondary_ja, solid red dot with a light pink outline, 'w' suffix): unit events from Japanese Wikipedia articles (CC BY-SA), which summarise Senshi Sosho (the Japanese official history); sources/jawiki/j_unit_events.csv. A SECONDARY source, quote-checked against the article but NOT hand-checked against Senshi Sosho itself. A stated or order observation of the same unit within 24 h wins; it beats inferred_enemy and the modelled layer; only conf h rows may advance the J front; fronts, force rows and sectors that use one carry a 'uses Japanese Wikipedia' flag. Date-only rows at 12:00 ('night' 22:00); places through the gazetteer, rows outside the theatre, multi-place or unidentified are skipped (coverage.secondary_ja.skipped_rows). The panel toggle hides them.",
                      "INFERRED ENEMY (k=inferred_enemy, red hollow dot, '?' suffix): a generic Japanese reference ('the enemy', 'the Japanese', 'enemy tanks') attributed to a formation by record date and place -> front axis -> units/j_axis_formations.csv (units/enemy_attribution.py). Not stated by any source; never overrides a stated observation of the same unit within 24 h; only conf h may advance the J front; fronts, force rows and sectors that use one carry an 'includes inferred enemy attribution' flag. The panel toggle hides them.",
                  ]},
         "units": U, "mod": mod, "moves": moves, "fronts": fr, "anchors": anchors, "sectors": sectors, "force": force,
@@ -1704,7 +1914,8 @@ def main():
     print(f"wrote {a.out}: {len(U)} units, {cov['observations']} obs, {len(moves)} moves, "
           f"{sum(len(v['keys']) for v in fr.values())} front keys, {len(sectors)} sector-days, {len(force)} force rows, "
           f"{os.path.getsize(a.out) // 1024} KB; {a.sents}: {len(cites)} sentences, {os.path.getsize(a.sents) // 1024} KB")
-    print(json.dumps({k: v for k, v in cov.items() if k not in ("unplaced_strings", "per_day")}, indent=1))
+    print(json.dumps({k: ({kk: vv for kk, vv in v.items() if kk != "skipped_rows"} if k == "secondary_ja" else v)
+                      for k, v in cov.items() if k not in ("unplaced_strings", "per_day")}, indent=1))
 
 
 if __name__ == "__main__":

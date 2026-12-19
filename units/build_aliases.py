@@ -391,6 +391,8 @@ def classify(name, sides, ctxs):
     elif re.match(SUBHEAD, t) and r[1] not in ("person",) and (re.match(r"^(?:\w+ ){0,3}(?:compan|coy|platoon|squadron|troop|batter|section|party|remnant|remainder|survivor|detachment of)", t)
                                                                    or re.match(r"^(?:another|a|an|one|two|three|part of the|elements of the) (?:battalions?|regiments?) (?:of|from) ", t)):   # 'another battalion of the 28th Bde', 'a battalion from 11th Division' (conflict fixes)
         sub = "1"
+    elif r[1] != "person" and re.match(r"^\d+(?:st|nd|rd|th) troops? of (?:the )?\d", t):   # JM-54 p.102 '6th Troop of the 114th': a company/bn, not the regt
+        sub = "1"
     if r is not None:
         return rows + [("", "", "", r[0], r[1], r[2], r[3], sub)]
     if re.match(SUBUNIT, t) or re.match(SUBUNIT, t0):

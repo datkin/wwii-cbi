@@ -47,7 +47,7 @@ SEED = [
     ("J_114INF", "Col Hisashi Kohisa", "1941-12-08", P8),
     ("J_124INF", "Col Meinosuke Oka", "1941-12-08", P8 + " (Borneo)"),
     ("J_23BDE", "Maj-Gen H. Takumi", "1941-12-08", K15),
-    ("J_55INF", "Col Koba", "1941-12-08", K15),
+    ("J_55INF", "Col Kiba (木庭大; Prasad: Koba)", "1941-12-08", K15),
     ("J_56INF", "Col Nasu", "1941-12-08", K15),
     ("J_SOUTHERN", "Gen Hisaichi Terauchi", "1941-12-08", P8),
     ("J_3AIR", "Lt-Gen Michio Sugawara", "1941-12-08", P8),

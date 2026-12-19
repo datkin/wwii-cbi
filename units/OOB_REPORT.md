@@ -1,6 +1,6 @@
 # OOB and unit-normalisation report
 
-Generated 2026-12-18 from 42 landed batches (bpo01, jma01, jma02, jma03, kir01, kir02, kir03, kir04, kir05, kir06, kir07, kir08, per01, per02, per03, per04, per05, per06, pra01, pra02, pra03, pra04, pra05, pra06, pra07, pra08, wgm01, wgm02, wgm03, wgm04, wgm05, wgm06, wgm07, wgm08, wgm09, wgm10, wgm11, wgm12, jmb01, jmb02, supp01, fix01); 10577 records; 315 units (207 Commonwealth, 108 Japanese). Rebuild: `python3 units/rebuild.py`.
+Generated 2026-12-19 from 42 landed batches (bpo01, jma01, jma02, jma03, kir01, kir02, kir03, kir04, kir05, kir06, kir07, kir08, per01, per02, per03, per04, per05, per06, pra01, pra02, pra03, pra04, pra05, pra06, pra07, pra08, wgm01, wgm02, wgm03, wgm04, wgm05, wgm06, wgm07, wgm08, wgm09, wgm10, wgm11, wgm12, jmb01, jmb02, supp01, fix01); 10577 records; 315 units (207 Commonwealth, 108 Japanese). Rebuild: `python3 units/rebuild.py`.
 
 ## 1. Coverage of unit names
 
@@ -53,7 +53,7 @@ By record type (records whose primary unit names all resolve / records with a pr
 
 ## 2. Units added this round
 
-0 added to the 315 that existed before (previous round); total now 315. Ids of the prototype are unchanged; 14 prototype parents were corrected to the Dec 1941 charts (units/units_parent_fixes.txt).
+0 added to the 315 that existed before (previous round); total now 315. Ids of the prototype are unchanged; 13 prototype parents were corrected to the Dec 1941 charts (units/units_parent_fixes.txt).
 
 **Commonwealth** (0): 
 

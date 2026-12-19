@@ -28,17 +28,25 @@ PARENT_FIX = {  # id: (new parent, reason)
     "C_2MALAY": ("C_1MALAYABDE", "reconstructed/oob_1942-02-08.csv; not in the Dec 1941 charts"),
     "C_56INF": ("J_23BDE", ""), "J_56INF": ("J_23BDE", "Kirby App.15: 23rd Inf Bde (Takumi)"),
     "J_55INF": ("J_23BDE", "Kirby App.15: 23rd Inf Bde (Takumi)"),
-    "J_114INF": ("J_35BDE", "Kirby App.15: 35th Inf Bde (Kawaguchi), which went to Borneo; 114th came to Malaya"),
+    # J_114INF: no correction. The prototype parent (J_18DIV) is right; an earlier fix to J_35BDE was wrong (see FIELD_FIX note).
 }
 FIELD_FIX = {  # id: {field: value}
     "J_11INF": {"est_men": "2600"}, "J_41INF": {"est_men": "2600"}, "J_21INF": {"est_men": "2600"}, "J_42INF": {"est_men": "2600"},
     "J_4GDS": {"est_men": "2600"}, "J_5GDS": {"est_men": "2600"},
     "J_5DIV": {"est_men": "15342"}, "J_IGD": {"est_men": "12649"}, "J_18DIV": {"est_men": "22206"},
     "J_25ARMY": {"est_men": "125408"}, "J_3TKGP": {"est_tanks": "179"},
+    "J_114INF": {"note": "18th Division (Mutaguchi), in Malaya and on Singapore Island, NOT Borneo: sailed from Humen (Canton) 9 Jan 1942, "
+                         "landed Singora 22 Jan (ja.wikipedia 歩兵第114連隊, after Senshi Sosho; sources/jawiki/j_unit_events.csv; "
+                         "sources/JAPANESE_SOURCES_REPORT.md); Kirby App.25: '114th Infantry Regiment (less one company)' = 18th Div Left Wing; "
+                         "JM-54 p.111: left flank built on III/114 under the 114th commander, crossing 00:15 9 Feb (8/9 Feb night); "
+                         "JM-54 p.102: one company ('6th Troop') detached. Only 35 Bde HQ + 124th Inf (Kawaguchi Det) went to Borneo"},
+    "J_55INF": {"short": "55 Inf (Kiba)",
+                "name": "55th Infantry Regiment (Kiba [木庭] Detachment; JM-54 'KIBA'/'Kiniwa'; Prasad 'Koba')"},
 }
 FIELD_NOTE = {"J_5DIV": "Kirby App.15: 15,342 men, 1,008 vehicles (mechanized)", "J_IGD": "Kirby App.15: 12,649 men, 914 vehicles",
               "J_18DIV": "Kirby App.15: 22,206 men, 5,707 horses", "J_25ARMY": "Kirby App.15 note 1: 125,408 earmarked (A 88,689 + B 36,719); far fewer landed",
-              "J_3TKGP": "Kirby App.15 note 3: 79 medium + 100 light at end Jan 1942 (after 2nd Tank Regt left)"}
+              "J_3TKGP": "Kirby App.15 note 3: 79 medium + 100 light at end Jan 1942 (after 2nd Tank Regt left)",
+              "J_55INF": "detachment name is Kiba (木庭支隊, ja.wikipedia after Senshi Sosho; JM-54 KIBA), not Koba (Prasad's reading)"}
 
 
 def main():

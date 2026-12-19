@@ -578,7 +578,7 @@ name,src,s_lo,s_hi,ids,method,conf,n,note,subunit
 2nd Malaya Brigade,,,,C_2MALAYABDE,exact,h,4,,
 2nd Malaya Infantry Brigade,,,,C_2MALAYABDE,exact,h,1,,
 2nd Railway Unit,,,,J_2RLY,pattern,h,1,,
-2nd Troop of the 55th Infantry Regiment,,,,J_55INF,pattern,h,1,"VERIFIED: JM-54 KIBA/KINIWA Det = 55th Inf Regt (Col. Koba): jm54 078:10 (KINIWA [sic], main force of 55th Inf, landed Kota Bharu 28 Dec, rushed overland to Kuantan, under WAMI Det cmdr in Jan); 093:6-14 (KIBA Det left Kuantan, Endau, Mersing 26 Jan, met SAHEKI Det near Zeraman); prasad appH:100-103 (Koba Det = 55i less 1 bn, Kuantan, Endau, Mersing); kirby app15:117",
+2nd Troop of the 55th Infantry Regiment,,,,J_55INF,pattern,h,1,"VERIFIED: JM-54 KIBA/KINIWA Det = 55th Inf Regt (Col. Koba): jm54 078:10 (KINIWA [sic], main force of 55th Inf, landed Kota Bharu 28 Dec, rushed overland to Kuantan, under WAMI Det cmdr in Jan); 093:6-14 (KIBA Det left Kuantan, Endau, Mersing 26 Jan, met SAHEKI Det near Zeraman); prasad appH:100-103 (Koba Det = 55i less 1 bn, Kuantan, Endau, Mersing); kirby app15:117",1
 2nd Wire Communication,,,,J_25SIG,pattern,h,1,,
 2nd and 5th Royal Garhwal Rifles,,,,C_2_18GARH;C_5_18GARH,multi,l,1,'the Garhwalis': 2/18 (22 Bde) or 5/18 (45 Bde) depending on place,
 2nd battalion of the 41st Infantry regiment,,,,J_41INF,pattern,h,1,,
@@ -858,7 +858,7 @@ name,src,s_lo,s_hi,ids,method,conf,n,note,subunit
 6th Norfolk,,,,C_6NORF,exact,h,7,,
 6th Squadron,jm107,330,334,J_MIHORO,context,m,1,squadron of the Mihoro Air Group (s330-334),
 6th Squadron,,,,,unresolved,,1,,
-6th Troop of the 114th Infantry Regiment,,,,J_114INF,pattern,h,1,,
+6th Troop of the 114th Infantry Regiment,,,,J_114INF,pattern,h,1,,1
 6th and 15th Brigades,,,,C_15BDE,pattern,h,1,,
 6th and 1[5?]th brigade,,,,,unresolved,,1,,
 6th and 7th Australian Divisions,,,,,unresolved,,1,,
