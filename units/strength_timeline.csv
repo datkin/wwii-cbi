@@ -62,6 +62,10 @@ C_2MALAY,,800,,,,,,,,,establishment,stated,gold prasad 4656,m,units.csv est_men/
 C_2SEL,,500,,,,,,,,,establishment,stated,gold prasad 4756,m,units.csv est_men/est_tanks: volunteers; parent corrected from C_LOC: FMSVF battalion (prototype: L of C),
 C_2_10BAL,,800,,,,,,,,,establishment,stated,kirby/app10_oob.md,m,units.csv est_men/est_tanks: ,
 C_2_10BAL,1941-12-07,,,,,,2,,,,reported,stated,prasad:2703,m,two reconditioned 18-pounder guns manned by battalion personnel,2 Baluch
+C_2_10FD,1941-12-06,665,,,,,,,,,reported,stated,awm52-2-10fd:dec-p74,h,"AF W.3008/3009 field return: 37 offrs (1 Lt-Col, 2 Maj, 10 Capt, 24 Lt; 3 Lts required), 628 ORs; OR deficit 22 (awm52-2-10fd:dec-p74; awm52-2-10fd:dec-p79-80); contemporary",2/10 Fd Regt
+C_2_10FD,1941-12-13,649,,,,,,,,,reported,stated,awm52-2-10fd:dec-p75,h,"field return: 37 offrs, 612 ORs; OR deficit 38 (awm52-2-10fd:dec-p75; awm52-2-10fd:dec-p81-82); officer return dated by page order; contemporary",2/10 Fd Regt
+C_2_10FD,1941-12-20,649,,,,,,,,,reported,stated,awm52-2-10fd:dec-p76,h,"field return: 38 offrs, 611 ORs; OR deficit 19 (awm52-2-10fd:dec-p76; awm52-2-10fd:dec-p83-84); officer return dated by page order; contemporary",2/10 Fd Regt
+C_2_10FD,1941-12-27,656,,,,,,,,,reported,stated,awm52-2-10fd:dec-p77,h,"field return: 38 offrs, 618 ORs; 3 surplus, 15 deficit; last return in the files (awm52-2-10fd:dec-p77; awm52-2-10fd:dec-p85-86); officer return dated by page order; contemporary",2/10 Fd Regt
 C_2_10FD,1942-02-09,200,,,,,,,,,reported,stated,wig15:191,m,,the 2/10th Field Company
 C_2_12FF,,800,,,,,,,,,establishment,stated,kirby/app10_oob.md,m,units.csv est_men/est_tanks: ,
 C_2_12FF,1942-01-03,40,,,,,,,,,after_loss,stated,kirby1:4709,m,"Cumming and forty men fought their way back; remainder left behind; loss cat survivors; = Sub Mehr Khan's party (rejoined at Maran 5 Jan), not the battalion: 2/12 FF was 220 all ranks after Kuantan (condon:p371; condon:p373; see 1942-01-04)",the 2/12th

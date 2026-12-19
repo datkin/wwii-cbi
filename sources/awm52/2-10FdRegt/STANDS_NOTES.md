@@ -1,5 +1,9 @@
 # Proposed changes to `analysis/stands/stands.csv` from the 2/10 Fd Regt war diary (AWM52 4/2/10/7 and 4/2/10/6)
 
+**Status: APPLIED 2026-12-19** to `analysis/stands/stands.csv`, `units/strength_manual.csv`, `docs/design/rule-ledger.md` and
+`docs/design/logistics-evidence.md` (stands v0.13); see `analysis/stands/CHANGELOG_awm52_2-10fd.md` for every change, the options chosen and
+the proposals not applied (S36 dive-bombing went to `air`, not `att_arty_note`; S35 C_2_10FDCOY kept; the Nithsdale barrage span is ~2,250 yd, not ~2,600). The text below is the proposal as written.
+
 These are proposals only: stands.csv has **not** been edited. Citations use `awm52-2-10fd:pNN` for AWM2019.366.524 (Jan–Feb 1942) and
 `awm52-2-10fd:dec-pNN` for AWM2019.366.523 (Nov–Dec 1941). Both are PDF page numbers; see `README.md` and `transcript.md`. Times are Malayan local time.
 Each item says **field: current → proposed**, followed by the evidence.
