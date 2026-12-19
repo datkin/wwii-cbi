@@ -1,4 +1,4 @@
-# Commonwealth defensive stands, Malaya and Singapore 1941-42 (calibration table, v0.7)
+# Commonwealth defensive stands, Malaya and Singapore 1941-42 (calibration table, v0.8)
 
 `stands.csv`: 54 stands, one row per position held, from Kota Bharu (8 Dec) to the Singapore perimeter (15 Feb).
 `analyse.py` prints the tables below (`python3 analysis/stands/analyse.py`). Built 2026-12-19; same day, v0.1 applied the JACAR
@@ -8,7 +8,7 @@ unit histories (`CHANGELOG_uk_ind.md`: 65 field changes in 16 stands, 3 new stan
 war diary (`CHANGELOG_awm52_2-30.md`: 39 field changes in 7 stands, 1 new stand S53 Mandai Rd 11 Feb); v0.5 applied the 2/19 Bn AIF war diary
 (`CHANGELOG_awm52_2-19.md`: 32 field changes in 6 stands, no new stands, no time changed; C.2118 written up after 13 Feb, I.O. summaries a day late for 18-23 Jan); v0.6 applied the 2/18 Bn AIF war diary (`CHANGELOG_awm52_2-18.md`: 39 field changes in 7 stands,
 no new stands; S31 start 00:00 → 00:15 and S41 end 20:00 → 23:00 from Varley's reconstruction, whose times 'cannot be guaranteed'); v0.7 applied the 2/26 Bn AIF
-war diary (`CHANGELOG_awm52_2-26.md`: 37 field changes in 9 stands, 1 new stand S54 at 30 MP 29 Jan; S24 end 00:00 → 06:00 and S33 start 08:00 → 15:00 replace codings; contemporary Jan log, Feb log typed at Changi from daily notes).
+war diary (`CHANGELOG_awm52_2-26.md`: 37 field changes in 9 stands, 1 new stand S54 at 30 MP 29 Jan; S24 end 00:00 → 06:00 and S33 start 08:00 → 15:00 replace codings; contemporary Jan log, Feb log typed at Changi from daily notes); v0.8 applied the 2/20 Bn AIF war diary (`CHANGELOG_awm52_2-20.md`: 35 field changes in 7 stands, no new stands, no time changed; Jan-Feb narratives all written at Changi, weekly returns contemporary).
 
 ## Method
 
@@ -147,6 +147,14 @@ attacker strength (867, the log's 'approx one Bn') and lowers the lower quartile
 21:00), no artillery DF, withdrawal keyed to a demolition blown 5 1/2 h late. A Farrer Rd - Tyersall perimeter stand (12-15 Feb) was not
 added, for the same reasons as the 2/18 Buona Vista candidate; its facts are in S45 `notes`.
 
+The 2/20 Bn diary pass (v0.8) changed text only: no time, duration, outcome or tank/AT coding moved, so every statistic above is
+unchanged and only the `c_losses` fill rises (37 → 40: S35, S41, S47). All its January and February narratives were written at Changi
+(Version A signed 17 Mar 42, Version B ~Apr 42, February unsigned); the weekly returns are contemporary. It adds the Mersing side of S47
+(7 Pl ambush 21 Jan, the bridge approaches rushed 05:00 22 Jan, the bridge blown 04:00 24 Jan against 2/18's 23:00 23 Jan, embussed
+23:30 25 Jan; end kept), Dalforce in S34 (2/20's 'definite' landings 22:00 against J's 5 Div 22:50, in `alt_ja`), 2/20 in S35 and S41, and
+identifies Merrett as Maj R.O. Merrett of 2/20 (the C_MERRETT note in `units.csv` is wrong). S41 end 23:00 (from the 2/18 pass) was
+kept; 2/20's ~21:30 withdrawal order is in `notes`.
+
 ## First look at relationships
 
 Small samples: read these as hypotheses, not estimates.
@@ -238,13 +246,14 @@ were not what decided most stands. Tanks against no AT, night, and the rear bein
 | S26/S27 Bakri - Parit Sulong (v0.3) | 2/29 diary: tank attack 06:45-07:15 18 Jan, 8 tanks (with Kirby and the 2/4 A-Tk diary, against J's night 19/20); road blocks behind 2/29 from 10:00 18 Jan (Kirby dawn 19th, J 20th); three tank attacks at Parit Sulong 21 Jan (with Kirby, against J's none). Diary in `alt_ja`, fields kept; the Jan-Feb log was written from memory |
 | S26/S27/S34 Bakri - Parit Sulong - Sarimbun (v0.5) | 2/19 diary: 45 Bde briefing 09:45 18 Jan already knew of 9 tanks destroyed by 2/29 (a third Australian diary against J's night 19/20); tanks at Parit Sulong 21-22 Jan, 'total for the force 11' claimed (against J's none); Sarimbun: first report of the crossing 20:30, corrected in the same ink from 22:30 (J 22:30, Kirby 22:30; start kept). Within the diaries: Capt Maher (2/29) wounded 08:00 22 Jan (2/19) vs killed 22:00 21 Jan (2/29); night tank attack 22:00 (2/19) vs 19:30/20:30 (2/29); I.O. summaries date 18-23 Jan a day late |
 | S31/S34/S47 Nithsdale - Sarimbun - Mersing (v0.6) | 2/18 diary: Nithsdale claim of 600 J casualties for 98 own vs J Koba Det 'broke a stubbornly resisting enemy' 6 km N of Jemaluang (Kirby 'so mauled'); Sarimbun bombardment from 07:00 vs J fire for effect from 07:30; Mersing: 2/20 in contact N of the river 21 Jan vs J at the NW side of Mersing 24 Jan (probably different events). Diary in `alt_ja`, fields kept; diary reconstructed, times not guaranteed. Within the diary: cease-fire ORs 330 (p.34) vs 339 (p.35) |
+| S34/S47 Sarimbun - Mersing (v0.8) | 2/20 diary (written at Changi): Mersing contact 21 Jan and the bridge approaches rushed 05:00 22 Jan vs J Koba Det at the NW side of Mersing 24 Jan; Sarimbun 'definite reports of enemy landings in strength' 22:00 vs J 5 Div ashore 22:50 (start 22:30 kept). Diary in `alt_ja`, fields kept. Between diaries: Mersing Br blown 04:00 24 Jan (2/20) vs 23:00 23 Jan (2/18); Assheton killed 11:30 (2/20) vs after ~12:00 (2/18); Merrett's party ~50 (2/20) vs ~25 (2/18), on 2/29's left (2/20, Wigmore) vs right (2/19 App D) |
 | S24/S33/S36 Fort Rose - Simpang Rengam - Kranji (v0.7) | 2/26 diary: Fort Rose surrounded but not attacked until it left 04:00-06:00 19 Jan vs J withdrawal from the afternoon of 18 Jan (fits 1/13 FFR on its right); Simpang Rengam first ground attack 15:00 27 Jan vs J broke in 14:30 (and D Coy 2/29 14:00, from memory), J's night attack at milestone 49 vs a quiet night in the log; Kranji landing 20:00 (2/26 log) / 21:00 (2/30 log) vs J 20:15 and Kirby 21:00 (start kept). Diary in `alt_ja`, fields kept. Within the diary: 29 Jan losses 6 killed 25 wounded (log) vs 12 killed 51 wounded (narrative); Shell depot blown 04:30 (2/26) vs oil tanks ~05:30 (2/30) |
 | S23/S24 Gemas - Fort Rose (v0.4) | J 11 Inf 3 Coy has the enemy ~4 km W of Gemas at 12:55 16 Jan, a day after the 2/30 diary has the battalion gone (15:15 15 Jan); J '3 counter-attacks repulsed' 16-17 Jan vs two 2/30 patrol clashes. Diary in `alt_ja`, fields kept. Within the diary: Gemencheh blow 16:10 (log) / 16:15 / ~16:20 (narrative), first tank 09:15 (log) / ~08:00 (narrative) / 07:30 (2/4 A-Tk); narrative times used |
 
 ## Gaps (what the next pass needs)
 
 Fill rate by field (of 54; v0.1 of 49 in brackets): def_men_lo 17 (16), def_men_hi 34 (31), def_atk_guns 17 (17), att_men_lo 20 (18),
-att_men_hi 21 (20), att_tanks 33 (30), att_arty_note 21 (18), air 20 (18), demolition 23 (21), c_losses 37 (29; S24, S33, S36 and S54 added in v0.7), j_losses 29 (21; S35 added in v0.3, S53 in v0.4, S33 and S54 in v0.7),
+att_men_hi 21 (20), att_tanks 33 (30), att_arty_note 21 (18), air 20 (18), demolition 23 (21), c_losses 40 (29; S24, S33, S36 and S54 added in v0.7, S35, S41 and S47 in v0.8), j_losses 29 (21; S35 added in v0.3, S53 in v0.4, S33 and S54 in v0.7),
 cut_off_men 20 (17), alt_ja 24 (18; S34 added in v0.5, S31 and S47 in v0.6, S33 in v0.7). The three v0.2 stands and S53 (v0.4) have no `att_units` (the sources do not name the Japanese unit).
 
 1. **Japanese strength and losses per stand.** The main gap, now partly filled for Kota Bharu, Jitra and Bakri-Parit Sulong from the

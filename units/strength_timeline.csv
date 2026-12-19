@@ -99,7 +99,16 @@ C_2_1GR,,800,,,,,,,,,establishment,stated,kirby/app10_oob.md,m,units.csv est_men
 C_2_1GR,,,,,,,,,,reduced to one company,after_loss,stated,kirby1:3759,h,,2/1st Gurkha Rifles
 C_2_1GR,,,,,,,,,,one company,after_loss,stated,wig08:344,h,'reduced to one company',The 2/1st Gurkha
 C_2_1GR,1941-12-16,300,,,,,,,,,after_loss,stated,prasad:3632,h,"""mustered only three hundred men""; nq=exact",2/1 Gurkha Rifles
+C_2_20AIF,1941-12-06,949,,,,,,,,,reported,stated,awm52-2-20:dec-p100,h,"AF W.3008/3009 field return: 37 offrs, 912 ORs (WE 854); incl 5 offrs 122 ORs ex G.B.D. 2 Dec (awm52-2-20:dec-p100; awm52-2-20:dec-p96; awm52-2-20:dec-p94)",2/20 Bn
+C_2_20AIF,1941-12-27,948,,,,,,,,,reported,stated,awm52-2-20:dec-p116,h,"field return, last before contact: 37 offrs, 911 ORs; '135 surplus to Establishment' on WE 776 (awm52-2-20:dec-p116; awm52-2-20:dec-p114)",2/20 Bn
+C_2_20AIF,1942-01-03,941,,,,,,,,,reported,stated,awm52-2-20:p41,h,"field return: 38 offrs, 903 ORs (+9 att) (awm52-2-20:p39-41)",2/20 Bn
+C_2_20AIF,1942-01-15,874,,,,,,,,,reported,stated,awm52-2-20:p11,m,"diary: 37 offrs 837 ORs, incl C Coy detached with Endau Force; Jan diary Version B, typed at Changi ~Apr 42 (awm52-2-20:p11; awm52-2-20:p19)",2/20 Bn
+C_2_20AIF,1942-01-24,866,,,,,,,,,reported,stated,awm52-2-20:p61,h,"field return: 37 offrs, 829 ORs; KIA 1, wounded 7 in the week (awm52-2-20:p61-62; awm52-2-20:p65)",2/20 Bn
+C_2_20AIF,1942-01-31,806,,,,,,,,,reported,stated,awm52-2-20:p69,h,"field return: 32 offrs, 774 ORs; the diary of the same date has 32/757 = 789 (Jan diary Version B, typed at Changi ~Apr 42) (awm52-2-20:p69-70; awm52-2-20:p73; awm52-2-20:p19)",2/20 Bn
+C_2_20AIF,1942-02-09,90,,,,,,,,,after_loss,approx,awm52-2-20:p25,m,"Capt Ewart and about 40 ORs reported to Brig Taylor 13:00 + Maj Merrett with about 50 men at Bulim; the rest in small groups; Feb narrative, unsigned, written at Changi (awm52-2-20:p25)",2/20 Bn
 C_2_20AIF,1942-02-11,90,,,,,,,,,reported,approx,wig16:610,m,nq=approx,about ninety men under Major Robertson of the 2/20th Battalion
+C_2_20AIF,1942-02-17,489,,,,,,,,,after_loss,stated,awm52-2-20:p28,m,"POW notes, Changi: 24 offrs (1 Lt Col, 1 Maj, 6 Capt, 16 Lt) + 465 ORs; includes men who rejoined after the cease fire (awm52-2-20:p28)",2/20 Bn
+C_2_20AIF,1942-02-28,706,,,,,,,,,after_loss,stated,awm52-2-20:p28,m,"POW notes, Changi: 30 offrs 676 ORs; 'approx Bn casualties 25 offrs 484 ORs' (awm52-2-20:p28)",2/20 Bn
 C_2_26AIF,,900,,,,,,,,,establishment,stated,kirby/app10_oob.md,m,units.csv est_men/est_tanks: ,
 C_2_26AIF,1941-11-01,862,,,,,,,,,reported,stated,awm52-2-26:p38,h,"AF W.3008/3009 field return, week ending 1 Nov: 38 offrs (1 Lt-Col, 3 Maj, 8 Capt, 25 Lt, QM) + 824 ORs incl 1st reinfs; W.E. 900 ORs, 78 deficit (awm52-2-26:p38; awm52-2-26:p58)",2/26 Bn
 C_2_26AIF,1941-11-29,833,,,,,,,,,reported,stated,awm52-2-26:p54,h,"field return, week ending 29 Nov: 39 offrs + 794 ORs; 108 OR deficit on W.E. 900 (awm52-2-26:p54; awm52-2-26:p74)",2/26 Bn
