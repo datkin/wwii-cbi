@@ -1,0 +1,43 @@
+item,quantity,date,action,page
+J killed in action (officers / men),"15[?] / 173 (=188; officer figure reads 14, column sum forces 15)",1941-12-09/1941-12-25,"5 Div northern Malaya, divisional units only",C14110571000@0471
+J died of wounds (officers / men),1 / 11,1941-12-09/1941-12-25,5 Div northern Malaya,C14110571000@0471
+J died of disease (men),5,1941-12-09/1941-12-25,5 Div northern Malaya,C14110571000@0471
+"J dead, total",205,1941-12-09/1941-12-25,5 Div northern Malaya,C14110571000@0471
+J wounded (officers / men),27 / 347 (=374),1941-12-09/1941-12-25,5 Div northern Malaya,C14110571000@0471
+J missing (men),2,1941-12-09/1941-12-25,5 Div northern Malaya,C14110571000@0471
+"J dead / wounded, 11i",44 / 75 (5 off + 70),1941-12-09/1941-12-25,by unit,C14110571000@0471
+"J dead / wounded / missing, 41i",56 / 115 (10 + 105) / 1,1941-12-09/1941-12-25,by unit,C14110571000@0471
+"J dead / wounded / missing, 42i (Ando)",55 (4 disease) / 77 (3 + 74) / 1,1941-12-09/1941-12-25,by unit,C14110571000@0471
+"J dead / wounded, 5 Recon (Saeki)",29 / 49 (8 + 41),1941-12-09/1941-12-25,by unit,C14110571000@0471
+"J dead / wounded, 5 Fd Arty",9 / 24 (1 + 23),1941-12-09/1941-12-25,by unit,C14110571000@0471
+"J dead / wounded, 5 Engr",11 / 28 (1 + 27),1941-12-09/1941-12-25,by unit,C14110571000@0471
+"J dead, 21i",1 (disease),1941-12-09/1941-12-25,by unit,C14110571000@0471
+"J wounded, other units","9 Bde HQ 1, Transport 1, Signals 2, Medical 3",1941-12-09/1941-12-25,by unit,C14110571000@0471
+prisoners taken (officers / NCOs / men),"37 / 163 / 1,100 (=1,300)",1941-12-09/1941-12-25,division incl. attached,C14110571000@0472
+field guns captured,15,1941-12-09/1941-12-25,division incl. attached,C14110571000@0472
+anti-tank guns captured,25,1941-12-09/1941-12-25,division incl. attached,C14110571000@0472
+machine-cannon captured,5 + 1 old type,1941-12-09/1941-12-25,division incl. attached,C14110571000@0472
+mortars captured,22 mortars; heavier mortars/howitzers [?] 5 + 4,1941-12-09/1941-12-25,division incl. attached,C14110571000@0472
+HMG / LMG / rifles / bayonets captured,25 / 11 / 218 / 150,1941-12-09/1941-12-25,division incl. attached,C14110571000@0472
+"""tanks"" (armoured cars, carriers) captured",41,1941-12-09/1941-12-25,division incl. attached,C14110571000@0472
+lorries / motorcycles / aircraft captured,192 / 30 / 6,1941-12-09/1941-12-25,division incl. attached,C14110571000@0472
+ammunition captured,"rifle [?]45,000 [illeg first digits]; pistol 10,000; grenades 2,700; machine-cannon 6,500; AT 1,200; mortar 2,278[?]; field 2,668[?]; AA 1,000; bombs ~4,300[?]; AT mines 3,930[?]; explosive 940[?] kg",1941-12-09/1941-12-25,division incl. attached,C14110571000@0472
+fuel captured (18 L cans),"petrol 21,160[?]; heavy oil 450; diesel 100[?]; motor oil 831; gear oil 291[?]",1941-12-09/1941-12-25,division incl. attached,C14110571000@0472
+rations and clothing captured,"by place Jitra, Alor Star, Sungei Patani, Taiping; figures mostly [illeg]; tents 375[?]; bracketed figures issued as supply",1941-12-09/1941-12-25,division,C14110571000@0473/0474
+J ammunition expended,"rifle 63,247[?]; MG 43,244[?]; vehicle HMG 9,572[?]; grenades 291; grenade-discharger 1,359; inf gun 318; 37 mm 277 HE + 148 AP; tank 37 mm 83 + 30; 57 mm tank 247 + 30; Type 90 field gun 465 HE + 516",1941-12-09/1941-12-25,division incl. attached,C14110571000@0475
+J weapons lost,Type 90 field gun 1; infantry guns 2; LMG 4; heavy grenade-dischargers 3; rifles 11; vehicle HMG 1; radio 1,1941-12-09/1941-12-25,division incl. attached,C14110571000@0475
+J vehicles lost,medium tank 1; lorries 11; motorcycles 20; sidecars 4; cars 2,1941-12-09/1941-12-25,division incl. attached,C14110571000@0475
+J fuel expended (18 L cans),"petrol 2,710 (~48,800 L); tank diesel 1,360 (~24,500 L); motor oil 2,695 (540 tank); gear oil 227; grease 217; cleaning oil 190",1941-12-09/1941-12-25,division incl. attached,C14110571000@0476
+light armoured car captured,1,1941-12-09,Sadao,C14110570200@0261
+light armoured cars destroyed / captured,1 / 1 (sketch),1941-12-10,frontier,C14110570200@0277
+Asun spoils,"100 lorries, 40 light ACs, 20 motorcycles, 12 grenade-throwers[?], 15 QF guns, 30 LMG, 9[?] light mortars, 100 rifles",1941-12-11,Asun,C14110570200@0288
+ammunition lorries burned by enemy,6,1941-12-11,Chichi-pachang,C14110570200@0289
+enemy ACs destroyed / captured; lorries; dead counted,3 / 1; 3 lorries; ~100 dead,1941-12-12,Saoruda hill (Ando),C14110570200@0296
+Saeki 1st Coy commander,killed,1941-12-12,Jitra,C14110570200@0292
+Gurun bicycle advanced party,"lost one third (""almost annihilated"" in another report)",1941-12-14,Gurun crossroads,C14110570300@0328;C14110570300@0330
+Type 90 field gun section,commander and crew killed or wounded; gun destroyed,1941-12-14,Gurun,C14110570300@0336
+Butterworth spoils,"2 steamers, 50 sailing boats, 20 lorries",1941-12-19,Butterworth,C14110570400@0381
+Lenggong,"1 armoured car, 18 cars/lorries, many weapons captured; 110 enemy dead counted",1941-12-20,Lenggong,C14110570500@0412
+Penang stragglers disarmed,93 incl. an engineer colonel,1941-12-20,Penang,C14110570500@0412
+boats seized,133,1941-12-24,Port Weld,C14110570500@0448
+Alor Star bridge: Cpls Kaneko and Nakayama,Nakayama killed; Kaneko wounded [?],1941-12-13,Alor Star bridge,C14110570900@0468

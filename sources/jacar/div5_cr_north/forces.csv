@@ -1,0 +1,33 @@
+side,unit,strength_or_equipment,role,date,page,conf
+C,British-Indian force at Sadao,"~200 men, 5 light armoured cars (sketch: [2?/4?]00)",covering force N of frontier,1941-12-08,C14110570200@0261;C14110570200@0277,med
+C,enemy S of frontier road cut,~200,frontier delay,1941-12-10,C14110570200@0269,med
+C,enemy mechanised force S of frontier,"~300, ~6 armoured cars, 6-7 automatic weapons",bridge-line delay,1941-12-10,C14110570200@0270,med
+C,enemy at Changlun-Asun,"superior mechanised force with AT guns; spoils 100 lorries, 40 light ACs, 15 QF guns",outpost / covering,1941-12-11,C14110570200@0287;C14110570200@0288,high
+C,enemy at Jitra (J sketch),"""Indian mechanised division"" 11D; British 3/10, Indian 7/10; twenty-odd guns",main position,1941-12-12,C14110570200@0289;C14110570200@0301,med
+C,enemy counter-attack at Jitra,~300 under artillery cover,counter-attack,1941-12-12,C14110570200@0295,high
+C,enemy N of Betong (Saoruda hill),"~1,000 with mortars and MGs, several lines",Krohcol forward position,1941-12-11,C14110570200@0291;C14110570200@0301,med
+C,enemy 16 km N of Betong,400-500 with guns,delay,1941-12-13,C14110570300@0321,med
+C,enemy at Alor Star,"~1 coy with HMG and LMG at the bridge; POW: ~2 brigades (4,800) near Alor Star; brigades at Sungei Patani, Tanjong Pau[?], Ipoh",river line,1941-12-13,C14110570300@0320;C14110570300@0322,med
+C,enemy at Gurun,several field guns and several mortars each; ten-odd guns shelling (order to Ando),defile position,1941-12-14,C14110570300@0329;C14110570300@0338,med
+C,enemy near Kroh,"~2,000; retreating from noon 14th",Kroh front,1941-12-15,C14110570300@0342,med
+C,enemy at Ke Karangan[?] bridge,~500 with mortars and MGs,rearguard,1941-12-17,C14110570400@0363,med
+C,enemy at Semanggol / Bagan Serai,"~1,000 (Australian[?] and ""Burmese"") / ~2,000 (""Burmese"")",forward of Taiping,1941-12-18,C14110570400@0379,low
+C,enemy at Lenggong,"British, Indian and Chinese[?] troops with field guns and mortars; ~1,000 infantry with ~30 tanks[?]/armoured cars",Grik road,1941-12-19,C14110570400@0395;C14110570500@0412,med
+C,enemy at Selama,"4-5 guns; natives: rear party [5,000?] withdrew 05:00 21st",Krian line,1941-12-20,C14110570500@0411;C14110570500@0417,low
+C,enemy at Bagan Serai / Simpang Ampat,a few hundred each (air),outposts,1941-12-20,C14110570400@0403,med
+C,enemy at Perak bridge (Kuala Kangsar),"~1,000 with 20 guns; demolitions prepared at 4 places (agent)",bridge defence,1941-12-22,C14110570500@0421,med
+C,enemy at Kota Tampan,"superior, mainly white troops",Grik road,1941-12-21,C14110570500@0425,med
+C,enemy column towards Kampar,"40-50 lorries, 10-15 towed guns, 30-40 cars; S-bound trains frequent",withdrawal to Kampar,1941-12-25,C14110570600@0458,low
+J,J_SAEKI (5 Recon Regt + tank coy),light AC coy leading; 1st and 2nd Coys; engineer platoon; mountain gun coy; tanks,raiding column,1941-12-11,C14110570200@0272;C14110570200@0288,high
+J,J_41INF (Okabe),~1 bn on lorries and bicycles + tanks + artillery,Kawamura vanguard,1941-12-09,C14110570200@0262,med
+J,J_42INF (Ando Det.),"42i (Maruya I, Hanawa II, Kobayashi[?] III) with artillery, tanks/ACs",Patani - Kroh - Grik axis,1941-12-08,C14110570300@0342;C14110570900@0465,high
+J,"J_9BDE (Kawamura Force, from A-213)",11i (less 8 Coy); 1 platoon 5 Engr (less 2 sections); radio section; medical rescue team; part 2 Water-Purif.,vanguard on foot/bicycles,1941-12-17,C14110570300@0354,high
+J,"J_9BDE (Kawamura Force, from A-223)","9 Bde HQ, 11i, 5 Recon, a field arty bn, engineers, AT (annex, partly [?])",vanguard to Taiping,1941-12-20,C14110570400@0389,low
+J,Tank Unit (A-228),1 inf coy + 1 MG pl of 41i (lorried); 4th Indep AT Coy; 1st Tank Regt (less 1 Coy); 6th Tank Regt[?]; 2 Bty 5 FA; 3 Coy 3 Tk Gp engineers (less pl); medical rescue team (~20),Krian outflanking column,1941-12-21,C14110570500@0406;C14110570500@0407,med
+J,J_PENANGDET,infantry bn (less ~2 coys) of 41i; part of regimental heavy weapons; div radio section,Penang,1941-12-18,C14110570400@0373,high
+J,J_MASAKI,"Guards 4th Inf Regt, 1 field arty bn, 1 engineer coy, parts of medical and water units",under 5 Div 15-25 Dec,1941-12-18,C14110570400@0371,high
+J,J_26ENG (1 coy),40 small motor landing craft at Port Weld,seaborne move,1941-12-22,C14110570500@0431,high
+J,J_23ENG (1 Coy),1 coy at Serdang,crossing,1941-12-22,C14110570500@0431,high
+J,working parties (bridge repair),~200 (4th Echelon); then 100 + 120 + 80 from echelons; 3 Tk Gp engineer coy,Kuala Ketil bridges,1941-12-17,C14110570400@0361;C14110570400@0362;C14110570400@0376;C14110570400@0394,high
+J,Ōmoto bn (11i),head ~40 sidecars and bicycles,Blanja dash,1941-12-24,C14110570500@0447,med
+J,J_5DIV (with attachments),"11, 41, 42 Inf; 5 Recon; 5 FA; 5 Engr; 5 Transport; signals; medical; field hospital; water; attached 1 Tk Regt, indep AT, AA coy, telegraph pls, bridging coy",division,1941-12-08,C14110570100@0257;C14110570100@0259,med
