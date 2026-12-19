@@ -1,5 +1,9 @@
 # Proposed changes to `analysis/stands/stands.csv` from the 5th Division combat report, northern Malaya (JACAR C14110569700-C14110571000)
 
+**Status: APPLIED 2026-12-19** to `analysis/stands/stands.csv` and `units/strength_manual.csv` (v0.26); see
+`analysis/stands/CHANGELOG_jacar_div5_cr_north.md` for what was applied, what was declined and the items for the user. New stands S55
+(Sadao, the S03a candidate) and S56 (Titi Karangan, the S07a candidate) were added; S03b, S06a and S07b were not. The text below is the proposal as written.
+
 These are proposals only. stands.csv, `units/` and `docs/` have **not** been edited.
 
 **Conventions**
