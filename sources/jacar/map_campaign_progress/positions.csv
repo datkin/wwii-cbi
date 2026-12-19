@@ -1,0 +1,29 @@
+item,ref,frame,sheet,date,time_as_written,time_malaya,side,unit_as_written,unit_en,unit_id,kind,place_as_written,place_en,position_desc,conf
+map_campaign_progress,C14110770000,0096,A,1941-12-08,,,J,5D主力,5 Div main body,J_5DIV,landing,シンゴラ,Singora,Singora beaches,high
+map_campaign_progress,C14110770000,0096,A,1941-12-08,0?30,,J,安藤隊(5D),Ando unit (42 Inf),J_42INF,landing,パタニ,Patani,Patani beaches,high
+map_campaign_progress,C14110770000,0096,A,1941-12-08,0?00,,J,佗美支隊,Takumi Det,J_56INF,landing,コタバル,Kota Bharu,Kota Bharu beaches,high
+map_campaign_progress,C14110770000,0094,A,1941-12-08,1200 (正午),10:30,J,GD(15A)主力,Guards Div main,J_IGD,arrow_from_to,フノムペン→国境,Phnom Penh to Thai frontier,"from Phnom Penh NW via Kompong Chhnang, Pursat to the frontier near Sisophon/Aranyaprathet",high
+map_campaign_progress,C14110770000,0096,A,1941-12-10,1[4?].00,12:30,C,レパルス プリンスオブウエールス,Repulse and Prince of Wales,,enemy_position,,off Kuantan,"sea east of Kuantan, where sunk",med
+map_campaign_progress,C14110770200,0103,C,1941-12-10,,,J,5D,5 Div,J_5DIV,front_line,國境,Thai-Kedah frontier,"trunk road at the frontier (Changlun)",med
+map_campaign_progress,C14110770200,0103,C,1941-12-12,,,J,5D,5 Div,J_5DIV,position,,Jitra,"trunk road N of Alor Star",med
+map_campaign_progress,C14110770200,0103,C,1941-12-13,,,J,5D,5 Div,J_5DIV,position,アロルスター,Alor Star,Alor Star,med
+map_campaign_progress,C14110770200,0103,C,1941-12-15,,,J,安藤支隊,Ando Det,J_42INF,position,,Kroh,"Kroh, end of Patani-Kroh road",high
+map_campaign_progress,C14110770200,0103,C,1941-12-15,,,J,正木支隊,Masaki Det,J_MASAKI,arrow_from_to,,Kroh to Baling/Kulim,"arrow west from Kroh toward the west-coast trunk road",med
+map_campaign_progress,C14110770200,0101,C,1941-12-19,,,J,佗美支隊,Takumi Det,J_56INF,position,,Kuala Krai,Kuala Krai on the Kelantan railway,high
+map_campaign_progress,C14110770200,0104,C,1941-12-28,,,J,5D,5 Div,J_5DIV,position,イポー,Ipoh,Ipoh,high
+map_campaign_progress,C14110770200,0101,C,1941-12-31,,,J,佗美支隊,Takumi Det,J_56INF,objective,クワンタン,Kuantan,Kuantan town/airfield,high
+map_campaign_progress,C14110770200,0104,C,1942-01-07,,,J,,5 Div (Slim),J_5DIV,objective,スリム,Slim River,"Slim, trunk road",high
+map_campaign_progress,C14110770200,0104,C,1942-01-09,,,J,渡邊支隊,Watanabe Det,J_11INF,landing,,Selangor coast,"coast south of the Perak/Selangor estuaries (Kuala Selangor area [?])",med
+map_campaign_progress,C14110770200,0101,C,1942-01-11,,,J,,25 Army,J_5DIV,position,クアラルンプール,Kuala Lumpur,Kuala Lumpur,high
+map_campaign_progress,C14110770200,0104,C,1942-01-14,,,J,GD,Guards Div,J_IGD,position,,Malacca,Malacca area,med
+map_campaign_progress,C14110770100,0100,B,1942-01-15,1100/15,09:30,J,GD主力 5Gi 岩畔,Gds main; 5 Gds (Iwaguro),J_5GDS,crossing,スリム[?],Muar river,"north bank of the Muar river upstream of Muar town, attack east",med
+map_campaign_progress,C14110770100,0099,B,1942-01-16,16日,,J,1/5Gi,I/5 Gds,J_5GDS,arrow_from_to,ムアル→シンパンゼラム,Muar to Simpang Jeram,"road east from Muar town toward Simpang Jeram",high
+map_campaign_progress,C14110770100,0099,B,1942-01-18,18日—21日,,J,Ⅱ/5Gi; 伊藤大隊,II/5 Gds; Ito Bn,J_5GDS,position,バクリ,Bakri,"Bakri crossroads; Ito Bn dashed route to the south of the road",high
+map_campaign_progress,C14110770100,0099,B,1942-01-18,18日—21日,,C,印度第四十五旅團,Indian 45 Bde,C_45BDE,enemy_position,バクリ,Bakri,"road Bakri-Parit Sulong",high
+map_campaign_progress,C14110770100,0098,B,1942-01-20,20日夕,,J,Ⅲ/4Gi,III/4 Gds,J_III_4GDS,position,パリツトスロン,Parit Sulong,"at the bridge east of Parit Sulong",high
+map_campaign_progress,C14110770100,0098,B,1942-01-20,20日—24日,,J,Ⅰ/5Gi,I/5 Gds,J_5GDS,position,ペランドツクロ[?],Bukit Pelandok [?],"defile on the Parit Sulong-Yong Peng road, facing east (至ヨンペン)",med
+map_campaign_progress,C14110770100,0098,B,1942-01-21,21日—22日,,C,,Indian 45 Bde pocket,C_45BDE,enemy_position,パリツトスロン,Parit Sulong,"hatched circle at Parit Sulong village, west of the bridge",high
+map_campaign_progress,C14110770100,0098,B,1942-01-21,,,J,4Gi主力,4 Gds main,J_4GDS,position,,S of Parit Sulong,"south of Parit Sulong, reached by dashed route from the coast road",med
+map_campaign_progress,C14110770200,0102,C,1942-01-20,,,J,木庭支隊,Koba Det,J_55INF,objective,メルシン,Mersing,Mersing,high
+map_campaign_progress,C14110770200,0102,C,1942-01-25,,,J,5D,5 Div,J_5DIV,position,クルアン,Kluang,Kluang,high
+map_campaign_progress,C14110770200,0102,C,1942-01-31,,,J,,25 Army,J_25ARMY,position,ジョホールバル,Johore Bahru,Johore Bahru,high

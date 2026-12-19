@@ -1,0 +1,15 @@
+item,ref,frame,sheet,date,time_as_written,time_malaya,side,unit_as_written,unit_en,unit_id,kind,place_as_written,place_en,position_desc,conf
+map_malaya_progress,C14110792900,1785,1,1941-12-08,8日,,J,5D主力,5 Div main,J_5DIV,landing,シンゴラ,Singora,Singora beaches,high
+map_malaya_progress,C14110792900,1785,1,1941-12-08,8日黎明[?],,J,安藤支隊(42i基幹),Ando Det,J_42INF,landing,パタニ,Patani,Patani beaches,high
+map_malaya_progress,C14110792900,1784,1,1941-12-08,7日夜半,,J,佗美支隊,Takumi Det,J_56INF,landing,コタバル,Kota Bharu,Kota Bharu beaches,high
+map_malaya_progress,C14110792900,1785,1,1941-12-11,1100/11,09:30,J,安藤支隊,Ando Det,J_42INF,position,ベトン,Betong,Betong on the Patani-Kroh road,med
+map_malaya_progress,C14110792900,1785,1,1941-12-19,19日,,J,,5D element,J_5DIV,objective,ペナン,Penang,Penang island (完全占領),high
+map_malaya_progress,C14110792900,1785,1,1941-12-23,23日,,J,GD,Guards Div,J_IGD,position,ハジャイ,Haadyai,Haadyai railway junction (arrival by rail),high
+map_malaya_progress,C14110792900,1785,1,1941-12-30,30日,,J,,5D/Watanabe,J_11INF,position,ルムト,Lumut,Lumut,med
+map_malaya_progress,C14110792900,1785,1,1942-01-03,一月三日,,J,佗美支隊,Takumi Det,J_56INF,objective,クワンタン,Kuantan,Kuantan,high
+map_malaya_progress,C14110792900,1785,1,1942-01-07,7日,,J,,5D,J_5DIV,objective,スリム,Slim,Slim river crossing,high
+map_malaya_progress,C14110792900,1785,1,1942-01-11,11日,,J,,5D,J_5DIV,position,クアラルンプール,Kuala Lumpur,Kuala Lumpur,high
+map_malaya_progress,C14110792900,1787,1,1942-01-26,26日,,C,豪洲22iB,Australian 22 Bde,C_22AUSBDE,enemy_position,メルシン,Mersing,Mersing,med
+map_malaya_progress,C14110792900,1787,1,1942-01-31,31日,,J,18D主力,18 Div main,J_18DIV,position,クルアン,Kluang,Kluang,high
+map_malaya_progress,C14110792900,1787,1,1942-02-08,8/2夜[?],,J,5D 18D,5 and 18 Div,J_5DIV,crossing,,Johore Strait NW,"Johore Strait west of the causeway",med
+map_malaya_progress,C14110792900,1787,1,1942-02-09,9/2夜[?],,J,GD,Guards Div,J_IGD,crossing,,Kranji,"Johore Strait just west of the causeway; earlier feint east of it",low

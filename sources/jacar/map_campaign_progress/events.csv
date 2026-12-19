@@ -1,0 +1,40 @@
+date,time,time_malaya,place,type,detail_en,quantities,page,conf
+1941-12-04,07:00,05:30,assembly point (Samah/Hainan),move,Convoy of 27 transports sails,27 ships,C14110770000@0093,high
+1941-12-05,07:00,05:30,South China Sea,move,Convoy track point,,C14110770000@0095,high
+1941-12-05,19:40,18:10,South China Sea,move,Convoy track point,,C14110770000@0095,high
+1941-12-06,02:30,01:00,South China Sea,move,Convoy track point (date read 6日 [?]),,C14110770000@0095,med
+1941-12-06,15:00,13:30,South China Sea,move,Convoy point; weather fine (晴),,C14110770000@0096,high
+1941-12-06,22:30,21:00,Gulf of Siam,move,Convoy point,,C14110770000@0096,high
+1941-12-07,12:00,10:30,rendezvous point (Gulf of Siam),move,Convoy rendezvous; convoys split to landing points,,C14110770000@0094,high
+1941-12-07,,,Gulf of Siam,air,Navy reports shooting down enemy aircraft (海軍撃墜 報告),,C14110770000@0096,med
+1941-12-08,00:00,22:30 (7th),Singapore,air,22nd Air Flotilla air raid on Singapore at midnight 8th (正子) as written,,C14110770000@0096,med
+1941-12-08,02:30,01:00,Nakhon Si Thammarat,landing,Uno Det landing,,C14110770000@0094,high
+1941-12-08,08:00,06:30,Prachuap/Chumphon [?],landing,Uno Det main (2 bns) landing,,C14110770000@0094,med
+1941-12-08,09:00,07:30,Bandon,landing,Uno Det part (1 bn) landing (time partly blotted),,C14110770000@0094,low
+1941-12-08,,,Singora,landing,5 Div main body lands,,C14110770000@0096,high
+1941-12-08,,,Patani,landing,Ando unit (5D) lands from 6 transports; time 0?30,6 ships,C14110770000@0096,med
+1941-12-08,,,Kota Bharu,landing,Takumi Det lands from 3 [?] transports,3 ships,C14110770000@0096,med
+1941-12-08,12:00,10:30,Cambodia-Thailand frontier,move,Guards Div (15A) main body crosses the frontier at noon,,C14110770000@0094,high
+1941-12-10,14:00,12:30,off Kuantan,air,Repulse and Prince of Wales sunk (time read 14.00 or 19.00),2 capital ships,C14110770000@0096,med
+1941-12-10,,,Thai-Kedah frontier,attack,5D frontier breakthrough operation,,C14110770200@0103,high
+1941-12-12,,,Jitra,attack,5D date marker,,C14110770200@0103,high
+1941-12-13,,,Alor Star,attack,5D date marker,,C14110770200@0103,high
+1941-12-15,,,Kroh,move,Ando Det at Kroh; 6 demolitions on the road,6 demolitions,C14110770200@0103,high
+1941-12-19,,,Kuala Krai,attack,Takumi Det takes Kuala Krai,,C14110770200@0101,high
+1941-12-27,,,W of Ipoh (Perak),move,date marker (Watanabe/Yoshida area),,C14110770200@0104,med
+1941-12-28,,,Ipoh,move,5D date marker,,C14110770200@0104,high
+1941-12-31,,,Kuantan,attack,Takumi Det: Kuantan capture battle,,C14110770200@0101,high
+1942-01-07,,,Slim,attack,Slim annihilation battle,,C14110770200@0104,high
+1942-01-09,,,Selangor coast,landing,Watanabe Det seaborne landing (650 km by sea in all),650 km,C14110770200@0104,med
+1942-01-11,,,Kuala Lumpur,move,date marker,,C14110770200@0101,high
+1942-01-14,,,Malacca,move,GD date marker,,C14110770200@0104,med
+1942-01-15,11:00,09:30,Muar river,crossing,GD main / 5Gi (Iwaguro) advance across the Muar,,C14110770100@0100,high
+1942-01-16,,,Muar - Simpang Jeram,attack,I/5Gi east from Muar; Muar-Batu Pahat battle date,,C14110770100@0099,high
+1942-01-16,,,Temerloh area [?],move,Takumi Det date marker west of Kuantan,,C14110770200@0101,med
+1942-01-18,,,Bakri,attack,Fighting at Bakri 18-21 Jan (II/5Gi; Ito Bn),,C14110770100@0099,high
+1942-01-20,evening,,Parit Sulong,attack,III/4Gi at Parit Sulong (evening 20th),,C14110770100@0098,high
+1942-01-20,,,Bukit Pelandok [?],defence,I/5Gi blocks 20-24 Jan facing Yong Peng,,C14110770100@0098,med
+1942-01-20,,,Mersing,attack,Koba Det: Mersing capture battle,,C14110770200@0102,high
+1942-01-21,,,Parit Sulong,attack,45th Indian Bde annihilated 21-22 Jan,,C14110770100@0098,high
+1942-01-25,,,Kluang,move,date marker,,C14110770200@0102,high
+1942-01-31,,,Johore Bahru,move,25th Army reaches Johore Bahru,,C14110770200@0102,high

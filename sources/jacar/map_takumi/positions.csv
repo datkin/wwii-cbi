@@ -1,0 +1,13 @@
+item,ref,frame,sheet,date,time_as_written,time_malaya,side,unit_as_written,unit_en,unit_id,kind,place_as_written,place_en,position_desc,conf
+map_takumi,C14110753900,0464,takumi,1941-12-08,,,J,佐倉丸 綾戸山丸 淡路山丸,transports Sakura/Ayatosan/Awajisan Maru,,position,,off Kota Bharu,"anchorage off the Sabak beaches, west to east Sakura, Ayatosan, Awajisan",high
+map_takumi,C14110753900,0465,takumi,1941-12-08,0210/0220,0040/0050,J,第一回,first landing trip (56i bns),J_56INF,landing,,Sabak beach spit,"whole spit from the western islands to the creek mouth in the east",high
+map_takumi,C14110753900,0465,takumi,1941-12-08,,,J,第二回揚陸部隊 II (1/56i ヲ主トス[?]),2nd landing trip,J_56INF,landing,,Sabak beach centre,"heavy arrow onto the centre of the spit, between 5(-2/3) and 4(1/3) Coys",med
+map_takumi,C14110753900,0465,takumi,1941-12-08,,,J,10(2/3) 19(-1/3) 1/3 10 1MG 11(-1/3) 1(-1/3) 5(-2/3) 1/3 3 4(1/3) 2(-1/3) 1/3 6,company fronts of 56i on the beach,J_56INF,position,,Sabak spit,"company arcs west to east along the beach crest, immediately behind the pillbox line",med
+map_takumi,C14110753900,0465,takumi,1941-12-08,,,C,,beach pillboxes and wire,,defence_work,,Sabak spit,"pillboxes every few hundred m along the spit, double wire on the seaward side, trenches behind",high
+map_takumi,C14110753900,0465,takumi,1941-12-08,14.00,12:30,J,,front at island ニ,J_56INF,position,那須川,Nasu creek,"south bank of the creek behind the spit, west-centre, island marked circled ニ",med
+map_takumi,C14110753900,0467,takumi,1941-12-08,15.00,13:30,J,,Bn HQ on creek island,J_56INF,position,,creek island,"elongated island south of Nasu creek, centre",med
+map_takumi,C14110753900,0467,takumi,1941-12-08,18.30,17:00,J,攻撃前進ス,attack advance toward airfield,J_56INF,arrow_from_to,,Nasu creek to airfield,"dashed arrow from west of the creek SE to III and II Bn fronts north of the airfield",high
+map_takumi,C14110753900,0467,takumi,1941-12-08,22.30,21:00,J,6,6 Coy (II/56),J_56INF,position,飛行場,Kota Bharu airfield,"on the airfield, north-west part, east of the runway intersection",high
+map_takumi,C14110753900,0467,takumi,1941-12-08,24.00,22:30,J,,final front,J_56INF,objective,飛行場,Kota Bharu airfield,"south-east corner of the airfield",high
+map_takumi,C14110753900,0467,takumi,1941-12-08,,,C,,AA guns and aircraft on airfield,,enemy_position,飛行場,Kota Bharu airfield,"about 8 AA gun signs and 4 aircraft/hangar signs on and around the runways",med
+map_takumi,C14110753900,0468,takumi,1941-12-08,,,,コタバル道,Kota Bharu road,,other,コタバル道,Kota Bharu road,"road leaving the airfield to the north-east",high

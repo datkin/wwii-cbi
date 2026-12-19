@@ -1,0 +1,13 @@
+date,time,time_malaya,place,type,detail_en,quantities,page,conf
+1941-12-08,01:30,00:00,Kota Bharu beaches (Sabak),landing,Landing began (legend item 1),,C14110753900@0464,high
+1941-12-08,02:10,00:40,Kota Bharu beaches,landing,First trip beached (第一回達着 0210/0220),,C14110753900@0465,high
+1941-12-08,02:20,00:50,Kota Bharu beaches,landing,First trip beached (second time given),,C14110753900@0465,high
+1941-12-08,02:50,01:20,off Kota Bharu,air,Enemy aircraft attack the transports,,C14110753900@0464,high
+1941-12-08,04:40,03:10,off Kota Bharu,air,Boat leaving burning Awajisan Maru marked 0440 (hit/abandon time [?]),,C14110753900@0464,med
+1941-12-08,,,Kota Bharu beaches,landing,"Second landing trip II, 'mainly I/56i [?]' lands at the centre of the beach",,C14110753900@0465,med
+1941-12-08,10:20,08:50,Kota Bharu,air,Friendly aircraft arrive; enemy air activity gradually reduced (time read 一〇[二?]〇; kotabharu copy 1000),,C14110753900@0464,med
+1941-12-08,14:00,12:30,creek island ニ south of spit,move,Front marked 14:00 beyond the Nasu creek,,C14110753900@0465,med
+1941-12-08,15:00,13:30,creek island south of Nasu river,move,Pillbox/Bn HQ position marked 15:00,,C14110753900@0467,med
+1941-12-08,18:30,17:00,Nasu river (creek) to airfield,attack,攻撃前進ス: attack advance on the airfield begins,,C14110753900@0467,high
+1941-12-08,22:30,21:00,Kota Bharu airfield NW,night_attack,6 Coy front on the airfield,,C14110753900@0467,high
+1941-12-08,24:00,22:30,Kota Bharu airfield SE,night_attack,Final front on SE side of airfield; map end time,,C14110753900@0467,high
