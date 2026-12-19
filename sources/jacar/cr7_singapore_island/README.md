@@ -14,7 +14,7 @@ Files:
 - orders.csv
 - strength.csv
 
-STANDS_NOTES.md and LEDGER_NOTES.md have **not** been written yet.
+STANDS_NOTES.md and LEDGER_NOTES.md have **not** been written yet (they follow in chunk 3).
 
 ## Key findings (provisional)
 - **Crossing.** The battalion was the Infantry Group's left attack unit, as the second crossing wave from "Tanbatan". The first-line X-hour was
@@ -28,32 +28,48 @@ STANDS_NOTES.md and LEDGER_NOTES.md have **not** been written yet.
 - **Bidadari, 14 Feb.** The battalion broke the first line at 10:30. It broke off at 11:00 because the boundary with 5 Div was extended (@1528, @1605).
 - **15 Feb.** The battalion's first combined infantry-tank-artillery attack began at 18:30 Tokyo. At 20:20 Tokyo (18:50 Malaya) division ordered a ceasefire (@1540).
 
+- **Mandai, 10-11 Feb (Inf Gp orders 193-197).** Mandai hill was judged held in several lines with at least 3 guns, two tiers of works and ~3 concrete
+  pillbox gun emplacements (@1568-1570). Twice I/4 Gds was ordered round the E flank (Hill 160, 2 km E of Mandai) to cut the retreat (@1573, @1576).
+  The enemy was first called "mainly Indian, holding on artillery" (08:00 Tokyo, 11 Feb), then "Australian, withdrawing" (12:00) (@1573, @1575).
+- **11 Feb.** I Bn gave one company (~100 men) as auxiliary MP at the Bukit Timah junction (錦作命343, @1584).
+- **Ceasefire.** Left wing order 359, stamped 15 Feb 20:15 Tokyo (18:45 Malaya), reads "the enemy has surrendered" and orders guard against fifth
+  columnists (@1616).
+
 ## Progress (for continuation)
 
-**Last page fully transcribed in order:** C14110712900 p.10, frame 1566 (小作命甲192). Everything before it, C14110711800 p.1 to C14110712900 p.10
-(frames 1496-1566, including the four map quarters 1544-1547 and Tables 1-3 on 1553-1555), is transcribed in full. Two open points remain in that range:
-- The battalion-HQ sign (弓-like) in the formation lists on 1518 and 1522 is read only approximately.
-- Some page_map summaries for 1504-1507 and 1535-1536 were written from memory of the pages and need checking.
+**Chunk 2 (2026-12-19).** Frames 1567-1622 transcribed in full (Japanese then English), replacing the earlier summaries and partials. With chunk 1,
+**everything from C14110711800 p.1 to C14110713100 p.5 (frames 1496-1622, plus the slip) is now transcribed in full.**
+**Last page done:** C14110713100 p.5, frame 1622 (end of 岡作命198).
 
-**Pages summarised or partly transcribed, which must be completed in full:**
-- C14110712900 (frame = 1556 + p): frames 1567, 1569, 1571, 1572, 1574, 1575, 1576, 1577, 1578, 1580, 1581, 1582, 1583, 1584, 1585, 1587 and 1588.
-  These pages have only a summary or partial Japanese.
-- Frames 1594-1595 (錦作命348): items 3-4 may be conflated across the page break. Re-check them.
-- Frames 1589, 1590, 1593, 1596, 1597, 1599, 1601, 1603, 1605 and 1586 have near-full Japanese. Verify each.
-- C14110713000 (frame = 1606 + p): 1607, 1609, 1612 and 1615 have near-full Japanese.
-- C14110713100 (frame = 1617 + p): 1619, 1621, 1624, 1634, 1639 and 1646 are partial. Each ends mid-order or starts mid-order.
+**Corrections made in chunk 2** (the earlier summaries/partials were wrong in these places; orders.csv and page_map.csv now follow the new reading):
+- Frame 1593 is the end of 錦作命**347** (12 Feb 20:30, frames 1592-1593: night attack by III and II Bns), not of 346. 346 = frames 1589-1591.
+- 錦作命348 (1594-1595): the junction 1,500 m NE of Paya Lebar and the return of 10 Coy belong to **III Bn** (item 4). I Bn's objective is Paya Lebar
+  itself through the rubber by the Paya Lebar road.
+- 錦作命350 (1597) item 2 is addressed to **I Bn** (not II Bn): the bicycle officer patrol (Kawabata) is I Bn's, as in the narrative.
+- 錦作命345 (1587): no attack on "Hill 125"; 6 Coy takes Hill 210 N of the reservoir.
+- Frame 1615 is the end of 錦作命**358** (15 Feb 18:30, 1614-1615), not of 357. 357 = 1612-1613. The 5-3-1 minute concentration on Bidadari △85
+  "planned 18:30, time from division" is in order 358 (and in battalion order 1646).
+- New orders found: 錦作命356 (15 Feb 09:00, 1610-1611), 358 (1614-1615) and **359 (15 Feb 20:15 Tokyo, 1616-1617: "the enemy has surrendered")**.
 
-**Pages not read at full resolution at all** (contact-sheet triage only):
-- C14110712900: frames 1591, 1592 (錦作命347, 12 Feb 20:30; it was viewed but not transcribed), 1600, 1602, 1604 and 1606.
-- C14110713000: frames 1608, 1610, 1611 (錦作命356), 1613, 1614, 1616 and 1617.
-- C14110713100: frames 1618 (divider), 1620, 1622, 1623, 1625-1633, 1635-1638, 1640-1645 and 1647-1650. These are battalion orders 岡作命197 to about 208 [?].
+**Remaining for chunk 3** (all in C14110713100, frame = 1617 + p): frames **1623-1650** (pp.6-33), the battalion orders 岡作命199 [?] to about 208.
+In transcript.md they sit under the heading "pp.6-33, frames 1623-1650 ... continued", which holds only the earlier partial Japanese for 1624, 1634,
+1639 and 1646. Each must be transcribed in full and that partial text replaced. page_map rows 1623-1650 are still the triage rows.
+Then: rewrite README.md in the house format (cr4_sungei_siput/README.md), write STANDS_NOTES.md (S36, S42, S45, S49, S53) and LEDGER_NOTES.md.
 
-**Not yet written:**
-- STANDS_NOTES.md: check stands S36, S42, S45, S49 and S53. Compare with singapore_summary, div5_cr_singapore and the awm52 2-26Bn, 2-30Bn and 27bde files.
-- LEDGER_NOTES.md: read docs/design/rule-ledger.md and logistics-evidence.md first.
-- A full README in the house format (see jitra, kotabharu and cr5_klang).
+**Open readings added in chunk 2:**
+- 1570: 「步六[?]中隊」 in order 194 (the unit the Nakajima thrust unit used to break through); "二線[?]重疊[?]".
+- 1573: 「東側六粁[?]」 (probably a misreading of a terrain word); right attack unit's attachments ½RiA/5Gi [?].
+- 1578: "Ⅲ[?]/4Gi" follows the Oka battalion (II or III).
+- 1580-1582 (order 198): time 18:[illeg]; attachment brackets partly illegible; divisional order 親作命甲第四四[?]號.
+- 1583-1584: 河孟 [?] (twice; "river area"?), 「スルゴール」 [? Serangoon or Punggol]; hill 280[?]/210[?].
+- 1589-1591: 「マンモニ」[?], 「ケンブルブハル」[?] road, the order-of-march signs ϭ [?], DTL [?], 砲Ⅲ/砲Ⅱ [?].
+- 1599: the company sent to the W end of Paya Lebar (glyph like 勇工; perhaps 第二中隊).
+- 1619: reserve of the Infantry Group (?/4Gi [?]); 「ヴンカテブロー」 (perhaps a place near Tebrau, Johore).
+- New unidentified places: 「ペンジャン」 (Hill 169 1 km E of it), 「チョームワン」 road (? Thomson), 「カンポンポントンパサー」 (? Potong Pasir), 四ツ池
+  ("Four Ponds"), 「グーブ」 road. Identified: 「カンポンウツドレイ」 = Kampong Woodleigh; 「カンポンエーノス」 = Kampong Eunos; 「ゲイラングセライ」 =
+  Geylang Serai; 「トアパイヨ」 = Toa Payoh; 万代山 = Mandai hill (kanji).
 
-**Renders.** Images are in /tmp/claude-0/s/046771463014/scratchpad/work/cr7/:
+**Renders.** Chunk 2 renders (1100 px, cropped): /tmp/claude-0/s/046771463014/scratchpad/work/cr7b/k/ (a-NN = C14110712900 p.NN, b-NN = C14110713000, c-NN = C14110713100). Images are in /tmp/claude-0/s/046771463014/scratchpad/work/cr7/:
 - v/pNNN.png: cropped, all pages.
 - o/pNNN.png: 850 px, orders p062-p156.
 - hi/<ref>-<n>.png: 150 dpi.
@@ -82,4 +98,5 @@ Heights are in feet. 3 and 4 Coys were detached on 9-11 Feb, and 3 Coy was detac
 - 1634: the start time, 〇一〇〇 or 〇六〇〇.
 - Order 353: the narrative says 20:00, the order says 22:00.
 
-**Coverage statement:** 72 of 156 pages (frames 1496-1566 and the slip) are transcribed in full; about 20 more have near-full or partial Japanese. The rest are summarised or unread, as listed above.
+**Coverage statement:** 127 of 156 pages (frames 1496-1622 and the slip) are transcribed in full. Frames 1623-1650 (28 pages, battalion orders)
+are not: 1624, 1634, 1639 and 1646 have partial Japanese, the rest are triage only.

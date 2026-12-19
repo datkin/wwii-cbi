@@ -1024,125 +1024,953 @@ covering unit.**
 4. The other units, re-forming as they go, advance quickly to their assigned lines.
 5. I drive on to Mandai hill with the Nakajima thrust unit.
 
+## C14110712900 p.11, frame 1567: end of 小作命甲第一九二號 (distribution block)
+
+下達法　命令受領者ニ口達后印刷配布
+交付先　隷下　指揮下各隊　一般
+提出先　GD
+
+Method of issue: given orally to the order-receivers, then printed and distributed. Distribution: subordinate units and units under command, general.
+Copy to: GD (Guards Division HQ).
+
 ## C14110712900 p.12, frame 1568: Guards Infantry Group order 小作命甲第一九三號 (10 Feb 10:00, Hill 195)
 
-近衛步兵團命令 二月十日一〇〇〇 一九五高地 … 一、敵ハ「マンダイ」山ニ數線ノ陣地ヲ占領シ少クモ火砲三門ヲ有ス … [operative paragraphs: units continue the advance on Mandai; distribution block] 近衞步兵團長 小林少將
+小作命第一九三號
+　　　近衞步兵團命令　　二月十日一〇〇〇　一九五高地
+一、「マンダイ」高地ノ敵ハ數線ニ配備シ且砲少クモ三門ヲ有スルモノノ如シ
+二、步兵團ハ速ニ部隊ヲ集結シ「マンダイ」山攻撃ヲ準備セントス
+三、中島突進隊ハ一九五高地ヲ占領シ「マンダイ」附近ノ敵情地形ヲ偵察スルト共ニ步兵團主力ノ進出ヲ掩護スヘシ
+四、爾餘ノ諸隊ハ速ニ一九五高地東西ノ線ニ進出スヘシ
+五、予ハ一九五高地ニ在リ
+　　　近衞步兵團長　小林少將
+下達法　命令受領者ヲ集メ口達筆記后印刷交付
 
-English: Enemy holds Mandai hill in several lines with at least 3 guns. Units continue to press on Mandai. (Operative detail summarised; frame 1569 is the distribution block.)
+Order No. 193 (the 甲 is not written on this copy), Guards Infantry Group, **10 Feb 10:00 (Malaya 08:30)**, Hill 195:
+1. The enemy on the Mandai heights seems to be deployed in several lines and to have at least three guns.
+2. The Infantry Group will concentrate its units quickly and prepare the attack on Mandai hill.
+3. The Nakajima thrust unit occupies Hill 195, reconnoitres the enemy and ground near Mandai, and covers the advance of the Infantry Group main body.
+4. The other units advance quickly to the line E-W through Hill 195.
+5. I am on Hill 195.
+— Commander, Guards Infantry Group, MajGen KOBAYASHI.
+Method of issue: order-receivers assembled; given orally and taken down, then printed and handed out.
 
-## C14110712900 p.14-16, frames 1570-1572: 小作命甲第一九四號 (10 Feb 18:40, "Mandai Tekong" hill)
+## C14110712900 p.13, frame 1569: end of 小作命甲第一九三號 (distribution block)
 
-一、中島突進隊ハ第六中隊（一小隊欠）ヲ以テ本十日〇九四五敵陣地ヲ突破セリ 「マンダイ」山頂ハ二線ノ堅固ナル「コンクリート」陣地ヲ有シ北斜面ニ約三ノ「トーチカ」砲座アリ
-二、左攻撃隊ハ一九五高地及其ノ東北方閉曲線ヲ占領スヘシ … 戰鬪地境 …
-三、豫備隊、工兵、衞生隊ハ「マンダイテコン」東北方ニ位置スヘシ
-四、糧秣ハ携帶口糧ニ依ル
-五、明十一日一〇〇〇命令受領者ヲ差出スヘシ
+交付先　隷下　指揮下　一般
+提出先　GD
 
-English: (1) The Nakajima thrust unit, with 6 Coy less a platoon, broke the enemy position at **09:45 (Malaya 08:15) on 10 Feb**. Mandai summit has two lines of strong concrete positions; about three pillbox gun emplacements on the north slope. (2) Left attack unit (I/4 Gds) to occupy Hill 195 and the closed contour NE of it; boundaries given. (3) Reserve, engineers and medical unit NE of Mandai Tekong. (4) Rations: carried rations. (5) Order-receivers at 10:00 on 11 Feb.
+Distribution: subordinate units, units under command, general. Copy to: GD (Guards Division HQ).
 
-## C14110712900 p.17-18, frames 1573-1574: 小作命甲第一九五號 (11 Feb 08:00, Hill 195)
+## C14110712900 pp.14-16, frames 1570-1572: Guards Infantry Group order 小作命甲第一九四號 (10 Feb 18:40, 「マンダイテコン」 hill)
 
-一、敵ハ主トシテ印度兵ニシテ砲兵ニ依存シ持久的抵抗ヲ企圖シアルモノノ如シ
-二、左攻撃隊ハ一九五高地ヨリ東方護謨林[?]ヲ經テ「マンダイ」東方約二粁一六〇高地ニ進出シ敵ノ退路ヲ遮斷スヘシ
-三、第三中隊（4Gi）ハ本夕「マンダイ」東方二二二高地北側ノ敵砲兵ヲ急襲スヘシ
-四、第四中隊（4Gi）ハ豫備隊トス
+1570:
+小作命第一九四號
+　　　近衞步兵團命令　　二月十日一八四〇　「マンダイテコン」高地
+一、中島突進隊ハ集結シタル步六[?]中隊（一小隊欠）ヲ以テ本拂曉陸橋ヨリ概ネ南北送水管以東ノ地區ヨリ數線ニ配置セル敵陣地ヲ突破シ本十日〇九四五「マンダイ」山東北側地區及東側一七〇高地ニ進出セリ　「マンダイ」山頂上ニハ堅固ナル二線[?]重疊[?]ノ陣地アリ　又其北側斜面ニハ「コンクリート」製「トーチカ」約三ケノ砲座アルモノノ如シ
+二、步兵團ハ部隊ノ集結ニ伴ヒ「マンダイ」山北側道路ノ線ヲ占領シ爾後ノ攻撃ヲ準備セントス
+三、右攻撃隊ハ「マンダイ」西北一〇五[?]/一八五[?]高地ノ線ヲ占領シ爾後ノ攻撃ヲ準備スヘシ
+四、中島突進隊ハ爾後中攻撃隊トナリ現在地ニ在リテ「マン
+1571:
+ダイ」山攻略ヲ準備スヘシ
+五、左攻撃隊ハナルヘク速ニ一九五及其ノ東北方閉鎖曲線ノ線ヲ占領シ爾後ノ行動ヲ準備スヘシ
+六、各攻撃隊ノ戰鬪地境左ノ如シ
+　右中間「マンダイ」山西端一八〇高地東端ヲ連ヌル線　中左間「マンダイ」河ノ線　線上ハ右ニ含ム
+七、豫備隊及工兵隊、衞生隊ハ「マンダイテコン」東北側地區ニ位置スヘシ
+　細部ハ副官ヲシテ指示セシム
+八、步兵團通信隊ハ師團司令部及各攻撃隊間ノ通信連絡ニ任スヘシ
+九、本夜ノ給養ハ携帶口糧ニ依ルヘシ
+十、予ハ「マンダイテコン」東北側ニ在リ
+　明十一日一〇〇〇命令受領者ヲ集合セシムヘシ
 
-English: Enemy mainly Indian, relying on artillery for prolonged resistance. Left attack unit from Hill 195 through the rubber [?] to the east to Hill 160, ~2 km E of Mandai, to cut the retreat. 3/4 Gds to raid the enemy artillery N of Hill 222 E of Mandai this evening. 4/4 Gds in reserve.
+Order No. 194, Guards Infantry Group, **10 Feb 18:40 (Malaya 17:10)**, Mandai Tekong hill:
+1. The Nakajima thrust unit, with the assembled 6th [?] company (less one platoon), broke through the enemy positions deployed in several lines,
+   from the causeway this dawn, roughly through the area east of the N-S water main. **At 09:45 (08:15) on the 10th it reached the area NE of Mandai
+   hill and Hill 170 to the east.** On the summit of Mandai hill there are strong positions in two [?] tiers [?]; on its north slope there seem to be
+   about three concrete pillbox gun emplacements.
+2. As its units assemble, the Infantry Group will occupy the line of the road N of Mandai hill and prepare the next attack.
+3. The right attack unit occupies the line of Hills 105 [?]/185 [?] NW of Mandai and prepares the next attack.
+4. The Nakajima thrust unit becomes the centre attack unit and, where it stands, prepares the capture of Mandai hill.
+5. **The left attack unit (I/4 Gds) occupies, as quickly as it can, the line of Hill 195 and the closed contour NE of it**, and prepares its next move.
+6. Boundaries: right/centre, the line W end of Mandai hill - E end of Hill 180; centre/left, the Mandai river. Lines belong to the right-hand unit.
+7. The reserve, the engineers and the medical unit are NE of Mandai Tekong; details from the adjutant.
+8. The Infantry Group signal unit links Division HQ and the attack units.
+9. Tonight's rations are the carried rations.
+10. I am NE of Mandai Tekong.
+Order-receivers to assemble at 10:00 tomorrow, the 11th.
 
-## C14110712900 p.19-20, frames 1575-1576: 小作命甲第一九六號 (11 Feb 12:00 [?])
+1572:
+　　　近衞步兵團長　小林少將
+下達法　命令受領者ヲ集メ口達后印刷交付
+交付先　隷下　指揮下　各部隊
+提出先　GD
 
-English: Enemy at Mandai seems to be Australian and is withdrawing. 5 and 18 Divs took part of the main position last night and are pursuing towards Bukit Timah. Left attack unit from 195 via the E rubber to Hill 160 E of Mandai to cut the retreat; if the main attack goes in, its main body to Hill 220 [?].
+— Commander, Guards Infantry Group, MajGen KOBAYASHI. Method of issue: order-receivers assembled, given orally, then printed and handed out.
+Distribution: subordinate units and all units under command. Copy to: GD.
 
-## C14110712900 p.21-23, frames 1577-1579: 小作命甲第一九七號 (11 Feb 13:30, Hill 195)
+## C14110712900 pp.17-18, frames 1573-1574: Guards Infantry Group order 小作命甲第一九五號 (11 Feb 08:00, Hill 195)
 
-English: Army main body has reached the Bukit Timah-Bukit Panjang line. The division watches Seletar with a part and sends its main body against the Changi fortress. Right attack unit as advance party along the north-reservoir road to the junction ~3 km S of "Nee Soon" (ニースポン[?]). Left attack unit to occupy Hill 220, take command of 3 and 4 Coys and follow the 4 Gds main body. Signals: advance party, Oka bn, Nakajima bn. Frame 1579 ends: 各隊命令受領者ハ步兵團ト共ニ同行スヘシ; 下達法 口達后印刷交付; 近衛步兵團長 小林少將.
+1573:
+小作命甲第一九五號
+　　　近衞步兵團命令　　二月十一日〇八〇〇　一九五高地
+一、軍ノ作戰ハ有利ニ進展シアリ　當面ノ敵ハ印度兵ヲ主体トシ專ラ砲兵火ノ支援ニ依リ持久ノ策ヲ講シツツアリ
+二、近衞步兵團ハ本十一日「マンダイ」高地東西高地線ニ據レル敵陣地ヲ攻略セントス
+三、右攻撃隊（½RiA/5Gi[?]　½TAS 屬）ハ本薄暮「マンダイテコン」一八五高地及一四五高地ニ進出シ「マンダイ」山西方閉鎖線及一四五高地ヲ攻略スヘシ
+四、中攻撃隊（½RiA/3Gi　½TA/4Gi　3(?)/GP 屬）ハ速ニ「マンダイ」山ニ對シ威力搜索ヲ實施スヘシ
+五、左攻撃隊ハ速ニ主力ヲ以テ一九五高地ヨリ其ノ東側六粁[?]ヲ
+1574:
+經テ「マンダイ」山東方二粁一六〇高地ニ進出シ敵ノ退路ヲ遮斷スヘシ
+六、右中攻撃隊間ノ戰鬪地境ヲ左ノ如ク改ム
+　一二〇高地東端「マンダイ」½[?]高地西端ヲ連ヌル線（線上ハ右ニ含ム）
+七、3/4Gi ハ本薄暮「マンダイ」東方二二二高地以北ノ地區ニ於ケル敵砲兵ヲ求メテ急襲奪取スヘシ
+八、步兵團通信隊ハ前任務ヲ續行スヘシ
+九、4/4Gi ハ豫備隊トナリ「マンダイテコン」東側ニ位置スヘシ
+十、GS（救三欠）ハ本薄暮主トシテ中攻撃隊方面ニ於ケル傷者ノ收容處理ニ任スヘシ
+十一、予ハ「マンダイテコン」高地ニ在リ
+　　　近衞步兵團長　小林少將
+下達法　Ⅲ/3Gi[?]　3/4Gi 長ニ要旨ヲ傳達后命令受領者ヲ集メ口達筆記后印刷交付
+提出交付（送付）先　隷下　指揮下　一般　GD
 
-## C14110712900 p.24-26, frames 1580-1582: 小作命甲第一九八號 (11 Feb 18:?? )
+Order No. Kō-195, Guards Infantry Group, **11 Feb 08:00 (Malaya 06:30)**, Hill 195:
+1. The Army's operations are going well. **The enemy facing us is mainly Indian troops and is trying to hold out, relying wholly on artillery support.**
+2. The Guards Infantry Group will today, the 11th, take the enemy position on the E-W line of heights through Mandai.
+3. The right attack unit (½ regimental guns of 5 Gds [?], ½ TAS attached) reaches Mandai Tekong Hill 185 and Hill 145 at dusk today and takes the
+   closed contour W of Mandai hill and Hill 145.
+4. The centre attack unit (½ regimental guns of 3 Gds, ½ regimental gun [TA] of 4 Gds, 3rd [?] engineer coy attached) makes a reconnaissance in force
+   against Mandai hill at once.
+5. **The left attack unit (I/4 Gds), with its main body, goes quickly from Hill 195 by way of the area east of it ("六粁" [?], perhaps a misreading) to
+   Hill 160, 2 km E of Mandai hill, and cuts the enemy's line of retreat.**
+6. The right/centre boundary becomes the line E end of Hill 120 - W end of Mandai ½ [?] hill (line belongs to the right).
+7. **3/4 Gds is to seek out and raid the enemy artillery N of Hill 222 E of Mandai at dusk today and take it.**
+8. The Infantry Group signal unit continues its task.
+9. 4/4 Gds is the reserve, E of Mandai Tekong.
+10. The Guards medical unit (less 3 aid parties) collects and treats the wounded at dusk, mainly in the centre attack unit's sector.
+11. I am on Mandai Tekong hill.
+— MajGen KOBAYASHI. Method of issue: gist passed to the commanders of III/3 Gds [?] and 3/4 Gds, then order-receivers assembled, given orally, taken down,
+printed and handed out. Distribution/copies: subordinate, under command, general; GD.
 
-English: The division mops up Seletar; the Infantry Group (Yamamoto detachment attached) attacks the Sembawang mouth and Nee Soon. III Bn as right attack unit on the Mandai-12 mile-Nee Soon road to Hill 105. The former right attack unit (less …) reverts to the Kokushi Detachment under divisional order 親作命甲第四四?號; the former left attack unit's task is ended and units return to parent units. Frame 1582 (左記 annex): order of march [BTL[?] … 391 … illeg]; 二、步兵團通信隊ハ步兵團司令部ヲ基點トシ師團司令部、右左追撃隊、山本支隊間ノ通信連絡ニ任ス 三、予ハ本隊ノ先頭ヲ前進ス. (Infantry Group signals link Div HQ, right and left pursuit units and Yamamoto detachment; commander moves at the head of the main body.)
+## C14110712900 pp.19-20, frames 1575-1576: Guards Infantry Group order 小作命甲第一九六號 (11 Feb 12:00 [?], Hill 195)
 
-## C14110712900 p.27-29, frames 1583-1585: Kokushi Detachment order 錦作命第三四三號 (11 Feb 16:20, Hill 155 ~1 km NW of Mandai)
+1575:
+小作命甲第一九六號
+　　　近衞步兵團命令　　二月十一日一二〇〇[?]　一九五高地
+一、万代山ノ敵ハ濠洲軍ナルモノノ如ク逐次退却ノ徵アリ　軍ノ作戰ハ有利ニ進轉シ第五、第十八師團ハ昨夜來敵主陣地ノ一部ヲ奪取シ「ブキテマ」高地ニ向ヒ敵ヲ急追中ナリ　師團ハ速ニ當面ノ敵ヲ突破シ「ブキトパンジャン」南側地區ニ突進シ軍主力ノ作戰ヲ有利ナラシム
+二、步兵團（TA[?]/GA[?] 屬）ハ速ニ万代山東西ノ高地線ヲ占領シ「ブキトパンジャン」東方無名小流ニ向フ突進ヲ準備セントス
+三、右攻撃隊ハ速ニ万代山西方高地線ニ向ヒ前進シ中攻撃隊ノ攻撃ニ協力スヘシ
+四、中攻撃隊（RiA/3Gi[?]　TA/4Gi　½TAS 新ニ屬）ハ速ニ万代山ニ對シ威力搜索ヲ實施スヘシ
+1576:
+五、左攻撃隊ハ一九五高地現在地附近ヨリ東側「ゴム」林內ヲ經テ万代山東方一六〇高地ニ向ヒ急進シ敵ノ退路ヲ遮斷スヘシ　中攻撃隊万代山ニ對スル本攻撃ノ場合ハ主力ヲ以テ二二〇高地ニ向ヒ前進シ其ノ攻撃ニ協力スヘシ
+六、豫備隊ハ現在地ニ在リテ前進ヲ準備スヘシ
+七、步兵團通信隊ハ前任務ヲ續行スヘシ
+八、衞生隊ハ主トシテ中攻撃隊方面ニ對スル傷者ノ收容ニ任スヘシ
+九、予ハ暫ク一九五高地ニアリ　万代山奪取後同高地ニ到ル
+　　　近衞步兵團長　小林少將
+下達法　命令受領者ヲ集メ口達筆記后印刷交付
+交付（送付）先　隷下　指揮下　一般
+提出先　GD
 
-English: Army first line reached Bukit Timah on the morning of the 11th. Division/5 Div boundary: N end Bukit Panjang - S end of N reservoir - Paya Lebar. Infantry Group (core III/3 Gds) attacks Sembawang mouth and Nee Soon. The detachment (less …, with ⅔ TAS [?], ⅓ GP, ⅓ S) goes as advance party along the N reservoir road to reach the Seletar-Simpang line by midnight, then mops up W of the Sungei Punggol [?]. Advance-party route 222-195-225-227-178-175 junction. **I Bn sends one company (~100 men) as auxiliary MP to the Bukit Timah junction**, then rejoins. Frame 1585: 下達法 先遣隊長ニ聯隊副官ヲシテ要旨下達后各隊長ニ各別命令シ后印刷配布; 配布先 隷下各隊; 提出先 師團 步兵團.
+Order No. Kō-196, Guards Infantry Group, **11 Feb 12:00 [?] (Malaya 10:30)**, Hill 195. (万代山 = Mandai hill, written in kanji.)
+1. **The enemy on Mandai hill seems to be Australian and shows signs of withdrawing step by step.** The Army's operations are going well: 5 and 18 Divs
+   took part of the enemy main position last night and are pursuing towards the Bukit Timah heights. The division will break through the enemy in front
+   quickly, drive into the area S of Bukit Panjang and help the Army main body.
+2. The Infantry Group (with TA [?]/GA [?] attached) will quickly occupy the E-W line of heights through Mandai and prepare a drive towards the unnamed
+   stream E of Bukit Panjang.
+3. The right attack unit advances on the line of heights W of Mandai and supports the centre attack unit.
+4. The centre attack unit (regimental guns of 3 Gds [?], regimental gun of 4 Gds and ½ TAS newly attached) makes a reconnaissance in force against
+   Mandai hill at once.
+5. **The left attack unit (I/4 Gds) drives from around its present position on Hill 195 through the rubber to the east to Hill 160 E of Mandai, and cuts the
+   enemy's retreat.** If the centre attack unit makes the real attack on Mandai, the left attack unit's main body advances on Hill 220 and supports it.
+6. The reserve stays in place, ready to advance.
+7. The Infantry Group signal unit continues its task.
+8. The medical unit collects the wounded, mainly from the centre attack unit.
+9. I am on Hill 195 for the time being and will go to Mandai hill once it is taken.
+— MajGen KOBAYASHI. Method of issue: order-receivers assembled, given orally, taken down, printed and handed out. Distribution: subordinate, under command,
+general. Copy to: GD.
 
-## C14110712900 p.30, frame 1586: 錦作命第三四四號 (12 Feb 07:00, Hill 169 ~1 km E of 「ペンジャン」[?])
+## C14110712900 pp.21-23, frames 1577-1579: Guards Infantry Group order 小作命甲第一九七號 (11 Feb 13:30, Hill 195)
 
-一、敵ハ多數ノ兵器貨車ヲ一六九高地南側ニ集結シアリ
-二、第二大隊ハ步兵一小隊ヲ該地ニ殘置シ監視並ニ敵ノ回復攻撃ニ備ヘシムヘシ 五號無線一ヲ其ノ指揮ニ入ラシム 撤收ノ時機ハ別命ス
+1577:
+小作命甲第一九七號
+　　　近衞步兵團命令　　二月十一日一三三〇　一九五高地
+一、万代山ニ對スル中攻撃隊ノ戰鬪ハ有利ニ進展シツツアリ　軍主力ハ本朝「ブキテマ」「ブキトパンジャン」ノ線ニ達シ「シンガポール」ハ今ヤ目睫ノ間ニアリ　師團ハ一部ヲ以テ「セレタ」要塞ヲ監視セシメ主力ヲ以テ「チャンギ」要塞攻略ノ目的ヲ以テ同方面ニ轉進ス
+二、步兵團ハ一部ヲ以テ速ニ万代山ヲ攻略セシメ主力ヲ以テ北水源池北側道路ヲ「チャンギ」要塞ニ向ヒ轉進セントス
+三、右攻撃隊ハ步兵一大隊ヲ基幹トスル部隊ヲ以テ先遣隊トナリ北水源池北側道路ヲ「ニースポン」南方三粁三叉路ニ向ヒ急進シ敵ノ退路ヲ遮斷セシメ主力ハナルヘク速ニ集結シ先遣隊ノ後方ヲ續行スヘシ
+1578:
+四、中攻撃隊ハ速ニ万代山ヲ攻略シ敵ヲ「ブキトパンジャン」東方無名小流ニ急追シタル後水道北側道路ヲ「ニースポン」南方三粁三叉路ニ向ヒ前進スヘシ
+五、左攻撃隊ハ二二〇高地ヲ占領シ中攻撃隊ノ万代山攻略後第三第四中隊ヲ併セ指揮シ4Gi主力ノ後方ヲ續行スヘシ
+　第三第四中隊復歸ノ時機ハ別命ス
+六、Ⅲ[?]/4Gi ハ万代「テコン」北側ニ向ヒ急進シ岡大隊ノ後方ヲ續行スヘシ
+七、步兵團通信隊ハ無線一分隊ヲ速ニ先遣隊ニ配屬シ主力ハ步兵團ト共ニ行動シ先遣隊、岡大隊、中島大隊及師團司令部ト步兵團司令部間ノ通信連絡ニ任スヘシ
+八、豫備隊及衞生隊ハ現在地ニアリテ出發準備ヲ整ヘ步兵團ト共ニ行動スヘシ
+九、予ハ4Gi主力ト共ニ北水道路ヲ經テ「ニースポン」南方三叉路
+1579:
+ニ向ヒ前進ス
+　各隊命令受領者ハ步兵團ト共ニ同行スヘシ
+　　　近衞步兵團長　小林少將
+下達法　口達后印刷交付
+交付（送付）先　隷下　指揮下各隊
+提出先　GD
+
+Order No. Kō-197, Guards Infantry Group, **11 Feb 13:30 (Malaya 12:00)**, Hill 195:
+1. The centre attack unit's fight for Mandai hill is going well. **The Army main body reached the Bukit Timah - Bukit Panjang line this morning, and
+   Singapore is now within reach.** The division will watch the Seletar fortress with a part and swing its main body towards the Changi fortress to
+   take it.
+2. The Infantry Group will take Mandai hill quickly with a part, and swing its main body along the road N of the northern reservoir towards Changi.
+3. The right attack unit sends a force built on one infantry battalion as advance party, racing along the road N of the N reservoir to the junction
+   3 km S of "Nee Soon" (「ニースポン」) to cut the enemy's retreat; its main body assembles as fast as possible and follows.
+4. The centre attack unit takes Mandai hill quickly, pursues the enemy to the unnamed stream E of Bukit Panjang, then advances along the road N of the
+   reservoir [水道 sic] to the junction 3 km S of Nee Soon.
+5. **The left attack unit (I/4 Gds) occupies Hill 220; after Mandai is taken it takes 3 and 4 Coys back under command and follows the 4 Gds main body.**
+   The time 3 and 4 Coys revert will be ordered separately.
+6. III [?]/4 Gds rushes N of Mandai Tekong and follows the Oka battalion.
+7. The Infantry Group signal unit attaches one wireless section at once to the advance party; its main body moves with the Infantry Group and links
+   the advance party, the Oka battalion, the Nakajima battalion, Division HQ and Infantry Group HQ.
+8. The reserve and the medical unit stay where they are, ready to move with the Infantry Group.
+9. I advance with the 4 Gds main body along the N reservoir road to the junction S of Nee Soon. All order-receivers go with Infantry Group HQ.
+— MajGen KOBAYASHI. Method of issue: oral, then printed and handed out. Distribution: subordinate and under command. Copy: GD.
+
+## C14110712900 pp.24-26, frames 1580-1582: Guards Infantry Group order 小作命甲第一九八號 (11 Feb 18:[illeg], Mandai [?])
+
+The attachment brackets on 1580 are small, crowded and partly illegible; read approximately.
+
+1580:
+小作命甲第一九八號
+　　　近衞步兵團命令　　二月十一日一八[illeg]　万代[?]
+一、師團ハ主力ヲ以テ水源池東北側地區ニ進出シ「セレター」地區內ノ殘敵ヲ掃蕩ス
+二、步兵團（3Gi（Ⅲ ⅔RiA ⅓[?] 欠）4Gi 欠　6/GP　⅔[?] 屬）ハ「センバワン」河谷及「ニュウスン」附近ノ敵ヲ攻撃セントス　「ニュウスン」附近ノ攻撃ニ際シテハ山本支隊（Ⅰ/5Gi[?] 基幹）ヲ併セ指揮ス
+三、Ⅲ（⅔RiA ⅓[?] 屬　⅓GS[?] 屬）ハ右攻撃隊トナリ万代-「ニュースウン」道ヲ追撃前進シ「ニュースウン」西方一〇五高地ニ進出シ「ニュースウン」附近ノ敵情地形ヲ搜索スヘシ
+　旧配屬 6/GP ヲ原所屬ニ復歸スヘシ
+四、4Gi（師團左側支隊欠[?]　⅓GP　⅓GS 屬）ハ左追撃隊トナリ
+1581:
+「センバワン」河谷ノ敵ヲ掃蕩シタル后「ニュースウン」ニ向ヒ前進スヘシ
+五、山本支隊ハ水源池東北側一四〇[?]高地ニ進出后予ノ指揮ニ入リ「ニュースウン」南方地區ニ向ヒ前進スヘシ
+六、?[?]/3Gi ハ尖兵中隊トナリ右攻撃隊ノ進路ヲ一〇五高地ニ向ヒ前進スヘシ
+　本隊トノ距離二〇〇米トス
+七、旧右攻撃隊（3Gi ヲ除ク）旧左攻撃隊中隷下部隊ヲ除ク（復歸）ハ爾今國司支隊トナリ親作命甲第四四[?]號ニ依リ前進スヘシ
+八、旧左攻撃隊ハ前任務ヲ解除ス　速ニ万代-「ニュースウン」道ニ轉進シ原所屬ニ復歸セシムヘシ
+九、3[?]/4Gi ハ速ニ万代山西側地區ニ轉進シ原所屬ニ復歸スヘシ
+十、爾餘ノ諸隊ハ本隊トナリ左記序列ヲ以テ前進スヘシ
+1582:
+　　左記
+　BTL（尖兵中隊ノ後方續行）　Ⅲ[?]/3Gi　[illeg]　10/3Gi　GS（BA[?]　Ⅲ[?]/4Gi[?] 續行）
+二、步兵團通信隊ハ步兵團司令部ヲ基點トシ師團司令部、右左追撃隊、山本支隊間ノ通信連絡ニ任ス
+三、予ハ本隊ノ先頭ヲ前進ス
+　　　近衞步兵團長　小林少將
+下達法　命令受領者ニ口達筆記后印刷交付
+交付（送付）先　隷下　指揮下　一般
+提出先　GD
+
+Order No. Kō-198, Guards Infantry Group, **11 Feb 18:[illeg] (Malaya 16:30+)**, Mandai [?]:
+1. The division's main body moves into the area NE of the reservoir and mops up the remaining enemy in the Seletar area.
+2. The Infantry Group (3 Gds less III Bn [?], ⅔ regimental guns and ⅓ [?]; 4 Gds detached; 6th engineer [?] coy; ⅔ [?] attached) will attack the enemy
+   in the Sembawang valley and near Nee Soon. For the Nee Soon attack it also commands the **Yamamoto detachment (built on I/5 Gds [?])**.
+3. III Bn [of 3 Gds] (⅔ regimental guns, ⅓ [?] and ⅓ medical [?] attached) is the right attack unit: it pursues along the Mandai - Nee Soon road to
+   Hill 105 W of Nee Soon and reconnoitres the enemy and ground near Nee Soon. The previously attached 6th engineer [?] coy returns to its parent unit.
+4. 4 Gds (less the division left-flank detachment [?]; ⅓ engineers, ⅓ medical attached) is the left pursuit unit: it mops up the Sembawang valley, then
+   advances on Nee Soon.
+5. The Yamamoto detachment reaches Hill 140 [?] NE of the reservoir, comes under my command and advances towards the area S of Nee Soon.
+6. ? [?]/3 Gds is the point company on the right attack unit's route to Hill 105, 200 m ahead of the main body.
+7. **The former right attack unit (less 3 Gds units) and the former left attack unit (less units of this Group, which revert) now form the Kokushi
+   Detachment and advance under divisional order 親作命甲第四四[?]號.**
+8. **The former left attack unit (I/4 Gds) is released from its task**; it moves quickly to the Mandai - Nee Soon road and its attached units revert to
+   their parent units.
+9. 3 [?]/4 Gds moves quickly W of Mandai hill and reverts to its parent unit.
+10. The other units form the main body and advance in this order: BTL (behind the point company); III [?]/3 Gds; [illeg]; 10/3 Gds; medical unit
+    (BA [?], III [?]/4 Gds following).
+11 [numbered 二 under the annex]. The Infantry Group signal unit, based on Infantry Group HQ, links Division HQ, the right and left pursuit units and the
+    Yamamoto detachment.
+12 [三]. I move at the head of the main body.
+— MajGen KOBAYASHI. Method of issue: given orally to order-receivers, taken down, printed and handed out. Distribution: subordinate, under command,
+general. Copy: GD.
+
+## C14110712900 pp.27-29, frames 1583-1585: Kokushi Detachment order 錦作命第三四三號 (11 Feb 16:20, Hill 155, 1 km NW of Mandai hill)
+
+1583:
+錦作命第三四三號
+　　　國司支隊命令　　二月十一日一六二〇　「マンダイ」山西北一粁一五五高地
+一、軍主力方面ノ戰況ハ有利ニ進展シアリ　其ノ第一線ハ十一日朝「ブキテマ」附近ニ進出シ「シンガポール」市街ニ殺到シツツアリ
+　師團ト第五師團トノ作戰地境ヲ左ノ如ク延伸セラル
+　　「ブキトパンジャン」北端-北部水源地南端-「パヤレバル」ヲ連ヌル線
+　師團ハ主力ヲ以テ水源地東北側地區ニ轉進シ先ツ「セレター」地區及「プンゴール」河孟[?]ノ殘敵ヲ掃蕩ス
+　步兵團（✡[?]　5Gi(-1)[?]　Ⅲ/3Gi 基幹）ハ「センバワン」河口及「ニースン」附近ノ敵ヲ攻撃ス
+　山本支隊ハ「ジャングル」地帶ヲ北部水源地「ニースン」南方三粁
+1584:
+二八〇[?]／二一〇[?]高地附近ニ進出シ師團ノ爾後ノ前進ヲ容易ナラシム
+二、聯隊（Ⅰ[?]欠　⅔TAS　⅓GP　⅓S 屬）ハ國司支隊トナリ北部水源地道ヲ「セレターシンパン」河ノ線ニ向ヒ遲クモ今夜半迄ニ進出シ明十二日早朝ヨリ「スルゴール」[?]河孟[?]ノ殘敵掃蕩ヲ準備セントス
+三、先遣隊（配屬如故）ハ「マンダイ」山東側水道線東側「ジャングル」內道（△二二〇-△一九五-△二二五-△二二七-△一七八-△一七五三叉路）ヲ「セレターシンパン」河左岸地區ニ向ヒ本夜半迄ニ進出スル如ク急進スヘシ
+四、爾餘ノ各隊ハ現在ノ態勢ヲ以テ先遣隊ニ續行スヘシ
+五、第一大隊ハ步兵一中隊（約一〇〇名）ヲ補助憲兵トシテ「ブキテマ」三叉路ニ差出シ第二野戰憲兵隊長ノ指揮ニ入ラシムルト共ニ速ニ支隊主力ニ追及スヘシ
+六、予ハ本隊ノ先頭ニ在リテ前進ス
+　　　聯隊長　國司大佐
+1585:
+下達法　先遣隊長ニ聯隊副官ヲシテ要旨下達后各隊長ニ各別命令シ后印刷配布
+配布先　隷下各隊
+提出先　師團　步兵團
+
+Order No. 343, Kokushi Detachment, **11 Feb 16:20 (Malaya 14:50)**, Hill 155, 1 km NW of Mandai hill:
+1. The battle on the Army main body's front is going well; **its first line reached the Bukit Timah area on the morning of the 11th and is pressing
+   into Singapore town.** The boundary between the division and 5 Div is extended: the line N end of Bukit Panjang - S end of the northern reservoir -
+   Paya Lebar. The division swings its main body into the area NE of the reservoir and first mops up the remaining enemy in the Seletar area and the
+   Punggol river [河孟, ? 'basin/banks'] area. The Infantry Group (built on [✡ sign, ?], 5 Gds less one [?] and III/3 Gds) attacks the enemy at the
+   Sembawang river mouth and near Nee Soon. The Yamamoto detachment goes through the jungle belt to the area of Hills 280 [?]/210 [?], 3 km S of Nee
+   Soon by the northern reservoir, to ease the division's further advance.
+2. The regiment (less I Bn [?]; ⅔ TAS, ⅓ engineers, ⅓ S [signals?] attached) becomes the Kokushi Detachment. It will advance along the northern
+   reservoir road to the line of the Seletar-Simpang river by midnight tonight at the latest, and prepare to mop up the "Surugōru" [?; probably
+   Serangoon or Punggol] river area from early on the 12th.
+3. The advance party (attachments unchanged) races along the jungle track E of the water-main line E of Mandai hill (△220 - △195 - △225 - △227 - △178 -
+   junction at △175) to reach the left bank of the Seletar-Simpang river by midnight.
+4. The other units follow the advance party as they now stand.
+5. **I Bn sends one infantry company (about 100 men) to the Bukit Timah junction as auxiliary military police under the commander of 2nd Field Military
+   Police Unit**, and catches up with the detachment main body quickly.
+6. I advance at the head of the main body.
+— Regimental commander, Col KOKUSHI.
+Method of issue: the gist given to the advance-party commander through the regimental adjutant, then separate orders to each unit commander, then printed
+and distributed. Distribution: subordinate units. Copies: Division, Infantry Group.
+
+## C14110712900 p.30, frame 1586: Kokushi Detachment order 錦作命第三四四號 (12 Feb 07:00, Hill 169, 1 km E of 「ペンジャン」)
+
+錦作命第三四四號
+　　　國司支隊命令　　二月十二日〇七〇〇　「ペンジャン」東方一粁一六九高地
+一、敵ハ多數ノ兵器貨車ヲ△一六九高地南側ニ集結シアリ
+二、第二大隊ハ步兵一小隊ヲ該地ニ殘置シ監視並ニ敵ノ回復攻撃ニ備ヘシムヘシ
+　五號無線一ヲ其ノ指揮ニ入ラシム
+　撤收ノ時機ハ別命ス
 三、通信中隊ハ五號無線一ヲ第二大隊ノ殘置小隊ニ配屬スヘシ
-四、予ハ前衞主力ト共ニ前進ス　聯隊長 國司大佐
+四、予ハ前衞主力ト共ニ前進ス
+　　　聯隊長　國司大佐
+下達法　Ⅱ長ニ要旨下達后印刷交付
+配布（提出）先　同前
 
-English: (1) Enemy has concentrated many weapons and wagons on the S side of Hill 169. (2) II Bn leaves one infantry platoon there to guard them and meet any counter-attack, with one Type 5 wireless set. (3) Signal Coy attaches the set. (4) I advance with the main body of the advance guard. — Commander, Col KOKUSHI.
+Order No. 344, Kokushi Detachment, **12 Feb 07:00 (Malaya 05:30)**, Hill 169, 1 km E of "Penjan" [?; perhaps Bukit Panjang or Sungei Pang Sua; unidentified]:
+1. **The enemy has [i.e. has left] a large number of weapons and wagons [貨車, lorries/goods wagons] concentrated on the S side of Hill 169.**
+2. II Bn leaves one infantry platoon there to guard them and to meet any enemy attempt to retake them; one Type 5 wireless set is put under its command.
+   The time to withdraw it will be ordered separately.
+3. The Signal Company attaches one Type 5 wireless set to II Bn's left-behind platoon.
+4. I advance with the main body of the advance guard.
+— Col KOKUSHI. Method of issue: gist given to II Bn commander, then printed and handed out. Distribution (copies): as before.
 
-## C14110712900 p.31, frame 1587: 錦作命第三四五號 (12 Feb 13:00 [?], Hill 175 N of the N reservoir)
+## C14110712900 pp.31-32, frames 1587-1588: Kokushi Detachment order 錦作命第三四五號 (12 Feb 13:00, Hill 175 N of the northern reservoir)
 
-English: Enemy near Nee Soon still resists stubbornly, holding the heights S of "Ulu Kalang" [?] (W of the "Chomwan" [?] road). Advance party, with a part, attacks towards Hill 125 NE of the reservoir. 6 Coy occupies Hill 210 ~1 km N of the N reservoir.
+1587:
+錦作命第三四五號
+　　　國司支隊命令　　二月十二日一三〇〇　北部水源地北側一七五高地
+一、「ニースン」附近ノ敵ハ尚頑強ニ抵抗シアリ　敵ノ一部ハ「ウルカラン」南北高地（「チョームワン」道西側）ヲ堅固ニ占領シ敵主力ノ退却ヲ掩護シアリ
+　先遣隊ハ一部ヲ以テ當面ノ敵ヲ突破シ北部水源地北側ヲ一九五高地（水源地東北側）ニ向ヒ前進中ナリ
+二、支隊ハ一部ヲ以テ水源地北側高地ヲ占領シ主力ノ進出ヲ容易ナラシメントス
+三、第六中隊ハ北部水源地北方約一粁二一〇高地ヲ占領シ支隊主力ノ「セレターシンパン」河進出ヲ容易ナラシムヘシ
+四、予ハ暫ク一九五高地ニ在リ
+1588:
+　　　聯隊長　國司大佐
+下達法　6長ニ口達后印刷交付
+配布先　隷下　指揮下各隊
+提出先　師團　步兵團
 
-## C14110712900 p.32, frame 1588: end of 錦作命345 (distribution block; Col KOKUSHI)
+Order No. 345, Kokushi Detachment, **12 Feb 13:00 (Malaya 11:30)**, Hill 175 N of the northern reservoir:
+1. **The enemy near Nee Soon is still resisting stubbornly. Part of the enemy holds the heights N and S of "Ulu Kalang" (W of the "Chōmuwan" road
+   [? Chomwan/Thomson road]) strongly, covering the retreat of the enemy main body.** The advance party, with a part, has broken through the enemy in
+   front and is advancing along the N side of the northern reservoir towards Hill 195 (NE of the reservoir).
+2. The detachment will occupy the heights N of the reservoir with a part to ease the main body's advance.
+3. 6 Coy occupies Hill 210, about 1 km N of the northern reservoir, to ease the detachment main body's advance to the Seletar-Simpang river.
+4. I am on Hill 195 for the time being.
+— Col KOKUSHI. Method of issue: oral to OC 6 Coy, then printed and handed out. Distribution: subordinate and under command. Copies: Division, Infantry Group.
+(This corrects the earlier summary, which read an attack towards "Hill 125".)
 
-## C14110712900 p.33-37, frames 1589-1593: 錦作命第三四六號 (12 Feb 18:30, Hill 185 NE of the N reservoir) [1589, 1590, 1593 read; 1591-1592 not read]
+## C14110712900 pp.33-35, frames 1589-1591: Kokushi Detachment order 錦作命第三四六號 (12 Feb 18:30, Hill 185 NE of the northern reservoir)
 
-1589: 一、第五師團方面ハ主力ヲ以テ「ブキテマ」高地附近ニ一部ヲ以テ競馬場附近ニ進出セリ 山本支隊ハ本朝來「ニースン」附近ノ敵陣地ノ背後ヲ北面シテ攻撃中ナリ 「マンモニ」[?]附近ニハ砲ヲ有スル敵陣地アルモノノ如シ 二、支隊ハ速ニ「パヤレバル」附近ニ進出シ新嘉坡東南方地區ニ向ヒ敵主力ノ背後ヲ攻撃セントス 三、第三大隊（TA 1/3 屬）ハ先ツ180-190高地附近ノ敵ヲ撃破シ爾後右縱隊トナリ「ヨーチュウカン」-「ケンブルブハル」[?]道ニ沿ヒ「チャカンブリッヂ」ニ向ヒ前進スヘシ 特ニ右側方ニ對シ警戒スヘシ
-1590: 180、190高地奪取後二ケ中隊ヲ170高地ニ於テ予ノ直轄タラシム 工兵小隊及救護班ノ配屬ヲ解ク 四、第二大隊（6ク欠 2TAS[?] 1/3GP屬）ハ左縱隊前衞トナリ「ウルカラン」東側ヨリ本道ニ出テ爾後本道ニ沿フ北側地區ヲ「ヨウチュウカン」南方約一粁55ニ前進シ爾後東南方片點線路ニ沿フ地區ヲ「メンタルホスピタル」南側ニ向ヒ前進スヘシ 五、第一大隊ノ一中隊（TAS屬）ハ左縱隊後衞トナリ本隊ノ後方一〇〇〇米ヲ續行スヘシ 六、第一大隊長ハ配屬獨立速射砲第二中隊ノ一小隊（一門）ヲ後衞隊長ノ指揮ヲ受ケシムヘシ 七、工兵小隊ハ190高地附近ニ於テ第二大隊長ノ指揮ヲ受クヘシ
-1593: 五、第一線兩大隊ノ戰鬪地境ハ180及190高地鞍部細流ノ線トス 六、步兵砲中隊ハ118[?]高地附近ニ陣地ヲ占領シ主トシテ210高地ヲ射撃シ得ル如ク準備スヘシ 七、通信中隊ハ依然現任務ヲ續行スヘシ 八、爾餘ノ各隊ハ現在ノ態勢ヲ以テ集結シ爾後ノ前進ヲ準備スヘシ 九、予ハ隨時第一線大隊及中隊ノ攻撃ヲ指導シツツ180高地ニ進出ス 聯隊長 國司大佐
+(Re-read for this chunk. Frames 1589-1591 are order 346; frames 1592-1593 are a separate order, 347, of 20:30 the same evening. The earlier draft had
+put 1593 under 346.)
 
-English: 5 Div is on the Bukit Timah heights and at the racecourse. The Yamamoto detachment has been attacking the rear of the Nee Soon position from the north since the morning. The detachment will push to Paya Lebar and attack the rear of the enemy main body SE of Singapore. III Bn takes Hills 180-190, then goes as the right column via Yio Chu Kang to "Chakan bridge" [?]. II Bn (less 6 Coy) is the left column's advance guard: via "Ulu Kalang" [?] to milestone 5.5 S of Yio Chu Kang, then SE to S of the Mental Hospital. **One company of I Bn (with TAS) is the left column's rearguard, 1,000 m behind.** The boundary runs along the stream in the saddle between Hills 180 and 190. The infantry gun company is on Hill 118 [?].
+1589:
+錦作命第三四六號
+　　　國司支隊命令　　二月十二日一八三〇　北部水源地東北側一八五高地
+一、第五師團方面ハ主力ヲ以テ「ブキテマ」高地附近ニ一部ヲ以テ競馬場附近ニ進出セリ
+　山本支隊ハ本朝來「ニースン」附近ノ敵陣地ノ背後ヲ北面シテ攻撃中ナリ
+　「マンモニ」[?]附近ニハ砲ヲ有スル敵陣地アルモノノ如シ
+二、支隊ハ速ニ「パヤレバル」附近ニ進出シ新嘉坡東南方地區ニ向ヒ敵主力ノ背後ヲ攻撃セントス
+三、第三大隊（TA ⅓ 屬）ハ先ツ一八〇、一九〇高地附近ノ敵ヲ撃破シタル後右縱隊トナリ「ヨーチュウカン」-「ケンブルブハル」[?]道ニ沿ヒ「チャカンブリッヂ」ニ向ヒ前進スヘシ
+　特ニ右側方ニ對シ警戒スヘシ
+1590:
+　一八〇、一九〇高地奪取後二ケ中隊ヲ一七〇高地ニ於テ予ノ直轄タラシム
+　工兵小隊及救護班ノ配屬ヲ解ク
+四、第二大隊（6ク欠　2TAS[?]　⅓GP 屬）ハ左縱隊前衞トナリ「ウルカラン」東側ヨリ本道ニ出テ爾後本道ニ沿フ北側地區ヲ「ヨウチュウカン」南方約一粁五五[道標5.5?]ニ前進シ爾後東南方片點線路ニ沿フ地區ヲ「メンタルホスピタル」南側ニ向ヒ前進スヘシ
+五、第一大隊ノ一中隊（TAS 屬）ハ左縱隊後衞トナリ本隊ノ後方一〇〇〇米ヲ續行スヘシ
+六、第一大隊長ハ配屬獨立速射砲第二中隊ノ一小隊（一門）ヲ後衞隊長ノ指揮ヲ受ケシムヘシ
+七、工兵小隊ハ一九〇高地附近ニ於テ第二大隊長ノ指揮ヲ受クヘシ
+1591:
+八、爾餘ノ諸隊ハ左縱隊本隊トナリ一八〇〇[sic]左記行軍序列ヲ以テ前衞ノ後方一〇〇〇米ヲ前進スヘシ
+　　ϭ[?]　R　DTL[?]　ITL　Ⅰ　砲Ⅲ[?]　RiA　砲Ⅱ[?]　⅓S
+　但シ第六中隊ハ一七八　砲Ⅲ[?]ハ一七〇附近ニ於テ行軍序列ニ入ルヘシ
+九、師團通信分隊ハ支隊本部ト師團司令部間ニ通信中隊ハ主トシテ支隊本部ト右縱隊及第七中隊間ノ無線連絡ニ任スヘシ
+十、予ハ左縱隊本隊ノ先頭ニ在リテ前進ス
+　　　聯隊長　國司大佐
+下達法　各隊長（Ⅲハ連絡將校）ニ要旨口達后命令受領者ニ口達筆記后印刷配布
+配布先　隷下各隊
+提出先　師團　步兵團
 
-## C14110712900 p.38-39, frames 1594-1595: 錦作命第三四八號 (13 Feb 08:00, NE of the N reservoir)
+Order No. 346, Kokushi Detachment, **12 Feb 18:30 (Malaya 17:00)**, Hill 185 NE of the northern reservoir:
+1. 5 Div has reached the Bukit Timah heights with its main body and the racecourse with a part. The Yamamoto detachment has been attacking the rear of the
+   enemy position near Nee Soon, facing north, since this morning. There seems to be an enemy position with guns near "Manmoni" [?].
+2. The detachment will push quickly to Paya Lebar and attack the rear of the enemy main body towards the area SE of Singapore.
+3. III Bn (⅓ regimental gun attached) first beats the enemy near Hills 180 and 190, then as right column advances along the Yio Chu Kang - "Kenburubuharu"
+   [?; perhaps Kampong Bahru / Kangkar] road towards "Chakan bridge" [?], watching its right flank especially. After taking Hills 180 and 190 it puts two
+   companies under my direct command at Hill 170. The engineer platoon and aid party are detached from it.
+4. II Bn (less 6 Coy; 2 TAS [?] and ⅓ engineers attached) is the left column's advance guard: from E of "Ulu Kalang" onto the main road, then along the N
+   side of the road to about 1 km S of Yio Chu Kang (milestone 5.5 [?]), then SE along the dotted track to the S side of the Mental Hospital.
+5. **One company of I Bn (TAS attached) is the left column's rearguard, 1,000 m behind the main body.**
+6. **The I Bn commander puts one platoon (one gun) of the attached 2nd Coy of the Independent Rapid-Fire Gun Battalion under the rearguard commander.**
+7. The engineer platoon comes under II Bn near Hill 190.
+8. The other units form the left column main body and advance at 18:00 [sic; earlier than the order's time] 1,000 m behind the advance guard in this order:
+   ϭ [?; unexplained sign], regimental HQ (R), DTL [? divisional signals], ITL (infantry signals), I Bn, 砲Ⅲ [?], regimental guns (RiA), 砲Ⅱ [?], ⅓ S.
+   6 Coy joins the column at Hill 178 and 砲Ⅲ [?] near Hill 170.
+9. The divisional signal section links detachment HQ and Division HQ; the Signal Company keeps wireless contact mainly between detachment HQ, the right
+   column and 7 Coy.
+10. I advance at the head of the left column main body.
+— Col KOKUSHI. Method of issue: gist given orally to unit commanders (III Bn through a liaison officer), then dictated to order-receivers, printed and
+distributed. Distribution: subordinate units. Copies: Division, Infantry Group.
 
-1594: 一、第一線大隊ノ夜襲ハ奏功シ180高地ヲ確保セリ 支隊ハ步兵團長ノ隸下ニ復歸ス 澤村攻撃隊ハ180-175-152-「プランテーション」-「パヤレバル」道ニ沿フ地區ヲ「パヤレバル」ニ向ヒ急進ス 二、聯隊（配屬部隊故ノ如ク新ニ救護班一ヲ屬ス）ハ新ニ步兵團前衞トナリ「パヤレバル」ニ向ヒ敵ヲ追撃突進セントス 三、第一大隊（配屬故ノ如シ）ハ直ニ現在地出發第三大隊ヲ超越シ「イオチュカング」道北側地區-「イオチュカング」南側道標5.5-△96南側-「プランテーション」（「パヤレバル」北方一・五粁）-「パヤレバル」東北方約一五〇〇米三叉路附近ニ向ヒ突進スヘシ 第十中隊ヲ其ノ隸下ニ復歸セシム 四、第三大隊ハ速ニ兵力ヲ集結シ第一大隊ノ左翼ニ連繫[?]…
-1595: …「パヤレバル」東北方約一五〇〇米三叉路附近ニ向ヒ突進スヘシ 五、第二大隊ハ速ニ兵力ヲ集結シ概ネ第一大隊ノ進路ヲ主力ニ追及スヘシ 六、第十中隊ハ180高地ニ於テ原所屬ニ復歸スヘシ 七、獨立速射砲中隊（一小欠）ハ第二大隊追及迄聯隊本部ト同行スヘシ 八、太田救護班ハ現在地ニ於テ第一大隊長ノ指揮下ニ入ルヘシ 九、爾餘ノ諸隊ハ左記順序ヲ以テ第三大隊ニ續行スヘシ R ITL TA RiA 十、予ハ聯隊本部ト共ニ前進ス 下達法 Ⅰ Ⅲ RiA ITL 2TAS 隊長ニ要旨口達 Ⅱ 連絡將校派遣后印刷配布
+## C14110712900 pp.36-37, frames 1592-1593: Kokushi Detachment order 錦作命第三四七號 (12 Feb 20:30, Hill 185 NE of the northern reservoir)
 
-English: The first-line battalion's night attack succeeded and Hill 180 is held. The detachment reverts to the Infantry Group, and the regiment becomes the Infantry Group advance guard pursuing to Paya Lebar. **I Bn is to start at once, pass through III Bn and drive via Yio Chu Kang milestone 5.5, S of △96 and the "Plantation" (1.5 km N of Paya Lebar) to the junction ~1,500 m NE of Paya Lebar.** 10 Coy rejoins its parent unit at Hill 180. The Ota aid party comes under I Bn.
+1592:
+錦作命第三四七號
+　　　國司支隊命令　　二月十二日二〇三〇　北部水源地東北側一八五高地
+一、當面ノ敵ハ頑強ニ抵抗シアリ
+　「ニースン」附近ノ敵亦抵抗中ナリ
+　山本支隊ハ依然攻撃ヲ續行中ナルモノノ如シ
+二、支隊ハ本夜當面ノ敵ヲ突破シ「パヤレバル」方向ニ對スル前進ヲ準備セントス
+三、第三大隊（10ク欠配屬如故）ハ右第一線トナリ本夜一七〇[?]高地及其ノ南側閉鎖曲線ノ敵ヲ突破シ「パヤレバル」方向ニ對スル爾後ノ前進ヲ準備スヘシ
+四、第二大隊（6、7欠配屬如故）ハ左第一線トナリ本夜一三〇[?]高地方向ヨリ二一〇及一七〇高地ノ敵ヲ突破シ「パヤレバル」方向ニ對スル爾後ノ前進ヲ準備スヘシ
 
-## C14110712900 p.40-41, frames 1596-1597: 錦作命第三四九號 (13 Feb 11:30) and 第三五〇號 (13 Feb 14:20)
+1593:
+五、第一線兩大隊ノ戰鬪地境ハ一八〇及一九〇高地鞍部細流ノ線トス
+六、步兵砲中隊ハ一一八[?]高地附近ニ陣地ヲ占領シ主トシテ二一〇高地ヲ射撃シ得ル如ク準備スヘシ
+七、通信中隊ハ依然現任務ヲ續行スヘシ
+八、爾餘ノ各隊ハ現在ノ態勢ヲ以テ集結シ爾後ノ前進ヲ準備スヘシ
+九、予ハ隨時第一線大隊及中隊ノ攻撃ヲ指導シツツ一八〇高地ニ進出ス
+　　　聯隊長　國司大佐
+下達法　Ⅱ長ニ口達　Ⅲニ連絡者派遣后印刷交付
+配布先　隷下　指揮下各隊
+提出先　師團　步兵團
 
-1596 (349, issued on the road S of 「イエスタンリアリテイ」[?]): 一、第三大隊ハ「イエスタンリアリテイ」南側道路附近ニ於テ來車セル敵ト遭遇シ交戰中ナリ 二、聯隊ハ第三大隊ノ戰力ヲ增强セントス 三、獨立速射砲中隊（一小欠）ハ直ニ本道上ニ挺進シ敵乘車部隊ヲ攻撃スヘシ 爾後第三大隊長ノ指揮ヲ受クヘシ 四、予ハ第三大隊本部ニ在リ 下達法 連絡下士官ヲシテ口達后印刷交付
-English: III Bn has met enemy coming by vehicle on the road S of "Yesterday Reality" [?] and is fighting. The regiment reinforces it. The RF gun company (less a platoon) pushes down the road to attack the motorised enemy, then comes under III Bn.
-1597 (350, ~500 m S of the Mental Hospital): 一、「メンタルホースピタル」附近ノ敵ハ退却セルモノノ如シ 二、第二大隊ハ直ニ自轉車將校斥候ヲ「パヤレバル」ニ急進シ該地附近ノ敵情ヲ搜索セシムルト共ニ所命ノ目標ニ向ヒ急進スヘシ 三、步兵砲中隊ハ「パヤレバル」四叉路附近遮斷ノ目的ヲ以テ該地ニ急進ヲ準備スヘシ 特ニ自轉車將校斥候ヲ派遣シ敵情地形ヲ偵察セシムヘシ 四、予ハ「イオチュカング」道ニ沿ヒ「パヤレバル」ニ急進ス 聯隊長 國司大佐
-English: The enemy near the Mental Hospital seems to have withdrawn. II Bn is to rush a bicycle officer patrol to Paya Lebar. The infantry gun company prepares to rush to the Paya Lebar crossroads to cut it. I am moving down the Yio Chu Kang road to Paya Lebar.
+Order No. 347, Kokushi Detachment, **12 Feb 20:30 (Malaya 19:00)**, Hill 185 NE of the northern reservoir:
+1. The enemy in front is resisting stubbornly; the enemy near Nee Soon is also still resisting. The Yamamoto detachment seems to be still attacking.
+2. **The detachment will break through the enemy in front tonight** and prepare the advance towards Paya Lebar.
+3. III Bn (less 10 Coy; attachments unchanged) is the right first line: tonight it breaks through the enemy on Hill 170 [?] and the closed contour S of it
+   and prepares the advance towards Paya Lebar.
+4. II Bn (less 6 and 7 Coys; attachments unchanged) is the left first line: tonight, from the direction of Hill 130 [?], it breaks through the enemy on
+   Hills 210 and 170 and prepares the advance towards Paya Lebar.
+5. The boundary between the two first-line battalions is the stream in the saddle between Hills 180 and 190.
+6. The infantry gun company takes position near Hill 118 [?], ready to fire mainly on Hill 210.
+7. The Signal Company continues its present task.
+8. The other units concentrate as they stand and prepare to advance.
+9. I go forward to Hill 180, directing the attacks of the first-line battalions and companies as needed.
+— Col KOKUSHI. Method of issue: oral to OC II Bn; liaison man sent to III Bn; then printed and handed out. Distribution: subordinate and under command.
+Copies: Division, Infantry Group.
 
-## C14110712900 p.42-43, frames 1598-1599: 錦作命第三五一號 (13 Feb 14:40, "Plantation")
+## C14110712900 pp.38-39, frames 1594-1595: Kokushi Detachment order 錦作命第三四八號 (13 Feb 08:00, NE of the northern reservoir)
 
-1598: end of 350 (下達法 Ⅰ RiA ニ要旨口達后印刷配布; 配布先 隸下指揮下各隊; 提出先 師團 步兵團).
-1599: 一、川端自轉車將校斥候ハ「パヤレバル」ニ於テ裝甲車ヲ有スル自動車數輛ノ敵部隊ヲ急襲シ之ヲ捕獲セリ 「パヤレバル」四叉路附近ハ敵車輛ノ往復頻繁ナリ 二、聯隊ハ速ニ「パヤレバル」ヲ占領シ敵ノ退路ヲ遮斷セントス 三、步兵砲中隊ハ「パヤレバル」南部三叉路ニ急進シ該地ニ陣地ヲ占領シ敵車輛ヲ求メテ攻撃スヘシ 四、第六中隊ハ「パヤレバル」東端附近ヲ占領シ「チャンギー」要塞方向ニ對スル敵退路ヲ遮斷スヘシ 特ニ步兵砲中隊ノ射撃ヲ妨害セサル如クスヘシ 五、第五工兵[?]中隊ハ「パヤレバル」西端附近ヲ占領シ「シンガポール」方向ニ對スル敵退路ヲ遮斷スヘシ
-English: **The Kawabata bicycle officer patrol surprised and captured an enemy party of several vehicles, including an armoured car, at Paya Lebar.** Enemy traffic at the crossroads is heavy. The regiment is to take Paya Lebar and cut the retreat: 6 Coy towards the Changi fortress, the other company towards Singapore. This confirms the narrative on frame 1521.
+(Re-read. The earlier draft conflated items 3 and 4: the junction 1,500 m NE of Paya Lebar and the return of 10 Coy belong to III Bn, item 4; I Bn's
+objective is Paya Lebar itself through the rubber by the road.)
 
-## C14110712900 p.44-46, frames 1600-1602: 錦作命第三五二號 (13 Feb 18:30, 1 km N of Paya Lebar) [1601 read; 1600 and 1602 not read]
+1594:
+錦作命第三四八號
+　　　國司支隊命令　　二月十三日〇八〇〇　北部水源地東北側
+一、第一線大隊ノ夜襲ハ奏功シ一八〇高地ヲ確保セリ
+　支隊ハ步兵團長ノ隷下ニ復歸ス
+　澤村攻撃隊ハ一八〇-一七五-△一五二-「プランテーション」-「パヤーバル」道ニ沿フ地區ヲ「パヤレバル」ニ向ヒ急進ス
+二、聯隊（配屬部隊故ノ如ク新ニ救護班一ヲ屬ス）ハ新ニ步兵團前衞トナリ「パヤレバル」ニ向ヒ敵ヲ追撃突進セントス
+三、第一大隊（配屬故ノ如シ）ハ直ニ現在地出發第三大隊ヲ超越シ「イオチュカング」道北側地區-「イオチュカング」南側道標五・五-△九六南側-「プランテーション」（「パヤレバル」北方一・五粁）-「パヤレバル」道附近「ゴム」林內ヲ「パヤレバル」ニ向ヒ突進スヘシ
+四、第三大隊ハ速ニ兵力ヲ集結シ第一大隊ノ左翼ニ連繫
+1595:
+シ「パヤレバル」東北方約一五〇〇米三叉路附近ニ向ヒ突進スヘシ
+　第十中隊ヲ其ノ隷下ニ復歸セシム
+五、第二大隊ハ速ニ兵力ヲ集結シ概ネ第一大隊ノ進路ヲ主力ニ追及スヘシ
+六、第十中隊ハ一八〇高地ニ於テ原所屬ニ復歸スヘシ
+七、獨立速射砲中隊（一小欠）ハ第二大隊追及迄聯隊本部ト同行スヘシ
+八、太田救護班ハ現在地ニ於テ第一大隊長ノ指揮下ニ入ルヘシ
+九、爾餘ノ諸隊ハ左記順序ヲ以テ第三大隊ニ續行スヘシ
+　　R　ITL　TA　RiA
+十、予ハ聯隊本部ト共ニ前進ス
+　　　聯隊長　國司大佐
+下達法　Ⅰ　Ⅲ　RiA　ITL　2TAS 隊長ニ要旨口達　Ⅱ 連絡將校派遣后印刷配布
+配布（提出）先　隷下　指揮下各隊　GD
 
-1601: 一、土民ノ言ニ依レハ白人軍ノ大部ハ海上ニ逃走シツツアルモノノ如ク又軍主力方面ノ壓迫ニヨリ敵ノ一部ハ東北方ニ退却セルモノノ如シ 師團ハ軍主力方面ノ敵ノ退路遮斷ノ爲南部水源地東南方地區ニ進出ヲ企圖ス 二、國司支隊ハ步兵團長ノ指揮下ニ入リ南部水源地東南方地區ニ速ニ進出シ敵ノ退路遮斷セントス 三、第一大隊（一中欠配屬如故）ハ現在地附近ヲ確保シ「パヤレバル」-「シンガポール」道ヲ「カラン」橋梁ニ向フ前進ヲ準備スヘシ 四、第三大隊（一中欠配屬如故）ハ速ニ「パヤレバル」西側地區ニ集…
-English: Locals say most of the white troops are escaping by sea and that part of the enemy is retreating NE. The division will push SE of the S reservoir to cut the retreat. I Bn holds where it is and prepares to advance down the Paya Lebar-Singapore road to the Kallang bridge.
+Order No. 348, Kokushi Detachment, **13 Feb 08:00 (Malaya 06:30)**, NE of the northern reservoir:
+1. **The first-line battalions' night attack succeeded and Hill 180 is secured.** The detachment reverts to the command of the Infantry Group commander.
+   The Sawamura attack unit races to Paya Lebar along the line 180 - 175 - △152 - "Plantation" - Paya Lebar road.
+2. The regiment (attachments unchanged, plus one aid party newly attached) becomes the Infantry Group advance guard and will pursue the enemy and drive
+   on Paya Lebar.
+3. **I Bn (attachments unchanged) starts at once, passes through III Bn and drives on Paya Lebar: N of the Yio Chu Kang road - milestone 5.5 S of Yio Chu
+   Kang - S of △96 - "Plantation" (1.5 km N of Paya Lebar) - through the rubber by the Paya Lebar road.**
+4. III Bn concentrates quickly, keeps touch on I Bn's left and drives on the junction about 1,500 m NE of Paya Lebar; 10 Coy reverts to it.
+5. II Bn concentrates quickly and follows with its main body, roughly on I Bn's route.
+6. 10 Coy rejoins its parent unit at Hill 180.
+7. The Independent Rapid-Fire Gun company (less one platoon) moves with regimental HQ until II Bn catches up.
+8. **The Ota aid party comes under the I Bn commander where it is.**
+9. The other units follow III Bn in this order: regimental HQ, infantry signals, regimental gun [TA], regimental gun company [RiA].
+10. I advance with regimental HQ.
+— Col KOKUSHI. Method of issue: gist oral to OCs I Bn, III Bn, RiA, ITL and 2 TAS; liaison officer sent to II Bn; then printed and distributed.
+Distribution (copies): subordinate and under command; GD.
 
-## C14110712900 p.47-48, frames 1603-1604: 錦作命第三五三號 (13 Feb 22:00, 1 km N of Paya Lebar) [1603 read; 1604 not read]
+## C14110712900 p.40, frame 1596: Kokushi Detachment order 錦作命第三四九號 (13 Feb 11:30, 「イエスタンリアリテイ」)
 
-1603: 一、「カラン」河左岸地區ニハ所々ニ抵抗據點アルモノノ如シ 步兵團主力ハ北部水源地東側地區ニ在リ 二、聯隊ハ速ニ「カラン」河左岸地區ニ進出シ敵ノ退路ヲ遮斷セントス 三、第一大隊（一中欠配屬故ノ如シ）ハ左第一線トナリ〇六〇〇現在地出發 △110（「パヤレバル」東方八〇〇）-「ビダダリ」-「カラン」河橋梁ノ線ヲ「カラン」橋梁東側地區ニ進出シ敵ノ退路ヲ遮斷スヘシ 救護班一ノ配屬ヲ解ク 四、第三大隊（一中欠配屬如故）ハ右第一線トナリ〇六〇〇現在地出發「パヤレバル」西側地區ヲ四ツ池（「パヤレバル」西北方約三・五…
-English: There are scattered resistance points on the left bank of the Kallang. **I Bn is the left first line: start 06:00 on 14 Feb along Hill 110 (800 m E of Paya Lebar) - Bidadari - Kallang river bridge, to the E side of the Kallang bridge.** III Bn is the right first line. The narrative (frame 1526) dates this order to 20:00.
+錦作命第三四九號
+　　　國司支隊命令　　二月十三日一一三〇　「イエスタンリアリテイ」
+一、第三大隊ハ「イエスタンリアリテイ」南側道路附近ニ於テ乘車セル敵ト遭遇シ交戰中ナリ
+二、聯隊ハ第三大隊ノ戰力ヲ增强セントス
+三、獨立速射砲中隊（一小欠）ハ直ニ本道上ニ挺進シ敵乘車部隊ヲ攻撃スヘシ
+　爾後第三大隊長ノ指揮ヲ受クヘシ
+四、予ハ第三大隊本部ニ在リ
+　　　聯隊長　國司大佐
+下達法　連絡下士官ヲシテ口達后印刷交付
+配布（提出）先　同前
 
-## C14110712900 p.49-50, frames 1605-1606: 錦作命第三五四號 左追撃隊命令 (14 Feb 11:00, 1 km E of Paya Lebar) [1605 read; 1606 not read]
+Order No. 349, Kokushi Detachment, **13 Feb 11:30 (Malaya 10:00)**, at "Iesutanriaritei" [? 'Yio Chu Kang estate'/an estate name; unidentified]:
+1. **III Bn has met enemy riding in vehicles on the road S of "Iesutanriaritei" and is fighting them.**
+2. The regiment will reinforce III Bn.
+3. The Independent Rapid-Fire Gun company (less one platoon) pushes forward at once onto the main road and attacks the enemy motorised troops, then
+   comes under the III Bn commander.
+4. I am at III Bn HQ.
+— Col KOKUSHI. Method of issue: oral through a liaison NCO, then printed and handed out. Distribution (copies): as before.
 
-1605: 一、殘敵掃蕩ノ爲師團ト第五師團トノ作戰地境ヲ南部水源地東南端-「パヤレバル」南々西約三粁不正五叉路ヲ連ヌル線ニ延伸セラル 線上ハ第五師團ニ屬ス 步兵團ハ北部水源地東方要線ヲ占領シ爾後ノ突進ヲ準備ス 二、聯隊ハ左追撃隊トナリ△115-△130ノ高地線ヲ占領シ爾後ノ攻撃ヲ準備セントス 右追撃隊ハ△107-△70高地線ヲ占領ス 右追撃隊トノ戰鬪地境ハ△115高地西端-△94高地西端-「トアパイヨ」西端ヲ連ヌル線トシ線上ハ左追撃隊ニ屬ス
-English: To mop up, the boundary with 5 Div is extended from the SE end of the S reservoir to the irregular five-way junction ~3 km SSW of Paya Lebar; the line belongs to 5 Div. The regiment, as left pursuit unit, takes the line of Hills 115-130. This explains the 11:00 break-off at Bidadari.
+## C14110712900 pp.41-42, frames 1597-1598: Kokushi Detachment order 錦作命第三五〇號 (13 Feb 14:20, ~500 m S of the Mental Hospital)
 
-## C14110713000 p.1-3, frames 1607-1609: 錦作命第三五五號 左翼隊命令 (14 Feb 13:00, "Plantation") [1607, 1609 read; 1608 not read]
+(Re-read: item 2 is addressed to **I Bn** (第一大隊), not II Bn as the earlier draft had it; this fits the narrative, where the Kawabata patrol is I Bn's.)
 
-1607: 一、師團ハ攻撃ノ重點ヲ「パヤレバル」ヨリ「カラン」飛行場ニ指向シ第五師團方面ノ敵ノ退路ヲ遮斷セントス 右翼隊（[illeg]/3Gi基幹）ハ當面ノ敵ヲ攻撃シ「カラン」飛行場西側地區ニ進出ス 二、聯隊（新ニ Ⅲ/5Gi[?]配屬 他ハ如故）ハ左翼隊トナリ速ニ當面ノ敵ヲ攻撃シ「カラン」飛行場ノ線ニ進出セントス 右翼隊トノ戰鬪地境ハ「カラン」河本流ノ線トス 砲兵隊ハ主力ヲ以テ「パヤレバル」西側地區ニ陣地ヲ占領シ主トシテ左翼隊ノ戰鬪ニ協力ス 三、第一大隊（一中欠配屬如故）ハ右攻撃隊トナリ速ニ「クリンチュアン」（「パヤレバル」東南方二粁）ヨリ「マクファソン」道ニ沿フ地區ヲ…
-1609: 下達法 Ⅰ Ⅲ長ニ要旨口達 Ⅲ/5Gi ニ連絡者派遣 他ハ命令受領者ニ各別命令后印刷交付; 配布先 隸下指揮下各隊; 提出先 D β.
-English: The division shifts its main effort from Paya Lebar to Kallang airfield. The regiment, with III/5 Gds [?] newly attached, is the left wing unit, bounded by the Kallang river; the artillery main body W of Paya Lebar supports it. **I Bn is the right attack unit, from "Kurinchuan" (2 km SE of Paya Lebar) along the Macpherson road.**
+1597:
+錦作命第三五〇號
+　　　國司支隊命令　　二月十三日一四二〇　「メンタルホースピタル」南方五〇〇[?]
+一、「メンタルホースピタル」附近ノ敵ハ退却セルモノノ如シ
+二、第一大隊ハ直ニ自轉車將校斥候ヲ「パヤレバル」ニ急進シ該地附近ノ敵情ヲ搜索セシムルト共ニ所命ノ目標ニ向ヒ急進スヘシ
+三、步兵砲中隊ハ「パヤレバル」四叉路附近遮斷ノ目的ヲ以テ該地ニ急進ヲ準備スヘシ
+　特ニ自轉車將校斥候ヲ派遣シ敵情地形ヲ偵察セシムヘシ
+四、予ハ「イオチュカング」道ニ沿ヒ「パヤレバル」ニ急進ス
+　　　聯隊長　國司大佐
+1598: (distribution block, as previously transcribed)
+下達法　Ⅰ　RiA ニ要旨口達后印刷配布
+配布先　隷下　指揮下各隊
+提出先　師團　步兵團
 
-## C14110713000 p.4-11, frames 1610-1617: 錦作命第三五六號 and 第三五七號 [1612 and 1615 read; 1610, 1611, 1613, 1614, 1616 and 1617 not read]
+Order No. 350, Kokushi Detachment, **13 Feb 14:20 (Malaya 12:50)**, about 500 m [?] S of the Mental Hospital:
+1. The enemy near the Mental Hospital seems to have withdrawn.
+2. **I Bn sends a bicycle officer patrol racing to Paya Lebar at once** to find out the enemy situation there, and itself presses on to its objective.
+3. The infantry gun company prepares to rush to the Paya Lebar crossroads to block it, sending a bicycle officer patrol ahead to reconnoitre.
+4. I am pushing down the Yio Chu Kang road to Paya Lebar.
+— Col KOKUSHI. Method of issue: gist oral to OCs I Bn and RiA, then printed. Distribution: subordinate and under command. Copies: Division, Infantry Group.
 
-1612 (357, 15 Feb 12:00, ~500 m SW of 「マレイセットルメント」): 一、各攻撃隊ノ攻撃ハ有利ニ進展シツツアリ 砲兵隊ハ主力ヲ以テ「マレイセットルメント」西北地區ニ特ニ一部ヲ該地西北一粁五叉路附近ニ挺進シ左翼隊ノ戰鬪ニ協力スルト共ニ左翼隊交通上ノ要地ニ對スル擾亂射撃ヲ實施ス 戰車隊ハ左翼隊ノ戰鬪ニ協力ス 二、左翼隊ハ依然現任務ヲ續行セントス 三、右攻撃隊ハ戰車隊ノ主力ト協力シ現任務ヲ續行スヘシ 四、左攻撃隊ハ戰車隊ノ一部（一中隊）ト協力シ速ニ「カンポンエーノス」[?]ニ進出スヘシ
-1615 (357, continued): 砲兵隊ハ右攻撃隊正面ノ敵障地射撃後「カラン」橋梁東方一・二粁三叉路ニ對シ二分間ノ集中射撃ヲ實施ス 射撃實施時刻ハ別示ス 戰車一中隊ヲ協力セシム 五、左攻撃隊ハ一部ヲ以テ海岸道（「グーブ」道[?]）方面ヨリ西進セシメ主力ハ第三大隊ノ後方ヲ續行スヘシ 六、爾餘ノ諸隊ハ先ツ「ゲイラングセライ」ニ向ヒ前進ス 聯隊長 國司大佐 下達法 Ⅲニ電話ヲ以テ傳達シタル后命令受領者ニ口達后印刷配布
-English: The attacks are going well. The artillery main body is NW of the Malay Settlement and supports the left wing. **The tank unit's main body works with the right attack unit (I Bn), and one tank company with the left attack unit.** After fire on the obstacles, the artillery fires a 2-minute concentration on the junction 1.2 km E of the Kallang bridge. The other units advance on Geylang Serai.
+## C14110712900 pp.43-44, frames 1599-1600: Kokushi Detachment order 錦作命第三五一號 (13 Feb 14:40, "Plantation")
 
-## C14110713100 p.1, frame 1618: divider 「戰鬪ニ方リ下達セル命令」 (not read at full resolution)
+錦作命第三五一號
+　　　國司支隊命令　　二月十三日一四四〇　「プランテイション」
+一、川端自轉車將校斥候ハ「パヤレバル」ニ於テ裝甲車ヲ有スル自動車數輛ノ敵部隊ヲ急襲シ之ヲ捕獲セリ
+　「パヤレバル」四叉路附近ハ敵車輛ノ往復頻繁ナリ
+二、聯隊ハ速ニ「パヤレバル」ヲ占領シ敵ノ退路ヲ遮斷セントス
+三、步兵砲中隊ハ「パヤレバル」南部三叉路ニ急進シ該地ニ陣地ヲ占領シ敵車輛ヲ求メテ攻撃スヘシ
+四、第六中隊ハ「パヤレバル」東端附近ヲ占領シ「チャンギー」要塞方向ニ對スル敵退路ヲ遮斷スヘシ
+　特ニ步兵砲中隊ノ射撃ヲ妨害セサル如クスヘシ
+五、第?中隊[glyph like 勇工; perhaps 第二中隊 [?]]ハ「パヤレバル」西端附近ヲ占領シ「シンガポール」方向ニ對スル敵退路ヲ遮斷スヘシ
+(continues on 1600)
 
-## C14110713100 p.2-33, frames 1619-1650: battalion orders 岡作命 (Lt-Col OKA) [1619, 1621, 1624, 1634, 1639 and 1646 read; all other frames not read]
+Order No. 351, Kokushi Detachment, **13 Feb 14:40 (Malaya 13:10)**, "Plantation":
+1. **The Kawabata bicycle officer patrol surprised an enemy party of several motor vehicles, including an armoured car, at Paya Lebar and captured it.**
+   Enemy vehicles are coming and going frequently around the Paya Lebar crossroads.
+2. The regiment will take Paya Lebar at once and cut the enemy's retreat.
+3. The infantry gun company rushes to the southern junction of Paya Lebar, takes position there and hunts enemy vehicles.
+4. 6 Coy occupies the E end of Paya Lebar and cuts the enemy's retreat towards the Changi fortress, taking care not to mask the infantry guns' fire.
+5. ? Coy [perhaps 2 Coy] occupies the W end of Paya Lebar and cuts the enemy's retreat towards Singapore.
 
-1619 岡作命第一九七號 (8 Feb 23:00, ~6 km S of 「ヴンカテブロー」[?]): 一、敵情既知ノ如シ 二、步兵團（中島部隊 Ⅲ/3Gi（突進隊）右攻撃隊 4Gi(-Ⅰ) 左攻撃隊 Ⅰ/4Gi 豫備隊 Ⅱ/4Gi[?]）ハ九日ノ日沒迄ニ「ジョホール」西側地區ニ於テ渡河ヲ準備シ乙時其ノ第一線部隊ヲ以テ陸橋西側地區ニ上陸シ當面ノ敵ヲ突破シ概ネ南北送水管ニ沿フ地區ヲ一擧「マンダイ」四二二高地東西ノ地區ニ進出ス 三、大隊ハ左攻撃隊トナリ明朝「タンバタン」北側地區ニ集結シ渡河ヲ準備セントス 四、大隊ノ渡河計畫ニ關シテハ別命ス 五、各隊ハ明九日一〇〇〇現集結地出發 河西中尉ノ區署ヲ以テ「タンバタン」北側地區ニ集結スヘシ
-English: The Infantry Group (Nakajima force; III/3 Gds as the thrust unit; right attack unit 4 Gds less I Bn; left attack unit I/4 Gds; reserve II/4 Gds [?]) prepares to cross W of Johore by sunset on 9 Feb. At X-hour its first line lands W of the causeway and drives along the N-S water main to Mandai 422. The battalion, as the left attack unit, assembles N of Tanbatan, leaving at 10:00 on 9 Feb under Lt KAWANISHI.
-1621 岡作命第一九八號 (9 Feb 19:00, Tanbatan): 一、敵情ハ既知ノ如シ 步兵團ハ九日沒迄ニ「ジョホール」西側地區ニ於テ渡河ヲ準備シ二三〇〇第一線部隊ヲ以テ陸橋西側地區ニ上陸シ當面ノ敵ヲ突破シ概ネ南北送水管ニ沿フ地區ヲ一擧「マンダイ」四二二高地東西ノ地區ニ進出ス 二、左攻撃隊ハ第二回渡河部隊トシテ「タンバタン」ニ於テ乘船「マンダイケチル」河左岸ニ上陸シ拂曉迄ニ二二四高地-二三〇高地ニ進出セントス 三、各隊ノ渡河要領左ノ如シ 渡河順序 第一次 1(½MG) TAS小隊 第一次左翼援護隊ニ引續キ渡河 第二次 2 弓 1/6BTL MG BiA 救ノ…
-English: **X-hour is 23:00 Tokyo (21:30 Malaya) on 9 Feb.** The left attack unit embarks at Tanbatan as the second crossing wave, lands on the left bank of the Mandai Kechil and is to reach Hills 224-230 by dawn. First trip: 1 Coy (+½ MG) and the TAS platoon, behind the first left-flank covering unit. Second trip: 2 Coy, HQ, 1/6 BTL, MG, battalion guns and the aid party.
+1600 (end of 351):
+六、聯隊本部通信中隊ハ「パヤレバル」南端附近ニ進出スヘシ
+七、爾餘ノ諸隊ハ依然現任務ヲ續行スヘシ
+八、予ハ「パヤレバル」三叉路ニ急進ス
+　　　聯隊長　國司大佐
+下達法　RiA　TA　ITL 長ニ要旨口達后命令受領者ニ口達后印刷配布
+配布先　隷下　指揮下各隊
+提出先　師團　步兵團
+
+6. The regimental HQ signal company moves up to near the S end of Paya Lebar.
+7. The other units carry on with their present tasks.
+8. I am hurrying to the Paya Lebar junction.
+— Col KOKUSHI. Method of issue: gist oral to OCs RiA, TA and ITL, then dictated to order-receivers, printed and distributed. Distribution: subordinate and
+under command. Copies: Division, Infantry Group.
+
+## C14110712900 pp.45-46, frames 1601-1602: Kokushi Detachment order 錦作命第三五二號 (13 Feb 18:30, 1 km N of Paya Lebar)
+
+1601:
+錦作命第三五二號
+　　　國司支隊命令　　二月十三日一八三〇　「パヤレバル」北方一粁
+一、土民ノ言ニ依レハ白人軍ノ大部ハ海上ニ逃走シツツアルモノノ如シ
+　又軍主力方面ノ壓迫ニヨリ敵ノ一部ハ東北方ニ退却セルモノノ如シ
+　師團ハ軍主力方面ノ敵ノ退路遮斷ノ爲南部水源地東南方地區ニ進出ヲ企圖ス
+二、國司支隊ハ步兵團長ノ指揮下ニ入リ南部水源地東南方地區ニ速ニ進出シ敵ノ退路遮斷セントス
+三、第一大隊（一中欠配屬如故）ハ現在地附近ヲ確保シ「パヤレバル」-「シンガポール」道ヲ「カラン」橋梁ニ向フ前進ヲ準備スヘシ
+四、第三大隊（一中欠配屬如故）ハ速ニ「パヤレバル」西側地區ニ集
+1602:
+結シタル后「パヤレバル」-「シンガポール」道西側地區ニ沿ヒ「カンポンポントンパサー」西方約七〇〇　五五高地ニ向フ前進ヲ準備スヘシ
+五、第二大隊（二中欠配屬如故）ハ速ニ「パヤレバル」北方一粁ノ地點ニ前進シ支隊豫備隊トナルヘシ
+六、第十一中隊ハ「パヤレバル」西南端ヲ確保シ「シンガポール」方向ニ對シ警戒スヘシ
+　特ニ第一大隊ト連絡スヘシ
+七、爾餘ノ諸隊ハ豫備隊ノ「パヤレバル」北方一粁ノ地點ニ位置スヘシ
+八、予ハ「パヤレバル」北方一粁本道東側四〇米ノ地點ニ在リ
+　　　支隊長　國司大佐
+下達法　連絡將校ヲシテⅠⅢニ要旨口達　Ⅱニ電報　他ハ命令受領者ニ口達后印刷交付
+配布（提出）先　隷下　指揮下各隊　師團　步兵團
+
+Order No. 352, Kokushi Detachment, **13 Feb 18:30 (Malaya 17:00)**, 1 km N of Paya Lebar:
+1. **Locals say most of the white troops seem to be escaping by sea.** Under pressure from the Army main body part of the enemy seems to have retreated NE.
+   The division intends to push into the area SE of the southern reservoir to cut the retreat of the enemy facing the Army main body.
+2. The Kokushi Detachment comes under the Infantry Group commander and will push quickly into the area SE of the southern reservoir to cut the retreat.
+3. **I Bn (less one company; attachments unchanged) holds the area where it is and prepares to advance down the Paya Lebar - Singapore road towards the
+   Kallang bridge.**
+4. III Bn (less one company; attachments unchanged) concentrates W of Paya Lebar, then prepares to advance along the W side of the Paya Lebar - Singapore
+   road to Hill 55, about 700 m W of "Kampong Pontonpasā" [? Kampong Potong Pasir].
+5. II Bn (less two companies; attachments unchanged) moves at once to a point 1 km N of Paya Lebar as detachment reserve.
+6. 11 Coy holds the SW end of Paya Lebar, watching towards Singapore, and keeps touch especially with I Bn.
+7. The other units are at the reserve's position 1 km N of Paya Lebar.
+8. I am 1 km N of Paya Lebar, 40 m E of the main road.
+— Detachment commander, Col KOKUSHI. Method of issue: gist oral to I and III Bns through a liaison officer; telegram to II Bn; others dictated to
+order-receivers; then printed and handed out. Distribution (copies): subordinate and under command; Division, Infantry Group.
+
+## C14110712900 pp.47-48, frames 1603-1604: Kokushi Detachment order 錦作命第三五三號 (13 Feb 22:00, 1 km N of Paya Lebar)
+
+1603:
+錦作命第三五三號
+　　　國司支隊命令　　二月十三日二二〇〇　「パヤレバル」北方一粁
+一、「カラン」河左岸地區ニハ所々ニ抵抗據點アルモノノ如シ
+　步兵團主力ハ北部水源地東側地區ニ在リ
+二、聯隊ハ速ニ「カラン」河左岸地區ニ進出シ敵ノ退路ヲ遮斷セントス
+三、第一大隊（一中欠配屬故ノ如シ）ハ左第一線トナリ〇六〇〇現在地出發　△一一〇（「パヤレバル」東方八〇〇）-「ビダダリ」-「カラン」河橋梁ノ線ヲ「カラン」橋梁東側地區ニ進出シ敵ノ退路ヲ遮斷スヘシ
+　救護班一ノ配屬ヲ解ク
+四、第三大隊（一中欠配屬如故）ハ右第一線トナリ〇六〇〇現在地出發「パヤレバル」西側地區ヲ四ツ池（「パヤレバル」西北方約三・五
+1604:
+粁）西側地區ニ進出シ敵ノ退路ヲ遮斷スヘシ
+五、第十一中隊ハ〇五〇〇現配備ヲ撤シ第一大隊ノ位置ニ集結シ爾後ノ前進ヲ準備スヘシ
+六、第二大隊ハ速ニ先ツ一一〇高地ニ向ヒ主力ニ追及スヘシ
+七、爾餘ノ各隊ハ豫備隊トナリ左記順序ヲ以テ左第一線大隊ノ後方ヲ前進スヘシ
+　　11　ITL　R　RiA　6　救ノ…
+八、予ハ主力ノ先頭ニ在リテ前進ス
+　　　聯隊長　國司大佐
+下達法　Ⅰ　Ⅲ　11中隊長ニ連絡將校ヲ以テ　爾餘ノ隊長ニ要旨口達后印刷配布
+配布先　隷下　指揮下各隊
+提出先　GD　B
+
+Order No. 353, Kokushi Detachment, **13 Feb 22:00 (Malaya 20:30)**, 1 km N of Paya Lebar (the narrative, frame 1526, gives 20:00):
+1. There seem to be scattered points of resistance on the left (E) bank of the Kallang river. The Infantry Group main body is E of the northern reservoir.
+2. The regiment will push quickly to the left bank of the Kallang and cut the enemy's retreat.
+3. **I Bn (less one company; attachments unchanged) is the left first line: it starts at 06:00 (04:30) and goes along the line △110 (800 m E of Paya
+   Lebar) - Bidadari - Kallang river bridge to the area E of the Kallang bridge, and cuts the enemy's retreat.** One aid party is detached from it.
+4. III Bn (less one company; attachments unchanged) is the right first line: it starts at 06:00 and goes through the area W of Paya Lebar to the area W
+   of "the Four Ponds" (四ツ池, about 3.5 km NW [sic; ? SW] of Paya Lebar), and cuts the enemy's retreat.
+5. 11 Coy gives up its present position at 05:00, concentrates at I Bn's position and prepares to advance.
+6. II Bn first catches up with the main body at Hill 110.
+7. The other units form the reserve and advance behind the left first-line battalion in this order: 11 Coy, infantry signals, regimental HQ, regimental
+   guns, 6 Coy, aid party ….
+8. I advance at the head of the main body.
+— Col KOKUSHI. Method of issue: to I Bn, III Bn and 11 Coy by liaison officer; gist oral to other commanders; then printed and distributed. Distribution:
+subordinate and under command. Copies: GD, B [Infantry Group].
+
+## C14110712900 pp.49-50, frames 1605-1606: Left pursuit unit order 錦作命第三五四號 (14 Feb 11:00, 1 km E of Paya Lebar)
+
+1605:
+錦作命第三五四號
+　　　左追撃隊命令　　二月十四日一一〇〇　「パヤレバル」東方一粁
+一、殘敵掃蕩ノ爲師團ト第五師團トノ作戰地境ヲ南部水源地東南端-「パヤレバル」南々西約三粁不正五叉路ヲ連ヌル線ニ延伸セラル
+　線上ハ第五師團ニ屬ス
+　步兵團ハ北部水源地東方要線ヲ占領シ爾後ノ突進ヲ準備ス
+二、聯隊ハ左追撃隊トナリ△一一五-△一三〇ノ高地線ヲ占領シ爾後ノ攻撃ヲ準備セントス
+　右追撃隊ハ△一〇七-△七〇高地線ヲ占領ス
+　右追撃隊トノ戰鬪地境ハ△一一五高地西端-△九四高地西端-「トアパイヨ」西端ヲ連ヌル線トシ線上ハ左追撃隊ニ屬ス
+1606:
+三、第三大隊ハ依然現任務ヲ續行スヘシ
+四、第一大隊ハ速ニ戰場ヲ離脱シ「パヤレバル」東側地區ヲ經テ一三〇高地ニ向ヒ轉進スヘシ
+五、第二大隊（二中欠配屬如故）ハ「パヤレバル」北側地區ニ於テ師團豫備隊トナルヘシ
+六、太田救護班ハ第一大隊ノ患者收容及後送ニ任シタル後主力ニ追及スヘシ
+七、爾餘ノ諸隊ハ速ニ「パヤレバル」東側ヲ經テ一三〇高地ニ向ヒ前進スヘシ
+八、予ハ聯隊本部ト共ニ一三〇高地ニ向ヒ前進ス
+　　　聯隊長　國司大佐
+下達法　Ⅰニ連絡者ヲ以テ傳達　命令受領者ニ口達后印刷交付
+配布（提出）先　師團　步兵團
+
+Order No. 354, Left pursuit unit, **14 Feb 11:00 (Malaya 09:30)**, 1 km E of Paya Lebar:
+1. To mop up the remaining enemy, the boundary between the division and 5 Div is extended along the line SE end of the southern reservoir - irregular
+   five-way junction about 3 km SSW of Paya Lebar; the line belongs to 5 Div. The Infantry Group occupies the key line E of the northern reservoir and
+   prepares its next drive.
+2. The regiment, as left pursuit unit, will occupy the line of heights △115 - △130 and prepare its next attack. The right pursuit unit occupies the line
+   △107 - △70. Boundary with the right pursuit unit: W end of △115 - W end of △94 - W end of Toa Payoh; the line belongs to the left pursuit unit.
+3. III Bn carries on with its present task.
+4. **I Bn breaks off the fight at once and swings through the area E of Paya Lebar to Hill 130.**
+5. II Bn (less two companies; attachments unchanged) becomes the divisional reserve N of Paya Lebar.
+6. **The Ota aid party collects and evacuates I Bn's casualties, then catches up with the main body.**
+7. The other units advance quickly by the E side of Paya Lebar to Hill 130.
+8. I advance with regimental HQ to Hill 130.
+— Col KOKUSHI. Method of issue: to I Bn by liaison man; dictated to order-receivers, then printed and handed out. Copies: Division, Infantry Group.
+
+## C14110713000 pp.1-3, frames 1607-1609: Left wing unit order 錦作命第三五五號 (14 Feb 13:00, "Plantation")
+
+1607:
+錦作命第三五五號
+　　　左翼隊命令　　二月十四日一三〇〇　「プランテイション」
+一、師團ハ攻撃ノ重點ヲ「パヤレバル」ヨリ「カラン」飛行場ニ指向シ第五師團方面ノ敵ノ退路ヲ遮斷セントス
+　右翼隊（✡[?]/3Gi 基幹）ハ當面ノ敵ヲ攻撃シ「カラン」飛行場西側地區ニ進出ス
+二、聯隊（新ニ Ⅲ/5Gi 配屬　他ハ如故）ハ左翼隊トナリ速ニ當面ノ敵ヲ攻撃シ「カラン」飛行場ノ線ニ進出セントス
+　右翼隊トノ戰鬪地境ハ「カラン」河本流ノ線トス
+　砲兵隊ハ主力ヲ以テ「パヤレバル」西側地區ニ陣地ヲ占領シ主トシテ左翼隊ノ戰鬪ニ協力ス
+三、第一大隊（一中欠配屬如故）ハ右攻撃隊トナリ速ニ「クリンチュアン」（「パヤレバル」東南方二粁）ヨリ「マクファソン」道ニ沿フ地區ヲ
+1608:
+「カラン」橋梁ニ向ヒ敵ヲ攻撃スヘシ
+四、近衞步兵第五聯隊第三大隊（配屬如故）ハ中攻撃隊トナリ速ニ「パヤレバル」道東側地區ヲ先ツ「チャンギー」道ニ進出シ敵ノ退路ヲ遮斷スヘシ
+五、第二大隊（二中欠　新ニ ⅔TAS(-1)[?] ヲ屬ス）ハ左攻撃隊トナリ速ニ「パヤレバル」東北方二粁三叉路-△一〇〇-「マレイセツルメント」-「チャンギー」道ニ沿フ地區ヲ先ツ「チャンギー」道ニ進出シ敵ノ退路ヲ遮斷スヘシ
+六、獨立速射砲第二中隊（一小欠）ハ現在地ニ於テ第二大隊長ノ指揮下ニ入ルヘシ
+七、爾餘ノ諸隊ハ豫備隊トナリ中、左攻撃隊ノ中間地區ヲ先ツ「チャンギー」道ニ向ヒ前進スヘシ
+八、予ハ豫備隊ト共ニ前進ス
+　　　聯隊長　國司大佐
+1609:
+下達法　Ⅰ　Ⅱ[?]長ニ要旨口達　Ⅲ/5Gi ニ連絡者派遣　他ハ命令受領者ニ各別命令后印刷交付
+配布先　隷下　指揮下各隊
+提出先　D　β
+
+Order No. 355, Left wing unit (4 Gds), **14 Feb 13:00 (Malaya 11:30)**, "Plantation":
+1. The division shifts the weight of its attack from Paya Lebar to Kallang airfield and will cut the retreat of the enemy facing 5 Div. The right wing
+   unit (built on ✡ [?]/3 Gds) attacks the enemy in front and reaches the area W of Kallang airfield.
+2. The regiment (III/5 Gds newly attached, others unchanged) is the left wing unit and will attack the enemy in front at once and reach the line of
+   Kallang airfield. Boundary with the right wing unit: the main stream of the Kallang river. The artillery, with its main body in position W of Paya
+   Lebar, supports mainly the left wing unit.
+3. **I Bn (less one company; attachments unchanged) is the right attack unit: it attacks at once from "Kurinchuan" (2 km SE of Paya Lebar) along the
+   Macpherson road towards the Kallang bridge.**
+4. III/5 Gds (attachments unchanged) is the centre attack unit: through the area E of the Paya Lebar road it first reaches the Changi road and cuts the
+   enemy's retreat.
+5. II Bn (less two companies; ⅔ TAS less one [?] newly attached) is the left attack unit: along the line junction 2 km NE of Paya Lebar - △100 - Malay
+   Settlement - Changi road, it first reaches the Changi road and cuts the retreat.
+6. The 2nd Coy, Independent Rapid-Fire Gun Bn (less one platoon), comes under the II Bn commander where it is.
+7. The other units form the reserve and advance first towards the Changi road between the centre and left attack units.
+8. I advance with the reserve.
+— Col KOKUSHI. Method of issue: gist oral to OCs I and II [?] Bns; liaison man to III/5 Gds; others by separate orders to order-receivers; then printed
+and handed out. Distribution: subordinate and under command. Copies: D (Division), β (Infantry Group).
+
+## C14110713000 pp.4-5, frames 1610-1611: Left wing unit order 錦作命第三五六號 (15 Feb 09:00, 500 m NW of the Malay Settlement)
+
+1610:
+錦作命第三五六號
+　　　左翼隊命令　　二月十五日〇九〇〇　「マレイセットルメント」西北方五〇〇米
+一、左翼隊當面ノ敵ハ「パヤレバル」西南「カンポンウツドレイ」「ビダダリ」及其ノ東南約一粁三叉路「マレイセットルメント」南側ノ線ヲ占領シ最後ノ抵抗ヲ企圖セルモノノ如シ
+　師團ハ依然攻撃ノ重點ヲ「パヤレバル」東南方ニ保持シ速ニ當面ノ敵ヲ突破シ第五師團當面ノ敵退路ヲ遮斷ス
+二、中攻撃隊ハ本早朝「マレイセットルメント」西側「ゴム」林ノ敵第一線ヲ突破シ引續キ攻撃ヲ續行中ナリ
+三、第三大隊ハ速ニ中攻撃隊右翼方面ヨリ超越前進シ當面ノ敵ヲ突破シ引續キ[?]「ゲイラングセライヴィレッヂ」西方三叉路附近ニ向ヒ急進シ敵ノ退路ヲ遮斷スヘシ
+1611:
+　爾今中攻撃隊トス
+四、近衞步兵第五聯隊第三大隊ハ現在地附近ニ兵力ヲ集結シ豫備隊トナルヘシ
+五、步兵砲中隊ハ「マレイセットルメント」附近ニ陣地ヲ占領シ「カンポンエーノス」三叉路ノ敵掩蓋銃座ヲ撲滅スヘシ
+六、通信中隊ハ左翼隊本部ト各[?]攻撃隊間ノ有線連絡ニ任スヘシ
+七、爾餘ノ各隊ハ依然現任務ヲ續行スヘシ
+八、予ハ「マレイセットルメント」西北方五〇〇米ニ在リ　爾後中攻撃隊ノ後方ヲ前進ス
+　　　聯隊長　國司大佐
+下達法　Ⅲ　Ⅲ/5Gi　RiA 長ニ要旨口達后印刷交付
+配布提出先　隷下　指揮下各隊　D　B
+
+Order No. 356, Left wing unit, **15 Feb 09:00 (Malaya 07:30)**, 500 m NW of the Malay Settlement:
+1. **The enemy facing the left wing unit seems to hold the line SW of Paya Lebar - Kampong Woodleigh (「カンポンウツドレイ」) - Bidadari - the junction about
+   1 km SE of it - S side of the Malay Settlement, and to intend a last stand.** The division keeps the weight of its attack SE of Paya Lebar, will break
+   through the enemy in front quickly and cut the retreat of the enemy facing 5 Div.
+2. The centre attack unit (III/5 Gds) broke the enemy first line in the rubber W of the Malay Settlement early this morning and is still attacking.
+3. III Bn passes through from the right of the centre attack unit, breaks through the enemy in front and races to the junction W of "Geylang Serai
+   Village" to cut the retreat; it now becomes the centre attack unit.
+4. III/5 Gds concentrates near where it is and becomes the reserve.
+5. **The infantry gun company takes position near the Malay Settlement and destroys the enemy's covered MG posts at the "Kampong Eunos" junction.**
+6. The Signal Company keeps line communications between left wing HQ and the attack units.
+7. The other units carry on with their present tasks.
+8. I am 500 m NW of the Malay Settlement and will then follow the centre attack unit.
+— Col KOKUSHI. Method of issue: gist oral to OCs III Bn, III/5 Gds and RiA, then printed and handed out. Distribution/copies: subordinate and under
+command; D, B.
+(I Bn, the right attack unit on the Macpherson road under order 355, is not addressed in this order.)
+
+## C14110713000 pp.6-7, frames 1612-1613: Left wing unit order 錦作命第三五七號 (15 Feb 12:00, 500 m SW of the Malay Settlement)
+
+(Re-read: order 357 ends on 1613. Frame 1615, which the earlier draft placed under 357, is the end of order 358.)
+
+1612:
+錦作命第三五七號
+　　　左翼隊命令　　二月十五日一二〇〇　「マレイセットルメント」西南方五〇〇米
+一、各攻撃隊ノ攻撃ハ有利ニ進展シツツアリ
+　砲兵隊ハ主力ヲ以テ「マレイセットルメント」西北地區ニ特ニ一部ヲ該地西北一粁五叉路附近ニ挺進シ左翼隊ノ戰鬪ニ協力スルト共ニ左翼隊交通上ノ要地ニ對スル擾亂射撃ヲ實施ス
+　戰車隊ハ左翼隊ノ戰鬪ニ協力ス
+二、左翼隊ハ依然現任務ヲ續行セントス
+三、右攻撃隊ハ戰車隊ノ主力ト協力シ現任務ヲ續行スヘシ
+四、左攻撃隊ハ戰車隊ノ一部（一中隊）ト協力シ速ニ「カンポンエーノス」ニ進出スヘシ
+1613:
+　該地進出後戰車中隊ハ第三大隊ノ戰鬪ニ協力セシム
+五、爾餘ノ諸隊ハ依然現任務ヲ續行スヘシ
+六、砲兵隊ノ射撃ニ關シテハ別命ス
+七、予ハ「マレイセットルメント」西南方五〇〇米ニ在リ
+　　　聯隊長　國司大佐
+下達法　命令受領者連絡者ニ要旨口達后印刷交付
+配布先　隷下　指揮下各隊
+提出先　D　B
+
+Order No. 357, Left wing unit, **15 Feb 12:00 (Malaya 10:30)**, 500 m SW of the Malay Settlement:
+1. All attack units' attacks are going well. The artillery, with its main body NW of the Malay Settlement and a part pushed forward to the five-way
+   junction 1 km NW of it, supports the left wing unit and fires harassing fire on key points of [the enemy's] communications in front of the left wing.
+   **The tank unit supports the left wing unit.**
+2. The left wing unit carries on with its present task.
+3. **The right attack unit (I/4 Gds) carries on with its task together with the main body of the tank unit.**
+4. The left attack unit (II Bn), with part of the tank unit (one company), reaches "Kampong Eunos" quickly; after it gets there, the tank company is to
+   support III Bn's fight.
+5. The other units carry on with their present tasks.
+6. Artillery fire will be ordered separately.
+7. I am 500 m SW of the Malay Settlement.
+— Col KOKUSHI. Method of issue: gist oral to order-receivers and liaison men, then printed and handed out. Distribution: subordinate and under command.
+Copies: D, B.
+
+## C14110713000 pp.8-9, frames 1614-1615: Left wing unit order 錦作命第三五八號 (15 Feb 18:30, 400 m NE of Geylang Serai)
+
+1614:
+錦作命第三五八號
+　　　左翼隊命令　　二月十五日一八三〇　「ゲイラングセライ」東北四〇〇米
+一、中攻撃隊ハ「チャンギー」道ヲ遮斷シ其ノ一部ハ該道北側地區ヲ西進シツツアリ
+二、左翼隊ハ速ニ「カラン」飛行場北方地區ニ突進シ敵ノ退路ヲ遮斷セントス
+三、右攻撃隊ハ依然現任務ヲ續行スヘシ
+　砲兵隊ハ主力ヲ以テ「ビダダリ」△八五及其ノ南側小池附近ノ敵陣地ニ對シ五分-三分中止-一分ノ集中射撃ヲ實施ス
+　時刻ハ一八三〇ト豫定スルモ師團ヨリ直接指示セラルヘシ
+四、中攻撃隊ハ「チャンギー」道ニ沿フ地區ヲ「カラン」飛行場西側[?]ニ向ヒ突進スヘシ
+1615:
+　砲兵隊ハ右攻撃隊正面ノ敵陣地射撃後「カラン」橋梁東方一・二粁三叉路ニ對シ二分間ノ集中射撃ヲ實施ス
+　射撃實施時刻ハ別示ス
+　戰車一中隊ヲ協力セシム
+五、左攻撃隊ハ一部ヲ以テ海岸道（「グーブ」道[?]）方面ヨリ西進セシメ主力ハ第三大隊ノ後方ヲ續行スヘシ
+六、爾餘ノ諸隊ハ先ツ「ゲイラングセライ」ニ向ヒ前進スヘシ
+七、予ハ道ニ[?]「ゲイラングセライ」ニ向ヒ前進ス
+　　　聯隊長　國司大佐
+下達法　Ⅲニ電話ヲ以テ傳達シタル后命令受領者ニ口達后印刷配布
+提出先　D　B
+配布先　隷下　指揮下各隊
+
+Order No. 358, Left wing unit, **15 Feb 18:30 (Malaya 17:00)**, 400 m NE of Geylang Serai:
+1. The centre attack unit (III/4 Gds) has cut the Changi road and part of it is pushing west through the area N of that road.
+2. The left wing unit will drive quickly into the area N of Kallang airfield and cut the enemy's retreat.
+3. **The right attack unit (I/4 Gds) carries on with its task. The artillery main body fires a concentration of 5 minutes - 3 minutes' pause - 1 minute
+   on the enemy positions at Bidadari △85 and near the small pond S of it. The time is planned for 18:30 (17:00), but will be given directly by the
+   division.**
+4. The centre attack unit drives along the Changi road towards the W [?] side of Kallang airfield. After firing on the enemy positions in front of the right
+   attack unit, the artillery fires a 2-minute concentration on the junction 1.2 km E of the Kallang bridge; the time will be given separately. One tank
+   company supports [the centre attack unit].
+5. The left attack unit sends a part west along the coast road ("Gūbu" road [?]) and follows III Bn with its main body.
+6. The other units first advance towards Geylang Serai.
+7. I advance [along the road (?)] towards Geylang Serai.
+— Col KOKUSHI. Method of issue: to III Bn by telephone, then oral to order-receivers, printed and distributed. Copies: D, B. Distribution: subordinate and
+under command.
+
+## C14110713000 pp.10-11, frames 1616-1617: Left wing unit order 錦作命第三五九號 (15 Feb 20:15, 400 m NE of Geylang Serai): ceasefire
+
+1616:
+錦作命第三五九號
+　　　左翼隊命令　　二月十五日二〇一五　「ゲイラングセライ」東北方四〇〇米
+一、敵ハ降伏セリ
+二、各隊ハ即時攻撃ヲ中止シ今夜概ネ現態勢ヲ以テ夜ヲ徹シ　別ニ示ス敵降伏ニ伴フ處理要領ニ基ク行動發起ヲ明拂曉迄ニ準備スヘシ
+　行動發起ノ時機ハ別命ス
+三、各隊ハ特ニ警戒ヲ嚴ニシ敵及第五列ニ依ル不慮ノ危害及戰斗惹起ヲ豫防スヘシ
+　但シ戰斗惹起セハ斷乎タル行動ニ出ツヘシ
+四、予ハ「ゲイラングセライ」ニ在リ
+　　　聯隊長　國司大佐
+1617:
+下達法　Ⅲニ電話　各隊命令受領者ニ口達后印刷交付
+配布先　隷下　指揮下各隊
+提出先　GD　B
+
+Order No. 359, Left wing unit, **15 Feb 20:15 (Malaya 18:45)**, 400 m NE of Geylang Serai:
+1. **The enemy has surrendered.**
+2. All units stop the attack at once and stay through the night roughly as they now stand. By dawn tomorrow they prepare to move under the procedure for
+   the enemy surrender, which will be issued separately; the time to move will be ordered separately.
+3. All units keep a particularly strict watch to prevent unexpected harm or the outbreak of fighting by the enemy or by fifth columnists; but if fighting
+   does break out, they act resolutely.
+4. I am at Geylang Serai.
+— Col KOKUSHI. Method of issue: telephone to III Bn; oral to all order-receivers; then printed and handed out. Distribution: subordinate and under
+command. Copies: GD, B.
+(The narrative, frame 1540, has the division's ceasefire order at 20:20 Tokyo; this regimental order is stamped 20:15.)
+
+## C14110713100 p.1, frame 1618: divider
+
+戰鬪ニ方リ下達セル命令
+
+"Orders issued during the battle" (section divider for the battalion's own orders, 岡作命).
+
+## C14110713100 pp.2-3, frames 1619-1620: I Bn order 岡作命第一九七號 (8 Feb 23:00, 6 km S of 「ヴンカテブロー」)
+
+1619:
+岡作命第一九七號
+　　　第一大隊命令　　二月八日二三〇〇　「ヴンカテブロー」南方六粁
+一、敵情既知ノ如シ
+二、步兵團（中島部隊　Ⅲ/3Gi（突進隊）　右攻撃隊 4Gi(-Ⅰ)　左攻撃隊 Ⅰ/4Gi　豫備隊 ?[?]/4Gi[?]）ハ九日ノ日沒迄ニ「ジョホール」西側地區ニ於テ渡河ヲ準備シ乙時其ノ第一線部隊ヲ以テ陸橋西側地區ニ上陸シ當面ノ敵ヲ突破シ概ネ南北送水管ニ沿フ地區ヲ一擧「マンダイ」四二二高地東西ノ地區ニ進出ス
+三、大隊ハ左攻撃隊トナリ明朝「タンバタン」北側地區ニ集結シ渡河ヲ準備セントス
+四、大隊ノ渡河計畫ニ關シテハ別命ス
+五、各隊ハ明九日一〇〇〇現集結地出發　河西中尉ノ區署ヲ以テ「タンバタン」北側地區ニ集結スヘシ
+1620:
+六、第三、第四中隊ハ爾後步兵團長ノ直轄タルヘシ
+七、予ハ明九日一一〇〇步兵團司令部ニ至リ砲兵トノ協定ニ任ス　鈴木中尉、橋本少尉同行スヘシ
+　一三〇〇實施セラルヘキ渡河作業隊ノ連絡ニアタリテハ各隊ヨリ將校一ヲ協定ニアタラシムヘシ
+　細部ハ別示ス
+　　　大隊長　岡中佐
+下達法　命令受領者ヲ集メ口達筆記后印刷配布
+配布先　隷下　指揮下各隊
+提出先　B　R
+
+I Bn order No. 197, **8 Feb 23:00 (Malaya 21:30)**, 6 km S of "Vunkatebrō" [? a Johore place; perhaps … Tebrau]:
+1. Enemy situation as known.
+2. The Infantry Group (Nakajima force: III/3 Gds as thrust unit; right attack unit 4 Gds less I Bn; left attack unit I/4 Gds; reserve ? [?]/4 Gds [?])
+   prepares to cross in the area W of Johore [Bahru] by sunset on the 9th. At X-hour its first-line units land W of the causeway, break through the enemy,
+   and drive in one bound along the N-S water main to the area E and W of Mandai Hill 422.
+3. The battalion, as left attack unit, assembles N of "Tanbatan" tomorrow morning and prepares to cross.
+4. The battalion's crossing plan will be ordered separately.
+5. Units leave the present assembly area at 10:00 (08:30) on the 9th and assemble N of Tanbatan under Lt KAWANISHI's direction.
+6. **3 and 4 Coys come directly under the Infantry Group commander from now on.**
+7. At 11:00 on the 9th I go to Infantry Group HQ to co-ordinate with the artillery; Lt SUZUKI and 2/Lt HASHIMOTO come with me. For liaison with the
+   crossing working party, which is to work at 13:00, each unit sends one officer to the conference. Details later.
+— Battalion commander, Lt-Col OKA. Method of issue: order-receivers assembled, given orally, taken down, printed and distributed. Distribution: subordinate
+and under command. Copies: B (Infantry Group), R (regiment).
+
+## C14110713100 pp.4-5, frames 1621-1622: I Bn order 岡作命第一九八號 (9 Feb 19:00, Tanbatan)
+
+1621:
+岡作命第一九八號
+　　　第一大隊命令　　二月九日一九〇〇　「タンバタン」
+一、敵情ハ既知ノ如シ
+　步兵團ハ九日日沒迄ニ「ジョホール」西側地區ニ於テ渡河ヲ準備シ二三〇〇第一線部隊ヲ以テ陸橋西側地區ニ上陸シ當面ノ敵ヲ突破シ概ネ南北送水管ニ沿フ地區ヲ一擧「マンダイ」四二二高地東西ノ地區ニ進出ス
+二、左攻撃隊ハ第二回渡河部隊トシテ「タンバタン」ニ於テ乘船「マンダイケチル」河左岸ニ上陸シ拂曉迄ニ二二四高地-二三〇高地ニ進出セントス
+三、各隊ノ渡河要領左ノ如シ
+　1、渡河順序
+　　第一次　1(½MG)　TAS小隊　第一次左翼援護隊ニ引續キ渡河
+　　第二次　2　弓　[1/6BTL?]　MG　BiA　救ノ…
+1622:
+　2、渡河點進出要領
+　　二一三〇現集結地出發　誘導者ノ誘導ニヨリ渡河順序ニテ前進「タンバタン」北側ニ集結
+四、上陸部署左ノ如シ
+　　第一中隊　　右第一線
+　　第二中隊　　左第一線
+　　機關銃中隊　第一線兩中隊中間前進
+　　大隊砲小隊　中央後前進
+　　救ノ　　　　左第一線ノ後方前進
+　　TAS小隊　第一中隊ニ同行
+　上陸後集結ノ爲統制線ヲ兩側道路ノ線トス
+五、予ハ上陸后機關銃中隊ノ後方ヲ前進ス
+　　　大隊長　岡中佐
+下達法　命令受領者ヲ集メ口達筆記后印刷配布
+配布・提出先　隷下　指揮下各隊　B　R
+
+I Bn order No. 198, **9 Feb 19:00 (Malaya 17:30)**, Tanbatan:
+1. Enemy situation as known. The Infantry Group prepares to cross W of Johore by sunset on the 9th; **at 23:00 (21:30) its first-line units land W of
+   the causeway**, break through and drive along the N-S water main to the area E and W of Mandai Hill 422.
+2. The left attack unit, as the second crossing wave, embarks at Tanbatan, lands on the left bank of the Mandai Kechil river and is to reach Hills 224 -
+   230 by dawn.
+3. Crossing procedure:
+   (1) Order of crossing. First trip: 1 Coy (+½ MG coy) and the TAS platoon, crossing right after the first left-flank covering unit. Second trip: 2 Coy,
+       battalion HQ (弓), [1/6 BTL ?], MG coy, battalion-gun platoon, aid party.
+   (2) Move to the crossing point: leave the present assembly area at 21:30 (20:00), advance in crossing order under guides, assemble N of Tanbatan.
+4. Landing dispositions: 1 Coy right first line; 2 Coy left first line; MG coy advances between the two first-line companies; battalion-gun platoon
+   behind the centre; aid party behind the left first line; TAS platoon with 1 Coy. **After landing, the control line for re-assembly is the line of the
+   roads on either side.**
+5. After landing I advance behind the MG coy.
+— Lt-Col OKA. Method of issue: order-receivers assembled, given orally, taken down, printed and distributed. Distribution/copies: subordinate and under
+command; B, R.
+
+## C14110713100 pp.6-33, frames 1623-1650: battalion orders 岡作命 (Lt-Col OKA), continued [1624, 1634, 1639 and 1646 partly read; all other frames not yet read; to be transcribed in full in chunk 3]
+
+
 1624 (end of an order of 10 Feb [?]): …進シ195高地附近ノ敵情並ニ地形ヲ搜索スヘシ 六、各隊ハ現在地附近ニ陣地ヲ占領シ當面ノ敵情地形ヲ搜索スヘシ 陣地占領ノ細部ハ現地ニ於テ指示ス 七、予ハ現在地ニ在リ 大隊長 岡中佐; 下達法 命令受領者ヲ集メ口達筆記后印刷配布; 提出先 B R.
 1634 (end of an order of 13 Feb): 五、行軍序列左ノ如シ 尖兵 1(+⅓MG) 一二〇〇米 2/4 連絡 弓 4 MG ⅓TAS BiA ⅓GP 救ノ… 六、前進ノ時機ハ明十四日〇一〇〇[?]トス 七、予ハ大隊本部ノ先頭ヲ前進ス. Order 353 and the narrative give 06:00, so 〇一〇〇 may be a misreading of 〇六〇〇 [?].
 1639 岡作命第二〇七號 (14 Feb 13:30, Hill 110, 1 km SE of Paya Lebar): 一、師團ハ攻撃ノ重點ヲ「パヤレバル」ヨリ「カラン」飛行場ニ指向シ敵ノ退路遮斷ヲ企圖ス 聯隊ハ左翼隊トナリ速ニ當面ノ敵ヲ攻撃シ「カラン」飛行場ノ線ニ進出ス 二、大隊（3欠配屬如故）ハ聯隊ノ右攻撃隊トナリ速ニ「クリンチュアン」（「パヤレバル」東南方二粁）ヨリ「マクファソン」道ニ沿フ地區ヲ「カラン」橋梁ニ向ヒ敵ヲ攻撃セントス 三、第一中隊（⅓MG ⅓TAS 屬）ハ尖兵中隊トナリ主力ノ前方三〇〇米ヲ「パヤレバル」（△110高地東方一粁）ヲ經テ「クリンチュアン」東南方約五〇〇米三叉路附近ニ向ヒ前進スヘシ 四、爾餘ノ諸隊ハ左記前進順序ヲ以テ尖兵中隊ノ後方ヲ…
