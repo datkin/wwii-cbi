@@ -191,7 +191,12 @@ C_2_15FD 3 Feb 16×25pr + 4×18pr + 10×4.5H, 9 Feb less 4×25pr, 3×18pr, 1×4.
 
 None. The HQ log gives no stand with start, end, units and outcome all stated that is not already in the table.
 
-## Addendum: syndicate reports (NOT APPLIED)
+## Addendum: syndicate reports (APPLIED)
+
+**Status: APPLIED 2026-12-19** to `analysis/stands/stands.csv`, `docs/design/rule-ledger.md` and `docs/design/logistics-evidence.md`
+(stands v0.23); see `analysis/stands/CHANGELOG_awm52_8divgs.md`, section "Addendum (v0.23): syndicate reports", for every change and the
+proposals not applied (Buloh Kasap not added as a stand; lorry lift went to R-LIFT-1, not R-TIME-1; S34 and S27 each got one appended
+clause). The text below is the proposal as written.
 
 Second pass over 4470537 (notes-p9–12, 24–93, 107–121, 125–127; extracts in `lessons.md` sections 3, 6a, 10–23). These are Changi
 syndicate treatises written from memory in Oct 1942; none gives a stand's start, end, units and outcome together.

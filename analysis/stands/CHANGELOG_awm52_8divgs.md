@@ -129,5 +129,74 @@ Not added: the RAA gun states of 3, 6 and 8 Feb and the 2/15 Fd Regt gun losses 
 | New rule R-ARTY-1 | J artillery shoots and moves before C counter-battery fire arrives, but is weak per gun; J troops fear C artillery | **not added**: no figures, only opinions (notes-p77-79; notes-p8 'Many examples'; notes-p102-103); left in `lessons.md` |
 | New rule R-CA-1 | an immediate counter-attack on a freshly taken position is favoured | **not added**: no figures, one opinion (Kappe paras 49, 55, notes-p103); left in `lessons.md` |
 | R-CBT-2 extension | a 25-pdr or 18-pdr in direct fire counts as A/T cover | no new row; evidence appended to R-CBT-2 (see above) |
-| `lessons.md` lorry lift and short mortar ranges | 3-ton lorry 60 men with bicycles, 30-cwt 80; J 2-in ~700 yd, 4-in ~4000 yd; British 2-in 475 yd, 3-in 1500/1600 yd | **neither used**: `lessons.md` marks them 'page not re-verified, do not cite until checked' and the transcript does not hold the notes pages; the page could not be resolved from the text, so no figure was taken (the J 4-in ~4000 also conflicts with notes-p115's '5[?],000'). Named in R-MORT-1 Notes and the logistics file as not used |
+| `lessons.md` lorry lift and short mortar ranges | 3-ton lorry 60 men with bicycles, 30-cwt 80 [v0.23: a misreading; both figures are 3-ton, see the Addendum below]; J 2-in ~700 yd, 4-in ~4000 yd; British 2-in 475 yd, 3-in 1500/1600 yd | **neither used**: `lessons.md` marks them 'page not re-verified, do not cite until checked' and the transcript does not hold the notes pages; the page could not be resolved from the text, so no figure was taken (the J 4-in ~4000 also conflicts with notes-p115's '5[?],000'). Named in R-MORT-1 Notes and the logistics file as not used |
 | Logistics | quantitative facts from the diary and `lessons.md` | added to `docs/design/logistics-evidence.md` (Lift and vehicles 5, Tonnages 3, Ammunition 3, Distances 2, Losses 5, Demolitions 4 bullets); the 25-pdr '13[?]' and 4.5-in '39[?]' rpg limits are flagged as uncertain readings |
+
+## Addendum (v0.23): syndicate reports
+
+Applies the section "Addendum: syndicate reports" of `sources/awm52/HQ8DivGS/STANDS_NOTES.md`: the second pass over the notes file (AWM file
+4470537, notes-p9-12, 24-93, 107-121, 125-127; extracts in `sources/awm52/HQ8DivGS/lessons.md` sections 3, 6a and 10-23).
+
+**Conventions.** As above. Citations `awm52-8divgs:notes-pNN` (notes file, PDF page), taken from `lessons.md`, which transcribes the notes
+pages (`transcript.md` holds the war diary only). These are Changi syndicate treatises of October 1942, written from memory: lessons and
+generalisations, not logs. They went to the rule ledger and the logistics file, and to a stand field **only where a report gives a
+specific fact about a specific stand** (two cases), appended with "; " and prefixed with the report and its reliability. This relaxes
+the v0.12 rule "never to a stand field" for those two facts only. No time, duration, outcome or numeric field changed; no value was
+replaced; no JACAR conflict (the S34 21:30 is against the 2/4 MG diary, not against J, and is recorded in the same field as that diary's
+times; start 22:30 kept). No unit id added.
+
+**Options chosen.** S34: the MMG platoons' 21:30-02:30 put in `outcome_note`, beside the 2/4 MG diary clause it repeats (same platoons,
+same ~5 h), not in `alt_ja` (it is not a landing time) and not as a start change (memory). S27: the 'approx 120' massacred wounded put
+in `c_losses` as a memory figure next to Kirby's 'wounded left and massacred'. **Lorry lift** to R-LIFT-1 (not R-TIME-1 as the notes
+proposed), as the review asked: it is a lift rate. The **'30-cwt 80'** reading of notes-p118 (section 3 above) was a misreading: both the
+60 (notes-p57) and the 80 (notes-p118) are for 3-ton lorries. A grep of `docs/` and `analysis/` found it only in the section 3 row above
+(now annotated); it had not been entered in `rule-ledger.md` or `logistics-evidence.md` (the 'M.T. about 30 cwt' in logistics-evidence,
+Lift, is a separate and correct reading of notes-p94, kept). **Mortar ranges**: the R-MORT-1 Notes flag (J 4-in range 'not known', first
+digit uncertain, syndicate figures not used until verified) replaced by the resolved reading, J 4-in ~4,000 yd (notes-p32 'about 4000x';
+notes-p46 '4000[?]x'), J 2-in ~700, C 3-in 1,500-1,600, C 2-in 475; Gordon's '[3, 5 or 8],000' (notes-p115) kept in the evidence quote,
+marked as overtyped and not used; the author's initials corrected from 'S.H.' to 'B.H.[?]' (signature, notes-p116).
+
+**Totals.** 4 field changes in 2 existing stands (S27 `c_losses`, `sources`; S34 `outcome_note`, `sources`; 2 of them `sources`). No new
+stands. No strength rows. Rule ledger: evidence appended to 7 rows (R-LIFT-1, R-MORT-1, R-CUT-1, R-BRG-1, R-WEAR-1, R-C2-1, R-MG-1);
+proposed parameters in Notes for R-LIFT-1, R-CUT-1, R-WEAR-1, R-C2-1, and the R-MORT-1 note rewritten as above; all stay `hypothesis`.
+`logistics-evidence.md`: 4 bullets in Lift and vehicles, 3 in Demolitions and route denial, one sentence in the summary's Lorry load
+item. `analyse.py` output unchanged.
+
+### 1. Changes
+
+| # | stand | field | old value | new value | source | reason |
+|---|---|---|---|---|---|---|
+| 1 | S34 | outcome_note | MGs took heavy toll of first flight; landings succeeded alon... (kept) | + 2/4 MG syndicate report (Changi Oct 1942, a treatise written from memory, awm52-8divgs:notes-p111): 'two platoons of M.M.G.s, in section posts, were in action from 2130 hrs to 0230 hrs on the following morning at ranges down to 20 yds', and the guns were not overrun 'in spite of overwhelming numbers'; the same two pls (13 and 15) and the same ~5 h as the 2/4 MG diary above, each end about an hour later (diary 20:15/21:00 - 01:00/01:15); 'not overrun' fits 15 Pl fighting its way out; start 22:30 not changed | awm52-8divgs:notes-p111 | a specific fact about this stand; consolidates with the 2/4 MG diary clause already in the field |
+| 2 | S27 | c_losses | heavy; wounded left and massacred (kirby1:5402); 2/29 muster... (kept) | + Rifle Coys syndicate report (Changi Oct 1942, a treatise written from memory, awm52-8divgs:notes-p44): at Parit Sulong the J 'captured approx 120 A.I.F. and [?] Indian wounded. These men were shot & the bodies burnt'; a memory figure, not a count | awm52-8divgs:notes-p44 | a specific figure for this stand; memory, so not a count |
+| 3 | S34 | sources | kirby1:6388-6438;kirby1:6455-6458;kirby1:6891;wig15:5-43;wig... (kept) | + awm52-8divgs:notes-p111 |  | citation |
+| 4 | S27 | sources | kirby1:5344-5403;wig12:884;jawiki:J_IGD@1942-01-22;jacar:C14... (kept) | + awm52-8divgs:notes-p44 |  | citation |
+
+### 2. `units/strength_manual.csv`
+
+No rows: the reports give no unit strength at a date (the 'approx 120' wounded at Parit Sulong are a loss, not a strength).
+`strength_timeline.csv` not rebuilt.
+
+### 3. Proposals not applied, applied differently, and rule-ledger items
+
+| stand / item | proposal | what was done |
+|---|---|---|
+| New stand: Buloh Kasap bridge (27 Bde, c. 21 Jan) | add only if other sources give times and units | **not added**: weak (no date, times, units or losses in the source, notes-p62); used as R-BRG-1 evidence and a logistics bullet (uncovered demolition) |
+| S34 second MMG action | one pl two hours in daylight covering the withdrawal of '20th[?] Bn', ~10-11 Feb (notes-p111) | **not applied to a stand**: the stand is not identified (2/20 Bn is probable, the date is 'two days later'); R-MG-1 evidence only |
+| S34 infiltration to R.V.s | 'previously selected R.V.s in rear' (notes-p43) | not applied to S34: a general description of the J method, with no time, place or unit; R-CUT-1 evidence |
+| S26 Bakri | Guards 'received far more than they gave'; casualties from rifle and LMG nests in trees (notes-p46; notes-p43) | not applied: opinion, no figure |
+| S22/S23 Gemas | J planes overhead after the ambush (notes-p43) | not applied: S23 `air` already 'J' with Kirby, Wigmore and the 2/30 diary times |
+| S36 Kranji | ~1 coy filtered through the 2/20 area of the 'Kranji front' past a 2/15 Fd Regt battery (notes-p71) | not applied: which stand is meant is unclear [?] (the 2/20 sector ran to the Sungei Kranji, so S34 or S36), and no date or time is given |
+| S31 Nithsdale / Jemaluang | prams, rickshaws and bicycles roped together carried MMGs and mountain-gun parts (notes-p71) | not applied to S31 (not a fact about the stand's fighting); logistics-evidence, Lift and vehicles |
+| Lorry lift (notes-p57; notes-p118; notes-p44) | R-TIME-1 | **applied to R-LIFT-1** (review) with a proposed parameter (J ~60, up to ~80, per 3-ton vs C 15-28); logistics-evidence Lift (3 bullets) and the Lorry load summary |
+| Mortar ranges (notes-p32; p114; p46; p39; p66) | R-MORT-1 | evidence appended; Notes flag replaced by the resolved reading (see Options) |
+| Cut-off depth (notes-p43) | R-CUT-1 | evidence appended; proposed parameter: block 1-2 mi behind first contact |
+| Bridges (notes-p45; p27; p126; p57; p62) | R-BRG-1 | evidence appended; no parameter change (fits the v0.12 parallel-repair parameter: five gaps overcome in one night); logistics-evidence Demolitions (3 bullets) |
+| J relief and C endurance (notes-p58; p59) | R-WEAR-1 | evidence appended; proposed parameter: J front line relieved daily at dusk (no accumulated fatigue while a second echelon exists); C in continuous contact one fatigue step a day, spent after ~7 days |
+| Wireless and line (notes-p84; p92; p93) | R-C2-1 | evidence appended; proposed parameter: for C bn and below W/T is no fallback for a cut line; a line through ground infiltrated at night counts as cut |
+| MMG at the landing; MG pl transport (notes-p111) | R-MG-1 | evidence appended; no parameter change (the ~5 h is within the 2/4 MG pass's 3-5 h first-night bonus) |
+| R-TIME-1 other items | J foot speed 2-3 mi at the run (notes-p57); companies by bicycle (notes-p52; p65); halts of 'some hours' after a success (notes-p72) | not applied in this small pass (not in the review's list); left in `lessons.md` |
+| R-WEAR-1 other items | two drivers on trips over 100 miles (notes-p119); Bn tpt pl 1 Sgt, 1 Cpl, 55 drivers (notes-p120); grenades 36/24 a pl (notes-p29) | not applied (establishment and training detail, not wear); left in `lessons.md` |
+| R-FOG-1 | visibility in rubber a few hundred yards, jungle nil (notes-p51); target distance 100-150 yd (notes-p73) | not applied in this pass (not in the review's list); left in `lessons.md` |
+| R-ARTY-1, R-C2-2, R-AIR-1, R-CBT-2, R-AMB-1 | no quantitative items (the notes' own judgement) | nothing appended |
+| Outcome questions | none raised | none |
+| Missing unit ids | none proposed | none |
