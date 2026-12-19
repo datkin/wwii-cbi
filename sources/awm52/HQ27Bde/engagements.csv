@@ -1,0 +1,4 @@
+date,time_local,place,battery,troop,gun_type,guns,range_yd,tanks_claimed_destroyed,tanks_claimed_damaged,guns_lost,casualties,supported_unit,detail,page,conf
+1942-01-15,08:00-09:00,Gemas rd block (2/30 centre),2/4 A-Tk (with 2/30),,2pdr,,,,,,,2/30 Bn,Two enemy medium tanks hull-down opened fire on A/Tk defences; A/Tk guns fired and tanks withdrew (BM's report to Bde),22,med
+1942-01-16,,Batu Anam,2/15 Fd Regt,,25pdr->18pdr,,,,,guns replaced,,27 Bde,Lost guns replaced by 18-pdrs (13:00); 18-pdrs fired a few rounds and jammed (18:30),25-26,high
+1942-02-09,21:30,Causeway,2/10 Fd Regt / 2/30 Bn,,25pdr,,,,,,,2/30 Bn,"CDF fired; 2/30 repulsed landing attempt, 25-30 craft claimed sunk; 23:15 all 2/10 Fd Regt lines cut",66-67,med
