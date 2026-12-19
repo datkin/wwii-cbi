@@ -100,19 +100,37 @@ roads, not of hygiene"), weapons in the damp, and vehicles (motorcycles for bicy
 - Transcribed in full (Japanese + English), 51 pp. in chunk 1: C14110577400 pp.1-3 (2 redacted slips noted), C14110577500 p.1, C14110577600 pp.1-9,
   C14110577700 pp.1-33 (p.6 blank), C14110577800 pp.1-5.
 - Chunk 2, 38 pp.: C14110577800 pp.6-21 (end of 21i) and C14110577900 pp.1-22 (11i, chapters 1-6 in part). Uncertain words marked; no page summarised.
-- Not reached: C14110577900 pp.23-40 and all of C14110578000 to C14110578400 (155 pp.). They are in page_map.csv from contact sheets only.
+- Chunk 3, 34 pp.: C14110577900 pp.23-40 (end of 11i), C14110578000 pp.1-13 (5th Recon Regt, complete, incl. Jitra sketch) and C14110578100
+  pp.1-3 (5FA title and contents). Uncertain words marked; no page summarised.
+- Not reached: C14110578100 pp.4-57 and all of C14110578200 to C14110578400 (121 pp.). They are in page_map.csv from contact sheets only.
+
+## (a3) Summary (chunk 3)
+
+- **11i Ch.6-12 (C14110577900 pp.23-40, complete):** heavy weapons kept up through many demolished bridges with motorcycles (7 per regimental gun
+  company) and dismantled guns; recovery of broken-down vehicles; rail trolleys from Segamat; jungle movement (native paths with bicycles; 100 m off
+  the road the jungle is open; a 100 m detour reaches the flank of a road-bound defence; bamboo impassable without cutters); tropical feeding easy
+  (pre-war literature wrong; pigs, chickens, rice, water in rubber); billets (no snake/tiger harm); marches (bicycle max 80 km/day, 45/15 min, no
+  night marches); Ch.11 opinion that artillery should do counter-battery first and direct support only when the fight bogs down; Ch.12 combat (cold
+  steel at night, no firing; British SMGs, grenades; suppress British artillery first; shallow trenches; bicycles carry 2.5x ammunition; demolished
+  bridges stop artillery/tank pursuit; air-ground radio).
+- **5th Recon Regt (C14110578000, complete, 13 pp.):** British methods (defence on demolitions + artillery fire zone, wire, snipers in trees at Jitra,
+  flanking pillboxes; counter-attacks only inside the position; no idea of holding to the death; night withdrawal); fighting the British (seize
+  bridges first; armoured raiding force; Changlun-Asun-Jitra thrust; Asun cost 1 killed 4 wounded and destroyed the enemy mechanised force; ~100 men
+  broke three border lines at night; smoke taken for gas); printed sketch of the Jitra position (frame 1577).
+- **5th Field Arty Regt (C14110578100 pp.1-3):** title and contents only (11 chapters: terrain/enemy, organisation, employment, motor marches,
+  liaison, combat incl. river crossing, counter-battery, fire on Singapore harbour and fortress from the rear, observation, signals, works, weapons,
+  rations, medical).
 
 ## Progress (for continuation)
 
-- **Last done:** C14110577900 p.22 (frame 1546), mid-sentence in 11i Ch.6 item 9 ("...一般歩兵部隊ハ應急架橋" — hasty bridging by infantry when
-  mounted units meet demolitions). **Next:** C14110577900 p.23 (frame 1547). Still to come in 11i: rest of Ch.6, Ch.7 jungle movement, Ch.8 tropical rations,
-  Ch.9 billets, Ch.10 marches, Ch.11 tropical observations, Ch.12 (title partly illegible on the contents page 1526: 「戰[illeg]第[?]十[?]大隊ノ件ニ就テ」 —
-  read it from the chapter heading).
-- **Remaining:** 577900 pp.23-40 (18), 578000 (13), 578100 (57; artillery — expect ammunition and range data), 578200 (29; engineers — bridges, R-BRG-1),
-  578300 (32; transport — R-LIFT-1/R-SUP-1), 578400 (6). Contact sheets flag sketches/tables at 578000 p.13, 578100 pp.2, 11, 19, 39, 42, 44, 46, 578200
+- **Last done (chunk 3):** C14110578100 p.3 (frame 1580), end of the 5th Field Artillery Regiment's contents. C14110577900 and C14110578000 are
+  complete. **Next:** C14110578100 p.4 (frame 1581), start of 5FA Ch.1 (terrain and enemy methods).
+- **Remaining:** 578100 pp.4-57 (54; artillery — expect ammunition, ranges, counter-battery, Singapore fortress fire), 578200 (29; engineers — bridges,
+  R-BRG-1), 578300 (32; transport — R-LIFT-1/R-SUP-1), 578400 (6). Contact sheets flag sketches/tables at 578100 pp.11, 19, 39, 42, 44, 46, 578200
   pp.2, 10, 13, 14, 21, 24, 578300 pp.2, 24.
-- **What a fresh agent must know:** append to `transcript.md` (headings `## <ref> p.<n>, frame <frame>: ...`); lesson ids continue L11-17...; then LREC-,
-  LFA-, LENG-, LTRN-, LSIG-. Note: page_map.csv uses CRLF line endings (python csv default), lessons.csv and events.csv use LF;
-  keep each as is. Update page_map rows in place. Extend LEDGER_NOTES under a new "Chunk 3" heading by rule id. Rendering that worked best in chunk 2:
-  one page at a time, `pdftoppm -r 170`, crop `1150x1400+160+280`, resize to 1000 px wide (about 1.3k tokens a page, legible for this hand); zoom at
-  220-250 dpi only for faint lines. About 38 pages fit in one 120k-token chunk at full transcription.
+- **What a fresh agent must know:** append to `transcript.md` (headings `## <ref> p.<n>, frame <frame>: ...`; a `# <ref>: ...` line opens each new
+  section). Lesson ids: 11i ended at L11-32, 5Recon used LREC-1..10; next LFA-1..., then LENG-, LTRN-, LSIG-. page_map.csv uses CRLF (python csv
+  default) — rewrite with csv.writer; lessons.csv and events.csv use LF. Add a "Chunk 4" heading to LEDGER_NOTES. Rendering that worked: `pdftoppm -r
+  170 -f N -l N`, crop `1150x1400+160+280`, resize 1000 px wide, three pages per turn; sketches at 150 dpi resized to 1100 px. About 40 pages fit in a
+  120k-token chunk. Uncertain readings to re-check: 「ムヤメツク」 (rail locality south of Segamat, @1549), 「チヤ[?]パ[?]ヤング」 / sketch 「ナ[?]パチヤング」
+  (Jitra forward position / road north of Jitra, @1575, @1577), British withdrawal item ロ (@1570).

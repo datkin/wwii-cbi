@@ -1932,3 +1932,837 @@ hard [?] to come by.
 9. Motorcycles and bicycles must be added to heavy-weapon units. The greatest obstacle in using mounted [bicycle/motor] units is the demolition of bridges and
 other key points on the routes; Malaya experience shows that preventing it beforehand is very hard, so mounted units must expect it. When such a demolition is
 met, ordinary infantry units [must carry out] hasty bridging... (cont. next page)
+
+## C14110577900 p.23, frame 1547: Ch.6 item 9 (cont.) — motorcycles for the regimental gun company; seven machines
+
+```
+ニヨリ輕易ニ渡河シ自轉車ヲ以テ更ニ前進ス斯ル場合自動車ヨリ
+下車セル重火器部隊ガ之ト分離セザル爲ニハ更ニ自動二輪車(
+以下單車ト略稱ス)及ビ自轉車ヲ増加スル要アリ 即チ砲ハ分
+解ニヨリ渡河シ得ベク單車ハ數名ニテ小橋ヲ押シ渡リ或ハ數名
+ニテ擔ヒテ渡河シ得ルヲ以テ渡河後一般歩兵ニ遅ルヽコトナク自轉車
+部隊ノ速度ヲ以テ前進ヲ繼續シ得 單車所要數ハ聯隊
+砲中隊ニ於テハ
+  中隊長 觀測班長(先行スル爲)        各一
+  砲(二門)索引用(小隊ハ門[?]編成ヲ可トス)    二
+  彈藥車(二)索引用                二
+  (各小隊毎ニ一車宛彈[藥][?]積載用ノ簡單ナル台車ヲ徴發
+   若クハ製作シオク)
+  豫備車(故障起スコト多キヲ以テ豫備ヲ必要トス)   一
+ 計 七車   自轉車ハ全員トス
+                                  46
+```
+English: ...[ordinary infantry] cross the river easily by [hasty bridging] and push on further by bicycle. In such a case, so that the heavy-weapon units
+which have dismounted from their lorries are not separated from them, motorcycles (hereafter "單車") and bicycles must be increased further. The guns can be
+taken across by dismantling them, and a motorcycle can be pushed over a small bridge by a few men or carried across by a few men, so after the crossing
+[the heavy weapons] can keep up the advance at bicycle-unit speed without falling behind the ordinary infantry. Motorcycles needed by the regimental gun
+company: company commander and observation-section leader (to go ahead), one each; towing the guns (two guns; a platoon organised by gun [?] is best), two;
+towing the ammunition carts (two), two (each platoon to requisition or make one simple trolley for carrying ammunition); spare (needed because breakdowns
+are frequent), one. Total seven machines. Bicycles for every man. [Book page 46.]
+
+## C14110577900 p.24, frame 1548: item 9 (cont.) — result in Malaya; item 10 recovery of broken-down vehicles
+
+```
+若シ状況上再ビ自動車行軍ニ轉移セル場合ニ於テハ増加
+セル單車ハ自動車ト共ニ前進セシメ自轉車ハ自動車ニ積載
+スルモノトス
+本「馬來作戰」間我ガ聯隊重火器部隊ハ本要領ニヨリ幾
+多ノ破壞橋梁ヲ突破シ一般歩兵部隊ニ遅ルヽコトナク戰
+斗ニ加入シ得タリ 猶重火器部隊ハ幹部以下單車操縱技
+能ヲ必要トス(數時間ニテ修得可能)
+一〇、故障車ノ收容
+ 乘車部隊ニ於ケル故障車ノ收容ハ各級指揮官ノ頭ヲ惱ス所
+ ナルモ之ガ收容ノ爲左ノ如クナスヲ可トス
+ 一、最後尾車ヲ收容車トシ之ニ修理材料(自備[?]ノ器[?]具[?])ヲ積載携
+  行セシメ自動車(自轉車)修理ニ巧ナルモノ優秀ナル者ヲ最
+  後尾ヲ前進セシム(ナシ得レバ地圖携行)
+  故障ニテ落伍スル車ハ警笛等ニヨリ必ズ前方指揮官ニ遞傳
+```
+English: If the situation allows a return to motor marching, the added motorcycles go forward with the lorries and the bicycles are loaded on the lorries.
+During this Malaya operation our regiment's heavy-weapon units, by this method, got through many demolished bridges and entered the fighting without falling
+behind the ordinary infantry. Heavy-weapon units need every man from the cadre down able to ride a motorcycle (it can be learned in a few hours).
+10. Recovery of broken-down vehicles. Recovering broken-down vehicles in mounted units is a headache for commanders at every level; the following is
+recommended for it. (1) Make the last vehicle the recovery vehicle, loaded with repair materials ([its own tools?]); have men skilled in motor (bicycle)
+repair advance at the very rear (with a map if possible). A vehicle dropping out with a breakdown must always pass word forward to the commander ahead by
+horn etc....
+
+## C14110577900 p.25, frame 1549: item 10 (cont.); Ch.7 jungle movement begins
+
+```
+ 連絡スルヲ要ス
+二、運轉手ノ連行
+ 破壞シ[?]点ニ於テ自動車ヨリ下車前進スルニ際シ對岸地區ニテ
+ 自動車ノ徴發ヲ豫想セバ必ズ運轉手ニ所要ノ修理材
+ 料ヲ携行セシメ連行スルヲ要ス
+三、鐵道ノ南進ト「トロツコ」
+ 鐵道ノ兩側地區ハ概シテ自轉車ノ走行可能ナル小徑アルモ
+ [人ハ][?]火砲ノ脱駕前進ヲ許サズ故ニ鐵道地區ノ前進ヲ豫想
+ セバ重火器部隊ハ「トロツコ」類ヲ準備スルヲ要ス
+ 馬來作戰ニ於テ「セガマト」駅附近ヨリ携行セル折疊式「トロツコ」
+ ガ「ムヤメツク」[?]附近鉄道線路數粁[?]ニ於テ有利ニ活用セラレタリ
+   第七章 「ジヤングル」内ノ行動
+一、馬來作戰地ノ陸地「ジヤングル」ハ樹木繁茂シアルモ若干ノ工作ヲナ
+ セバ通過困難ナルモノナラ[?]ズ又一度土人等ノ通過セシ(象等通過
+                                  47
+```
+English: ...(1 cont.) ...pass word forward. (2) Taking drivers along. When dismounting from the lorries at a demolition point and going forward on foot, if
+lorries are expected to be requisitioned on the far bank, drivers must always be taken along carrying the repair materials needed. (3) Advancing south along
+the railway, and trolleys. The ground either side of a railway generally has paths a bicycle can ride, but [they] do not allow guns to be advanced
+unlimbered [脱駕, i.e. man-hauled off the limber]; so if an advance along the railway is expected, heavy-weapon units must prepare trolleys. In the Malaya
+operation folding trolleys carried from near Segamat (「セガマト」) station were used to advantage over several km [?] of railway near 「ムヤメツク」[?; unidentified,
+south of Segamat on the line].
+Chapter 7. Movement in the "jungle". 1. The land "jungle" of the Malaya theatre is thickly wooded, but with some work it is not [?] hard to pass through;
+also, [paths] once used by natives etc. (paths used by elephants...
+
+## C14110577900 p.26, frame 1550: Ch.7 (cont.) — carrying bicycles through jungle; swamp jungle
+
+```
+セル跡アリ)小路ハ橋梁破損等アルモ若干ノ工作ニ依リ通過
+シ得(泰馬國境ニテ自轉車ヲ携行シ時々困却セルモ通過シ得
+タリ)
+二、「ジヤングル」ト自轉車携行ノ可否
+ 土人ノ通過シアリシ小路ハ「ジヤングル」内ト雖モ自轉車ヲ携行
+ セバ負担量ノ身體ニ及ボス疲勞ヲ輕減シ得「全ク土人ノ通過シアラ
+ ザル所ハ別ナリ」今次馬來作戰ニ於テ國境26標高ヲ通過セシニ橋
+ 梁破壞倒木等アリタルモ結局自轉車携行ニ依リ身体ノ
+ 疲勞ヲ輕減セリ
+三、濕地「ジヤングル」ハ自轉車携行ハ不可ナリ 携行セシ自轉車ハ濕
+ 地中ニ埋沒セシコトアリ又降雨時期ハ増水ノ爲思ハザル困難ニ遭
+ 遇スルコトアリ又小舟浮嚢舟ハ小流渡河ニ便ナラン
+四、馬來半島ニ於ケル「ジヤングル」ハ道路ニ近キ所ハ所々土人ノ通過シ得
+ ル小徑アリ 道路ニ近キ部分ハ特ニ雜木繁茂セルモ一〇〇米深ク侵
+```
+English: ...(where elephants etc. have passed) small paths, though they have damaged bridges and the like, can be passed with some work (at the Thai-Malay
+border we carried bicycles and were sometimes in difficulty, but got through).
+2. Jungle and whether to take bicycles. On small paths that natives have used, even inside the jungle, taking the bicycles [to carry the loads] lightens
+the fatigue the load puts on the body ("places no native has passed are another matter"). In this Malaya operation, when passing [height/marker] 26 on the
+border [國境26標高], there were demolished bridges, fallen trees and so on, but in the end taking the bicycles lessened the men's fatigue.
+3. In swamp jungle bicycles must not be taken: bicycles taken there sank into the swamp; in the rainy season rising water can bring unexpected
+difficulties. Small boats and pneumatic floats would be handy for crossing streams.
+4. In the Malay Peninsula the jungle near roads has here and there small paths natives can use. Near the road the undergrowth is especially thick, but
+100 m in...
+
+## C14110577900 p.27, frame 1551: Ch.7 (cont.) — 100 m off the road; bamboo; blazing trails; Ch.8 tropical rations begins
+
+```
+入セバ比較的疎散ニシテ通過容易ナルモ處々ニ倒木濕地アリ 特ニ
+濕地ノ爲ニハ伐採具ヲ携行シ簡單ナル作業ニヨリ通過シ得
+然レ共廣大ナル濕地ハ努メテ迂回スルヲ可トス
+五、主トシテ道路ニ重点ヲ指向シ防禦シアル敵ニ對シテハ道路ヨリ
+ 約一〇〇米離隔シ「ジヤングル」ヲ踏破迂回セバ概ネ敵ニ企圖ヲ秘
+ 匿シテ敵ノ側背ニ進出シ得ルコトアリ
+六、竹密生セル「ジヤングル」ハ通過頗ル困難ニシテ伐採班ヲ先頭ニ進
+ メ作業セザレバ通過不能ナリ
+七、「ジヤングル」内ヲ行動スル場合ハ樹枝ヲ折リ又樹幹ヲ鉈等ヲ
+ 以テケヅリ進路ヲ標識シ置クガ着意肝要ナリ
+八、「ジヤングル」内ヲ行動スル場合ハ弱兵ハ殘置シ努メテ强健ナルモノヽ
+ ミヲ選定スル着意肝要ナリ
+   第八章 熱地給養ノ特質ニ就テ
+一、本馬來作戰間熱地ニ於ケル給養實施者トシテ實際得
+                                  48
+```
+English: ...100 m in it is relatively open and easy to pass, though there are fallen trees and swamps here and there. For swamps in particular, carry
+cutting tools and they can be crossed with simple work; but large swamps should as far as possible be bypassed.
+5. Against an enemy defending with his main weight on the road, a detour through the jungle about 100 m away from the road will usually let us reach the
+enemy's flank and rear while keeping our intention hidden.
+6. Jungle with dense bamboo is extremely hard to pass; it cannot be passed unless a cutting party goes at the head and works.
+7. When moving in the jungle, it is essential to mark the route by breaking branches and blazing trunks with hatchets etc.
+8. When moving in the jungle, it is essential to leave weak men behind and choose only the strongest.
+Chapter 8. Characteristics of feeding in the tropics. 1. From the experience actually gained as those carrying out feeding in the tropics during this
+Malaya operation...
+
+## C14110577900 p.28, frame 1552: Ch.8 (cont.) — earlier literature wrong; local procurement; fresh vegetables
+
+```
+タル体驗ヨリ其ノ特質ヲ考究スル時從前幾多ノ文献ニ依リ
+普及セラレアリタル豫備知識ニ大ナル誤謬アルヲ發見シ速カニ
+其ノ蒙ヲ啓キテ實相ヲ給養關係者ニ普及スルノ要アルヲ
+痛感セリ
+今其ノ体驗ヨリ得タル熱地給養ノ特質ノ一部ヲ掲グレバ概
+ネ左ノ如シ
+イ、現地物資ノ取得ニ就テ
+ 部隊附經理官トシテ最モ重大ナル任務ハ不足糧秣ノ調[辨][?]
+ ナリ 而シテ南洋ニ於テハ大体不足糧秣ハ經理官ノ努力
+ 如何ニヨリテ必ズ部隊ノ需要ヲ充足シ得ト思考セラル 今
+ 其ノ所在地及發見法ヲ參考ノ爲ニ掲グン
+(1) 生野菜
+ 生野菜ハ支那人ノ必需品ニシテ支那人ノ住ム都市附近
+ ニ於テハ必ズ相當量栽培セラレアリ
+```
+English: ...when we study its characteristics, we found great errors in the preliminary knowledge spread by much earlier literature, and felt keenly the
+need to correct this quickly and spread the true picture among those concerned with feeding. Some of the characteristics of tropical feeding learned from
+that experience are, in outline, as follows.
+(a) Obtaining local supplies. The most important task of a unit paymaster (經理官) is procuring [?] the rations that are short; and in the South Seas it is
+thought that, broadly, the shortfall can always be met for the unit's needs depending on the paymaster's effort. Where to find them and how, for reference:
+(1) Fresh vegetables. Fresh vegetables are a necessity for the Chinese, and near towns where Chinese live a considerable quantity is always grown.
+
+## C14110577900 p.29, frame 1553: Ch.8 (cont.) — vegetables; fresh meat (pigs, cattle, goats, chickens)
+
+```
+其ノ栽培地ハ郊外附近支那人部落ニアルモノニシテ最モ容
+易ナル發見法トシテハ平時市場ニ持込マルヽ方面ヲ市場關係
+者等ヨリ承知セバ必ズ發見シ得ラルヽモノナリ 尚高地一〇〇[〇][?]米
+以上ニアラザレバ一般ニ野菜ハ悪臭アリト聞キシモ事實ハ然ラ
+ザリキ
+ロ、生肉
+ 豚ハ支那人部落ニ至レバ必ズ一軒ノ家ニ少クトモ一〇頭位多キハ
+ 五六〇頭ヲ飼育シアリ
+ 尚牛ハ印度人中[illeg]針[?]人種ガ二三〇頭宛放飼シアルモノ多
+ シ又羊ハ印度人部落ニテハ二三頭宛放飼シアルヲ見タリ
+ 羊ハ美肉ニテ良ク土民ノ好ム所ニシテ軍隊ニ於テモ之ヲ利用セ
+ バ有利ナリト思考セラル
+ 鷄ハ印度人家屋ニ五六羽支那人家屋ニ二三〇羽宛ヲ食
+ 用トシテ必ズ飼育シアリ
+                                  49
+```
+English: The growing areas are in Chinese settlements on the outskirts; the easiest way to find them is to learn from market people where produce is
+brought from to market in peacetime, and then they can always be found. We had heard that, except on high ground over 100[0?] m, vegetables generally
+smell bad, but in fact this was not so.
+(b) Fresh meat. In a Chinese settlement every house keeps at least about 10 pigs, the larger ones 50-60. Cattle: many [illeg] people among the Indians
+graze them loose, 20-30 head each. Goats/sheep (羊): in Indian settlements we saw 2-3 head per house grazing loose; the meat is good and liked by the
+natives, and it is thought the army would also do well to use it. Chickens are always kept for food, 5-6 birds in an Indian house and 20-30 in a Chinese
+house.
+
+## C14110577900 p.30, frame 1554: Ch.8 (cont.) — rice stocks; fruit; water supply in rubber; rice quality
+
+```
+ハ、精米ハ大部分輸入品ナルモ支那人家屋ニハ相當量ヲ
+ 所持シアリ又市内ニハ米穀商甚ダ多ク部隊ノ需要ハ
+ 十分充足シ得ラル
+ニ、果物
+ 果物ハ其ノ地方ニ依リ種類ノ多少ハアルモ各地方ニ於テ何
+ 處ニテモ需要ヲ充足シ得ラル
+ 特ニ便通上重要ナル役割ヲナスモノナリ
+2、給水ニ就テ
+ 一般ニ水ヲ得ルハ困難ナリト普及セラレアリシモ護謨林内ノ低
+ 地ニハ到ル處小流アリテ炊爨ニハ殆ド不自由ヲ感ゼシコトナク
+ 尚水質モ護謨林内ヲ流ルヽ水ハ一般ニ良好ニシテ濾過セザル
+ モ十分使用シ得ラレタリ
+3、米質ニ就テ
+ 一般ニ米ハ悪臭强ク不味ナリト普及セラレアリシモ一部ノモノヲ除
+```
+English: (c) Polished rice is mostly imported, but Chinese houses hold considerable quantities, and in towns rice merchants are very numerous, so the
+unit's needs can be fully met. (d) Fruit. The variety differs by district but the need can be met anywhere; fruit plays an especially important part for
+bowel regularity.
+2. Water supply. It was generally believed that water is hard to get, but in the low ground in rubber estates there are streams everywhere, so we hardly
+felt any want for cooking; the water flowing through rubber estates is generally good and could be used without filtering.
+3. Rice quality. It was generally believed that the rice smells strongly and tastes bad, but apart from some...
+
+## C14110577900 p.31, frame 1555: Ch.8 (cont.) — tropical feeding easy; appetite; dry biscuit to be improved
+
+```
+キテハ良好ナル質ニシテ精米ハ悪臭アルモノハ殆ド無カリキ 徴集ニ際シ
+其ノ質ニ留意セバ良品ヲ得ルコト容易ナリ 米ハ殆ド硬質ノ
+モノナリ
+以上諸項ヲ考究スルトキ熱地地方ニ於ケル給養ハ比較的容易ナ
+ルモノト思考セラル 尚氣候及風土等ニ依ル障害ハ微々タルモノニシテ
+給養官ノ努力研究ニ依リ容易ニ充分ナル給養ヲ實施シ得ベシ
+二、馬來作戰間打續ク激動ト比較的嗜好品多カリシ爲食慾
+ 不振者ハ僅少ナリキ又特ニ時間ヲ規正スルノ要ヲ認メザルモ回數ヲ
+ 増加スルノ必要アリ
+三、乾「パン」ノ改良ニ就テ
+ 乾「パン」ハ携帶不便ニシテ且ツ粉狀トナリ特ニ雨季ニアリテハ發黴
+ シ易ク長期間之ヲ携帶シ難ク今次作戰ノ如ク敵砲彈又ハ
+ 敵機襲來ノ顧慮アル時ハ炊事不可能ノ場合多キヲ以テ乾
+                                  50
+```
+English: ...apart from some, it was of good quality and there was hardly any polished rice that smelt; if attention is paid to quality when collecting it,
+good rice is easily obtained. The rice is almost all hard-grained.
+Considering all the above, feeding in tropical regions is thought relatively easy; hindrances from climate and environment are trifling, and with effort
+and study by the ration officers adequate feeding can easily be done.
+2. Because of the continuous violent activity of the Malaya operation, and relatively plentiful luxury items, few men lost appetite. There seems no
+particular need to regulate meal times, but the number of meals should be increased.
+3. Improving the dry biscuit (乾パン). Dry biscuit is awkward to carry, turns to powder, goes mouldy easily especially in the rainy season and is hard to
+carry for long; and as in this operation, when enemy shellfire or air attack is a concern, cooking is often impossible, so dry...
+
+## C14110577900 p.32, frame 1556: Ch.8 (cont.) — captured bread/castella tins; papaya, coconut; bean sprouts; Ch.9 billets — mosquito veils
+
+```
+[乾][?]「パン」改良ノ必要大ナリ
+ 敵ノ糧秣中ノ「パン」又ハ「カステラ」ノ罐詰アリタリ之等ハ携帶
+ 便ニシテ濕氣ノ害少カルベシ
+四、馬來半島ニ於テハ蔬菜類一般ニ甚ダ少ナルモ「パパイヤ」椰子實
+ ハ比較的豐富ニシテ部隊ニ於テ利用シ得ルノミナラズ其ノ嗜好
+ ニ適ス特ニ「パパイヤ」ノ調利[理][?]法ヲ種々考究スルヲ要ス
+五、駐留セル部隊ニアリテハ豆萠(大豆小豆等)ハ自隊ニ於テ簡
+ 單ニ軟化栽培シ得ルヲ以テ之ヲ活用スルヲ可トセン
+   第九章 宿 營
+一、防蚊覆面ニ就テ
+ 防蚊覆面ヲ被リ就寢スルモ顔面ニ觸レ蒸シ暑キタメ夜間無意
+ 識ニ脱面スルモノ多ク又携帶間[網目][?]ノ一部外部ニ接着スル爲破
+ 損シ易シ寧ロ携帶[個人][?]蚊帳ヲ樹間又ハ自轉車間ニ展張シ就
+ 寢スルヲ可トス
+```
+English: ...the need to improve the dry biscuit is great. Among the enemy's rations were tinned bread and "castella" (sponge cake); these are handy to
+carry and should suffer little from damp.
+4. In the Malay Peninsula vegetables are generally very scarce, but papaya and coconuts are relatively plentiful; units can not only use them but they suit
+the men's taste. Ways of cooking papaya in particular should be studied.
+5. Units in garrison can easily grow bean sprouts (soy, adzuki etc.) themselves, and should make use of them.
+Chapter 9. Billets. 1. Mosquito veils. Men put on the mosquito veil to sleep, but it touches the face and is stiflingly hot, so many take it off
+unconsciously during the night; and while carried, part [of the mesh?] catches on things outside and is easily torn. It is better to sling a portable
+[individual?] mosquito net between trees or bicycles and sleep under it.
+
+## C14110577900 p.33, frame 1557: Ch.9 (cont.) — cooking pots; insects, snakes, tigers; drainage; Ch.10 marches — 80 km/day by bicycle
+
+```
+二、鍋ノ利用
+ 本作戰間各分隊毎ニ概ネ鍋一ヲ徴發シ自動車又ハ自轉
+ 車ニテ携行使用セルニ飯盒炊爨ヨリモ鍋炊爨ガ相當迅
+ 速ニシテ且薪ヲ節約シ得タリ
+三、百足、蚤、虱、南京虫、蟻ノ被害ハ殆ドナク螫刺傷二例アリタルモ輕
+ 症ニシテ切開ヲ要セズ漸時ニシテ治癒セリ蟻ノ種類ハ大小種々ナルモ
+ 毒性弱シ
+四、虎、象ノ被害ナク毒蛇咬傷狂犬病ハ一名モナシ
+五、雨期乾期ノ區別アルモ的確ナラズ宿營、露營ニ當リテハ排
+ 水溝ノ準備ヲ要ス但シ「スコール」ノ來襲ハ略々時間ハ一定ス
+六、小都會以上ニ於テハ排水溝ノ設備良ク[蚊][?]ノ來襲モ比
+ 較的少ク容易ニ舍營シ得ルモ便所ノ設備甚ダ不良ナリ
+   第十章 行 軍
+一、自轉車行軍ニ當リテハ一日最大八〇粁ヲ標準トスベク且日中一時
+                                  51
+```
+English: 2. Use of pots. During this operation each section requisitioned roughly one cooking pot and carried it on the lorry or a bicycle; pot cooking
+was considerably faster than mess-tin cooking and saved firewood.
+3. There was almost no harm from centipedes, fleas, lice, bedbugs or ants; there were two cases of stings, but they were light, needed no lancing and soon
+healed. Ants are of many kinds, large and small, but their venom is weak.
+4. No harm from tigers or elephants; not one case of venomous snakebite or rabies.
+5. There is a rainy and a dry season but the distinction is not sharp. In billets and bivouacs drainage ditches must be prepared; squalls, however, come
+at roughly fixed times.
+6. In small towns and larger, drainage is good and [mosquito?] attacks relatively few, so billeting is easy, but the latrines are very bad.
+Chapter 10. Marches. 1. On a bicycle march, 80 km a day should be the standard maximum; and a long halt of an hour...
+
+## C14110577900 p.34, frame 1558: Ch.10 (cont.) — halts 45/15; two lorries per battalion for sick; recovery party; no night bicycle marches; march formation
+
+```
+間餘大休止ヲナシ暑氣ノ状況ニ依リ四十五分行軍十五分休止ヲ可
+トシ特ニ徒歩行軍ニアリテハ三[?]十分休止ヲ可トス 自轉車故障皆
+無ナル状況ニ於テモ患者收容車トシテ大隊ニ自動貨車二輛ヲ準備
+スルヲ要ス
+而シテ自轉車ノ故障(パンク破損)ヲ考慮スルトキハ之ガ收容ノ爲
+大隊毎ニ將校ヲ長トスル收容隊ヲ設置スルノ要アリ
+二、夜行軍ノ可否
+ 熱度馬來地帶ノ程度ナラバ自轉車ノ行動ハナルベク晝間ニ實
+ 施シ夜間ハ充分睡眠セシムルヲ可トセン
+ 又夜間ハ道路良好ナル場合ニ於テモ疲勞甚ダシク急坂
+ 等アル場合ハ事故發生セシ例多シ
+三、行軍隊形
+(一)二列縱隊ヲ以テ道路兩側ヲ行軍スルハ機械化
+ 部隊等ノ運行ニ依リ不慮ノ危害ヲ受クルコト屢ナルヲ以テ一側
+```
+English: ...[a long halt of] over an hour at midday; depending on the heat, 45 minutes marching to 15 minutes halt is right, and on foot marches in
+particular a 30 [?]-minute halt. Even where there are no bicycle breakdowns at all, each battalion must have two lorries ready as ambulance (sick-collecting)
+vehicles; and allowing for bicycle breakdowns (punctures, damage), each battalion needs a recovery party under an officer to collect them.
+2. Night marches, yes or no. In heat of the Malayan degree, bicycle movement should as far as possible be done by day and the men allowed full sleep at
+night. At night, even on good roads, fatigue is severe, and where there are steep slopes there were many accidents.
+3. March formation. (1) Marching in two files along both sides of the road often leads to unexpected injury from the traffic of mechanised units etc., so
+on one side...
+
+## C14110577900 p.35, frame 1559: Ch.10 (cont.) — dress on bicycle marches; Ch.11 opinion on art.36 of "Observations on tropical operations" (artillery)
+
+```
+ヲ行進スルヲ可トス
+四、自轉車行軍時ノ服裝
+ 努メテ自轉車ニ縛著シ身體ニハ兵器彈藥及雜嚢(糧秣乙
+ ヲ入ル)水筒程度トシ負担量ニ依ル體力消耗ノ減少ヲ計ルヲ
+ 必要トセン
+   第十一章 熱帶地作戰所見第三十六條ニ對スル意見
+ 熱帶地作戰所見第三十六條「熱地ニ於ケル砲兵戰斗ハ直協戰
+ 斗ニ徹底スルヲ可トス」云々ノ件ハ今次馬來作戰第一線歩兵部隊
+ トシテノ見地ヨリ考フルニ砲兵對砲兵戰若クハ後方攪亂ヲ主トシ
+ 戰況漸ク膠着セントスルニ至リ初メテ直協火力ニ徹底スルガ自然ナ
+ ルベク又斯クスルヲ可トスベシ
+ 理 由
+ 即チ左ノ如キ理由ニヨリ砲兵ノ機ニ投ズル第一線直協ハ困難ナルノミ
+ ナラズ直協ヨリモ敵砲兵ノ制壓ヲ必要トスルコト多ケレバナリ
+                                  52
+```
+English: ...march on one side [of the road in single file?].
+4. Dress on bicycle marches. As much as possible should be tied to the bicycle; on the body only weapons, ammunition, haversack (holding the 乙 [reserve]
+ration) and water bottle, to reduce the physical exhaustion caused by the load.
+Chapter 11. Opinion on Article 36 of "Observations on operations in tropical areas" (熱帶地作戰所見). Article 36 says "in the tropics artillery combat should
+be thoroughly devoted to direct support [直協, direct co-operation with the infantry]". From the standpoint of a front-line infantry unit in this Malaya
+operation, [artillery] should mainly do counter-battery fire or disruption of the rear, and only when the fighting at last begins to bog down turn
+thoroughly to direct-support fire; that is natural and is what should be done.
+Reasons: for the following reasons, timely direct support of the front line by the artillery is hard, and moreover suppression of the enemy's artillery is
+more often needed than direct support.
+
+## C14110577900 p.36, frame 1560: Ch.11 (cont.) — reasons: front line hard to fix; inf-arty liaison hard in jungle; close combat favours us
+
+```
+イ、彼我第一線位置ノ確認困難
+ 熱地ハ概シテ護謨林「ジヤングル」等ニシテ觀測ハ極メテ困難加フ
+ ルニ皇軍ハ常ニ攻勢作戰ナルヲ以テ我ガ砲兵ガ射撃準備
+ ヲ終ラントスル頃ニ於テハ我ガ第一線部隊ハ或ハ包圍ニ或ハ迂
+ 回ト森林ヲ縫フテ一意前進シアリ斯ノ如キ状態ニ於テ直
+ 協戰斗ノ要件タル彼我第一線ノ確認ハ困難ナリ
+ロ、歩砲ノ連絡目標ノ受授困難
+ 森林「ジヤングル」内ニ在ル我ガ歩兵部隊ト本道ニ沿ヒ前進スル砲
+ 兵トノ緊密ナル連絡ハ困難ニシテ特ニ森林中ニ在ル目標ノ的
+ 確ナル受授ハ容易ナラズ從ツテ直協戰斗ハ戰況相當
+ 膠着スルニ非ラザル限リ實施シ難カルベシ
+ハ、近接戰斗ノ有利
+ 熱地ノ如ク森林多キ地帶ハ容易ニ近接シ得ルヲ以テ皇軍獨
+ 特ノ近接戰斗ニ有利ナリ之ニ反シテ敵第一線ハ火網組織
+```
+English: (a) Difficulty of fixing the positions of our own and the enemy front lines. The tropics are generally rubber estates, jungle and the like, and
+observation is extremely difficult; moreover the Imperial Army is always on the offensive, so by the time our artillery is finishing its preparation for
+fire, our front-line units are pressing on single-mindedly through the forest, enveloping or outflanking. In such conditions it is hard to fix the two
+front lines, which is the prerequisite for direct-support fighting.
+(b) Difficulty of infantry-artillery liaison and of passing targets. Close liaison between our infantry in the forest/jungle and the artillery advancing
+along the main road is difficult, and in particular accurately designating targets in the forest is not easy. So direct-support fighting will be hard to
+carry out unless the battle has bogged down considerably.
+(c) Advantage in close combat. Ground with as much forest as the tropics can easily be approached, which favours the Imperial Army's own speciality of
+close combat. The enemy front line, by contrast, [finds] organising a fire net...
+
+## C14110577900 p.37, frame 1561: Ch.11 (end) — infantry break the line without arty; Ch.12 combat — surprise, night fighting
+
+```
+ハ困難ナリ從ツテ强ヒテ我砲兵ノ直協ヲ待タズ歩兵自体ヲ以テ
+敵第一線ヲ突破シ得ルコト多シ
+   第十二章 戰 斗
+一、敵ヲ奇襲スルノ着意特ニ必要トス特ニ白兵ヲ用ヒテノ奇襲ハ効
+ 果大ナリ(夜間射撃スルハ絶對不可ナリ)「スコール」雷鳴濃霧等
+ 屢ニ利用シ價値大ナルコトアリ
+二、夜間戰斗ト之ガ對策
+イ、攻撃ノ爲ノ部隊ノ行動ト隊形
+ 敵ニ近接スルヤ努メテ道路ノ行進ヲ避ケ敵ヨリ通視困難ナ
+ ル地點ヲ選定前進ス
+ロ、密集セルモノ逐次疎開シ小部隊(通常一ケ分隊位)ヲ以テ
+ 敵ノ翼側若クハ背後ヨリ攻撃セシム地形ニ依リ差異アルモ主力
+ ヲ以テ敵退路方向ニ速カニ突入スルヲ要ス
+ハ、突入後ハ敵陣地ニ駐止スルコトナク速カニ前方ニ位置シ爾
+                                  53
+```
+English: ...is difficult. Therefore we can often break through the enemy front line with the infantry alone, without insisting on waiting for direct support
+from our artillery.
+Chapter 12. Combat. 1. The intention of surprising the enemy is especially necessary. Surprise with cold steel in particular is very effective (firing at
+night is absolutely forbidden). Squalls, thunder, thick fog and the like can often be used and are of great value.
+2. Night fighting and countermeasures. (a) Movement and formation of units for the attack: on nearing the enemy, avoid marching on the road as far as
+possible and advance choosing ground hard for the enemy to see. (b) Close-packed bodies deploy step by step; small detachments (usually about one section)
+attack the enemy's flank or rear. It varies with the ground, but the main body must quickly drive in toward the enemy's line of retreat. (c) After breaking
+in, do not halt in the enemy position but quickly take position ahead of it and thereafter...
+
+## C14110577900 p.38, frame 1562: Ch.12 (cont.) — wire, telephone lines; enemy SMG fire; British grenades; counter to British methods
+
+```
+後ノ突撃及逆襲ニ對處スルコト必要ナリ
+ニ、鐵條網ノ破壞ニ方リテハ綱等ヲ用ヒ我ガ方ニ引拔クヲ可ト
+ ス又路板等ヲ用フレバ超越可能ナリ
+ホ、陣地附近ニアル電話線ノ切斷ヲ迅速ニ行フヲ要ス
+三、[敵][?]自動小銃ノ射撃ハ「ジヤングル」内ニ於テハ目標ノ認識困難加
+ フルニ多クハ單獨ニテ行動スルヲ以テ命中不良ナリ又敵ハ好ンデ曳
+ 光彈ヲ使用スルモ天空ニ向フモノ多シ
+四、手榴彈
+ 英軍ノモノハ制式良好ニシテ投擲[?]アリ出撃ニ際シ稀ニ使用シ又
+ 我軍ノ隘路通過等ニ際シ使用セシコトアリ
+五、英軍戰斗法ニ對スル對策
+イ、夜襲ヲ可トシ裝塡ヲ禁ジ匍匐前進ヲ以テ近接シ一擧ニ白兵
+ 突入シ陣地後端マデ突進スルヲ要ス
+ロ、敵ノ準備セル砲撃ニ對シテハ先ヅ敵砲兵ヲ徹底的ニ制壓
+```
+English: ...thereafter [be ready to] deal with the [enemy's] assaults and counter-attacks.
+(d) In breaking wire entanglements, pulling them out towards our side with ropes etc. is best; with duckboards [路板] etc. they can also be crossed.
+(e) Telephone lines near the [enemy] position must be cut quickly.
+3. [Enemy] sub-machine-gun fire in the jungle is inaccurate, since targets are hard to make out and moreover [the gunners] mostly act singly. The enemy
+also likes to use tracer, but much of it goes up into the sky.
+4. Hand grenades. The British ones are of good pattern and [throwable?]; they were rarely used when [the enemy] sallied out, and sometimes used when our
+troops passed through defiles and the like.
+5. Countermeasures to British fighting methods. (a) Night attack is best: loading is forbidden, [the men] close by crawling and burst in with cold steel at
+one stroke, and must drive right through to the rear edge of the position. (b) Against prepared enemy artillery fire, first suppress the enemy artillery
+thoroughly...
+
+## C14110577900 p.39, frame 1563: Ch.12 (cont.) — shallow trenches; motorcycles to tow guns; bicycles x2.5 ammunition lift; bridges and pursuit
+
+```
+シ攻撃セザレバ往々兵ヲ恐怖セシメ奏功セザルコトアリ
+六、敵砲彈ニ對シテハ淺キ壕ト雖モ全ク壕ナキニ比スレバ損害減少
+ ニハ甚ダ効果アリ又壕ヲ利用スルモ上空ニ樹枝アル場合ハ時
+ トシテ砲彈炸裂シ不慮ノ損害ヲ受クルコトアルニ注意スルヲ要ス
+七、自轉車編成ニ依ル場合ノ火砲ノ牽引ハ必ズ自動二輪車ニ依
+ ラザレバ行動困難ナリ
+八、彈藥補充並携行ニ當リ(徒歩場合)常ニ自轉車ニ依リ搬
+ 送セバ約二倍半ノ搬送力アリ
+九、追撃時又ハ要点ニ向フ突撃時歩兵ニ有力ナル砲兵戰車ヲ
+ 續行セシメ逐次ノ抵抗ヲ一擧ニ撃破セバ戰斗ヲ迅速ニシ且戰
+ 果ヲ大ナラシムル爲重要ナル事項ナルモ十分体驗シタル如ク橋梁
+ ノ破壞ニヨリ歩兵ノミノ追撃又ハ突進トナリ逐次ノ抵抗ヲ一
+ 擧ニ突破スルコト困難ナリ故ニ小ナル橋梁ノ破壞ノ如キハ一氣
+ ニ架設シ砲兵戰車ヲ追及セシムル如ク特殊ノ器材ヲ工兵ニ携
+                                  54
+```
+English: ...and [only then] attack; otherwise the men are often frightened and [the attack] fails.
+6. Against enemy shellfire even a shallow trench greatly reduces casualties compared with no trench at all; but note that even in a trench, if there are
+branches overhead, shells sometimes burst in them and cause unexpected casualties.
+7. With a bicycle organisation, towing the guns is difficult unless done by motorcycle.
+8. In replenishing and carrying ammunition (when on foot), carrying it on bicycles throughout gives about two and a half times the carrying capacity.
+9. In pursuit, or in an assault on a key point, having strong artillery and tanks follow the infantry closely and smash successive resistance at one blow
+is important to speed the fighting and enlarge the results; but as we fully experienced, demolished bridges turned it into a pursuit or drive by infantry
+alone, and it was hard to break successive resistance at one stroke. So the engineers should carry special equipment so that small demolished bridges can
+be spanned at once and the artillery and tanks can catch up.
+
+## C14110577900 p.40, frame 1564: Ch.12 (end) — artillery OPs forward; air-ground radio for battalions (end of 11i lessons)
+
+```
+行セシムルヲ可トス
+一〇、砲兵ノ觀測所ノ第一線進出主義ヲ强調シアルモ徹底シアラズ
+ 爲ニ歩砲ノ協力緊密ヲ缺キ戰斗ノ進捗速カナラズ
+ 友軍砲兵ノタメ歩兵ノ前進ヲ妨害セラレタルコトアリ
+一一、第一線歩兵ト友軍飛行機トノ連絡ノ爲大隊ニ對空無線ヲ有ス
+ レバ極メテ有効ナラン
+ 熱地地方ニ於テハ飛行機ノ直接協同ハ必要缺クベカラザルモ
+ ノナリ
+(lower half of page blank)
+```
+English: 10. The principle that artillery observation posts go forward to the front line is stressed but not carried out thoroughly; so infantry-artillery
+co-operation lacked closeness and the fighting did not progress fast. There were cases where our infantry's advance was hindered by our own artillery.
+11. If battalions had air-ground radio for liaison between the front-line infantry and friendly aircraft it would be extremely effective. In tropical
+regions direct co-operation of aircraft is indispensable. [End of the 11th Infantry Regiment's lessons; lower half of page blank.]
+
+# C14110578000: 搜索第五聯隊 (5th Reconnaissance Regiment) lessons
+
+## C14110578000 p.1, frame 1565: section title — 搜索第五聯隊
+
+```
+搜索第五聯隊   (large outline characters)
+                                  55
+```
+English: 5th Reconnaissance Regiment (J_5RECON). Section title page. [Book page 55.]
+
+## C14110578000 p.2, frame 1566: contents
+
+```
+  目 次
+第一 緒 言
+第二 教訓事項
+ 一、英軍ノ戰法
+  1、防禦ノ要領
+  2、逆 襲
+  3、退[?]却[?]  (written over 「[?]襲」)
+ 二、對英戰斗法
+```
+English: Contents. 1. Introduction. 2. Lessons: (1) British methods of fighting — 1. method of defence; 2. counter-attack; 3. withdrawal [?] (word
+over-written); (2) methods of fighting the British.
+
+## C14110578000 p.3, frame 1567: introduction; British methods — defence based on demolitions and artillery fire zones
+
+```
+   第一 緒 言
+今次作戰ノ大部ハ所謂長隘路ノ戰斗ニシテ廣漠地及大兵
+ノ展開區域ヲ有スル地區ノ戰斗トハ稍々趣ヲ異ニスル所無シトセ
+ザルモ本作戰間部隊ノ得タル教訓ヲ述ベントス
+   第二 教訓事項
+一、英軍ノ戰法
+ 作戰間陣地保持ノ小逆襲ニ出デタル事二三ヲ見聞セルモ全
+ 面的ニ大規模ノ攻勢的動作ニ出タル事ナシ
+ 又其ノ火力特ニ砲兵火力ニ極度ニ依存シ射撃ハ蔑リ難キモア
+ リ
+1、防禦ノ要領
+イ、抵抗ノ主体ヲ道路及橋梁ノ破壞ニ置キ破壞點ノ前
+ 方ニ優勢ナル砲兵火制地帶ヲ設ケ我ノ該地帶前方ニ達ス
+ ルヤ急襲的火力ヲ指向ス
+                                  56
+```
+English: 1. Introduction. Most of this operation was fighting in a so-called long defile, and it cannot be denied that it differs somewhat in character
+from fighting in open country with room for large forces to deploy; nevertheless we set out the lessons the unit gained during the operation.
+2. Lessons. (1) British methods of fighting. During the operation we saw or heard of two or three small counter-attacks to hold positions, but [the enemy]
+never went over to offensive action on a large scale along the whole front. He relies extremely on his fire, especially artillery fire, and his fire is
+not to be despised.
+1. Method of defence. (a) He bases his resistance on demolition of roads and bridges, sets a zone of superior artillery fire in front of the demolition
+point, and when we reach the front of that zone directs sudden concentrated fire on it.
+
+## C14110578000 p.4, frame 1568: British defence (cont.) — fear of tanks; wire; men in trees (Jitra); flanking pillboxes; counter-attack
+
+```
+ロ、我ガ戰車ノ攻撃ヲ極度ニ恐怖シアルモノヽ如ク地雷、壕、道
+ 路ノ破壞等ハ執拗徹底的[ナリ][?] [illeg, faint]
+ハ、陣地ニハ數線ノ鉄條網ヲ設クルヲ例トス
+ニ、樹上ニ展望哨及陣地ノ守兵ヲ配備シアル事アリ
+ (「ジツトラ」[?]攻撃ニ方リテハ樹上ヨリ射撃セラレ相當ノ損害ヲ出セリ)
+ホ、陣地前凹地ニハ多クノ場合堅固ニ設備セラレタル(トーチカ掩
+ 蓋)側防火アリ
+ヘ、「ジトラ」[?]陣地ノ一例別紙要圖ノ如シ
+2、逆 襲
+(一)本作戰間敵ノ陣前逆襲ニハ遭遇セズ
+(二)要 領
+ 逆襲ハ陣内逆襲ニシテ砲彈ニ膚接シテ行フ事多ク我ガ前
+ 方約一〇〇米附近迄近接シ手榴彈、煙[幕][?]等ヲ投擲シ後退
+ 却スルヲ例トス
+```
+English: (b) He seems to fear our tank attacks extremely; mines, ditches, road demolitions and the like are persistent and thorough. (c) Positions usually
+have several lines of wire entanglement. (d) Observation posts and garrison troops are sometimes placed in trees (in the attack on Jitra [「ジツトラ」?] we
+were fired on from the trees and suffered considerable casualties). (e) In hollows in front of the position there is in most cases strongly built
+flanking fire (pillboxes with overhead cover). (f) An example of the Jitra [?] position is shown in the attached sketch [see p.13].
+2. Counter-attack. (1) During this operation we did not meet enemy counter-attacks in front of the position. (2) Method: the counter-attack is made inside
+the position, usually close behind [his own] shellfire; [the enemy] comes to about 100 m in front of us, throws hand grenades, smoke etc., and then
+usually withdraws.
+
+## C14110578000 p.5, frame 1569: counter-attack (cont.) — timing; withdrawal — no idea of holding to the last; night; demolitions
+
+```
+ 戰車ヲ伴フコトアリ
+(三)時 機
+イ、敵ノ第一線陣地ヲ奪取セル時機陣地保持ノ爲行フモノ
+ロ、敵主力ノ退却ノ機ニ之ガ掩護ノ爲行フモノ
+3、退 却
+(一)英軍ニハ[?]最後迄陣地ヲ死守スルノ觀念ナク退却ハ至當ナル
+ モノト思考シアルモノヽ如シ
+(二)時 機
+イ、飛行機ヲ恐レ夜暗ヲ利用スル事多シ
+ロ、晝間ニ於テモ我ガ挺入戰法等ニヨリ不意急襲ヲ受ケタル時ハ周章
+ 狼狽シテ退却ス
+(三)要 領
+イ、晝夜共橋梁道路ヲ破壞シ又砲撃ニ依リ我ガ前進ヲ阻止シ
+ 退却ス
+                                  57
+```
+English: ...sometimes with tanks. (3) Timing: (a) when [we] have taken the enemy's first-line position, made to hold the position; (b) when the enemy main
+body withdraws, made to cover it.
+3. Withdrawal. (1) The British seem to have no idea of holding a position to the death; they think withdrawal entirely proper. (2) Timing: (a) fearing
+aircraft, they often use the darkness; (b) even by day, when surprised by our infiltration tactics (挺入戰法) and the like, they withdraw in confusion.
+(3) Method: (a) by day and night alike they demolish bridges and roads, and stop our advance with artillery fire, and withdraw.
+
+## C14110578000 p.6, frame 1570: withdrawal (cont.); fighting the British — seize bridges before demolition; armoured raiding force
+
+```
+ロ、退却時第一線ハ必ズ[illeg]ヲ呈スルヲ例トス
+ハ、我ニ向ヒ一部逆襲スル事多シ
+ニ、夜間ハ通常信號彈ヲ上グ
+二、對英戰斗法
+ 敵ノ橋梁道路ノ破壞ニ先チ之ヲ占領確保シ爾後ノ進
+ 撃ヲ容易ナラシムルヲ第一義トス
+ 長キ隘路内ニ於テ特ニ然リ
+(一)之ガ爲夜間若クハ「ジヤングル」ヲ利用シ選拔セル小部隊ヲ挺進セシメ敵ノ
+ 橋梁守備兵ヲ奇襲シ之ヲ占領確保セシム
+(二)陣地堅固ニシテ右部隊ノ挺進至難ナル場合(又ハ橋梁道路既ニ破
+ 壞セラレタル場合)ニハ歩兵ヲシテ陣地ヲ攻撃セシメ(工兵ヲシテ橋梁ヲ
+ 補修セシメ)此ノ間後方ニ有力ナル機甲挺進隊ヲ控置シ歩兵ノ攻擊
+ 奏功後(工兵ノ補修完了後)迅速ニ敗敵ニ混ジ機甲部隊ヲ突
+ 進セシメ後方交通路上ノ要点ヲ確保セシムルヲ可トス
+```
+English: (b) On withdrawal the front line usually shows [illeg]. (c) Part [of the force] often counter-attacks towards us. (d) At night they usually fire
+signal flares.
+(2) Methods of fighting the British. The first principle is to seize and hold the enemy's bridges and roads before he demolishes them, and so make the
+further advance easy; this is especially so in a long defile. (1) For this, picked small detachments are pushed forward by night or through the jungle to
+surprise the enemy's bridge guards and seize and hold [the bridges]. (2) Where the position is strong and such a detachment can hardly get through (or
+where bridges and roads have already been demolished), the infantry attack the position (and the engineers repair the bridges), meanwhile a strong armoured
+raiding force (機甲挺進隊) is held back in the rear; when the infantry attack has succeeded (when the engineers have finished repairs), the armoured force
+is driven forward quickly, mingled with the beaten enemy, to secure key points on the line of communication behind.
+
+## C14110578000 p.7, frame 1571: example Changlun-Asun-Jitra; parachutists; organisation of an armoured thrust force
+
+```
+ (「チヤンルン」附近ヨリ「アースン」「ジツトラ」前進陣地突破戰例)
+(三)落下傘降下部隊ヲ使用シ得レバ有利ナリ
+2、機甲部隊ヲ以テ陣地ヲ突破シ敵中深ク突進スル場合ノ編成並
+ ニ戰法
+ (「チヤンルン」ヨリ「ジツトラ」ニ至ル間ハ本戰斗ニ依レリ)
+(一)編 成
+イ、戰車又ハ輕裝甲車(衝力、踏破力、火力裝備等戰車ヲ輕
+ 裝甲車ヨリ可トスルハ論ヲ俟タズ)最先頭ニ在リテ敵線ヲ突
+ 破シ突進スルヲ必要トス
+ロ、乘車工兵
+ 地雷ヲ排除シ又ハ機ニ先ンジ隘路橋梁等ノ爆破裝置ヲ
+ 排除ス
+ 現在ノ捜索聯隊ノ主体ハ前騎兵ニテ爆破ヲ知得シアリテ
+ 支障ナシ(「チヤンルン」附近戰斗ノ如シ)
+                                  58
+```
+English: (the example of breaking through the forward positions from near Changlun (「チヤンルン」) to Asun (「アースン」) and Jitra (「ジツトラ」)).
+(3) It would be advantageous if parachute troops could be used.
+2. Organisation and method when breaking through a position with an armoured force and thrusting deep into the enemy (the stretch from Changlun to Jitra
+was fought this way). (1) Organisation: (a) Tanks or light armoured cars (it goes without saying that tanks are better than light armoured cars in shock,
+cross-country ability, firepower etc.) must be at the very head, break through the enemy line and drive on. (b) Mounted engineers: remove mines, and
+remove demolition charges on defiles, bridges etc. before they are fired. The main body of the present reconnaissance regiment is former cavalry and knows
+demolition work, so there is no difficulty (as in the fighting near Changlun).
+
+## C14110578000 p.8, frame 1572: organisation (cont.) — tanks are blind and deaf; mounted guns; radio; order of march
+
+```
+ハ、徒歩戰斗能力アル乘車部隊
+ 捜索聯隊ノ乘車中隊
+ 歩兵ナラバ適宜乘車跟隨セシム
+ 戰車輕裝甲車ハ盲目ニシテ「ツンボ」ナリ
+ 之ヲ支援推進セシムルモノハ徒歩戰能力アルモノニシテ然モ機ニ
+ 應ジ戰車輕裝甲車ト一体トナリテ戰斗シ得ル速力ヲ有スル
+ 事必要ナリ
+ニ、乘車砲兵
+ 敵ノ抵抗頑强ナル場合等ニ必要トス
+ホ、無 線
+ 後方通信長距離ナルモノヲ可トス
+(二)行進順序
+イ、戰車又ハ輕裝甲車ノ主力
+ (乘車セル徒歩戰部隊約一小隊ヲ屬ス)
+```
+English: (c) Mounted troops able to fight on foot: the reconnaissance regiment's mounted (lorried) company; if infantry, have them follow suitably in
+vehicles. Tanks and light armoured cars are blind and deaf (「ツンボ」). Those who support them and push them forward must be able to fight on foot and must
+have the speed to fight as one with the tanks and armoured cars as occasion demands. (d) Mounted (motorised) artillery: needed where enemy resistance is
+stubborn etc. (e) Radio: long range to the rear is preferable.
+(2) Order of march: (a) main body of the tanks or light armoured cars (with about one platoon of lorried foot-fighting troops attached);
+
+## C14110578000 p.9, frame 1573: order of march (cont.); points in the thrust — abandon stalled vehicles; don't stop to return fire
+
+```
+ロ、工兵(兵力大ナレバ小數ニ止メ主力ハ後方ニ位置セシム)
+ハ、砲兵
+ニ、搜索聯隊ノ一般中隊又ハ乘車歩兵
+ホ、乘車セシメタル無線ノ段列、行李
+ヘ、戰車又ハ輕裝甲車ノ一部(後方警戒)
+(三)突進上ノ注意
+イ、損害ヲ顧ミズ全員旺盛ナル氣力ヲ以テ突進
+ロ、[一][?]車進マザレバ[一][?]車捨テ二車進マザレバ二車ヲ捨テ乘越(踏越)
+ ヘ橋梁道路ノ破壞等ノ爲全車進ミ得ザル障碍迄突
+ 進ス
+ハ、敵陣地又ハ敵ノ集結地域ヲ突破前進スルニ方リテハ側射背
+ 射ヲ受クルモ裝甲ナキ一般乘車中隊モ之ニ應戰スルコトナク敵
+ ノ退却シ得ザル陣地ノ後端又ハ  地障迄全車突進シタ
+ ル後料理ヲ始ムルヲ要ス
+                                  59
+```
+English: (b) engineers (if strong, keep only a few [forward] and the main body to the rear); (c) artillery; (d) the reconnaissance regiment's ordinary
+companies or lorried infantry; (e) the radio echelon and baggage, in vehicles; (f) part of the tanks or light armoured cars (rear guard).
+(3) Points in the thrust: (a) Drive on with full spirit, regardless of losses. (b) If one vehicle cannot go on, abandon it; if two cannot, abandon two;
+pass over (overrun) and drive on until an obstacle, such as a demolished bridge or road, that no vehicle can pass. (c) When driving through an enemy
+position or concentration area, even the unarmoured ordinary lorried companies must not stop to return the flanking and rear fire they receive, but
+must drive on with all vehicles to the rear edge of the position, or an obstacle, where the enemy cannot withdraw, and only then begin to "cook" [料理,
+i.e. deal with] him.
+
+## C14110578000 p.10, frame 1574: Asun — 1 killed 4 wounded, whole mechanised force destroyed; bicycle scouts ahead of tanks; night attack v British
+
+```
+「アースン」附近敵陣地並ニ敵ノ機械化大部隊ノ集結地突
+破間斜射側射背射ヲ受ケシモ損害僅カニ戰死一負
+傷四ニ過ギズシテ敵ノ機械化大部隊ヲ全部潰滅鹵
+獲セリ
+ニ、敵ノ必ラズ道路橋梁等ヲ破壞シ豫メ火力配置シアルヲ豫想
+ セル場合ハ戰車輕裝甲車ノ前方ニ自轉車小部隊ヲ前進セシメ
+ 偵察セシムルヲ可トス
+[ホ][?]、自轉車小隊ハ平常自動貨車ニ搭載シ体力ヲ保持シ機ニ應
+ ジ戰車裝甲車ノ速力ニ應ズル能力ヲ出サシムルヲ可トス
+ (又代制[?]トスルモ可)
+三、英軍ニ對シテハ夜間攻撃ヲ行フヲ有利トス
+ 文明國兵並ニ文明國人ノ指揮スル土民兵共ニ夜間戰斗ノ訓練不
+ 充分ニシテ白兵戰未熟ナリ其ノ反面火力裝備ハ優秀ニシテ之ニヨル
+ 戰斗ハ極メテ頑强ナリ
+```
+English: While breaking through the enemy position near Asun and the assembly area of a large enemy mechanised force, [we] took oblique, flanking and
+rear fire, but our losses were only 1 killed and 4 wounded, and the large enemy mechanised force was entirely destroyed or captured.
+(d) Where it is expected that the enemy will certainly have demolished roads and bridges and laid out his fire in advance, a small bicycle party should
+be sent ahead of the tanks and light armoured cars to reconnoitre. (e [?]) The bicycle platoon should normally ride on lorries to keep its strength, so
+that it can, when the moment comes, match the speed of the tanks and armoured cars (or take turns [?]).
+3. Against the British, night attack pays. Both the soldiers of civilised nations and the native troops led by civilised men are insufficiently trained
+in night fighting and unskilled at cold steel. On the other hand their fire equipment is excellent and fighting that relies on it is extremely stubborn.
+
+## C14110578000 p.11, frame 1575: night attacks — 100 men break three border lines; Jitra; jungle/swamp flanking at Sadao; smoke
+
+```
+夜間戰斗ハ英軍ニ對シテハ小數ノ兵力ヲ以テヨリ大ナル効果ヲ收ムルヲ
+體驗セリ
+最モ堅固ナルベシト豫想セラレタル國境陣地三線ヲ捜索聯
+隊僅ク百餘名ノ兵力ヲ以テ極メテ容易ニ突破シ得タルガ如キ
+又「ジツトラ」ノ堅陣ノ要點ヲ奪取シ瓦解ノ原因ヲ作爲セルガ
+如キ是皆夜襲ニヨレルナリ
+四、「ジヤングル」又ハ濕地帶等ヲ通過シ敵ノ側背進出ニ努ムベシ
+ 泰國内「サダオ」ニ進入セル英機械部隊ノ攻撃ニ於テハ正面ニ裝甲
+ 車中隊ヲ進ムルト共ニ本道兩側「ジヤングル」ノ通過困難ナル地區
+ ニ一般中隊ヲ進メタリ
+ 又「ジツトラ」陣地ノ前進陣地タル「チヤ[?]パ[?]ヤング」[?]陣地攻撃ニ於テ
+ 之ヲ[有?]ラ[?]スル濕地帶ニ一般中隊ヲ進メ効果ヲ收メタルガ如シ
+五、煙ヲ使用セバ偉大ナル効果ヲ收ムル事アリ
+ 「ジツトラ」陣地ノ攻撃ニ於テ某小隊ガ發煙筒ヲ投擲シテ突
+                                  60
+```
+English: We have found that against the British, night fighting gains greater results with fewer troops. The breaking of three lines of border positions,
+expected to be the strongest, by the reconnaissance regiment with only some 100 men, very easily; and the seizing of key points of the strong Jitra
+position, which caused its collapse — these were all done by night attack.
+4. Try to reach the enemy's flank and rear by passing through jungle or swamp. In the attack on the British mechanised force that had entered Sadao
+(「サダオ」) in Thailand, the armoured-car company was sent forward on the front while the ordinary companies went through the hard-going jungle either side
+of the main road. Again, in the attack on the 「チヤ[?]パ[?]ヤング」[?] position, a forward position of Jitra, the ordinary companies were sent through the
+swamp [around?] it, with effect.
+5. Smoke can have great effect. In the attack on the Jitra position a certain platoon threw smoke candles and charged in...
+
+## C14110578000 p.12, frame 1576: smoke (end) — enemy mistook smoke for gas
+
+```
+入セルニ敵ハ瓦斯ト誤認シ裝面シテ退却セル例アリ
+文明國軍ノ取リ越苦勞ニヨルモノニシテ一興ニ價ス
+(rest of page blank)
+```
+English: ...and the enemy, mistaking it for gas, put on respirators and withdrew. This comes from the needless worrying of a civilised army, and is worth a
+smile.
+
+## C14110578000 p.13, frame 1577: sketch — the Jitra position (core near the main road only)
+
+Printed sketch (the attached 別紙要圖 of p.4, item ヘ), north at top; title written right-to-left. Labels as written:
+```
+「ジツトラ」[?]陣地   (title; 4th kana faint, read ラ[?])
+(本道附近ノ核心部ノミヲ示ス)
+至ナ[?]パチヤング   (road leaving top edge, northwards)
+ゴム林 (×3, rubber estates N and E and S of the line)
+大濕地帶          (large swamp zone, W half, across the front)
+砲兵火制地帶       (artillery fire-control zone, cross-hatched band across the front and up the road)
+對戰車地雷         (dotted line, E of road in front of the line)
+對戰車壕(三角斷面)   (heavy line, W and E of road: anti-tank ditch, triangular section)
+✕                (on the road at the ditch line: demolition point / bridge)
+トーチカ (×3: W flank, centre, E flank, each with wire zigzags 鐵條網)
+僞裝シ稻作トナシアリ  (pointer to hatched oval at E end of the ditch: [pillbox?] camouflaged as a rice field)
+「ジツトラ」        (hatched village/town on the road behind the line)
+至海岸            (track leaving W)
+至アロスター        (road leaving bottom edge: to Alor Star)
+砲兵 symbols (×4, in oval emplacements W, SE, S and S of Jitra, each with "?") with lines of fire converging on the
+fire zone at the road; infantry symbols (pairs) in the rubber behind the line; streams with arrows running W.
+Frame stamp 1577; JACAR footer.
+```
+English: Sketch of the Jitra position (showing only the core near the main road). The trunk road runs N-S (north to 「ナ[?]パチヤング」, unidentified; south
+to Alor Star). Across the front: a large swamp on the west, an anti-tank ditch of triangular section either side of the road, anti-tank mines east of the
+road, a demolition point on the road, and a cross-hatched "artillery fire-control zone" covering the approach and the road northwards. Three pillboxes with
+wire on the flanks and centre; one position "camouflaged as rice cultivation". Four artillery positions (marked "?", i.e. positions estimated) behind,
+their lines of fire converging on the road. Jitra village behind the line; track west to the coast. Matches the text: defence based on demolitions in front
+of a prepared artillery fire zone (p.3), several lines of wire, flanking pillboxes in hollows (p.4).
+
+# C14110578100: 野砲兵第五聯隊 (5th Field Artillery Regiment) lessons
+
+## C14110578100 p.1, frame 1578: section title — 野砲兵第五聯隊
+
+```
+野砲兵第五聯隊   (large outline characters)
+                                  62
+```
+English: 5th Field Artillery Regiment (J_5FA). Section title page. [Book page 62.]
+
+## C14110578100 p.2, frame 1579: contents (1)
+
+```
+   目 次
+一、作戰地ノ地形及敵ノ採リタル作戰要領
+二、作戰ノ經驗ニ基ク砲兵ノ編成裝備
+三、馬來作戰ニ於ケル砲兵ノ運用
+四、大ナル自動車部隊ノ行軍特ニ其[?]ノ交通統制[?]ニ就テ
+五、偵察及連絡特ニ歩砲ノ連絡
+六、戰 斗
+ 1、歩砲ノ協同
+ 2、陣地攻擊
+ 3、追擊及追擊ヨリ陣地攻擊ヘ移行スル場合ノ戰斗
+ 4、渡河攻擊
+ 5、對砲兵戰、交通遮斷、前進阻止及森林ノ擾亂射擊
+ 6、重要港灣施設ニ對スル威嚇射擊及要塞設備ニ對スル
+  背面ヨリスル砲擊ノ効果
+```
+English: Contents. 1. Terrain of the theatre and the enemy's method of operations. 2. Artillery organisation and equipment based on the experience of
+the operation. 3. Employment of artillery in the Malaya operation. 4. Marches of large motor units, especially [their] traffic control [?]. 5.
+Reconnaissance and liaison, especially infantry-artillery liaison. 6. Combat: (1) infantry-artillery co-operation; (2) attack on a position; (3) pursuit,
+and fighting when passing from pursuit to attack on a position; (4) attack across a river; (5) counter-battery fire, interdiction of communications,
+stopping [enemy] advance, and harassing fire into forest; (6) effect of intimidating fire on important harbour installations, and of fire from the rear on
+fortress installations.
+
+## C14110578100 p.3, frame 1580: contents (2)
+
+```
+ 7、觀測特ニ射擊觀測ニ就テ
+七、通 信
+八、工事ノ價値[?]ニ就テ
+九、兵 器
+十、給 養
+十一、衛 生
+(rest of page blank)                  63
+```
+English: (6.7) Observation, especially fire observation. 7. Signals. 8. The value [?] of field works. 9. Weapons. 10. Rations. 11. Medical.

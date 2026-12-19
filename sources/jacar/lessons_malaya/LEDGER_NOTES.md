@@ -152,3 +152,69 @@ All status **hypothesis**. 21i and 11i largely confirm chunk 1; new material is 
   requisitioned cloth used for bandages (jacar:C14110577900@1542)."
 - Demolitions and route denial: "British let fuel oil down streams and fired it with incendiaries to catch men in culverts; road mines and trench booby traps
   common (jacar:C14110577800@1523-1524)."
+
+# Chunk 3 (C14110577900 pp.23-40, 11i Ch.6-12; C14110578000 5th Recon Regt, complete; C14110578100 pp.1-3, 5FA title and contents)
+
+## R-BRG-1 (bridge demolition v repair race) — strong support, and a mobility split
+"11i: demolished bridges are 'the greatest obstacle' to mounted units and cannot in practice be prevented, so mounted units must expect them; infantry
+cross by hasty bridging and push on by bicycle; heavy weapons kept up only by dismantling guns and pushing/carrying motorcycles across — by this method
+11i's heavy weapons passed 'many demolished bridges' without falling behind (jacar:C14110577900@1546-1548). But artillery and tanks could not follow:
+demolitions turned pursuit into infantry-only pursuit, so successive resistance could not be broken at a blow; engineers need gap-crossing kit for small
+bridges (jacar:C14110577900@1563-1564). 5Recon: the British base the whole defence on road/bridge demolitions fronted by a prepared artillery fire zone
+(jacar:C14110578000@1567, sketch @1577); first principle is to seize bridges before they are blown, by picked parties at night or through jungle
+(jacar:C14110578000@1570)." Suggest: at a demolished gap, J infantry/bicycle elements cross with a small delay; J guns (other than regimental guns with
+motorcycles), tanks and lorries wait for the repair. A J 'bridge-seizure' action (night/jungle party) that, if it succeeds, cancels the demolition.
+
+## R-CBT-2 (J tanks v C AT) and a possible R-ARM-1 (armoured thrust)
+"5Recon: armoured thrust organisation used Changlun-Asun-Jitra: tanks (better than light armoured cars) leading, mounted engineers to lift mines and
+charges, lorried foot troops (tanks 'blind and deaf' without them), motorised guns, long-range radio; abandon stalled vehicles; drive through flanking
+fire to the rear edge of the position before engaging (jacar:C14110578000@1571-1573). At Asun this cost 1 killed and 4 wounded and destroyed or captured
+the whole enemy mechanised force (jacar:C14110578000@1574). The British feared J tanks: mines, ditches, demolitions 'persistent and thorough'
+(jacar:C14110578000@1568)." Suggest R-ARM-1 (hypothesis): a J tank+lorried-infantry column attacking a C force caught on the road (not dug in, no AT
+ditch/demolition in front) gets a large break bonus and very low own losses; it stops at the first unrepaired demolition.
+
+## New rule proposal R-NIGHT-1 (J night attack bonus) — further support
+"11i: surprise with cold steel very effective, no firing at night; use squalls, thunder, fog; section-sized parties hit the flanks and rear while the
+main body drives for the line of retreat (jacar:C14110577900@1561-1562). Best counter to British methods: night attack, rifles unloaded, crawl close,
+rush to the rear edge (jacar:C14110577900@1562). 5Recon: British and Indian troops poorly trained for night fighting and cold steel; about 100 men of
+5Recon broke three lines of border positions at night, and Jitra's key points were taken by night attack (jacar:C14110578000@1574-1575)."
+
+## R-ARTY-1 (artillery output) and J artillery role
+"11i opinion against art.36 of 'Observations on tropical operations': in rubber and jungle the front lines could not be fixed and inf-arty liaison and
+target hand-over were hard, so J artillery direct support was rarely timely; artillery should do counter-battery and rear disruption, turning to direct
+support only when the fight bogs down; infantry often broke the line without it (jacar:C14110577900@1559-1561). Prepared British artillery must be
+suppressed before attacking or the men are frightened and the attack fails (jacar:C14110577900@1562-1563). OPs not pushed forward; own artillery
+sometimes hindered the infantry (jacar:C14110577900@1564). Shallow trenches greatly cut shell losses; tree bursts (jacar:C14110577900@1563)."
+Suggest: J artillery in a meeting/hasty attack contributes counter-battery (reducing C artillery effect) rather than a direct attack modifier; the
+direct-support modifier applies only in a deliberate attack (a position held 2+ turns).
+
+## R-FOG-1 / R-CUT-1 (envelopment through jungle)
+"11i: against an enemy whose defence is weighted on the road, a detour through the jungle about 100 m off the road usually reaches his flank and rear
+undetected; jungle near roads is thick but ~100 m in it is relatively open; bamboo needs a cutting party (jacar:C14110577900@1549-1551). 5Recon: at
+Sadao and at a Jitra forward position companies went through jungle or swamp on both flanks (jacar:C14110578000@1575)." Supports: short hooks through
+off-road zones adjacent to the road are cheap; the cost rises for swamp and bamboo.
+
+## R-CBT-1 / R-VIC-1 (British defence and withdrawal as seen)
+"5Recon: only 2-3 small counter-attacks seen, never a large offensive; counter-attacks are inside the position, close behind own shellfire, to ~100 m,
+with grenades and smoke, sometimes with tanks (jacar:C14110578000@1567-1569). The British have no idea of holding to the death; withdraw at night
+(fear of aircraft) or in confusion when infiltrated, covering with demolitions and artillery (jacar:C14110578000@1569-1570). Smoke taken for gas at
+Jitra: British put on respirators and withdrew (jacar:C14110578000@1575-1576). 11i: British SMG fire inaccurate in jungle, tracer high
+(jacar:C14110577900@1562)." Supports C 'withdraw on threat to rear' behaviour and a night-withdrawal default.
+
+## R-WEAR-1 (fatigue and sickness) — J side
+"11i: bicycle march max 80 km/day, 45 min ride/15 min halt and 1 h+ midday halt; night bicycle marches cause severe fatigue and accidents
+(jacar:C14110577900@1557-1558). No harm from tigers, snakes, rabies; insects negligible (jacar:C14110577900@1557). Few lost appetite
+(jacar:C14110577900@1555)." Suggest: J bicycle infantry move cap 80 km per day turn; moving at night costs fatigue.
+
+## logistics-evidence.md
+- Lift and vehicles: "11i: regimental gun company needs 7 motorcycles (2 for cdr/obs, 2 to tow the guns, 2 for ammunition carts, 1 spare) and bicycles
+  for every man (jacar:C14110577900@1547); 2 lorries per battalion as sick-collecting vehicles plus an officer-led bicycle recovery party
+  (jacar:C14110577900@1558); last vehicle as recovery vehicle; drivers taken across demolitions to drive requisitioned lorries on the far bank
+  (jacar:C14110577900@1548-1549). Bicycles give about 2.5x the ammunition-carrying capacity of men on foot (jacar:C14110577900@1563). Folding rail
+  trolleys taken near Segamat used over several km of track (jacar:C14110577900@1549)."
+- Tonnages and daily consumption / local supply: "11i: local procurement met shortfalls: vegetables from Chinese settlements, pigs 10 to 50-60 per
+  Chinese house, cattle in herds of 20-30, goats, chickens 5-30 per house, rice stocks and many rice merchants in towns; streams in rubber gave potable
+  water unfiltered (jacar:C14110577900@1552-1555). Section-requisitioned cooking pots faster than mess tins and saved firewood
+  (jacar:C14110577900@1557)." Supports R-SUP-1: J ration needs partly met by forage in populated areas (towns, Chinese settlements), not in jungle.
+- Distances and turnaround: "bicycle march standard maximum 80 km/day (jacar:C14110577900@1557)."
+- Demolitions and route denial: see R-BRG-1 above; Jitra sketch: AT ditch, AT mines, road demolition, artillery fire zone (jacar:C14110578000@1577).
