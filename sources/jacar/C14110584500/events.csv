@@ -1,0 +1,68 @@
+date,time,place,type,detail_en,quantities,page,conf
+1942-01-01,09:30,Strait of Malacca,air_attack,Three Netherlands-Indies heavy bombers overfly then attack flotilla; all boats fire; one claimed shot down; others leave; no damage,3 enemy bombers; 1 claimed shot down; own losses nil,1320,high (claim unverified)
+1942-01-01,22:00,Melintang,contact,II Bn (advance guard) exchanged fire with a few enemy on landing; heavy rifle fire heard,few enemy,1321,med
+1942-01-01,23:00-23:30,Melintang,landing,Company lands from jetty after Regt HQ; all ashore in 30 min without incident,67 all ranks; 5 men left aboard as baggage guard,1326,high
+1942-01-02,08:00,Melintang,enemy_observed,Distant gunfire heard frequently (Kampar front),,1327,med
+1942-01-02,(day),Melintang,rest_fatigue,Weapons and clothing maintenance while waiting,,1327,high
+1942-01-02,18:00-20:00,Melintang,supply,Whole company unloads ammunition and rations from command boat 'Violet' (2 h),67 men,1329,high
+1942-01-02,21:35,Melintang,supply,As many bicycles as possible to be requisitioned for the march,,1329,high
+1942-01-01,(evening),'Sendaraka'[?] NE of Melintang,attack,6th Coy (II Bn) after landing defeats ~200 enemy with MGs en route (Detachment order claim),enemy ~200 with MGs,1330,med (claim)
+1942-01-03,03:00-06:00,Telok Anson,rest_fatigue,Long halt (大休止) in assigned house after night march,3 h,1332,high
+1942-01-03,06:00,~8 km SE of Telok Anson,enemy_observed,Enemy of unknown strength holding stream line; Guards Yoshida Bn attacking (order No.6),,1332,high
+1942-01-03,06:00 onward,Telok Anson–Ayer Kuning road,supply,Foot company falls far behind mobile units; men requisition bicycles individually on the march,,1333,high
+1942-01-03,08:00,road,ration,Breakfast on the road,,1333,high
+1942-01-03,~08:15,~8 km SE of Telok Anson,enemy_observed,Enemy facing Guards Yoshida Bn begins withdrawing (order No.7: 30 min before 08:45); Kampar position abandoned night 2/3 Jan,,1334,high
+1942-01-03,morning,Telok Anson–Changkat Jong road,capture,Abandoned enemy weapons and ammunition scattered all along the road,quantity unspecified ('many'),1335,high
+1942-01-03,12:50,road SE of Telok Anson,enemy_observed,Intelligence received per sketch map (1) (not in file); gunfire close and frequent,,1335,high
+1942-01-03,(afternoon),~1.5 km ahead of 12-km point SE of Telok Anson,bridge_destroyed,Bridge over watercourse found demolished,,1336,high
+1942-01-03,(~13:30)-16:00,same,bridge_repaired,Whole company (less lookouts and cooks) gathers bridging materials; collection complete 16:00 (actual bridging not described),~60 men; ~2.5 h,1336,high
+1942-01-03,18:00+,demolished bridge,river_crossing,Company crosses on foot beside broken bridge; bicycles (with kit on) carried across by 2nd Pl,1 company + bicycles,1337,high
+1942-01-03,~18:30-dusk,rubber either side of main road ~1.5 km past bridge,shelled,Enemy mortar position on Batanboyan Hill shells company heavily; advance stalls,many rounds; no casualties recorded,1338,high
+1942-01-03,(dusk),same,rest_fatigue,Violent squall; company waits soaked in rain under fire until dark,,1338,high
+1942-01-03,23:40,'Batanboyan' Hill,night_attack,Silent night approach ~2 km + hill climb in moonlight; wire cut; surprise assault; enemy ~40-50 flee without resisting; hill taken,own: 67 all ranks; 0 casualties; enemy ~40-50 fled (no count of killed/prisoners),1339,high
+1942-01-04,(morning),'Batanboyan' Hill,rest_fatigue,No sleep since previous night and no food; all fatigued but morale high,,1341,high
+1942-01-04,(morning),'Batanboyan' Hill,ration,Men eat in turns after bicycles brought up (first meal since lunch 3 Jan),,1341,high
+1942-01-03,12:50,Kampar–Sungkai area,enemy_observed,Situation map: enemy motor column moving S from Bidor 11:10; 'considerable number of MA' at Sungkai; Japanese 5th Div columns at Kampar 11:30 and S of Tapah 12:40,,1340,med
+1942-01-04,08:40,Batanboyan Hill–Changkat Jong,supply,Whole company becomes bicycle unit using bicycles requisitioned on the march (in ~30 h since landing),67 men,1343,high
+1942-01-04,dawn,Changkat Jong area,bridge_destroyed,Enemy 'thoroughly demolished' bridges and withdrew at dawn (order No.12),,1344,high
+1942-01-04,13:20,S of Kg Ayer Kuning,enemy_observed,Cross-country route abandoned: swamp too slow to cross; detour by main road,,1345,high
+1942-01-04,afternoon,Bidor,contact,Link-up at Bidor between overland 5th Div force and seaborne Watanabe Detachment,,1345,high
+1942-01-04,13:20-17:50,Bidor–Sungkai road,bridge_destroyed,All bridges on route demolished; bicycle unit not hindered (carried/waded),all bridges,1345,high
+1942-01-04,afternoon,Bidor–Sungkai,rest_fatigue,Bicycle breakdowns: stragglers collected by 2nd Pl (Sgt-Maj Furumoto) which arrived late,,1345,high
+1942-01-04,17:50+,Sungkai,shelled,Enemy close S of Sungkai shells town intermittently; shells burst all over the town,,1345,high
+1942-01-04,(evening),Sungkai S bridge,bridge_destroyed,Road bridge S side of Sungkai demolished,,1346,high
+1942-01-04,(evening),Sungkai S,capture,Enemy pillbox 50-60 m S of bridge outflanked (1.5 km via rubber) and occupied; already abandoned,1 pillbox,1346,high
+1942-01-04,(evening),Sungkai River,bridge_destroyed,Railway bridge over Sungkai R. freshly blown and cut in middle; still passable on foot,,1346,high
+1942-01-04,(night),Sungkai,shelled,Intermittent shelling of Sungkai; strict blackout in billets,,1346,high
+1942-01-03,16:00-23:40,Telok Anson–Changkat Jong,enemy_observed,Map 1347: enemy at Batanboyan ~20 with some Bren ('Czech') LMGs + mortar; at Changkat Jong ~60 with MG/LG and 2 mortars; N flank ~200 with 2 mortars + MG/LG,~20 / ~60 / ~200,1347,med (symbols partly undeciphered)
+1942-01-04,~21:00,S of Sungkai,enemy_observed,Enemy blocking S of Sungkai withdrew south ~21:00 (order No.13),,1348,high
+1942-01-05,late 4/5 Jan,Sungkai,shelled,Enemy shelling of Sungkai ceased late on night of 4/5 Jan,,1349,high
+1942-01-05,(afternoon),1.5 km SE of Sungkai,ration,Lunch eaten during halt; next day's morning and midday meals prepared,,1350,high
+1942-01-05,20:30[?],~8 km S of Sungkai,enemy_observed,Enemy of unknown strength in position ~8 km S of Sungkai; artillery near junction ~10 km S; 42nd Inf (Ando) to attack at dawn 6 Jan,,1350,high
+1942-01-06,08:00-14:00[?],bridge 2 km S of Sungkai,bridge_repaired,Company (less lookouts) collects bridging material and carries it to engineers' bridge site; finished ~14:00[?],~60 men; ~5-6 h,1352-1353,high
+1942-01-06,by ~17:00,bridge S of Sungkai,bridge_repaired,Demolished bridge in rear repaired; vehicle units arrive in succession,,1353,high
+1942-01-06,14:40,S of Sungkai,supply,Company relieved as regimental Colour Company (軍旗中隊) and returned to I Bn,,1353,high
+1942-01-06,18:50,S of Sungkai,casualty,6 men wounded at Jitra and Alor Star (Dec 1941) return from hospital,6 returned,1353,high
+1942-01-06,23:00,S of Sungkai,supply,Lt Matsushima Masaji takes over as acting company commander (daily order 18:30); strength 74,74 all ranks,1354,high
+1942-01-07,01:00,2.5 km S of Sungkai,supply,Colour-escort party Cpl Ito + 12 rejoins after vehicle move with Army HQ from Taiping,+13 men,1354-1355,high
+1942-01-07,02:30-dawn,2.5 km S of Sungkai,shelled,Enemy shelling around billets all night; company disperses into rubber and digs in (1 lookout per platoon left); stops at dawn; no casualties,0 casualties,1355,high
+1942-01-07,02:30-dawn,2.5 km S of Sungkai,rest_fatigue,Night spent in slit trenches under shellfire,,1355,high
+1942-01-07,08:00,S of Sungkai,supply,Gas-mask inspection: 3 defective (surf at Singora landing / squalls),3 defective,1356,high
+1942-01-07,11:20,S of Sungkai,supply,Returned hospital cases raise strength; company reorganised from 2 platoons to 3; Pte Sori[?] + 4 rejoin from vehicle party,+5 men,1356,high
+1942-01-07,12:30,S of Sungkai,casualty,1 Pte 1st Cl hospitalised (condyloma); 2 sick men (Hatada Hiroshi; Aizawa Sadao) assigned to baggage guard travelling by vehicle,1 evacuated sick; 2 non-effective,1356-1357,high
+1942-01-07,14:20-16:50,Sungkai–Trolak road,capture,Many abandoned enemy weapons lorries tanks and ammunition strewn along road (Slim River débâcle aftermath),'many',1357,high
+1942-01-07,(as of),S of Sungkai,casualty,Company organisation table: roll 146; present 91; absent 55 = hospitalised 32 + detached/other duties 23 (Regt HQ 2; Bn HQ 3; mortar pl 5; motorcycle pl 1; driver's mate 1; NCO candidates 5; pay-chest guard 2; materials guard 1; escort of remains 1; other 2),present 91: HQ 12 / 1st Pl 28 / 2nd Pl 25 / 3rd Pl 26,1360-1361,high (totals); names not transcribed
+1942-01-07,(march),Trolak–Slim,casualty,Pte 1st Cl Kitao unable to ride bicycle due to beriberi; sent by battalion-gun lorry,1 sick (beriberi),1362,high
+1942-01-07,17:30-04:30 (8 Jan),Trolak–Slim,rest_fatigue,All-night bicycle march in rain then moonless dark ('groping'); ~20 km in 11 h; no sleep,strength 88,1362,high
+1942-01-08,~04:30,Slim,ration,Lunch and supper cooked in dark under light discipline; breakfast eaten,,1362,high
+1942-01-08,10:50-15:20,500 m ahead on Slim–Tanjong Malim road,bridge_destroyed,Bridge demolished; company waits in rubber ~4.5 h for repair (by engineers) and cooks meals to next breakfast,wait 4 h 30 min,1363,high
+1942-01-08,15:20-17:40,Slim–Tanjong Malim,bridge_destroyed,Bridges 'thoroughly' demolished all along; progress very slow waiting for repairs,,1363,high
+1942-01-08,04:30,Slim,enemy_observed,Bn order 71: per prisoners the enemy destroyed at Slim by 42nd Inf was ~1 division; no large enemy N of Kuala Lumpur,~1 division (claim),1364,high
+1942-01-08,from 04:30,N Slim bridge,supply,3rd Pl left to secure bridge on N side of Slim (withdrawal time to be ordered),1 platoon,1363-1364,high
+1942-01-08,(evening),~700 m N of Tanjong Malim,ration,Paymaster issues rations sweets and soft drinks; morale recovers,,1366,high
+1942-01-08,22:30,500 m S of Tanjong Malim,rest_fatigue,Village bivouac ordered specifically to rest men exhausted by day-and-night marching since 7 Jan before thrust,,1366,high
+1942-01-08,(march),Slim–Tanjong Malim,rest_fatigue,Bicycle accidents: Sup Pte Hagiwara and Pte Uchikoshi fall out; orderly Kusamoto[?] wrecked bicycle (lorry lift); strength 86,3 stragglers,1366-1367,high
+1942-01-09,05:00-~06:30,Tanjong Malim–Kalumpang,bridge_repaired,Two demolished bridges already repaired enough for bicycles; engineers still working,2 sites,1367,high
+1942-01-09,08:00-13:30,Kalumpang–Rasa,bridge_destroyed,Railway bridge blown; bypassed by detour built by advance party (2nd Coy),,1368,high
+1942-01-09,08:00-13:30,Kalumpang–Rasa,rest_fatigue,Ptes Tamaki[?] and Kuniyasu[?] fall behind from bicycle accidents,2 stragglers,1368,high
+1942-01-09,~13:30,Rasa,attack,Enemy before battalion retreats south after attack by 4th Coy (company order 13:40),,1368,high
