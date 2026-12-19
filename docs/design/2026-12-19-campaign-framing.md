@@ -103,11 +103,14 @@ Japanese:
 
 ## Addendum, same day: first look at the stands table
 
-`analysis/stands/` (48 stands, 8 Dec – 15 Feb; STANDS.md has method and caveats). Small sample, so hypotheses only:
+`analysis/stands/` (49 stands after the JACAR pass, v0.1; 48 in v0; 8 Dec – 15 Feb; STANDS.md has method and caveats).
+Small sample, so hypotheses only:
 - Outcomes: held 3, withdrew 31 (forced 15, front intact but flank threatened 6, planned 10), broken 7, cut off 5,
-  surrendered 2. Proposed: an `end_cause` column so "withdrew" stops hiding three different things.
-- Duration: median 30 h (IQR 12–50 h, max 174 h). A position typically lasts about one to two daily turns.
-- Tanks: decisive where no anti-tank guns were in action; stopped wherever they were. AT cover looks binary.
+  surrendered 3 (v0: 2; the new stand is the Paya Lebar perimeter at the capitulation). Proposed: an `end_cause` column so "withdrew" stops hiding three different things.
+- Duration: median 30 h (IQR 12–52 h, v0 12–50 h; max 174 h). A position typically lasts about one to two daily turns.
+- Tanks: decisive where no anti-tank guns were in action; stopped wherever they were. AT cover looks binary, but it is "sited,
+  manned, obstacles intact" that matters (JACAR: Asun, Jitra, Slim River, Bakri); merely recording AT guns does not separate outcomes.
 - Night: 6 of 7 positions that broke did so at night.
 - Cut-off: always via a road block, captured bridge or tanks behind the position.
-- Odds can't be computed yet: attacker strength in only 15 of 48 rows. Japanese strength per stand is the main gap.
+- Odds can't be computed yet: attacker strength in 21 of 49 rows (v0: 16 of 48, counting either bound). Japanese strength per stand
+  is still the main gap; the JACAR loss tables give primary J losses for Kota Bharu, Jitra and Bakri-Parit Sulong.

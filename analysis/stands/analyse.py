@@ -46,6 +46,37 @@ def table(key, label):
               + f" | {st.median(ds):.0f} | {st.mean(ds):.0f} |")
 
 
+BAD = {"broken", "cut_off", "surrendered"}
+
+
+def at(r):
+    """AT guns recorded for the stand (def_atk_guns filled). A proxy for 'AT cover', not a coding of it."""
+    return "AT" if r["def_atk_guns"].strip() else "no AT recorded"
+
+
+def headline():
+    """The headline statistics quoted in STANDS.md, the rule ledger and the campaign-framing addendum."""
+    print("## Headline")
+    c = Counter(r["outcome"] for r in rows)
+    print("- outcomes: " + ", ".join(f"{o} {c.get(o, 0)}" for o in OUT) + f" (n={len(rows)})")
+    ds = sorted(dur(r) for r in rows if dur(r) is not None)
+    q = st.quantiles(ds, n=4)
+    print(f"- duration: median {q[1]:.0f} h, IQR {q[0]:.0f}-{q[2]:.0f} h (n={len(ds)}, max {ds[-1]:.0f})")
+    tk = [r for r in rows if tanks(r) == "yes"]
+    for k in ("AT", "no AT recorded"):
+        g = [r for r in tk if at(r) == k]
+        print(f"- J tanks present, {k}: {len(g)} stands, {sum(r['outcome'] in BAD for r in g)} broken/cut off/surrendered")
+    no = [r for r in rows if tanks(r) == "no"]
+    print(f"- J tanks absent: {len(no)} stands, {sum(r['outcome'] in BAD for r in no)} broken/cut off/surrendered")
+    br = [r for r in rows if r["outcome"] == "broken"]
+    print(f"- broken at night: {sum(r['night'] == 'y' for r in br)} of {len(br)}")
+    k = sum(bool(r["att_men_lo"].strip() or r["att_men_hi"].strip()) for r in rows)
+    print(f"- attacker strength known (att_men_lo or _hi): {k} of {len(rows)}")
+    print()
+
+
+headline()
+
 print("## Outcomes")
 c = Counter(r["outcome"] for r in rows)
 for o in OUT:
