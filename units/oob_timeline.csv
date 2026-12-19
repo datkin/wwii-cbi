@@ -14,10 +14,11 @@ C_122FD,C_12BDE,part_of,1941-12-07,,kirby/app10_oob.md,h,parent at start (units.
 C_125ATK,C_18DIV,part_of,1942-02-05,,kirby/app21_18div.md,m,parent at start (units.csv); start = first dated mention
 C_12BDE,C_11DIV,amalgamated,,,wig10:622,l,undated record: not applied to state
 C_12BDE,C_11DIV,part_of,,,jm54:713,l,undated record: not applied to state
-C_12BDE,C_11DIV,part_of,1941-12-07,1942-02-01,kirby/app10_oob.md,h,parent at start (units.csv)
+C_12BDE,C_MALAYA,part_of,1941-12-07,1941-12-18,kirby/app10_oob.md,h,parent at start (units.csv)
 C_12BDE,C_IIICORPS,under_command,1941-12-12,1941-12-17,kirby1:3812,h,
 C_12BDE,C_11DIV,under_command,1941-12-17,1941-12-17,kirby1:4074,h,at By midnight
 C_12BDE,C_IIICORPS,under_command,1941-12-17,1941-12-21,kirby1:4086,m,at late
+C_12BDE,C_11DIV,part_of,1941-12-18,1942-02-01,kirby1:4116,h,CHANGE from C_MALAYA (a REFERENCE row: check)
 C_12BDE,C_11DIV,under_command,1941-12-21,1942-02-09,kirby1:4161,h,at from midnight 21st/22nd
 C_12BDE,C_CMDRESERVE,part_of,1942-02-01,,kirby1:6211 (reorg),m,REORG: 12th Ind Bde (Paris) to form the Command Reserve in Percival's island plan (no day given; approximate); earlier: sent to Singapore Island to re-form (kirby1:4947); CHANGE from C_11DIV
 C_12BDE,C_22AUSBDE,attached,1942-02-09,1942-02-10,wig15:465,m,
@@ -26,7 +27,6 @@ C_12BDE,C_WESTAREA,under_command,1942-02-10,,prasad:6167,m,
 C_135FD,C_53BDE,part_of,,,wig11:677,l,undated record: not applied to state
 C_135FD,C_18DIV,part_of,1942-01-16,1942-02-07,kirby/app21_18div.md; reconstructed/oob_1942-02-08.csv,m,parent at start (units.csv); start = first dated mention; closed by 8 Feb reconstruction (change date unknown)
 C_135FD,C_28BDE,part_of,1942-02-08,,reconstructed/oob_1942-02-08.csv,h,8 Feb snapshot; 
-C_137FD,C_3_16PJB,attached,,,prasad:4076,l,undated record: not applied to state
 C_137FD,C_12BDE,support,,,kirby1:4265,l,undated record: not applied to state
 C_137FD,C_12BDE,under_command,,,kirby1:4747,l,undated record: not applied to state
 C_137FD,C_11DIV,part_of,1941-12-07,,kirby/app10_oob.md,h,parent at start (units.csv)
@@ -115,7 +115,7 @@ C_1_8PJB,C_IIICORPS,part_of,1942-02-08,,reconstructed/oob_1942-02-08.csv,h,8 Feb
 C_215ATK,C_80ATK,part_of,1941-12-07,,gold kirby/prasad,m,parent at start (units.csv)
 C_215ATK,C_155FD,under_command,1941-12-14,,prasad:3486,m,
 C_21MTN,C_8BDE,part_of,,,wig07:97,l,undated record: not applied to state
-C_21MTN,C_22MTN,part_of,1941-12-07,,kirby/app10_oob.md,h,parent at start (units.csv)
+C_21MTN,C_8BDE,part_of,1941-12-07,,kirby/app10_oob.md; bmh/9ind note 3,h,parent at start (units.csv)
 C_225BG,C_AIRHQ,part_of,,,extract,l,parent at start (units.csv); start = first dated mention
 C_22AUSBDE,C_8AUSDIV,part_of,,,jm54:912,l,undated record: not applied to state
 C_22AUSBDE,C_8AUSDIV,part_of,1941-12-07,1942-01-10,kirby/app10_oob.md,h,parent at start (units.csv)
@@ -139,8 +139,9 @@ C_22MTN,C_5_2PJB,under_command,1941-12-10,,kirby1:3655,m,
 C_23FDCOY,C_28BDE,under_command,,,kirby1:4747,l,undated record: not applied to state
 C_23FDCOY,C_11DIV,part_of,1941-12-07,,kirby/app10_oob.md,h,parent at start (units.csv)
 C_272ATK,C_LOC,part_of,,,kirby1:4735,l,undated record: not applied to state
-C_272ATK,C_LOC,part_of,1941-12-07,,gold kirby 4735,m,parent at start (units.csv)
-C_272ATK,C_2_10BAL,under_command,1941-12-08,,prasad:2654,m,
+C_272ATK,C_9DIV,part_of,1941-12-07,,gold kirby 4735,m,parent at start (units.csv)
+C_272ATK,C_2_10BAL,under_command,1941-12-08,1942-01-02,prasad:2654,m,
+C_272ATK,C_LOC,under_command,1942-01-02,,prasad:4618-4619; kirby1:4735 (reorg),m,REORG: 272 A/Tk Bty (9 Div's battery of 80 A/Tk Regt) had come into the L of C (Selangor coast) area 'by 2 January 1942'; in Moir's force (kirby1:4735)
 C_27AUSBDE,C_8AUSDIV,part_of,,,jm54:912,l,undated record: not applied to state
 C_27AUSBDE,C_IIICORPS,under_command,,,kirby1:4916,l,undated record: not applied to state
 C_27AUSBDE,C_8AUSDIV,part_of,1941-12-07,,kirby/app10_oob.md,h,parent at start (units.csv)
@@ -288,6 +289,8 @@ C_2_4MG,C_1MALAY,attached,1942-02-12,,prasad:6440,m,
 C_2_9GR,C_28BDE,part_of,,,prasad:5912,l,undated record: not applied to state
 C_2_9GR,C_28BDE,part_of,1941-12-07,,kirby/app10_oob.md,h,parent at start (units.csv)
 C_350BTY,C_11DIV,part_of,1941-12-07,,gold kirby 4863,m,parent at start (units.csv)
+C_351BTY,C_3_16PJB,attached,,,prasad:4076,l,undated record: not applied to state
+C_351BTY,C_88FD,part_of,1941-12-20,,"bmh/9ind (divisional troops, 88th Fd Regt: H.Q., 351st & 352nd Fd Btys); prasad:3736, 4076",m,parent at start (units.csv); start = first dated mention
 C_352BTY,C_88FD,part_of,1941-12-07,,gold prasad 4818/4836,m,parent at start (units.csv)
 C_352BTY,C_15BDE,under_command,1942-01-05,,prasad:4628,m,
 C_35FORT,C_SINGFORT,part_of,1941-12-07,,kirby/app10_oob.md,h,parent at start (units.csv)
@@ -347,7 +350,7 @@ C_44BDE,C_8AUSDIV,under_command,,,kirby1:6210,l,undated record: not applied to s
 C_44BDE,C_8AUSDIV,part_of,1942-01-22,,reconstructed/oob_1942-02-08.csv; prasad,m,parent at start (units.csv); start = first dated mention
 C_44BDE,C_WESTAREA,under_command,1942-02-10,,prasad:6167,m,
 C_45BDE,C_17DIV,part_of,,,kirby1:4445,l,undated record: not applied to state
-C_45BDE,C_9DIV,part_of,1941-12-07,,gold prasad 4804; kirby 5178,m,parent at start (units.csv)
+C_45BDE,C_9DIV,part_of,1942-01-03,,gold prasad 4804; kirby 5178,m,"parent at start (units.csv); start = arrival in Malaya: prasad:4578 (first reinforcement convoy, 3 Jan 1942, brought 45 Ind Bde); bmh/indep note 1 (arrived January 1942)"
 C_45BDE,C_IIICORPS,under_command,1942-01-05,1942-01-08,kirby1:4902,h,
 C_45BDE,C_8AUSDIV,under_command,1942-01-08,1942-01-09,kirby1:4930,h,at that evening
 C_45BDE,C_WESTFORCE,part_of,1942-01-09,1942-01-21,wig11:188,h,overlay: member of a task force/detachment (does not replace the formation parent)
@@ -375,7 +378,7 @@ C_4_19HYD,C_IIICORPS,under_command,1941-12-08,,perc:1101,h,at about 1130 hrs.
 C_4_19HYD,C_MALAYA,part_of,1942-02-08,,reconstructed/oob_1942-02-08.csv,m,8 Feb snapshot; 
 C_4_9JAT,C_JATPJB,amalgamated,,,prasad:5923,l,undated record: not applied to state
 C_4_9JAT,C_45BDE,part_of,,,kirby1:5188,l,undated record: not applied to state
-C_4_9JAT,C_45BDE,part_of,1941-12-07,,gold,m,parent at start (units.csv)
+C_4_9JAT,C_45BDE,part_of,1942-01-03,,gold,m,"parent at start (units.csv); start = arrival in Malaya: prasad:4578 (first reinforcement convoy, 3 Jan 1942, brought 45 Ind Bde); bmh/indep note 1 (arrived January 1942)"
 C_53BDE,C_18DIV,part_of,,,wig11:677,l,undated record: not applied to state
 C_53BDE,C_18DIV,part_of,1941-12-07,1942-01-21,gold kirby 4974-4982,m,parent at start (units.csv)
 C_53BDE,C_IIICORPS,under_command,1942-01-16,1942-01-16,kirby1:5246,h,
@@ -429,11 +432,13 @@ C_5_14PJB,C_28BDE,part_of,1942-02-08,,reconstructed/oob_1942-02-08.csv,m,8 Feb s
 C_5_14PJB,C_8BDE,attached,1942-02-13,,prasad:6464,h,
 C_5_18GARH,C_45BDE,part_of,,,kirby1:5188,l,undated record: not applied to state
 C_5_18GARH,C_8BDE,part_of,,,prasad:5921,l,undated record: not applied to state
-C_5_18GARH,C_45BDE,part_of,1941-12-07,,gold prasad 4657,m,parent at start (units.csv)
+C_5_18GARH,C_45BDE,part_of,1942-01-03,,gold prasad 4657,m,"parent at start (units.csv); start = arrival in Malaya: prasad:4578 (first reinforcement convoy, 3 Jan 1942, brought 45 Ind Bde); bmh/indep note 1 (arrived January 1942)"
 C_5_2PJB,C_12BDE,part_of,,,prasad:5916,l,undated record: not applied to state
 C_5_2PJB,C_MURRAY,part_of,,,prasad:6258,l,undated record: not applied to state
 C_5_2PJB,C_12BDE,part_of,1941-12-07,,kirby/app10_oob.md,h,parent at start (units.csv)
 C_5_2PJB,C_KROHCOL,under_command,1941-12-17,,prasad:3676,h,
+C_6381BTY,C_5FD,part_of,,,"bmh/9ind (divisional troops, 5th Fd Regt: H.Q., 63rd/81st & 73rd Fd Btys); prasad:4370, 4387",l,parent at start (units.csv); start = first dated mention
+C_6381BTY,C_22BDE,support,,,prasad:4370,l,undated record: not applied to state
 C_65BTY,C_8AUSDIV,part_of,1942-01-15,,wig12:113,m,parent at start (units.csv); start = first dated mention
 C_6BDE,C_11DIV,part_of,1941-12-07,,kirby/app10_oob.md,h,parent at start (units.csv)
 C_6HAA,C_AADEF,part_of,1942-01-13,,kirby1:4414,m,parent at start (units.csv); start = first dated mention
@@ -445,17 +450,16 @@ C_6NORF,C_BATUPAHAT,under_command,1942-01-24,,perc:2559,l,at morning
 C_6_14PJB,C_44BDE,part_of,,,kirby1:6343,l,undated record: not applied to state
 C_6_14PJB,C_44BDE,part_of,,,wig14:359,l,undated record: not applied to state
 C_6_14PJB,C_44BDE,part_of,,,wig16:129,l,undated record: not applied to state
-C_6_14PJB,C_44BDE,part_of,1942-02-08,,reconstructed/oob_1942-02-08.csv,h,8 Feb snapshot; semi-trained
-C_6_14PJB,C_44BDE,part_of,1942-02-09,,reconstructed/oob_1942-02-08.csv,m,parent at start (units.csv); start = first dated mention
+C_6_14PJB,C_44BDE,part_of,1942-01-22,,reconstructed/oob_1942-02-08.csv,m,parent at start (units.csv); start = arrival in Malaya: 44 Ind Bde arrived 22 Jan 1942 (C_44BDE); bmh/indep note 1 (arrived January 1942)
 C_6_15BDE,C_11DIV,part_of,1941-12-07,,gold perc 2192ff,m,parent at start (units.csv)
 C_6_15BDE,C_WESTAREA,under_command,1942-02-09,,perc:3311,h,
 C_6_1PJB,C_44BDE,part_of,,,kirby1:6343,l,undated record: not applied to state
 C_6_1PJB,C_44BDE,part_of,,,wig14:359,l,undated record: not applied to state
 C_6_1PJB,C_44BDE,part_of,,,wig16:129,l,undated record: not applied to state
-C_6_1PJB,C_44BDE,part_of,1942-02-08,,reconstructed/oob_1942-02-08.csv,h,8 Feb snapshot; semi-trained
-C_6_1PJB,C_44BDE,part_of,1942-02-09,,reconstructed/oob_1942-02-08.csv,m,parent at start (units.csv); start = first dated mention
+C_6_1PJB,C_44BDE,part_of,1942-01-22,,reconstructed/oob_1942-02-08.csv,m,parent at start (units.csv); start = arrival in Malaya: 44 Ind Bde arrived 22 Jan 1942 (C_44BDE); bmh/indep note 1 (arrived January 1942)
 C_73BTY,C_8BDE,part_of,,,wig07:97,l,undated record: not applied to state
-C_73BTY,C_LOC,part_of,1941-12-07,,gold kirby 4719,m,parent at start (units.csv)
+C_73BTY,C_8BDE,attached,1941-12-07,1942-01-01,kirby1:4719; wig07:101; bmh/9ind (reorg),m,"REORG: 73 Fd Bty (a battery of 5th Fd Regt, bmh/9ind) supporting 8 Ind Bde in Kelantan at the outbreak; kirby1:4719 moves it 'from 8th Brigade'"
+C_73BTY,C_5FD,part_of,1941-12-07,,gold kirby 4719,m,parent at start (units.csv)
 C_73BTY,C_LOC,under_command,1942-01-01,1942-01-10,kirby1:4719,h,
 C_73BTY,C_TESTER,under_command,1942-01-10,1942-01-11,kirby1:4996,h,
 C_73BTY,C_LOC,attached,1942-01-11,1942-01-14,prasad:4803,h,
@@ -465,13 +469,12 @@ C_7MTNBTY,C_11DIV,part_of,1941-12-10,,prasad:2990,m,parent at start (units.csv);
 C_7MTNBTY,C_5_14PJB,under_command,1941-12-10,1941-12-16,prasad:3170,m,
 C_7MTNBTY,C_137FD,under_command,1941-12-16,,prasad:3620,m,
 C_7_6RAJ,C_45BDE,part_of,,,kirby1:5188,l,undated record: not applied to state
-C_7_6RAJ,C_45BDE,part_of,1941-12-07,1942-02-07,gold prasad 4804,m,parent at start (units.csv); closed by 8 Feb reconstruction (change date unknown)
+C_7_6RAJ,C_45BDE,part_of,1942-01-03,1942-02-07,gold prasad 4804,m,"parent at start (units.csv); start = arrival in Malaya: prasad:4578 (first reinforcement convoy, 3 Jan 1942, brought 45 Ind Bde); bmh/indep note 1 (arrived January 1942); closed by 8 Feb reconstruction (change date unknown)"
 C_7_6RAJ,C_IIICORPS,part_of,1942-02-08,,reconstructed/oob_1942-02-08.csv,l,8 Feb snapshot; reforming (inferred parent)
 C_7_8PJB,C_44BDE,part_of,,,kirby1:6343,l,undated record: not applied to state
 C_7_8PJB,C_44BDE,part_of,,,wig14:359,l,undated record: not applied to state
 C_7_8PJB,C_44BDE,part_of,,,wig16:129,l,undated record: not applied to state
-C_7_8PJB,C_44BDE,part_of,1942-02-08,,reconstructed/oob_1942-02-08.csv,h,8 Feb snapshot; semi-trained
-C_7_8PJB,C_44BDE,part_of,1942-02-09,,reconstructed/oob_1942-02-08.csv,m,parent at start (units.csv); start = first dated mention
+C_7_8PJB,C_44BDE,part_of,1942-01-22,,reconstructed/oob_1942-02-08.csv,m,parent at start (units.csv); start = arrival in Malaya: 44 Ind Bde arrived 22 Jan 1942 (C_44BDE); bmh/indep note 1 (arrived January 1942)
 C_80ATK,C_15BDE,under_command,,,kirby1:4313,l,undated record: not applied to state
 C_80ATK,C_15BDE,under_command,,,wig10:427,l,undated record: not applied to state
 C_80ATK,C_11DIV,part_of,1941-12-07,1942-02-07,kirby/app10_oob.md,h,parent at start (units.csv); closed by 8 Feb reconstruction (change date unknown)
@@ -493,8 +496,8 @@ C_8AUSDIV,C_WESTAREA,part_of,,,wig14:250,l,undated record: not applied to state
 C_8AUSDIV,C_MALAYA,part_of,1941-12-07,,kirby/app10_oob.md,h,parent at start (units.csv)
 C_8AUSDIV,C_WESTFORCE,part_of,1942-01-09,,wig11:188,h,overlay: member of a task force/detachment (does not replace the formation parent)
 C_8BDE,C_11DIV,amalgamated,,,kirby1:6218,l,undated record: not applied to state
-C_8BDE,C_9DIV,part_of,1941-12-07,1942-02-01,kirby/app10_oob.md,h,parent at start (units.csv)
-C_8BDE,C_11DIV,part_of,1942-02-01,,kirby1:6218-6219 (reorg),m,"REORG: 9th Indian Div broken up after loss of 22 Bde; 8 Bde absorbed into 11th Div. Source gives no day; date approximate (after the 31 Jan withdrawal to the island, before 8 Feb: kirby1:6303 has 8 Bde in 11 Div reserve); CHANGE from C_9DIV"
+C_8BDE,C_9DIV,part_of,1941-12-07,1942-01-31,kirby/app10_oob.md,h,parent at start (units.csv)
+C_8BDE,C_11DIV,part_of,1942-01-31,,kirby1:6218-6219; bmh/9ind note 1 (reorg),m,"REORG: 9th Indian Div broken up after loss of 22 Bde; 8 Bde absorbed into 11th Div. Kirby gives no day; bmh/9ind note 1 dates the transfer to the arrival of the remnants on Singapore Island, 31 Jan; was 1 Feb (approximate) (after the 31 Jan withdrawal to the island, before 8 Feb: kirby1:6303 has 8 Bde in 11 Div reserve); CHANGE from C_9DIV"
 C_9COAST,C_SINGFORT,part_of,1941-12-07,,kirby/app10_oob.md,h,parent at start (units.csv)
 C_9DIV,C_11DIV,amalgamated,,,perc:3099,l,undated record: not applied to state
 C_9DIV,C_IIICORPS,part_of,1941-12-07,,kirby/app10_oob.md,h,parent at start (units.csv)

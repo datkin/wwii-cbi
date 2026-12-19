@@ -133,7 +133,7 @@ DEFS = [
 ("C_5FD","C","5 Fd","5th Field Regiment RA","regt","arty","C_9DIV","","","kirby/app10_oob.md","",N("5",FD)),
 ("C_2_10FD","C","2/10 Fd","2/10th Field Regiment AIF","regt","arty","C_8AUSDIV","","","kirby/app10_oob.md","",r"2/ ?10(?:th)?[ -]*(?:field|fd)"),
 ("C_4ATKAUS","C","4 A/Tk AIF","4th Anti-Tank Regiment AIF","regt","arty","C_8AUSDIV","","","kirby/app10_oob.md","",r"4(?:th)?[ -]*(?:aus\w* )?anti-?tank"),
-("C_21MTN","C","21 Mtn Bty","21st Mountain Battery","bty","arty","C_22MTN","","","kirby/app10_oob.md","detached sections to 8 and 22 Bdes",r"(?<![\d/])21(?:st)?[ -]*(?:indian )?mountain"),
+("C_21MTN","C","21 Mtn Bty","21st Mountain Battery","bty","arty","C_8BDE","","","kirby/app10_oob.md; bmh/9ind note 3","Kirby App.10: 8 Ind Bde '21st Mtn. Bty. (less one section)', one section with 22 Ind Bde; detached from 22 Mtn Regt (bmh/9ind note 3; App.10 '22nd Mtn. Regt. (less 21st Mtn. Bty.)'); parent was C_22MTN before the bmh cross-check",r"(?<![\d/])21(?:st)?[ -]*(?:indian )?mountain"),
 ("C_7COAST","C","7 Coast","7th Coast Regiment RA","regt","coast","C_SINGFORT","","","kirby/app10_oob.md","",N("7","coast")),
 ("C_9COAST","C","9 Coast","9th Coast Regiment RA","regt","coast","C_SINGFORT","","","kirby/app10_oob.md","",N("9","coast")),
 ("C_16DEF","C","16 Defence","16th Defence Regiment RA","regt","coast","C_SINGFORT","","","kirby/app10_oob.md","",N("16",r"defence")),
@@ -325,6 +325,11 @@ or to from by for under over than as is was were be been it he she him her you i
 division's brigade's battalion's army's divisional corps indian cloumn eastern western northern southern landing flights flight landed first-flight""".split())
 
 EXTRA_DEFS = [
+# bmh cross-check (units/BMH_CROSSCHECK.md): field batteries named in the narrative but missing
+("C_6381BTY","C","63/81 Fd Bty","63rd/81st Field Battery (5th Fd Regt RA)","bty","arty","C_5FD","","","bmh/9ind (divisional troops, 5th Fd Regt: H.Q., 63rd/81st & 73rd Fd Btys); prasad:4370, 4387","with H.Q. 5 Fd Regt supporting 22 Ind Bde at Kuantan from 6 Dec 1941 (prasad:4387)",
+    r"(?<![\d/])63(?:rd)?/ ?81(?:st)?[ -]*(?:field |fd\.? )?(?:battery|bty)"),
+("C_351BTY","C","351 Fd Bty","351st Field Battery (88th Fd Regt RA)","bty","arty","C_88FD","","","bmh/9ind (divisional troops, 88th Fd Regt: H.Q., 351st & 352nd Fd Btys); prasad:3736, 4076","was aliased to 137 Fd Regt before the bmh cross-check; 88 Fd Regt was with 28 Bde/11 Div in Dec (prasad:3725), matching prasad:3736 (with 2/9 GR) and 4076 (Kampar)",
+    r"(?<![\d/])351(?:st)?[ -]*(?:field |fd\.? )?(?:battery|bty)"),
 ("C_COASTAL","C","Coastal area","Selangor coastal area force (Brig Moorhead from 5 Jan 1942)","force","inf","C_LOC","","","kirby1:4734","Kuala Selangor, Batang Berjuntai, Rawang",r"coastal area|coastal force"),
 ("C_EASTFLEET","C","Eastern Fleet","Eastern Fleet / RN Far East (naval; not a ground unit)","fleet","naval","C_FEC","","","bp:914; perc:1229","Phillips (killed 10 Dec 1941) then Layton",r"eastern fleet|rear-admiral malaya|commander-in-chief,? eastern fleet"),
 ("C_RNSING","C","RN Singapore","Senior Naval Officer, Singapore","command","naval","C_FEC","","","perc:1754","Rear-Admiral Spooner from 5 Jan 1942",r"senior naval officer|rear-admiral spooner|spooner"),
@@ -371,7 +376,7 @@ ALIAS_EXT += [
     (r"(?<![\d/])273(?:rd)? (?:battery|anti)|273 battery", "C_80ATK", "m", "273 Bty of 80th A/Tk Regt", "C"),
     (r"(?<![\d/])(?:2[0-9]{2}|1[0-9]{2}) (?:british )?anti-?tank (?:regiment|battery)", "", "", "", ""),
     (r"(?<![\d/])(?:7|10|4|24)(?:th)? (?:indian )?mountain (?:battery|bty)|(?<![\d/])(?:7|10|4|24)[ ]mountain", "C_22MTN", "m", "mountain battery of 22 Mountain Regt (battery numbers 4/7/10 as printed)", "C"),
-    (r"(?<![\d/])(?:349|350|351)(?:th|st)? (?:field )?batter", "C_137FD", "m", "349/350/351 Btys = 137th Field Regt (350 has its own id)", "C"),
+    (r"(?<![\d/])(?:349|350)(?:th|st)? (?:field )?batter", "C_137FD", "m", "349/350 Btys = 137th Field Regt (350 has its own id); 351 Bty is 88th Fd Regt (bmh/9ind), see C_351BTY", "C"),
     (r"(?<![\d/])(?:3|3rd) field (?:company|coy)|(?<![\d/])3rd field", "C_3FDCOY", "h", "", "C"),
     (r"(?<![\d/])23(?:rd)? (?:indian )?field (?:company|gompany|coy)", "C_23FDCOY", "h", "", "C"),
     (r"(?<![\d/])36 field|36th field", "C_36FDAMB", "m", "", "C"),

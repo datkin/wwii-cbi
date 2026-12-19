@@ -20,6 +20,11 @@ from resolve import Resolver  # noqa: E402
 SUPPLEMENT = [  # (unit, name, date, ev, src, conf, note)
     ("C_9DIV", "Major-General Barstow", "1942-01-28", "killed", "prasad:5531 (Percival 2666 gives the date; Kirby 5771)", "h",
      "not coded as cmd in the Prasad batch: 'Major-General Barstow disappeared, whose body was later found by the Japanese'"),
+    # britishmilitaryhistory.co.uk 9 Ind Div OOB (cache/uploads/bmh_9_Indian_Division_1940-42.pdf), note 2; see units/BMH_CROSSCHECK.md
+    ("C_8BDE", "Brigadier W. O. Lay", "1942-01-14", "assumed", "bmh/9ind note 2", "m",
+     "transferred from 6 Ind Bde to replace Key, promoted to 11 Div on 14 Jan (Key: prasad:4843-4844); Percival 2190 names Lay but gives no date"),
+    ("C_8BDE", "Colonel W. A. Trott", "1942-01-28", "assumed", "bmh/9ind note 2", "m",
+     "GSO 1 of 9 Div, appointed after Lay was sacked following the events of 27-28 Jan (day approximate: 28 or 29 Jan); Percival 3191 undated"),
 ]
 HOLD = ("assumed", "in_command")
 

@@ -9,7 +9,7 @@ C_18DIV,C,18 Div,18th British Division,div,hq,C_MALAYA,,,kirby/app21_18div.md,ar
 C_WESTFORCE,C,Westforce,Westforce (Gordon Bennett),force,hq,C_MALAYA,,,gold perc 2161; prasad 4796,8 Aus Div (less 22 Bde) + 9 Ind Div + 45 Bde
 C_EASTFORCE,C,Eastforce,Eastforce (Brig. Taylor),force,hq,C_MALAYA,,,gold perc 2174,22 Aus Bde on the east coast
 C_LOC,C,L of C / Moir,Line of Communication Area (Brig. R. G. Moir) and Moir's force,force,hq,C_IIICORPS,,,kirby/app10_oob.md; gold kirby 4719-4735,coastal force under Moir from 1 Jan
-C_12BDE,C,12 Bde,12th Indian Infantry Brigade,bde,hq,C_11DIV,,,kirby/app10_oob.md,Command reserve 8 Dec; with 11 Div from Dec
+C_12BDE,C,12 Bde,12th Indian Infantry Brigade,bde,hq,C_MALAYA,,,kirby/app10_oob.md,"Command reserve 8 Dec; with 11 Div from Dec; parent corrected from C_11DIV: Kirby App.10: 12 Ind Bde directly under H.Q. Malaya Command (Command reserve) at 7 Dec; bmh/indep note 1 agrees; under III Corps / 11 Div only by the dated under_command rows (kirby1:3812, 4161)"
 C_15BDE,C,15 Bde,15th Indian Infantry Brigade,bde,hq,C_11DIV,,,kirby/app10_oob.md,
 C_6_15BDE,C,6/15 Bde,6th/15th Indian Infantry Brigade (amalgamated),bde,hq,C_11DIV,,,gold perc 2192ff,Percival and JM name 15 Bde (incl. 6 Bde remnants) '6/15'
 C_28BDE,C,28 Bde,28th Indian Infantry Brigade,bde,hq,C_11DIV,,,kirby/app10_oob.md,Corps reserve 8 Dec
@@ -61,11 +61,11 @@ C_2_15FD,C,2/15 Fd,2/15th Field Regiment (Australian),regt,arty,C_8AUSDIV,,,kirb
 C_22MTN,C,22 Mtn,22nd Mountain Regiment,regt,arty,C_11DIV,,,kirby/app10_oob.md,
 C_80ATK,C,80 A/Tk,80th Anti-Tank Regiment,regt,arty,C_11DIV,,,kirby/app10_oob.md,
 C_215ATK,C,215 A/Tk Bty,215th Anti-Tank Battery (80 A/Tk Regt),bty,arty,C_80ATK,,,gold kirby/prasad,
-C_272ATK,C,272 A/Tk Bty,272nd Anti-Tank Battery,bty,arty,C_LOC,,,gold kirby 4735,
+C_272ATK,C,272 A/Tk Bty,272nd Anti-Tank Battery,bty,arty,C_9DIV,,,gold kirby 4735,parent corrected from C_LOC: Kirby App.10 '1st Bty. 80th A/Tk. Regt.' under 9th Indian Div = 272 Bty (prasad:2950 '80 A/Tk Regt (less 272 Battery with the 9th Indian Division)'; bmh/9ind note 9); with Moir's L of C force only from 2 Jan (prasad:4619; kirby1:4735)
 C_2ATK,C,2 A/Tk Bty,2nd Anti-Tank Battery,bty,arty,C_11DIV,,,gold prasad 4638,parent not in OOBs
 C_16ATK,C,16 A/Tk Bty,16th Anti-Tank Battery,bty,arty,C_11DIV,,,gold prasad,parent not in OOBs
 C_16LAA,C,16 LAA Bty,16th Light Anti-Aircraft Battery H.K.S.R.A.,bty,arty,C_IIICORPS,,,gold kirby 4853,
-C_73BTY,C,73 Fd Bty,73rd Field Battery,bty,arty,C_LOC,,,gold kirby 4719,
+C_73BTY,C,73 Fd Bty,73rd Field Battery,bty,arty,C_5FD,,,gold kirby 4719,"parent corrected from C_LOC: 73 Fd Bty is a battery of 5th Fd Regt (bmh/9ind, divisional troops); supporting 8 Bde at 8 Dec, transferred 'from 8th Brigade' to Moir 1 Jan (kirby1:4719); L of C was a dated attachment, see oob_reorg.csv"
 C_350BTY,C,350 Fd Bty,350th Field Battery,bty,arty,C_11DIV,,,gold kirby 4863,
 C_352BTY,C,352 Fd Bty,352nd Field Battery (88 Fd Regt),bty,arty,C_88FD,,,gold prasad 4818/4836,
 C_464BTY,C,464 Fd Bty,464th Field Battery,bty,arty,C_LOC,,,gold prasad 4700,
@@ -191,7 +191,7 @@ C_100LTSQN,C,100 Lt Tank Sqn,100th Light Tank Squadron,sqn,armour,C_IIICORPS,,,r
 C_5FD,C,5 Fd,5th Field Regiment RA,regt,arty,C_9DIV,,,kirby/app10_oob.md,
 C_2_10FD,C,2/10 Fd,2/10th Field Regiment AIF,regt,arty,C_8AUSDIV,,,kirby/app10_oob.md,
 C_4ATKAUS,C,4 A/Tk AIF,4th Anti-Tank Regiment AIF,regt,arty,C_8AUSDIV,,,kirby/app10_oob.md,
-C_21MTN,C,21 Mtn Bty,21st Mountain Battery,bty,arty,C_22MTN,,,kirby/app10_oob.md,detached sections to 8 and 22 Bdes
+C_21MTN,C,21 Mtn Bty,21st Mountain Battery,bty,arty,C_8BDE,,,kirby/app10_oob.md; bmh/9ind note 3,"Kirby App.10: 8 Ind Bde '21st Mtn. Bty. (less one section)', one section with 22 Ind Bde; detached from 22 Mtn Regt (bmh/9ind note 3; App.10 '22nd Mtn. Regt. (less 21st Mtn. Bty.)'); parent was C_22MTN before the bmh cross-check"
 C_7COAST,C,7 Coast,7th Coast Regiment RA,regt,coast,C_SINGFORT,,,kirby/app10_oob.md,
 C_9COAST,C,9 Coast,9th Coast Regiment RA,regt,coast,C_SINGFORT,,,kirby/app10_oob.md,
 C_16DEF,C,16 Defence,16th Defence Regiment RA,regt,coast,C_SINGFORT,,,kirby/app10_oob.md,
@@ -279,6 +279,8 @@ J_PENANGDET,J,Penang Det,Penang Detachment (III/41 Inf minus 2 coys + others),de
 J_UBIN,J,Ubin Det,Ubin Island Detachment (Guards: recon regt + mountain arty coy),det,mixed,J_IGD,,,jm54:1237,feint landing Pulau Ubin 5-7 Feb 1942
 J_SUGIURA,J,Sugiura Unit,"Sugiura Unit (21st Bde, Maj-Gen Sugiura, Johore)",det,inf,J_5DIV,,,jm54:996,= 21st Infantry Brigade HQ + units
 J_STRAITSBOAT,J,Boat column,Strait of Malacca Boat Column,det,eng,J_25ARMY,,,kirby/app26.md,seaborne move down west coast
+C_6381BTY,C,63/81 Fd Bty,63rd/81st Field Battery (5th Fd Regt RA),bty,arty,C_5FD,,,"bmh/9ind (divisional troops, 5th Fd Regt: H.Q., 63rd/81st & 73rd Fd Btys); prasad:4370, 4387",with H.Q. 5 Fd Regt supporting 22 Ind Bde at Kuantan from 6 Dec 1941 (prasad:4387)
+C_351BTY,C,351 Fd Bty,351st Field Battery (88th Fd Regt RA),bty,arty,C_88FD,,,"bmh/9ind (divisional troops, 88th Fd Regt: H.Q., 351st & 352nd Fd Btys); prasad:3736, 4076","was aliased to 137 Fd Regt before the bmh cross-check; 88 Fd Regt was with 28 Bde/11 Div in Dec (prasad:3725), matching prasad:3736 (with 2/9 GR) and 4076 (Kampar)"
 C_COASTAL,C,Coastal area,Selangor coastal area force (Brig Moorhead from 5 Jan 1942),force,inf,C_LOC,,,kirby1:4734,"Kuala Selangor, Batang Berjuntai, Rawang"
 C_EASTFLEET,C,Eastern Fleet,Eastern Fleet / RN Far East (naval; not a ground unit),fleet,naval,C_FEC,,,bp:914; perc:1229,Phillips (killed 10 Dec 1941) then Layton
 C_RNSING,C,RN Singapore,"Senior Naval Officer, Singapore",command,naval,C_FEC,,,perc:1754,Rear-Admiral Spooner from 5 Jan 1942

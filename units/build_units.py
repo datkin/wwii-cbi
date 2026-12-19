@@ -26,6 +26,13 @@ PARENT_FIX = {  # id: (new parent, reason)
     "C_3NS": ("C_FMSVF", "FMSVF battalion (prototype: L of C)"),
     "C_FMSVF_AC": ("C_FMSVF", "FMSVF armoured car company"),
     "C_2MALAY": ("C_1MALAYABDE", "reconstructed/oob_1942-02-08.csv; not in the Dec 1941 charts"),
+    # bmh cross-check (units/BMH_CROSSCHECK.md): parents at start that disagreed with Kirby App.10 itself
+    "C_12BDE": ("C_MALAYA", "Kirby App.10: 12 Ind Bde directly under H.Q. Malaya Command (Command reserve) at 7 Dec; bmh/indep note 1 agrees; "
+                            "under III Corps / 11 Div only by the dated under_command rows (kirby1:3812, 4161)"),
+    "C_272ATK": ("C_9DIV", "Kirby App.10 '1st Bty. 80th A/Tk. Regt.' under 9th Indian Div = 272 Bty (prasad:2950 '80 A/Tk Regt (less 272 Battery "
+                           "with the 9th Indian Division)'; bmh/9ind note 9); with Moir's L of C force only from 2 Jan (prasad:4619; kirby1:4735)"),
+    "C_73BTY": ("C_5FD", "73 Fd Bty is a battery of 5th Fd Regt (bmh/9ind, divisional troops); supporting 8 Bde at 8 Dec, "
+                         "transferred 'from 8th Brigade' to Moir 1 Jan (kirby1:4719); L of C was a dated attachment, see oob_reorg.csv"),
     "C_56INF": ("J_23BDE", ""), "J_56INF": ("J_23BDE", "Kirby App.15: 23rd Inf Bde (Takumi)"),
     "J_55INF": ("J_23BDE", "Kirby App.15: 23rd Inf Bde (Takumi)"),
     # J_114INF: no correction. The prototype parent (J_18DIV) is right; an earlier fix to J_35BDE was wrong (see FIELD_FIX note).

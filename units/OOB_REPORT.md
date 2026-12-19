@@ -1,10 +1,10 @@
 # OOB and unit-normalisation report
 
-Generated 2026-12-19 from 42 landed batches (bpo01, jma01, jma02, jma03, kir01, kir02, kir03, kir04, kir05, kir06, kir07, kir08, per01, per02, per03, per04, per05, per06, pra01, pra02, pra03, pra04, pra05, pra06, pra07, pra08, wgm01, wgm02, wgm03, wgm04, wgm05, wgm06, wgm07, wgm08, wgm09, wgm10, wgm11, wgm12, jmb01, jmb02, supp01, fix01); 10577 records; 315 units (207 Commonwealth, 108 Japanese). Rebuild: `python3 units/rebuild.py`.
+Generated 2026-12-19 from 42 landed batches (bpo01, jma01, jma02, jma03, kir01, kir02, kir03, kir04, kir05, kir06, kir07, kir08, per01, per02, per03, per04, per05, per06, pra01, pra02, pra03, pra04, pra05, pra06, pra07, pra08, wgm01, wgm02, wgm03, wgm04, wgm05, wgm06, wgm07, wgm08, wgm09, wgm10, wgm11, wgm12, jmb01, jmb02, supp01, fix01); 10577 records; 317 units (209 Commonwealth, 108 Japanese). Rebuild: `python3 units/rebuild.py`.
 
 ## 1. Coverage of unit names
 
-13139 non-empty unit-name occurrences. **Resolved to a unit: 9205 (70.1%)**; generic side-level 843 (6.4%); anaphoric 1059 (8.1%); not a unit 915 (7.0%); unresolved 1117 (8.5%). Of the names that could in principle resolve (resolved + unresolved), **89.2%** do.
+13139 non-empty unit-name occurrences. **Resolved to a unit: 9207 (70.1%)**; generic side-level 843 (6.4%); anaphoric 1059 (8.1%); not a unit 915 (7.0%); unresolved 1115 (8.5%). Of the names that could in principle resolve (resolved + unresolved), **89.2%** do.
 
 By source (occurrences):
 
@@ -15,7 +15,7 @@ By source (occurrences):
 | jm54 | 1440 | 73.1% | 6.0% | 9.4% | 2.6% | 9.0% | 89.0% |
 | kirby1 | 2907 | 75.4% | 5.2% | 7.0% | 6.5% | 6.0% | 92.6% |
 | perc | 1530 | 61.9% | 9.8% | 11.2% | 9.0% | 8.1% | 88.4% |
-| prasad | 3251 | 73.1% | 8.1% | 8.1% | 3.2% | 7.4% | 90.8% |
+| prasad | 3251 | 73.2% | 8.1% | 8.1% | 3.2% | 7.4% | 90.9% |
 | wig07 | 172 | 73.3% | 1.2% | 5.2% | 10.5% | 9.9% | 88.1% |
 | wig08 | 200 | 66.5% | 3.5% | 9.5% | 12.5% | 8.0% | 89.3% |
 | wig09 | 213 | 72.3% | 7.5% | 10.8% | 2.8% | 6.6% | 91.7% |
@@ -37,7 +37,7 @@ By record type (records whose primary unit names all resolve / records with a pr
 | jm54 | 66.7% (3) | 95.5% (22) | 56.5% (69) | 0.0% (2) | 64.0% (25) | 76.9% (208) | 72.9% (236) | 63.6% (272) | 87.2% (141) | 77.8% (27) | 100.0% (4) | 72.4% (1009) |
 | kirby1 | 83.9% (31) | 45.7% (35) | 67.0% (182) | 53.3% (30) | 70.1% (67) | 69.1% (314) | 71.4% (304) | 80.2% (529) | 83.2% (369) | 75.9% (79) | 100.0% (18) | 75.1% (1958) |
 | perc | 95.8% (24) | 55.6% (9) | 58.6% (133) | 11.8% (17) | 61.3% (62) | 56.2% (185) | 62.5% (136) | 73.7% (213) | 70.6% (252) | 55.6% (63) | 66.7% (3) | 64.4% (1097) |
-| prasad | 73.1% (26) | 59.3% (27) | 62.9% (267) | 57.1% (7) | 70.0% (110) | 81.6% (510) | 79.9% (269) | 82.8% (471) | 88.6% (678) | 71.9% (64) | 57.1% (7) | 80.3% (2436) |
+| prasad | 73.1% (26) | 59.3% (27) | 62.9% (267) | 57.1% (7) | 70.0% (110) | 81.6% (510) | 80.3% (269) | 82.8% (471) | 88.8% (678) | 71.9% (64) | 57.1% (7) | 80.4% (2436) |
 | wig07 | - | - | 50.0% (2) | 0.0% (9) | 0.0% (1) | 30.0% (10) | 86.0% (43) | 72.2% (18) | 87.5% (24) | 60.0% (15) | - | 68.9% (122) |
 | wig08 | 100.0% (1) | 60.0% (5) | 35.7% (14) | 21.4% (14) | 50.0% (4) | 58.6% (29) | 60.0% (20) | 65.5% (29) | 85.2% (27) | 100.0% (2) | - | 60.0% (145) |
 | wig09 | 80.0% (10) | 100.0% (1) | 62.5% (24) | - | 57.1% (7) | 78.9% (19) | 78.6% (14) | 61.8% (34) | 82.6% (23) | 50.0% (2) | - | 70.9% (134) |
@@ -49,13 +49,13 @@ By record type (records whose primary unit names all resolve / records with a pr
 | wig15 | 100.0% (3) | 0.0% (1) | 13.8% (29) | 0.0% (5) | 35.7% (28) | 40.7% (27) | 90.0% (10) | 44.7% (47) | 72.9% (48) | 66.7% (12) | 50.0% (8) | 48.2% (218) |
 | wig16 | 40.0% (5) | 0.0% (1) | 40.0% (40) | 60.0% (5) | 57.1% (14) | 48.9% (47) | 73.0% (37) | 72.7% (88) | 68.5% (73) | 72.7% (22) | 100.0% (2) | 63.2% (334) |
 | wig17 | 0.0% (1) | - | 55.6% (9) | - | 38.5% (13) | 50.0% (10) | 100.0% (3) | 66.7% (15) | 66.7% (12) | - | - | 57.1% (63) |
-| **all** | 78.4% (139) | 62.8% (113) | 55.8% (917) | 27.3% (110) | 58.8% (391) | 68.8% (1614) | 70.4% (1506) | 75.3% (2106) | 80.9% (1944) | 66.7% (351) | 68.9% (74) | 70.9% (9265) |
+| **all** | 78.4% (139) | 62.8% (113) | 55.8% (917) | 27.3% (110) | 58.8% (391) | 68.8% (1614) | 70.5% (1506) | 75.3% (2106) | 81.0% (1944) | 66.7% (351) | 68.9% (74) | 70.9% (9265) |
 
 ## 2. Units added this round
 
-0 added to the 315 that existed before (previous round); total now 315. Ids of the prototype are unchanged; 13 prototype parents were corrected to the Dec 1941 charts (units/units_parent_fixes.txt).
+2 added to the 315 that existed before (previous round); total now 317. Ids of the prototype are unchanged; 16 prototype parents were corrected to the Dec 1941 charts (units/units_parent_fixes.txt).
 
-**Commonwealth** (0): 
+**Commonwealth** (2): `C_6381BTY`, `C_351BTY`
 
 **Japanese** (0): 
 
@@ -104,12 +104,13 @@ By record type (records whose primary unit names all resolve / records with a pr
 | 3 | gunners under Lieutenant McLeod | wig12:62 |
 | 3 | A troop of the gunners | wig12:135 |
 
-(854 distinct unresolved names, 1117 occurrences; the full list: `python3 units/resolve.py <batches> --all`.)
+(853 distinct unresolved names, 1115 occurrences; the full list: `python3 units/resolve.py <batches> --all`.)
 
 ## 4. OOB conflicts
 
-29 conflicts in `units/oob_conflicts.csv`: 13 where a dated `oob` record contradicts the parent in force (a real reorganisation or a mis-coded record), 16 where the 8 Feb 1942 reconstruction disagrees with the state built from the records. Examples:
+32 conflicts in `units/oob_conflicts.csv`: 16 where a dated `oob` record contradicts the parent in force (a real reorganisation or a mis-coded record), 16 where the 8 Feb 1942 reconstruction disagrees with the state built from the records. Examples:
 
+- C_12BDE: C_MALAYA (kirby/app10_oob.md) vs C_11DIV (kirby1:4116) on 1941-12-18: oob record changes the Dec-1941 parent
 - J_15ENG: J_25ARMY (kirby/app15.md) vs J_11INF (jm54:779) on 1941-12-26: oob record changes the Dec-1941 parent
 - J_5FA: J_5DIV (kirby/app15.md) vs J_11INF (jm54:779) on 1941-12-26: oob record changes the Dec-1941 parent
 - J_5RECON: J_5DIV (kirby/app15.md) vs J_11INF (jm54:779) on 1941-12-26: oob record changes the Dec-1941 parent
@@ -121,7 +122,6 @@ By record type (records whose primary unit names all resolve / records with a pr
 - C_53BDE: C_18DIV (gold kirby 4974-4982) vs C_11DIV (perc:2520) on 1942-01-21: oob record changes the Dec-1941 parent; EXPLAINED: kirby1:5385 puts 53 Bde under 11th Div only for the counter-attack ('would revert' to 18th Div): temporary under_command, not a change of parent
 - C_3_16PJB: C_15BDE (kirby/app10_oob.md) vs C_53BDE (prasad:5308) on 1942-01-24: oob record changes the Dec-1941 parent
 - C_2_29AIF: C_27AUSBDE (kirby/app10_oob.md) vs C_12BDE (kirby1:6682) on 1942-02-10: oob record changes the Dec-1941 parent
-- C_2_30AIF: C_27AUSBDE (kirby/app10_oob.md) vs C_8AUSDIV (kirby1:6871) on 1942-02-13: oob record changes the Dec-1941 parent
 
 Reference-vs-reference disagreements, found while seeding (not in the CSV):
 

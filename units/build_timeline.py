@@ -43,6 +43,13 @@ def single(res):
     return ids
 
 
+# arrival dates of formations that reached Malaya after 7 Dec 1941 (units/BMH_CROSSCHECK.md)
+_A45 = "prasad:4578 (first reinforcement convoy, 3 Jan 1942, brought 45 Ind Bde); bmh/indep note 1 (arrived January 1942)"
+_A44 = "44 Ind Bde arrived 22 Jan 1942 (C_44BDE); bmh/indep note 1 (arrived January 1942)"
+ARRIVAL = {"C_45BDE": ("1942-01-03", _A45), "C_7_6RAJ": ("1942-01-03", _A45), "C_4_9JAT": ("1942-01-03", _A45), "C_5_18GARH": ("1942-01-03", _A45),
+           "C_6_1PJB": ("1942-01-22", _A44), "C_7_8PJB": ("1942-01-22", _A44), "C_6_14PJB": ("1942-01-22", _A44)}
+
+
 def main(files):
     R = Resolver()
     U = R.units
@@ -71,7 +78,11 @@ def main(files):
         in_dec = any(k in r["src"] for k in REF_SRC[:3]) or r["src"].startswith("gold")
         frm = ("1941-12-07" if r["side"] == "C" else "1941-12-08") if in_dec else first.get(u, "")
         conf = "h" if in_dec and any(k in r["src"] for k in REF_SRC[:3]) else ("m" if frm else "l")
-        row = add(u, r["parent"], "part_of", frm, "", r["src"], conf, "parent at start (units.csv)" + ("" if in_dec else "; start = first dated mention"), True)
+        note = "parent at start (units.csv)" + ("" if in_dec else "; start = first dated mention")
+        if u in ARRIVAL:   # late arrivals whose 'gold' src would otherwise date them to 7 Dec 1941
+            frm, why = ARRIVAL[u]
+            conf, note = "m", "parent at start (units.csv); start = arrival in Malaya: " + why
+        row = add(u, r["parent"], "part_of", frm, "", r["src"], conf, note, True)
         openrow[(u, "org")] = row
     conflicts, unresolved, skipped_sub, applied = [], [], 0, 0
     oobs = [r for r in recs if r["r"] == "oob"]
@@ -188,6 +199,14 @@ def main(files):
                     note += f"; CHANGE from {cur['parent_id']}"
                 openrow[(u, "org")] = add(u, p, "part_of", d, "", src, r["conf"], note)
             else:
+                ops = [x for x in rows if x["unit_id"] == u and x["rel"] in ("under_command", "attached") and x["from_date"]]
+                later = [x["from_date"] for x in ops if x["from_date"] > d]
+                if later:   # earlier than an op row already built from the records: slot it in, closed by the next op row
+                    for x in ops:
+                        if x["from_date"] < d and (not x["to_date"] or x["to_date"] > d):
+                            x["to_date"] = d
+                    add(u, p, rel, d, min(later), src, r["conf"], "REORG: " + r["note"])
+                    continue
                 cur = openrow.get((u, "op"))
                 if cur and cur["to_date"] == "":
                     cur["to_date"] = d
@@ -231,6 +250,11 @@ def main(files):
             ("C_KAPISF", "1942-02-08"): "snapshot lists the ISF unit under HQ Malaya Command (task cut, K-fold note 8) while the Dec-1941 chart has it in Singapore Fortress: no dated source",
             ("C_FMSVF", "1942-02-08"): "FMSVF: kirby1/prasad:4932 puts it under 28 Bde in January; snapshot puts it under 18th Div; no dated source for the move"}
     conflicts = [c if (c[0], c[5]) not in EXPL else c[:6] + (c[6] + "; " + EXPL[(c[0], c[5])],) for c in conflicts]
+    # hand-entered conflicts with secondary OOB papers (units/oob_conflicts_manual.csv; e.g. the bmh cross-check): never applied to the state
+    mp = os.path.join(HERE, "oob_conflicts_manual.csv")
+    if os.path.exists(mp):
+        for r in csv.DictReader(open(mp)):
+            conflicts.append(tuple(r[k] for k in ("unit_id", "parent_in_timeline", "parent_in_other", "src_timeline", "src_other", "date", "what")))
     with open(os.path.join(HERE, "oob_conflicts.csv"), "w", newline="") as f:
         w = csv.writer(f); w.writerow(["unit_id", "parent_in_timeline", "parent_in_other", "src_timeline", "src_other", "date", "what"])
         w.writerows(conflicts)
