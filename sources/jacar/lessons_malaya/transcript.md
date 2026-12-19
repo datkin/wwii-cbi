@@ -2766,3 +2766,936 @@ fortress installations.
 (rest of page blank)                  63
 ```
 English: (6.7) Observation, especially fire observation. 7. Signals. 8. The value [?] of field works. 9. Weapons. 10. Rations. 11. Medical.
+
+## C14110578100 p.4, frame 1581: Ch.1 (1) terrain of the theatre; (2) the enemy's method of fighting
+
+```
+第一章 本期作戰ニ於ケル作戰地ノ地形及敵ノ
+    採リタル作戰要領
+一、作戰地ノ地形
+ 馬來半島ハ道路ノ兩側殆ド護謨林又ハ密林(ジヤングル)地帶ニシテ
+展望・通視共ニ良好ナラザルモ我ガ歩兵ノ包圍迂回行動ハ可能ナル作
+戰地ノ主要幹線道路ハ極メテ良好ナリシモ小流濕地多クシテ橋梁
+數極メテ多ク敵ハ退却ニ方リ道路及此ノ多數ノ橋梁ヲ殆ド徹底的ニ破壞セリ
+二、敵軍ノ採リタル作戰(戰斗)要領
+ 敵ハ道路橋梁ノ破壞ヲ以テ唯一ノ障碍トナシ之ニ蛇腹式鐵條網ヲ構
+築シ地雷ヲ敷設シ又破壞ノ附近ノ要地ニハ重火器對戰車砲等ヲ
+配シ其ノ後方ニ砲兵陣地ヲ有シ時々猛烈ナル火力ヲ以テ道路上ノ要點特ニ橋
+梁・道標[?]・屈曲点[?]等ノ線等ニ指向シ專ラ我ガ軍ノ破壞橋梁ノ
+補修作業及展開ヲ妨害シ前進ヲ遲滯セシムルモノノ如シ然レド
+モ主トシテ狀況[?]ヲ觀測スルコト[?]少ク測地ヲ利用シ限定セル地域ノミニ盲[?]
+                                                    64
+```
+English: **Chapter 1. Terrain of the theatre in this operation and the enemy's method of operations.**
+**1. Terrain.** On the Malay peninsula both sides of the roads are almost all rubber or dense jungle, so that neither view nor line of sight is good, but
+our infantry's envelopment and outflanking moves were possible. The main trunk roads of the theatre were extremely good, but there are many small streams
+and wet ground and therefore a very large number of bridges; the enemy, as he withdrew, destroyed the roads and this large number of bridges almost
+completely.
+**2. The enemy's method of operations (fighting).** The enemy made the destruction of road bridges his only obstacle; at it he built concertina
+(蛇腹式) wire and laid mines, posted heavy weapons, anti-tank guns etc. at key points near the demolition, and had artillery positions behind; from time
+to time he directed violent fire on key points of the road, especially lines such as bridges, signposts [?] and bends [?], apparently purely to hinder our
+repair of the destroyed bridges and our deployment and to delay our advance. But, being mostly unable [?] to observe, he used survey (測地) and fired blind
+[?] (continued)
+
+## C14110578100 p.5, frame 1582: Ch.1 (2) cont. — enemy infantry and artillery
+
+```
+射ヲ浴セシヲ以テ我ガ砲列陣地並ニ觀測所ヲ制壓セラレシコトハ稀ニ
+シテ我ガ歩兵モ其ノ地域ヲ避クルトキハ損害少シ但シ不用意ニ其ノ地
+域ニ進入セバ甚大ノ損害ヲ蒙レリ
+[1?]、歩兵
+ (イ)歩兵陣地ハ一般ニ簡單ナル立射用散兵壕程度ノモノニシテ至近
+距離ヨリ小銃特ニ自動小銃ヲ以テ狙擊スルモ各陣地ノ連繫ハ
+不良ナリ
+ (ロ)突擊ハ實施スルモ多クハ手榴彈ヲ投擲シ銃劍ヲ振ヒテ突入シ來
+ルコトナキハ支那軍ト同一ナリ
+[2?]、砲 兵
+ (イ)敵砲兵ハ敵軍ノ主兵トモ言フベク砲兵ノ行動ニ依リテ敵軍ノ行動
+決ス
+ (ロ)要點ニ對シ一定時間ニ限リ地域射擊ヲ實施シ必ズ數回ノ效力[?]射
+擊ヲナシ精度概シテ良好ナリ
+```
+English: [...fired blind] only into limited areas, so our gun lines and observation posts were rarely neutralised, and our infantry suffered few losses
+when it avoided those areas; but when it entered them carelessly it suffered very heavy losses.
+**[1?] Infantry.** (a) Infantry positions were generally no more than simple standing fire trenches; they snipe from very close range with rifles and
+especially automatic rifles [Bren/Tommy guns], but the positions are badly linked with one another. (b) They do counter-attack, but mostly throw hand
+grenades and do not come in with the bayonet — the same as the Chinese army.
+**[2?] Artillery.** (a) The enemy artillery may be called the enemy's main arm: the enemy's movements are decided by what his artillery does. (b) Against
+key points it fires area fire limited to a set period, always fires several rounds of fire for effect [?], and its accuracy is generally good.
+
+## C14110578100 p.6, frame 1583: Ch.1 (2) cont. — enemy artillery (cont.), anti-tank guns, tanks, aircraft
+
+```
+ (ハ)砲兵ハ歩兵ノ行動ニ無關係ナル射擊ヲ實施シ歩兵ハ危殆ニ瀕
+スルヤ僅ニ其ノ要求ニ依リ之ヲ支援シアルガ如シ
+ (ニ)砲兵陣地ノ掩體ハ極メテ薄弱ニシテ人員ニ對スル若干ノ掩壕ヲ有
+スル外火砲ノ掩體ヲ構築シアルモノナシ
+ (ホ)大射向變換ヲ容易ナラシムル爲一[?]級ノ火砲ニハ車輪下ニ輪形
+覆板ヲ裝シアリ
+3、速 射 砲
+ (イ)陣地ヲ道路兩側地區ニ占領シ砲手ノ動作ハ大膽ニシテ精度亦
+良好ナリ火砲ハ基[?]搭[?]式トナシ全周ニ對シテ射擊シ得
+ (ロ)掩體ヲ構築シアリシハ稀ナリ
+4、戰 車
+ 單ニ自動車ノ援護ト見ルベキ可[?]ナシ
+5、飛 行 機
+ 飛行機樣式ハ「ソ」軍ニ同ジ
+                                                    65
+```
+English: (c) The artillery fires without regard to what the infantry is doing; it appears to support the infantry only at its request when the infantry is
+in danger. (d) Cover at artillery positions is very weak: apart from a few shelters for the men, no gun had an emplacement built. (e) To make large
+switches of line easy, the guns of one [?] class have a circular platform fitted under the wheels [the 25-pdr firing platform].
+**3. Anti-tank guns.** (a) They occupy positions in the ground either side of the road; the gunners act boldly and are accurate. The gun is on a
+pedestal [?] mounting and can fire all round [2-pdr on its tripod platform]. (b) They had rarely built emplacements.
+**4. Tanks.** Nothing worth noting [?] beyond their being an escort for motor vehicles [i.e. carriers / armoured cars as convoy escort].
+**5. Aircraft.** The aircraft types [or: air methods] are the same as the Soviet army's.
+
+## C14110578100 p.7, frame 1584: Ch.1 (2) cont. — enemy aircraft; enemy ruses (Kampar, Gemas, Tanjong Malim)
+
+```
+低空(一〇〇―二〇〇米)ニテ大膽ナル地上掃射及爆擊ヲ反復實
+施ス(道路兩側概ネ一〇〇米以内ノ地域)
+6、敵軍ハ左ノ如キ謀略ヲ實施セシコトアリシヲ以テ注意ヲ要ス
+ (イ)敵ハ住民ヲ使用シ射[?]擊ニ有利ナル目標(我ガ砲兵陣地及我ガ軍ノ
+通過スベキ主要路等)附近ニ於テ火[?]ヲ上ゲ合圖スルコトアリ(「カンパ
+ル」及「ガマス」附近ノ戰斗)
+ (ロ)日本軍ノ利用セントスル家屋及自動車等ニ爆破裝置ヲ爲セシコトア
+リシコトアリ(「タンジヨンマリム」附近ノ戰斗以後)
+ (ハ)道路兩側草地内ニ隱密[ニ]地雷ヲ設置シアリ當[?]隊大隊長以下
+四名之ニ依リ負傷セリ
+ (ニ)敵ハ我ガ軍ノ車輛部隊等ノ行進ノ爲メ生ズル音響ヲ道路近
+クノ民家ニ裝置セル電話機ニ依リ部隊通過ノ時ヲ知リ直
+チニ敵砲兵ハ其ノ地點ニ阻止射擊ヲ實施セシコトアリ(「ガマス」
+附近ノ戰斗)
+```
+English: [Aircraft, cont.:] they repeatedly carry out bold ground strafing and bombing at low level (100-200 m), in the zone roughly within 100 m of either
+side of the road.
+**6. The enemy used the following ruses, which call for care.** (a) He used inhabitants to raise fires [?] as signals near targets favourable for fire
+(our artillery positions, main roads our troops must pass, etc.) (fighting near Kampar and Gemas). (b) He fitted demolition charges [booby traps] to houses
+and motor vehicles the Japanese were likely to use (from the fighting near Tanjong Malim onward). (c) He laid mines concealed in the grass either side of
+the road; a battalion commander of this [?] unit and three others (four in all) were wounded by them. (d) Using telephones installed in houses near the
+road, he picked up the noise made by our vehicle columns on the march, learned when units were passing, and his artillery at once put down interdiction
+fire on that spot (fighting near Gemas).
+
+## C14110578100 p.8, frame 1585: Ch.2 Lessons of combat — 1. Employment of artillery in Malaya: (1) task organisation
+
+```
+第二章 戰斗ノ教訓
+ 第一 馬來作戰ニ於ケル砲兵ノ運用
+一、軍隊區分
+ イ、前衞又ハ突進隊ニ配屬スル砲兵ハ大隊長之ヲ指揮スル二中隊ヲ適
+當トス
+ 本作戰ノ初期ニ於テハ前衞又ハ突進隊ニ單[?]ニ中隊又ハ獨立中
+隊或ハ小隊ニ分割使用セラレタルモ現在ノ砲兵ノ編成裝備特ニ
+連絡機關ノ僅少ナル中隊ノミニテハ威力發揮ハ困難ナリ
+ 而シテ前記ノ如ク軍隊區分ヲ決定セラレタルハ戰場一般ノ地形ガ
+砲兵ノ展開ヲ許サザルモノト認メラレタルモ砲兵陣地ハ護謨林内ト
+雖モ準備ニ余裕ヲ與フレバ其ノ選定ハ可能ナリ
+ ロ、優勢ナル敵砲兵ヲ制壓シ且直協戰斗ニ徹底スルニハ更ニ十五
+榴一大隊ヲ必要トス現編成ニ於テ山砲一大隊ヲ配屬セバ野砲ニ
+大隊ヲ以テ廣キハ八粁ノ正面ニ亘リ直協及對砲兵戰ヲ實施セザル
+                                                    66
+```
+English: **Chapter 2. Lessons of combat. Part 1. Employment of artillery in the Malaya operation. 1. Task organisation.**
+(a) The artillery attached to an advanced guard or a thrust unit (突進隊) should be two batteries under a battalion commander. Early in this operation
+batteries, independent batteries or even sections were split off singly [?] to advanced guards or thrust units, but with the present artillery
+organisation and equipment, and especially the scarcity of signal means, a battery alone can hardly make its power felt. The task organisation above was
+decided on because the ground of the battlefield in general was thought not to allow artillery to deploy; but gun positions can be found even inside rubber
+if time is allowed for preparation.
+(b) To neutralise the superior enemy artillery and also to carry direct support through thoroughly, one more battalion of 15 cm howitzers is needed. Under
+the present organisation, if one mountain-gun [?] battalion is attached [sic; probably: detached], the remaining two field-gun battalions have to carry out
+both direct support and counter-battery fire over a front up to 8 km wide, (continued)
+
+## C14110578100 p.9, frame 1586: (1) cont. — attached 96-type 15 cm howitzer battalion; (2) command relations; (3) choice of positions
+
+```
+ベカラズ從ッテ徹底セル直協戰斗ノ實施ハ困難ナリ
+ 本期作戰ニ於テ某期間九六式十五榴一大隊ヲ配屬セラレ師[?]團[?]
+砲兵ノ任務達成ニ遺憾ナカラシメタリ
+二、砲兵ノ隷屬指揮ノ關係
+ 一部ノ砲兵ヲ歩兵或ハ戰車等ニ配屬セル場合ニ於テモ所要ニ應ジ砲兵
+隊長ノ統一指揮ニ入ラシメ或ハ復歸セシムルヲ可トス
+ 特ニ追擊ヨリ陣地攻擊ニ移行セル場合ハ速カニ砲兵隊長ノ統一
+指揮ニ復シ砲兵火力ノ運用ヲ適切ナラシムルヲ要ス
+三、陣地選定
+ イ、觀測所及砲列陣地ハ共ニ主義ニ於テハ歩兵ノ第一線主義ヲ可ト
+スルハ言ヲ俟タザル所ナルモ本作戰地ハ一般ニ森林地帶多ク視界甚[?]
+狹[?]射界ヲ妨害スルコト極メテ大ナリ特ニ野砲ニ在リテハ彈道高ノ關係
+ニ依リ近距離目標ノ射擊困難ナル場合多々アリ又第一線近ク
+觀測所ヲ推進スルモ歩兵ハ地形ヲ利用センガ爲多クハ道路兩側ノ ...
+```
+English: so that thorough direct support is hard to carry out. In this operation a battalion of Type 96 15 cm howitzers was attached for a period, and
+the division [?] artillery's tasks were accomplished without shortfall.
+**2. Command relations of the artillery.** Even when part of the artillery is attached to infantry, tanks etc., it should be brought back under the
+artillery commander's unified command, or returned to him, as needed. Especially when passing from pursuit to attack on a position, it must quickly come
+back under the artillery commander's unified command so that artillery fire is properly used.
+**3. Choice of positions.** (a) It goes without saying that in principle both the observation posts and the gun lines should be right up with the infantry
+front line. But the theatre is generally heavily forested, the field of view very [?] narrow [?], and the obstruction to the field of fire extremely great;
+with field guns in particular the trajectory height often makes fire at close targets difficult. And even when OPs are pushed up close to the front line,
+the infantry, to use the ground, mostly [keeps to] both sides of the road ... (continued)
+
+## C14110578100 p.10, frame 1587: (3) choice of positions cont. — observation patrols; position choice by task (Singapore)
+
+```
+ヤングル」地帶ニ進入セルヲ以テ歩砲間ノ連絡極メテ困難ニシテ且視界
+益々不良トナリ其[?]ノ任務ヲモ達成シ得ザル結果ニ陷リシコトアルヲ以
+テ放列陣地ハ過度ニ前進セシムルコトナク又主觀測所ハ高地ヲ利
+用スルノ著意ヲ必要トス
+ 然レドモ觀測斥候ヲ第一線歩兵ニ跟隨セシメ連絡及射彈ノ誘導
+ニ任ゼシメ其ノ効果大ナルコトアルヲ以テ之ヲ利用スルノ著意亦肝
+要ナリ蓋シ單ニ砲兵陣地ノ第一線推進ヲ以テ更ニ任務達成容易
+ナラント判斷スルハ適當ナラズ
+ ロ、砲兵陣地ハ任務ニ應ジ適切ニ決定セザルベカラズ照南島市街西北方
+ノ陣地ヲ攻擊スルニ方リ全砲兵ヲ以テ廣正面ノ對砲兵戰ニ任ジ依
+然トシテ敵陣地全般ヲ瞰下シ得ル制[?]高地点ニ配置シ悉ク之ヲ標
+定制壓セリ
+ 照南島攻擊ニ於ケル砲兵隊ノ陣地別紙要圖ノ如シ
+                                         四
+                                                    67
+```
+English: [... the infantry, to use the ground, mostly] goes into the 'jungle' on both sides of the road, so liaison between infantry and artillery becomes
+extremely difficult and the view still worse, and there were cases where the result was that [the artillery] could not accomplish [any of] its tasks.
+Therefore gun lines should not be pushed too far forward, and the main OP should make a point of using high ground. On the other hand, observation patrols
+(觀測斥候) attached to the front-line infantry for liaison and for directing fire have at times been very effective, and making use of them is also
+essential. In short, it is wrong to judge that the task becomes easier merely by pushing gun positions up to the front line.
+(b) Gun positions must be chosen to suit the task. In the attack on the position north-west of the city on Syonan Island [Singapore], the whole artillery
+was given counter-battery over a wide front; it was placed, as before, on commanding [?] points from which the whole of the enemy position could be
+looked down on, and it located and neutralised every one [of the enemy batteries]. The artillery positions in the attack on Syonan Island are as in the
+attached sketch. [Page mark 四 = 4; book p.67.]
+[Note: 照南島 'Syonan-tō' was the name given to Singapore island on 17 Feb 1942; the text was written after that date.]
+
+## C14110578100 p.11, frame 1588: sketch — artillery positions on Singapore island, about 13 Feb
+
+```
+(title, top right)  砲兵隊陣地要領圖
+                    (於二月十三日頃)
+(left, on hill 581[?] with triangle = OP)  5A  (OP/HQ symbol)   ;  oval: Ⅱ 5A  (-1) with battery symbol
+(oval, hill 255 with OP)  ⅡA  Ⅱ  ; battery symbol
+(oval, hill 300[?] with OP)  5A  I  ;  IA  with two battery symbols
+(narrow oval along road)  競馬場  ; ⅡA  第一線ニ配置  ; battery symbol near 145[?]
+(heights) 147[?]  95  2Km[?]
+(centre right)  9iB  with arrow eastward to a hatched enemy line
+(right) hatched arcs (enemy positions) on hills 160, 70[?], 78; two enemy gun symbols (o┤┤<) ;
+        three large ovals marked 田/王 (right) and two marked 出 (bottom)
+(heavy broken line across sketch: road / railway [?])
+備考
+ 一、戰場ハ到ル處護謨林地帶ナルヲ以テ觀測所ハ本要圖ノ高地ノ他ニナ
+   ク第一線ニ推進スルモ敵砲兵ノ制壓ハ不可能ナリ
+ 二、然シテ砲兵隊ノ主任務ハ敵砲兵制壓ニアリシヲ以テ制高地点ニ▲ヲ置キ敵砲
+   兵制壓ヲ遺憾ナク實施シ得タリ
+                                         1588   68
+```
+English: **Sketch: outline of the artillery positions (about 13 February).** Shows 5FA (5A) and its battalions on the high ground north-west of Singapore
+town: the regiment's OP on the highest hill (581 [?]; probably Bukit Timah, actually 177 m/581 ft); II/5A (less one battery, "-1") in an oval round
+it; II A (an attached battalion, or II Bn, Type-96 15 cm? — symbol ⅡA) on hill 255 with its OP; I/5A on hill 300 [?]; a further ⅡA strung along the road
+past the racecourse (競馬場, the Bukit Timah racecourse) "deployed in the first line" (第一線ニ配置). East of it 9iB [9th Inf Bde, J_9BDE] with an arrow to
+the enemy line. To the east, hatched arcs mark enemy positions on hills 160, 70 [?] and 78, two enemy gun symbols, and large ovals marked 田/王 and 出
+(probably enemy battery or depot areas; meaning not certain).
+Remarks: 1. The battlefield is rubber everywhere, so there were no OPs except on the heights in this sketch; even pushing [OPs] up to the front line, it was
+impossible to neutralise the enemy artillery [from there]. 2. But since the artillery's main task was to neutralise the enemy artillery, OPs (▲) were placed
+on the commanding heights, and counter-battery fire was carried out completely satisfactorily.
+
+## C14110578100 p.12, frame 1589: Part 2 Organisation and equipment from experience — (1) organisation
+
+```
+第二 作戰ノ經驗ニ基ク砲兵ノ編成裝備
+ 其ノ一 編成
+一、師團砲兵ハ左ノ如キ編成ヲ可トス
+ 砲兵聯隊本部 ┌ 野砲大隊(大隊ハ野砲二[?]中十[?]榴一中トス)
+            └ 九六式十五榴一大隊(三中)
+ 師團砲兵ノ任務ハ極メテ廣範圍ニシテ適時歩兵ノ要求ヲ充足シ得
+ル爲ニハ概ネ各部隊ニ對シ其ノ任務ヲ附與シ之ニ對スル諸準備
+ヲ周到ナラシメ置クコト必要ナリ
+ 而シテ對砲兵戰ト歩兵直協ノ協同トハ其ノ戰斗準備ニ大ナル差アルト
+共ニ兩者兼[?]務[?]ノ場合ハ射擊轉[?]移[?]ニ時間ヲ要シ戰機ヲ失スル懼大ナリ
+ 尚對砲兵戰ハ師團砲兵以外ニ直[?]協[?]砲兵之ニ任ズルト雖モ第一線諸
+兵部隊ノ攻擊動作ヲ援護スル爲敵砲兵ヲ適時適切ニ之ヲ制壓
+セシ[?]ムル爲ニハ道路及交通等ノ關係ヨリ師團砲兵ニ依ルヲ可トス
+ 故ニ師團砲兵ハ前記ノ如キ編成ヲトリ山砲ハ特殊ナル地形ニ行動ヲ企
+                                                    69
+```
+English: **Part 2. Organisation and equipment of the artillery based on the experience of the operation. Section 1. Organisation.**
+1. The divisional artillery should be organised as follows: regimental HQ; field-gun battalions (each of two [?] field-gun batteries and one 10 cm [?]
+howitzer battery); one battalion of Type 96 15 cm howitzers (three batteries).
+The divisional artillery's tasks are very wide; to meet the infantry's requests in time, each unit must as a rule be given its task beforehand and all
+preparations for it made thoroughly. Counter-battery fire and direct co-operation with the infantry differ greatly in their preparation, and when one unit
+does both [?] the switch [?] takes time and there is great danger of missing the moment. Further, although [units] other than the divisional artillery,
+[i.e.] the direct-support [?] artillery, may take on counter-battery, in order to neutralise the enemy artillery promptly and properly so as to cover the
+attack of the front-line units of all arms, it is better, because of the roads and traffic, to rely on the divisional artillery. Therefore the
+divisional artillery should be organised as above, and mountain guns, when action is planned in special terrain, ... (continued)
+
+## C14110578100 p.13, frame 1590: (1) organisation cont. — regimental HQ establishment; lorries
+
+```
+圖スル師團ニ直協砲兵大隊トシテ加フルヲ可トス
+二、聯隊本部ノ編成
+ 從來ノ編成ノ如ク觀測掛將校下士官ノ定員ナク觀測手若干[?]名ニシ
+テ又通信ハ掛將校ノ外通信手僅ニ二名ノ如ク貧弱ナル編成
+ニシテハ砲兵團司令部ヲ有セザル師團砲兵ノ聯隊本部トシテハ戰
+斗實行上支障多キヲ以テ左ノ如ク増加スルヲ要ス
+  情報掛將校    一
+  觀測掛將校    一
+  觀測掛下士官   二[?]
+  觀 測 手     四
+  連絡掛下士官   一
+  通信掛下士官   〃[?]
+  通 信 手     二四[?]
+三、自動貨車ハ現在不足ナルモ更ニ三車輛ヲ増加セザレバ戰斗實
+                                         五
+```
+English: [... mountain guns, when action in special terrain is] planned, should be added to that division as a direct-support artillery battalion.
+**2. Organisation of the regimental HQ.** With the existing establishment — no observation officer or NCO, only a few [?] observers, and for signals only
+the signals officer and a mere two signallers — so poor an organisation causes many difficulties in action for the regimental HQ of a divisional artillery
+that has no artillery-group HQ above it; it must be increased as follows: intelligence officer 1; observation officer 1; observation NCOs 2 [?];
+observers 4; liaison NCO 1; signals NCO 1 [ditto mark?]; signallers 24 [? "二四"; could be 2-4].
+**3. Lorries** are at present short, but unless three more vehicles are added, [execution of combat] ... (continued) [Page mark 五 = 5.]
+
+## C14110578100 p.14, frame 1591: (1) cont. — the ammunition train; ammunition for the Johore Strait crossing
+
+```
+行上支障多シ
+[?]、段列ニハ連絡用小型乘用車及編成上段列ノ下士官・傳令ヲ増加
+スルヲ要ス
+ (ハ[?])本次[?]ノ如ク比較的兵站ト遠隔シテ位置セザルベカラザル狀況ニ
+於テ連絡業務[?]ヲ必要トシ又頗ル多クノ彈藥ヲ射耗スル場合彈
+藥集積所ノ指揮及彈藥交付所ニ於ケル彈藥受領等段列長ノ
+業務ハ極メテ繁雜ニシテ戰斗ニ影響スル場合ナシトセズ
+四、彈藥車ニ砲手ヲ増加スルヲ要ス
+ 本作戰ニ於テ「ジヨホールバール」水道渡河ニ際シ各隊ノ集積セル彈藥
+ハ二三四五〇[?]發ニ達シ之ヲ補充スル砲手僅カニ段列ニテ二名ナリ
+遠地[?]ナルノミナラズ[?]地點[?]ナリシハ[?]......彈藥ノ補充ニ於テモ運轉手ハ亦彈藥運搬
+ニ使用セラレ[?]......極メテ大ニシテ事故ノ原因トナリ砲手ハ過勞大ナリ
+[五?]、混戰ニ敵ノ攻擊[?]ヲ受[?]クル[?]......[illeg]......主旨ハ可ナルモ戰斗ニハ必
+ズシモ[?]我ガ兵[?]ノ指揮又通信[?]ニハ苦[?]シム[?]ベシ故ニ頑強ナル敵ノ抵抗ニ
+                                         六        70
+```
+English: [... unless three more lorries are added, execution of the fight] is much hampered.
+[?] The ammunition train needs small cars for liaison, and more NCOs and orderlies in its establishment. (c [?]) When, as this time, it has to be
+positioned relatively far from the line of communication and liaison work is needed, and when very large amounts of ammunition are fired, the train
+commander's work — running the ammunition dumps, drawing ammunition at the ammunition issue points, etc. — becomes extremely complicated and can affect
+the fighting.
+**4. More gunners are needed on the ammunition vehicles.** In this operation, for the crossing of the Johore Bahru strait, the ammunition dumped by the
+units reached 23,450 [?] rounds [read 二三四五〇發; the fourth figure could be read 日], and the gunners to replenish it were only two [per vehicle?] in
+the train. Not only was [the dump] far off [?] ... in replenishing ammunition the drivers too were used to carry ammunition ... [their fatigue was]
+extremely great and became a cause of accidents, and the gunners were badly overworked.
+[5?] [Two columns largely illegible: something about being attacked by the enemy in a mêlée ... the principle is sound, but in action command and
+signalling will be difficult; therefore against stubborn enemy resistance ...] (continued) [Page mark 六 = 6; book p.70.]
+
+## C14110578100 p.15, frame 1592: (1) end; Section 2 Equipment — cars, repair, special shells, wireless, rubber tyres for the 10 cm howitzer
+
+```
+砲[?]ノ指揮ニ戰斗ニ於ケル編成ヲ有スルコト[?]近接ノ戰斗ニ於テモ敵ヲ擊退シ得
+ル要訣ナリ
+ 其ノ二 裝 備
+一、從[?]大[?]隊ノ有線班(小隊)ニハ指揮連絡用トシテ小型乘用車各二[?]
+自轉車數輛ヲ裝備スルヲ要ス
+ 側車及オートバイハ音響甚大ニシテ敵前近ク特ニ夜間ノ行動ハ敵ノ
+注意ヲ惹キ敵砲彈ヲ誘致スルコト屢々アリ
+二、大隊ニ少クモ一組ノ自動車修理機關(人員材料共)ヲ必要トス
+三、「ジヤングル」及護謨林内ニ於テハ射彈觀測困難ナル場合多キヲ以テ
+若干ノ特殊彈ヲ比較的多ク裝備スルヲ可トス 發煙彈・榴霰彈・燒夷
+彈(カ彈[?])
+四、「ジヤングル」又ハ護謨林内ニ於テハ近距離ト雖モ大[?]號無線機ノ通
+信不能ナリ
+五、九一[?]式十榴ハ速カニ護謨輪帶ヲ使用セシムルヲ要ス放列占領[?]ノ不便ハ
+戰機ヲ逸スルニ至ル
+```
+English: [... to have an organisation for fighting under the] command of the guns [?] is the key to being able to drive the enemy off even in
+close-quarter fighting.
+**Section 2. Equipment.** 1. The wire sections (platoons) of the battalions need two [?] small cars each and several bicycles for command and liaison.
+Sidecars and motorcycles are very noisy; moving near the enemy, especially at night, they often attract the enemy's attention and draw his shellfire.
+2. Each battalion needs at least one motor-vehicle repair team (men and materials). 3. In 'jungle' and rubber, observation of fall of shot is often
+difficult, so a relatively large proportion of certain special rounds should be carried: smoke, shrapnel, incendiary (カ彈 [?]). 4. In jungle or rubber
+the No. [?] wireless sets cannot communicate even at short range. 5. The Type 91 [?] 10 cm howitzers must be given rubber tyres quickly; the difficulty of
+bringing them into action [?] leads to missing the moment.
+
+## C14110578100 p.16, frame 1593: equipment cont. (telephones); Part 3 Marches of large motor units and traffic control
+
+```
+六、通信器材ノ現在攜行シアル通信器材ハ動員以來ノモノニシテ相當使用
+シ戰斗間砲彈ノ音ニテ通信不能ナルコトアリ又感度良好ナル電話
+機ガ妨害セラレ通信困難ナルコト屢々ナリ(震[?]動式電話機)
+全部九二式トナスヲ要ス
+ 第三 大ナル自動車部隊ノ行軍特ニ其ノ交通統制ニ就テ
+一、火砲ヲ牽引シ貨物ヲ滿載セル自動貨車ノ平均時速ハ一五―二〇粁ナリ
+行軍ノ長[?]徑[?]ハ一二粁位ヲ標準トシテ可ナリ當聯隊第二大隊ノ經驗
+セシ「シ[?]ン[?]ゴラ」―「タ[?]ン[?]カク[?]」(八[?]八四粁)間ノ行軍ノ結果附表第一ノ如シ
+二、長期海上輸送後自動車部隊ガ行軍ニ移ルトキハ狀況之ヲ許セバ
+陸地ニ於テ少クモ一日車輛ノ整備ヲ行フコト肝要ナリ
+三、行軍軍紀ノ確立ト交通統制ハ將校ノ活躍如何ニ依リ良否ヲ決
+定シ又交通統制ハ各級指揮官ノ著意ニ因リテ之ガ確實ナ
+ル實施ヲ監督指導セザレバ後方部隊ハ前方部隊ヲ追越サントスルモ却[?]テ前方部隊
+[?]重要ナル自動車ヲ道路中[?]ニ横[?]止[?]シテ其ノ戰機ヲ逸セシメ或ハ對
+                                         七        71
+```
+English: **6. Signal equipment.** The signal equipment now carried dates from mobilisation and has had considerable use; in action the noise of shells
+sometimes makes communication impossible, and the sensitive telephones (vibrator [?]-type sets) are often interfered with, making communication
+difficult. All should be replaced by the Type 92.
+**Part 3. Marches of large motor units, especially traffic control.** 1. The average speed of lorries towing guns and fully loaded is 15-20 km/h. A
+march-column length [長徑 ?; or "first day" 初日] of about 12 km may be taken as the norm. The results of II/5FA's march over the [8]84 km between Singora [?] and Tangkak [?]
+are in Annex Table 1 [p.19; the table totals 883.8 km over 14-19 Jan, so the figure read "八四" is probably "八八四"]. 2. When a motor unit goes onto the march after a long sea voyage, it is essential, if the
+situation permits, to spend at least one day on land servicing the vehicles. 3. Good march discipline and traffic control depend on how active the
+officers are; and unless traffic control is supervised and directed by commanders at every level so that it is actually carried out, rear units try to
+overtake forward ones and instead [the forward units ...] leave important vehicles stopped across [?] the road, so that the moment is lost, or ...
+(continued) [Page mark 七 = 7; book p.71.]
+
+## C14110578100 p.17, frame 1594: Part 3 cont. — intervals, vehicles off the road, Bukit Timah junction, air attack, night driving
+
+```
+空襲顧慮上各[?]車ノ距離ヲ大ナラシメテ行進スルモ後方ヨリ他部隊
+ノ車輛隨意ニ列中ニ入リ指揮ヲ困難ナラシムルノミナラズ其ノ目的ヲ
+沒却スルニ至ルヲ以テ行軍序列ニ關シテハ能ク指揮官以下一兵ニ至
+ル迄十分徹底シテ教育スルコト必要ナリ
+四、作戰當初ハ自動車數[?]多ク道路上ニ蝟集シ傳令車ト雖モ行進
+極メテ困難ナリシガ一度敵機ノ空襲ヲ受クルヤ各部隊ハ凡ユル手段
+ヲ講ジテ護謨林或ハ「ジヤングル」内ニ車輛ヲ配置セリ此ノ体驗ニ依リ爾
+後ハ悉ク路外ニ車輛ヲ配置スルノ習性ヲ得タリ然レドモ最後ノ「シンガ
+ポール」攻擊ニ於テ「ブキテマ」三叉路ニ更ニ車輛蝟集シ大損害ヲ蒙ル
+ニ至レリ
+五、敵飛行機ハ概ネ道路ニ沿ヒ對地攻擊ヲ行フヲ以テ車輛ヲ停止又ハ集
+結スル場合ハ道路ヨリ概ネ[一?]〇〇米以上離隔セシムルヲ可トス
+六、今次作戰ニ於ケル行軍ハ夜行軍ニ依レル場合多カリキ制空權ヲ完
+全ニ把握シタル場合ニ於テモ尚然リ而シテ操縱手ノ夜間操縱ハ不慣ノ
+```
+English: [... or,] even though vehicles march with wide intervals out of concern for air attack, vehicles of other units from behind push into the column
+at will, which not only makes command difficult but defeats the purpose [of the intervals]; so everyone from the commander to the last private must be
+thoroughly taught the order of march.
+4. At the start of the operation many vehicles bunched on the road and even despatch vehicles could hardly move; but once they had been attacked by enemy
+aircraft every unit took every measure to put its vehicles into the rubber or the 'jungle'. From this experience they acquired the habit of always parking
+off the road. Yet in the final attack on Singapore vehicles again bunched at the Bukit Timah road junction (三叉路) and suffered heavy losses.
+5. Enemy aircraft mostly attack ground targets along the roads, so when vehicles halt or assemble they should be kept [1?]00 m or more from the road.
+6. In this operation marches were mostly by night — even when we had complete command of the air. Drivers were [mostly] unused to night driving ...
+
+## C14110578100 p.18, frame 1595: Part 3 end — night driving; battery drain; officers
+
+```
+者多ク特ニ敵前ニ於テ然リ夜行軍ノ訓練ノ要大ナルモノアリ遲々タル
+夜行軍ハ自動車ノ電氣消耗大ナリ
+ 戰斗間ノ前進ニ於ケル車輛部隊ノ直接ノ指揮官ハ想像以上ニ努力
+ヲ要ス即チ旺盛ナル責任觀念ヲ以テナス適切ナル指揮ト其ノ實行
+監督トハ有爲ナル將校ニアラザレバ實行困難ナリ
+(rest of page blank)                     八        72
+```
+English: [Many drivers were unused to night driving], especially in front of the enemy; there is great need of training in night marches. Slow night
+marches drain the vehicles' electrical systems [batteries] heavily.
+The immediate commander of a vehicle unit advancing during battle has to make more effort than one imagines: proper command, given with a strong sense of
+responsibility, and supervision of its execution are hard to achieve except by capable officers. [Page mark 八 = 8; book p.72.]
+
+## C14110578100 p.19, frame 1596: Annex Table 1 — march of II/5FA HQ and 6th Battery, 14-19 January [1942]
+
+```
+附表第一  第二大隊本部及第六中隊行軍實施計畫表
+月日 | 時刻            | 所要時間(休止ヲ含ム) | 實動時間 | 經路                 | 平均時速(休止ヲ含ム) | 行程
+一、一四 | 自一八〇〇 至〇一〇〇[?] | 〇七〇〇    | 〇五四一 | 「シ[?]ンゴラ」―「サ[?]ダオ」 | 一〇、五(粁)     | 七二(粁)
+一、一五 | 自[?]〇[?]〇 至一九[?]〇〇[?] | 〇九三五[?] | 〇四四八 | 「サ[?]ダオ」―「ルナス」  | 一九、一       | 一七〇、〇
+一、一六 | 自〇八〇〇[?] 至一九〇〇[?] | 一一〇〇[?] | 〇八三〇[?] | 「ルナス」―「イポー」   | 一七、一       | 一八九、〇
+一、一七 | 自〇八〇〇[?] 至一八〇五[?] | 一〇〇五[?] | 〇六三〇[?] | 「イポー」―「カ[?]ジ[?]ャン[?]」 | 一七、三[?]   | 一七三、八[?]
+一、一八 | 自〇八〇〇[?] 至一六四〇[?] | 〇八四〇   | 〇六三五[?] | 「[?]」―「タムピン」    | 二一、三[?]     | 一八四、〇
+一、一九 | 自〇八〇〇[?] 至一三三五[?] | 〇五三五[?] | 〇三〇四[?] | 「タムピン」―「タンカク」 | 一七、三       | 九五、〇
+計   |                | 五一、四五    | 三五、〇八[?] |                   | 一七、一(粁)     | 八八三、八
+備考 第一日ノ平均時速小ナリシハ夜行軍ヲナセシニ依ル
+                                         九        73     1596
+```
+English: **Annex Table 1. March table of II/5FA HQ and 6th Battery** (dates are January 1942).
+
+| date | time (start-end, Tokyo) | time incl. halts | moving time | route | avg km/h incl. halts | distance km |
+|---|---|---|---|---|---|---|
+| 14 Jan | 18:00-01:00 [?] | 7:00 | 5:41 | Singora [?] - Sadao [?] | 10.5 | 72 |
+| 15 Jan | [?] | 9:35 [?] | 4:48 | Sadao [?] - Lunas | 19.1 | 170.0 |
+| 16 Jan | [?] | 11:00 [?] | 8:30 [?] | Lunas - Ipoh | 17.1 | 189.0 |
+| 17 Jan | [?] | 10:05 [?] | 6:30 [?] | Ipoh - Kajang [?] | 17.3 [?] | 173.8 [?] |
+| 18 Jan | [?] | 8:40 | 6:35 [?] | [?] - Tampin | 21.3 [?] | 184.0 |
+| 19 Jan | [?] | 5:35 [?] | 3:04 [?] | Tampin - Tangkak | 17.3 | 95.0 |
+| total | | 51:45 | 35:08 [?] | | 17.1 | 883.8 |
+
+Remark: the low average speed on the first day was due to its being a night march.
+[Checks: the distances 72+170+189+173.8+184+95 = 883.8, matching the total, and 883.8 km / 51 h 45 min = 17.1 km/h, matching the total speed. The
+place readings are uncertain: the first is written like 「バンゴラ」 (read Singora, the landing port), the second 「ガダオ」 (read Sadao); 「カジャン」 for
+the 17th and the start of the 18th are guesses. The individual start/end times are hard to read and are given only as uncertain. This is the
+second-echelon move of II/5FA from the landing port to the front behind the Gemas-Muar fighting, about 880 km in six days, 14-19 Jan 1942.]
+
+## C14110578100 p.20, frame 1597: Part 4 Intelligence and liaison, especially infantry-artillery liaison (1)-(3)
+
+```
+第四 情報及連絡特ニ歩砲ノ連絡
+一、情報收集ハ努力ノ度ニアルコトハ勿論ナルモ特ニ其ノ衝ニ當ル者ハ犧牲
+的精神ヲ必要トス「ジヨホール」水道渡河前數日間彈雨ニ晒サレ標定
+捜索ニ努ムルモ十分ト謂ヒ難ク日次ヲ重ヌルニ從ヒ各種目標ヲ良好
+ナル精度ヲ以テ把握シ得タリ敵情ハ地形敵ノ戰法ニ依リ判斷シ得
+ルコト多シ故ニ速カニ過去ノ戰斗ヲ研究シ敵ノ戰法ヲ知リ得セバ爾後ノ
+敵情捜索ハ容易ナラシメ得ルモノナリ
+二、白人ハ直接陣地ニ兵ヲ配備スルコト尠ク從ッテ工事ヲ發見スルモ配
+兵ヲ見ルコト尠シ然レ共戰術的眼識ヲ以テ地形特ニ道路網ヲ研究
+シ要点ヲ凝視セシムレバ往々ニシテ自動車等ノ移動ヲ發見シ之等ヲ
+端緒トシテ敵兵ノ密集地域等ヲ判定シ得ルコトア[?]リ[?]タ[?]リ
+三、適當ナル高所ニ觀測所ヲ求メ得レバ敵砲兵ハ夜間ハ發光ニ依リ
+晝間ト雖モ音源ニ因リ判定シ休止[?]ノ間[?]ニ概ネ確認[?]シ得又觀測ノ
+責任者ヲ附シ置ク時ハ地形ヲ研究シ得ルト共ニ砲兵ノ發見容易
+                                         一〇       74
+```
+English: **Part 4. Intelligence and liaison, especially between infantry and artillery.**
+1. Intelligence gathering of course depends on the effort put in, but those charged with it need a spirit of self-sacrifice. For several days before the
+crossing of the Johore strait [our observers] were exposed to a rain of shells while working at locating [targets], and though this could hardly be
+called sufficient, day by day they came to fix the various targets with good accuracy. The enemy situation can often be judged from the ground and the
+enemy's tactics; so if one quickly studies past fighting and learns the enemy's tactics, later reconnaissance of the enemy becomes easier.
+2. The white troops seldom man their positions directly [i.e. stay out of the forward works]; so though one finds the works one seldom sees troops in
+them. But if the ground, especially the road net, is studied with a tactical eye and key points are watched intently, one often spots movements of motor
+vehicles etc., and from such clues can [often] determine where enemy troops are concentrated.
+3. If an OP can be found on suitable high ground, the enemy artillery can be fixed by its flashes at night and by sound by day, and located approximately
+during pauses [?]; and if a man responsible for observation is assigned [to the OP], he can study the ground and finding the [enemy] artillery becomes
+easy. [Page mark 一〇 = 10; book p.74.]
+
+## C14110578100 p.21, frame 1598: Part 4 (4)-(5); Part 5 Combat — Section 1 infantry-artillery co-operation (1)
+
+```
+ナリ
+四、我ガ第一線歩兵ノ位置ノ確認甚ダシク困難ニシテ狀況ノ必要ヲ要[?]セズ又[?]ハ
+射擊ヲ實施シ得ザリシコト屢々アリキ
+ 第一線歩兵ヨリノ報告ハ曖昧ナルモノ多ク信用シ得ザルヲ以テ連絡掛將
+校等ヲ派遣シ現狀ヲ觀察セシメタル後之ニ據[?]ラ[?]ザルベカラズ
+五、連絡掛將校ガ歩砲間ノ連絡ニ任ズル場合其ノ位置ヲ旅團ニスベ
+キヤ聯大隊本部ニスベキヤハ狀況ニ依ルモ通常射彈觀測ノ
+任務ヲ有スルヲ以テ射彈觀測容易ニシテ本部ニ近キ所ヲ有利トス
+ 此際連絡班ノ有線通信ハ三粁一四[?]線[?]トシテ準備ヲ必要トス
+ 第五 戰 鬪
+  其ノ一 歩砲ノ協同ニ就テ
+一、作戰地ハ一般ニ森林地帶多ク觀測困難ナル上數多ノ橋梁破壞セラレ後
+方ノ陣地ヲ攻擊スルニ方リ近距離攻擊ト雖モ相當ノ距離ノ通信連絡ヲ
+要シ又包圍迂回ニ依ル場合ハ更ニ「ジヤングル」森林地帶ヲ通過シ連絡
+```
+English: [... finding the artillery] is easy.
+4. Confirming the position of our own front-line infantry was very difficult, and we were often unable to fire [when the situation called for it?]. Reports
+from the front-line infantry were often vague and unreliable, so liaison officers etc. must be sent to see the actual situation and [fire] based on that.
+5. When a liaison officer handles infantry-artillery liaison, whether he should be at brigade or at regimental/battalion HQ depends on the situation; but
+as he normally also has to observe fire, a place where observation is easy and near the HQ is best. For this the liaison section's wire should be
+prepared as 3 km of 14 [?] lines [reading uncertain].
+**Part 5. Combat. Section 1. Infantry-artillery co-operation.** 1. The theatre is generally heavily wooded and observation difficult; moreover, with many
+bridges destroyed, attacking the positions behind them needs signal communication over a considerable distance even in a short-range attack; and when
+enveloping or outflanking, the liaison has also to pass through jungle and forest ... (continued)
+
+## C14110578100 p.22, frame 1599: Section 1 cont. — marking the front line; guns close to infantry
+
+```
+益々困難トナリ現在砲兵ノ編成ニテハ裝備上適時所望ノ如ク確實
+ナル歩砲ノ連絡ヲ遂ゲ戰斗スルコト不可能ナルコトアルヲ以テ砲兵トシテハ
+我ガ第一線歩兵ノ位置ヲ確認スル爲戰線標示ハ信號彈ニ依リ歩砲ノ射
+擊若クハ煙等ヲ使用スルカ或ハ第一線部隊ノ進出地点ヲ時刻ニ依リ
+明確ニ連絡スルニアラザレバ的確ニ支援スルコト極メテ困難ナリ
+ 今次作戰ニ於テ包圍迂回部隊ノ位置不明ナリシ爲良好ナル目標モ
+友[?]軍ニ對スル危害ヲ顧慮シ遂ニ射擊シ得ザリシコトアリタリ
+ 之ニ反シ「ジヨホールバール」水道渡河攻擊以後ハ戰線標示概ネ完ク
+實施セラレ砲兵射擊ヲ容易ナラシメタリ
+二、本作戰間砲兵陣地ヲ歩兵部隊ニ近接セシメタル爲該部隊ヨリ敵
+砲兵ノ集中火ヲ誘致スル處大ナルヲ以テ砲兵ノ射擊ヲ中止スルカ或
+ハ陣地ヲ離隔セシメ度キ希望ヲ述ベラレシコトアリシモ歩砲一体ノ精
+神ヲ理解セザルモノト思考ス將來斯カルコトナカラシメ歩兵トシテ
+ハ砲兵ノ進出ヲ喜ンデ迎フル如クナラザルベカラズ
+                                         一一       75
+```
+English: [... the liaison] becomes still more difficult. With the present artillery organisation and equipment it is sometimes impossible to keep sure
+infantry-artillery liaison, timely and as wanted, during the fight. So for the artillery to fix the position of our front-line infantry, the front line
+must be marked by signal flares, by [?] fire or smoke etc., or the points reached by the front-line units must be reported clearly with times; otherwise
+accurate support is extremely difficult.
+In this operation, because the positions of enveloping and outflanking units were not known, there were times when even good targets could not be
+engaged in the end for fear of hitting our own [?] troops. By contrast, from the Johore Bahru strait crossing onward the front line was marked almost
+perfectly, which made artillery fire easy.
+2. During this operation, because gun positions were placed close to infantry units, [some of] those units — the guns drawing a great deal of concentrated
+enemy artillery fire — expressed the wish that the artillery stop firing or move its positions away. We think this shows a failure to understand the
+spirit of infantry and artillery as one; this must not recur, and the infantry must come to welcome the artillery's coming forward gladly. [Page mark
+一一 = 11; book p.75.]
+
+## C14110578100 p.23, frame 1600: Section 2 Attack on a position (1)-(3) — concentrated fire and night attack
+
+```
+ 其ノ二 陣地攻擊
+一、英軍ニ對スル戰斗ニ於テハ一般ニ相[?]擬[?]一〇〇[?]ニテ强大ナル砲兵火力ヲ活用
+スルノ著意ヲ必要トス稍々堅固ナル陣地ニ對シ砲兵ノ集中射擊ヲ
+實施セバ歩兵ハ極メテ容易ニ突入シ得ルコトアリ[?]
+ 歩兵ハ突破速度ヲ増大セシガ爲無謀ニ突進シ敵ノ抵抗ニ會シテ
+多數ノ損害ヲ出シ始メテ砲兵ノ支援ヲ要求スルコトアリ歩兵ハ此ノ
+種ノ敵ニ對シテハ强大ナル砲兵ノ支援ノ下ニ前進スルコトガ更ニ突破速
+度ヲ大ナラシムル所以ナルヲ銘記シ歩砲ノ連絡ヲ密ナラシムルヲ要ス
+二、突破速度ヲ増大セシガ爲ニハ砲兵ノ猛烈ナル集中射擊ト歩兵ノ夜
+襲トヲ交[?]互[?]ニ反復實施スルニ在リ我ガ砲兵ノ威力ト夜襲トハ敵ノ最モ恐
+怖スル所ナリ故ニ兩者ヲ同時ニ實施シタル際ハ歩兵ハ一兵モ損セズ極メテ
+容易ニ進出占領シ得タルコトアルハ「ヒ[?]タム[?]」附近ノ戰斗ニテモ明瞭ナリ
+三、本戰斗ノ戰訓ノ要點トシテ砲兵ノ絶對優勢ナル一項ヲ擧ゲ得而シテ絶
+對優勢ノ根基ヲ形成スルモノハ訓練精到火砲精度ノ優秀ト彈藥ノ
+                                         一二[?]
+```
+English: **Section 2. Attack on a position.** 1. In fighting the British one must as a rule make a point of using powerful artillery fire at [?] 100 [?]
+[phrase unclear]. When concentrated artillery fire is put on a moderately strong position, the infantry can sometimes break in very easily. The infantry,
+to increase the speed of the break-through, sometimes rushes forward recklessly, meets enemy resistance, suffers heavy losses, and only then asks for
+artillery support. The infantry must bear in mind that against this kind of enemy, advancing under the support of powerful artillery is precisely what
+makes the break-through faster, and must keep infantry-artillery liaison close.
+2. The way to increase the speed of the break-through is to alternate [?] and repeat violent concentrated artillery fire and infantry night attacks. The
+power of our artillery and night attack are what the enemy fears most. So when the two were carried out together, the infantry sometimes advanced and
+took [the position] very easily without losing a man — as was clear in the fighting near 「Hi[?]tam[?]」 [perhaps (Bukit) Timah].
+3. As the key lesson of this fighting one may name the artillery's absolute superiority; and what formed the basis of that absolute superiority was
+thorough training, excellent accuracy of the guns, and the [abundance of] ammunition ... (continued)
+
+## C14110578100 p.24, frame 1601: (3) cont. — ammunition abundance; (4) reconnaissance; (5) gun positions in rubber
+
+```
+豐[?]富[?]ナルコトナリ
+ 特ニ彈藥ノ豐富ニシテ其ノ補給ノ圓滑ナリシコトハ一中隊ヲ以テ三中隊
+分ノ威力ヲ發揮シ得タリ尚[?]戰[?]場[?]ハ敵ノ存在地域限定セラルヽヲ以テ
+砲兵力ヲ益々强大ナラシメタル要因ヲナセリ
+四、陣地偵察
+ 敵ハ退却ニ方リ所在ノ橋梁ヲ破壞シアルト戰場ノ地形ハ一般ニ「ジヤング
+ル」及護謨林地帶多キ爲徒歩偵察ニ依ラザルベカラザルコト多
+キヲ以テ偵察ニハ相當ノ時間ヲ要ス又各級指揮官ハ之等時間ヲ
+顧慮シテ偵察斥候ヲ派遣スルヲ要ス
+五、護謨林内ニ於ケル放列陣地ノ選定
+ 放列陣地ハ護謨林内ニ於テモ適當ナル高[?]所[?]ヲ利用スル如ク選定セ
+バ分隊毎ニ概ネ20～30本程度ノ伐採ニテ所望ノ射界ヲ求メ
+得敵砲兵モ亦多ク護謨林(樹林)ニ此ノ如キ地形ヲ選定シ配置シアリ
+ 護謨林ハ樹列約三[?]米樹間約二[?]米ノ概ネ整然タル樹林ニシテ近距
+                                         一二       76
+```
+English: [... and the] abundance of ammunition. In particular, ammunition was plentiful and its supply smooth, so that one battery could exert the power of
+three. Further, since the battlefield [?] limited the area where the enemy could be, this was a factor that made the artillery all the more powerful.
+**4. Reconnaissance of positions.** Since the enemy destroyed every bridge as he withdrew, and the battlefield is mostly jungle and rubber, reconnaissance
+often has to be on foot and takes considerable time; commanders at all levels must allow for this time when sending out reconnaissance patrols.
+**5. Choosing gun positions in rubber.** Even in rubber, if the gun position is chosen to make use of suitable high [?] ground, the desired field of fire
+can be had by felling about 20-30 trees per gun section. The enemy artillery too was mostly sited on such ground in rubber (woodland). Rubber is fairly
+regular woodland, rows about 3 [?] m apart and trees about 2 [?] m apart, and at short ... (continued) [Page mark 一二 = 12; book p.76.]
+
+## C14110578100 p.25, frame 1602: (5) cont. — access to positions after squalls; (6) fire — maps
+
+```
+離ニ於テハ砲兵ノ進入頗ル容易ナリ
+ 然レ共小流並ニ濕地ヲ有スルコト多キヲ以テ特別ノ作業ヲ要スルコト
+アリ
+ 路外ノ陣地進入路ハ泥[?]濘[?]化シ易[?]ク路ハ特ニ「スコール」ヲ考慮シテ
+決定スルヲ要ス數日間天候良好ナルトキハ平易ナル進入路モ一度
+「スコール」來レバ直チニ自動車ノ通過不能トナリシコトアリ
+ 特ニ貨物自動車ヲ以テ牽引車ニ代用シアル當部隊ノ裝備ニ於テ
+然リ
+ 九一式一〇糎榴彈砲ハ陣地進入ニ於テ地形ニ依リ火砲ヲ運搬車ヨリ
+卸下シテ實施スルヲ便トスルコトアリ
+六、射 擊
+ 良好ナル觀測所ヲ求ムルコトヲ得ズ止ムヲ得ズ地圖ヲ利用シテ射
+擊セザルベカラザルコトアリ之ニ使用スル地圖ハ少クモ一〇万分ノ一以上
+ノ大標[?]尺ナルヲ要ス
+```
+English: [... at short] range the artillery can enter [rubber] very easily. But there are often small streams and wet ground, so special work is sometimes
+needed. Off-road access routes to positions easily [?] turn to mud; routes must be chosen with 'squalls' particularly in mind: an access route that was
+easy after several days of good weather at once became impassable to motor vehicles when a squall came. This applies especially to this unit's
+equipment, in which lorries are used in place of tractors. With the Type 91 10 cm howitzer it is sometimes convenient, depending on the ground, to unload
+the gun from its carrier [運搬車] to bring it into position.
+**6. Fire.** Sometimes no good OP can be found and one is forced to fire from the map; the maps used for this must be at least 1:100,000 or larger scale.
+
+## C14110578100 p.26, frame 1603: (6) fire cont. — map accuracy, captured maps; (7) fire for effect; (8) time-of-flight and sound watchers
+
+```
+五万分ノ一、二万五千分ノ一地形圖ハ正確ニシテ射擊ニ利用シ得テ精
+度不良ナル測地ニ優ル
+ 當聯隊ノ某中隊ニ於テ押收地圖ニ依リ射向附與ヲ準備シ磁針
+方向[?]角[?]ニ依ル方向附與法ニテ射向附與セシニ射擊ノ結果ハ三―一〇密位
+ノ精度ニ現レタリ
+七、效力射ハ中隊ノ連續射ヲ以テ行フハ精神的效果頗ル大ナリ而シテ方
+向射距離ヲ多少移動セシムルコトニ依リ更ニ其ノ效果ヲ增大ス
+ 敵線背後ノ要點ヲ射擊スルハ亦效果大ナリ敵ハ第一線ノ後方ニ
+部隊ヲ集結シアルコトハ作戰ノ全期ヲ通ジ實施シアリシガ如シ
+ 何レノ場合ニ在リテモ不意且急襲的ニ火力ヲ集中スルハ效果著
+シク大ナリ
+八、射擊間射距離ニ應ジ經過時間ヲ測定スル責任者ヲ附シ
+射彈觀測ヲ容易ナラシメ或ハ敵砲兵ノ發射音ニ依リ危險ノ大小
+ヲ探知セシムル責任者ヲ附シ損害減少ノ處置ヲ爲スヲ可トス
+                                         一三       77
+```
+English: The 1:50,000 and 1:25,000 topographic maps are accurate and usable for fire, and are better than poor-quality survey. In a battery of this
+regiment, line was laid from a captured map using the magnetic-bearing [?] method, and the fire came out accurate to within 3-10 mils.
+**7.** Fire for effect delivered as continuous battery fire has a very great moral effect, and shifting line and range a little increases the effect
+further. Firing on key points behind the enemy line is also very effective: the enemy seems to have kept units massed behind his front line throughout
+the campaign. In every case, concentrating fire suddenly, as a surprise, is markedly effective.
+**8.** During firing, a man should be detailed to time the flight of the rounds for each range, to make observation of fall of shot easier; and a man
+should be detailed to judge, from the sound of the enemy guns firing, how great the danger is, so that steps can be taken to reduce losses. [Page mark
+一三 = 13; book p.77.]
+
+## C14110578100 p.27, frame 1604: Section 3 Pursuit, and passing from pursuit to attack on a position (1)
+
+```
+ 其ノ三 追擊及追擊ヨリ陣地攻擊ニ移行スル場合ノ戰斗
+一、本作戰地ハ道路ノ兩側車輛部隊ノ通過ヲ許サズ敵ハ退却ニ方リ
+橋梁ヲ破壞シテ我ガ前進ヲ阻止シツツ逐次離脫セシ故砲兵ハ止ム
+ヲ得ズ遠距離射擊ヲ爲サザルヲ得ザル場合多カリキ此ノ第一線ト
+砲兵トノ離隔ハ歩砲協同上支障ヲ來タスコト屢々ナリシヲ以テ此ノ不利ヲ
+招カザル爲ニハ左ノ點ニ留意セザルベカラズ
+ イ、工兵ノ橋梁補修能力ノ向上(器材增加ト兵力增加)
+ ロ、歩兵ハ任務ト當面ノ敵情地形並ニ砲兵ノ協力ノ度トヲ較量シ攻
+ 擊ノ方針ヲ定メ砲兵ノ協力可能ナル場合ハ努メテ歩兵獨自ノ戰斗
+ ヲ避クルコト
+ ハ、砲兵ハ橋梁修復前ニ於テ爲シ得ル限リ戰斗諸準備ヲ整ヘ置ク
+ コト
+ 工兵ノ橋梁補修能力ノ向上ハ兵力ノ增強ヲ圖リ且補修
+器材ノ整備並ニ之ガ創意工夫ヲ要ス特ニ後方諸部隊ハ
+交通統制ヲ嚴ナラシメ工兵隊ノ補修器材ノ迅速ナル集積ニ協
+```
+English: **Section 3. Pursuit, and fighting when passing from pursuit to attack on a position.** 1. In this theatre the ground on both sides of the road
+does not allow vehicle units to pass, and the enemy, as he withdrew, broke contact step by step while destroying the bridges to stop our advance; so the
+artillery was often forced to fire at long range. This separation between the front line and the artillery often hampered infantry-artillery
+co-operation, and to avoid this disadvantage attention must be paid to the following: (a) improving the engineers' bridge-repair capacity (more equipment
+and more men); (b) the infantry should weigh its task, the enemy and ground in front of it, and the degree of artillery support available, and decide its
+plan of attack accordingly — where artillery support is possible it should as far as possible avoid fighting on its own; (c) the artillery should
+complete as many of its preparations for action as it can before the bridge is repaired.
+Improving the engineers' bridge-repair capacity needs more men, better repair equipment, and ingenuity in its use; in particular the units in the rear
+must keep strict traffic control and help the engineers' repair materials to be brought up quickly. (continued)
+
+## C14110578100 p.28, frame 1605: Section 3 cont. — guns sited back; (2) pursuit v. deliberate attack (Kampar, Gemas); Section 4 River-crossing attack (1)
+
+```
+力セザルベカラズ砲兵ハ止ムヲ得ズ陣地ヲ後方ニ選定セザルベカラザル
+場合ニ於テハ地圖ヲ利用シ適切ナル敵情判斷ヲ以テ射擊地域ヲ
+決定シ或ハ火光及音響ニ依リ敵砲兵ヲ標定シテ之ヲ制壓シ又
+一部ノ觀測機關ヲ第一線若クハ敵情ヲ通視シ得ル位置ニ在
+ラシメ適時射彈ヲ誘導セシメ得バ有利ナリ
+二、追擊間頑强ナル敵抵抗ニ會セバ單ニ追擊ノ要領ニヨリテノミ
+作戰ヲ指導スルハ不利ナリ
+ 即チ追擊ヨリ陣地攻擊ニ移行スルノ適切ナル判斷ヲ下サザルベカラズ
+「カンパル」及「ゲマス」東方地區ノ攻擊ノ如キ[?]眞ニ陣地攻擊ノ態勢ニ
+移ル時期遲キモノト思考ス斯カル場合最初追擊ノ態勢ニテ大[?]
+迂[?]圍[?]ニ依リ敵ノ退路遮斷ニ使用スル兵力ノ過大ナルハ不可ナリ
+ 其ノ四 渡 河 攻 擊
+一、砲兵隊ハ「ジヨホールバール」ニ於テ同水道ノ渡河攻擊開始一週間前ヨリ
+有力ナル觀測機關ヲ展開シ敵情地形ノ捜索ニシテ重要ナル情
+                                         一四       78
+```
+English: [... the rear units must] co-operate [in bringing up the engineers' materials]. When the artillery is forced to site its positions far back, it
+does well to decide its target areas by the map and a sound appreciation of the enemy; or to locate the enemy artillery by flash and sound and neutralise
+it; and to keep part of its observation means up with the front line or where it can see the enemy, to direct fire in good time.
+2. When stubborn enemy resistance is met during the pursuit, it is wrong to go on conducting the operation only in the manner of a pursuit: a proper
+decision must be made to pass from pursuit to attack on a position. In the attacks at Kampar and east of Gemas, for instance, we think the change to a
+true deliberate-attack posture came too late. In such cases it is wrong to commit too large a force, at the outset and in a pursuit posture, to cutting
+the enemy's line of retreat by a wide [?] envelopment [?].
+**Section 4. River-crossing attack.** 1. At Johore Bahru, from one week before the start of the attack across the strait, the artillery deployed strong
+observation means and searched out the enemy and the ground, [gathering] important information ... (continued) [Page mark 一四 = 14; book p.78.]
+
+## C14110578100 p.29, frame 1606: Section 4 cont. — feint battalion before the Johore crossing; lessons 1-4 (Tengah airfield)
+
+```
+報ヲ收集シ次デ渡河攻擊五日前野砲一大隊ヲ展開シテ敵砲兵、
+高射砲、重要事[?]設[?]ノ破壞制壓竝ニ陽動ニ任ゼシメタリ本
+戰斗ニ於ケル教訓左ノ如シ
+1、此種任務ニ服スル砲兵ノ射擊目標ハ師團主力ノ渡河正面ヲ
+避クルニ從ヒ陽動ノ効果益々大ナリ
+2、廣正面ニ多クノ任務ヲ有スル砲兵觀測所ハ高所ニシテ一地点ヨリ
+廣正面ヲ通視シ得ルヲ必要トスルヲ以テ前方ニ進出セル馬[?]面[?]
+式觀測所ハ不可ナリ
+3、一地ニ於テ永ク戰斗スルトキハ成ルベク多クノ豫備觀測所及豫備
+陣地ヲ準備シ置クト共ニ逐次工事ヲ增強シ且偽工事等ニ依リ
+努メテ人員器材ノ消耗ヲ避クルコト特ニ肝要ナリ
+4、飛行場破壞ハ格納庫等ノ要点ニ集中シ威力ヲ發揮スルヲ要ス
+而シテ其ノ時機ハ能ク敵ノ離着陸ノ狀態ヲ觀察シ好機ニ投ズル
+ヲ要ス(「テンガ」飛行場ノ射擊)
+```
+English: [... the artillery searched out the enemy and the ground and] gathered important information; then, five days before the crossing attack, one
+field-gun battalion was deployed and given the tasks of destroying and neutralising enemy artillery, AA guns and important installations [?], and of a
+feint. The lessons of this fighting are:
+1. For artillery on such a task, the further its targets are kept away from the division's main crossing front, the greater the effect of the feint.
+2. OPs for artillery with many tasks over a wide front must be on high ground from which the wide front can be seen from one point; forward-pushed
+'[?]'-type OPs are no good.
+3. When fighting long in one place it is especially important to prepare as many alternate OPs and alternate gun positions as possible, to strengthen the
+works step by step, and to use dummy works etc. to avoid losses of men and equipment as far as possible.
+4. To destroy an airfield, fire must be concentrated on key points such as the hangars; and the moment must be chosen by watching closely the enemy's
+take-offs and landings and seizing the opportunity (fire on Tengah airfield).
+
+## C14110578100 p.30, frame 1607: Section 4 cont. — lessons 5-8 (oil tanks, magazines, main artillery fire plan); crossing lessons 1
+
+```
+5、敵ノ指揮組織ノ崩壞ハ敵正面後方ノ部落或ハ道路ノ交叉点等
+ニ對シ先ヅ急襲的ニ實施シ爾後頗ル緩徐ナル射擊ヲ以テ之ヲ持
+續スルヲ要ス
+6、擾亂射擊ニ在リテハ敵第一線後方ノ道路兩側護謨園ニ指向シ有
+利ナルコト屢々ナリ
+7、重[?]油[?]タンク火藥庫等ハ多數ノ彈丸ヲ要シ特ニ火藥庫ノ如キハ小口
+徑火砲ノ威力ハ殆ド無シ中口徑火砲ヲ使用シ得バ有利ナリ
+8、主力砲兵ハ此ノ間企圖ヲ秘匿シツツ諸偵察ヲ爲シ攻擊開始迄ノ二日間
+ニ敵情地形ノ捜索並ニ陣地設備彈藥ノ集積等ヲ實施シ攻擊開
+始ト共ニ全砲兵一齊ニ射擊ヲ開始シ師團ノ强行渡河ヲ容易
+ナラシメタリ
+ 本戰斗ニ於ケル教訓左ノ如シ
+1、河川[?]近クニアル敵重火器陣地障碍物ノ破壞等ノ爲ニハ一部ノ
+                                         一五       79
+```
+English: 5. To break up the enemy's command organisation, villages, road junctions etc. behind the enemy front should first be hit by surprise fire, and
+this then kept up with very slow fire.
+6. Harassing fire is often best directed into the rubber estates either side of the roads behind the enemy front line.
+7. Oil [?] tanks, magazines and the like need many rounds; against magazines in particular small-calibre guns have almost no effect, and it is better if
+medium-calibre guns can be used.
+8. Meanwhile the main body of the artillery, keeping its intentions hidden, carried out its reconnaissance; in the two days before the attack it searched
+out the enemy and the ground, prepared positions and dumped ammunition; and at the start of the attack the whole artillery opened fire at once and made
+the division's forced crossing easy.
+The lessons of this fighting are: 1. To destroy enemy heavy-weapon positions, obstacles etc. near the river [strait], part of ... (continued) [Page mark
+一五 = 15; book p.79.]
+
+## C14110578100 p.31, frame 1608: crossing lessons 1 cont.-4 — guns on the home bank, CB effect, night registration
+
+```
+砲兵ノ陣地及觀測所ヲ我ガ方河岸ニ選定シ攻擊準備射擊間
+ニ於テ狙擊的ニ射擊セシムルハ効果極メテ大ナリキ(「ジヨホール」水道北
+岸ニ近ク配置セシ山砲大隊)而シテ攻擊開始前渡河ヲ實施スル
+工兵隊ヨリ砲兵陣地ガ渡河点附近ナルヲ以テ敵砲兵ノ集中火
+ヲ誘致シ混雜ノ虞アルヲ以テ避ケラレ度キ希望アリシモ任務達
+成上斷乎トシテ此ノ希望ヲ容ルルコトナク射擊ヲ實施セシニ予
+期ニ反シ敵砲兵ノ集中火ニ依ル損害ハ微少ナリキ即チ企圖ヲ秘
+匿シテ準備セル我ガ砲兵ガ一齊ニ砲門ヲ開キテ猛射ヲ浴スルヤ敵
+砲兵ハ萬策盡キ有効ナル射擊ヲ實施シ得ザルモノナリ
+2、夜間强行渡河ニ協力スル砲兵ハ晝間ニ於テ成ルベク多クノ試射
+点ニ對シ正確ナル射擊諸元ヲ決定シ夜間降雨等ニ依ル氣象
+ノ變化ニ應ズル修正ヲナスコト緊要ナリ
+3[?]、從ッテ効力射準備射擊ニ多クノ時間ヲ要スルコトハ止ムヲ得ザル所
+ナリ
+```
+English: [... part of] the artillery should site its positions and OPs on our own bank and fire like snipers (direct fire) during the preparatory
+bombardment; this was extremely effective (the mountain-gun battalion placed close to the north shore of the Johore strait). Before the attack, the
+engineers who were to carry out the crossing asked that [the guns] be kept away, since gun positions near the crossing points would draw concentrated
+enemy artillery fire and cause confusion; but for the sake of the task this request was firmly refused and the guns fired, and contrary to expectation
+the losses from concentrated enemy artillery fire were very slight. That is: when our artillery, prepared in secret, opens fire all at once and pours
+violent fire on the enemy, the enemy artillery is at its wits' end and cannot fire effectively.
+2. Artillery supporting a forced crossing by night must, by day, determine accurate firing data for as many registration points as possible, and correct
+them at night for changes in the weather caused by rain etc.
+3 [?]. It is therefore unavoidable that fire for effect and the preparation fire take a lot of time.
+
+## C14110578100 p.32, frame 1609: crossing lesson (landing signals deceived); Section 5 Counter-battery, interdiction, harassing fire — (1) counter-battery
+
+```
+4[?]、上陸成功ノ信號ノ如キハ各正面同一手段ナルハ考ヲ要ス
+ 即チ本渡河攻擊ニ於テ最初師團主力タル右正面上陸ニ成功シ青
+吊星ヲ揚ゲタルニ間モナク左正面ニモ同一ノ青吊星ヲ認メタルガ實際
+ハ敵ガ我ヲ欺カンガ爲ニ揚ゲタルモノニシテ左正面ノ部隊ハ最先頭ガ上
+陸セルモノトシテ急進セルニ及ビテ敵ヨリ猛射ヲ受ケ損害ヲ蒙リタリ
+ト言フ
+ 其ノ五 對砲兵戰及交通遮斷前進阻止森林ノ擾亂射擊
+一、對砲兵戰
+ 敵砲兵ノ制壓ハ夜間其ノ火光鮮明ニシテ標定容易ナルヲ以テ標定スルカ又
+ハ晝間砲煙ヲ標定シ正面二〇〇米深サ三〇〇(標定精度ニ依リ異ナルモ
+概ネ觀[?]目[?]距離六〇〇〇米以上ニテ一交會ノ場合トス)ニ對シ一―二中
+隊ノ火力ヲ集中シ急襲的ニ之ヲ制壓スルヲ可トス蓋シ敵ハ火砲及
+人員ノ掩体ヲ殆ド構築シアラザルヲ以テ逃避[?]或ハ[?]敵ヲ覆フガ如ク射
+擊地域ヲ稍々大ニシ且人員ニ對シ殲滅的効果ヲ期待シ得ル程度
+                                         一六       80
+```
+English: 4 [?]. Using the same signal for a successful landing on every front needs thought. In this crossing attack the division's main body on the right
+front first landed successfully and sent up a blue parachute flare (青吊星); soon after, the same blue flare was seen on the left front too, but it had
+in fact been fired by the enemy to deceive us. The unit on the left front, taking it that its leading element had landed, rushed forward, came under
+violent enemy fire and suffered losses, it is said.
+**Section 5. Counter-battery fire, interdiction of communications, stopping [enemy] advance, and harassing fire into forest. 1. Counter-battery.** To
+neutralise the enemy artillery: by night its flashes are clear and it is easily located; or by day locate it by its smoke; then concentrate the fire of
+one or two batteries on an area 200 m wide and 300 [m] deep (this varies with the accuracy of location, but is for the case of a single intersection at an
+observation [?] distance of about 6,000 m or more) and neutralise it with surprise fire. Since the enemy builds almost no cover for his guns or men, the
+target area should be made somewhat larger, so as to cover the enemy [even if he] escapes [?], and fired at a density that can be expected to have an
+annihilating effect on the personnel ... (continued) [Page mark 一六 = 16; book p.80.]
+
+## C14110578100 p.33, frame 1610: (1) counter-battery cont. — 15 cm howitzers; (2) interdiction and harassing fire
+
+```
+ノ密度ヲ以テ射擊スルコト必要ナリ
+ 又成シ得レバ十五榴ヲ使用スレバ更ニ効果大ナリ本作戰間「カ[?]ムパル[?]」[illeg]
+ハ「ト[?]」アエルセシム[?][illeg]照南島攻擊ニ於テ十五榴一大隊ヲ配屬セラレ敵砲
+兵ノ制壓ヲ更ニ容易ナラシメタリ
+二、交通遮斷前進阻止森林ノ擾亂射擊ハ白人ニ對シテハ火力ノ精神的
+効果特ニ大ナルヲ以テ敵後方ノ要点(圖上ニテ判斷ス二万五千分ノ一
+五万分ノ一地形圖ハ精度良好ニシテ射擊ニ利用シ得)ニ對シ適時不
+意且急襲的ニ火力ヲ集中スルトキハ敵ハ戰意ヲ挫キ退却ノ動機ヲ
+與ヘ或ハ橋梁破壞ノ機ヲ失セシムル等其ノ効果極メテ大ナリ又第一線
+後方ノ道路兩側森林内ニハ到ル所薄弱ナル掩体ヲ有シ此ニ蝟集シア
+ルヲ常態トスルヲ以テ成シ得レバ短延期信管附ノ榴彈ヲ使用スルヲ
+可トス
+ 又口徑大ナル火砲ヲ加フレバ更ニ効果大ナリ
+```
+English: [... at a density] to annihilate the personnel. If possible, using 15 cm howitzers makes it more effective still. During this operation [at Kampar
+[?] — passage partly illegible] ...; in the attack on Syonan Island a battalion of 15 cm howitzers was attached, which made neutralising the enemy artillery
+easier still.
+**2. Interdiction of communications, stopping [enemy] advance, and harassing fire into forest.** Against white troops the moral effect of fire is
+especially great; so when fire is concentrated promptly, suddenly and as a surprise on key points behind the enemy (judged from the map; the 1:25,000 and
+1:50,000 topographic maps are accurate and usable for fire), the effect is very great — it breaks the enemy's will to fight and prompts him to withdraw,
+or makes him miss the moment to blow a bridge, and so on. Also, in the forest either side of the roads behind the front line he has flimsy shelters
+everywhere and normally crowds into them, so if possible HE with short-delay fuzes should be used. Adding larger-calibre guns makes the effect greater
+still.
+
+## C14110578100 p.34, frame 1611: Section 6 Intimidating fire on harbour installations; fire on fortress works from the rear
+
+```
+ 其ノ六 重要港灣施設ニ對スル威嚇射擊及要塞
+    設備ニ對スル背面ヨリスル砲擊ノ効果
+一、敵重要港灣施設ニ對スル威嚇射擊ハ効果大ナリ特ニ白人ニ對シテハ火
+力ノ精神的効果特ニ大ナルモノアルヲ以テ我ガ砲兵ノ射程圏内ニ入ルヤ正
+確ナル地圖ヲ利用シ不意且急襲的ニ射擊ヲ開始スルヲ要ス
+ 二月十一日以來「ブキテマ」附近ニ進出セシ砲兵ヲ以テ最初先ヅ照南
+島棧橋ニ對シ威嚇射擊ヲ實施シテ敵ノ心膽ヲ寒カラシメタリ
+二、要塞設備ニ對スル背面ヨリスル射擊ノ効果ハ大ナリ要塞設備ハ海
+正面ニ對シテハ相當堅固ニ設備セラレアリシモ陸正面ニ對スル設備
+ハ薄弱ナリキ
+ 戰斗後此ノ地ヲ踏査セシニ敵ノ海岸砲陣地ニ數發ノ命中彈アリテ致[?]
+命[?]的ニ破壞セラレアリ之ヲ放棄スルノ止ムナキニ至レルモノト認メラル
+第六 馬來作戰ニ於ケル觀測特ニ射彈觀測ニ就テ
+                                         一七       81
+```
+English: **Section 6. Effect of intimidating fire on important harbour installations, and of fire from the rear on fortress works.** 1. Intimidating fire
+on the enemy's important harbour installations is very effective. Against white troops in particular the moral effect of fire is especially great, so as
+soon as [the target] comes within range of our artillery, fire should be opened suddenly and as a surprise, using an accurate map. From 11 February, with
+the artillery that had come forward to the Bukit Timah area, intimidating fire was first put on the piers [棧橋] of Syonan Island [Singapore harbour],
+striking fear into the enemy.
+2. Fire from the rear on fortress works is very effective. The fortress works were quite strongly built against the sea front but weak against the land
+front. Inspecting the ground after the battle, we found several direct hits on enemy coast-gun positions, which had been destroyed fatally [?]; it is
+judged that [the enemy] was forced to abandon them.
+**[Section] 6. Observation in the Malaya operation, especially observation of fire.** [Page mark 一七 = 17; book p.81.]
+
+## C14110578100 p.35, frame 1612: Section 6.7 Observation (1)-(3)
+
+```
+一、射彈觀測ノ施[?]設[?]ハ高所ニ又隱[?]蔽セル觀測所ヲ設[?]置[?]スルコト特ニ必要ナリ
+何トナレバ[?][illeg]ハ一粁以上ニ離隔セザレバ精度良好ナラ[?]ズ[?]
+即チ本作戰ニ於ケル戰場ノ如ク道路橋梁等破壞シ又[illeg]米以
+ニモ後方ニ陣地ヲ占領シ且地形錯雜ニシテ森林多キ地形ニ於テハ特ニ遠[?]
+ク敵砲兵ヲ射擊セザルベカラザル狀況ニ於テ特ニ然リ
+二、觀測所勤務及敵情捜索
+ イ、日[?]ヲ通ジテ我ガ射[?]擊[?]ノ標定ニ向ケル注意[?]ハ敵目標捜索ニハ適當ナラズ
+即チ朝夕ハ濕潤ニシテ霧深ク晝間ハ光線强烈ニシテ眼ヲ疲勞スルコト
+著シ然レドモ朝ニ於テ刻々ニ霧ノ消散スル狀態ヲ詳細ニ觀察セバ前
+地ノ地形ノ遠近及關係位置等手ニ取ル如ク浮ビ出ルモノナリ又
+夕陽ニ透視セル時ハ最モ好適ノ時期故ニ此ノ時期ヲ失セザル如ク捜索
+ヲナスベキナリ
+三、地形上ヨリ見レバ捜索ノ爲メニハ護謨林「ジヤングル」等アリテ通視不
+能ノ場合多ク相當高地ニ登ルモ尚重疊セル森林ノミヲ見テ平地
+```
+English: 1. For observation of fire it is especially necessary to set up OPs on high ground and concealed [?]. For [the OPs?] must be more than 1 km apart,
+or accuracy is not good [?]. This applies especially on a battlefield like this one, where roads and bridges are destroyed and [guns] have to take up
+positions [some distance] behind, in broken, heavily forested ground, when the enemy artillery must be engaged at long range. [Opening lines partly
+illegible.]
+2. OP duty and search for the enemy. (a) [Through the day?] [observation conditions are] not suited to searching for enemy targets: mornings and evenings
+are damp and misty, and by day the light is very strong and tires the eyes badly. But if, in the morning, one watches closely as the mist clears moment by
+moment, the distances and relative positions of the ground in front stand out as if one could touch them; and the moment when the evening sun shines
+through is the best of all, so the search should be made without missing it.
+3. As regards the ground, rubber, 'jungle' etc. often make it impossible to see; even climbing quite high ground one often sees only layer upon layer of
+forest and the flat ground ... (continued)
+
+## C14110578100 p.36, frame 1613: (3) cont. — auxiliary OPs; (4) means of search (maps, photos, flash-spotting)
+
+```
+ノ全ク見エザルコト多シ故ニ觀測所ハ[illeg]
+ (イ)出來得ル限リ多クノ補助觀測所ヲ利用シ各觀測所ノ綜合視界
+ニ依リ任務ヲ達成スルハ操典ノ示スコトナリ
+ (ロ)第一線近クニ一部ノ觀測所ヲ推進セシメテ第一線直前ノ情況ヲ明
+カニスルヲ要ス
+四、捜索ノ手段
+ (イ)地圖寫眞等ヲ利用シ錯雜セル地形及前地ノ關係ノ認識ニ努メ
+若シ止ムヲ得ザル場合ハ寫眞圖及座標圖ノミニテモ極メテ有利ニ
+活用シ得ルナリ
+ (ロ)敵砲兵ハ遮蔽度深キ陣地ヲ選定スルガ故ニ十[?]分ナル標定網ニ依リ捜索
+スルヲ要シ特ニ夜間ノ火光標定ハ有利ニ利用セラレ其ノ成果ハ今次作
+戰ノ經驗ニ徴スルニ極メテ精度良好ナリ
+ (ハ)觀測所相互間ノ觀測比ヲ正確ニ求メ置クハ捜索ヲ迅速的確
+ナラシムルモノナリ
+                                         一八       82
+```
+English: [... one often sees only layers of forest and] none of the flat ground at all. So the OPs [illegible]: (a) as the drill book says, use as many
+auxiliary OPs as possible and accomplish the task from the combined field of view of all the OPs; (b) push part of the OPs up close to the front line to
+make clear the situation immediately in front of it.
+**4. Means of search.** (a) Use maps, air photographs etc. to understand the broken ground and the relation of the ground in front; if nothing else is
+available, photo-maps and grid maps alone can be used to great advantage. (b) The enemy artillery chooses deeply defiladed positions, so it must be
+searched for with a sufficient [?] location network (標定網); flash-spotting at night in particular was used to advantage, and the experience of this
+operation shows its results to be very accurate. (c) Determining accurately the observation ratios between OPs beforehand makes search quick and sure.
+[Page mark 一八 = 18; book p.82.]

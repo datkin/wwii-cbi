@@ -102,7 +102,9 @@ roads, not of hygiene"), weapons in the damp, and vehicles (motorcycles for bicy
 - Chunk 2, 38 pp.: C14110577800 pp.6-21 (end of 21i) and C14110577900 pp.1-22 (11i, chapters 1-6 in part). Uncertain words marked; no page summarised.
 - Chunk 3, 34 pp.: C14110577900 pp.23-40 (end of 11i), C14110578000 pp.1-13 (5th Recon Regt, complete, incl. Jitra sketch) and C14110578100
   pp.1-3 (5FA title and contents). Uncertain words marked; no page summarised.
-- Not reached: C14110578100 pp.4-57 and all of C14110578200 to C14110578400 (121 pp.). They are in page_map.csv from contact sheets only.
+- Chunk 4, 33 pp.: C14110578100 pp.4-36 (5FA Ch.1 and Ch.2 Parts 1-6.7(4), incl. the Singapore positions sketch @1588 and Annex Table 1 @1596).
+  Uncertain words marked; a few clauses [illeg] (@1591, @1610, @1612); no page summarised.
+- Not reached: C14110578100 pp.37-57 and all of C14110578200 to C14110578400 (88 pp.). They are in page_map.csv from contact sheets only.
 
 ## (a3) Summary (chunk 3)
 
@@ -121,16 +123,35 @@ roads, not of hygiene"), weapons in the damp, and vehicles (motorcycles for bicy
   liaison, combat incl. river crossing, counter-battery, fire on Singapore harbour and fortress from the rear, observation, signals, works, weapons,
   rations, medical).
 
+## (a4) Summary (chunk 4: 5th Field Artillery Regiment, C14110578100 pp.4-36, frames 1581-1613)
+
+The 5FA's own lessons (written after 17 Feb 1942; Singapore is 照南島). Ch.1: terrain (rubber/jungle, very many bridges, all demolished) and the
+British method — demolition + wire + mines + AT guns at the gap, artillery behind firing unobserved survey fire into fixed areas; British artillery "the
+enemy's main arm", accurate, but gun lines un-dug and independent of the infantry; British ruses at Kampar, Gemas and Tanjong Malim. Ch.2: employment
+(two batteries per advance guard; need for a 15 cm howitzer battalion; whole artillery on counter-battery from the Bukit Timah heights, sketch about
+13 Feb, @1588), organisation and equipment (regimental HQ, ammunition train, wireless useless in jungle), motor marches (15-20 km/h; **Annex Table 1,
+@1596: II/5FA marched 883.8 km in six days, 14-19 Jan 1942, avg 17.1 km/h**; Bukit Timah junction jam), liaison (front-line marking), combat
+(concentrations + night attack; "one battery did the work of three" thanks to abundant ammunition; **~23,450 [?] rounds dumped for the Johore strait
+crossing**, @1591; counter-battery 200x300 m boxes; feint battalion and Tengah airfield fire before the crossing; mountain guns on the north shore;
+intimidating fire on Singapore piers from 11 Feb; coast batteries hit from the rear) and observation. Lessons LFA-1..33 in lessons.csv; ledger
+proposals under "Chunk 4" in LEDGER_NOTES.md (incl. new R-CB-1 and R-XING-1 hypotheses and a logistics-evidence section).
+
+Uncertain readings (chunk 4): 23,450 rounds (二三四五〇發, @1591); place names in Annex Table 1 (Singora? Sadao? Kajang? Tangkak?) and its start/end
+times (@1596); the 84/884 km in the text (@1593); establishment figures 二[?] and 二四[?] (@1590); "mountain-gun battalion attached" (@1585);
+「ヒタム」 (@1600, perhaps Bukit Timah); OP spacing passage (@1612) partly illegible; @1610 one clause illegible.
+
 ## Progress (for continuation)
 
-- **Last done (chunk 3):** C14110578100 p.3 (frame 1580), end of the 5th Field Artillery Regiment's contents. C14110577900 and C14110578000 are
-  complete. **Next:** C14110578100 p.4 (frame 1581), start of 5FA Ch.1 (terrain and enemy methods).
-- **Remaining:** 578100 pp.4-57 (54; artillery — expect ammunition, ranges, counter-battery, Singapore fortress fire), 578200 (29; engineers — bridges,
-  R-BRG-1), 578300 (32; transport — R-LIFT-1/R-SUP-1), 578400 (6). Contact sheets flag sketches/tables at 578100 pp.11, 19, 39, 42, 44, 46, 578200
-  pp.2, 10, 13, 14, 21, 24, 578300 pp.2, 24.
+- **Last done (chunk 4):** C14110578100 p.36 (frame 1613), end of 6.7 observation item 4 (means of search). Pages 4-36 transcribed in full (some
+  clauses marked [illeg]/[?]). C14110577900, C14110578000 complete.
+- **Next:** C14110578100 p.37 (frame 1614), continuing 5FA Ch.2 Part 6.7 observation (item 5 onward), then 7 signals, 8 field works, 9 weapons,
+  10 rations, 11 medical (pp.37-57; sketches/tables flagged at pp.39, 42, 44, 46).
+- **Remaining:** 578100 pp.37-57 (21), 578200 (29; engineers — bridges, R-BRG-1), 578300 (32; transport — R-LIFT-1/R-SUP-1), 578400 (6). Contact sheets
+  flag sketches/tables at 578200 pp.2, 10, 13, 14, 21, 24, 578300 pp.2, 24.
 - **What a fresh agent must know:** append to `transcript.md` (headings `## <ref> p.<n>, frame <frame>: ...`; a `# <ref>: ...` line opens each new
-  section). Lesson ids: 11i ended at L11-32, 5Recon used LREC-1..10; next LFA-1..., then LENG-, LTRN-, LSIG-. page_map.csv uses CRLF (python csv
-  default) — rewrite with csv.writer; lessons.csv and events.csv use LF. Add a "Chunk 4" heading to LEDGER_NOTES. Rendering that worked: `pdftoppm -r
-  170 -f N -l N`, crop `1150x1400+160+280`, resize 1000 px wide, three pages per turn; sketches at 150 dpi resized to 1100 px. About 40 pages fit in a
-  120k-token chunk. Uncertain readings to re-check: 「ムヤメツク」 (rail locality south of Segamat, @1549), 「チヤ[?]パ[?]ヤング」 / sketch 「ナ[?]パチヤング」
-  (Jitra forward position / road north of Jitra, @1575, @1577), British withdrawal item ロ (@1570).
+  section). Lesson ids: 11i ended at L11-32, 5Recon LREC-1..10, 5FA so far LFA-1..33 (continue LFA-34...), then LENG-, LTRN-, LSIG-. page_map.csv uses
+  CRLF (python csv default) — rewrite with csv.writer; lessons.csv and events.csv use LF. LEDGER_NOTES: add to the "Chunk 4" section for the rest of
+  5FA or open "Chunk 5". Rendering that worked: `pdftoppm -r 170 -f N -l N`, crop `1150x1400+160+280`, resize 1000 px wide, three pages per turn;
+  sketches/tables at 150 dpi trimmed to 1100-1200 px, then 250-300 dpi crops for numbers. About 33 pages fit in a 120k-token chunk at this density.
+  Frames in 578100 run p.n = frame 1577+n. Earlier uncertain readings still open: 「ムヤメツク」 (@1549), 「ナ[?]パチヤング」 (@1575, @1577), item ロ (@1570);
+  chunk-4 ones are listed in section (a4). If the 23,450-round figure matters, re-check @1591 col. 6 at 300 dpi.
