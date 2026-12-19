@@ -1,4 +1,4 @@
-# Commonwealth defensive stands, Malaya and Singapore 1941-42 (calibration table, v0.14)
+# Commonwealth defensive stands, Malaya and Singapore 1941-42 (calibration table, v0.15)
 
 `stands.csv`: 54 stands, one row per position held, from Kota Bharu (8 Dec) to the Singapore perimeter (15 Feb).
 `analyse.py` prints the tables below (`python3 analysis/stands/analyse.py`). Built 2026-12-19; same day, v0.1 applied the JACAR
@@ -8,7 +8,7 @@ unit histories (`CHANGELOG_uk_ind.md`: 65 field changes in 16 stands, 3 new stan
 war diary (`CHANGELOG_awm52_2-30.md`: 39 field changes in 7 stands, 1 new stand S53 Mandai Rd 11 Feb); v0.5 applied the 2/19 Bn AIF war diary
 (`CHANGELOG_awm52_2-19.md`: 32 field changes in 6 stands, no new stands, no time changed; C.2118 written up after 13 Feb, I.O. summaries a day late for 18-23 Jan); v0.6 applied the 2/18 Bn AIF war diary (`CHANGELOG_awm52_2-18.md`: 39 field changes in 7 stands,
 no new stands; S31 start 00:00 → 00:15 and S41 end 20:00 → 23:00 from Varley's reconstruction, whose times 'cannot be guaranteed'); v0.7 applied the 2/26 Bn AIF
-war diary (`CHANGELOG_awm52_2-26.md`: 37 field changes in 9 stands, 1 new stand S54 at 30 MP 29 Jan; S24 end 00:00 → 06:00 and S33 start 08:00 → 15:00 replace codings; contemporary Jan log, Feb log typed at Changi from daily notes); v0.8 applied the 2/20 Bn AIF war diary (`CHANGELOG_awm52_2-20.md`: 35 field changes in 7 stands, no new stands, no time changed; Jan-Feb narratives all written at Changi, weekly returns contemporary); v0.9 applied the HQ 27 Aus Bde war diary (`CHANGELOG_awm52_27bde.md`: 33 field changes in 10 stands, no new stand, no time changed; Jan log a fair copy compiled after the records burnt 22 Jan, Feb log reconstructed from recollections); v0.10 applied the 2/4 MG Bn AIF war diary (`CHANGELOG_awm52_2-4mg.md`: 32 field changes in 7 stands, no new stand (the Buona Vista Rd perimeter candidate declined), no time changed; the whole diary 'compiled from personal diaries and from memory', probably at Changi); v0.11 applied the HQ 22 Aus Bde war diary (`CHANGELOG_awm52_22bde.md`: 43 field changes in 8 stands, no new stand (the X Bn candidate is S39, the Holland Rd - Buona Vista perimeter declined), no time changed; S39 def_men 1700-1900 → 1950-2250 and S41 def_men_lo 1100 → 800 from the Bde's own strengths; Jan-Feb log a fair copy typed at Changi with the log's hours, App B Taylor's retrospective account). v0.12 applied the HQ 8 Aus Div GS war diary (`CHANGELOG_awm52_8divgs.md`: 34 field changes in 15 stands, no new stand, no time or outcome changed; the diary is a reconstruction after the original was burnt 15 Feb, so it was used for the divisional order chain, not for times; its 21:30 Sarimbun landing report is in the S34 `alt_ja` clause, flagged unreliable). v0.13 applied the 2/10 Fd Regt war diary (`CHANGELOG_awm52_2-10fd.md`: 32 field changes in 9 stands, no new stand, no time or outcome changed; C_2_10FD and C_88FD added to S48, C_135FD to S36; Jan-Feb typescripts a reconstruction signed at Changi 29 Mar 42, the 60 Bty Jan log and the barrage traces contemporary; the artillery side of the Kranji DF failure and of the Nithsdale barrage). v0.14 applied the 2/15 Fd Regt war diary (`CHANGELOG_awm52_2-15fd.md`: 54 field changes in 15 stands, no new stand, no time or outcome changed; C_2_15FD added to S24, S41 and S46, C_65BTY (65 Bty) to S25-S27; Jan-Feb narratives and battery diaries written up in captivity, troop round counts approx. and partly reconstructed; the gun losses by cause (12 of 19 through immobility) and the 8/9 Feb DF from the gun end).
+war diary (`CHANGELOG_awm52_2-26.md`: 37 field changes in 9 stands, 1 new stand S54 at 30 MP 29 Jan; S24 end 00:00 → 06:00 and S33 start 08:00 → 15:00 replace codings; contemporary Jan log, Feb log typed at Changi from daily notes); v0.8 applied the 2/20 Bn AIF war diary (`CHANGELOG_awm52_2-20.md`: 35 field changes in 7 stands, no new stands, no time changed; Jan-Feb narratives all written at Changi, weekly returns contemporary); v0.9 applied the HQ 27 Aus Bde war diary (`CHANGELOG_awm52_27bde.md`: 33 field changes in 10 stands, no new stand, no time changed; Jan log a fair copy compiled after the records burnt 22 Jan, Feb log reconstructed from recollections); v0.10 applied the 2/4 MG Bn AIF war diary (`CHANGELOG_awm52_2-4mg.md`: 32 field changes in 7 stands, no new stand (the Buona Vista Rd perimeter candidate declined), no time changed; the whole diary 'compiled from personal diaries and from memory', probably at Changi); v0.11 applied the HQ 22 Aus Bde war diary (`CHANGELOG_awm52_22bde.md`: 43 field changes in 8 stands, no new stand (the X Bn candidate is S39, the Holland Rd - Buona Vista perimeter declined), no time changed; S39 def_men 1700-1900 → 1950-2250 and S41 def_men_lo 1100 → 800 from the Bde's own strengths; Jan-Feb log a fair copy typed at Changi with the log's hours, App B Taylor's retrospective account). v0.12 applied the HQ 8 Aus Div GS war diary (`CHANGELOG_awm52_8divgs.md`: 34 field changes in 15 stands, no new stand, no time or outcome changed; the diary is a reconstruction after the original was burnt 15 Feb, so it was used for the divisional order chain, not for times; its 21:30 Sarimbun landing report is in the S34 `alt_ja` clause, flagged unreliable). v0.13 applied the 2/10 Fd Regt war diary (`CHANGELOG_awm52_2-10fd.md`: 32 field changes in 9 stands, no new stand, no time or outcome changed; C_2_10FD and C_88FD added to S48, C_135FD to S36; Jan-Feb typescripts a reconstruction signed at Changi 29 Mar 42, the 60 Bty Jan log and the barrage traces contemporary; the artillery side of the Kranji DF failure and of the Nithsdale barrage). v0.14 applied the 2/15 Fd Regt war diary (`CHANGELOG_awm52_2-15fd.md`: 54 field changes in 15 stands, no new stand, no time or outcome changed; C_2_15FD added to S24, S41 and S46, C_65BTY (65 Bty) to S25-S27; Jan-Feb narratives and battery diaries written up in captivity, troop round counts approx. and partly reconstructed; the gun losses by cause (12 of 19 through immobility) and the 8/9 Feb DF from the gun end); v0.15 applied the HQ RAA 8 Aus Div (CRA) war diary (`CHANGELOG_awm52_raa.md`: 48 field changes in 12 stands, no new stand, no time or outcome changed; the Jan-Feb log is a Changi reconstruction of Apr-May 42, the notes file pp.174-229 the contemporary part; artillery facts already in the fields consolidated with a citation, new are the A Tk layout and losses (`def_atk_guns` filled for S34-S36, S39, S41), the 23:00 11 Feb fire plan and its shorts, and the DF response times).
 
 ## Method
 
@@ -86,15 +86,15 @@ turns; 24 h turns would lose the distinction between a night break-in and a two-
 
 `analyse.py` prints these first ("## Headline").
 
-| statistic | v0 (48 stands) | v0.1 (49 stands) | v0.2 (52 stands) | v0.3 (52 stands) | v0.4 (53 stands) | v0.5 (53 stands) | v0.6 (53 stands) | v0.7 (54 stands) |
-|---|---|---|---|---|---|---|---|---|
-| outcomes | held 3, withdrew 31, broken 7, cut off 5, surrendered 2 | held 3, withdrew 31, broken 7, cut off 5, surrendered 3 | held 6, withdrew 31, broken 7, cut off 5, surrendered 3 | unchanged | held 6, withdrew 32, broken 7, cut off 5, surrendered 3 | unchanged | unchanged | held 6, withdrew 33, broken 7, cut off 5, surrendered 3 |
-| duration, median (IQR) | 30 h (12-50) | 30 h (12-52); 30 h (12-50.5) without the new S49 | 29 h (12-50.5); 30 h (12-51.5) without the new S50-S52 | 28 h (12-51.75) | 28 h (12-51.5); 28 h (12-51.75) without the new S53 | unchanged | unchanged (quartiles 12 / 28 / 51.5) | 28 h (11.75-51.25); 28 h (12-51.5) without the new S54 |
-| J tanks present, AT guns recorded (`def_atk_guns` filled) | 13 stands, 6 broken/cut off/surrendered | 15 stands, 8 | 15 stands, 8 | 15 stands, 8 | 15 stands, 8 | 15 stands, 8 | 15 stands, 8 | 15 stands, 8 |
-| J tanks present, no AT guns recorded | 4 stands, 3 | 3 stands, 2 | 3 stands, 2 | 3 stands, 2 | 3 stands, 2 | 3 stands, 2 | 3 stands, 2 | 3 stands, 2 |
-| J tanks absent | 12 stands, 1 | 12 stands, 1 | 15 stands, 1 | 15 stands, 1 | 15 stands, 1 | 15 stands, 1 | 15 stands, 1 | 15 stands, 1 |
-| broken positions broken at night | 6 of 7 | 6 of 7 | 6 of 7 | 6 of 7 | 6 of 7 | 6 of 7 | 6 of 7 | 6 of 7 |
-| attacker strength known (`att_men_lo` or `_hi`) | 16 of 48 | 21 of 49 | 21 of 52 | 21 of 52 | 22 of 53 | 22 of 53 | 22 of 53 | 23 of 54 |
+| statistic | v0 (48 stands) | v0.1 (49 stands) | v0.2 (52 stands) | v0.3 (52 stands) | v0.4 (53 stands) | v0.5 (53 stands) | v0.6 (53 stands) | v0.7 (54 stands) | v0.15 (54 stands) |
+|---|---|---|---|---|---|---|---|---|---|
+| outcomes | held 3, withdrew 31, broken 7, cut off 5, surrendered 2 | held 3, withdrew 31, broken 7, cut off 5, surrendered 3 | held 6, withdrew 31, broken 7, cut off 5, surrendered 3 | unchanged | held 6, withdrew 32, broken 7, cut off 5, surrendered 3 | unchanged | unchanged | held 6, withdrew 33, broken 7, cut off 5, surrendered 3 | unchanged |
+| duration, median (IQR) | 30 h (12-50) | 30 h (12-52); 30 h (12-50.5) without the new S49 | 29 h (12-50.5); 30 h (12-51.5) without the new S50-S52 | 28 h (12-51.75) | 28 h (12-51.5); 28 h (12-51.75) without the new S53 | unchanged | unchanged (quartiles 12 / 28 / 51.5) | 28 h (11.75-51.25); 28 h (12-51.5) without the new S54 | unchanged |
+| J tanks present, AT guns recorded (`def_atk_guns` filled) | 13 stands, 6 broken/cut off/surrendered | 15 stands, 8 | 15 stands, 8 | 15 stands, 8 | 15 stands, 8 | 15 stands, 8 | 15 stands, 8 | 15 stands, 8 | 16 stands, 9 (S39 gained `def_atk_guns`) |
+| J tanks present, no AT guns recorded | 4 stands, 3 | 3 stands, 2 | 3 stands, 2 | 3 stands, 2 | 3 stands, 2 | 3 stands, 2 | 3 stands, 2 | 3 stands, 2 | 2 stands, 1 |
+| J tanks absent | 12 stands, 1 | 12 stands, 1 | 15 stands, 1 | 15 stands, 1 | 15 stands, 1 | 15 stands, 1 | 15 stands, 1 | 15 stands, 1 | 15 stands, 1 |
+| broken positions broken at night | 6 of 7 | 6 of 7 | 6 of 7 | 6 of 7 | 6 of 7 | 6 of 7 | 6 of 7 | 6 of 7 | 6 of 7 |
+| attacker strength known (`att_men_lo` or `_hi`) | 16 of 48 | 21 of 49 | 21 of 52 | 21 of 52 | 22 of 53 | 22 of 53 | 22 of 53 | 23 of 54 | 23 of 54 |
 
 The JACAR pass corrected times more than it moved the distributions: three ends were Tokyo-time values (S01, S03, S21, each about
 1-1.5 h too late) and the S01, S04 and S06 time conflicts were largely the time zone. The counts move only by the new stand S49
@@ -225,6 +225,18 @@ after air observation at Bakri; firing on 22 Jan against J's 'artillery silenced
 not double counted). Of the regiment's 19 guns lost in action, 12 were lost through immobility (bogged after rain, tractors destroyed);
 that went to R-WEAR-1, and the fire rates to a new hypothesis row R-ARTY-1 and the logistics file.
 
+The HQ RAA (CRA) diary pass (v0.15) added text to twelve stands (S23, S24, S33-S39, S41, S45, S54) and unit ids C_5FD (S34) and
+C_4ATKAUS (S34, S36, S39): no time, duration or outcome moved. The Jan-Feb log was rebuilt at Changi in Apr-May 42 after the original
+was burnt; the notes file (pp.174-229: the 4 A Tk losses table, Notes for GOC, Changi interviews with the British artillery) is the
+contemporary part, and each clause names which it rests on. Most of its artillery facts were already in the fields from the 8 Div GS,
+2/10 and 2/15 Fd Regt passes, so they were consolidated (the citation added to the existing clause: 2/15's 8 guns, 19 Bty's 2 guns,
+the MLC shoot, 2/10's 2,100 rds into Bukit Timah village, the 'piecemeal' orders). New are the 2/4 A Tk layout and losses by battery
+(`def_atk_guns` filled for S34, S35, S36, S39 and S41, 18 -> 23; S39 moves the tank split to 16 stands with AT, 9 broken, and 2 without, 1),
+the 23:00 11 Feb fire plan and its 04:00-05:30 shorts (S41), the Kranji DF timeline (S36), 2/15's 4,800 rds on 8/9 Feb (S34) and RA
+18 Div's ~450 rpg in the last three days (S45). One JACAR conflict went to `alt_ja` (S34: DF at ~21:30 against J's 22:30 crossing).
+The 90-day ammunition ration and the capitulation stocks went to the logistics file, and evidence to R-ARTY-1, R-C2-1, R-WEAR-1,
+R-CUT-1, R-BRG-1, R-AMB-1 and R-CBT-2; R-ARTY-1 got a proposed parameter (per-regiment stocks with a BOD refill link).
+
 ## First look at relationships
 
 Small samples: read these as hypotheses, not estimates.
@@ -328,7 +340,7 @@ were not what decided most stands. Tanks against no AT, night, and the rear bein
 
 ## Gaps (what the next pass needs)
 
-Fill rate by field (of 54; v0.1 of 49 in brackets): def_men_lo 17 (16), def_men_hi 34 (31), def_atk_guns 18 (17; S25 added in v0.14), att_men_lo 20 (18),
+Fill rate by field (of 54; v0.1 of 49 in brackets): def_men_lo 17 (16), def_men_hi 34 (31), def_atk_guns 23 (17; S25 added in v0.14, S34, S35, S36, S39 and S41 in v0.15), att_men_lo 20 (18),
 att_men_hi 21 (20), att_tanks 33 (30), att_arty_note 23 (18; S26 and S33 added in v0.14), air 21 (18; S36 added in v0.13), demolition 23 (21), c_losses 41 (29; S24, S33, S36 and S54 added in v0.7, S35, S41 and S47 in v0.8, S37 in v0.10), j_losses 29 (21; S35 added in v0.3, S53 in v0.4, S33 and S54 in v0.7),
 cut_off_men 20 (17), alt_ja 24 (18; S34 added in v0.5, S31 and S47 in v0.6, S33 in v0.7). The three v0.2 stands and S53 (v0.4) have no `att_units` (the sources do not name the Japanese unit).
 

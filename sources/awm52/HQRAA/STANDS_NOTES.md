@@ -1,4 +1,8 @@
-# HQ RAA 8 Aus Div war diary: proposals for analysis/stands/stands.csv (not applied)
+# HQ RAA 8 Aus Div war diary: proposals for analysis/stands/stands.csv
+
+**Status: APPLIED 2026-12-19** to `analysis/stands/stands.csv` (v0.15), `docs/design/rule-ledger.md` and `docs/design/logistics-evidence.md`; see
+`analysis/stands/CHANGELOG_awm52_raa.md` for every change, the options chosen and the proposals not applied. The text below is the
+proposal as written.
 
 **Citation prefixes.**
 - `awm52-raa:pNN` is AWM2019.366.143 (Jan log, appendices, and the notes at pp.174–229).
