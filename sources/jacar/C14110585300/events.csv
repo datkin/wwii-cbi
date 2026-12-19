@@ -1,0 +1,36 @@
+date,time,place,type,detail_en,quantities,page,conf
+1942-02-19,,Police Depot (Singapore),casualty,"Organisation table as of 19 Feb (松島隊編成表): roll 139, present 56, absent 83; in hospital 57 of whom 34 battle-wounded and 23 sick; ~26 on detached duties. Only 2 platoons (HQ 13, 1st Pl 22, 2nd Pl 21); 2nd Pl led by a corporal","roll 139; present 56; absent 83; hospital 57 (34 wounded, 23 sick); detached ~26",1692-1693,high (names med)
+1942-02-19,,Police Depot (Singapore),casualty,"Comparison with 31 Jan table: roll down 6 (145→139, prob. killed struck off), present down 23 (79→56); 34 wounded in hospital vs none on 31 Jan, implying the Singapore Island fighting of 8-15 Feb wounded ~34 and killed ~6 of the company. Officers wounded: 2Lt Takahigashi (2nd Pl leader), a Lt Umemura[?]; company CO Lt Matsushima also wounded (not hospitalised)",~6 killed[?]; ~34 wounded; CO wounded,"1692-1693,1701,1703",med (inference)
+1942-02-19,16:05,Police Depot (Singapore),supply,Cpl Itō and 27 men return to company,28 men,1688,high
+1942-02-19,,Police Depot (Singapore),casualty,Two men discharged from 5th Div 4th Field Hospital on 12 Feb rejoin (sick since 8 Jan Sungkai and 29 Dec Taiping),2 returned from hospital,1688,high
+1942-02-19,,Police Depot (Singapore),supply,5th Div commander Lt-Gen Matsui Takurō address on fall of Singapore: discipline; no entering houses or requisitioning without orders; treat submissive prisoners kindly; reorganise and re-equip quickly for next operations,,1689-1691,high
+1942-02-19,,Police Depot (Singapore),casualty,Daily strength,company 56 all ranks,1694,high
+1942-02-20,09:45,Police Depot (Singapore),rest_fatigue,"Battalion medical inspection: health ""generally good despite long fighting""; 2 sick (wet pleurisy; toe infection); many ringworm cases from marching/fighting in heat",58 inspected; 2 sick,1694-1695,high
+1942-02-20,15:30,"Raffles College, Singapore",rest_fatigue,25th Army (Tomi group) memorial service; company sends 2Lt + 8; rest salute toward ceremony,9 attend,1695-1696,high
+1942-02-20,,Police Depot (Singapore),casualty,Daily strength,company 58 all ranks,1696,high
+1942-02-21,15:00,Race course (Singapore),rest_fatigue,5th Div (Koi) joint memorial service at race course; company sends 2Lt Yokoji + 33; each company ordered to send 5 NCOs + 30 men,34 attend,"1687,1696-1697",high
+1942-02-21,10:40,Syonan city,casualty,"Cpl Shirai + 1 visit Sgt-Maj Furumoto and company patients in 106th L of C Hospital, Syonan",,1696,high
+1942-02-21,,Police Depot (Singapore),supply,Bicycles left at Rengam when company switched to foot march at Layang Layang (29 Jan) rejoin by lorry; man sent to fetch official baggage left at Johore Bahru,,1697,high
+1942-02-21,,Police Depot (Singapore),casualty,Daily strength,company 59 all ranks,1698,high
+1942-02-22,,Police Depot (Singapore),supply,"Regt bulletin: campaign was ""first operation of national army against the British""; units to submit lessons (tropical ops vs manuals; British fighting methods and counters; battlefield psychology) by 3 Mar",,1699-1700,high
+1942-02-22,,Police Depot (Singapore),casualty,Daily strength,company 59 all ranks,1700,high
+1942-02-23,13:00,Syonan city,enemy_observed,"City tour: apart from buildings used militarily, city not bombed and surprisingly orderly; most inhabitants appear to have fled",48 men,1701,high
+1942-02-23,,Police Depot (Singapore),supply,"Kobayashi Bn order: 5th Div main body leaves 24 Feb for ""purification"" (肅正) areas; company released from Kobayashi Bn (41st Inf) back to I/11th Inf",,1700-1701,high
+1942-02-23,,Police Depot (Singapore),casualty,Daily strength,company 59 all ranks,1702,high
+1942-02-24,12:45,Race course (Singapore),casualty,Company CO Lt Matsushima travels by lorry: wound not yet healed,CO wounded,1703,high
+1942-02-24,19:00,Simpang Renggam,rest_fatigue,Long bicycle march on hot paved road: very tired but no stragglers,~75-80 km in ~6 h,1709,high
+1942-02-24,,Simpang Renggam,casualty,Daily strength,company 59 all ranks,1709,high
+1942-02-24,,Simpang Renggam,ration,大作命141: cook from carried ration A to cover meals to lunch next day,,1711,high
+1942-02-25,18:50,Labis,rest_fatigue,Second day of forced bicycle march: many stragglers and bicycle breakdowns; stragglers picked up by following lorries; only 18 arrive by bicycle; all in by 20:20,18 of 56 arrive by bicycle,1710,high
+1942-02-25,,Labis,ration,大作命143: cook from carried ration A to cover meals to lunch 26 Feb,,1719,high
+1942-02-25,,Labis,casualty,Daily strength,company 59 all ranks,1723,high
+1942-02-26,14:20,Gemas,rest_fatigue,Hilly road; tired from consecutive days but no stragglers apart from bicycle breakdowns,,1723,high
+1942-02-26,20:30,Malacca (order),enemy_observed,"大作命146: anti-Japanese elements, mainly British soldiers with Overseas Chinese, ~500 strong, in hills NE of Malacca through Gemas and N-S around Seremban; several railway demolitions and attacks on station buildings",~500 (British soldiers + Chinese),1727,high (enemy figure is Japanese estimate)
+1942-02-26,20:30,Malacca (order),ration,大作命146: live on carried rations until further orders,,1729,high
+1942-02-26,,Malacca,casualty,Daily strength,company 59 all ranks,1730,high
+1942-02-27,16:00,Seremban (bulletin),supply,Southern Garrison bulletin: motor vehicles to be put in order across occupied area; units forbidden to requisition from now on,,1731,high
+1942-02-27,,Malacca,casualty,"4 men return from detached duty; 1 man wounded at Serendah 10 Jan, discharged 25 Feb, rejoins",5 returned,1732-1733,high
+1942-02-27,,Malacca,casualty,Daily strength,company 64 all ranks,1733,high
+1942-02-28,,Malacca,casualty,2 men released from cash-box guard and 2 lorry assistants rejoin,4 returned,1734-1735,high
+1942-02-28,,Malacca,casualty,Daily strength (last of the month),company 66 all ranks,1735,high
+1942-02-28,,Malacca,shelled,"February observations (Singapore battle): enemy artillery in prepared fortress fired for effect at once without OPs or ranging, so pre-registered points drew sudden accurate concentrations; few OP sites in the south; more peacetime training in attack on fortifications needed",,1736,high

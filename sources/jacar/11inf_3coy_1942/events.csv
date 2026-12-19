@@ -1,0 +1,482 @@
+source_ref,date,time,place,type,detail_en,quantities,page,conf
+C14110584500,1942-01-01,09:30,Strait of Malacca,air_attack,Three Netherlands-Indies heavy bombers overfly then attack flotilla; all boats fire; one claimed shot down; others leave; no damage,3 enemy bombers; 1 claimed shot down; own losses nil,1320,high (claim unverified)
+C14110584500,1942-01-01,22:00,Melintang,contact,II Bn (advance guard) exchanged fire with a few enemy on landing; heavy rifle fire heard,few enemy,1321,med
+C14110584500,1942-01-01,23:00-23:30,Melintang,landing,Company lands from jetty after Regt HQ; all ashore in 30 min without incident,67 all ranks; 5 men left aboard as baggage guard,1326,high
+C14110584500,1942-01-02,08:00,Melintang,enemy_observed,Distant gunfire heard frequently (Kampar front),,1327,med
+C14110584500,1942-01-02,(day),Melintang,rest_fatigue,Weapons and clothing maintenance while waiting,,1327,high
+C14110584500,1942-01-02,18:00-20:00,Melintang,supply,Whole company unloads ammunition and rations from command boat 'Violet' (2 h),67 men,1329,high
+C14110584500,1942-01-02,21:35,Melintang,supply,As many bicycles as possible to be requisitioned for the march,,1329,high
+C14110584500,1942-01-01,(evening),'Sendaraka'[?] NE of Melintang,attack,6th Coy (II Bn) after landing defeats ~200 enemy with MGs en route (Detachment order claim),enemy ~200 with MGs,1330,med (claim)
+C14110584500,1942-01-03,03:00-06:00,Telok Anson,rest_fatigue,Long halt (大休止) in assigned house after night march,3 h,1332,high
+C14110584500,1942-01-03,06:00,~8 km SE of Telok Anson,enemy_observed,Enemy of unknown strength holding stream line; Guards Yoshida Bn attacking (order No.6),,1332,high
+C14110584500,1942-01-03,06:00 onward,Telok Anson–Ayer Kuning road,supply,Foot company falls far behind mobile units; men requisition bicycles individually on the march,,1333,high
+C14110584500,1942-01-03,08:00,road,ration,Breakfast on the road,,1333,high
+C14110584500,1942-01-03,~08:15,~8 km SE of Telok Anson,enemy_observed,Enemy facing Guards Yoshida Bn begins withdrawing (order No.7: 30 min before 08:45); Kampar position abandoned night 2/3 Jan,,1334,high
+C14110584500,1942-01-03,morning,Telok Anson–Changkat Jong road,capture,Abandoned enemy weapons and ammunition scattered all along the road,quantity unspecified ('many'),1335,high
+C14110584500,1942-01-03,12:50,road SE of Telok Anson,enemy_observed,Intelligence received per sketch map (1) (not in file); gunfire close and frequent,,1335,high
+C14110584500,1942-01-03,(afternoon),~1.5 km ahead of 12-km point SE of Telok Anson,bridge_destroyed,Bridge over watercourse found demolished,,1336,high
+C14110584500,1942-01-03,(~13:30)-16:00,same,bridge_repaired,Whole company (less lookouts and cooks) gathers bridging materials; collection complete 16:00 (actual bridging not described),~60 men; ~2.5 h,1336,high
+C14110584500,1942-01-03,18:00+,demolished bridge,river_crossing,Company crosses on foot beside broken bridge; bicycles (with kit on) carried across by 2nd Pl,1 company + bicycles,1337,high
+C14110584500,1942-01-03,~18:30-dusk,rubber either side of main road ~1.5 km past bridge,shelled,Enemy mortar position on Batanboyan Hill shells company heavily; advance stalls,many rounds; no casualties recorded,1338,high
+C14110584500,1942-01-03,(dusk),same,rest_fatigue,Violent squall; company waits soaked in rain under fire until dark,,1338,high
+C14110584500,1942-01-03,23:40,'Batanboyan' Hill,night_attack,Silent night approach ~2 km + hill climb in moonlight; wire cut; surprise assault; enemy ~40-50 flee without resisting; hill taken,own: 67 all ranks; 0 casualties; enemy ~40-50 fled (no count of killed/prisoners),1339,high
+C14110584500,1942-01-04,(morning),'Batanboyan' Hill,rest_fatigue,No sleep since previous night and no food; all fatigued but morale high,,1341,high
+C14110584500,1942-01-04,(morning),'Batanboyan' Hill,ration,Men eat in turns after bicycles brought up (first meal since lunch 3 Jan),,1341,high
+C14110584500,1942-01-03,12:50,Kampar–Sungkai area,enemy_observed,Situation map: enemy motor column moving S from Bidor 11:10; 'considerable number of MA' at Sungkai; Japanese 5th Div columns at Kampar 11:30 and S of Tapah 12:40,,1340,med
+C14110584500,1942-01-04,08:40,Batanboyan Hill–Changkat Jong,supply,Whole company becomes bicycle unit using bicycles requisitioned on the march (in ~30 h since landing),67 men,1343,high
+C14110584500,1942-01-04,dawn,Changkat Jong area,bridge_destroyed,Enemy 'thoroughly demolished' bridges and withdrew at dawn (order No.12),,1344,high
+C14110584500,1942-01-04,13:20,S of Kg Ayer Kuning,enemy_observed,Cross-country route abandoned: swamp too slow to cross; detour by main road,,1345,high
+C14110584500,1942-01-04,afternoon,Bidor,contact,Link-up at Bidor between overland 5th Div force and seaborne Watanabe Detachment,,1345,high
+C14110584500,1942-01-04,13:20-17:50,Bidor–Sungkai road,bridge_destroyed,All bridges on route demolished; bicycle unit not hindered (carried/waded),all bridges,1345,high
+C14110584500,1942-01-04,afternoon,Bidor–Sungkai,rest_fatigue,Bicycle breakdowns: stragglers collected by 2nd Pl (Sgt-Maj Furumoto) which arrived late,,1345,high
+C14110584500,1942-01-04,17:50+,Sungkai,shelled,Enemy close S of Sungkai shells town intermittently; shells burst all over the town,,1345,high
+C14110584500,1942-01-04,(evening),Sungkai S bridge,bridge_destroyed,Road bridge S side of Sungkai demolished,,1346,high
+C14110584500,1942-01-04,(evening),Sungkai S,capture,Enemy pillbox 50-60 m S of bridge outflanked (1.5 km via rubber) and occupied; already abandoned,1 pillbox,1346,high
+C14110584500,1942-01-04,(evening),Sungkai River,bridge_destroyed,Railway bridge over Sungkai R. freshly blown and cut in middle; still passable on foot,,1346,high
+C14110584500,1942-01-04,(night),Sungkai,shelled,Intermittent shelling of Sungkai; strict blackout in billets,,1346,high
+C14110584500,1942-01-03,16:00-23:40,Telok Anson–Changkat Jong,enemy_observed,Map 1347: enemy at Batanboyan ~20 with some Bren ('Czech') LMGs + mortar; at Changkat Jong ~60 with MG/LG and 2 mortars; N flank ~200 with 2 mortars + MG/LG,~20 / ~60 / ~200,1347,med (symbols partly undeciphered)
+C14110584500,1942-01-04,~21:00,S of Sungkai,enemy_observed,Enemy blocking S of Sungkai withdrew south ~21:00 (order No.13),,1348,high
+C14110584500,1942-01-05,late 4/5 Jan,Sungkai,shelled,Enemy shelling of Sungkai ceased late on night of 4/5 Jan,,1349,high
+C14110584500,1942-01-05,(afternoon),1.5 km SE of Sungkai,ration,Lunch eaten during halt; next day's morning and midday meals prepared,,1350,high
+C14110584500,1942-01-05,20:30[?],~8 km S of Sungkai,enemy_observed,Enemy of unknown strength in position ~8 km S of Sungkai; artillery near junction ~10 km S; 42nd Inf (Ando) to attack at dawn 6 Jan,,1350,high
+C14110584500,1942-01-06,08:00-14:00[?],bridge 2 km S of Sungkai,bridge_repaired,Company (less lookouts) collects bridging material and carries it to engineers' bridge site; finished ~14:00[?],~60 men; ~5-6 h,1352-1353,high
+C14110584500,1942-01-06,by ~17:00,bridge S of Sungkai,bridge_repaired,Demolished bridge in rear repaired; vehicle units arrive in succession,,1353,high
+C14110584500,1942-01-06,14:40,S of Sungkai,supply,Company relieved as regimental Colour Company (軍旗中隊) and returned to I Bn,,1353,high
+C14110584500,1942-01-06,18:50,S of Sungkai,casualty,6 men wounded at Jitra and Alor Star (Dec 1941) return from hospital,6 returned,1353,high
+C14110584500,1942-01-06,23:00,S of Sungkai,supply,Lt Matsushima Masaji takes over as acting company commander (daily order 18:30); strength 74,74 all ranks,1354,high
+C14110584500,1942-01-07,01:00,2.5 km S of Sungkai,supply,Colour-escort party Cpl Ito + 12 rejoins after vehicle move with Army HQ from Taiping,+13 men,1354-1355,high
+C14110584500,1942-01-07,02:30-dawn,2.5 km S of Sungkai,shelled,Enemy shelling around billets all night; company disperses into rubber and digs in (1 lookout per platoon left); stops at dawn; no casualties,0 casualties,1355,high
+C14110584500,1942-01-07,02:30-dawn,2.5 km S of Sungkai,rest_fatigue,Night spent in slit trenches under shellfire,,1355,high
+C14110584500,1942-01-07,08:00,S of Sungkai,supply,Gas-mask inspection: 3 defective (surf at Singora landing / squalls),3 defective,1356,high
+C14110584500,1942-01-07,11:20,S of Sungkai,supply,Returned hospital cases raise strength; company reorganised from 2 platoons to 3; Pte Sori[?] + 4 rejoin from vehicle party,+5 men,1356,high
+C14110584500,1942-01-07,12:30,S of Sungkai,casualty,1 Pte 1st Cl hospitalised (condyloma); 2 sick men (Hatada Hiroshi; Aizawa Sadao) assigned to baggage guard travelling by vehicle,1 evacuated sick; 2 non-effective,1356-1357,high
+C14110584500,1942-01-07,14:20-16:50,Sungkai–Trolak road,capture,Many abandoned enemy weapons lorries tanks and ammunition strewn along road (Slim River débâcle aftermath),'many',1357,high
+C14110584500,1942-01-07,(as of),S of Sungkai,casualty,Company organisation table: roll 146; present 91; absent 55 = hospitalised 32 + detached/other duties 23 (Regt HQ 2; Bn HQ 3; mortar pl 5; motorcycle pl 1; driver's mate 1; NCO candidates 5; pay-chest guard 2; materials guard 1; escort of remains 1; other 2),present 91: HQ 12 / 1st Pl 28 / 2nd Pl 25 / 3rd Pl 26,1360-1361,high (totals); names not transcribed
+C14110584500,1942-01-07,(march),Trolak–Slim,casualty,Pte 1st Cl Kitao unable to ride bicycle due to beriberi; sent by battalion-gun lorry,1 sick (beriberi),1362,high
+C14110584500,1942-01-07,17:30-04:30 (8 Jan),Trolak–Slim,rest_fatigue,All-night bicycle march in rain then moonless dark ('groping'); ~20 km in 11 h; no sleep,strength 88,1362,high
+C14110584500,1942-01-08,~04:30,Slim,ration,Lunch and supper cooked in dark under light discipline; breakfast eaten,,1362,high
+C14110584500,1942-01-08,10:50-15:20,500 m ahead on Slim–Tanjong Malim road,bridge_destroyed,Bridge demolished; company waits in rubber ~4.5 h for repair (by engineers) and cooks meals to next breakfast,wait 4 h 30 min,1363,high
+C14110584500,1942-01-08,15:20-17:40,Slim–Tanjong Malim,bridge_destroyed,Bridges 'thoroughly' demolished all along; progress very slow waiting for repairs,,1363,high
+C14110584500,1942-01-08,04:30,Slim,enemy_observed,Bn order 71: per prisoners the enemy destroyed at Slim by 42nd Inf was ~1 division; no large enemy N of Kuala Lumpur,~1 division (claim),1364,high
+C14110584500,1942-01-08,from 04:30,N Slim bridge,supply,3rd Pl left to secure bridge on N side of Slim (withdrawal time to be ordered),1 platoon,1363-1364,high
+C14110584500,1942-01-08,(evening),~700 m N of Tanjong Malim,ration,Paymaster issues rations sweets and soft drinks; morale recovers,,1366,high
+C14110584500,1942-01-08,22:30,500 m S of Tanjong Malim,rest_fatigue,Village bivouac ordered specifically to rest men exhausted by day-and-night marching since 7 Jan before thrust,,1366,high
+C14110584500,1942-01-08,(march),Slim–Tanjong Malim,rest_fatigue,Bicycle accidents: Sup Pte Hagiwara and Pte Uchikoshi fall out; orderly Kusamoto[?] wrecked bicycle (lorry lift); strength 86,3 stragglers,1366-1367,high
+C14110584500,1942-01-09,05:00-~06:30,Tanjong Malim–Kalumpang,bridge_repaired,Two demolished bridges already repaired enough for bicycles; engineers still working,2 sites,1367,high
+C14110584500,1942-01-09,08:00-13:30,Kalumpang–Rasa,bridge_destroyed,Railway bridge blown; bypassed by detour built by advance party (2nd Coy),,1368,high
+C14110584500,1942-01-09,08:00-13:30,Kalumpang–Rasa,rest_fatigue,Ptes Tamaki[?] and Kuniyasu[?] fall behind from bicycle accidents,2 stragglers,1368,high
+C14110584500,1942-01-09,~13:30,Rasa,attack,Enemy before battalion retreats south after attack by 4th Coy (company order 13:40),,1368,high
+C14110584600,1942-01-09,~14:30,Batang Kali river (~3 km S of Rasa),bridge_destroyed,Bridge over the Batang Kali river found demolished,,1369,high
+C14110584600,1942-01-09,14:30,1 km N of Ulu Yam junction (Batang Kali),contact,"~20 enemy with Bren (""Czech"") LMGs laying mines on road 700 m ahead; point platoon attacks and drives them off without difficulty",~20 enemy; Bren guns,1370,high
+C14110584600,1942-01-09,~14:30,Batang Kali river,river_crossing,Point crosses on foot leaving bicycles; half cmd squad + 3rd Pl ferry bicycles across the broken bridge; 1st Pl leaves bicycles and outflanks E through rubber,,1370,high
+C14110584600,1942-01-09,~15:00,Ulu Yam road junction (Batang Kali),capture,Enemy motorcycle despatch rider from Ulu Yam Bharu direction shot off his machine by Fukuma section and captured,1 POW,1371,high
+C14110584600,1942-01-09,15:30,defile ~3 km S of Ulu Yam junction,contact,Bicycle point (3rd Pl) meets ~20 enemy in road ambush 50 m ahead; two road scouts 100 m ahead had spotted them first,~20 enemy,1371,high
+C14110584600,1942-01-09,~15:30,defile S of Ulu Yam junction,attack,Two road scouts (Ptes Higashi and Yokota) outflank and charge the ~20-man ambush; enemy surprised and flees in disorder,2 Japanese vs ~20,1372,high
+C14110584600,1942-01-09,~16:00-18:00,railway level crossing (Batang Kali–Rawang road),attack,~1 enemy company in position with heavy weapons + artillery; company attacks with RiA + Bn guns + AT guns; enemy withdraws gradually after ~2 h; crossing secured 18:00,~1 enemy coy; ~2 h,1372,high
+C14110584600,1942-01-09,18:00,railway level crossing,shelled,Enemy artillery opened during the fight at the railway crossing,,1372,high
+C14110584600,1942-01-09,18:00,railway level crossing,casualty,Battalion: a few wounded; 3rd Coy: none,Bn few WIA; coy 0,1372,high
+C14110584600,1942-01-09,evening,near Bn HQ S of Batang Kali,ration,Cooked supper and food to last until next breakfast in native houses; strict light discipline,,1373,high
+C14110584600,1942-01-09,14:00-23:00,Rasa–Batang Kali,rest_fatigue,Rain without stop since leaving Rasa (14:00) until late evening,,1373,high
+C14110584600,1942-01-09,(day),1 km N of Ulu Yam,rest_fatigue,Two bicycle-accident stragglers of 8 Jan (Hagiwara and Uchikoshi) rejoin,+2,1373,high
+C14110584600,1942-01-09,14:30-18:00,Ulu Yam area (Batang Kali–Serendah road),enemy_observed,Sketch map 1380: ~20 enemy with LMGs at first contact; ~1 enemy coy at road/rail crossing; enemy guns (2 per Bn orders 74/75) on road further S,~20 + ~1 coy + 2 guns,1378-1380,medium
+C14110584600,1942-01-09,(end of day),S of Batang Kali,casualty,Strength return: CO and below 86,86,1381,high
+C14110584600,1942-01-10,03:00-04:30,Sungei Tempayan[?],rest_fatigue,1.5 h long halt on road after night march to recover from fatigue before thrust,,1381,high
+C14110584600,1942-01-10,~05:00,near Serendah,night_attack,4th Coy (Bn advance party) sent forward under Bn order 76 to night-attack enemy near Serendah,,1381,high
+C14110584600,1942-01-10,~07:20,Serendah,contact,4th Coy heavily engaged at dawn; heavy weapons and tracer; fairly strong enemy 500 m ahead astride Serendah river centred on village with both wings; part on N bank; heavy weapons centre and on Japanese right; intense fire,fairly strong enemy (size not stated),1382,high
+C14110584600,1942-01-10,~08:30,Serendah,attack,Company attacks with 2 platoons up (1st Pl E of road / 2nd Pl along road) and 3rd Pl reserve; enemy artillery fire increasingly heavy,,1384,high
+C14110584600,1942-01-10,~08:30-09:00,Serendah (bridge at N end of village),bridge_destroyed,Enemy blows bridge at N end of Serendah village as 1st Pl closes in; Pte 1st Cl Taomori[?] (垰森 靜登) killed trying to rush it,,1384,high
+C14110584600,1942-01-10,~08:30-09:00,Serendah,casualty,Pte 1st Cl Taomori[?] (垰森 靜登) (1st Pl) killed by concentrated fire rushing the bridge,1 KIA,1384,high
+C14110584600,1942-01-10,~08:00-09:00,Serendah,shelled,Enemy artillery fire increasingly fierce during company attack,,1384,high
+C14110584600,1942-01-10,~08:30-09:00,Serendah,casualty,1st Pl commander 2nd Lt Kominami severely wounded (left elbow and upper arm) by Bren fire; Pte 1st Cl Tabuchi wounded,2 WIA (1 officer),1385,high
+C14110584600,1942-01-10,09:00,Serendah,shelled,Enemy artillery from high ground behind Serendah and on the left; shells bursting all round the road; company digs in on N bank facing enemy across Serendah river,,1385,high
+C14110584600,1942-01-10,~09:00-,Serendah,air_attack,Friendly aircraft (several at a time) repeatedly bomb enemy positions in Serendah village; Japanese RiA and Bn guns shelling,,1385,high
+C14110584600,1942-01-10,12:00,Serendah,enemy_observed,Signs of enemy gradually withdrawing toward Rawang but its artillery very accurate and heavy weapons still firing hard,,1386,high
+C14110584600,1942-01-10,14:00,Serendah (SE end embankment),attack,1 MG platoon attached; main effort shifted left; under MG covering fire 2nd Pl attacks and seizes embankment line at SE end of Serendah,,1386,high
+C14110584600,1942-01-10,~14:00-15:00,Serendah (SE embankment),river_crossing,Patrol finds log footbridge (two logs ~20 m long) into Serendah; company decides to force crossing by it,1 log bridge ~20 m,1387,high
+C14110584600,1942-01-10,~14:00-15:00,Serendah,enemy_observed,Company estimates enemy before it at ~500; part beginning to withdraw toward Rawang,~500,1387,high
+C14110584600,1942-01-10,afternoon,Serendah river (log bridge),river_crossing,3rd Pl forces log-bridge crossing under heavy fire covered by 2nd Pl + MG pl; bayonet charge secures crossing; company crosses and enters Serendah,,1389,high
+C14110584600,1942-01-10,afternoon,Serendah,capture,2nd Pl overruns enemy AT gun position and captures 1 anti-tank gun,1 AT gun,1389,high
+C14110584600,1942-01-10,afternoon,Serendah,attack,Enemy abandons weapons and retreats; part holds out in houses; street fighting for some hours before cleared; platoons reach W side with bayonet,,1389,high
+C14110584600,1942-01-10,16:40,Serendah,capture,Serendah village completely occupied by 3rd Coy,,1390,high
+C14110584600,1942-01-10,~16:40,S of Serendah,enemy_observed,Firing heard far to S: 5th Coy (II Bn) believed to have got behind enemy and cut road; patrol reports ~300 enemy with 3-4 tanks/armoured vehicles and lorries in hill defile ~2 km W of Serendah engaging 5th Coy; possible counter-attack,~300; 3-4 AFVs; lorries,1390,high
+C14110584600,1942-01-10,16:30,W of Serendah,attack,Enemy counter-attack by 2 tanks/AFVs and ~1 company (trapped between 3rd Coy and 5th Coy) repulsed; enemy leaves several tens of dead,2 AFVs; ~1 coy; several tens enemy dead,1391,high (time order: written 16:30 after 16:40 entry)
+C14110584600,1942-01-10,~17:00,W of Serendah,ration,First meal of the day eaten hurriedly under shellfire after fighting since dawn,0 meals 05:00-17:00,1391,high
+C14110584600,1942-01-10,~17:00,W of Serendah,shelled,Company re-concentrates under shelling,,1391,high
+C14110584600,1942-01-10,~17:00,S of Serendah,enemy_observed,Patrols report enemy with retreat cut by 5th Coy has lost will to fight and is milling about; reported to Bn by wireless,,1391,high
+C14110584600,1942-01-10,20:00-23:00,Serendah–Simpang Sungei Choh,capture,Night pursuit into demoralised enemy column trapped by 5th Coy roadblock; 3rd Pl captures 3 tanks/AFVs + 4 lorries + 3 AT guns; link-up with 5th Coy at Simpang Sungei Choh; 'several hundred' enemy caught and destroyed,3 AFVs; 4 lorries; 3 AT guns; several hundred enemy (claim),1392,high (claims)
+C14110584600,1942-01-10,03:00,Serendah,enemy_observed,Bn order 76: enemy near Serendah of unknown strength mainly Indian troops,,1393,high
+C14110584600,1942-01-10,11:30,Serendah,rest_fatigue,Bn order 78: all units leave bicycle guards and advance on foot for the cross-country (forest/rubber) envelopment; guns follow by vehicle,,1398,high
+C14110584600,1942-01-10,15:30,Serendah (S end),capture,Bn order 79: 3rd Coy drove off enemy to its front and reached S end of Serendah at 15:30 (diary: village fully occupied 16:40),,1399,high
+C14110584600,1942-01-10,17:50,Serendah,shelled,Enemy rearguard artillery left behind is holding up the Bn advance; units to move in lulls of shelling,,1399,high
+C14110584600,1942-01-10,15:00-23:30,Serendah–Simpang Sungei Choh road,enemy_observed,Sketch 1405: many enemy vehicles abandoned on road S of Serendah; enemy 'no will to fight at all'; 5th Coy reached Simpang Sungei Choh by hill route from NW,many vehicles abandoned,1405,medium
+C14110584600,1942-01-10,(day),Serendah–Simpang Sungei Choh,supply,Company ammunition expended on 10 Jan: 347 small-arms rounds and 62 grenade-discharger rounds,347 SAA; 62 grenades,1406,high
+C14110584600,1942-01-10,(day),Serendah,casualty,Casualty list 10 Jan: 1 KIA (07:30 chest GSW); 3 WIA (2nd Lt Kominami 10:00 elbow/arm GSW; Pte Tabuchi 10:00 arm GSW; Pte Okamoto 17:00 shell splinters thigh/cheek - only artillery casualty),1 KIA; 3 WIA (2 GSW by 10:00; 1 shell 17:00),1407,high
+C14110584600,1942-01-10,(end of day),Simpang Sungei Choh,casualty,Strength 78 (from 86): -1 KIA -3 WIA -1 orderly escorting wounded officer -3 bicycle guards left at Serendah,78,1407,high
+C14110584600,1942-01-11,00:00-06:00,Simpang Sungei Choh–Rawang,rest_fatigue,No rest after day battle; night pursuit march on foot; men 'considerably exhausted' but alert as advance party,,1407,high
+C14110584600,1942-01-11,07:30-08:00,Rawang,capture,Rawang entered after brushing aside a few remaining enemy; town cleared and fully occupied 08:00; enemy believed fled S of Kuala Lumpur,,1408,high
+C14110584600,1942-01-11,~08:30,Rawang S junction,ration,Breakfast on the road at Rawang S road junction,,1408,high
+C14110584600,1942-01-11,09:50,Rawang,supply,Released as Bn advance party; attached MG pl and No.6 wireless returned to parent units,,1409,high
+C14110584600,1942-01-11,10:20-14:20,Rawang–Serendah,supply,4 h round trip by 2 Bn lorries to recover bicycles left at Serendah for the foot attack,2 lorries; 4 h,1409,high
+C14110584600,1942-01-11,~11:00,Rawang–Serendah,capture,Company escorts 10 POWs and many captured weapons to Regt HQ,10 POW,1409,high
+C14110584600,1942-01-11,by 14:20,Serendah,bridge_repaired,Serendah bridge (blown 10 Jan ~09:00) repaired; vehicle units arriving behind,~29 h after demolition,1409,high
+C14110584600,1942-01-11,14:20,Rawang,rest_fatigue,Road through Rawang extremely congested with vehicle units arriving after Serendah bridge repaired,,1409-1410,high
+C14110584600,1942-01-11,16:00,Rawang,rest_fatigue,Two bicycle-accident stragglers of 9 Jan (Kuniyasu and Tamaki) rejoin by motor vehicle,+2,1410,high
+C14110584600,1942-01-11,17:00-19:30,Rawang–Batu,bridge_destroyed,Two demolished bridges on hill road Rawang–Batu; bicycle column passes without recorded delay (21 km in 2.5 h),2 sites,1410,high
+C14110584600,1942-01-11,(night),N of Batu,casualty,Strength 83 (78 + 3 bicycle guards + 2 stragglers); 2nd Pl (2nd Lt Takahigashi[?] + 25) detached to Regt HQ as colour guard,83 incl. 25 detached,1411,high
+C14110584600,1942-01-12,07:00,N of Batu,rest_fatigue,Night in billets; reveille 07:00 (first full night's rest since 8/9 Jan),,1411,high
+C14110584600,1942-01-11,before dawn,Rawang,enemy_observed,Natives report ~400 enemy withdrew from Rawang toward Kuala Lumpur before dawn,~400,1412,medium (native report)
+C14110584600,1942-01-11,19:00,N of Batu,ration,Bn order 83: cook from carried rations enough to last until lunch 12 Jan; billet in houses rather than open bivouac,~1.5 days' carried ration cooked,1416,high
+C14110584600,1942-01-11,19:00,Kuala Lumpur,capture,Bn order 83: II/11th Inf already entered Kuala Lumpur; no enemy apparently near KL,,1416,high
+C14110584600,1942-01-11,19:20,5 km N of Batu (rocky hill W side),capture,Captured enemy ration depot; 1 section of 2nd Coy posted to guard it pending removal,1 depot,1418,high
+C14110584700,1942-01-12,09:00,Kuala Lumpur,enemy_observed,KL entered unopposed; British had expected to resist but withdrew; many bridges and waterworks in city demolished; railway station still burning,,1420,high
+C14110584700,1942-01-12,09:00,Kuala Lumpur,enemy_observed,Bn order 85: enemy retreated ~20 ri[?]/km south; part of enemy air force still active,,1422,med
+C14110584700,1942-01-12,20:00,Kuala Lumpur,ration,Carried 'A' ration until supper 12 Jan; thereafter field-depot (captured/army depot) rations,,1421,high
+C14110584700,1942-01-12,,Kuala Lumpur,rest_fatigue,Rest day: weapon and clothing maintenance; timetable reveille 08:00 lights out 21:00 (Tokyo),,1421-1424,high
+C14110584700,1942-01-12,,Kuala Lumpur,supply,Men returning by motor rejoin: 1 ashes escort (since Taiping); 2 motor-borne since 2.5 km S of Sungkai; 1 beriberi case from 7 Jan march,4 returned,1424-1425,high
+C14110584700,1942-01-12,,Kuala Lumpur,casualty,Strength return,87 all ranks,1425,high
+C14110584700,1942-01-13,08:10-17:30,Kuala Lumpur airfield,supply,Company provides labour for airfield levelling (3rd Air Group); 31 men then +16 at 12:00,47-48 men ~9 h,1426-1427,high
+C14110584700,1942-01-13,,Kuala Lumpur,casualty,Strength return,87,1427,high
+C14110584700,1942-01-14,14:00,Kuala Lumpur,supply,Bn order 86: regiment hands KL security to tank unit; whole battalion to airfield levelling 15 Jan with 40 lorries; caution against mines,40 lorries,1432-1435,high
+C14110584700,1942-01-14,16:00-17:30,Kuala Lumpur,rest_fatigue,Weapons inspection: after a month of fighting since Alor Star a small number of weapons damaged or lost and maintenance poor,,1430-1431,high
+C14110584700,1942-01-14,,Kuala Lumpur,casualty,Strength return,87,1431,high
+C14110584700,1942-01-15,08:00-19:20,Kuala Lumpur airfield,supply,OC + 30 men on airfield levelling,31 men ~11 h,1431-1436,high
+C14110584700,1942-01-15,20:00,Kuala Lumpur,ration,Company dinner with a little sake,,1436,high
+C14110584700,1942-01-15,,Kuala Lumpur,casualty,Strength return,87,1436,high
+C14110584700,1942-01-16,09:00,Kuala Lumpur,supply,Company gets 1 lorry for baggage; colour escort (17) in 2 lorries; bicycle element 66+OC,1 + 2 lorries,1437,high
+C14110584700,1942-01-16,,Kuala Lumpur,casualty,Pte Tomita hospitalised (neuralgia) on departure; 2 men detailed to ride with baggage lorry,1 sick,1443,high
+C14110584700,1942-01-16,19:20-21:30,~12 km short of Rembau,ration,2 h long halt to cook supper and next day's breakfast and lunch,,1442,high
+C14110584700,1942-01-16,21:30,~12 km short of Rembau,rest_fatigue,Section (Koshimichi[?]) left behind to collect regiment's stragglers from bicycle accidents etc.,1 section,1442-1444,high
+C14110584700,1942-01-16,23:00,Rembau,rest_fatigue,>95 km by bicycle in one day (09:00-23:00); men slept in full equipment from fatigue,95 km / 14 h,1443,high
+C14110584700,1942-01-16,,Rembau,casualty,Strength return,84 (main 67 + colour escort 17),1443,high
+C14110584700,1942-01-16,14:25,Semenyih,enemy_observed,渡作命36: enemy holds position ~4 km W of Gemas resisting stubbornly; Mukaide Det attacking; Hanawa Bn joined,,1440-1441,high
+C14110584700,1942-01-17,02:30,Rembau,enemy_observed,渡作命37: enemy at Gemas right bank with 10+ guns; enemy aircraft active over Gemas since dawn 16th with heavy bombing; Guards took Muar evening 15th,10+ guns,1446,high
+C14110584700,1942-01-17,08:20,Rembau–Tampin road,air_attack,Several enemy aircraft fly high overhead during breakfast in rubber; no attack,several aircraft,1447,high
+C14110584700,1942-01-17,10:40-19:45,1 km E of Tampin,enemy_observed,Friendly aircraft fly south continuously,,1447,high
+C14110584700,1942-01-17,19:45-21:20,Tampin–Gemas road,rest_fatigue,Night bicycle march in hills: pitch dark and steep grades meant bicycles could not exploit mobility,,1448,high
+C14110584700,1942-01-17,,en route,casualty,Pte Takemori face injury bicycle overturned; Pte Ota stomach pains; Sup Pte Noji head injury hitting lorry; Ptes Todo and Aizawa fall out (to colour escort lorry),3 injured/sick + 2 stragglers,1449,high
+C14110584700,1942-01-17,,Kampong 'Pondoru',casualty,Strength return,83 (main 62 + colour escort 21),1453,high
+C14110584700,1942-01-16,,Gemas (rly marker 350),capture,Hanawa Bn captures officer of B Coy 2nd Bn 26th Regt (= 2/26 Bn AIF); enemy confirmed Australian,1 officer POW,1450,high
+C14110584700,1942-01-16/17,,Gemas,capture,Prisoner: lieutenant adjutant of '16th Bn 4th AT Regt' (= 2/4 Anti-Tank Regt AIF); regt HQ Labis; bn HQ Segamat,1 officer POW,1450-1451,high
+C14110584700,1942-01-17,,Batu Anam,enemy_observed,POW: enemy artillery 10+ 15cm[?] guns north of Batu Anam (reliability B); enemy main body near Segamat = Australian 8th Div + Indian troops,10+ guns,1451,med
+C14110584700,1942-01-16/17,,Gemas E of river (milestone 54),contact,Kawamura Force attacking enemy holding several lines E of Gemas river; enemy resists stubbornly with artillery; 3 enemy counter-attacks on Hanawa Bn front repulsed,3 counter-attacks,1450-1452,high
+C14110584700,1942-01-17,~14:00,E of Gemas,bridge_repaired,Tank-group engineers repair demolished railway bridge E of Gemas under enemy artillery fire; completed ~14:00 17 Jan,,1452,high
+C14110584700,1942-01-17,16:10,Tangkak–Segamat road,enemy_observed,Air report: Tangkak–Segamat road paved and not yet demolished,,1451,high
+C14110584700,1942-01-17,,Muar,river_crossing,Imperial Guards Div crossed Muar River and attacking E of Muar,,1453,high
+C14110584700,1942-01-17/18,night,E of Gemas,shelled,Enemy used sensitive microphones at demolished bridges/houses wired to gun lines to call fire; artillery crossing bridge E of Gemas on night of 17th seriously hampered,,1457,high
+C14110584700,1942-01-18,,Gemas,bridge_repaired,Part of 2nd engineer unit repairing footbridge E of Gemas,,1456,high
+C14110584700,1942-01-18,afternoon,Gemas,contact,Enemy begins withdrawal under Kawamura attack; pursuit from ~16:00 by Hanawa and 'Mitsue' Bns toward Batu Anam,,1454-1455,high
+C14110584700,1942-01-18,12:30-15:00,Tangkak / Jementah,contact,Ando Force (42i) on Tangkak–Segamat road links with Guards 3 km NE of Tangkak 12:30; bicycle element reaches milestone 32 S of Jementah ~15:00,,1456,high
+C14110584700,1942-01-18,,Kampong 'Pondoru',shelled,Continuous distant gunfire all night and day (Gemas front heard),,1453,high
+C14110584700,1942-01-18,,Kampong 'Pondoru',casualty,Strength return,83 (62+21),1458,high
+C14110584700,1942-01-19,night,Kampong 'Pondoru',supply,Motor vehicles pass frequently all night; tank units move up to front in the morning,,1458,high
+C14110584700,1942-01-19,21:40,3 km W of Gemas,air_attack,Enemy aircraft heard overhead at night; continuous gunfire all night,,1459,high
+C14110584700,1942-01-19,,3 km W of Gemas,casualty,Strength return,83 (62+21),1459,high
+C14110584700,1942-01-20,,3 km W of Gemas,air_attack,Enemy aircraft 2-3 at a time slip between friendly patrols; fly off without attacking,2-3 aircraft,1459-1460,high
+C14110584700,1942-01-20,,3 km W of Gemas,ration,Cooking done 300-400 m behind bivouac for smoke/fire discipline,,1460,high
+C14110584700,1942-01-20,,3 km W of Gemas,rest_fatigue,Rest day; 2 injured/sick rejoin from colour lorry; 2 men with fever taken into colour lorry,2 back / 2 sick,1459-1460,high
+C14110584700,1942-01-20,11:30,Segamat,capture,5th Recon Regt occupies Segamat with 2 coys; main body enters,,1461,high
+C14110584700,1942-01-20,,Kampong 'Rabokku' E,bridge_destroyed,Bridge E of 'Kampong Rabokku'[?] destroyed; Sugiura vehicles divert via Batu Anam,,1461,med
+C14110584700,1942-01-20,23:00,E of Segamat,enemy_observed,About 2 batteries (10+ guns) ~8 km E of Segamat firing concentrations on W Segamat; enemy at Bakri withdrawing since night 19th,~2 btys,1464,high
+C14110584700,1942-01-20,,3 km W of Gemas,casualty,Strength return,83 (62+21),1464,high
+C14110584700,1942-01-21,10:00,3 km W of Gemas,air_attack,Formation of 9 enemy aircraft overhead; no attack; for 2-3 days enemy aircraft fly over without bombing and Japanese do not fire,9 aircraft,1464-1465,high
+C14110584700,1942-01-21,,3 km W of Gemas,supply,Lorries run ammunition to the front all day,,1465,high
+C14110584700,1942-01-21,18:00,3 km W of Gemas,ration,Cooked food to next day's lunch before move; every man to carry an entrenching tool (hoes/shovels collected),,1465,high
+C14110584700,1942-01-21,19:20,Gemas,enemy_observed,Abandoned enemy weapons ammunition equipment and dead strewn along road; road generally not demolished into Johore,,1468,high
+C14110584700,1942-01-21,21:40,en route to Buloh Kasap,supply,3rd Pl (WO Furumoto + 19) detached as Brigade HQ close guard,20 men,1468,high
+C14110584800,1942-01-21,(evening),Buloh Kasap area,rest_fatigue,Company and colour guard bivouac together in one house,,1469,med
+C14110584800,1942-01-21,,Buloh Kasap area,supply,Strength return: coy cdr and below 83 (margin: main body 42[?]; colour guard 22; division[?] guard 19),83 all ranks,1469,high (breakdown med)
+C14110584800,1942-01-22,11:40,Segamat-Labis road,bridge_destroyed,Order 40 reports about six bridges demolished between Segamat and Labis,~6 bridges,1469-1470,high
+C14110584800,1942-01-22,11:40,NW of Labis,enemy_observed,Sugiura unit pursuing enemy toward Ayer Hitam; its front line was 5 km NW of Labis on evening of 21 Jan,,1469,high
+C14110584800,1942-01-22,12:30,Buloh Kasap,supply,Company marches by bicycle with only 43 men (rest detached as colour guard / division guard),43 men,1473,high
+C14110584800,1942-01-22,(day),Buloh Kasap–Segamat,rest_fatigue,Equatorial sun and hilly road with almost no level stretches: considerable fatigue on bicycle march,,1474,high
+C14110584800,1942-01-22,17:45-18:25,Segamat–Labis,bridge_destroyed,Bicycle column halted 40 min at a demolished bridge,40 min delay,1474,high
+C14110584800,1942-01-22,21:00,Labis,bridge_destroyed,Motor-vehicle force (colour guard/Regt HQ vehicles) not yet arrived – waiting for bridge repair; order 41 says bridges to Labis expected complete by dawn 23 Jan,vehicle delay >~12 h,1474-1475,high
+C14110584800,1942-01-22,20:00,N of Labis,ration,Supper in roadside rubber plantation,,1474,high
+C14110584800,1942-01-22,21:00,Labis,rest_fatigue,Day's march about 42.6[?] km by bicycle with no stragglers,~42.6 km,1475,med (figure)
+C14110584800,1942-01-22,,Labis,supply,Strength return 83 (main body 43; colour guard 21; division[?] guard 19),83,1475,high
+C14110584800,1942-01-23,01:35[?],milestone 88 (S of Labis),contact,Sugiura unit front line at ~milestone 88 attacking enemy with artillery since afternoon of 22 Jan,,1475,high
+C14110584800,1942-01-23,03:30,Labis,bridge_repaired,Bridge repaired: colour-guard 2nd Pl (21 men; motor element) catches up at Labis (~6.5 h behind the bicycle element),21 men,1477,high
+C14110584800,1942-01-23,09:30-15:00,Bekok by-road,rest_fatigue,Hill track through rubber: many slopes; fierce heat; bicycles almost unrideable uphill; men covered in sweat and dust,,1478,high
+C14110584800,1942-01-23,(afternoon),S of Bekok,casualty,Two men show heat-stroke symptoms on the march (Pte 1st Cl …tomo[?] + 1),2 heat cases,1478,high
+C14110584800,1942-01-23,15:00-16:20,S of Bekok,rest_fatigue,80-min rest in shade waiting for stragglers to catch up,,1479,high
+C14110584800,1942-01-23,17:20,N of Berajin,ration,Cooked meals up to next morning's breakfast in rubber estate,,1479,high
+C14110584800,1942-01-23,(evening),5 km ahead of Berajin (N of Paloh),contact,Report that leading unit (大本[?]) is fighting about 100[?] enemy 5 km ahead,~100 enemy[?],1479,med
+C14110584800,1942-01-23,18:30,Berajin,rest_fatigue,Day's bicycle march Labis–Berajin a little over 32 km (07:40-18:30),~32 km,1479,high
+C14110584800,1942-01-23,07:00,Labis,supply,Strength paraded 65 (coy cdr and below) with colours,65,1478,high
+C14110584800,1942-01-23,22:00,Paloh,capture,Ōkawa company occupies Paloh at 22:00 (per order 42),,1480,high
+C14110584800,1942-01-23,(night),~2 km SE of Paloh (railway),contact,Leading unit (大本[?]) engaging enemy force with armoured cars on the railway SE of Paloh,enemy with armoured cars,1480,high
+C14110584800,1942-01-23,23:45,Paloh–Kluang,enemy_observed,Natives report enemy positions on several lines between Paloh and Kluang,several lines,1480,med
+C14110584800,1942-01-23,,Labis–Berajin,casualty,Pte 1st Cl Hiratani Iwaichi unable to march from heat-stroke; evacuated in Regt HQ vehicle,1 heat casualty (non-battle),1483,high
+C14110584800,1942-01-23,23:45,Paloh–Kluang road,bridge_destroyed,Order 42 tasks independent engineer coy to repair road demolitions to motor standard and clear enemy mines as front advances,,1482,high
+C14110584800,1942-01-23,23:45,Berajin,supply,10 empty lorries to be held ready to lift Watanabe Unit forward from Chamek,10 lorries,1483,high
+C14110584800,1942-01-23,,Berajin,casualty,Two fever patients (Ptes 1st Cl Matsumura Mitsumasa and Yokota Sadamaru) kept in Colours vehicle,2 sick,1484,high
+C14110584800,1942-01-23,,Berajin,supply,Strength return 80 (main body 61; brigade guard 19),80,1484,high
+C14110584800,1942-01-24,09:00,Paloh–Chamek,enemy_observed,Traces of heavy fighting seen in many places along the road,,1484,high
+C14110584800,1942-01-24,18:30[?],Kluang,enemy_observed,Enemy with several guns holds positions at Kluang; front line at N edge of rubber N of Kluang,several guns,1485,high
+C14110584800,1942-01-24,17:10-,Niyor–Kluang,shelled,Front-line units in action; continuous gunfire heard all evening and through the night; enemy shells fall in hills ahead,,1486-1487,high
+C14110584800,1942-01-24,17:10,Niyor,ration,Supper eaten and food prepared through next breakfast in rubber,,1486,high
+C14110584800,1942-01-24,(night),Niyor,air_attack,One enemy aircraft flew over during the night (no attack recorded),1 aircraft,1487,high
+C14110584800,1942-01-24,,Niyor,supply,Strength return 80 (main body 61; brigade guard 19),80,1487,high
+C14110584800,1942-01-25,09:42,~5 km NW of Kluang,contact,Enemy holds heights ~5 km NW of Kluang blocking Ōmoto (I) Bn; first line of Kluang position on heights 165–172,,1487,high
+C14110584800,1942-01-24/25,(night)-07:00,heights ~5 km NW of Kluang,attack,Ōmoto (I) Bn attacking heights NW of Kluang from evening 24 Jan; front line took N end at 07:00 25 Jan,,1488,high
+C14110584800,1942-01-25,14:20,Niyor,supply,Company (61 men) released from Colour Company duty and returned to I Bn,61 men,1489,high
+C14110584800,1942-01-25,(afternoon),~3 km S of Niyor,shelled,Enemy shells burst frequently near road; company dismounts and leaves bicycles with 2 guards; proceeds in light order with weapons and tools only,,1489,high
+C14110584800,1942-01-25,(afternoon),NW of Kluang,contact,I Bn front-line troops hold enemy on road while main body outflanks through jungle to SW onto enemy right flank/rear,,1489,high
+C14110584800,1942-01-25,(afternoon),NW of Kluang,rest_fatigue,Flanking move: cut through dense scrub and knee-deep swamp for ~2 km to reach Bn HQ,~2 km,1490,high
+C14110584800,1942-01-25,18:25,NW of Kluang,supply,Brigade-guard detachment (Sgt-Maj Furumoto + 18 = 19) rejoins; company complete,19 men,1490,high
+C14110584800,1942-01-25,19:40,NW of Kluang,capture,Reached enemy artillery position after silent approach; enemy already driven off by friendly troops advancing along road,,1490,high
+C14110584800,1942-01-25,(night),Niyor–Kluang,supply,One man per section (under Cpl Miura) walks ~12 km round trip to fetch the dumped bicycles,~12 km round trip,1490,high
+C14110584800,1942-01-25,(night),Niyor–Kluang,casualty,Pte 1st Cl Higashi Chōgo collapses with fever on bicycle-fetching trip; evacuated by Bn HQ vehicle,1 sick,1491,high
+C14110584800,1942-01-25,,NW of Kluang,supply,Strength return 79,79,1491,high
+C14110584800,1942-01-26,00:00,Niyor–Kluang road,air_attack,2-3 enemy aircraft heard overhead at night; no effect; enemy aircraft seldom seen by day but often at night,2-3 aircraft,1491,high
+C14110584800,1942-01-26,(night),Niyor–Kluang road,rest_fatigue,Long halt after 1 km; men doze in clothes soaked from swamp,,1491,high
+C14110584800,1942-01-25,20:00[?],NW of Kluang,ration,Bn order 100: meals up to next day's lunch to come from rations carried; hide cooking fires; beware enemy-poisoned water,~1.5 days carried rations,1492-1493,high
+C14110584800,1942-01-25,20:00[?],NW of Kluang,enemy_observed,Bn order 100: enemy routed toward Kluang by I Bn attack; III Bn advancing on Kluang along railway,,1492,high
+C14110584800,1942-01-25,23:40,Kluang,capture,Bn order 101: III Bn seems already to have entered Kluang,,1494,med
+C14110584800,1942-01-26,09:20-17:00,3 km S of Kluang,rest_fatigue,Long halt in roadside rubber all day (~7.5 h) while fighting continues close ahead,,1496,high
+C14110584800,1942-01-26,(day),3 km S of Kluang,supply,Paymaster issues rations; side-dishes and sweets,,1496,high
+C14110584800,1942-01-26,(evening),Mengkibol,shelled,Heavy gunfire ahead; friendly field guns on hill fire ceaselessly; company disperses in rubber and digs in,,1496-1497,high
+C14110584800,1942-01-26,(night),Mengkibol,ration,Cooking inside native houses to hide firelight,,1497,high
+C14110584800,1942-01-26,,Mengkibol,supply,Strength return 79,79,1497,high
+C14110584800,1942-01-27,(morning),Mengkibol,shelled,Gunfire continuous since previous night; enemy shells fall ahead only,,1497,high
+C14110584800,1942-01-27,(morning),Mengkibol–Rengam,contact,Fighting ahead (toward Rengam) not progressing; battalion held all morning,,1497,med
+C14110584800,1942-01-26,16:40,Kluang,capture,Bn order 102: enemy withdrawing under III Bn attack; 2 Coy detached as Kluang town and airfield garrison,,1498,high
+C14110584800,1942-01-26,06:00,Ayer Hitam,capture,Sugiura unit takes positions near Ayer Hitam and pursues south (per Bn order 103),,1500,high
+C14110584800,1942-01-26,20:30,~4 km NW of Rengam,contact,Enemy with 3 guns and est. not less than ~1000 men holds position 4 km NW of Rengam and resists stubbornly; regiment plans night attack (III Bn right; II Bn left); I Bn in reserve,~1000 enemy; 3 guns,1500,high
+C14110584800,1942-01-27,16:35,NW of Rengam,enemy_observed,Enemy seems to have begun retreating under II Bn attack; I Bn passes through II Bn to pursue,,1502,high
+C14110584800,1942-01-27,(evening),S edge of Rengam,capture,Two enemy soldiers taken prisoner on road at S edge of Rengam and questioned,2 POW,1503,high
+C14110584800,1942-01-27,(evening),Rengam–Layang Layang,enemy_observed,No enemy seen S of Rengam; natives questioned; country of many forks and hill tracks,,1503,high
+C14110584800,1942-01-27,21:20,height 252 SE of Rengam,capture,Company (advance party) occupies height 252 by night after 500 m approach; enemy already gone,,1506,high
+C14110584800,1942-01-27,22:00,height 243,capture,2 Pl ordered to occupy height 243 ahead; held it overnight,1 pl,1506-1507,high
+C14110584800,1942-01-27,(night),height 252,ration,Supper eaten on the height while awaiting orders,,1506,high
+C14110584800,1942-01-27,24:00,height 252 junction,supply,Advance-party role passed to 4 Coy; MG pl and No.6 wireless detached,,1506,high
+C14110584800,1942-01-28,,Rengam area,casualty,Pte 1st Cl Matsumura Mitsumasa (fever patient since 23 Jan) admitted to 4th Field Hospital; suspected malaria,1 sick (malaria?),1507,high
+C14110584800,1942-01-27,,Rengam area,supply,Strength return 79,79,1507,high
+C14110584800,1942-01-27/28,(night),Rengam–Layang Layang,rest_fatigue,Night bicycle march along narrow rubber-estate defile extremely hard (pushing/riding); men doze at roadside 04:30-06:40,,1507;1510,high
+C14110584800,1942-01-28,08:45,NW of Layang Layang,ration,Breakfast on arrival; lunch and supper prepared in advance,,1510,high
+C14110584800,1942-01-28,(day),Layang Layang (railway),enemy_observed,Defeated enemy stragglers retreating along the railway; 4 Coy / 2 Coy / MG coy sent to trap them; 3 Coy 2 Pl occupies railway facing jungle,,1510,high
+C14110584800,1942-01-28,(day),Layang Layang,contact,Company covers friendly artillery position N of Layang Layang against retreating enemy; double sentry on railway,,1511,high
+C14110584800,1942-01-28,(day)-18:20,near Layang Layang,capture,2 Pl holds a railway bridge near Bn HQ until 18:20,1 pl,1511,high
+C14110584800,1942-01-28,(evening),Layang Layang,supply,Bn order 108: battalion to Okabe unit; bicycles left at Layang Layang; advance on foot from now,,1511,high
+C14110584800,1942-01-28,10:10,S of Layang Layang,bridge_destroyed,Bridge S of Layang Layang demolished (Bn order 107),1 bridge,1514,high
+C14110584800,1942-01-28,10:10,2 km S of Layang Layang,contact,Enemy force with guns 2 km S of the blown bridge; 4 Coy crosses swamp and engages it; Bn gun pl and MG pl sent in support,enemy with artillery,1514-1515,high
+C14110584800,1942-01-28,10:10,~1 km W of Layang Layang (railway),contact,41st Inf troops fighting enemy remnants of unknown strength near railway milestone 437[?],,1514,high
+C14110584800,1942-01-28,17:50,S of Layang Layang,contact,Enemy S of the blown bridge retreats south under 4 Coy attack; enemy facing Tomono[?] Bn scattered; 41st Inf (Miyamoto unit) passes through toward Kulai,,1516,high
+C14110584800,1942-01-28,17:50,Layang Layang,ration,Bn order 108: rations up to next day's lunch from carried rations,,1517,high
+C14110584800,1942-01-28,(evening),Layang Layang,supply,Bicycles stripped of kit; half the men wheel two bicycles each back to Bn HQ dump; unit goes on foot thereafter,~40 men x 2 bicycles,1518,high
+C14110584800,1942-01-28,(evening),Layang Layang,ration,Company cooks in houses near road security position,,1518,high
+C14110584800,1942-01-28,(evening),Layang Layang,casualty,Three men earlier evacuated sick in Regt/Bn lorries rejoin (first named Pte 1st Cl Higashi Chōgo; others on next item),3 returned,1518,high
+C14110584900,1942-01-28,,Layang Layang area,casualty,Daily strength line (item 15) closing 28 Jan entry,company 82 all ranks,1519,high
+C14110584900,1942-01-29,01:00-dawn,Layang Layang,shelled,Enemy artillery suddenly fires on area in front of company bivouac; own artillery replies; artillery duel until dawn; no losses recorded,,1519,high
+C14110584900,1942-01-29,,Layang Layang,rest_fatigue,Company (all platoons in same security posture as 28 Jan) escorts artillery all day; uses interval for weapon and clothing maintenance,,1519,high
+C14110584900,1942-01-29,20:30-,Layang Layang - rubber estate track,enemy_observed,Enemy appears to have withdrawn far; no small-arms or artillery fire heard on night march,,1522,med
+C14110584900,1942-01-29,,Layang Layang,supply,Bicycles previously sent back; 3 men detached to guard them at rear dump and move with lorries carrying them (company now on foot),3 men detached,1522,high
+C14110584900,1942-01-29,,Layang Layang,casualty,Daily strength,company 79 all ranks,1522,high
+C14110584900,1942-01-30,night 29/30 - 05:00,jungle between Layang Layang and Sedenak,rest_fatigue,Night march through swampy jungle 'extremely difficult'; watch kept against enemy stragglers; 3-hour long halt 05:00-08:00 restored energy,~9 h night march then 3 h rest,1523,high
+C14110584900,1942-01-30,08:00,rubber estate N of Sedenak,ration,Breakfast at halt,,1523,high
+C14110584900,1942-01-30,13:00,~3 km SE of Sedenak,ration,Lunch cooked and supper prepared in advance at halt by railway,,1523,high
+C14110584900,1942-01-30,16:10,railway mile post 449,shelled,Advance shelled from ahead; company moves 1 km E of line under cover; shells fall repeatedly ahead; distant heavy-weapon fire heard; no losses recorded,,1524,high
+C14110584900,1942-01-30,18:50,railway mile post 450,enemy_observed,Bn order 112 estimates enemy facing Bn at ~100 men; part began withdrawing from ~17:00,~100 enemy,1526,med
+C14110584900,1942-01-30,evening,railway mile post 450,contact,2nd and 4th Coys with MG Coy support pursue on both sides of railway toward Kulai; 3rd Coy waits as Bn main body,,1524,high
+C14110584900,1942-01-30,,Layang Layang - MP 449,rest_fatigue,Day's march on foot since leaving Layang Layang 20:30 on 29th: over 19 km (~20 h incl. halts),>19 km,1524,high
+C14110584900,1942-01-30,,MP 449,casualty,Daily strength,company 79 all ranks,1524,high
+C14110584900,1942-01-31,09:00,Kulai,ration,Breakfast by roadside after reaching Kulai,,1525,high
+C14110584900,1942-01-31,09:00,Kulai,enemy_observed,Kulai reached without fighting; bicycle-mounted units on main road and foot units on tracks link up,,1525,high
+C14110584900,1942-01-31,,Kulai,supply,Bn order 113: 4th Coy to remain at Kulai as the lorry-borne unit,1 company motorised,1527,high
+C14110584900,1942-01-31,during march,Senai area,capture,Heard on march that Johore Bahru had fallen to advance units on the main road (hearsay; British completed withdrawal to Singapore night 30/31 Jan),,1529,med
+C14110584900,1942-01-31,20:40,~4 km NE of Senai,rest_fatigue,Bivouac in houses by platoon; strict light discipline; company provides E/N security (L/Cpl Takahata +10) and a bugler for air-watch alarm; guard 7 men; rounds officer,security 11 + guard 7,1529-1530,high
+C14110584900,1942-01-31,,~4 km NE of Senai,casualty,Daily strength (last of month),company 79 all ranks,1530,high
+C14110584900,1942-01-31,~21:00,~4 km NE of Senai,ration,Bn order 114: cook from carried ration 'A' to cover meals to supper 1 Feb; ration replenishment difficult so until further orders 2 meals' ration spread over 3 meals (cut to 2/3),ration scale x2/3,1532,high
+C14110584900,1942-01-31,,~4 km NE of Senai,rest_fatigue,Unit guard (3rd Coy; 7 incl. bugler) doubles as air sentries; strict blackout,,1532,high
+C14110584900,1942-01-31,,month-end,casualty,Company organisation table 31 Jan: roll 145; present 79; absent 66 of whom 38 in hospital (incl. 2nd Lt Kominami) and 1 on formation duty; 27 others not itemised. Present by sub-unit: HQ 12 / 1 Pl 20 (no officer) / 2 Pl 24 (2nd Lt) / 3 Pl 23 (WO/Sgt-Maj),roll 145; present 79 (54%); hospital 38 (26%); other absent 28,1533-1534,high
+C14110584900,1942-01-31,,month-end,supply,Of the 79 present ~20 are employed away from sections: Regt HQ 2; Bn HQ 2; Bn mortar crew 5; motorcycle 1; lorry assistant 1; escorts/guards (baggage 2; bicycles 3; others),~20 on duties,1534,med
+C14110584900,1942-01-31,,month-end,rest_fatigue,January observations: bicycle units need better repair kits and every man able to do simple repairs; carried fuel bulky with low heat and cooking fires betray position; health generally good,,1535,high
+C14110585000,1942-02-01,09:00,~8 km E of Senai,enemy_observed,Heavy rifle fire heard to rear: 7th Coy engaging enemy stragglers near Chi Mei school (order 126: ~600; company order: ~300),~300-600 enemy stragglers,"1538, 1544",high
+C14110585000,1942-02-01,09:40-11:00,~7 km E of Senai (Chi Mei school area),surrender,"Company turned back, 1st/3rd Pl deployed on enemy left flank, 2nd Pl enveloped from left rear; firing forbidden except emergency; enemy showed white flag and surrendered without fighting; all Indian troops; said white troops had fled to Singapore and 1,400-1,500 more stragglers in area","217 prisoners (8 officers, 209 NCOs/men); sketch shows enemy groups ~300 and ~800","1539-1540, 1546-1547",high
+C14110585000,1942-02-01,,~7 km E of Senai,capture,Captured weapons collected from thicket at surrender site and taken back by 1 lorry,"rifles 175; LMG 22; automatic rifles 12; grenade-discharger 1; ammunition ""a great deal""","1540, 1547",high
+C14110585000,1942-02-01,,~7 km E of Senai,casualty,Enemy dead left on field; no Japanese casualties recorded,enemy dead 3; own nil,1547,high
+C14110585000,1942-02-01,,~7 km E of Senai,ammunition,Ammunition expended by company in the day,rifle 127 rds; hand grenade 1,1547,high
+C14110585000,1942-02-01,18:00-20:30,surrender site - Bn HQ,rest_fatigue,"Return in violent squall, soaked; then forced night march from 21:25 to catch Bn despite no rest all day; 1 man unable to march sent by Bn-gun lorry",1 man evacuated by lorry,1541,high
+C14110585000,1942-02-01,,,casualty,Daily strength,company 79 all ranks,1547,high
+C14110585000,1942-02-02,00:40-02:40,rubber estate road NE of Johore Bahru,bridge_destroyed,Road demolished; over 2 h to get lorry with captured weapons past,~2 h delay,1548,high
+C14110585000,1942-02-02,15:00-18:30,road NE of Johore Bahru,air_attack,Constant friendly aircraft heading to bomb Singapore; fierce enemy AA fire heard; black smoke over Singapore (not an attack on company),,1549,high
+C14110585000,1942-02-02,,NE of Johore Bahru,rest_fatigue,"Days of foot marching far more tiring than cycling, but morale high with Singapore near",,1549,high
+C14110585000,1942-02-02,,,casualty,Daily strength,company 79,1550,high
+C14110585000,1942-02-03,,Johore milestone 7,supply,"Kit left on bicycles at Layang Layang collected via Bn HQ (2 men, returned 23:00)",,"1550, 1560",high
+C14110585000,1942-02-03,,Johore milestone 7,casualty,Daily strength (1 injured man rejoins from lorry party),company 80,1560,high
+C14110585000,1942-02-04,,Johore milestone 7,supply,20 men collect kit brought from Layang Layang; 5 bicycles received for liaison and distributed to platoons,5 bicycles,1560-1561,high
+C14110585000,1942-02-04,,Johore milestone 7,shelled,Friendly artillery shelling Singapore island heavily (Japanese preparatory bombardment),,1561,high
+C14110585000,1942-02-04,,Johore milestone 7,casualty,"2 men rejoin from hospital (Ningpo 4th Field Hosp, Shanghai 1st Army Hosp; discharged Nov/Dec 1941). Daily strength",company 82,1561-1562,high
+C14110585000,1942-02-05,04:50-17:30,between Melayu and Danga rivers,enemy_observed,Company commander joins Bn CO recce of enemy shore: strait ~1650 m wide; concertina wire along shore; trenches under construction since 14:00 3 Feb and from morning 4 Feb; OP and possible HQ on ridge; positions well camouflaged,strait 1650 m; ridge 80 m,1562-1563,high
+C14110585000,1942-02-05,17:00,Johore milestone 7,ammunition,Ammunition replenished from Bn HQ before attack on Singapore,,1562,high
+C14110585000,1942-02-05,,Johore milestone 7,rest_fatigue,"8 fever cases during 4-day halt, attributed to foot marching since Layang Layang",8 sick (fever),"1562, 1564",high
+C14110585000,1942-02-05,,Johore milestone 7,casualty,Rejoined: 1 wounded at Alor Star 13 Dec (discharged 24 Jan) and 2 bicycle guards from Layang Layang. Daily strength,company 85,1564,high
+C14110585000,1942-02-06,,Johore milestone 7,ration,Rations prepared for crossing: carried ration A for 5 days and ration B for 2 days; personal kit bundled by platoon to fight in light order; ammunition replenished,5 days ration A + 2 days ration B,1565,high
+C14110585000,1942-02-06,,Johore milestone 7,casualty,"1 man rejoins from hospital (Kulim, 19 Dec - 25 Jan). Daily strength",company 86,1565-1566,high
+C14110585000,1942-02-07,08:30,Johore milestone 7,casualty,4 men hospitalised with malaria on departure,4 malaria,1566,high
+C14110585000,1942-02-07,14:30,crossing point ~4 km W of Johore Bahru,rest_fatigue,"Concealed in rubber 500 m from strait; platoons dispersed and dug standing-fire pits; cooking only in houses, smoke hidden",,"1567, 1573-1574",high
+C14110585000,1942-02-07,14:20-19:40,crossing point,ammunition,Fatigue party (12) carried ammunition up from rear; ration party (7) collected rations; both back 19:40,12 + 7 men,1567-1568,high
+C14110585000,1942-02-07,,Johore Strait,enemy_observed,"Singapore 1-1.5 km across strait still burning; Japanese artillery fires continuously; enemy answers only with AA fire at aircraft, otherwise feeble",,1568,high
+C14110585000,1942-02-07,21:00-23:00,Johore Strait,shelled,Intense artillery exchange from ~21:00; LMG and rifle fire near river mouth; died down when moon rose ~23:00,,1568-1569,high
+C14110585000,1942-02-07,,crossing point,casualty,Daily strength,company 82,1569,high
+C14110585000,1942-02-08,10:00,crossing point,supply,20 men with cutting tools clear path through jungle to embarkation point,20 men,1569,high
+C14110585000,1942-02-08,11:00-15:00,crossing point,ration,"Cooking times fixed to hide smoke: 11-12 lunch+supper, 14-15 next day breakfast+lunch; rounds officer checks fires and noise",,"1569, 1578",high
+C14110585000,1942-02-08,dawn-evening,Johore Strait,shelled,"Japanese artillery bombards far shore from dawn, heavier in afternoon; smoke darkens the sky over Singapore",,"1569, 1578",high
+C14110585000,1942-02-08,23:00,crossing point,river_crossing,Company (82) leaves rubber for No. 3 embarkation point through jungle swamp on night markers; III Bn already embarked under deafening assault-support fire,82 all ranks,1578,high
+C14110585000,1942-02-09,00:00,Singapore NW coast,landing,III Bn (first wave of regiment) apparently landed ~00:00; blue hanging-star signal flares; enemy automatic weapons still firing; strays reach N bank,,1579,high
+C14110585000,1942-02-09,00:20-00:30,Johore shore,river_crossing,Boats returning from first landing arrive one by one from 00:20; company at water 00:30; embarks (2nd Pl in another boat),,1579,high
+C14110585000,1942-02-09,~01:30-02:05,Johore Strait,contact,"Violent fire from enemy shore during crossing: boat sides holed and plugged with kit; one boat engine hit and set on fire, extinguished while under way",crossing ~1600 m,"1579, 1583, 1580",high
+C14110585000,1942-02-09,02:05,Singapore NW coast,landing,Boats stop ~30 m from shore; men jump into water under fire and reach shore; no casualties; wrong landing point (left of assigned); jungle ahead,"company landed, 0 casualties",1583,high
+C14110585000,1942-02-09,02:30,Singapore NW coast,landing,2nd Pl (Takahigashi) landed separately without loss and reached Bn assembly point,,1584,high
+C14110585000,1942-02-09,02:05-03:10,Singapore NW coast,shelled,Enemy shells concentrated on landing area while company moved 500 m along shore to find Bn HQ; no losses,500 m lateral move,1583-1584,high
+C14110585000,1942-02-09,03:30-07:00,rubber S of landing,shelled,"Company as point company advances S through rubber; enemy shelling ever heavier, shells falling all round",,1584,high
+C14110585000,1942-02-09,08:00,main road,contact,III Bn engaged ahead; company dug in in hollow right of road and ate breakfast,,1584-1585,high
+C14110585000,1942-02-09,10:50,Bn assembly area,casualty,Heavy shelling of Bn assembly area; company itself no loss but Pte 1st Cl Okamoto Hanji (company man on Bn mortar duty) killed by shell splinter,1 KIA,1585,high
+C14110585000,1942-02-09,11:40,main road,shelled,Concentrated enemy fire grows fiercer; Regt HQ moves into rubber left of road,,1585,high
+C14110585000,1942-02-09,11:40-19:40,toward Sungei Buloh,shelled,Advance as left forward Bn; no enemy seen but shells fall continuously on line of advance,,1586,high
+C14110585000,1942-02-09,19:40,"Kranji River tributary, opposite height 65",ration,Supper from carried ration B,,1586,high
+C14110585000,1942-02-09,night,Kranji River northern tributary,river_crossing,4th Coy reports tributary swollen and deep; crossing with floats seems difficult; night passed waiting,,1586,high
+C14110585000,1942-02-09,,Singapore NW,casualty,Daily strength,company 82,1586,high
+C14110585000,1942-02-08,,crossing point,casualty,"Strength return at landing (organisation table): roll 145, present 82, absent 63 (39 in hospital); HQ 12, 1st Pl 23, 2nd Pl 22, 3rd Pl 25; ~17 of present on detached duties",145 / 82 / 39 hosp,1581-1582,high
+C14110585100,1942-02-09,night 9/10,Sungei Buloh area,enemy_observed,Bn order 123: no new enemy information; patrols sent incl. 3 Coy officer patrol (2Lt Takahigashi) to W/S and 4 Coy patrol to reconnoitre river crossing,,1589-1591,high
+C14110585100,1942-02-09,,Sungei Buloh area,ration,Bn order 123: feeding from carried ration B (携帯口糧乙),,1590,high
+C14110585100,1942-02-10,05:40,Hill 90 area,enemy_observed,Takahigashi patrol returns without incident; reports Sugiura unit took Tengah airfield and is pushing south; regiment appears to be on Hill 90,,1592,high
+C14110585100,1942-02-10,08:00-,main road S of Hill 90,capture,Large quantities of abandoned enemy weapons equipment and rations strewn along main road,,1592,high
+C14110585100,1942-02-10,08:00-,Singapore island,enemy_observed,Black smoke of oil tanks burning for days covers sky; rain falls black and stains men and kit,,1592,high
+C14110585100,1942-02-10,,main road S of Hill 90,casualty,Enemy corpses seen here and there along road,,1593,high
+C14110585100,1942-02-10,~08:30,rubber track,ration,Breakfast from carried ration B,,1593,high
+C14110585100,1942-02-10,11:40,rubber estate W of Bukit Timah,shelled,Many enemy shells falling close ahead; company deploys in rubber and digs in; no losses recorded,many shells,1593,high
+C14110585100,1942-02-10,12:30-14:30,rubber estate,ration,Long halt; ordered to cook all meals up to next morning's breakfast; cooked in houses to rear,,1593,high
+C14110585100,1942-02-10,16:00-19:00,Tengah airfield,capture,Several aircraft abandoned by enemy on Tengah airfield seen in passing,several aircraft,1594,high
+C14110585100,1942-02-10,,Singapore island,air_attack,Japanese aircraft fly south toward Singapore town continuously; black smoke still high over Singapore,,1594,med
+C14110585100,1942-02-10,19:00,Hill 126,enemy_observed,Enemy certainly holds position near [wireless station?] N of milestone 12; area N of it unclear; apparent enemy look-outs on Hill 180 ~2 km NE of Hill 126,,1594,med
+C14110585100,1942-02-10,night,Sungei Pandan,river_crossing,III Bn prepared to cross 'Pandayan' (Pandan) river but engineers did not arrive; route switched,,1595,high
+C14110585100,1942-02-10,night 10/11,rubber tracks toward Bukit Panjang,rest_fatigue,All-night march in darkness on rubber-estate tracks,,1595,high
+C14110585100,1942-02-10,,,casualty,Daily strength,company 82 all ranks,1595,high
+C14110585100,1942-02-11,07:00,crossroads S of Bukit Panjang,contact,Enemy stragglers hidden in rubber left of road suddenly open fire; part of company deploys; stragglers do not resist,,1604,high
+C14110585100,1942-02-11,07:00,crossroads S of Bukit Panjang,capture,Two enemy stragglers taken prisoner,2 POW,1604,high
+C14110585100,1942-02-11,08:40-,railway beside Bukit Timah road,contact,Advance party 4th Coy clashes with enemy after 1 km along railway,,1604,high
+C14110585100,1942-02-11,08:40-,railway beside Bukit Timah road,shelled,Company shelled from high ground right of road; shelters in hollow,,1604,high
+C14110585100,1942-02-11,~11:00,Bukit Timah road area,ration,Lunch from carried ration B,,1605,high
+C14110585100,1942-02-11,12:10-12:40,~3 km SE of Bukit Panjang (jungle belt),contact,Sketch 1606: column fired on from enemy positions NW NE and N of track in jungle belt; part 4 Coy and part 2 Coy[?] deploy; enemy withdraws E,,1606,med
+C14110585100,1942-02-11,12:30-18:00,rubber tracks SE of Bukit Panjang,contact,Fired on from beaten enemy on hills here and there; company pushes on without engaging,,1605,high
+C14110585100,1942-02-11,18:00,ahead of company,contact,III Bn repeatedly engaged with beaten enemy; heavy rifle fire,,1605,high
+C14110585100,1942-02-11,18:00,rubber estate,ration,Supper again from carried ration B,,1605,high
+C14110585100,1942-02-11,13:30,racecourse (Bukit Timah),enemy_observed,Air report (in order 127): enemy holds line from S end of racecourse to road bend ~3 km SW; Sugiura unit and 18th Div attacking on Bukit Timah line,,1607,high
+C14110585100,1942-02-11,22:30,Hill 130 W of racecourse,enemy_observed,Security patrol (L/Cpl Ikeno + 5) posted N of Hill 130; Cpl Itō + 2 sent to reconnoitre enemy,6 + 3 men,1610,high
+C14110585100,1942-02-11,,Hill 130,casualty,Daily strength,company 82 all ranks,1610,high
+C14110585100,1942-02-11,,en route,supply,MG platoon newly attached to company as point,1 MG pl,1610,high
+C14110585100,1942-02-12,,N of Hill 130,enemy_observed,Cpl Itō's patrol reports many enemy scattered all over ground ahead,,1611,high
+C14110585100,1942-02-12,01:30-,Hill 130 (~1 km W of racecourse),shelled,Enemy opens artillery fire; shells fall all over hill area; company digs in,,1611,high
+C14110585100,1942-02-12,~02:00,Hill 130,contact,Considerable enemy force attacks toward Ikeno's 6-man security patrol; 3rd Platoon drives it off,,1611,high
+C14110585100,1942-02-12,02:00-~dawn+2h,Hill 130,night_attack,Company main body (with ¼ MG) deploys and attacks Hill 130 held by ~200 enemy with automatic weapons (sketch 1612: 3(+¼MG) 02:00); hill taken after ~2 h of fighting continuing past dawn,~200 enemy with automatic weapons,1611-1612,high
+C14110585100,1942-02-12,03:00,hill S of Hill 130 (W of road),night_attack,Sketch 1612: 2nd Coy (−⅓) + ¼ MG attacks southern hill held by 50-60 enemy; enemy falls back S toward jungle,50-60 enemy,1612,med
+C14110585100,1942-02-12,dawn-,Hill 130,shelled,Intense enemy shelling after dawn during attack,,1611,high
+C14110585100,1942-02-12,after capture of Hills 130/120,golf course (Bukit Timah),shelled,Enemy artillery near S side of golf course opens fire once Hills 130 and 120 taken,,1613,high
+C14110585100,1942-02-12,early morning,W of golf course,contact,Part of enemy advances out of jungle W of golf course toward Hill 120; 2nd Coy repels with fire,,1613,high
+C14110585100,1942-02-12,10:00[?],golf course,attack,Enemy counter-attack: tanks leading and infantry behind; close behind artillery concentration; covered by automatic weapons; deployed across golf course (sketch attached),tanks (number not stated) + infantry,1613,high
+C14110585100,1942-02-12,10:00[?],golf course,contact,Company fires and fights hand to hand; rifle fire ineffective against tanks; grenade dischargers used on tanks at close range; anti-tank (rapid-fire) and regimental guns arrive and engage tanks and enemy heavy-weapon positions; enemy falls back,,1613-1614,high
+C14110585100,1942-02-12,08:30-,golf course,shelled,MG Coy main body on company's right; with RiA and AT gun coys keeps up fire; part of enemy falls back into hollow but front line keeps counter-attacking; enemy artillery fire ever more intense,,1614,high
+C14110585100,1942-02-12,dawn-,Hill 130 / golf course,casualty,Losses since dawn: 9 wounded incl. 3rd Pl leader Sgt-Maj Furumoto; 4 killed incl. L/Cpl Ikeno,4 KIA; 9 WIA,1614,high
+C14110585100,1942-02-12,~10:30,golf course / Hill 140,attack,Enemy part again counter-attacks with tanks round left flank of 4th Coy in enveloping move; part of 1st Coy reinforces company left; engineer coy sends 1 section to company front for anti-tank defence,1 engineer section,1615,high
+C14110585100,1942-02-12,~10:30,golf course,contact,Under heavy fire of Japanese heavy weapons the tanks turn back and withdraw behind Hill 140,,1615,high
+C14110585100,1942-02-12,11:10,golf course,enemy_observed,Enemy main body facing company gives up sortie and appears to begin withdrawing by stages; artillery and automatic-weapon fire continue,,1615,high
+C14110585100,1942-02-12,,Hill 130,ration,No food since morning; in a lull eat carried ration B,,1615-1616,high
+C14110585100,1942-02-12,,Hill 130,contact,Two Japanese guns (regimental gun + rapid-fire gun) suppress enemy fire,2 guns,1616,high
+C14110585100,1942-02-12,11:20,Hill 130,casualty,Pte 1st Cl Itō and Pte 1st Cl 籍崎[?] wounded and evacuated,2 WIA,1616,high
+C14110585100,1942-02-12,afternoon,Hill 130,shelled,Shelling somewhat less than morning but concentrations at intervals; enemy heavy weapons fire continuously,,1616,high
+C14110585100,1942-02-12,14:00,Hill 130,casualty,2nd Pl leader 2Lt Takahigashi wounded by shell splinter; evacuated with Pte Morita as escort,1 officer WIA (+1 escort),1616,high
+C14110585100,1942-02-12,afternoon,Hill 130,ammunition,Almost all carried ammunition fired off; resupply obtained from Bn HQ,,1616,high
+C14110585100,1942-02-12,16:50,Hill 130,shelled,Shelling begins yet again,,1616,high
+C14110585100,1942-02-12,16:50,Hill 130,casualty,Company commander Lt Matsushima wounded by shell splinter (left arm) and evacuated with Pte Sugihara; Ptes Tōdō and Aizawa wounded; Sup Pte Sakakibara killed (diary narrative; table gives earlier times for some),1 officer WIA,1617,high
+C14110585100,1942-02-12,evening,Hill 130,casualty,Company has lost CO two platoon leaders and most of its cadre; remaining ~60 men under Cpl Miura vow to hold Hill 130,~60 remaining,1617,high
+C14110585100,1942-02-12,dusk,Hill 130,enemy_observed,Enemy small-arms and artillery fire thins out at dusk; enemy apparently withdrawing under Japanese artillery fire from positions to rear,,1617,high
+C14110585100,1942-02-12,19:30,Hill 130,supply,1st Coy sent up to Hill 130; 3 Coy placed under 1st Coy commander Lt Tomita; platoons in open order on forward edge; all-night watch against counter-attack,,1617-1618,high
+C14110585100,1942-02-12,night 12/13,Hill 130,shelled,Enemy does not fire small arms at night (fearing night attack); intermittent shelling only; day ends in artillery exchange,,1618,high
+C14110585100,1942-02-12,04:00-16:50,Hill 130,casualty,Casualty return: 5 killed (Ikeno; Ōmuro; Sakakibara; Hamamoto; Sakamoto) and 15 wounded (incl. Lt Matsushima; 2Lt Takahigashi; Sgt-Maj Furumoto); total 20; 18 of 20 by shell splinters; 2 bullet grazes,5 KIA; 15 WIA; 20 total,1618-1620,high
+C14110585100,1942-02-12,,Hill 130,ration,No time to cook all day; carried ration B only; fatigue and hunger severe,,1620,high
+C14110585100,1942-02-12,,Hill 130 / golf course,enemy_observed,Diary's assessment of enemy: part of Australian 8th Div (strait-coast sector reserve?) with some Indian troops plus remnants of 22nd and 27th Bdes beaten on the coast; ~700 men; equipment ten-odd tanks; 4 guns (12-cm howitzer class); mortars (cont.),~700 enemy; 10+ tanks; 4 guns,1620,high
+C14110585100,1942-02-12,03:10-14:00,Hill 130 area,attack,Sketch 1629: enemy tanks (several pairs) come up roads from S and SE; enemy ~700 on lower road; enemy entrenchments S and E of Hill 130; enemy guns marked (4) in jungle; two enemy guns on east road marked destroyed,~700 enemy; several tanks; 4 guns; 2 guns destroyed,1629,med
+C14110585100,1942-02-12,14:00-22:00,Hill 130/120/140,rest_fatigue,Sketch 1630: final dispositions 3 Coy on Hill 130; 2 Coy (−⅓) on Hill 120 with AT gun; ⅓ 4 Coy moved to Hill 140; RiA TA AT guns and 1 Coy/Bn HQ on track to N,,1630,med
+C14110585100,1942-02-12,,Hill 130 / golf course,enemy_observed,Enemy equipment cont.: [4 mortars?]; many water-cooled MGs and light automatics (Bren); wire in front of positions sited with open field of fire; sorties via jungle or with tanks repeatedly; buried signal cables (3 armoured cables of 15 lines each ~1 m deep) linking front line and artillery for accurate fire,4 mortars[?]; 3x15-line buried cables,1620; 1631,high
+C14110585100,1942-02-12,,Hill 130,casualty,Daily strength after battle: Cpl Miura and below 60 (no officer or NCO above corporal left),60 all ranks,1631,high
+C14110585100,1942-02-13,night 12/13,Hill 130,enemy_observed,Strict watch all night; no change in enemy situation,,1631,high
+C14110585100,1942-02-13,~08:00,Hill 130,ration,Breakfast from carried ration B; later ordered to cook lunch and supper in the hills to the rear with care over smoke,,1632,high
+C14110585100,1942-02-13,,Hill 130 area,attack,II Bn passes through I Bn; held up by enemy on N-S line of Hill 130 S of reservoir; regiment plans to break through with II Bn and tank support (tank unit waiting on road),,1632,high
+C14110585100,1942-02-13,11:00,Hill 130 area,shelled,Enemy again shells heavily; Japanese reply; artillery duel as fierce as 12 Feb,,1632,high
+C14110585100,1942-02-13,10:50,Hill 130,casualty,Pte Kuroda wounded by shell splinter (forearm) and hospitalised; Pte Kunikiyo hospitalised with acute bronchitis from exhaustion,1 WIA; 1 sick,1632-1633,high
+C14110585100,1942-02-13,12:00,Hill 130 rear,ration,First cooked rice after 2.5 days on carried ration B only; men restored,,1633,high
+C14110585100,1942-02-13,13:40,Hill 130,ammunition,Ammunition-carrying party of 20 (Sup Pte Arakawa) and ration-carrying party of 8 (Sup Pte Hagiwara) sent to Bn HQ,20 + 8 men,1633,high
+C14110585100,1942-02-13,15:00,between Hill 130 and Bn HQ,casualty,5 men of ammunition party (Pte Ikeno Kenshirō etc.) wounded by hand grenade thrown by enemy stragglers; all to 5th Div medical unit,5 WIA,1633-1634,high
+C14110585100,1942-02-13,~20:00,Hill 130,supply,2Lt Yokoji[?] of 4 Coy attached to 3 Coy and takes command,,1634,high
+C14110585200,1942-02-13,,(Singapore island),casualty,Evening strength return: 2nd Lt Yokoji and 53 others (down from 79 on 31 Jan),54 present,1637,high
+C14110585200,1942-02-13,22:30,(Singapore island),attack,Company began to move but front-line fighting made no progress; stood by awaiting orders,,1637,high
+C14110585200,1942-02-14,dawn,Hill 130 N side,shelled,Flames over Singapore town light up golf course area; artillery duel intensifies from dawn,,1637,high
+C14110585200,1942-02-14,,rear hills,casualty,Pfc Yamagata + 4 sent to recover/arrange remains of comrades killed in earlier fighting on the hill,5-man party,1637-1638,high
+C14110585200,1942-02-14,,Bn HQ,ration,Pfc Arakawa + 6 sent to Bn HQ as ration fatigue party,7 men,1638,high
+C14110585200,1942-02-14,23:00,golf course,shelled,Occasional enemy shells during night advance behind Bn HQ; no losses,0 casualties,1638,high
+C14110585200,1942-02-14,,company,casualty,Pte Doi Mamoru rejoined from hospital (sick since 24 Nov 1941; Haikou branch of Canton 1st Army Hospital),+1 returned,1638;1643,high
+C14110585200,1942-02-14,18:15,(golf course area),casualty,Pte Katsura wounded by shell fragments (back/upper arm/chest); to No.106 L of C Hospital,1 WIA,1643,high
+C14110585200,1942-02-14,,(golf course area),casualty,Evening strength 2nd Lt Yokoji and others,54 present,1643,high
+C14110585200,1942-02-15,morning,Hill 140 E side,shelled,Enemy shelling fierce from the start of the attack advance,,1643,high
+C14110585200,1942-02-15,07:40,rubber beside road S of reservoir,shelled,Concentrated shellfire on company at short halt at first light,2 WIA (Pte Ota + 1),1644,high
+C14110585200,1942-02-15,10:20,western Hill 100,capture,Bn took western Hill 100 without loss; 1st Pl fired on routed enemy,own losses nil,1644-1645,high
+C14110585200,1942-02-15,11:05,Hill 100,attack,2 squads of 2nd Pl with 1 grenade discharger (Cpl Harada + 13) sent to Bn HQ to help attack enemy below hill,14 men; 1 grenade discharger,1645,high
+C14110585200,1942-02-15,11:45-18:40,main road ahead of Hill 100,shelled,Extremely fierce artillery duel; enemy shells burst round company; enemy tanks and lorries move behind white-walled hill; flanking fire from red-roofed house on hill SE of reservoir,,1645-1646,high
+C14110585200,1942-02-15,14:00,regimental gun position,attack,Bn gun platoon took position left of regimental guns and fired on the hill,,1646,high
+C14110585200,1942-02-15,,Hill 100 N side,enemy_observed,Fukuma and Miyamoto squads with 1 engineer squad posted N of Hill 100 as anti-tank guard,2 squads + 1 engineer squad,1646,high
+C14110585200,1942-02-15,,road between 4th Coy and Bn MG position,contact,British lorry towing AT gun with Bren gunners aboard drove into Bn position; Bn rapid-fire (AT) gun hit it with first round; lorry and its ammunition load burned; Noji squad shot 3 enemy who got out,1 lorry + 1 AT gun destroyed; 3 enemy KIA,1646-1647,high
+C14110585200,1942-02-15,afternoon,,shelled,Enemy artillery fire now markedly weaker than Japanese,,1647,high
+C14110585200,1942-02-15,18:40,white-walled hill,surrender,Enemy on white-walled hill in front of Bn raised white flag signalling surrender,,1647,high
+C14110585200,1942-02-15,after 18:40,Bn front,surrender,A few shots then enemy ceased shelling entirely; Japanese fire also stopped,,1648,high
+C14110585200,1942-02-14/15,,Singapore island,ammunition,Company ammunition expended in fighting of 14-15 Feb,620 rifle rounds; 16 grenade-discharger rounds,1648-1649,high
+C14110585200,1942-02-15,07:50,Singapore Is. W side of Hill 125,casualty,Wounded return: Pte Ota Yoshito (shoulder) and Pte Takeuchi Sen'ya (lower leg) by shell fragments; to 5th Div No.2 Field Hospital,2 WIA,1649-1650,high
+C14110585200,1942-02-15,,road below Hill 100,casualty,Evening strength 2nd Lt Yokoji and others,52 present,1650,high
+C14110585200,1942-02-15,17:30[?],Bn front,surrender,Bn order 135 states enemy hoisted white flag about 17:30[?] (narrative 18:40); remnants near positions to be mopped up and disarmed,,1662-1663,med (time)
+C14110585200,1942-02-15,24:00,western Height 100,surrender,Bn order 137: British army in Singapore surrendered this evening; Division ceases attack immediately; hold present posture overnight,,1666-1667,high
+C14110585200,1942-02-16,,jungle near Bn position,capture,Cpl Harada with four squads + 4 of command section collected and sorted abandoned enemy weapons ammunition and equipment in the jungle near the Bn position,4 squads + 4 men,1650;1669,high
+C14110585200,1942-02-16,12:05,,casualty,Pfc Shigemori[?] and Pte Hashioka (wounded at Jitra) rejoined from hospital,+2 returned,1669,high
+C14110585200,1942-02-16,19:30,Bn supply office,ration,Pfc Matsuwaka + 5 drew rations from Bn supply office,,1669,high
+C14110585200,1942-02-16,,,casualty,Evening strength 2nd Lt Yokoji and others,52 present,1670,high
+C14110585200,1942-02-17,10:00-19:00,Police Depot area (Thomson Road),capture,Company (with 1st Coy?) collected abandoned British equipment in its sector by 19:00: AT guns 2 (1 left in place); field guns 14[?] (13 left in place); mortars 4; LMGs 20; automatic rifles/SMGs 15; automatic guns 6; water-cooled HMGs 12; HMGs 5; HMG tripods 7; pistols 107; bayonets 605; swords 4; ammo vehicles 7; tanks 2; armoured cars 7 (6 left); wireless sets 3; grenade dischargers 4; hand grenades 500; magazines 147; rifle rounds 48600; pistol rounds 200; field-gun rounds 218 + 178 cases; mines 16; clips 80; mortar bombs 582 large + 760 small; searchlight 1; siren 1,see detail; field-gun count first digit uncertain,1679-1680,high (field-gun figure med)
+C14110585200,1942-02-17,,Police Depot,casualty,Evening strength 2nd Lt Yokoji and others,52 present,1680,high
+C14110585200,1942-02-18,10:00,Police Depot,capture,24-man collecting team (Cpl Harada) gathered weapons ammunition and equipment hidden in houses and ditches,24 men,1681,high
+C14110585200,1942-02-18,13:40,Police Depot,casualty,Lt Matsushima (wounded on Hill 130) returned from hospital and resumed company command; company had lost many cadre on Hill 130,+1 officer,1681,high
+C14110585200,1942-02-18,,Police Depot,casualty,Pte Okamoto (wounded by shell fragment at Serendah 10 Jan; No.4 Field Hospital) rejoined; 3 L/Cpls promoted Cpl w.e.f. 10 Feb,+1 returned,1682,high
+C14110585200,1942-02-18,,Police Depot,casualty,Evening strength company commander and others,54 present,1682,high
+C14110585200,1942-02-19,11:30,Hill 130,casualty,Cpl Ito + 26 sent by 2 lorries to cremate buried bodies of comrades killed on Hill 130 and erect grave markers,27 men; 2 vehicles,1685,high
+C14110585300,1942-02-19,,Police Depot (Singapore),casualty,"Organisation table as of 19 Feb (松島隊編成表): roll 139, present 56, absent 83; in hospital 57 of whom 34 battle-wounded and 23 sick; ~26 on detached duties. Only 2 platoons (HQ 13, 1st Pl 22, 2nd Pl 21); 2nd Pl led by a corporal","roll 139; present 56; absent 83; hospital 57 (34 wounded, 23 sick); detached ~26",1692-1693,high (names med)
+C14110585300,1942-02-19,,Police Depot (Singapore),casualty,"Comparison with 31 Jan table: roll down 6 (145→139, prob. killed struck off), present down 23 (79→56); 34 wounded in hospital vs none on 31 Jan, implying the Singapore Island fighting of 8-15 Feb wounded ~34 and killed ~6 of the company. Officers wounded: 2Lt Takahigashi (2nd Pl leader), a Lt Umemura[?]; company CO Lt Matsushima also wounded (not hospitalised)",~6 killed[?]; ~34 wounded; CO wounded,"1692-1693,1701,1703",med (inference)
+C14110585300,1942-02-19,16:05,Police Depot (Singapore),supply,Cpl Itō and 27 men return to company,28 men,1688,high
+C14110585300,1942-02-19,,Police Depot (Singapore),casualty,Two men discharged from 5th Div 4th Field Hospital on 12 Feb rejoin (sick since 8 Jan Sungkai and 29 Dec Taiping),2 returned from hospital,1688,high
+C14110585300,1942-02-19,,Police Depot (Singapore),supply,5th Div commander Lt-Gen Matsui Takurō address on fall of Singapore: discipline; no entering houses or requisitioning without orders; treat submissive prisoners kindly; reorganise and re-equip quickly for next operations,,1689-1691,high
+C14110585300,1942-02-19,,Police Depot (Singapore),casualty,Daily strength,company 56 all ranks,1694,high
+C14110585300,1942-02-20,09:45,Police Depot (Singapore),rest_fatigue,"Battalion medical inspection: health ""generally good despite long fighting""; 2 sick (wet pleurisy; toe infection); many ringworm cases from marching/fighting in heat",58 inspected; 2 sick,1694-1695,high
+C14110585300,1942-02-20,15:30,"Raffles College, Singapore",rest_fatigue,25th Army (Tomi group) memorial service; company sends 2Lt + 8; rest salute toward ceremony,9 attend,1695-1696,high
+C14110585300,1942-02-20,,Police Depot (Singapore),casualty,Daily strength,company 58 all ranks,1696,high
+C14110585300,1942-02-21,15:00,Race course (Singapore),rest_fatigue,5th Div (Koi) joint memorial service at race course; company sends 2Lt Yokoji + 33; each company ordered to send 5 NCOs + 30 men,34 attend,"1687,1696-1697",high
+C14110585300,1942-02-21,10:40,Syonan city,casualty,"Cpl Shirai + 1 visit Sgt-Maj Furumoto and company patients in 106th L of C Hospital, Syonan",,1696,high
+C14110585300,1942-02-21,,Police Depot (Singapore),supply,Bicycles left at Rengam when company switched to foot march at Layang Layang (29 Jan) rejoin by lorry; man sent to fetch official baggage left at Johore Bahru,,1697,high
+C14110585300,1942-02-21,,Police Depot (Singapore),casualty,Daily strength,company 59 all ranks,1698,high
+C14110585300,1942-02-22,,Police Depot (Singapore),supply,"Regt bulletin: campaign was ""first operation of national army against the British""; units to submit lessons (tropical ops vs manuals; British fighting methods and counters; battlefield psychology) by 3 Mar",,1699-1700,high
+C14110585300,1942-02-22,,Police Depot (Singapore),casualty,Daily strength,company 59 all ranks,1700,high
+C14110585300,1942-02-23,13:00,Syonan city,enemy_observed,"City tour: apart from buildings used militarily, city not bombed and surprisingly orderly; most inhabitants appear to have fled",48 men,1701,high
+C14110585300,1942-02-23,,Police Depot (Singapore),supply,"Kobayashi Bn order: 5th Div main body leaves 24 Feb for ""purification"" (肅正) areas; company released from Kobayashi Bn (41st Inf) back to I/11th Inf",,1700-1701,high
+C14110585300,1942-02-23,,Police Depot (Singapore),casualty,Daily strength,company 59 all ranks,1702,high
+C14110585300,1942-02-24,12:45,Race course (Singapore),casualty,Company CO Lt Matsushima travels by lorry: wound not yet healed,CO wounded,1703,high
+C14110585300,1942-02-24,19:00,Simpang Renggam,rest_fatigue,Long bicycle march on hot paved road: very tired but no stragglers,~75-80 km in ~6 h,1709,high
+C14110585300,1942-02-24,,Simpang Renggam,casualty,Daily strength,company 59 all ranks,1709,high
+C14110585300,1942-02-24,,Simpang Renggam,ration,大作命141: cook from carried ration A to cover meals to lunch next day,,1711,high
+C14110585300,1942-02-25,18:50,Labis,rest_fatigue,Second day of forced bicycle march: many stragglers and bicycle breakdowns; stragglers picked up by following lorries; only 18 arrive by bicycle; all in by 20:20,18 of 56 arrive by bicycle,1710,high
+C14110585300,1942-02-25,,Labis,ration,大作命143: cook from carried ration A to cover meals to lunch 26 Feb,,1719,high
+C14110585300,1942-02-25,,Labis,casualty,Daily strength,company 59 all ranks,1723,high
+C14110585300,1942-02-26,14:20,Gemas,rest_fatigue,Hilly road; tired from consecutive days but no stragglers apart from bicycle breakdowns,,1723,high
+C14110585300,1942-02-26,20:30,Malacca (order),enemy_observed,"大作命146: anti-Japanese elements, mainly British soldiers with Overseas Chinese, ~500 strong, in hills NE of Malacca through Gemas and N-S around Seremban; several railway demolitions and attacks on station buildings",~500 (British soldiers + Chinese),1727,high (enemy figure is Japanese estimate)
+C14110585300,1942-02-26,20:30,Malacca (order),ration,大作命146: live on carried rations until further orders,,1729,high
+C14110585300,1942-02-26,,Malacca,casualty,Daily strength,company 59 all ranks,1730,high
+C14110585300,1942-02-27,16:00,Seremban (bulletin),supply,Southern Garrison bulletin: motor vehicles to be put in order across occupied area; units forbidden to requisition from now on,,1731,high
+C14110585300,1942-02-27,,Malacca,casualty,"4 men return from detached duty; 1 man wounded at Serendah 10 Jan, discharged 25 Feb, rejoins",5 returned,1732-1733,high
+C14110585300,1942-02-27,,Malacca,casualty,Daily strength,company 64 all ranks,1733,high
+C14110585300,1942-02-28,,Malacca,casualty,2 men released from cash-box guard and 2 lorry assistants rejoin,4 returned,1734-1735,high
+C14110585300,1942-02-28,,Malacca,casualty,Daily strength (last of the month),company 66 all ranks,1735,high
+C14110585300,1942-02-28,,Malacca,shelled,"February observations (Singapore battle): enemy artillery in prepared fortress fired for effect at once without OPs or ranging, so pre-registered points drew sudden accurate concentrations; few OP sites in the south; more peacetime training in attack on fortifications needed",,1736,high

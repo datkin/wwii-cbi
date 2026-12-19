@@ -1,0 +1,280 @@
+source_ref,date,time_as_written,time_24,time_malaya,place_as_written,place_en,unit,activity,mode,detail_en,page,conf
+C14110584500,1942-01-01,九時,09:00,07:30,「マラツカ」海峡上,Strait of Malacca (at sea),company,at_sea,boat,New Year individual bowing ceremony aboard cramped boats,1320,high
+C14110584500,1942-01-01,十八時三十分,18:30,17:00,「スンゲイベルナム」河口,Sungei Bernam mouth,detachment flotilla,at_sea,boat,Off Bernam mouth; 渡作命第二號 received; course changed up the Bernam to Melintang,1321,high
+C14110584500,1942-01-01,二十二時,22:00,20:30,「メリンタン」,(Hutan) Melintang (Bernam R.),company,approaching,boat,Ascending river under blackout; II Bn advance guard heard in firefight landing,1321,high
+C14110584500,1942-01-01,二十二時三十分,22:30,21:00,「メリンタン」,(Hutan) Melintang (Bernam R.),company,arrived,boat,Boats arrive; company waits aboard ready to land,1321,high
+C14110584500,1942-01-01,二十三時,23:00,21:30,上陸地點 (Melintang),(Hutan) Melintang,company,landed,boat,Landing begins from a jetty behind Regt HQ,1326,high
+C14110584500,1942-01-01,二十三時三十分,23:30,22:00,上陸地點 (Melintang),(Hutan) Melintang,company,landed,boat,All landed without incident; quartered in a house; 67 all ranks (2Lt Kominami); 2 sentry posts guard Regt HQ,1326,high
+C14110584500,1942-01-02,〇八〇〇,08:00,06:30,「メリンタン」,(Hutan) Melintang,company,held,,Reveille; await orders; distant gunfire,1327,high
+C14110584500,1942-01-02,二十二時二十分,22:20,20:50,「メリンタン」,(Hutan) Melintang,company (with Regt HQ),moved,foot,Night march begins toward Telok Anson (~20 km) behind Regt HQ; bicycles requisitioned,1329,high
+C14110584500,1942-01-03,,,,「テロクアンソン」西方五粁,5 km W of Telok Anson,company (11-man cyclist party),moved,bicycle,L/Cpl Fukuma + 10 with rideable bicycles sent ahead as cyclist party,1329,high
+C14110584500,1942-01-03,三時,03:00,01:30,「テロクアンソン」,Telok Anson,company (lorry party + cyclist party),arrived,vehicle/bicycle,Non-cyclists carried in 2 lorries sent by Regt HQ; all enter Telok Anson; long halt in a house until 06:00. ~20 km Melintang–Telok Anson in ~4h40 incl. foot leg,1332,high
+C14110584500,1942-01-03,〇六〇〇,06:00,04:30,「テロクアンソン」,Telok Anson,company (in regimental column),moved,foot/bicycle,Leaves Telok Anson in regimental march column; bicycles requisitioned en route to convert company to cyclists,1333,high
+C14110584500,1942-01-03,〇八〇〇,08:00,06:30,道路上,road SE of Telok Anson,company,halt,foot/bicycle,Breakfast on the road,1333,high
+C14110584500,1942-01-03,一三〇〇,13:00,11:30,「テロクアンソン」東南約十二粁道路上,road ~12 km SE of Telok Anson (towards Changkat Jong/Ayer Kuning),company (behind Regt HQ),moved,foot,Still marching on foot behind Regt HQ; ~12 km from Telok Anson in 7 h incl. breakfast halt,1335,high
+C14110584500,1942-01-03,(midday),,,「テロクアンソン」東南約十二粁 (同所),~12 km SE of Telok Anson,company,halt,foot,Lunch; bridge 1.5 km ahead found demolished; company gathers bridging materials until 16:00,1336,high
+C14110584500,1942-01-03,十八時,18:00,16:30,破壊橋梁附近,demolished bridge ~1.5 km beyond halt (SE of Telok Anson),company,moved,foot,On order No.8 sets out to pursue toward high ground N of 'Betanboyan'; crosses river on foot beside demolished bridge; bicycles carried across by 2nd Pl; deploys in rubber left of road,1336-1337,high
+C14110584500,1942-01-03,(dusk),,,破壊橋梁ヨリ約一粁半,~1.5 km beyond demolished bridge (rubber S/E of road),company,held,foot,Advance stalled by mortar fire from Batanboyan Hill; waits in rain for dark,1338,high
+C14110584500,1942-01-03,(night),,,「バタンボヤン」高地山麓,foot of 'Batanboyan' Hill[?] (off main road SE of Telok Anson),company,moved,foot,Night approach ~2 km along road then right turn and climb by hill path under bright moon,1339,high
+C14110584500,1942-01-03,二三四〇,23:40,22:10,「バタンボヤン」高地,'Batanboyan' Hill[?],company,attacked,foot,Night assault through wire; hill occupied; sentries posted,1339,high
+C14110584500,1942-01-04,(morning),,,「バタンボヤン」北側高地,'Batanboyan' Hill[?],company,held,foot,Holds hill; half the company fetches bicycles from demolished bridge to road at hill foot; meal in turns,1341,high
+C14110584500,1942-01-04,八時四十分,08:40,07:10,高地山麓道路上,road at foot of 'Batanboyan' Hill,company (+8th Coy under Lt Yokokoji),moved,bicycle,Pursuit begins; whole company now on requisitioned bicycles,1343,high
+C14110584500,1942-01-04,一〇〇〇,10:00,08:30,「チャンカトジョン」,Changkat Jong,company (+8th Coy),arrived,bicycle,Enters Changkat Jong; receives 渡作命第十二號,1343,high
+C14110584500,1942-01-04,,,,「カンポンアイエルクニン」,Kampong Ayer Kuning,company (Yokokoji force),arrived,bicycle,~13 km from Changkat Jong,1344,high
+C14110584500,1942-01-04,一三二〇,13:20,11:50,「カンポンアイエルクニン」,Kampong Ayer Kuning,company,moved,bicycle,Tries cross-country route S to Sungkai; swamp; turns back to main road via 'Karanpan'[?],1345,high
+C14110584500,1942-01-04,,,,「ビドル」,Bidor,company,arrived,bicycle,~13 km from Ayer Kuning; link-up of overland 5th Div units and seaborne Watanabe Det.,1345,high
+C14110584500,1942-01-04,十七時五十分,17:50,16:20,「スンカイ」,Sungkai,company (less 2nd Pl),arrived,bicycle,15-16 km from Bidor through squall; all bridges demolished but cyclists unhindered; ~42 km in ~8 h from Changkat Jong,1345,high
+C14110584500,1942-01-04,(evening),,,「スンカイ」南側橋梁南方 「トーチカ」,pillbox 50-60 m S of south bridge (Sungkai),company (1 platoon under coy cdr),attacked,foot,Flanking move 1.5 km through rubber; pillbox found abandoned and occupied; return via railway bridge,1346,high
+C14110584500,1942-01-04,(night),,,「スンカイ」,Sungkai,company,bivouac,,Bivouac in assigned houses; strict light discipline under shelling; 2nd Pl rejoined,1346,high
+C14110584500,1942-01-05,〇七〇〇,07:00,05:30,「スンカイ」,Sungkai,company,held,,Reveille; await orders; enemy shelling ceased late previous night,1349,high
+C14110584500,1942-01-05,一三四〇,13:40,12:10,「スンカイ」,Sungkai,company (behind Regt HQ),moved,bicycle,Cycles behind Regt HQ; across demolished S bridge; halts 1.5 km SE of Sungkai in rubber left of road,1349,high
+C14110584500,1942-01-05,(evening),,,「スンカイ」東南約一粁半,~1.5 km SE of Sungkai,company,bivouac,,No move order; bivouac in two houses; outposts at bridge 500 m ahead and railway bridge 1 km SW,1350-1351,high
+C14110584500,1942-01-06,〇八〇〇,08:00,06:30,「スンカイ」南方一粁半,1.5 km S(E) of Sungkai,company,held,,Reveille; company helps engineers bridge at bridge 2 km S of Sungkai,1352,high
+C14110584500,1942-01-06,一七〇〇,17:00,15:30,「スンカイ」南方,~2.5 km S of Sungkai (I Bn position),company (rejoined I Bn),moved,bicycle,Relieved as Colour Company 14:40; rejoins I Bn 1 km ahead; bivouac in place,1353,high
+C14110584500,1942-01-07,〇一〇〇,01:00,23:30 (6 Jan),「スンカイ」南方二粁半,2.5 km S of Sungkai,company,held,,Cpl Ito + 12 (colour escort party travelling by vehicle with Army HQ from Taiping) rejoin,1354-1355,high
+C14110584500,1942-01-07,一一二〇,11:20,09:50,「スンカイ」南方二粁半,2.5 km S of Sungkai,company,held,,Moves into rubber; reorganised from 2 to 3 platoons,1356,high
+C14110584500,1942-01-07,一四二〇,14:20,12:50,「スンカイ」南方二粁半,2.5 km S of Sungkai,company (in I Bn column),moved,bicycle,Cycles toward Slim in squall; road littered with abandoned weapons lorries tanks ammunition,1357,high
+C14110584500,1942-01-07,一六五〇,16:50,15:20,「トロラク」,Trolak,company (I Bn),arrived,bicycle,~13 km in 2.5 h,1357,high
+C14110584500,1942-01-07,十七時三十分,17:30,16:00,「トロラク」,Trolak,company main body + I Bn HQ,moved,bicycle,Passes through 42nd Inf toward Slim and Tanjong Malim; 1st Pl sent ahead to reconnoitre Slim,1357,high
+C14110584500,1942-01-08,四時三十分,04:30,03:00,「スリム」北端,Slim (northern edge),company (I Bn),arrived,bicycle,All-night moonless bicycle march ~20 km from Trolak (17:30-04:30 = 11 h); 1st Pl recovered,1362,high
+C14110584500,1942-01-08,〇六三〇,06:30,05:00,「スリム」,Slim,company main body (behind 2nd Coy),moved,bicycle,Toward Tanjong Malim; 3rd Pl left to secure N Slim bridge,1363,high
+C14110584500,1942-01-08,一〇五〇,10:50,09:20,(Slim–Tanjong Malim road),Slim–Tanjong Malim road (500 m short of demolished bridge),company,halt,bicycle,Waits in rubber for bridge repair,1363,high
+C14110584500,1942-01-08,一五二〇,15:20,13:50,(Slim–Tanjong Malim road),Slim–Tanjong Malim road,company (I Bn column),moved,bicycle,Resumes; repeated waits at thoroughly demolished bridges,1363,high
+C14110584500,1942-01-08,一七四〇,17:40,16:10,「タンジョンマリム」北方約七〇〇米,~700 m N of Tanjong Malim,company,halt,bicycle,Halt; cook and eat in local houses,1363,high
+C14110584500,1942-01-08,二一〇〇,21:00,19:30,「タンジョンマリム」北方約七〇〇米,~700 m N of Tanjong Malim,company,held,,3rd Pl rejoins from Slim bridge guard,1366,high
+C14110584500,1942-01-08,二二三〇,22:30,21:00,「タンジョンマリム」南方五百米,500 m S of Tanjong Malim,company (I Bn),bivouac,bicycle,~1 km move through Tanjong Malim; village bivouac to rest men exhausted by day-and-night marching,1366,high
+C14110584500,1942-01-09,〇五〇〇,05:00,03:30,「タンジョンマリム」南方五〇〇米,500 m S of Tanjong Malim,company (I Bn),moved,bicycle,Enters Selangor; two repaired demolitions,1367,high
+C14110584500,1942-01-09,,,,「カルンパン」南側,Kalumpang (S side),company (I Bn main body),arrived,bicycle,5-6 km from Tanjong Malim; Bn order 72,1367,high
+C14110584500,1942-01-09,〇七二〇,07:20,05:50,道路上,road S of Kalumpang,company,halt,bicycle,Breakfast at roadside; depart 08:00,1368,high
+C14110584500,1942-01-09,十三時三十分,13:30,12:00,「ラサ」,Rasa,company (I Bn main body),arrived,bicycle,18 km from Kalumpang (08:00-13:30 incl. railway bridge detour),1368,high
+C14110584500,1942-01-09,一三四〇,13:40,12:10,「ラサ」,Rasa,company (I Bn advance party + MG pl + No.6 wireless),moved,bicycle,Made Bn advance party toward Rawang; text ends,1368,high
+C14110584600,1942-01-09,十四時,14:00,12:30,「ラサ」,Rasa,company (I Bn advance party; +MG pl),moved,bicycle,Left Rasa toward Rawang with 2nd Pl as point 200 m ahead; through a squall,1369,high
+C14110584600,1942-01-09,,,,「バタンカリ」河 橋梁破壊地點,Batang Kali river bridge (demolished),company (advance party),arrived,bicycle,A little over 3 km from Rasa,1369,high
+C14110584600,1942-01-09,一四三〇,14:30,13:00,「ウルヤム」北方一粁,1 km N of Ulu Yam road junction (Batang Kali),company (point 2nd Pl),contact,foot,Point crossed demolished bridge on foot leaving bicycles; met ~20 enemy mining road,1370,high
+C14110584600,1942-01-09,,,,「ウルヤム」道路三叉路,Ulu Yam road junction (Batang Kali),company (point + CO),moved,foot,Point advanced 1.5 km on road behind retreating enemy; 1st Pl flanking on foot E of road through rubber to rejoin at milestone 30,1370,high
+C14110584600,1942-01-09,,,,「ウルヤム」南方三粁,3 km S of Ulu Yam junction,company,halt,foot,Point advanced further 1.5 km; 3rd Pl caught up after ferrying bicycles; re-formed as bicycle column with 3rd Pl as point,1371,high
+C14110584600,1942-01-09,一五三〇,15:30,14:00,「ウルヤム」南方三粁 隘路,defile ~3 km S of Ulu Yam junction,company (point 3rd Pl),contact,bicycle,Point ran into ~20 enemy in ambush 50 m ahead after 50 m,1371,high
+C14110584600,1942-01-09,十八時,18:00,16:30,鐵道線路交叉點,railway level crossing S of Batang Kali (toward Rawang),company,attacked,foot,~2 h fight vs ~1 enemy coy with heavy weapons + artillery; crossing secured 18:00,1372,high
+C14110584600,1942-01-09,(evening),,,後方隘路附近 大隊本部附近土民家屋,native houses near Bn HQ behind the defile (S of Batang Kali),company,halt,foot,Concentrated and recovered bicycles after 4th Coy passed through as advance party; cooked supper + next breakfast with light discipline,1373,high
+C14110584600,1942-01-09,二十三時三十分,23:30,22:00,同,S of Batang Kali,company (I Bn main body),moved,bicycle,Night march by bicycle behind Bn HQ toward Serendah in pitch darkness guided by night markers,1373,high
+C14110584600,1942-01-10,二十三時三十分 [sic],(23:30 sic; prob. ~02:30),,「スンゲイテンパヤン」,Sungei Tempayan[?] (between Batang Kali and Serendah),company (I Bn main body),arrived,bicycle,Night march 5 km in pursuit (dep 9 Jan 23:30); written arrival time inconsistent,1381,medium (time)
+C14110584600,1942-01-10,〇三〇〇,03:00,01:30,「スンゲイテンパヤン」,Sungei Tempayan[?],company,halt,bicycle,Bn order 76; long halt on road to 04:30 to recover from fatigue,1381,high
+C14110584600,1942-01-10,〇四三〇,04:30,03:00,同,Sungei Tempayan[?],company (with Bn HQ),moved,bicycle,Toward Serendah behind 4th Coy (advance party),1381,high
+C14110584600,1942-01-10,〇五三〇,05:30,04:00,(en route),road to Serendah,company (advance party again),moved,bicycle,Ordered again as advance party; hurried to pass through 4th Coy near Serendah,1381,high
+C14110584600,1942-01-10,七時二十分,07:20,05:50,「セレンダー」東北方約七百米,~700 m NE of Serendah,company,arrived,bicycle,Reached 4th Coy's fight at dawn; bicycles left at roadside; deployed on slope below road,1382,high
+C14110584600,1942-01-10,十六時四十分,16:40,15:10,「セレンダー」部落,Serendah village (W end),company,attacked,foot,Serendah village completely occupied after ~9 h fight (07:20-16:40); company concentrated at W end under cover,1390,high
+C14110584600,1942-01-10,二十時三十分,20:30,19:00,「セレンダー」西方,W of Serendah,company (3rd Pl + part 1st Pl ahead at 20:00),moved,foot,Night pursuit toward Rawang to trap enemy against 5th Coy,1392,high
+C14110584600,1942-01-10,二十三時,23:00,21:30,「シンパンスンゲイチョウ」,Simpang Sungei Choh (between Serendah and Rawang),company,arrived,foot,Linked with 5th Coy; enemy column destroyed; ~2.5 h night pursuit,1392,high
+C14110584600,1942-01-10,(~23:55),,,「シンパンスンゲイチョー」,Simpang Sungei Choh,company (+MG pl),moved,foot,Left on foot toward ~1 km N of Rawang with 2nd Pl as point (bicycles left at Serendah per Bn order 78),1406,high
+C14110584600,1942-01-11,(night),,,「シンパンスンゲイチョー」ヨリ「ラワン」ヲ經テ,Simpang Sungei Choh → Rawang,company (Bn advance party),moved,foot,Night pursuit march after day battle; men considerably exhausted,1407,high
+C14110584600,1942-01-11,〇五〇〇,05:00,03:30,「ラワン」北方三粁,3 km N of Rawang,company,halt,foot,Officer patrol (8 men) sent through rubber to Rawang,1408,high
+C14110584600,1942-01-11,〇六二〇[?],06:20[?],04:50[?],同,3 km N of Rawang,company,moved,foot,Thrust into Rawang after patrol report,1408,medium (time digit)
+C14110584600,1942-01-11,〇七三〇,07:30,06:00,「ラワン」,Rawang,company,attacked,foot,Entered Rawang brushing aside few remaining enemy; town fully occupied 08:00 (~6-8 km from Simpang Sungei Choh overnight on foot),1408,high
+C14110584600,1942-01-11,,,,「ラワン」南端三叉路,road junction at S end of Rawang,company,halt,foot,Secured junction under Bn order 81; breakfast on road; watching SE and S,1408,high
+C14110584600,1942-01-11,一〇二〇,10:20,08:50,「ラワン」,Rawang,company (less 1 guard per pl; under WO Furumoto),moved,lorry,Back to Serendah (~13-15 km) in 2 Bn lorries to fetch bicycles left there; escorted 10 POW + captured weapons to Regt HQ en route,1409,high
+C14110584600,1942-01-11,一四二〇,14:20,12:50,「ラワン」,Rawang,company,arrived,bicycle/lorry,Round trip Rawang–Serendah–Rawang complete; lunch; awaiting orders,1409,high
+C14110584600,1942-01-11,一七〇〇,17:00,15:30,「ラワン」,Rawang,company (I Bn column),moved,bicycle,Left Rawang toward Kuala Lumpur; hilly road; bicycles pushed on climbs,1410,high
+C14110584600,1942-01-11,十九時三十分,19:30,18:00,「クワラランプール」北方「バトウ」北方二粁,2 km N of Batu (N of Kuala Lumpur),company (I Bn),arrived,bicycle,21+ km in 2.5 h by bicycle in hills; two demolished bridges passed; Bn orders 83 and 84,1410,high
+C14110584600,1942-01-11,(night),,,「バトウ」北方二粁,2 km N of Batu,company (less 2nd Pl as colour guard),bivouac,bicycle,Billets assigned by Bn; 2nd Pl (25) detached to Regt HQ as colour guard,1411,high
+C14110584600,1942-01-12,八時,08:00,06:30,「バトウ」北方二粁,2 km N of Batu,company (I Bn column),moved,bicycle,Reveille 07:00; left by bicycle toward Kuala Lumpur,1411,high
+C14110584700,1942-01-12,九時,09:00,07:30,「クワランプール」,Kuala Lumpur,company (I Bn),arrived,bicycle,Entered KL without incident (departure point/time on C14110584600); Bn order 85 received; billets near Bn HQ SE of city; 2nd Pl near Regt HQ,1420,high (date inferred)
+C14110584700,1942-01-12,,,,「クワランプール」東南端,Kuala Lumpur (SE end),company,billeted,,Afternoon weapon/clothing maintenance; company provides unit guard; strength 87,1421-1425,high
+C14110584700,1942-01-13,〇八一〇,08:10,06:40,「クワランプール」飛行場,Kuala Lumpur airfield,company (31 men; +16 at 12:00),labour,bicycle,Airfield levelling for 3rd Air Group; 47 men return 17:30,1426-1427,high
+C14110584700,1942-01-14,,,,「クワランプール」,Kuala Lumpur,company,held,,Weapons cleaning and inspection; 渡作命34 (3rd Echelon order) received 14:10,1427-1431,high
+C14110584700,1942-01-15,〇八〇〇,08:00,06:30,「クワランプール」飛行場,Kuala Lumpur airfield,company (OC + 30),labour,,Airfield levelling with ~40 Bn lorries; return 19:20; company becomes Colour Coy again (Bn order 87),1431-1436,high
+C14110584700,1942-01-16,〇九〇〇,09:00,07:30,「クワランプール」宿營地南端,Kuala Lumpur (S end of billets),company bicycle element (OC+66) under Maj Omoto,moved,bicycle,3rd Echelon departs KL toward Mantin; colour escort (2nd Pl 17 men) by 2 lorries with Regt HQ from 11:35,1437-1440,high
+C14110584700,1942-01-16,一二〇〇,12:00,10:30,道路兩側ノゴム林,roadside rubber (KL–Semenyih),company,halt,bicycle,Lunch 12:00-12:40,1440,high
+C14110584700,1942-01-16,十四時三十五分,14:35,13:05,「セメンイー」,Semenyih,company (I Bn),arrived,bicycle,渡作命36 received: regiment becomes 2nd Echelon; bound on to Rembau,1440-1442,high
+C14110584700,1942-01-16,一六一〇,16:10,14:40,「マンチン」,Mantin,company (I Bn),passed,bicycle,Entered Negri Sembilan,1442,high
+C14110584700,1942-01-16,一七二〇,17:20,15:50,「セレンバン」,Seremban,company (I Bn),passed,bicycle,State capital passed,1442,high
+C14110584700,1942-01-16,一九二〇,19:20,17:50,「レンボー」西南十二粁,~12 km short of Rembau (written SW; must be N/NW on Seremban road),company (I Bn),halt,bicycle,Long halt ~2 h in roadside village; cook supper + next day's food; Bn order 88 at 21:20,1442,high (bearing as written doubtful)
+C14110584700,1942-01-16,二一三〇,21:30,20:00,同所,~12 km short of Rembau,company (I Bn),moved,bicycle,Night march by faint moonlight; no lights; section left to collect stragglers,1442-1445,high
+C14110584700,1942-01-16,二十三時,23:00,21:30,「レンボー」,Rembau,company (I Bn),bivouac,bicycle,Billets in civilian houses; >95 km since KL in one day; slept in full kit; strength 84 (67 + 17 colour escort),1442-1443,high
+C14110584700,1942-01-17,〇四〇〇,04:00,02:30,「レンボー」,Rembau,company (I Bn),moved,bicycle,Reveille 04:00 (order said dep 02:00); cycled toward Tampin in the dark,1446-1447,high
+C14110584700,1942-01-17,〇八二〇,08:20,06:50,道側ゴム林,roadside rubber (Rembau–Tampin),company,halt,bicycle,Breakfast under air cover; enemy aircraft high overhead; dep 08:50,1447,high
+C14110584700,1942-01-17,十時四十分,10:40,09:10,「タンピン」,Tampin,company (I Bn),passed,bicycle,Turned E (right fork to Malacca); long halt in rubber 1 km E; lunch; waited until evening,1447,high
+C14110584700,1942-01-17,一九四五,19:45,18:15,「タンピン」東方一粁,1 km E of Tampin,company (I Bn),moved,bicycle,Advance toward Gemas after supper; dark hilly road limited bicycle mobility,1448,high
+C14110584700,1942-01-17,二十一時二十分,21:20,19:50,「カンポンポンドル」,Kampong 'Pondoru'/'Pedokku' (unidentified; between Tampin and Gemas),company (I Bn),bivouac,bicycle,>47 km covered during day (from Rembau); bivouac in rubber; rear picket 8 men; strength 83 (62 + 21),1448-1449,high (place unidentified)
+C14110584700,1942-01-18,,,,「カンポンポンドル」,Kampong 'Pondoru',company,held,,Waiting all day; motor element still 3 km N of Tampin; distant gunfire (Gemas),1453,high
+C14110584700,1942-01-19,一八五〇,18:50,17:20,「カンポンポンドル」,Kampong 'Pondoru',company (I Bn),moved,bicycle,Order to advance received 17:00; night march,1458,high
+C14110584700,1942-01-19,二十一時四十分,21:40,20:10,「ゲマス」西方三粁,3 km W of Gemas,company (I Bn),bivouac,bicycle,20 km in 2 h 50 min at night; bivouac in rubber; colour escort (lorry) arrives 23:20 from 3 km N of Tampin,1458-1459,high
+C14110584700,1942-01-20,,,,「ゲマス」西方三粁,3 km W of Gemas,company,held,,No orders; weapon/clothing maintenance; rest; Bn order 89 at 16:30; bivouac,1459-1460,high
+C14110584700,1942-01-21,一八五〇,18:50,17:20,「ゲマス」西方三粁,3 km W of Gemas,company (behind Regt HQ),moved,bicycle,Toward Buloh Kasap (渡作命39: move to new assembly area at dusk),1465-1468,high
+C14110584700,1942-01-21,一九二〇,19:20,17:50,「ゲマス」,Gemas,company,passed,bicycle,Battlefield debris; entered Johore; road generally intact; night march,1468,high
+C14110584700,1942-01-21,二一四〇,21:40,20:10,(行軍中),en route Gemas–Buloh Kasap,3rd Pl (WO Furumoto + 19),detached,bicycle,Sent as close guard to Brigade HQ,1468,high
+C14110584700,1942-01-21,二二三五,22:35,21:05,「ブローカサップ」西北方約四粁,~4 km NW of Buloh Kasap,company,bivouac,bicycle,Left main road onto ~4 km rubber track; bivouac in civilian houses; segment ends,1468,high
+C14110584800,1942-01-21,(evening),,,(house; Buloh Kasap area),Buloh Kasap area (NW of Segamat),company + colour guard 2nd Pl,bivouac,,Bivouac in one house with colour-guard 2nd Pl (date inferred; entry begins in previous segment),1469,med
+C14110584800,1942-01-22,〇八〇〇,08:00,06:30,「ブローカサツプ」西北方約四粁,c.4 km NW of Buloh Kasap,company,held,,Reveille; prepare to move,1469,high
+C14110584800,1942-01-22,〇九〇〇,09:00,07:30,「ブローカサツプ」西北方約四粁,c.4 km NW of Buloh Kasap,company,held,,Coy commander to Regt HQ for orders (渡作命第四〇號 issued 11:40),1469,high
+C14110584800,1942-01-22,一二三〇,12:30,11:00,本道上,trunk road NW of Buloh Kasap,company (43 men),moved,bicycle,Formed up and joined regimental bicycle column toward Labis,1473,high
+C14110584800,1942-01-22,十四時三十分,14:30,13:00,「セガマット」,Segamat,company (bicycle element),arrived,bicycle,Long halt; heavy fatigue from heat and hilly road (~2 h from Buloh Kasap area),1474,high
+C14110584800,1942-01-22,一五四〇,15:40,14:10,「セガマット」,Segamat,company,moved,bicycle,Continue toward Labis in same march order,1474,high
+C14110584800,1942-01-22,十七時四十五分,17:45,16:15,橋梁破壊箇所,demolished bridge Segamat–Labis,company,halt,bicycle,40 min halt at demolished bridge,1474,high
+C14110584800,1942-01-22,二十時,20:00,18:30,道側ゴム林,rubber estate by road N of Labis,company,halt,bicycle,Supper; dep 20:45,1474,high
+C14110584800,1942-01-22,二十一時,21:00,19:30,「ラビス」,Labis,company,arrived,bicycle,Entered Labis; bivouac in houses; day's march ~42.6 km[?] no stragglers; motor force still held at bridge,1474-1475,high
+C14110584800,1942-01-23,七時,07:00,05:30,「ラビス」,Labis,company (65 men) + Colours,held,,Formed up; colour-guard platoon now also on bicycles,1478,high
+C14110584800,1942-01-23,〇七四〇,07:40,06:10,「ラビス」,Labis,company,moved,bicycle,Left Labis toward Paloh,1478,high
+C14110584800,1942-01-23,〇八四〇,08:40,07:10,道標88,milestone 88 (S of Labis),company,halt,bicycle,Long halt ~1 h,1478,high
+C14110584800,1942-01-23,〇九三〇,09:30,08:00,道標88 → 「ベコック」,milestone 88 → Bekok (by-road east through rubber),company,moved,bicycle,Turned off trunk road onto hill track through rubber; at Bekok turned south,1478,high
+C14110584800,1942-01-23,一一〇〇,11:00,09:30,ゴム林中,rubber estate S of Bekok,company,halt,bicycle,Lunch; long halt; dep 12:45 through hills (bicycles mostly pushed on climbs),1478,high
+C14110584800,1942-01-23,一五〇〇,15:00,13:30,ゴム林中,rubber estate S of Bekok,company,halt,bicycle,Rest in shade waiting for stragglers; dep 16:20,1479,high
+C14110584800,1942-01-23,十七時二十分,17:20,15:50,ゴム林内,rubber estate N of Berajin,company,halt,bicycle,Cooked supper and next breakfast; dep 18:00,1479,high
+C14110584800,1942-01-23,十八時三十分,18:30,17:00,「ベラジン」,"""Berajin"" (4 km N of Paloh)",company,arrived,bicycle,~32+ km from Labis; Colours in hilltop house; 2nd Pl double sentry on Paloh road,1479,high
+C14110584800,1942-01-24,八時,08:00,06:30,「パロー」北方四粁,Berajin (4 km N of Paloh),company + Colours,moved,bicycle,Joined march column toward Paloh,1484,high
+C14110584800,1942-01-24,〇九〇〇,09:00,07:30,「パロー」,Paloh,company,passed,bicycle,Passed Paloh; hill/rubber road; signs of heavy fighting,1484,high
+C14110584800,1942-01-24,一二〇〇,12:00,10:30,「チヤメック」,Chamek,company + Colours,halt,bicycle,Colours in hilltop house; lunch (~12 km in 4 h),1484-1485,high
+C14110584800,1942-01-24,一五〇〇,15:00,13:30,「チヤメック」→鐵道線路,Chamek → railway line toward Kluang,company,moved,bicycle,Rode bicycles along the railway track (both sides) toward Kluang,1485,high
+C14110584800,1942-01-24,一七一〇,17:10,15:40,「ニヨル」,Niyor (N of Kluang),company + Colours,arrived,bicycle,Halt in roadside rubber; front units in action ahead (Chamek–Niyor along railway),1486,high
+C14110584800,1942-01-24,二〇〇五,20:05,18:35,「ニヨル」,Niyor,company,bivouac,,Colours in house with 11-man guard (Cpl Itō); coy bivouacs in rubber,1487,high
+C14110584800,1942-01-25,〇八〇〇,08:00,06:30,「ニヨル」,Niyor,company,held,,Reveille; await order to advance; enemy shells falling in hills ahead,1487,high
+C14110584800,1942-01-25,一二〇〇,12:00,10:30,「ニヨル」,Niyor,company,halt,,Lunch; standing by,1489,high
+C14110584800,1942-01-25,十四時二十分,14:20,12:50,「ニヨル」,Niyor,company (61 men),moved,bicycle,Released as Colour Company; ordered back to I Bn; hurried by bicycle toward Bn HQ,1489,high
+C14110584800,1942-01-25,,(c.15:00),(c.13:30),道路上 (ニヨル南方約三粁),road ~3 km S of Niyor toward Kluang,company,moved,foot,Under shellfire: bicycles left at roadside with 2-man guard; continue on foot in light order,1489,med (time inferred)
+C14110584800,1942-01-25,,,,「ジヤングル」,jungle SW of road NW of Kluang,company,moved,foot,~3 km further; left rubber track and entered jungle to join I Bn's flanking move,1489,high
+C14110584800,1942-01-25,,,,大隊本部 (ジヤングル内),jungle/swamp SW of road NW of Kluang,company,arrived,foot,~2 km through scrub and knee-deep swamp; joined Bn HQ; halt,1490,high
+C14110584800,1942-01-25,一八四五,18:45,17:15,ジヤングル→ゴム林,jungle → rubber NW of Kluang,company (complete),moved,foot,Silent approach march on enemy position,1490,high
+C14110584800,1942-01-25,十九時四十分,19:40,18:10,敵砲兵陣地,enemy artillery position NW of Kluang,company,arrived,foot,Reached enemy gun position already abandoned (enemy driven off by friendly troops on the road),1490,high
+C14110584800,1942-01-26,〇〇〇〇,00:00,22:30 (25th),「ニヨル」–「クルワン」道路上,Niyor–Kluang road,company (I Bn column behind 2 Coy),moved,bicycle,Night bicycle march in the dark,1491,high
+C14110584800,1942-01-26,,(c.00:30),(c.23:00 25th),道側,~1 km on,company,halt,,Long halt; men doze in clothes wet from swamp,1491,med
+C14110584800,1942-01-26,〇八〇〇,08:00,06:30,間道→本道,by-road → main road W of Kluang,company,moved,bicycle,Moved off; breakfast at roadside 08:20 then south,1496,high
+C14110584800,1942-01-26,〇九二〇,09:20,07:50,「クルアン」南方三粁,3 km S of Kluang (roadside rubber),company,halt,bicycle,Long halt until evening; heavy gunfire close ahead,1496,high
+C14110584800,1942-01-26,十七時,17:00,15:30,「クルアン」南方三粁,3 km S of Kluang,company (2nd Pl as Bn point),moved,bicycle,Under Bn order 102; 2nd Pl point 100 m ahead of Bn HQ,1496,high
+C14110584800,1942-01-26,一七一〇,17:10,15:40,「メンキボール」,Mengkibol (S of Kluang),company,halt,,Dispersed in rubber; dug trenches; bivouac; friendly field guns firing from hill ahead,1496-1497,high
+C14110584800,1942-01-27,〇八〇〇,08:00,06:30,「メンキボール」,Mengkibol,company,held,,Waiting all morning; fighting ahead not progressing,1497,high
+C14110584800,1942-01-27,一四四〇,14:40,13:10,「メンキボール」,Mengkibol,company (I Bn column),moved,bicycle,Order to advance toward Rengam,1497,high
+C14110584800,1942-01-27,一六二〇,16:20,14:50,「レンガム」西北方約三粁,~3 km NW of Rengam,company,halt,bicycle,Bn order 104 received on the march,1497,high
+C14110584800,1942-01-27,一六三五,16:35,15:05,「レンガム」西北方約三粁,~3 km NW of Rengam,company (Bn advance party + MG pl + No.6 wireless),moved,bicycle,Company order issued; pursuit toward Layang Layang with 2 Pl as point,1502,high
+C14110584800,1942-01-27,,,,「レンガム」,Rengam,company,passed,bicycle/foot,3 km on entered Rengam; point (2 Pl) dismounts and advances on foot through roadside rubber; main body 100 m behind; 2 POW taken at S edge,1503,high
+C14110584800,1942-01-27,,,,「レンガム」南方一粁ノ無名部落十字路,crossroads 1 km S of Rengam,company,passed,bicycle,Questioning natives; many forks and hill tracks; no enemy,1503,high
+C14110584800,1942-01-27,,,,「レンガム」東南四、六粁ノ三叉路,road junction ~4.6 km SE of Rengam,company,moved,bicycle,New order: occupy height 252 (1.5 km on); bicycles dumped after 1 km; continue on foot,1503,high
+C14110584800,1942-01-27,二十一時二十分,21:20,19:50,二五二高地,height 252 (~5.5–6 km SE of Rengam),company (on foot),arrived,foot,Night approach 500 m; height found empty; occupied; supper,1506,high
+C14110584800,1942-01-27,二十二時,22:00,20:30,二五二高地,height 252,2nd Pl,moved,foot,2 Pl sent to occupy height 243 further on,1506,high
+C14110584800,1942-01-27,二十四時,24:00,22:30,二五二高地麓三叉路,road junction at foot of height 252,company,halt,,Rejoined Bn HQ; advance-party role handed to 4 Coy; MG pl and wireless released,1506,high
+C14110584800,1942-01-28,,,,二四三高地下,foot of height 243,company + Bn HQ,moved,bicycle,Collected 2 Pl (sent back to Rengam for its bicycles); main body follows 4 Coy toward Layang Layang on narrow rubber-estate track,1507,high
+C14110584800,1942-01-28,四時三十分,04:30,03:00,道路一側,track SE of Rengam toward Layang Layang,company,halt,bicycle,Night march on narrow rubber-estate defile (pushing and riding bicycles); dozed at roadside,1510,high
+C14110584800,1942-01-28,〇六四〇,06:40,05:10,道路一側,track SE of Rengam,company,moved,bicycle,Bn order 106; left at once behind Bn HQ,1510,high
+C14110584800,1942-01-28,八時四十五分,08:45,07:15,「ラヤンラヤン」西北方約二粁,~2 km NW of Layang Layang,company,halt,bicycle,Breakfast; prepared lunch and supper; stood by,1510,high
+C14110584800,1942-01-28,,,,「ラヤンラヤン」,Layang Layang,company (−2 Pl),arrived,bicycle,~1 km; posted 3 Pl by railway below artillery hill N of town; main body + 1 Pl 500 m S by road; covering artillery,1510-1511,high
+C14110584800,1942-01-28,二〇〇〇,20:00,18:30,「ラヤンラヤン」,Layang Layang,company,held,,11-man close guard sent to artillery position; Bn to Okabe unit; bicycles to be left; advance on foot hereafter,1511,high
+C14110584800,1942-01-28,(dusk),,,「ラヤンラヤン」,Layang Layang,I Bn (−3 Coy),moved,foot,Bn follows Okabe unit south toward Kulai on foot,1518,high
+C14110584800,1942-01-28,(evening),,,「ラヤンラヤン」道路上警戒位置,road security position E of Layang Layang,company,bivouac,,Stays covering artillery until it displaces; cooked in houses; 3 Pl bivouacs at its post. Text ends.,1518,high
+C14110584900,1942-01-29,一七〇〇,17:00,15:30,「ラヤンラヤン」,Layang Layang (Johore),company,task_ended,,Artillery escort task ends as guns move off; sentries withdrawn; prepare to advance,1519,high
+C14110584900,1942-01-29,二〇時三十分,20:30,19:00,「ラヤンラヤン」,Layang Layang,company,departed,foot,Night march on foot toward Kulai to catch up with I Bn (bicycles had been sent to rear),1522,high
+C14110584900,1942-01-29,,,,本道右折 ゴム園内ノ間道,~6 km S of Layang Layang: off main road into rubber-estate track,company,moving,foot,Turned right off main road after ~6 km; followed Bn road markers in darkness; no firing heard,1522,high
+C14110584900,1942-01-30,五時,05:00,03:30,ゴム園,rubber estate S of jungle (between Layang Layang and Sedenak),company,halted,foot,After all-night march through jungle swamp; 3-hour long halt,1523,high
+C14110584900,1942-01-30,〇八〇〇,08:00,06:30,ゴム園,rubber estate N of Sedenak,company,departed,foot,Breakfast then off toward Kulai; reached good estate road,1523,high
+C14110584900,1942-01-30,一一三〇,11:30,10:00,「セデナック」,Sedenak,company,arrived,foot,Caught up with I Bn; took tail of Bn column; pursued along railway toward Kulai,1523,high
+C14110584900,1942-01-30,一三〇〇,13:00,11:30,「セデナック」東南方約三粁 線路側ゴム林,~3 km SE of Sedenak by railway,company,halted,foot,Cooked lunch and prepared supper,1523,high
+C14110584900,1942-01-30,一四〇〇,14:00,12:30,「セデナック」東南方約三粁,~3 km SE of Sedenak,company,departed,foot,Follows Bn HQ along railway; 2nd Pl 100 m ahead of Bn HQ,1523-1524,high
+C14110584900,1942-01-30,一六一〇,16:10,14:40,鐵道道標四四九,railway mile post 449 (~6 km SE of Sedenak),company,halted,foot,Shelled from ahead after ~3 km; moved 1 km E of line under cover; waited as Bn main body while 2/4 Coys pursued; bivouac in rubber; day's march >19 km since Layang Layang,1524,high
+C14110584900,1942-01-31,六時三十分,06:30,05:00,ゴム園,rubber estate ~6.5 km SE of Sedenak,company,departed,foot,Along railway or road east of it following 2nd Coy markers,1525,high
+C14110584900,1942-01-31,九時,09:00,07:30,「クライ」東南端,SE edge of Kulai,company,arrived,foot,Linked up with bicycle units on main road; Bn returned from Okabe[?] force to regiment; breakfast,1525,high
+C14110584900,1942-01-31,十四時二十五分,14:25,12:55,「クライ」,Kulai,company,departed,foot,Left front line of Kawamura force; through rubber east of railway; three-axis advance south,1525,high
+C14110584900,1942-01-31,十七時,17:00,15:30,「セナイ」,Senai,company,arrived,foot,>9 km from Kulai; Bn turns 90 deg and heads NE on hill tracks to outflank,1529,high
+C14110584900,1942-01-31,二〇四〇,20:40,19:10,「セナイ」東北方四粁ノ高地,high ground ~4 km NE of Senai,company,bivouac,foot,Bivouac by platoons in houses; company responsible for E and N security,1529,high
+C14110585000,1942-02-01,七時,07:00,05:30,「セナイ」東方四粁高地,high ground 4 km E of Senai,company,reveille,,Reveille and breakfast; Bn order 125 received at 03:00,1538,high
+C14110585000,1942-02-01,七時五十分,07:50,06:20,本道上,main road 4 km E of Senai,company,departed,foot,Formed up in Bn column and began foot march toward Johore Bahru (Tebrau[?] railway sector); winding hill tracks,1538,high
+C14110585000,1942-02-01,九時,09:00,07:30,「セナイ」東方約八粁,about 8 km E of Senai,company,enemy_contact_heard,foot,Heavy rifle fire heard to rear (7th Coy fighting stragglers),1538,high
+C14110585000,1942-02-01,九時三十分,09:30,08:00,「セナイ」東方約八粁,about 8 km E of Senai,company,turned_back,foot,Company order: turn about to help 7th Coy round up ~300 stragglers near Chi Mei school; map shows company on Johore Bahru road at 09:40,"1538, 1546",high
+C14110585000,1942-02-01,,09:40-11:00,08:10-09:30,「セナイ」東方約七粁附近,about 7 km E of Senai,company,attack,foot,Envelopment of stragglers; 217 Indian troops surrendered without firing (sketch 1546),"1539, 1546",high
+C14110585000,1942-02-01,十一時四十五分,11:45,10:15,「デブラエステート」,"""Debra"" (prob. Tebrau) Estate",I Bn main body,arrived,foot,Bn main body reaches estate and joins Regt main body; company escorts prisoners there,1540,med
+C14110585000,1942-02-01,十四時四十分,14:40,13:10,大隊本部,Bn HQ (Tebrau[?] Estate),company,arrived,foot,Hands over prisoners to Bn HQ; lunch,1540,high
+C14110585000,1942-02-01,十五時,15:00,13:30,大隊本部,Bn HQ,company (light order),departed,foot,Turned back ~8 km to surrender site to collect captured arms,1540,high
+C14110585000,1942-02-01,十八時,18:00,16:30,投降場所,surrender site ~7 km E of Senai,company,departed,foot,Return march after loading captured arms on 1 lorry; heavy squall,1540-1541,high
+C14110585000,1942-02-01,二十時三十分,20:30,19:00,大隊本部,Bn HQ,company,arrived,foot,Back at Bn HQ; seized material handed over,1541,high
+C14110585000,1942-02-01,二十一時二十五分,21:25,19:55,同所,Bn HQ position,company,departed,foot,Forced night march to catch up with Bn main body (left 21:00 for Johore Bahru),1541,high
+C14110585000,1942-02-02,零時四十分,00:40,23:10,護謨林内ノ道路上,road in rubber estate,company,arrived,foot,Caught up with Bn main body; 2 h+ wait while lorry with captured arms passed demolished road,1547-1548,high
+C14110585000,1942-02-02,二時四十分,02:40,01:10,同所,rubber estate,company,departed,foot,All-night march continued,1548,high
+C14110585000,1942-02-02,四時三十分,04:30,03:00,「ジョホールバール」道標(五),Johore Bahru road-marker 5,company,arrived,foot,Came out of rubber onto main road; billeting party sent ahead,1548,high
+C14110585000,1942-02-02,五時四十分,05:40,04:10,「ジョホールバール」東北方六粁附近,about 6 km NE of Johore Bahru,company,bivouac,,Open bivouac; rear security for Bn (sketch 1551),"1548, 1551",high
+C14110585000,1942-02-02,十五時,15:00,13:30,道路上,road 6 km NE of Johore Bahru,company,departed,foot,Moved in Bn column to new regimental assembly area (order 127),1549,high
+C14110585000,1942-02-02,十八時三十分,18:30,17:00,道標(七)附近,near Johore milestone 7 (east side),company,arrived,foot,Billeted by platoons (sketch 1552),"1549-1550, 1552",high
+C14110585000,1942-02-03,,,,「ジョホール」里標(七)東側,E side of Johore milestone 7,company,halt,,Halt; PT; kit fetched from Layang Layang; preparations for Singapore; COs briefed 19:00,"1550, 1559",high
+C14110585000,1942-02-04,,,,「ジョホール」里標七東側,E side of Johore milestone 7,company,halt,,Halt; PT; 5 liaison bicycles issued; kit inspection; men rejoin,1560-1562,high
+C14110585000,1942-02-05,四時五十分,04:50,03:20,「マユ」[マラユ]河「ダンガ」河中間地區,between Melayu and Danga rivers (Johore shore),company commander,recce,motor,Coy commanders with Bn CO by car to reconnoitre enemy shore; back 17:30 (sketch 1563),1562-1563,high
+C14110585000,1942-02-06,,,,「ジョホール」里標七東側,E side of Johore milestone 7,company,halt,,"Final preparations: ammunition, light order, 5 days ration A + 2 days ration B",1565,high
+C14110585000,1942-02-07,八時三十分,08:30,07:00,「ジョホール」里標(七),Johore milestone 7,company,departed,foot,Foot march in Bn column toward crossing point; air concealment drill,1566-1567,high
+C14110585000,1942-02-07,十三時,13:00,11:30,護謨林中,rubber estate (lunch halt),company,departed,foot,After lunch moved S through rubber,1567,high
+C14110585000,1942-02-07,十四時三十分,14:30,13:00,「ジョホールバール」西方約四粁ノ渡河點附近,"crossing point ~4 km W of Johore Bahru (S of height 45, between Melayu and Danga rivers)",company,arrived,foot,"Strait 500 m ahead; dispersed and dug in under rubber, right rear of Bn HQ (sketch 1570)","1567, 1570",high
+C14110585000,1942-02-08,二十三時,23:00,21:30,護謨林,rubber estate assembly area,company (82),departed,foot,Moved through jungle swamp on night markers to No. 3 embarkation point,1578,high
+C14110585000,1942-02-09,零時三十分,00:30,23:00,河口,"creek mouth / embarkation point, Johore shore",company,arrived,foot,At water; III Bn landed ~00:00; returning boats arrive from 00:20,1579,high
+C14110585000,1942-02-09,,,,「ジョホール」水道,Johore Strait (~1600 m),company,crossing,boat,"Motor boats under heavy fire; hulls holed, one engine fire; boats stop ~30 m out, men jump into water","1579, 1583",high
+C14110585000,1942-02-09,二時五分,02:05,00:35,「シンガポール」島北西岸,"NW coast of Singapore island (W of Kranji, landing E-most per sketch)",company,landing,boat,"All ashore without loss, at wrong point; 2nd Pl (other boat) landed 02:30","1583-1584, 1580",high
+C14110585000,1942-02-09,,,,陸岸ニ沿ヒ右ヘ五百米,500 m right along shore,company,moved,foot,Moved along shore under concentrated shelling to find Bn HQ,1583,high
+C14110585000,1942-02-09,三時十分,03:10,01:40,大隊集結地,Bn assembly point inland of landing,company,joined,foot,Joined Bn main body,1584,high
+C14110585000,1942-02-09,三時三十分,03:30,02:00,護謨林,"rubber, Singapore NW",company (point coy),advanced,foot,Bn moves S; company as point company searching through rubber under heavy shelling,1584,high
+C14110585000,1942-02-09,七時,07:00,05:30,護謨林,"rubber, Singapore NW",I Bn,departed,foot,Ordered to catch up with Regt main body,1584,high
+C14110585000,1942-02-09,八時,08:00,06:30,本道上,main road (toward Tengah[?]),company (point),joined,foot,Joined regimental column ahead of Regt HQ behind III Bn; III Bn in action ahead; company dug in in hollow right of road,1584-1585,high
+C14110585000,1942-02-09,,11:40-,10:10-,大隊本部附近,near Bn HQ,I Bn,advanced,foot,Bn becomes left forward Bn of Regt; 4th Coy point; company with Bn main body through rubber toward Sungei Buloh,1585-1586,high
+C14110585000,1942-02-09,十九時四十分,19:40,18:10,「クランジ」河支流北側標高六五對岸,"opposite height 65, N side of a Kranji River tributary",company,halt,foot,Supper from ration B; picquet to W; officer patrol to right; stream too deep for floats,1586,high
+C14110585100,1942-02-09,,,,渡河点南方二粁 「スンゲイブロー」方面,~2 km S of crossing point toward Sungei Buloh (NW Singapore island),company,bivouac,foot,Bn billet and all-round security for night 9/10 Feb (sketch 1591); 3 Coy security sector west; officer patrol (2Lt Takahigashi) sent south down main road,1589-1591,med
+C14110585100,1942-02-10,七時,07:00,05:30,九〇高地附近,near Hill 90 (Singapore island; Tengah area),company,received_order,,Received 大作命第一二四號,1592,high
+C14110585100,1942-02-10,八時,08:00,06:30,九〇高地附近,near Hill 90,company,departed,foot,Joined Bn column behind Bn HQ; reached main road after ~2 km; rain blackened by oil-tank smoke,1592,high
+C14110585100,1942-02-10,九時三十分,09:30,08:00,護謨林中ノ間道,rubber track ~3 km from Hill 90 (left off main road at a junction),company,arrived,foot,Caught up with regimental main body after ~2 km on main road + 1 km on track; breakfast from ration B,1593,high
+C14110585100,1942-02-10,十一時四十分,11:40,10:10,護謨林,rubber estate (Tengah area),company,halted,foot,Halted under shellfire ahead; deployed and dug in; 12:30-14:30 long halt; cooked to next breakfast in houses to rear,1593,high
+C14110585100,1942-02-10,十六時,16:00,14:30,同所,same rubber estate,company,departed,foot,Point company of I Bn (order 125) toward high ground ~1 km SE of Hill 90; passed Tengah airfield,1593-1594,high
+C14110585100,1942-02-10,十九時,19:00,17:30,一二六高地,Hill 126,company,arrived,foot,Supper in rubber; enemy position N of milestone 12; enemy look-outs on Hill 180 ~2 km NE,1594,high
+C14110585100,1942-02-10,二十時三十分,20:30,19:00,一二六高地,Hill 126,company,departed,foot,Night move following road markers to left rear of III Bn,1594,high
+C14110585100,1942-02-10,二十一時〇五分,21:05,19:35,一五六高地東北側水流附近,stream on NE side of Hill 156,company,arrived,foot,Arrived after 35 min night move,1594,high
+C14110585100,1942-02-10,,,,本道上,main road NE of Hill 156 (toward Bukit Panjang),company,moving,foot,III Bn's crossing of 'Pandayan' (Sungei Pandan) river delayed as engineers had not arrived; company followed III Bn ~3 km on main road then turned left into rubber; marched all night in dark,1595,high
+C14110585100,1942-02-11,四時三十分,04:30,03:00,「パンジヤン」村,Bukit Panjang village,company,arrived,foot,Entered village; as Bn advance party continued along main road toward racecourse with Noji section as point 100 m ahead,1595,high
+C14110585100,1942-02-11,七時,07:00,05:30,十字路,crossroads beyond Bukit Panjang (toward racecourse),company,moving,foot,Turned left at crossroads; fired on by stragglers 50 m on; 2 prisoners; 4th Coy took over as advance party; company follows Bn main body,1604,high
+C14110585100,1942-02-11,八時四十分,08:40,07:10,鐵道線路上,railway line beside Bukit Timah road,company,moving,foot,Advanced along railway; after 1 km 4th Coy engaged; company shelled from high ground right of road; took cover in hollow,1604,high
+C14110585100,1942-02-11,,,,一三五高地西側道路上,road W side of Hill 135,company,halted,foot,Turned back (wrong road); concentrated; lunch from ration B,1605,high
+C14110585100,1942-02-11,十二時三十分,12:30,11:00,一三五高地西側,W side of Hill 135 (~3 km SE of Bukit Panjang),company,departed,foot,Point company again behind III Bn through rubber tracks; fired on from hills by beaten enemy,1605,high
+C14110585100,1942-02-11,十八時,18:00,16:30,護謨林,rubber estate toward racecourse,company,moving,foot,III Bn engaged ahead; supper from ration B on the move,1605,high
+C14110585100,1942-02-11,二十時,20:00,18:30,競馬場東方[sic]約四粁,motor road N-S ~4 km from racecourse,company,moving,foot,Bn advance party under order 127,1605,med
+C14110585100,1942-02-11,二十一時,21:00,19:30,競馬場西方約一粁 一三〇高地南側三叉路,junction S of Hill 130 ~1 km W of racecourse,company,arrived,foot,Point company with MG platoon attached; separated from III Bn and moved on its right; 2 km by night with noise discipline,1610,high
+C14110585100,1942-02-11,二十二時三十分,22:30,21:00,一三〇高地,Hill 130 ~1 km W of racecourse,company,bivouac,foot,Outposts: 6-man security patrol N side of hill; 3-man recce forward; HQ + 1 Pl at foot; 2 and 3 Pl deployed N side,1610,high
+C14110585100,1942-02-12,,,,標高一三〇高地,Hill 130 ~1 km W of racecourse (Bukit Timah),company,attacked,foot,Attacked and took Hill 130 after ~2 h (from ~02:00 through dawn); then patrolled forward,1611-1612,high
+C14110585100,1942-02-12,三時,03:00,01:30,一三〇高地,Hill 130,company,received_order,,Received 大作命第一二八號,1613,high
+C14110585100,1942-02-12,八時三十分,08:30,07:00,一三〇高地,Hill 130 (facing golf course),company,received_order,,Received 大作命第一二九號; MG Coy main body on company right,1614,high
+C14110585100,1942-02-13,八時,08:00,06:30,標高一三〇高地北側 大隊本部附近,near Bn HQ N side of Hill 130,company,halted,foot,Came down from hill; dug in near Bn HQ and waited while II Bn passed through,1632,high
+C14110585100,1942-02-13,十八時,18:00,16:30,標高一三〇高地北側,N side of Hill 130,company,received_order,,Received 大作命第一三一號; ready to move by 20:00,1634,high
+C14110585100,1942-02-13,二十時,20:00,18:30,標高一三〇高地北側,N side of Hill 130,company,waiting,foot,Ready to move by 20:00 as part of Bn reserve behind regiment's night attack (order 131); 2Lt Yokoji[?] in command; text ends,1634-1636,high
+C14110585200,1942-02-13,二十二時三十分,22:30,21:00,(not stated; near Hill 130),Singapore island N of golf course (Bukit Timah area),company,standby,foot,Began to move but front-line fighting made no progress; remained standing by for orders,1637,med (date inferred)
+C14110585200,1942-02-14,,,,於三〇[?]高地北側,N side of Hill 130[?] (Bukit Timah / golf course area),company,holding,foot,Completed trenches after breakfast; 4-man lookout post on Hill 130 from 09:00,1637,high
+C14110585200,1942-02-14,二十時三十五分,20:35,19:05,道路上,road near Hill 130,company,departed,foot,Fell in on road under Lt Kaneko and followed Bn HQ (大作命第一三二號),1638,high
+C14110585200,1942-02-14,二十一時,21:00,19:30,「ゴルフ」場一角,corner of golf course (Island/Bukit Timah golf course area),company,arrived,foot,Reached corner of golf course; dug in and waited,1638,high
+C14110585200,1942-02-14,二十三時,23:00,21:30,「ゴルフ」場一角,corner of golf course,company,departed,foot,Advanced behind Bn HQ following night route markers; occasional enemy shells; no losses,1638,high
+C14110585200,1942-02-15,,,,一四〇高地東側,E side of Hill 140 (golf course / Bukit Timah area),company,holding,foot,Under Lt Kaneko waiting on E side of Hill 140; 5-man contact/recce party to Bn HQ; heavy enemy shelling from start of attack,1643,high
+C14110585200,1942-02-15,四時三十分,04:30,03:00,一二五高地,Hill 125 (S of MacRitchie Reservoir),battalion,advancing,foot,Bn advanced toward Hill 125; company moved first to Hill 125 where unit waiting on SW side,1644,med
+C14110585200,1942-02-15,七時四十分,07:40,06:10,道路一側ノ護謨林中,rubber beside road,company,halted,foot,Short halt at first light; concentrated shellfire; 2 wounded,1644,high
+C14110585200,1942-02-15,九時,09:00,07:30,大隊本部ノ位置,Bn HQ position,company,arrived,foot,Caught up with Bn HQ with 2 wounded; received 大作命第一三三號,1644,high
+C14110585200,1942-02-15,,,,貯水池右側ニ沿ヒ道路,road along right side of (MacRitchie) reservoir,company,advancing,foot,Bn reserve behind Bn HQ; 4th Coy advance party; occasional shells in rubber,1644,high
+C14110585200,1942-02-15,十時二十分,10:20,08:50,西部一〇〇高地,western Hill 100,battalion,captured,foot,Bn took western Hill 100 without loss; 1st Pl fired on routed enemy from hilltop,1644-1645,high
+C14110585200,1942-02-15,十一時四十五分,11:45,10:15,本道上前方ノ高地,high ground ahead on main road (Thomson Rd?),company,deployed,foot,Bn moved right from Hill 100; 2nd & 4th Coys front line; company deployed behind astride main road and dug in,1645,high
+C14110585200,1942-02-15,十八時四十分,18:40,17:10,白壁ノ高地,white-walled hill in front of Bn,battalion,enemy_surrendered,foot,Enemy raised white flag on white-walled hill in front of Bn attack frontage,1647,high
+C14110585200,1942-02-15,二十時,20:00,18:30,道路上,road below western Hill 100,company,holding,foot,Under 大作命第一三五號 concentrated on road; platoons assembled on right side; all-night watch; outpost 50 m behind tank group,1648,high
+C14110585200,1942-02-16,八時,08:00,06:30,西部一〇〇高地下道路上,road below western Hill 100,company,holding,foot,No incident overnight; firing ceased entirely; outpost withdrawn at light; company waits on right of tank group,1650,high
+C14110585200,1942-02-16,十八時二十分,18:20,16:50,道路左側ノ高地下,below high ground on left of road ~500 m ahead,company,moved,foot,Formed up ready to move and shifted ~500 m forward; bivouacked in the open there,1669-1670,high
+C14110585200,1942-02-17,八時四十分,08:40,07:10,一〇〇高地下,below Hill 100,company,departed,foot,Formed up on road and left with 1st Coy (same task) under 大作命第一三八號 for the Police Depot,1670,high
+C14110585200,1942-02-17,十時,10:00,08:30,「ポリスデポー」,Police Depot (Thomson Road),company,arrived,foot,Under Kobayashi unit of Okabe force (41st Inf); dispersed by platoons collecting abandoned vehicles then weapons and ammunition; from 13:00 using local houses,1679,high
+C14110585200,1942-02-18,十時,10:00,08:30,「ポリスデポー」,Police Depot (Thomson Road),company,garrison,foot,24-man collecting team searched houses and ditches for hidden weapons and ammunition; Lt Matsushima returned 13:40 and resumed command,1681,high
+C14110585200,1942-02-19,十一時三十分,11:30,10:00,一三〇高地,Hill 130 (battlefield of ~12-13 Feb),company detachment (27),detached,vehicle,Cpl Ito + 26 by two lorries to cremate buried dead and erect grave markers; CO + 2 followed at 14:20; company remains at Police Depot,1685,high
+C14110585300,1942-02-19,,,,「ポリスデポー」,"Police Depot (Thomson Rd, Singapore)",company,halted,,In billets; attached to Kobayashi Bn (41st Inf); org table as of 19 Feb: 56 present. Date of entry inferred; place from 20 Feb header,1687-1694,med
+C14110585300,1942-02-19,十六時〇五分,16:05,14:35,「ポリスデポー」,Police Depot (Singapore),detachment (Cpl Itō + 27),arrived,,Cpl Itō and 27 men rejoin the company without incident,1688,high
+C14110585300,1942-02-20,九時四十五分,09:45,08:15,第一中隊宿舎,1st Coy billet (Police Depot area),company (58),moved,foot,Company commander + 58 to battalion medical inspection,1694,high
+C14110585300,1942-02-20,十一時五十分,11:50,10:20,「ラッフル」大學,"Raffles College, Singapore",detachment (2Lt Yokoji + 8),moved,,Party represents company at 25th Army memorial service; back 17:30,1695-1696,high
+C14110585300,1942-02-20,,,,「ポリスデポー」,Police Depot (Singapore),company,halted,,Strength 58; remainder parades at 15:30 facing ceremony site,1694-1696,high
+C14110585300,1942-02-21,,,,競馬場廣場,"Race course (Singapore Turf Club, Bukit Timah)",detachment (2Lt Yokoji + 33),moved,,Party attends 5th Div joint memorial service at 15:00 via I Bn HQ,"1687,1697",high
+C14110585300,1942-02-21,,,,「ポリスデポー」,Police Depot (Singapore),company,halted,,Bicycles left at Rengam (29 Jan) rejoin by lorry; strength 59,1697-1698,high
+C14110585300,1942-02-22,,,,「ポリスデポー」,Police Depot (Singapore),company,halted,,Weapons and clothing maintenance; strength 59,1698-1700,high
+C14110585300,1942-02-23,十三時,13:00,11:30,昭南市内,Syonan (Singapore) city,detachment (2Lt Yokoji + 48),moved,foot,Armed sightseeing tour with Chinese guide; visit 106 L of C Hospital,1701,high
+C14110585300,1942-02-23,十八時,18:00,16:30,「ポリスデポー」,Police Depot (Singapore),detachment (2Lt Yokoji + 48),arrived,,All return from city tour; company released from Kobayashi Bn back to I Bn,1701-1702,high
+C14110585300,1942-02-24,十一時四十五分,11:45,10:15,「ポリスデポー」,Police Depot (Singapore),company (57),departed,bicycle,Formed up on road; cycled to Bn HQ at race course,1703,high
+C14110585300,1942-02-24,十二時四十五分,12:45,11:15,競馬場,"Race course (Bukit Timah, Singapore)",company (2Lt Yokoji + 54),departed,bicycle,Joined I Bn march order (大作命140); CO Lt Matsushima by lorry (wound unhealed),1703,high
+C14110585300,1942-02-24,十九時,19:00,17:30,「シンパンレンガム」,Simpang Renggam (Johore),company,arrived,bicycle,Long march on scorching paved road; no stragglers; billeted in houses; ~75-80 km,1709,high (place reading med)
+C14110585300,1942-02-25,八時,08:00,06:30,「シンパンレンガム」,Simpang Renggam,company (2Lt Yokoji + 55),departed,bicycle,In Bn march order; Cpl Harada + 2 at tail repair bicycles / collect stragglers,1709,high
+C14110585300,1942-02-25,十二時〇五分,12:05,10:35,護謨林中,rubber estate on road (Simpang Renggam-Labis),company,halted,bicycle,"Long halt, lunch",1710,high
+C14110585300,1942-02-25,十三時,13:00,11:30,同所,rubber estate on road,company,departed,bicycle,Many stragglers; men with broken bicycles picked up by lorries,1710,high
+C14110585300,1942-02-25,十八時五十分,18:50,17:20,「ラビス」,Labis (Johore),company (2Lt Yokoji + 17),arrived,bicycle,Only 18 arrive by bicycle; rest by lorry; repair party (Harada + 3) arrives 20:20; ~60-65 km,1710,high
+C14110585300,1942-02-26,八時,08:00,06:30,「ラビス」,Labis,company (2Lt Yokoji + 54),departed,bicycle,In Bn march order toward Malacca,1723,high
+C14110585300,1942-02-26,十二時〇五分,12:05,10:35,「セガマット」,Segamat,company,halted,bicycle,"Long halt, lunch",1723,high
+C14110585300,1942-02-26,十四時二十分,14:20,12:50,「ゲマス」,Gemas,company,arrived,bicycle,"30-min halt then on toward Malacca; hilly road, no stragglers except bicycle breakdowns",1723,high
+C14110585300,1942-02-26,十六時二十分,16:20,14:50,護謨林中,rubber estate (Gemas-Gemencheh road),company,halted,bicycle,Violent squall; shelter till it clears; left 17:00,1724,high
+C14110585300,1942-02-26,,,,「ゲメンチ」,Gemencheh (Negri Sembilan),company,halted,bicycle,Reached soon after 17:00; 大作命145: Bn to Malacca by lorry; company in 2nd lift; supper cooked while waiting,1724,high (place reading med)
+C14110585300,1942-02-26,二十二時十分,22:10,20:40,「ゲメンチ」,Gemencheh,company,departed,lorry,4 lorries; bicycles loaded,1724,high
+C14110585300,1942-02-26,二十四時,24:00,22:30,「マラッカ」大學,"Malacca (billet in ""Malacca University"", prob. a school)",company,arrived,lorry,Arrived without incident; billeted as guided by billeting party; strength 59,1730,high
+C14110585300,1942-02-27,,,,「マラッカ」,Malacca,company,halted,,"Garrison and ""purification"" area under 大作命146; bicycle maintenance; strength 64",1730-1733,high
+C14110585300,1942-02-28,,,,「マラッカ」,Malacca,company,halted,,Weapons maintenance; Bn CO inspects billet 15:30; strength 66,1733-1735,high

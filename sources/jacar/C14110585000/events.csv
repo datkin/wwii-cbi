@@ -1,0 +1,48 @@
+date,time,place,type,detail_en,quantities,page,conf
+1942-02-01,09:00,~8 km E of Senai,enemy_observed,Heavy rifle fire heard to rear: 7th Coy engaging enemy stragglers near Chi Mei school (order 126: ~600; company order: ~300),~300-600 enemy stragglers,"1538, 1544",high
+1942-02-01,09:40-11:00,~7 km E of Senai (Chi Mei school area),surrender,"Company turned back, 1st/3rd Pl deployed on enemy left flank, 2nd Pl enveloped from left rear; firing forbidden except emergency; enemy showed white flag and surrendered without fighting; all Indian troops; said white troops had fled to Singapore and 1,400-1,500 more stragglers in area","217 prisoners (8 officers, 209 NCOs/men); sketch shows enemy groups ~300 and ~800","1539-1540, 1546-1547",high
+1942-02-01,,~7 km E of Senai,capture,Captured weapons collected from thicket at surrender site and taken back by 1 lorry,"rifles 175; LMG 22; automatic rifles 12; grenade-discharger 1; ammunition ""a great deal""","1540, 1547",high
+1942-02-01,,~7 km E of Senai,casualty,Enemy dead left on field; no Japanese casualties recorded,enemy dead 3; own nil,1547,high
+1942-02-01,,~7 km E of Senai,ammunition,Ammunition expended by company in the day,rifle 127 rds; hand grenade 1,1547,high
+1942-02-01,18:00-20:30,surrender site - Bn HQ,rest_fatigue,"Return in violent squall, soaked; then forced night march from 21:25 to catch Bn despite no rest all day; 1 man unable to march sent by Bn-gun lorry",1 man evacuated by lorry,1541,high
+1942-02-01,,,casualty,Daily strength,company 79 all ranks,1547,high
+1942-02-02,00:40-02:40,rubber estate road NE of Johore Bahru,bridge_destroyed,Road demolished; over 2 h to get lorry with captured weapons past,~2 h delay,1548,high
+1942-02-02,15:00-18:30,road NE of Johore Bahru,air_attack,Constant friendly aircraft heading to bomb Singapore; fierce enemy AA fire heard; black smoke over Singapore (not an attack on company),,1549,high
+1942-02-02,,NE of Johore Bahru,rest_fatigue,"Days of foot marching far more tiring than cycling, but morale high with Singapore near",,1549,high
+1942-02-02,,,casualty,Daily strength,company 79,1550,high
+1942-02-03,,Johore milestone 7,supply,"Kit left on bicycles at Layang Layang collected via Bn HQ (2 men, returned 23:00)",,"1550, 1560",high
+1942-02-03,,Johore milestone 7,casualty,Daily strength (1 injured man rejoins from lorry party),company 80,1560,high
+1942-02-04,,Johore milestone 7,supply,20 men collect kit brought from Layang Layang; 5 bicycles received for liaison and distributed to platoons,5 bicycles,1560-1561,high
+1942-02-04,,Johore milestone 7,shelled,Friendly artillery shelling Singapore island heavily (Japanese preparatory bombardment),,1561,high
+1942-02-04,,Johore milestone 7,casualty,"2 men rejoin from hospital (Ningpo 4th Field Hosp, Shanghai 1st Army Hosp; discharged Nov/Dec 1941). Daily strength",company 82,1561-1562,high
+1942-02-05,04:50-17:30,between Melayu and Danga rivers,enemy_observed,Company commander joins Bn CO recce of enemy shore: strait ~1650 m wide; concertina wire along shore; trenches under construction since 14:00 3 Feb and from morning 4 Feb; OP and possible HQ on ridge; positions well camouflaged,strait 1650 m; ridge 80 m,1562-1563,high
+1942-02-05,17:00,Johore milestone 7,ammunition,Ammunition replenished from Bn HQ before attack on Singapore,,1562,high
+1942-02-05,,Johore milestone 7,rest_fatigue,"8 fever cases during 4-day halt, attributed to foot marching since Layang Layang",8 sick (fever),"1562, 1564",high
+1942-02-05,,Johore milestone 7,casualty,Rejoined: 1 wounded at Alor Star 13 Dec (discharged 24 Jan) and 2 bicycle guards from Layang Layang. Daily strength,company 85,1564,high
+1942-02-06,,Johore milestone 7,ration,Rations prepared for crossing: carried ration A for 5 days and ration B for 2 days; personal kit bundled by platoon to fight in light order; ammunition replenished,5 days ration A + 2 days ration B,1565,high
+1942-02-06,,Johore milestone 7,casualty,"1 man rejoins from hospital (Kulim, 19 Dec - 25 Jan). Daily strength",company 86,1565-1566,high
+1942-02-07,08:30,Johore milestone 7,casualty,4 men hospitalised with malaria on departure,4 malaria,1566,high
+1942-02-07,14:30,crossing point ~4 km W of Johore Bahru,rest_fatigue,"Concealed in rubber 500 m from strait; platoons dispersed and dug standing-fire pits; cooking only in houses, smoke hidden",,"1567, 1573-1574",high
+1942-02-07,14:20-19:40,crossing point,ammunition,Fatigue party (12) carried ammunition up from rear; ration party (7) collected rations; both back 19:40,12 + 7 men,1567-1568,high
+1942-02-07,,Johore Strait,enemy_observed,"Singapore 1-1.5 km across strait still burning; Japanese artillery fires continuously; enemy answers only with AA fire at aircraft, otherwise feeble",,1568,high
+1942-02-07,21:00-23:00,Johore Strait,shelled,Intense artillery exchange from ~21:00; LMG and rifle fire near river mouth; died down when moon rose ~23:00,,1568-1569,high
+1942-02-07,,crossing point,casualty,Daily strength,company 82,1569,high
+1942-02-08,10:00,crossing point,supply,20 men with cutting tools clear path through jungle to embarkation point,20 men,1569,high
+1942-02-08,11:00-15:00,crossing point,ration,"Cooking times fixed to hide smoke: 11-12 lunch+supper, 14-15 next day breakfast+lunch; rounds officer checks fires and noise",,"1569, 1578",high
+1942-02-08,dawn-evening,Johore Strait,shelled,"Japanese artillery bombards far shore from dawn, heavier in afternoon; smoke darkens the sky over Singapore",,"1569, 1578",high
+1942-02-08,23:00,crossing point,river_crossing,Company (82) leaves rubber for No. 3 embarkation point through jungle swamp on night markers; III Bn already embarked under deafening assault-support fire,82 all ranks,1578,high
+1942-02-09,00:00,Singapore NW coast,landing,III Bn (first wave of regiment) apparently landed ~00:00; blue hanging-star signal flares; enemy automatic weapons still firing; strays reach N bank,,1579,high
+1942-02-09,00:20-00:30,Johore shore,river_crossing,Boats returning from first landing arrive one by one from 00:20; company at water 00:30; embarks (2nd Pl in another boat),,1579,high
+1942-02-09,~01:30-02:05,Johore Strait,contact,"Violent fire from enemy shore during crossing: boat sides holed and plugged with kit; one boat engine hit and set on fire, extinguished while under way",crossing ~1600 m,"1579, 1583, 1580",high
+1942-02-09,02:05,Singapore NW coast,landing,Boats stop ~30 m from shore; men jump into water under fire and reach shore; no casualties; wrong landing point (left of assigned); jungle ahead,"company landed, 0 casualties",1583,high
+1942-02-09,02:30,Singapore NW coast,landing,2nd Pl (Takahigashi) landed separately without loss and reached Bn assembly point,,1584,high
+1942-02-09,02:05-03:10,Singapore NW coast,shelled,Enemy shells concentrated on landing area while company moved 500 m along shore to find Bn HQ; no losses,500 m lateral move,1583-1584,high
+1942-02-09,03:30-07:00,rubber S of landing,shelled,"Company as point company advances S through rubber; enemy shelling ever heavier, shells falling all round",,1584,high
+1942-02-09,08:00,main road,contact,III Bn engaged ahead; company dug in in hollow right of road and ate breakfast,,1584-1585,high
+1942-02-09,10:50,Bn assembly area,casualty,Heavy shelling of Bn assembly area; company itself no loss but Pte 1st Cl Okamoto Hanji (company man on Bn mortar duty) killed by shell splinter,1 KIA,1585,high
+1942-02-09,11:40,main road,shelled,Concentrated enemy fire grows fiercer; Regt HQ moves into rubber left of road,,1585,high
+1942-02-09,11:40-19:40,toward Sungei Buloh,shelled,Advance as left forward Bn; no enemy seen but shells fall continuously on line of advance,,1586,high
+1942-02-09,19:40,"Kranji River tributary, opposite height 65",ration,Supper from carried ration B,,1586,high
+1942-02-09,night,Kranji River northern tributary,river_crossing,4th Coy reports tributary swollen and deep; crossing with floats seems difficult; night passed waiting,,1586,high
+1942-02-09,,Singapore NW,casualty,Daily strength,company 82,1586,high
+1942-02-08,,crossing point,casualty,"Strength return at landing (organisation table): roll 145, present 82, absent 63 (39 in hospital); HQ 12, 1st Pl 23, 2nd Pl 22, 3rd Pl 25; ~17 of present on detached duties",145 / 82 / 39 hosp,1581-1582,high
