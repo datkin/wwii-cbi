@@ -72,6 +72,12 @@ work → manifestation → item, reduced to two levels. Different editions or pr
     (e.g. 14 JACAR sub-item PDFs make one witness of one report) and adds the witnesses that have no URL (screenshots, photos, uploads).
   - A user screenshot is recorded with the work and pages it shows (`covers`), and what it was taken from if known.
     Example: `kirby_app10_user.webp`, a user image of the fold-out facing p.512, used because the archive.org witness lacks the full fold-out.
+- **Conventions for joining the tables** (enforced by `tools/check_works.py`):
+  - a registry row belongs to a witness if its `url` equals the witness `url`, or its `local_path` lies under the witness `local_path` (a directory ending in `/`, or a `;` list),
+    or the witness `note` carries `reg:<source>|<item>` (for registry rows that have no url);
+  - `item_dirs` lists `<collection>/<item>` directories under `sources/`, `;`-separated, and every such directory is named by some work;
+  - `awm52:` ids use the whole control symbol after "AWM52 " (one work per item, e.g. `awm52:8/3/30/7`); `item_dirs` is the unit directory;
+  - catalogued-but-unread records (TNA, NAS, blocked pages) are works with a witness whose `quality` says `not read`.
 - **Citations name the work and its own pagination** (printed page, archive frame, sheet), never the PDF page number of a particular witness. A page that was read
   from a non-default witness is marked in the transcript header: `## p.512 (fold-out) [witness: kirby_app10_user]`.
 - **Page concordance:** where a witness's file pages differ from the work's pagination, `page_map.csv` carries both (`pdf_page` and `page`/`frame`) for
@@ -261,6 +267,7 @@ python3 map/campaign/build_state.py                           # campaign.json
 python3 analysis/stands/analyse.py
 python3 search/build_index.py && python3 search/make_reports.py
 python3 -I tools/build_url_registry.py
+python3 -I tools/check_works.py                              # works/witnesses vs registry and item dirs
 node map/campaign/test_time_sync.js                           # map QA
 cp map/campaign/{campaign,sentences}.json map/campaign/dist/  # then refresh the artifact if it is shared
 ```
@@ -284,5 +291,4 @@ cp map/campaign/{campaign,sentences}.json map/campaign/dist/  # then refresh the
 - **`search/ja_units.py`:** it must call `Resolver` rather than hold its own table (in progress, 2026-12-19).
 - **The gazetteer has no spot heights yet** (review items 41–42). The 1:25,000 Singapore sheet comes first.
 - **`map/campaign/gazetteer.csv` vs `places.csv`:** the former is frozen and must not be extended.
-- `sources/works.csv` and `sources/witnesses.csv` are new as of 2026-12-19; they are first populated from the registry, the catalogues and the item READMEs.
 - Transcript headers don't yet mark which witness a page was read from. Add the mark when a page is re-read.
