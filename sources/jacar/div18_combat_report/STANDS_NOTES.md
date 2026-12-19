@@ -1,5 +1,7 @@
 # Proposed changes to `analysis/stands/stands.csv` from the 18th Division outline (JACAR C14110723400 to C14110724100)
 
+**Status: APPLIED 2026-12-19** to `analysis/stands/stands.csv` (v0.33): S01, S18-S21, S31, S34, S43, S44 and S47 applied (S47 attack time read as 10:00 26 Jan, after the coded end; S44 J_114INF added, J_56INF not: in reserve); Endau candidate not added (no British unit identified); no strength rows; see `analysis/stands/CHANGELOG_jacar_div18_combat_report.md`.
+
 These are proposals only. Times are Malayan [Tokyo]. Citations are `jacar:<ref>@<frame>`.
 
 Priority:

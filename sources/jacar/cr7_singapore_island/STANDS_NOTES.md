@@ -1,5 +1,7 @@
 # Proposed changes to `analysis/stands/stands.csv` from I/4 Gds combat report No. 7 (JACAR C14110711800 to C14110713100)
 
+**Status: APPLIED 2026-12-19** to `analysis/stands/stands.csv` and `units/strength_manual.csv` (v0.34): S36, S42, S45, S49 and S53 changes applied (Bidadari break-off time and captures corrected from the transcript; S53 `att_units` J_GDSINFGP only; S49 `att_men_lo` 3200 kept); Hill 168 candidate not added (no British unit identified); the boundary conflict left for the user; only the stated 577 strength row written (derived 482 and 552 not); see `analysis/stands/CHANGELOG_jacar_cr7_singapore_island.md`.
+
 These are proposals only. stands.csv has **not** been edited. Citations are `jacar:<ref>@<frame>`. Each item is **field: current → proposed**, followed
 by the evidence.
 
