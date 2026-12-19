@@ -1,0 +1,305 @@
+ref,pdf_page,frame,date,type,legibility,summary_en
+C14110628900,1,0550,,cover,typeset,[thumb] Defence Institute (防衛研修所戦史室) file cover/label for the 42nd Indep. MT Bn 1st Coy action reports
+C14110628900,2,0551,,provenance,black,[thumb] Black masked page (archive provenance/restriction slip)
+C14110629000,1,0552,1942-01-01/31,cover,typeset+stamp,"Cover read: 行動詳報 第三号 (Action Report no.3), Indep. MT Bn 42, 1st Company, 1-31 Jan 1942; 'CAPTURED AT HUMBOLT 3 May 44' stamp"
+C14110629000,2,0553,,contents,handwritten fair,"Contents read: 1 行動経過ノ概要; 2 気象及地形; 3 行動日誌; 4 附録 (其一 運行表, 其二 輸送状況一覧表, 其三 中隊長及部隊行動概見表, 其四 行動車輛及燃料消費統計表); attached to 別冊 1st Platoon report"
+C14110629000,3,0554,1942-01-08/30,narrative,handwritten fair,"Summary read: coy at Bangkok Railway-station camp, supports 15th Army transport by rail; air raid on Bangkok 8 Jan; 24th rail-move plan; 26th No.23 order; 28th Jaiya->Taiping by road, arrives Taiping 30 Jan"
+C14110629000,4,0555,,narrative,handwritten fair,"Weather and terrain read: Bangkok dry, 33C day max; Bangkok-Taiping roads paved, good for vehicles; arrival Taiping 30 Jan; coy billets in factory, air-camouflaged"
+C14110629000,5,0556,,narrative,handwritten fair,[thumb] Diary opening / 1 Jan entries
+C14110629000,6,0557,,table,typeset ruled,[thumb] Ruled table (vehicle/personnel state?) not read
+C14110629000,7,0558,1942-01-03,diary,handwritten fair,"Read: 3 Jan Bangkok station camp; Order No.17: coy helps 15th Army and other units' transport; attachment shows run plan (別紙 運行計画) for 1st-2nd Coy between Bangkok/Banpong/Borneo-depot, ammunition 300 rounds to Banpong station"
+C14110629000,8,0559,1942-01,diary,handwritten fair,[thumb] Daily diary entry (行動日誌)
+C14110629000,9,0560,1942-01,diary,handwritten fair,[thumb] Daily diary entry (行動日誌)
+C14110629000,10,0561,1942-01,diary,handwritten fair,[thumb] Daily diary entry (行動日誌)
+C14110629000,11,0562,1942-01,diary,handwritten fair,[thumb] Daily diary entry (行動日誌)
+C14110629000,12,0563,1942-01,diary,handwritten fair,[thumb] Daily diary entry (行動日誌)
+C14110629000,13,0564,1942-01,diary,handwritten fair,[thumb] Daily diary entry (行動日誌)
+C14110629000,14,0565,1942-01,diary,handwritten fair,[thumb] Daily diary entry (行動日誌)
+C14110629000,15,0566,1942-01,diary,handwritten fair,[thumb] Daily diary entry (行動日誌)
+C14110629000,16,0567,1942-01,diary,handwritten fair,[thumb] Daily diary entry (行動日誌)
+C14110629000,17,0568,1942-01,diary,handwritten fair,[thumb] Daily diary entry (行動日誌)
+C14110629000,18,0569,1942-01,diary,handwritten fair,[thumb] Daily diary entry (行動日誌)
+C14110629000,19,0570,1942-01,diary,handwritten fair,[thumb] Daily diary entry (行動日誌)
+C14110629000,20,0571,1942-01,diary,handwritten fair,[thumb] Daily diary entry (行動日誌)
+C14110629000,21,0572,1942-01,diary,handwritten fair,[thumb] Daily diary entry (行動日誌)
+C14110629000,22,0573,1942-01,diary,handwritten fair,[thumb] Daily diary entry (行動日誌)
+C14110629000,23,0574,1942-01,diary,handwritten fair,[thumb] Daily diary entry (行動日誌)
+C14110629000,24,0575,1942-01,diary,handwritten fair,[thumb] Daily diary entry (行動日誌)
+C14110629000,25,0576,1942-01,diary,handwritten fair,[thumb] Daily diary entry (行動日誌)
+C14110629000,26,0577,1942-01,diary,handwritten fair,[thumb] Daily diary entry (行動日誌)
+C14110629000,27,0578,1942-01,diary,handwritten fair,[thumb] Daily diary entry (行動日誌)
+C14110629000,28,0579,1942-01,diary,handwritten fair,[thumb] Daily diary entry (行動日誌)
+C14110629000,29,0580,1942-01,diary,handwritten fair,[thumb] Daily diary entry (行動日誌)
+C14110629000,30,0581,,other,typeset,[thumb] Closing seal/end-of-diary page
+C14110629000,31,0582,,table,typeset ruled map-chart,"[thumb] 附録其一 運行表 (run chart, 1st coy) - time/distance chart with zigzag lines"
+C14110629000,32,0583,,table,typeset ruled,[thumb] run chart (2nd coy?) 
+C14110629000,33,0584,,table,typeset ruled,[thumb] run chart with diagonal move lines
+C14110629000,34,0585,,table,typeset ruled A3,"[thumb] 附録其二? 輸送状況一覧表 dense numeric table, narrow columns"
+C14110629000,35,0586,,table,typeset ruled,[thumb] 附録其三 中隊長及部隊行動概見表 (coy commander and unit action summary table)
+C14110629000,36,0587,,table,typeset ruled,[thumb] 其三 continuation
+C14110629000,37,0588,,table,typeset ruled,[thumb] 其三 continuation
+C14110629000,38,0589,,table,typeset ruled,[thumb] 其三/其四 continuation
+C14110629000,39,0590,,table,typeset ruled,[thumb] 其四 行動車輛及燃料消費統計表? dense table (vehicle and fuel statistics)
+C14110629100,1,0591,1942-01-01/31,title,typeset,Title read-ish: 別冊 第一小隊行動詳報 (1st Platoon action report) 1-31 Jan 1942
+C14110629100,2,0592,,contents,typeset,"Contents: 1 行動経過概要 2 気象及地形 3 行動日誌 4 附録 (運行表, 輸送状況一覧表, 小隊長及部隊行動概見表)"
+C14110629100,3,0593,,narrative,handwritten fair,[thumb] Summary of platoon actions (Jan)
+C14110629100,4,0594,,narrative,handwritten fair,[thumb] Summary cont.
+C14110629100,5,0595,,narrative,handwritten fair,[thumb] Weather/terrain / start of diary
+C14110629100,6,0596,,narrative,handwritten fair,[thumb] Diary / summary
+C14110629100,7,0597,,narrative,handwritten fair,[thumb] Diary / summary
+C14110629100,8,0598,1942-01,diary,typeset,"[thumb] Daily entry for Yamamoto (山本) platoon: order, route, and block 応役車輛数/応役人員数/積載総屯数/輸送延距離/所要燃料"
+C14110629100,9,0599,1942-01,diary,typeset,"[thumb] Daily entry for Yamamoto (山本) platoon: order, route, and block 応役車輛数/応役人員数/積載総屯数/輸送延距離/所要燃料"
+C14110629100,10,0600,1942-01,diary,typeset,"[thumb] Daily entry for Yamamoto (山本) platoon: order, route, and block 応役車輛数/応役人員数/積載総屯数/輸送延距離/所要燃料"
+C14110629100,11,0601,1942-01,diary,typeset,"[thumb] Daily entry for Yamamoto (山本) platoon: order, route, and block 応役車輛数/応役人員数/積載総屯数/輸送延距離/所要燃料"
+C14110629100,12,0602,1942-01,diary,typeset,"[thumb] Daily entry for Yamamoto (山本) platoon: order, route, and block 応役車輛数/応役人員数/積載総屯数/輸送延距離/所要燃料"
+C14110629100,13,0603,1942-01,diary,typeset,"[thumb] Daily entry for Yamamoto (山本) platoon: order, route, and block 応役車輛数/応役人員数/積載総屯数/輸送延距離/所要燃料"
+C14110629100,14,0604,1942-01-08,diary,typeset,"Read: order 32 received 7 Jan 2200; Sungei Patani 23rd Field Ordnance depot -> Taiping ammo depot; 445 boxes ammunition; block: vehicles 10-11, 22 men, 15 t, 2,800 veh-km, 7,280 litres"
+C14110629100,15,0605,1942-01,diary,typeset,"[thumb] Daily entry for Yamamoto (山本) platoon: order, route, and block 応役車輛数/応役人員数/積載総屯数/輸送延距離/所要燃料"
+C14110629100,16,0606,1942-01,diary,typeset,"[thumb] Daily entry for Yamamoto (山本) platoon: order, route, and block 応役車輛数/応役人員数/積載総屯数/輸送延距離/所要燃料"
+C14110629100,17,0607,1942-01,diary,typeset,"[thumb] Daily entry for Yamamoto (山本) platoon: order, route, and block 応役車輛数/応役人員数/積載総屯数/輸送延距離/所要燃料"
+C14110629100,18,0608,1942-01,diary,typeset,"[thumb] Daily entry for Yamamoto (山本) platoon: order, route, and block 応役車輛数/応役人員数/積載総屯数/輸送延距離/所要燃料"
+C14110629100,19,0609,1942-01,diary,typeset,"[thumb] Daily entry for Yamamoto (山本) platoon: order, route, and block 応役車輛数/応役人員数/積載総屯数/輸送延距離/所要燃料"
+C14110629100,20,0610,1942-01-13,diary,typeset,Read: order of 12 Jan 1800 Taiping: 6 trucks Ipoh sanatorium sick -> 93rd LoC hospital Sungei Patani; return with stores from Sungei Patani field depot
+C14110629100,21,0611,1942-01,diary,typeset,"[thumb] Daily entry for Yamamoto (山本) platoon: order, route, and block 応役車輛数/応役人員数/積載総屯数/輸送延距離/所要燃料"
+C14110629100,22,0612,1942-01,diary,typeset,"[thumb] Daily entry for Yamamoto (山本) platoon: order, route, and block 応役車輛数/応役人員数/積載総屯数/輸送延距離/所要燃料"
+C14110629100,23,0613,1942-01,diary,typeset,"[thumb] Daily entry for Yamamoto (山本) platoon: order, route, and block 応役車輛数/応役人員数/積載総屯数/輸送延距離/所要燃料"
+C14110629100,24,0614,1942-01,diary,typeset,"[thumb] Daily entry for Yamamoto (山本) platoon: order, route, and block 応役車輛数/応役人員数/積載総屯数/輸送延距離/所要燃料"
+C14110629100,25,0615,1942-01,diary,typeset,"[thumb] Daily entry for Yamamoto (山本) platoon: order, route, and block 応役車輛数/応役人員数/積載総屯数/輸送延距離/所要燃料"
+C14110629100,26,0616,1942-01,diary,typeset,"[thumb] Daily entry for Yamamoto (山本) platoon: order, route, and block 応役車輛数/応役人員数/積載総屯数/輸送延距離/所要燃料"
+C14110629100,27,0617,1942-01,diary,typeset,"[thumb] Daily entry for Yamamoto (山本) platoon: order, route, and block 応役車輛数/応役人員数/積載総屯数/輸送延距離/所要燃料"
+C14110629100,28,0618,1942-01,diary,typeset,"[thumb] Daily entry for Yamamoto (山本) platoon: order, route, and block 応役車輛数/応役人員数/積載総屯数/輸送延距離/所要燃料"
+C14110629100,29,0619,1942-01,diary,typeset,"[thumb] Daily entry for Yamamoto (山本) platoon: order, route, and block 応役車輛数/応役人員数/積載総屯数/輸送延距離/所要燃料"
+C14110629100,30,0620,1942-01,diary,typeset,"[thumb] Daily entry for Yamamoto (山本) platoon: order, route, and block 応役車輛数/応役人員数/積載総屯数/輸送延距離/所要燃料"
+C14110629100,31,0621,1942-01,diary,typeset,"[thumb] Daily entry for Yamamoto (山本) platoon: order, route, and block 応役車輛数/応役人員数/積載総屯数/輸送延距離/所要燃料"
+C14110629100,32,0622,1942-01,diary,typeset,"[thumb] Daily entry for Yamamoto (山本) platoon: order, route, and block 応役車輛数/応役人員数/積載総屯数/輸送延距離/所要燃料"
+C14110629100,33,0623,1942-01,diary,typeset,"[thumb] Daily entry for Yamamoto (山本) platoon: order, route, and block 応役車輛数/応役人員数/積載総屯数/輸送延距離/所要燃料"
+C14110629100,34,0624,1942-01,diary,typeset,"[thumb] Daily entry for Yamamoto (山本) platoon: order, route, and block 応役車輛数/応役人員数/積載総屯数/輸送延距離/所要燃料"
+C14110629100,35,0625,1942-01,diary,typeset,"[thumb] Daily entry for Yamamoto (山本) platoon: order, route, and block 応役車輛数/応役人員数/積載総屯数/輸送延距離/所要燃料"
+C14110629100,36,0626,1942-01,diary,typeset,"[thumb] Daily entry for Yamamoto (山本) platoon: order, route, and block 応役車輛数/応役人員数/積載総屯数/輸送延距離/所要燃料"
+C14110629100,37,0627,1942-01,diary,typeset,"[thumb] Daily entry for Yamamoto (山本) platoon: order, route, and block 応役車輛数/応役人員数/積載総屯数/輸送延距離/所要燃料"
+C14110629100,38,0628,1942-01-27,diary,typeset,"Read: 27 Jan (Tue) 9 trucks, 20 men, 14 t, 2,520 veh-km, 6,555 litres; heavy-oil drums Sungei Patani->Taiping field MT depot; 6 trucks detached to field MT depot for Taiping-Sungei Patani stores run"
+C14110629100,39,0629,1942-01,diary,typeset,"[thumb] Daily entry for Yamamoto (山本) platoon: order, route, and block 応役車輛数/応役人員数/積載総屯数/輸送延距離/所要燃料"
+C14110629100,40,0630,1942-01,diary,typeset,"[thumb] Daily entry for Yamamoto (山本) platoon: order, route, and block 応役車輛数/応役人員数/積載総屯数/輸送延距離/所要燃料"
+C14110629100,41,0631,1942-01,diary,typeset,"[thumb] Daily entry for Yamamoto (山本) platoon: order, route, and block 応役車輛数/応役人員数/積載総屯数/輸送延距離/所要燃料"
+C14110629100,42,0632,1942-01,diary,typeset,"[thumb] Daily entry for Yamamoto (山本) platoon: order, route, and block 応役車輛数/応役人員数/積載総屯数/輸送延距離/所要燃料"
+C14110629100,43,0633,1942-01,diary,typeset,"[thumb] Daily entry for Yamamoto (山本) platoon: order, route, and block 応役車輛数/応役人員数/積載総屯数/輸送延距離/所要燃料"
+C14110629100,44,0634,1942-01,diary,typeset,"[thumb] Daily entry for Yamamoto (山本) platoon: order, route, and block 応役車輛数/応役人員数/積載総屯数/輸送延距離/所要燃料"
+C14110629100,45,0635,,other,typeset,[thumb] End seal page
+C14110629100,46,0636,,table,typeset,[thumb] 附録 運行表 chart (platoon run chart)
+C14110629100,47,0637,,table,typeset,[thumb] 運行表 chart zigzag shuttle lines
+C14110629100,48,0638,,table,typeset,[thumb] 運行表 chart
+C14110629100,49,0639,,other,typeset,"[thumb] Archive split-photography target (A3 split, 輸送状況一覧表)"
+C14110629100,50,0640,,table,typeset A3 part,[thumb] 輸送状況一覧表 dense A3 numeric (part 1)
+C14110629100,51,0640,,table,typeset A3 part,[thumb] 輸送状況一覧表 (part 2)
+C14110629100,52,0641,,table,typeset A3 part,[thumb] 輸送状況一覧表 (part 3)
+C14110629100,53,0642,,table,typeset ruled,[thumb] 小隊長及部隊行動概見表 (platoon commander/unit action summary)
+C14110629100,54,0643,,table,typeset ruled,[thumb] 小隊長及部隊行動概見表 (platoon commander/unit action summary)
+C14110629100,55,0644,,table,typeset ruled,[thumb] 小隊長及部隊行動概見表 (platoon commander/unit action summary)
+C14110629100,56,0645,,table,typeset ruled,[thumb] 小隊長及部隊行動概見表 (platoon commander/unit action summary)
+C14110629100,57,0646,,table,typeset ruled,[thumb] 小隊長及部隊行動概見表 (platoon commander/unit action summary)
+C14110629200,1,0647,1942-02-01/28,cover,typeset+stamp,"Cover read: 行動詳報 第四号, 1-28 Feb 1942, Indep. MT Bn 42 1st Coy; CAPTURED AT HUMBOLT stamp"
+C14110629200,2,0648,,contents,typeset,[thumb] Contents (structure as no.3)
+C14110629200,3,0649,1942-02,narrative,handwritten partly illegible,"Read: opening summary of Feb; coy detachment (留守?)/rail transport lines; text partly garbled by scan/handwriting, not usable at thumb"
+C14110629200,4,0650,1942-02,narrative,typed,[thumb] Summary/weather/terrain
+C14110629200,5,0651,1942-02,narrative,typed,[thumb] Summary/weather/terrain
+C14110629200,6,0652,1942-02,narrative,typed,[thumb] Summary/weather/terrain
+C14110629200,7,0653,1942-02,narrative,typed,[thumb] Summary/weather/terrain
+C14110629200,8,0654,1942-02,diary,typed dense,[thumb] Daily entry (行動日誌) Feb 1942
+C14110629200,9,0655,1942-02,diary,typed dense,[thumb] Daily entry (行動日誌) Feb 1942
+C14110629200,10,0656,1942-02,diary,typed dense,[thumb] Daily entry (行動日誌) Feb 1942
+C14110629200,11,0657,1942-02,diary,typed dense,[thumb] Daily entry (行動日誌) Feb 1942
+C14110629200,12,0658,1942-02,diary,typed dense,[thumb] Daily entry (行動日誌) Feb 1942
+C14110629200,13,0659,1942-02,diary,typed dense,[thumb] Daily entry (行動日誌) Feb 1942
+C14110629200,14,0660,1942-02,diary,typed dense,[thumb] Daily entry (行動日誌) Feb 1942
+C14110629200,15,0661,1942-02,diary,typed dense,[thumb] Daily entry (行動日誌) Feb 1942
+C14110629200,16,0662,1942-02,diary,typed dense,[thumb] Daily entry (行動日誌) Feb 1942
+C14110629200,17,0663,1942-02,diary,typed dense,[thumb] Daily entry (行動日誌) Feb 1942
+C14110629200,18,0664,1942-02,diary,typed dense,[thumb] Daily entry (行動日誌) Feb 1942
+C14110629200,19,0665,1942-02,diary,typed dense,[thumb] Daily entry (行動日誌) Feb 1942
+C14110629200,20,0666,1942-02,diary,typed dense,[thumb] Daily entry (行動日誌) Feb 1942
+C14110629200,21,0667,1942-02,diary,typed dense,[thumb] Daily entry (行動日誌) Feb 1942
+C14110629200,22,0668,1942-02,diary,typed dense,[thumb] Daily entry (行動日誌) Feb 1942
+C14110629200,23,0669,1942-02,diary,typed dense,[thumb] Daily entry (行動日誌) Feb 1942
+C14110629200,24,0670,1942-02,diary,typed dense,[thumb] Daily entry (行動日誌) Feb 1942
+C14110629200,25,0671,1942-02,diary,typed dense,[thumb] Daily entry (行動日誌) Feb 1942
+C14110629200,26,0672,1942-02,diary,typed dense,[thumb] Daily entry (行動日誌) Feb 1942
+C14110629200,27,0673,1942-02,diary,typed dense,[thumb] Daily entry (行動日誌) Feb 1942
+C14110629200,28,0674,1942-02,diary,typed dense,[thumb] Daily entry (行動日誌) Feb 1942
+C14110629200,29,0675,1942-02,diary,typed dense,[thumb] Daily entry (行動日誌) Feb 1942
+C14110629200,30,0676,1942-02,diary,typed dense,[thumb] Daily entry (行動日誌) Feb 1942
+C14110629200,31,0677,1942-02,diary,typed dense,[thumb] Daily entry (行動日誌) Feb 1942
+C14110629200,32,0678,1942-02,diary,typed dense,[thumb] Daily entry (行動日誌) Feb 1942
+C14110629200,33,0679,1942-02,diary,typed dense,[thumb] Daily entry (行動日誌) Feb 1942
+C14110629200,34,0680,1942-02,diary,typed dense,[thumb] Daily entry (行動日誌) Feb 1942
+C14110629200,35,0681,1942-02,diary,typed dense,[thumb] Daily entry (行動日誌) Feb 1942
+C14110629200,36,0682,1942-02,diary,typed dense,[thumb] Daily entry (行動日誌) Feb 1942
+C14110629200,37,0683,1942-02,diary,typed dense,[thumb] Daily entry (行動日誌) Feb 1942
+C14110629200,38,0684,1942-02,diary,typed dense,[thumb] Daily entry (行動日誌) Feb 1942
+C14110629200,39,0685,1942-02,diary,typed dense,[thumb] Daily entry (行動日誌) Feb 1942
+C14110629200,40,0686,1942-02,diary,typed dense,[thumb] Daily entry (行動日誌) Feb 1942
+C14110629200,41,0687,1942-02,diary,typed dense,[thumb] Daily entry (行動日誌) Feb 1942
+C14110629200,42,0688,1942-02,diary,typed dense,[thumb] Daily entry (行動日誌) Feb 1942
+C14110629200,43,0689,1942-02,diary,typed dense,[thumb] Daily entry (行動日誌) Feb 1942
+C14110629200,44,0690,1942-02,diary,typed dense,[thumb] Daily entry (行動日誌) Feb 1942
+C14110629200,45,0691,1942-02,diary,typed dense,[thumb] Daily entry (行動日誌) Feb 1942
+C14110629200,46,0692,1942-02,diary,typed dense,[thumb] Daily entry (行動日誌) Feb 1942
+C14110629200,47,0693,1942-02,diary,typed dense,[thumb] Daily entry (行動日誌) Feb 1942
+C14110629200,48,0694,1942-02,diary,typed dense,[thumb] Daily entry (行動日誌) Feb 1942
+C14110629200,49,0695,1942-02,diary,typed dense,[thumb] Daily entry (行動日誌) Feb 1942
+C14110629200,50,0696,1942-02,diary,typed dense,[thumb] Daily entry (行動日誌) Feb 1942
+C14110629300,1,0697,1942-02,diary,typed dense,[thumb] Daily entry Feb 1942
+C14110629300,2,0698,1942-02,diary,typed dense,[thumb] Daily entry Feb 1942 (table inset)
+C14110629300,3,0699,1942-02,diary,typed dense,[thumb] Daily entry Feb 1942
+C14110629300,4,0700,1942-02,diary,typed dense,[thumb] Daily entry Feb 1942
+C14110629300,5,0701,1942-02,diary,typed dense,[thumb] Daily entry Feb 1942
+C14110629300,6,0702,1942-02,diary,typed dense,[thumb] Daily entry Feb 1942 (table inset)
+C14110629300,7,0703,1942-02,diary,typed dense,[thumb] Daily entry Feb 1942
+C14110629300,8,0704,1942-02,diary,typed dense,[thumb] Daily entry Feb 1942
+C14110629300,9,0705,1942-02,diary,typed dense,[thumb] Daily entry Feb 1942
+C14110629300,10,0706,1942-02,diary,typed dense,[thumb] Daily entry Feb 1942
+C14110629300,11,0707,1942-02,diary,typed dense,[thumb] Daily entry Feb 1942
+C14110629300,12,0708,1942-02,diary,typed dense,[thumb] Daily entry Feb 1942
+C14110629300,13,0709,1942-02,diary,typed dense,[thumb] Daily entry Feb 1942
+C14110629300,14,0710,1942-02,diary,typed dense,[thumb] Daily entry Feb 1942
+C14110629300,15,0711,1942-02,diary,typed dense,[thumb] Daily entry Feb 1942 (table inset)
+C14110629300,16,0712,1942-02,diary,typed dense,[thumb] Daily entry Feb 1942
+C14110629300,17,0713,1942-02,diary,typed dense,[thumb] Daily entry Feb 1942
+C14110629300,18,0714,1942-02,diary,typed dense,[thumb] Daily entry Feb 1942
+C14110629300,19,0715,1942-02,diary,typed dense,[thumb] Daily entry Feb 1942
+C14110629300,20,0716,1942-02,diary,typed dense,[thumb] Daily entry Feb 1942
+C14110629300,21,0717,1942-02,diary,typed dense,[thumb] Daily entry Feb 1942
+C14110629300,22,0718,1942-02,diary,typed dense,[thumb] Daily entry Feb 1942
+C14110629300,23,0719,1942-02,diary,typed dense,[thumb] Daily entry Feb 1942
+C14110629300,24,0720,1942-02,diary,typed dense,[thumb] Daily entry Feb 1942
+C14110629300,25,0721,1942-02,diary,typed dense,[thumb] Daily entry Feb 1942
+C14110629300,26,0722,1942-02,diary,typed dense,[thumb] Daily entry Feb 1942
+C14110629300,27,0723,1942-02,diary,typed dense,[thumb] Daily entry Feb 1942
+C14110629300,28,0724,1942-02,other,typed dense,[thumb] End seal page of diary
+C14110629300,29,0725,,table,typeset chart,[thumb] 附録 運行表 chart
+C14110629300,30,0726,,table,typeset chart,[thumb] 附録 運行表 chart
+C14110629300,31,0727,,table,typeset chart,[thumb] 附録 運行表 chart
+C14110629300,32,,,other,typeset,[thumb] Split-photography target (輸送状況一覧表)
+C14110629300,33,,,table,typeset A3 part,[thumb] 輸送状況一覧表 dense numeric (A3 split part)
+C14110629300,34,,,table,typeset A3 part,[thumb] 輸送状況一覧表 dense numeric (A3 split part)
+C14110629300,35,,,table,typeset A3 part,[thumb] 輸送状況一覧表 dense numeric (A3 split part)
+C14110629300,36,,,table,typeset A3 part,[thumb] 輸送状況一覧表 dense numeric (A3 split part)
+C14110629300,37,0731,,table,typeset ruled,[thumb] 中隊長及部隊行動概見表
+C14110629300,38,0732,,table,typeset ruled,[thumb] 中隊長及部隊行動概見表
+C14110629300,39,0733,,table,typeset ruled,[thumb] 中隊長及部隊行動概見表
+C14110629300,40,0734,,table,typeset ruled,[thumb] 中隊長及部隊行動概見表
+C14110629300,41,0735,,table,typeset ruled,[thumb] 中隊長及部隊行動概見表
+C14110629300,42,0736,,blank,blank,[thumb] Blank/stain page
+C14110629400,1,0737,1942-02-01/28,cover,typeset+stamp,"Cover read (thumb): 陣中日誌 第五号, 1-28 Feb 1942, Indep. MT Bn 42 1st Coy (war diary proper)"
+C14110629400,2,0738,1942-02,diary,typed dense,"[thumb] 陣中日誌 daily entry (Feb 1942; Singapore guard/occupation duties, stores moves)"
+C14110629400,3,0739,1942-02,diary,typed dense,"[thumb] 陣中日誌 daily entry (Feb 1942; Singapore guard/occupation duties, stores moves)"
+C14110629400,4,0740,1942-02,diary,typed dense,"[thumb] 陣中日誌 daily entry (Feb 1942; Singapore guard/occupation duties, stores moves)"
+C14110629400,5,0741,1942-02,diary,typed dense,"[thumb] 陣中日誌 daily entry (Feb 1942; Singapore guard/occupation duties, stores moves)"
+C14110629400,6,0742,1942-02,diary,typed dense,"[thumb] 陣中日誌 daily entry (Feb 1942; Singapore guard/occupation duties, stores moves)"
+C14110629400,7,0743,1942-02,diary,typed dense,"[thumb] 陣中日誌 daily entry (Feb 1942; Singapore guard/occupation duties, stores moves)"
+C14110629400,8,0744,1942-02,diary,typed dense,"[thumb] 陣中日誌 daily entry (Feb 1942; Singapore guard/occupation duties, stores moves)"
+C14110629400,9,0745,1942-02,diary,typed dense,"[thumb] 陣中日誌 daily entry (Feb 1942; Singapore guard/occupation duties, stores moves)"
+C14110629400,10,0746,1942-02,diary,typed dense,"[thumb] 陣中日誌 daily entry (Feb 1942; Singapore guard/occupation duties, stores moves)"
+C14110629400,11,0747,1942-02,diary,typed dense,"[thumb] 陣中日誌 daily entry (Feb 1942; Singapore guard/occupation duties, stores moves)"
+C14110629400,12,0748,1942-02,diary,typed dense,"[thumb] 陣中日誌 daily entry (Feb 1942; Singapore guard/occupation duties, stores moves)"
+C14110629400,13,0749,1942-02,diary,typed dense,"[thumb] 陣中日誌 daily entry (Feb 1942; Singapore guard/occupation duties, stores moves)"
+C14110629400,14,0750,1942-02,diary,typed dense,"[thumb] 陣中日誌 daily entry (Feb 1942; Singapore guard/occupation duties, stores moves)"
+C14110629400,15,0751,1942-02,diary,typed dense,"[thumb] 陣中日誌 daily entry (Feb 1942; Singapore guard/occupation duties, stores moves)"
+C14110629400,16,0752,1942-02,diary,typed dense,"[thumb] 陣中日誌 daily entry (Feb 1942; Singapore guard/occupation duties, stores moves)"
+C14110629400,17,0753,1942-02,diary,typed dense,"[thumb] 陣中日誌 daily entry (Feb 1942; Singapore guard/occupation duties, stores moves)"
+C14110629400,18,0754,1942-02,diary,typed dense,"[thumb] 陣中日誌 daily entry (Feb 1942; Singapore guard/occupation duties, stores moves)"
+C14110629400,19,0755,1942-02,diary,typed dense,"[thumb] 陣中日誌 daily entry (Feb 1942; Singapore guard/occupation duties, stores moves)"
+C14110629400,20,0756,1942-02,diary,typed dense,"[thumb] 陣中日誌 daily entry (Feb 1942; Singapore guard/occupation duties, stores moves)"
+C14110629400,21,0757,1942-02,diary,typed dense,"[thumb] 陣中日誌 daily entry (Feb 1942; Singapore guard/occupation duties, stores moves)"
+C14110629400,22,0758,1942-02,diary,typed dense,"[thumb] 陣中日誌 daily entry (Feb 1942; Singapore guard/occupation duties, stores moves)"
+C14110629400,23,0759,1942-02,diary,typed dense,"[thumb] 陣中日誌 daily entry (Feb 1942; Singapore guard/occupation duties, stores moves)"
+C14110629400,24,0760,1942-02,diary,typed dense,"[thumb] 陣中日誌 daily entry (Feb 1942; Singapore guard/occupation duties, stores moves)"
+C14110629400,25,0761,1942-02,diary,typed dense,"[thumb] 陣中日誌 daily entry (Feb 1942; Singapore guard/occupation duties, stores moves)"
+C14110629400,26,0762,1942-02,map,typed dense,[thumb] Sketch map of a town (Singapore city?) with road net/guard posts
+C14110629400,27,0763,1942-02,diary,typed dense,"[thumb] 陣中日誌 daily entry (Feb 1942; Singapore guard/occupation duties, stores moves)"
+C14110629400,28,0764,1942-02,diary,typed dense,"[thumb] 陣中日誌 daily entry (Feb 1942; Singapore guard/occupation duties, stores moves)"
+C14110629400,29,0765,1942-02,diary,typed dense,"[thumb] 陣中日誌 daily entry (Feb 1942; Singapore guard/occupation duties, stores moves)"
+C14110629400,30,0766,1942-02,diary,typed dense,"[thumb] 陣中日誌 daily entry (Feb 1942; Singapore guard/occupation duties, stores moves)"
+C14110629400,31,0767,1942-02,diary,typed dense,"[thumb] 陣中日誌 daily entry (Feb 1942; Singapore guard/occupation duties, stores moves)"
+C14110629400,32,0768,1942-02,diary,typed dense,"[thumb] 陣中日誌 daily entry (Feb 1942; Singapore guard/occupation duties, stores moves)"
+C14110629400,33,0769,1942-02,diary,typed dense,"[thumb] 陣中日誌 daily entry (Feb 1942; Singapore guard/occupation duties, stores moves)"
+C14110629400,34,0770,1942-02,diary,typed dense,"[thumb] 陣中日誌 daily entry (Feb 1942; Singapore guard/occupation duties, stores moves)"
+C14110629400,35,0771,1942-02,table,typed dense,[thumb] Entry with ruled table/form
+C14110629400,36,0772,1942-02,table,typed dense,[thumb] Entry with ruled table/form
+C14110629400,37,0773,1942-02,diary,typed dense,"[thumb] 陣中日誌 daily entry (Feb 1942; Singapore guard/occupation duties, stores moves)"
+C14110629400,38,0774,1942-02,diary,typed dense,"[thumb] 陣中日誌 daily entry (Feb 1942; Singapore guard/occupation duties, stores moves)"
+C14110629400,39,0775,1942-02,diary,typed dense,"[thumb] 陣中日誌 daily entry (Feb 1942; Singapore guard/occupation duties, stores moves)"
+C14110629400,40,0776,1942-02,diary,typed dense,"[thumb] 陣中日誌 daily entry (Feb 1942; Singapore guard/occupation duties, stores moves)"
+C14110629400,41,0777,1942-02,table,typed dense,[thumb] Entry with ruled table/form
+C14110629400,42,0778,1942-02,diary,typed dense,"[thumb] 陣中日誌 daily entry (Feb 1942; Singapore guard/occupation duties, stores moves)"
+C14110629400,43,0779,1942-02,diary,typed dense,"[thumb] 陣中日誌 daily entry (Feb 1942; Singapore guard/occupation duties, stores moves)"
+C14110629400,44,0780,1942-02,diary,typed dense,"[thumb] 陣中日誌 daily entry (Feb 1942; Singapore guard/occupation duties, stores moves)"
+C14110629400,45,0781,1942-02,diary,typed dense,"[thumb] 陣中日誌 daily entry (Feb 1942; Singapore guard/occupation duties, stores moves)"
+C14110629400,46,0782,1942-02,diary,typed dense,"[thumb] 陣中日誌 daily entry (Feb 1942; Singapore guard/occupation duties, stores moves)"
+C14110629400,47,0783,1942-02,diary,typed dense,"[thumb] 陣中日誌 daily entry (Feb 1942; Singapore guard/occupation duties, stores moves)"
+C14110629400,48,0784,1942-02,diary,typed dense,"[thumb] 陣中日誌 daily entry (Feb 1942; Singapore guard/occupation duties, stores moves)"
+C14110629400,49,0785,1942-02,diary,typed dense,"[thumb] 陣中日誌 daily entry (Feb 1942; Singapore guard/occupation duties, stores moves)"
+C14110629400,50,0786,1942-02,diary,typed dense,"[thumb] 陣中日誌 daily entry (Feb 1942; Singapore guard/occupation duties, stores moves)"
+C14110629500,1,0787,1942-02,diary,typed dense,[thumb] 陣中日誌 daily entry (Feb 1942)
+C14110629500,2,0788,1942-02,diary,typed dense,[thumb] 陣中日誌 daily entry (Feb 1942)
+C14110629500,3,0789,1942-02,diary,typed dense,[thumb] 陣中日誌 daily entry (Feb 1942)
+C14110629500,4,0790,1942-02,table,typed dense,[thumb] Entry with ruled table (orders/strength/duty roster?)
+C14110629500,5,0791,1942-02,diary,typed dense,[thumb] 陣中日誌 daily entry (Feb 1942)
+C14110629500,6,0792,1942-02,diary,typed dense,[thumb] 陣中日誌 daily entry (Feb 1942)
+C14110629500,7,0793,1942-02,diary,typed dense,[thumb] 陣中日誌 daily entry (Feb 1942)
+C14110629500,8,0794,1942-02,diary,typed dense,[thumb] 陣中日誌 daily entry (Feb 1942)
+C14110629500,9,0795,1942-02,diary,typed dense,[thumb] 陣中日誌 daily entry (Feb 1942)
+C14110629500,10,0796,1942-02,diary,typed dense,[thumb] 陣中日誌 daily entry (Feb 1942)
+C14110629500,11,0797,1942-02,diary,typed dense,[thumb] 陣中日誌 daily entry (Feb 1942)
+C14110629500,12,0798,1942-02,diary,typed dense,[thumb] 陣中日誌 daily entry (Feb 1942)
+C14110629500,13,0799,1942-02,diary,typed dense,[thumb] 陣中日誌 daily entry (Feb 1942)
+C14110629500,14,0800,1942-02,diary,typed dense,[thumb] 陣中日誌 daily entry (Feb 1942)
+C14110629500,15,0801,1942-02,diary,typed dense,[thumb] 陣中日誌 daily entry (Feb 1942)
+C14110629500,16,0802,1942-02,diary,typed dense,[thumb] 陣中日誌 daily entry (Feb 1942)
+C14110629500,17,0803,1942-02,diary,typed dense,[thumb] 陣中日誌 daily entry (Feb 1942)
+C14110629500,18,0804,1942-02,table,typed dense,[thumb] Entry with ruled table (orders/strength/duty roster?)
+C14110629500,19,0805,1942-02,table,typed dense,[thumb] Entry with ruled table (orders/strength/duty roster?)
+C14110629500,20,0806,1942-02,table,typed dense,[thumb] Entry with ruled table (orders/strength/duty roster?)
+C14110629500,21,0807,1942-02,diary,typed dense,[thumb] 陣中日誌 daily entry (Feb 1942)
+C14110629500,22,0808,1942-02,diary,typed dense,[thumb] 陣中日誌 daily entry (Feb 1942)
+C14110629500,23,0809,1942-02,diary,typed dense,[thumb] 陣中日誌 daily entry (Feb 1942)
+C14110629500,24,0810,1942-02,table,typed dense,[thumb] Entry with ruled table (orders/strength/duty roster?)
+C14110629500,25,0811,1942-02,diary,typed dense,[thumb] 陣中日誌 daily entry (Feb 1942)
+C14110629500,26,0812,1942-02,diary,typed dense,[thumb] 陣中日誌 daily entry (Feb 1942)
+C14110629500,27,0813,1942-02,diary,typed dense,[thumb] 陣中日誌 daily entry (Feb 1942)
+C14110629500,28,0814,1942-02,diary,typed dense,[thumb] 陣中日誌 daily entry (Feb 1942)
+C14110629500,29,0815,1942-02,diary,typed dense,[thumb] 陣中日誌 daily entry (Feb 1942)
+C14110629500,30,0816,1942-02,diary,typed dense,[thumb] 陣中日誌 daily entry (Feb 1942)
+C14110629500,31,0817,1942-02,diary,typed dense,[thumb] 陣中日誌 daily entry (Feb 1942)
+C14110629500,32,0818,1942-02,diary,typed dense,[thumb] 陣中日誌 daily entry (Feb 1942)
+C14110629500,33,0819,1942-02,diary,typed dense,[thumb] 陣中日誌 daily entry (Feb 1942)
+C14110629500,34,0820,1942-02,diary,typed dense,[thumb] 陣中日誌 daily entry (Feb 1942)
+C14110629500,35,0821,1942-02,diary,typed dense,[thumb] 陣中日誌 daily entry (Feb 1942)
+C14110629500,36,0822,1942-02,diary,typed dense,[thumb] 陣中日誌 daily entry (Feb 1942)
+C14110629500,37,0823,1942-02,table,typed dense,[thumb] Entry with ruled table (orders/strength/duty roster?)
+C14110629500,38,0824,1942-02,diary,typed dense,[thumb] 陣中日誌 daily entry (Feb 1942)
+C14110629500,39,0825,1942-02,diary,typed dense,[thumb] 陣中日誌 daily entry (Feb 1942)
+C14110629500,40,0826,1942-02,diary,typed dense,[thumb] 陣中日誌 daily entry (Feb 1942)
+C14110629500,41,0827,1942-02,diary,typed dense,[thumb] 陣中日誌 daily entry (Feb 1942)
+C14110629500,42,0828,1942-02,diary,typed dense,[thumb] 陣中日誌 daily entry (Feb 1942)
+C14110629500,43,0829,1942-02,diary,typed dense,[thumb] 陣中日誌 daily entry (Feb 1942)
+C14110629500,44,0830,1942-02,diary,typed dense,[thumb] 陣中日誌 daily entry (Feb 1942)
+C14110629500,45,0831,1942-02,diary,typed dense,[thumb] 陣中日誌 daily entry (Feb 1942)
+C14110629500,46,0832,1942-02,diary,typed dense,[thumb] 陣中日誌 daily entry (Feb 1942)
+C14110629500,47,0833,1942-02,diary,typed dense,[thumb] 陣中日誌 daily entry (Feb 1942)
+C14110629500,48,0834,1942-02,diary,typed dense,[thumb] 陣中日誌 daily entry (Feb 1942)
+C14110629500,49,0835,1942-02,diary,typed dense,[thumb] 陣中日誌 daily entry (Feb 1942)
+C14110629500,50,0836,1942-02,diary,typed dense,[thumb] 陣中日誌 daily entry (Feb 1942)
+C14110629600,1,0837,1942-02,sketch,typed,[thumb] Chart with ruled grid and line (運行基準表?)
+C14110629600,2,0838,1942-02,diary,typed,[thumb] Diary page with inset table
+C14110629600,3,0839,1942-02,diary,typed,[thumb] Diary entry
+C14110629600,4,0840,1942-02,sketch,typed,[thumb] Chart with line graph
+C14110629600,5,0841,1942-02,diary,typed,[thumb] Diary with inset table
+C14110629600,6,0842,1942-02,diary,typed,"[thumb] Diary entry, end of Feb"
+C14110629600,7,0843,1942-02,diary,typed,[thumb] Diary
+C14110629600,8,0844,1942-02,diary,typed,[thumb] Diary/closing; signatures
+C14110629600,9,0845,1942-02,diary,typed,[thumb] Diary
+C14110629600,10,0846,1942-02,diary,typed,[thumb] Diary
+C14110629600,11,0847,1942-02,diary,typed,[thumb] Diary end 'ー以上'
+C14110629600,12,0848,1942-02,other,typed,[thumb] End seal
+C14110629600,13,,1942-02,blank,typed,[thumb] blank
+C14110629600,14,,1942-02,blank,typed,[thumb] blank/stain
