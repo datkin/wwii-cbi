@@ -121,7 +121,7 @@ Extra properties: `route` (e.g. `trunk`), `ms_from`, `ms_to` (milestone range, P
 ### 4.2 Railways (`railways.geojson`)
 
 Classes `double`, `single`, `light` (decauville). Segment attributes: `cutting` / `embankment` (hachured symbols on the sheet),
-`station` points in `points.geojson`. Mileposts (black numerals by the line: 167–176 on this sheet, the FMSR count from Prai)
+`station` points in `points.geojson`. Mileposts (black numerals by the line: 161–181 on this sheet, the FMSR count)
 go in `milestones.geojson` with `count: fmsr`.
 
 ### 4.3 Water (`water.geojson`)
@@ -145,7 +145,7 @@ boundaries as such; the "limit of type of cultivation" line is the nearest thing
 
 | File / `class` | Properties | Notes |
 |---|---|---|
-| `milestones` `ms` | `count` (`perak` = trunk road from Ipoh, `fmsr` = railway mileposts), `ms` (number), `road_id` | **The sources' coordinate system.** On this sheet, red numerals 60–79 by the trunk road |
+| `milestones` `ms` | `count` (`perak` = trunk road from Ipoh, `fmsr` = railway mileposts), `ms` (number), `road_id` | **The sources' coordinate system.** On this sheet, red numerals 54–84 by the trunk road (Perak count from Ipoh, increasing southward) |
 | `bridges` | `type` (`RCB`, `MB`, `WB`, `IB`, `uncl`, `FB`, `culvert`), `carries` (`road`/`rail`/`foot`), `road_class`, `crosses` (water name), `cap_class` (section 6.3) | The type is the sheet abbreviation where printed; otherwise `uncl` |
 | `points` `spot_height` | `elev_ft`, `trig` (bool), `bm` (bool) | "Heights in feet"; `·123`, triangle = trig |
 | `points` `place` | `kind` (`kampong`, `town`, `station`, `estate`, `hill`, `river`, `reserve`), `name` | Gazetteer seed; joins `map/campaign/gazetteer.csv` |
@@ -229,8 +229,9 @@ bridges and culverts on the trunk road and railway.
 
 ## 7. Derived grid (`grid100`)
 
-The first cut is a **100 m square grid** in the sheet's Malay grid (Cassini, yards are converted to metres; the grid is aligned to the printed 1000-yd lines
-so cells can be referred to by grid reference). Each cell records:
+The first cut is a **100-yard square grid** in the sheet's Malay grid (Cassini, aligned to the printed 1000-yd lines). *Implemented
+change from the 100 m proposal:* a 100-yd cell (91.4 m) is exactly one six-figure map reference of the period, so grid references in war
+diaries resolve to a cell without conversion. Each cell records:
 
 - `frac_<class>`: area fractions from `areas.geojson`; `class_major`: the class with the largest fraction;
 - `road_best`: best road class crossing the cell, `rail` (bool), `stream_cross` (bool), `river` (bool);
@@ -238,8 +239,13 @@ so cells can be referred to by grid reference). Each cell records:
 - `cost_foot`, `cost_mt`, `cost_trk`: minutes per 100 m = **road cost if a road crosses the cell** (for movement along it), else the cost of the area mix: the fraction-weighted mean of the finite costs, `∞` if more than 50% is impassable for the mode;
 - `conceal_m`, `los_class`: from `class_major`, upgraded to the road LOS along straight road reaches.
 
-Hexes (e.g. 250 m, for battalion turns) aggregate from the 100 m cells with the same rules. Section 7 of the README records the
-derivation actually implemented.
+Hexes (e.g. 250 m, for battalion turns) aggregate from the 100-yd cells with the same rules.
+
+**As implemented in the pilot** (`map/tactical/grid100.py`):
+- slope from contour density: slope ≈ 15.24 m × (contour-ink fraction) / (drawn contour width, measured 10.2 m), averaged over 3×3 cells;
+- rubber is passable to MT (6 min/100 m) only where an estate road or track crosses the cell;
+- the railway gives foot 2 and tracked 4 where it is cheaper than the area cost;
+- LOS class `L1r` marks cells the trunk road crosses (LOS along the road axis; `straight_m` on the road segment gives the range).
 
 ## 8. Positions by milestone
 
@@ -250,3 +256,5 @@ a source position `MS m + d miles` is resolved as the point at chainage `chain(m
 ## 9. What the pilot filled (see `map/tactical/README.md`)
 
 The pilot report records, per layer, the extraction method, the hand-check accuracy, and which properties are `auto`, `read`, `edit` or still empty.
+In short: areas, trunk road, railway, water, bridges, milestones, points, buildings and grid100 are filled. Footpaths, bridle paths,
+boundaries, cuttings and embankments, belukar, ladang, padi and rubber row bearings are not.

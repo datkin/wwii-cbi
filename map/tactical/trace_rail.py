@@ -2,8 +2,9 @@
 exits, as a least-cost path through black ink. The single-track symbol is a pair of thin black casings with solid
 alternate blocks between them, so a closed-then-opened black mask marks it strongly.
 
-Cost per pixel: 1 on the railway band mask, 4 on other black ink, 30 elsewhere. Anchors are first snapped to the nearest
-band pixel within 60 px. Path search runs on a window around each anchor pair (skimage.graph.route_through_array).
+Cost per pixel: 1 on the railway band mask (black ink closed along the anchor chord with a 41 px line kernel, so the
+spaced solid blocks join up), 4 on other black ink, 30 elsewhere, plus 1 per 100 px of distance from the chord.
+Anchors are first snapped to the nearest band pixel within 60 px. Path search runs on a window around each anchor pair (skimage.graph.route_through_array).
 Writes cache/tactical/sungkai/rail_px.json (one polyline, sheet px).
 Usage: python3 -I map/tactical/trace_rail.py
 """
@@ -35,9 +36,19 @@ def main():
         c = np.asarray(f[y0:y1, x0:x1]).astype(np.int16)
         V = c.max(-1); S = V - c.min(-1)
         blk = ((V < 115) & (S < 24)).astype(np.uint8)
-        band = cv2.morphologyEx(cv2.morphologyEx(blk, cv2.MORPH_CLOSE, np.ones((9, 9), np.uint8)), cv2.MORPH_OPEN,
+        # the solid blocks of the single-track symbol are spaced along the line: close with a line kernel along the
+        # anchor chord (bridges the white gaps along the railway, not across it), then a small disk closing/opening
+        ang = np.arctan2(by - ay, bx - ax); ln = np.zeros((41, 41), np.uint8)
+        cv2.line(ln, (int(round(20 - 20 * np.cos(ang))), int(round(20 - 20 * np.sin(ang)))),
+                 (int(round(20 + 20 * np.cos(ang))), int(round(20 + 20 * np.sin(ang)))), 1, 1)
+        band = cv2.morphologyEx(blk, cv2.MORPH_CLOSE, ln)
+        band = cv2.morphologyEx(cv2.morphologyEx(band, cv2.MORPH_CLOSE, np.ones((5, 5), np.uint8)), cv2.MORPH_OPEN,
                                 cv2.getStructuringElement(cv2.MORPH_ELLIPSE, (9, 9)))
+        # weak prior towards the chord (railways run nearly straight between mileposts): +1 per 100 px off the chord
+        yy, xx = np.mgrid[0:blk.shape[0], 0:blk.shape[1]]
+        dch = np.abs((xx + x0 - ax) * np.sin(ang) - (yy + y0 - ay) * np.cos(ang))
         cost = np.full(blk.shape, 30.0); cost[blk > 0] = 4; cost[band > 0] = 1
+        cost += dch / 100
 
         def snap(px, py):
             ys, xs = np.nonzero(band)

@@ -1,0 +1,99 @@
+{
+ "milestone_spacing_mi": {
+  "mean": 0.955,
+  "sd": 0.127,
+  "min": [
+   [
+    66,
+    67
+   ],
+   0.51
+  ],
+  "max": [
+   [
+    73,
+    74
+   ],
+   1.2
+  ],
+  "all": {
+   "54-55": 1.0,
+   "55-56": 0.97,
+   "56-57": 0.92,
+   "57-58": 1.04,
+   "58-59": 0.82,
+   "59-60": 1.1,
+   "60-61": 0.79,
+   "61-62": 1.0,
+   "62-63": 1.07,
+   "63-64": 0.95,
+   "64-65": 0.99,
+   "65-66": 0.81,
+   "66-67": 0.51,
+   "67-68": 0.91,
+   "68-69": 0.89,
+   "69-70": 1.06,
+   "70-71": 0.83,
+   "71-72": 0.97,
+   "72-73": 0.95,
+   "73-74": 1.2,
+   "74-75": 1.02,
+   "75-76": 0.95,
+   "76-77": 0.92,
+   "77-78": 0.97,
+   "78-79": 1.13,
+   "79-80": 0.95,
+   "80-81": 0.97,
+   "81-82": 1.1,
+   "82-83": 1.02,
+   "83-84": 0.84
+  }
+ },
+ "ms54_84_mi": 28.64,
+ "bridges_as_ms": {
+  "Sungkai south bridge (S Sungkai)": 54.22,
+  "Trolak bridge (S Trolak)": 63.75,
+  "road bridge W of Kg K Rasau": 73.36,
+  "Slim River road bridge (RCB)": 76.16,
+  "road bridge over S Bil": 78.34,
+  "road bridge over S Behrang": 83.51,
+  "road bridge over S Darau": 81.5
+ },
+ "checks": [
+  {
+   "check": "MS 60 -> MS 79 (penetration)",
+   "sheet_mi": 17.92,
+   "sheet_km": 28.83,
+   "expect": "about 19 miles",
+   "source": "Kirby; Bellers (7 Jan 1942 tank thrust)"
+  },
+  {
+   "check": "MS 60 -> Trolak bridge (break-in)",
+   "sheet_mi": 3.58,
+   "sheet_km": 5.76,
+   "expect": "6 km, 7 lines in 3 h 10 min",
+   "source": "JACAR 0881-0882 (sources/jacar/slimriver)"
+  },
+  {
+   "check": "Trolak bridge -> Slim River road bridge",
+   "sheet_mi": 11.47,
+   "sheet_km": 18.45,
+   "expect": "MS 63.5 -> 76 = 12.5 mi by milestones; JACAR sketch ~11 km",
+   "source": "Kirby Map 16; JACAR Map 3 (sources/jacar/slimriver)"
+  },
+  {
+   "check": "Slim River road bridge -> MS 79 (tank stop)",
+   "sheet_mi": 2.87,
+   "sheet_km": 4.62,
+   "expect": "near MS 79 (Kirby; Bellers pp. 121-122: 155 Fd Regt); JACAR: ~3 km S of Slim",
+   "source": "Kirby; 2/1 GR history; JACAR 0885"
+  },
+  {
+   "check": "MS 60 -> Slim River road bridge",
+   "sheet_mi": 15.05,
+   "sheet_km": 24.21,
+   "expect": "16 mi by milestones",
+   "source": "milestone count"
+  }
+ ]
+}

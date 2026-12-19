@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sungkai extraction QA</title>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.css">
+<style>
+  :root { --bg: #fff; --fg: #222; --panel: rgba(255,255,255,.92); }
+  @media (prefers-color-scheme: dark) { :root { --bg: #111; --fg: #eee; --panel: rgba(30,30,30,.92); } }
+  html, body { margin: 0; height: 100%; background: var(--bg); color: var(--fg); font: 13px/1.4 system-ui, sans-serif; }
+  #map { position: absolute; inset: 0; background: #ddd; }
+  #info { position: absolute; z-index: 1000; left: 10px; bottom: 10px; max-width: min(420px, calc(100% - 32px));
+          background: var(--panel); padding: 6px 10px; border-radius: 4px; }
+</style>
+</head>
+<body>
+<div id="map"></div>
+<div id="info">HIND 1035 3B/2 Sungkai (1945): extracted layers over the sheet (1/4 res). Coordinates are sheet pixels;
+the GeoJSON files hold the same features in WGS84. Click a feature for its properties.</div>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.js"></script>
+<script src="qa/layers.js"></script>
+<script>
+// CRS.Simple: lat = -y, lng = x in full-res sheet px
+const map = L.map('map', { crs: L.CRS.Simple, minZoom: -5, maxZoom: 2, zoomSnap: 0.25 });
+const B = [[-QA_SHEET.h, 0], [0, QA_SHEET.w]];
+L.imageOverlay('qa/sheet_q.jpg', B).addTo(map);
+map.fitBounds(B);
+const flip = c => typeof c[0] === 'number' ? [-c[1], c[0]] : c.map(flip);
+const AREA = { open: '#f3e9c6', rubber: '#b9d98c', jungle: '#4f8a3c', swamp_tree: '#3e7f7a', swamp_open: '#9fd3cf',
+               kampong: '#d98c5f', water: '#5aa0e6' };
+const STYLE = {
+  areas: f => ({ color: '#333', weight: 0.5, fillColor: AREA[f.properties.class] || '#ccc', fillOpacity: 0.35 }),
+  water: f => ({ color: '#1f6fd1', weight: f.properties.class === 'river_double' ? 3 : 1.5 }),
+  roads: f => ({ color: f.properties.class === 'aw_2' ? '#ff00ff' : '#ff3b30', weight: f.properties.class === 'aw_2' ? 4 : 2.5,
+                 dashArray: f.properties.class === 'cart' ? '6 4' : null }),
+  railways: () => ({ color: '#000', weight: 3, dashArray: '8 5' }),
+};
+const PT = { buildings: ['#222', 2], bridges: ['#ffd60a', 6], milestones: ['#ff7f0e', 6], points: ['#8e44ad', 5] };
+const overlays = {};
+for (const [name, feats] of Object.entries(QA_LAYERS)) {
+  const fc = { type: 'FeatureCollection', features: feats.map(f => ({ type: 'Feature', properties: f.properties,
+               geometry: { type: f.geometry.type, coordinates: flip(f.geometry.coordinates) } })) };
+  const lyr = L.geoJSON(fc, {
+    coordsToLatLng: c => L.latLng(c[0], c[1]),
+    style: STYLE[name],
+    pointToLayer: (f, ll) => L.circleMarker(ll, { radius: PT[name][1], color: '#000', weight: 1, fillColor: PT[name][0], fillOpacity: 0.9 }),
+    onEachFeature: (f, l) => l.bindPopup('<b>' + name + '</b><br>' + Object.entries(f.properties)
+      .map(([k, v]) => k + ': ' + String(v).replace(/</g, '&lt;')).join('<br>')),
+  });
+  overlays[name + ' (' + feats.length + ')'] = lyr;
+  if (name !== 'buildings') lyr.addTo(map);
+}
+L.control.layers(null, overlays, { collapsed: false }).addTo(map);
+window.QA_READY = Object.keys(overlays).length;
+</script>
+</body>
+</html>

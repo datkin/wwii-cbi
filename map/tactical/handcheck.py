@@ -10,7 +10,7 @@ Note: the labels were made against the v1 classes (handcheck_score_v1.json, froz
 after looking at the v1 errors, so later scores on the same points are optimistic, not independent.
 Labelling rule: the fill class at the ring centre, judged from the fill within ~25 m, ignoring line work and lettering;
 "kampong" if the point lies within ~50 m of a group of >= 4 building squares.
-Usage: python3 -I map/tactical/handcheck.py make|score
+Usage: python3 -I map/tactical/handcheck.py make|score [_150dpi]
 """
 import csv, json, os, sys
 import numpy as np
@@ -59,11 +59,13 @@ def make():
     print(len(rows), "points;", (len(rows) + 23) // 24, "sheets in", DIR)
 
 
-def score():
+def score(tag=""):
+    """tag '' scores areas.npy (half res); '_150dpi' scores areas_150dpi.npy (the NLA 150 dpi JPG run)."""
     pts = {int(r["id"]): r for r in csv.DictReader(open(PTS))}
-    cls = np.load(os.path.join(C.CACHE, "areas.npy"))  # score the current classes (the csv "pred" is the v1 run's)
+    cls = np.load(os.path.join(C.CACHE, f"areas{tag}.npy"))  # score the current classes (the csv "pred" is the v1 run's)
+    sc = C.full().shape[1] / cls.shape[1]
     for r in pts.values():
-        r["pred"] = CLASSES[int(cls[int(r["py"]) // 2, int(r["px"]) // 2])]
+        r["pred"] = CLASSES[int(cls[min(cls.shape[0] - 1, int(int(r["py"]) / sc)), min(cls.shape[1] - 1, int(int(r["px"]) / sc))])]
     lab = {int(r["id"]): r["label"].strip() for r in csv.DictReader(open(LAB))}
     names = list(CLASSES.values())
     out = {}
@@ -83,8 +85,8 @@ def score():
             per[n] = dict(precision=round(tp / p, 3) if p else None, recall=round(tp / t, 3) if t else None, n_true=int(t), n_pred=int(p))
             print(f"  {n:11s} precision {per[n]['precision']}  recall {per[n]['recall']}  (truth {t}, pred {p})")
         out[subset] = dict(n=int(M.sum()), accuracy=round(float(acc), 3), classes=names, confusion_truth_x_pred=M.tolist(), per_class=per)
-    json.dump(out, open(os.path.join(C.OUT, "handcheck_score.json"), "w"), indent=1)
+    json.dump(out, open(os.path.join(C.OUT, f"handcheck_score{tag}.json"), "w"), indent=1)
 
 
 if __name__ == "__main__":
-    {"make": make, "score": score}[sys.argv[1]]()
+    {"make": make, "score": score}[sys.argv[1]](*sys.argv[2:])

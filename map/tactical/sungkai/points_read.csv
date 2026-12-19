@@ -146,3 +146,4 @@ points,spot_height,,870,7500,9850,m,
 points,spot_height,,90.04,8467,11167,m,
 points,station,railway halt S of Ulu Bernam,halt,8607,10583,l,small box on the railway near milepost 179 (station symbol); name not legible at the scale read
 bridges,road,road bridge over S Darau,,11172,10287,l,trunk road crosses the S Darau S of MS 81
+bridges,rail,Slim River railway bridge (S Slim),,7365,8848,m,"railway crosses the S Slim ~0.6 km SE of Slim River station; blown before 7 Jan (S13/S14, Kirby Map 16); position from the blue line under the rail symbol"

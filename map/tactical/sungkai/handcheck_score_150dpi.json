@@ -1,0 +1,246 @@
+{
+ "random": {
+  "n": 130,
+  "accuracy": 0.9,
+  "classes": [
+   "open",
+   "rubber",
+   "jungle",
+   "swamp_tree",
+   "swamp_open",
+   "kampong",
+   "water"
+  ],
+  "confusion_truth_x_pred": [
+   [
+    2,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    0,
+    24,
+    1,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    0,
+    0,
+    90,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    0,
+    1,
+    7,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    1,
+    2,
+    1,
+    0,
+    0,
+    1,
+    0
+   ],
+   [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  ],
+  "per_class": {
+   "open": {
+    "precision": 0.667,
+    "recall": 1.0,
+    "n_true": 2,
+    "n_pred": 3
+   },
+   "rubber": {
+    "precision": 0.889,
+    "recall": 0.96,
+    "n_true": 25,
+    "n_pred": 27
+   },
+   "jungle": {
+    "precision": 0.909,
+    "recall": 1.0,
+    "n_true": 90,
+    "n_pred": 99
+   },
+   "swamp_tree": {
+    "precision": null,
+    "recall": 0.0,
+    "n_true": 8,
+    "n_pred": 0
+   },
+   "swamp_open": {
+    "precision": null,
+    "recall": null,
+    "n_true": 0,
+    "n_pred": 0
+   },
+   "kampong": {
+    "precision": 1.0,
+    "recall": 0.2,
+    "n_true": 5,
+    "n_pred": 1
+   },
+   "water": {
+    "precision": null,
+    "recall": null,
+    "n_true": 0,
+    "n_pred": 0
+   }
+  }
+ },
+ "all": {
+  "n": 235,
+  "accuracy": 0.787,
+  "classes": [
+   "open",
+   "rubber",
+   "jungle",
+   "swamp_tree",
+   "swamp_open",
+   "kampong",
+   "water"
+  ],
+  "confusion_truth_x_pred": [
+   [
+    12,
+    6,
+    0,
+    0,
+    0,
+    0,
+    1
+   ],
+   [
+    0,
+    49,
+    4,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    0,
+    0,
+    108,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    0,
+    1,
+    23,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    0,
+    3,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    1,
+    4,
+    2,
+    0,
+    0,
+    6,
+    0
+   ],
+   [
+    1,
+    0,
+    4,
+    0,
+    0,
+    0,
+    10
+   ]
+  ],
+  "per_class": {
+   "open": {
+    "precision": 0.857,
+    "recall": 0.632,
+    "n_true": 19,
+    "n_pred": 14
+   },
+   "rubber": {
+    "precision": 0.778,
+    "recall": 0.925,
+    "n_true": 53,
+    "n_pred": 63
+   },
+   "jungle": {
+    "precision": 0.766,
+    "recall": 1.0,
+    "n_true": 108,
+    "n_pred": 141
+   },
+   "swamp_tree": {
+    "precision": null,
+    "recall": 0.0,
+    "n_true": 24,
+    "n_pred": 0
+   },
+   "swamp_open": {
+    "precision": null,
+    "recall": 0.0,
+    "n_true": 3,
+    "n_pred": 0
+   },
+   "kampong": {
+    "precision": 1.0,
+    "recall": 0.462,
+    "n_true": 13,
+    "n_pred": 6
+   },
+   "water": {
+    "precision": 0.909,
+    "recall": 0.667,
+    "n_true": 15,
+    "n_pred": 11
+   }
+  }
+ }
+}
