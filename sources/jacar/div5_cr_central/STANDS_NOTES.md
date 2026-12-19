@@ -1,5 +1,7 @@
 # Proposed changes to `analysis/stands/stands.csv` from the 5th Division combat report, central Malaya (JACAR C14110571200–572600)
 
+**Status: APPLIED 2026-12-19** to `analysis/stands/stands.csv` and `units/strength_manual.csv` (v0.27); see `analysis/stands/CHANGELOG_jacar_div5_cr_central.md`. Applied with changes: unit ids unchanged (no J_II_11; J_III_11 not added to S12/S17), loss rows written as `annotate` notes on the 1941-12-08 rows, S11 `j_losses` appended not replaced, flank and artillery items in `notes`; no new stand. The text below is the proposal as written.
+
 These are proposals only: stands.csv and units/ have **not** been edited. Citations use `jacar:<ref>@<frame>`. Times are Malayan local time with the report's Tokyo time in brackets. Each item gives **field: current → proposed**, then the evidence. Priority: **A** = a time or number fixed by the division's own account; **B** = a note or added unit; **C** = new stand candidate.
 Caveat: this is the divisional report, written after 12 Jan from unit reports; its times for its own HQ moves and orders are exact, times at the front are as reported to division (the lessons section itself warns that front-line reports were over-optimistic, jacar:C14110572400@0779-0780).
 
