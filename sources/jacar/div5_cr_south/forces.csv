@@ -1,0 +1,30 @@
+side,unit,strength_or_equipment,role,date,page,conf
+J,5th Division (Matsui Takuro),"9 Bde (11i, 41i), 21 Bde (21i, 42i), 5 Recon, 5 FA, 5 Engr, 5 Tpt, signals, ordnance, medical, 2 and 4 Field Hospitals, 2 Water Purif.",division conducting Southern Malaya pursuit,1942-01-13,C14110573300@0828,high
+J,Advance party (Lt-Col Hanawa),"II/42i less a coy, 8/5 FA, wireless section, aid party, part water unit",advance guard Kuala Lumpur-Gemas,1942-01-14,C14110573300@0828,high
+J,Artillery group,"4 Indep AT Coy, 5 FA Regt less II Bn and 8 Bty, II/3 Field Heavy Arty Regt less a bty, 1 Balloon Coy",divisional artillery,1942-01-14,C14110573300@0828,high
+J,No.1 Engineer Group,15 Indep Engr Regt (less 1-2 coys),bridge repair with leading troops,1942-01-13,C14110573300@0815,high
+J,No.2 Engineer Group,"5 Engr Regt (less coy) + 10 folding boats of 21 River-crossing Materiel Coy",bridge repair on trunk road,1942-01-13,C14110573300@0815,high
+J,1st Echelon / Kawamura Force (Maj-Gen Kawamura),"9 Bde HQ, 11i (less a bn), 41i (less a bn), 11 Indep AT Coy, 5 Recon Regt, engr coy, wireless sect, 1/3 medical",lead echelon,1942-01-14,C14110573300@0829,med
+J,2nd Echelon / Ando Force (Col Ando),"42i less II Bn and 2 coys, 5 Indep AT Coy, I/5 FA less 2 Bty, engr pl, wireless sect, 1/3 medical",second echelon; Jementah hook from 17 Jan with med tank coy + field bty + engr coy,1942-01-14,C14110573300@0830,med
+J,3rd Echelon (Col Watanabe),"11i less II Bn and 11 Coy, engr pl, wireless sect, part 21 River-crossing Materiel Coy",third echelon,1942-01-14,C14110573300@0830,med
+J,4th Echelon / Sugiura Force (Maj-Gen Sugiura),"21 Bde HQ, 21i, 2 Indep AT Coy, II/5 FA, wireless sect, ordnance, field hospitals, water unit main body",landed Singora 13-14 Jan (3rd convoy); head at Kuala Lumpur 06:00 17 Jan,1942-01-17,C14110573300@0848,med
+J,Mukaida Detachment,1 Tank Regt + III/41i (+ Hanawa advance party from 15 Jan),pursuit force; Gemencheh-Gemas; under 5 Div from 15 Jan 16:00 (Army Ko 113),1942-01-15,C14110573300@0835,high
+J,Saeki Force (5 Recon Regt),"5 Recon + Miyake[?] Bn main body + medium tank coy + 8 (mtn[?]) Bty",passes through Mukaida at Batu Anam; enters Segamat 20 Jan,1942-01-19,C14110573300@0862,med
+J,Mukaida Echelon (Col Mukaida),1 Tank Regt less medium tank coy + 5 Recon Regt,mobile reserve behind infantry,1942-01-20,C14110573400@0880,high
+J,Okabe Echelon (Col Okabe),"41i, 1 Indep AT Coy, wireless sect",follow-on echelon; later railway axis under Kawamura,1942-01-20,C14110573400@0880,high
+J,Saeki Detachment,"5 Recon Regt + c.1 inf bn + engr coy + mtn gun coy",detached to 25th Army at Kluang for Mersing road and airfields; met Koba Det N of Jemaluang 19:00 28 Jan,1942-01-22,C14110573400@0900,high
+J,Watanabe Echelon,"11i less a bn, 1 and 2 Indep AT Coys, wireless sect",reserve at Renggam 28 Jan,1942-01-28,C14110573500@0956,high
+J,3rd Air Group,fighter squadrons; Kuroda flying unit moved to Kluang 29 Jan; battle HQ to Kluang 30 Jan,close support of pursuit; attacked Johore Bahru,1942-01-29,C14110573600@0975,high
+E,8th Australian Division anti-tank regiment [2/4 A-Tk Regt],identified at Batu Anam,rearguard,1942-01-19,C14110573400@0866,med
+E,Enemy at Jementah (Scots[?]; Australians; Chinese volunteers),c.2000 with c.30 guns in several lines,defence S of Jementah,1942-01-18,C14110573300@0856,low
+E,Enemy W of Segamat / Buloh Kasap,c.2 batteries + several mortars,delaying position,1942-01-19,C14110573400@0864,med
+E,Enemy N of Labis (MS 86),c.8 guns,delaying position,1942-01-22,C14110573400@0897,med
+E,Enemy armoured counter-attack,12-13 tanks [carriers/armoured cars?],counter-attack MS 61-63,1942-01-24,C14110573500@0918,med
+E,Enemy at Kluang,a dozen-odd guns,defence of Kluang,1942-01-25,C14110573500@0922,med
+E,Enemy at Simpang Renggam,"c.500, 6 guns, c.10 mortars",defence of Simpang Renggam,1942-01-27,C14110573500@0949,med
+E,Enemy MS 42-40,three lines with guns; six heavy mortars E of MS 40,defence S of Simpang Renggam,1942-01-28,C14110573500@0959,med
+E,Enemy S of railway MS 43x,"c.500, 2 field guns, 4 mortars",flank force routed 18:00,1942-01-28,C14110573600@0963,med
+E,Enemy counter-attack MS 30,c.1000,counter-attack repulsed 12:50,1942-01-29,C14110573600@0967,med
+E,Enemy MS 29 line,"guns MS 26 (4), near Sedenak (4); mortars MS 28 (4)",second line,1942-01-29,C14110573600@0971,med
+E,Johore State Forces,c.1000 (disarmed by British 29 Jan per Japanese report),,1942-01-29,C14110573600@0999,low
+E,Stragglers E of Senai,c.1500 (c.300 disarmed),,1942-02-01,C14110573600@1000,med
