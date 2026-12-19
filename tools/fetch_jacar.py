@@ -23,6 +23,11 @@ SUBITEMS.csv is the JACAR search export for the item's sub-items (columns
 レファレンスコード, 画像数). SAMPLE_URL is the PDF URL of any one sub-item.
 """
 import argparse, csv, re, sys, time, urllib.request, urllib.error
+
+
+def npages(data):
+    """Page count of a PDF from its bytes (counts /Type /Page objects)."""
+    return max(1, len(re.findall(rb"/Type\s*/Page(?![s\w])", data or b"")))
 from pathlib import Path
 
 PAT = re.compile(r"^(?P<base>https://www\.jacar\.archives\.go\.jp/content/item/aj12/)"
@@ -129,6 +134,8 @@ def scan(a, m, s_ref, s_folder, s_img):
     found = {s_ref: s_img}; urls = {}
     k = refs.index(s_ref)
 
+    pages = {}
+
     def fetch(ref, img):
         for sfx in SFX:
             u = url_for(m, s_folder + (ref - s_ref), ref, img, sfx)
@@ -136,20 +143,27 @@ def scan(a, m, s_ref, s_folder, s_img):
             time.sleep(a.pause)
             if data:
                 (out / f"C{ref}.pdf").write_bytes(data)
-                urls[ref] = u
+                urls[ref] = u; pages[ref] = npages(data)
                 return True
         return False
 
     data = get(a.sample_url.strip()); time.sleep(a.pause)
     if data:
-        (out / f"C{s_ref}.pdf").write_bytes(data); urls[s_ref] = a.sample_url.strip()
+        (out / f"C{s_ref}.pdf").write_bytes(data); urls[s_ref] = a.sample_url.strip(); pages[s_ref] = npages(data)
     dirs = [(refs[k + 1:], 1)] + ([] if a.forward_only else [(refs[:k][::-1], -1)])
     for order, step in dirs:
-        prev = s_img; misses = 0
+        prev = s_img; prev_ref = s_ref; misses = 0
         for ref in order:
             hit = None
-            for d in range(1, a.max_gap + 1):
-                img = prev + step * d
+            if step > 0:
+                # the next sub-item should start right after the previous one's pages;
+                # probe there first, then fan out around it
+                base = prev + pages.get(prev_ref, 1)
+                cands = [base] + [base + x for w in range(1, a.max_gap + 1) for x in (-w, w)]
+                cands = [c for c in cands if c > prev]
+            else:
+                cands = [prev - d for d in range(1, a.max_gap + 1)]
+            for img in cands:
                 if img < 0:
                     break
                 if fetch(ref, img):
@@ -162,7 +176,7 @@ def scan(a, m, s_ref, s_folder, s_img):
                     break
                 continue
             misses = 0
-            found[ref] = hit; prev = hit
+            found[ref] = hit; prev = hit; prev_ref = ref
             print(f"C{ref}: frame {hit}", flush=True)
     with open(out / "fetch_log.csv", "a", newline="", encoding="utf-8") as f:
         w = csv.writer(f)
