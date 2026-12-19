@@ -1,0 +1,25 @@
+item,quantity,date,action,page
+own killed,1 officer + 10 men,1942-02-09/15,whole operation,jacar:C14110712700@1553
+own wounded,1 officer + 13 men [?],1942-02-09/15,whole operation,jacar:C14110712700@1553
+own missing,0,1942-02-09/15,whole operation,jacar:C14110712700@1553
+own killed,1 officer (Med 2Lt MIZUNO) + 2 men,1942-02-14,Bidadari,jacar:C14110712400@1528
+own wounded,2,1942-02-14,Bidadari,jacar:C14110712400@1528
+enemy killed,40 (shot),1942-02-14,Bidadari,jacar:C14110712400@1528
+POW,300 (3 white officers),1942-02-14,Bidadari,jacar:C14110712400@1528
+POW total,15 officers + 285 = 300,1942-02-09/15,whole operation,jacar:C14110712700@1555
+captured rifles,287,1942-02-09/15,whole operation,jacar:C14110712700@1555
+captured MG,23,1942-02-09/15,whole operation,jacar:C14110712700@1555
+captured mortars,11,1942-02-09/15,whole operation,jacar:C14110712700@1555
+captured vehicles,11,1942-02-09/15,whole operation,jacar:C14110712700@1555
+captured armoured car,1 [?],1942-02-13,Paya Lebar,jacar:C14110712700@1555
+captured SAA,160 boxes,1942-02-09/15,whole operation,jacar:C14110712700@1555
+captured [illeg],280 boxes,1942-02-09/15,whole operation,jacar:C14110712700@1555
+captured SMG,10,1942-02-09/15,whole operation,jacar:C14110712700@1555
+captured grenades,1000,1942-02-09/15,whole operation,jacar:C14110712700@1555
+enemy tanks destroyed,2,1942-02-10,Hill 168,jacar:C14110712400@1514
+ammo Type 92 bn gun HE,13 [?],1942-02-09/15,expenditure,jacar:C14110712700@1554
+ammo HMG ball/AP/tracer,3300/285/36,1942-02-09/15,expenditure,jacar:C14110712700@1554
+ammo rifle,11417,1942-02-09/15,expenditure,jacar:C14110712700@1554
+ammo Type 89 discharger HE,86,1942-02-09/15,expenditure,jacar:C14110712700@1554
+ammo grenades,5,1942-02-09/15,expenditure,jacar:C14110712700@1554
+equipment lost,"2 HMG sights [?], 2 LMG, 1 rifle, 2 bayonets, 1 binoculars",1942-02-09/15,loss,jacar:C14110712700@1554
