@@ -138,7 +138,9 @@ C_2_30AIF,1941-12-27,791,,,,,,,,,reported,stated,awm52-2-30:dec-p60,h,"field ret
 C_2_30AIF,1942-01-14,38,,,,,,,,,reported,stated,wig11:462,m,the party with Duffy,Duffy
 C_2_30AIF,1942-02-15,1160,,,,,,,,,after_loss,stated,awm52-2-30:app-p4,m,"PW-camp summary (~1945): 1,160 PW (57 offrs) of 1,300 ever on strength in Malaya (60 offrs); battle casualties (dead + missing) 97 (2 offrs); 43 repatriated; PW total, not a field strength at the cease-fire (awm52-2-30:app-p4)",2/30 Bn
 C_2_4MG,,2000,,,,,,,,,reported,quoted,prasad:5280,m,"'From Australia came a machine-gun battalion and 2,000 reinforcements'; nq=exact","a machine-gun battalion and 2,000 reinforcements"
+C_2_4MG,1942-01-24,863,,,,,,,,,reported,stated,awm52-2-4mg:p10,m,"ms 'Strength 863 All Ranks' on landing at Singapore 24 Jan; officer/OR split not stated; includes the 144 2nd-4th Reinforcements embarked at Fremantle 16 Jan and kept with the Bn on Div orders (awm52-2-4mg:p8; awm52-2-4mg:p12); 94 men left at Fremantle (awm52-2-4mg:p8), which may account for Wigmore's 942 (wig13:206); diary reconstructed from memory (awm52-2-4mg:p4)",2/4 MG Bn
 C_2_4MG,1942-01-24,,,,942,,,,,,reported,stated,wig13:206,h,arrived 24 January,the 2/4th Australian Machine Gun Battalion
+C_2_4MG,1942-02-12,400,,,,,,,,,after_loss,approx,awm52-2-4mg:p40,m,"Bn HQ, HQ, A, C and D Coys 'less casualties approx 400 all ranks' in the 22 Bde perimeter ~18:00 12 Feb; officer/OR split not stated; excludes B Coy (with 27 Bde) and the reinforcements (to C_ASRB 8-9 Feb, awm52-2-4mg:p22; awm52-2-4mg:p24); corroborates wig16:718; diary reconstructed from memory (awm52-2-4mg:p4)",2/4 MG Bn
 C_2_4MG,1942-02-12,400,,,,,,,,,reported,stated,wig16:718,m,'including 400 in',the 2/4th Machine Gun Battalion
 C_2_9GR,,800,,,,,,,,,establishment,stated,kirby/app10_oob.md,m,units.csv est_men/est_tanks: ,
 C_2_9GR,1942-01-08,,,,350,,,,,,reported,approx,kirby1:4894,h,approximate strength on the 8th; nq=approx,2/9th Gurkha Rifles

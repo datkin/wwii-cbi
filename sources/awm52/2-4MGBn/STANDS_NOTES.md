@@ -1,6 +1,8 @@
 # Proposed changes to `analysis/stands/stands.csv` from the 2/4 MG Bn war diary (AWM52 8/5/4/8)
 
-**Status: proposals only, not applied.** `stands.csv`, `units/*` and `docs/design/*` have not been edited.
+**Status: APPLIED 2026-12-19** to `analysis/stands/stands.csv`, `units/strength_manual.csv`, `docs/design/rule-ledger.md` and
+`docs/design/logistics-evidence.md` (stands v0.10); see `analysis/stands/CHANGELOG_awm52_2-4mg.md` for every change, the options chosen and
+the proposals not applied (the Buona Vista Rd stand was declined; the S41 outcome question is open). The text below is the proposal as written.
 
 Citations use `awm52-2-4mg:pNN` (PDF page numbers of AWM2020.71.8901; see `README.md` and `transcript.md`). Times are Malayan local
 time. Each item says **field: current → proposed**, followed by the evidence. Priority: **A** = a fix to a number, time or unit list backed by
