@@ -4,7 +4,8 @@
   q.py text "<fts query>" [--src S] [--from D --to D] [-n 20] [--books-only]   # book sentences, then document passages
   q.py doc "<fts query>" [--src PREFIX] [--from D --to D] [-n 20]             # document passages only (awm52:, jacar:, uk_ind:, text:)
   q.py unit <unit_id|name> [--from D --to D] [--unextracted] [--books-only]
-  q.py near <place|lat,lon> --km K [--from D --to D] [--side J|C] [--books-only]
+  q.py near <place|lat,lon> --km K [--precise|--include-vague] [--by-date] [--from D --to D] [--side J|C] [--books-only]   # acc_m circles, precise first
+  q.py in <region_or_place_id> [--from D --to D] [--side J|C] [--books-only]      # everything tagged with a place whose part_of chain includes it
   q.py gaps [--side J|C] [--from D --to D] [--src S]
   q.py conflicts [--from D --to D] [--km 30]
   q.py ctx <src> <n> [-k 5]
@@ -12,6 +13,7 @@ Add --json for machine output. Importable: text_search, doc_search, unit_sentenc
 """
 import argparse
 import json
+import math
 import os
 import re
 import sqlite3
@@ -20,7 +22,7 @@ from collections import defaultdict
 from datetime import date, timedelta
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-from common import DB, connect, hav  # noqa: E402
+from common import DB, connect, hav, circle_overlap  # noqa: E402
 from kanji_fold import fold  # noqa: E402
 
 MAX_WIN = 10
@@ -152,7 +154,7 @@ def unit_docs(con, unit_ids, frm=None, to=None, persons=False, limit=None):
     return out
 
 
-def near_docs(con, pl, frm=None, to=None, side=None):
+def near_docs(con, pl, frm=None, to=None, side=None, by_score=True):
     """Document passages naming a place of pl ({place id: (km, name)}); with side, only those that also name a unit of that side."""
     w, p = _win(frm, to, "d")
     ph = ",".join("?" * len(pl))
@@ -165,10 +167,13 @@ def near_docs(con, pl, frm=None, to=None, side=None):
         if side and not any(s == side for _, s in us):
             continue
         d = doc_row(r)
-        d["places"] = [f"{pl[i][1]} {pl[i][0]:.0f}km" for i in r["pids"].split(",")]
+        d["places"] = [f"{pl[i][1]} {_plabel(pl[i])}" for i in r["pids"].split(",")]
         d["units"] = [u for u, s in us if not side or s == side]
         d["snippet"] = snippet(r["text"], " ".join(f'"{pl[i][1]}"' for i in r["pids"].split(",")))
+        d["score"] = max(pl[i][3] for i in r["pids"].split(","))
+        d["vague"] = all(pl[i][4] for i in r["pids"].split(","))
         out.append(d)
+    out.sort(key=lambda d: (d["vague"], -d["score"]) if by_score else (0,))
     return out
 
 
@@ -219,51 +224,176 @@ def resolve_point(con, arg):
     return r["lat"], r["lon"], r["name"]
 
 
-def near(con, arg, km, frm=None, to=None, side=None, limit=None, docs=True):
-    lat, lon, label = resolve_point(con, arg)
-    pl = {r["id"]: (hav(lat, lon, r["lat"], r["lon"]), r["name"]) for r in con.execute("SELECT * FROM places WHERE lat IS NOT NULL")
-          if hav(lat, lon, r["lat"], r["lon"]) <= km}
-    w, p = _win(frm, to)
-    out = {"centre": label, "lat": lat, "lon": lon, "places": len(pl), "records": [], "sentences": []}
-    if docs:
-        out["docs"] = []
-    if not pl:
-        return out
+CAP_KM = 50.0      # mention radius cap for scoring
+VAGUE_X = 5.0      # a mention is "vague" when its (uncapped) radius > VAGUE_X * query radius
+MIN_R_KM = 0.05
+
+
+def _plabel(v):
+    return v[5] if v[5] else f"{v[0]:.0f}km" + (" VAGUE" if v[4] else "")
+
+
+def place_circles(con, lat, lon, km, precise=False):
+    """{place id: (dist_km, name, acc_km, score, vague, '')} for gazetteer places whose acc_m circle (capped at CAP_KM) meets the query circle.
+    score = overlap area / mention-circle area (1.0 = mention wholly inside the query circle); vague = uncapped radius > VAGUE_X x km."""
+    out = {}
+    for r in con.execute("SELECT id, name, lat, lon, acc_m FROM places WHERE lat IS NOT NULL"):
+        d = hav(lat, lon, r["lat"], r["lon"])
+        acc = (r["acc_m"] if r["acc_m"] is not None else 1000.0) / 1000
+        v = _circ_hit(d, km, acc)
+        if v and not (precise and v[1]):
+            out[r["id"]] = (d, r["name"], acc, v[0], v[1], "")
+    return out
+
+
+def _circ_hit(d, km, acc):
+    """(score, vague) if the mention circle (radius acc km, capped) meets the query circle (km) at centre distance d, else None."""
+    r = min(max(acc, MIN_R_KM), CAP_KM)
+    if d > km + r:
+        return None
+    return circle_overlap(d, km, r) / (math.pi * r * r), acc > VAGUE_X * km
+
+
+def _sentences_for(con, pl, frm, to, side):
     ph = ",".join("?" * len(pl))
-    # sentences
+    w, p = _win(frm, to)
     sql = f"""SELECT s.*, group_concat(DISTINCT m.id) AS pids FROM mentions m JOIN sentences s ON s.src=m.src AND s.n=m.n
-              WHERE m.kind='unit' AND 0 UNION ALL SELECT 0""" if False else None
-    sql = f"""SELECT s.*, group_concat(DISTINCT m.id) AS pids FROM mentions m JOIN sentences s ON s.src=m.src AND s.n=m.n
-              WHERE m.kind='place' AND m.id IN ({ph}){w} GROUP BY s.src, s.n ORDER BY s.date_lo IS NULL, s.date_lo, s.src, s.n"""
+              WHERE m.kind='place' AND m.id IN ({ph}){w} GROUP BY s.src, s.n"""
+    out = []
     for r in con.execute(sql, list(pl) + p):
         us = [(x["id"], x["side"]) for x in con.execute(
             "SELECT DISTINCT m.id, u.side FROM mentions m JOIN units u ON u.id=m.id WHERE m.kind='unit' AND m.conf!='p' AND m.src=? AND m.n=?", (r["src"], r["n"]))]
         if side and not any(s == side for _, s in us):
             continue
+        ids = r["pids"].split(",")
         d = sent_row(r)
-        d["places"] = [f"{pl[i][1]} {pl[i][0]:.0f}km" for i in r["pids"].split(",")]
+        d["places"] = [f"{pl[i][1]} {_plabel(pl[i])}" for i in ids]
         d["units"] = [u for u, s in us if not side or s == side]
-        out["sentences"].append(d)
-    # placing records within km
-    sql = f"""SELECT r.rid, r.type, r.d, r.u, r.src, r.s, rp.raw, rp.lat, rp.lon, rp.acc_m, group_concat(DISTINCT ru.unit_id) AS uids
-              FROM record_places rp JOIN records r ON r.rid=rp.rid AND r.superseded=0 JOIN record_units ru ON ru.rid=r.rid AND ru.placing=1
-              WHERE rp.lat IS NOT NULL AND r.type IN ('pos','mv','eng','ord') GROUP BY r.rid, rp.raw"""
-    for r in con.execute(sql):
-        if hav(lat, lon, r["lat"], r["lon"]) > km:
-            continue
-        if (frm and (not r["d"] or r["d"] < frm)) or (to and (not r["d"] or r["d"] > to)):
-            continue
-        uids = [u for u in r["uids"].split(",") if not side or u.startswith(side + "_")]
-        if uids:
-            out["records"].append(dict(rid=r["rid"], type=r["type"], d=r["d"], units=uids, place=r["raw"], km=round(hav(lat, lon, r["lat"], r["lon"]), 1), src=r["src"], s=r["s"]))
-    out["records"].sort(key=lambda x: (x["d"] or "9", x["km"]))
-    if docs:
-        out["docs"] = near_docs(con, pl, frm, to, side)
+        d["score"] = max(pl[i][3] for i in ids)
+        d["vague"] = all(pl[i][4] for i in ids)
+        out.append(d)
+    return out
+
+
+def _rank(items, key_date, by_score=True):
+    if by_score:
+        items.sort(key=lambda x: (x.get("vague", False), -x.get("score", 0), key_date(x) or "9"))
+    else:
+        items.sort(key=lambda x: key_date(x) or "9")
+    return items
+
+
+def _finish(out, limit):
     if limit:
         for k in ("sentences", "records", "docs"):
             if k in out:
                 out[k] = out[k][:limit]
     return out
+
+
+def near(con, arg, km, frm=None, to=None, side=None, limit=None, docs=True, precise=False, by_score=True):
+    """Place mentions are circles of radius acc_m (capped CAP_KM); a mention matches when its circle meets the query circle.
+    Precise hits (score = overlap / mention area) first; vague mentions (radius > 5x km) flagged and last, or dropped with precise=True."""
+    lat, lon, label = resolve_point(con, arg)
+    pl = place_circles(con, lat, lon, km, precise)
+    out = {"centre": label, "lat": lat, "lon": lon, "km": km, "places": len(pl), "records": [], "sentences": []}
+    if docs:
+        out["docs"] = []
+    if not pl:
+        return out
+    out["sentences"] = _rank(_sentences_for(con, pl, frm, to, side), lambda d: d["date_lo"], by_score)
+    sql = """SELECT r.rid, r.type, r.d, r.u, r.src, r.s, rp.raw, rp.lat, rp.lon, rp.acc_m, group_concat(DISTINCT ru.unit_id) AS uids
+              FROM record_places rp JOIN records r ON r.rid=rp.rid AND r.superseded=0 JOIN record_units ru ON ru.rid=r.rid AND ru.placing=1
+              WHERE rp.lat IS NOT NULL AND r.type IN ('pos','mv','eng','ord') GROUP BY r.rid, rp.raw"""
+    for r in con.execute(sql):
+        dkm = hav(lat, lon, r["lat"], r["lon"])
+        v = _circ_hit(dkm, km, (r["acc_m"] if r["acc_m"] is not None else 1000) / 1000)
+        if not v or (precise and v[1]):
+            continue
+        if (frm and (not r["d"] or r["d"] < frm)) or (to and (not r["d"] or r["d"] > to)):
+            continue
+        uids = [u for u in r["uids"].split(",") if not side or u.startswith(side + "_")]
+        if uids:
+            out["records"].append(dict(rid=r["rid"], type=r["type"], d=r["d"], units=uids, place=r["raw"], km=round(dkm, 1), src=r["src"], s=r["s"],
+                                       score=v[0], vague=v[1]))
+    _rank(out["records"], lambda x: x["d"], by_score)
+    if docs:
+        out["docs"] = near_docs(con, pl, frm, to, side, by_score)
+        if by_score is False:
+            out["docs"].sort(key=lambda d: d["date_lo"] or "9")
+    return _finish(out, limit)
+
+
+# ---------------------------------------------------------------------------------------------------- in (regions)
+def resolve_target(con, arg):
+    """-> (id, label, kind): a region id/name, else a place id/name."""
+    r = con.execute("SELECT id, name, kind FROM regions WHERE id=? OR lower(name)=lower(?)", (arg, arg)).fetchone()
+    if r:
+        return r["id"], r["name"], "region:" + r["kind"]
+    r = con.execute("SELECT id, name, kind FROM places WHERE id=? OR lower(name)=lower(?)", (arg, arg)).fetchone() or \
+        con.execute("SELECT id, name, kind FROM places WHERE name LIKE ? OR alt LIKE ? ORDER BY n_refs DESC", (f"%{arg}%", f"%{arg}%")).fetchone()
+    if not r:
+        raise SystemExit(f"no region or place matches {arg!r}")
+    return r["id"], r["name"], r["kind"]
+
+
+def members_of(con, target):
+    """{place id: tag}: the place itself ('self'), every place whose part_of chain includes target ('in', or 'border' when some link is near_border),
+    and, for areas, the places inside the area circle ('in-area')."""
+    par = defaultdict(list)
+    cont = []
+    for r in con.execute("SELECT place_id, parent_id, relation FROM place_parents"):
+        if r["relation"] == "contains":
+            if r["place_id"] == target:
+                cont.append(r["parent_id"])
+        else:
+            par[r["place_id"]].append((r["parent_id"], r["relation"] == "near_border"))
+    out = {}
+    for pid in list(par):
+        seen = {}                      # ancestor -> reached only through a border link?
+        stack = [(pid, False)]
+        while stack:
+            x, b = stack.pop()
+            for q, qb in par.get(x, ()):
+                nb = b or qb
+                if q not in seen or (seen[q] and not nb):
+                    seen[q] = nb
+                    stack.append((q, nb))
+        if target in seen:
+            out[pid] = "border" if seen[target] else "in"
+    for m in cont:
+        out.setdefault(m, "in-area")
+    if con.execute("SELECT 1 FROM places WHERE id=?", (target,)).fetchone():
+        out[target] = "self"
+    return out
+
+
+def in_region(con, arg, frm=None, to=None, side=None, limit=None, docs=True):
+    tid, label, kind = resolve_target(con, arg)
+    mem = members_of(con, tid)
+    known = {r["id"]: r["name"] for r in con.execute("SELECT id, name FROM places")}
+    mem = {k: v for k, v in mem.items() if k in known}
+    pl = {k: (0.0, known[k], 0.0, 1.0 if v in ("self", "in", "in-area") else 0.5, False, v) for k, v in mem.items()}
+    out = {"target": tid, "label": label, "kind": kind, "places": len(pl), "records": [], "sentences": []}
+    if docs:
+        out["docs"] = []
+    if not pl:
+        return out
+    out["sentences"] = _rank(_sentences_for(con, pl, frm, to, side), lambda d: d["date_lo"])
+    sql = f"""SELECT r.rid, r.type, r.d, r.u, r.src, r.s, rp.raw, rp.place_id, group_concat(DISTINCT ru.unit_id) AS uids
+              FROM record_places rp JOIN records r ON r.rid=rp.rid AND r.superseded=0 JOIN record_units ru ON ru.rid=r.rid AND ru.placing=1
+              WHERE rp.place_id IN ({','.join('?' * len(pl))}) AND r.type IN ('pos','mv','eng','ord') GROUP BY r.rid, rp.raw"""
+    for r in con.execute(sql, list(pl)):
+        if (frm and (not r["d"] or r["d"] < frm)) or (to and (not r["d"] or r["d"] > to)):
+            continue
+        uids = [u for u in r["uids"].split(",") if not side or u.startswith(side + "_")]
+        if uids:
+            out["records"].append(dict(rid=r["rid"], type=r["type"], d=r["d"], units=uids, place=r["raw"], via=r["place_id"], tag=mem[r["place_id"]],
+                                       src=r["src"], s=r["s"], score=pl[r["place_id"]][3], vague=False))
+    _rank(out["records"], lambda x: x["d"])
+    if docs:
+        out["docs"] = near_docs(con, pl, frm, to, side)
+    return _finish(out, limit)
 
 
 # ---------------------------------------------------------------------------------------------------- gaps
@@ -422,6 +552,10 @@ def main(argv=None):
     sp = add("doc"); sp.add_argument("query"); sp.add_argument("--src", help="src prefix: awm52:, jacar:, jacar:bakri, uk_ind:, text:"); window(sp); sp.add_argument("-n", type=int, default=20)
     sp = add("unit"); sp.add_argument("unit"); window(sp); sp.add_argument("--unextracted", action="store_true"); sp.add_argument("--persons", action="store_true"); sp.add_argument("-n", type=int, default=100); books(sp)
     sp = add("near"); sp.add_argument("place"); sp.add_argument("--km", type=float, default=10); window(sp); sp.add_argument("--side", choices="JC"); sp.add_argument("-n", type=int, default=30); books(sp)
+    sp.add_argument("--precise", action="store_true", help="drop vague mentions (radius > 5x --km)")
+    sp.add_argument("--include-vague", action="store_true", help="keep vague mentions, flagged and ranked last (the default)")
+    sp.add_argument("--by-date", action="store_true", help="order by date instead of precision")
+    sp = add("in"); sp.add_argument("place", help="region id/name (johore, singapore_island, malaya, siam_south ...) or place id"); window(sp); sp.add_argument("--side", choices="JC"); sp.add_argument("-n", type=int, default=30); books(sp)
     sp = add("gaps"); sp.add_argument("--side", choices="JC"); window(sp); sp.add_argument("--src"); sp.add_argument("-n", type=int, default=40); sp.add_argument("--max-per-unit", type=int); sp.add_argument("--no-plans", action="store_true", help="drop sentences with plan/order/intention words")
     sp = add("conflicts"); window(sp); sp.add_argument("--km", type=float, default=30); sp.add_argument("-n", type=int, default=30); sp.add_argument("--same-src", action="store_true"); sp.add_argument("--sents", action="store_true", help="also use single-unit single-place stated-date sentences")
     sp = add("ctx"); sp.add_argument("src"); sp.add_argument("n", type=int); sp.add_argument("-k", type=int, default=5)
@@ -469,13 +603,30 @@ def main(argv=None):
             for d in dr:
                 print(fmt_doc(d, full=a.full), f"  «{d['surface']}»")
     elif a.cmd == "near":
-        r = near(con, a.place, a.km, a.frm, a.to, a.side, a.n, docs=not a.books_only)
+        if a.precise and a.include_vague:
+            raise SystemExit("--precise and --include-vague are mutually exclusive")
+        r = near(con, a.place, a.km, a.frm, a.to, a.side, a.n, docs=not a.books_only, precise=a.precise, by_score=not a.by_date)
         if a.json:
             return J(r)
-        print(f"# within {a.km} km of {r['centre']} ({r['lat']:.3f},{r['lon']:.3f}): {r['places']} gazetteer places")
+        print(f"# circles meeting {a.km} km of {r['centre']} ({r['lat']:.3f},{r['lon']:.3f}): {r['places']} gazetteer places; precise first, VAGUE = mention radius > 5x {a.km} km")
         print("## placing records")
         for x in r["records"]:
-            print(f"{x['d'] or '-'} {x['rid']} {x['type']} {','.join(x['units'])} @ {x['place']} ({x['km']} km) {x['src']}{x['s']}")
+            print(f"{x['d'] or '-'} {x['rid']} {x['type']} {','.join(x['units'])} @ {x['place']} ({x['km']} km{' VAGUE' if x['vague'] else ''}) {x['src']}{x['s']}")
+        print("## sentences")
+        for d in r["sentences"]:
+            print(fmt_sent(d, full=a.full), "  places:", "; ".join(d["places"]), " units:", ",".join(d["units"]))
+        if "docs" in r:
+            print("## document passages")
+            for d in r["docs"]:
+                print(fmt_doc(d, full=a.full), "\n      places:", "; ".join(d["places"]), " units:", ",".join(d["units"]))
+    elif a.cmd == "in":
+        r = in_region(con, a.place, a.frm, a.to, a.side, a.n, docs=not a.books_only)
+        if a.json:
+            return J(r)
+        print(f"# in {r['label']} [{r['target']}, {r['kind']}]: {r['places']} gazetteer places (tags: self, in, border = only via a near_border link, in-area = inside an area circle)")
+        print("## placing records")
+        for x in r["records"]:
+            print(f"{x['d'] or '-'} {x['rid']} {x['type']} {','.join(x['units'])} @ {x['place']} [{x['via']} {x['tag']}] {x['src']}{x['s']}")
         print("## sentences")
         for d in r["sentences"]:
             print(fmt_sent(d, full=a.full), "  places:", "; ".join(d["places"]), " units:", ",".join(d["units"]))

@@ -26,6 +26,17 @@ def hav(lat1, lon1, lat2, lon2):
     return 12742 * math.asin(math.sqrt(a))
 
 
+def circle_overlap(d, r1, r2):
+    """Area of intersection of two circles (radii r1, r2) whose centres are d apart (same units, planar)."""
+    if d >= r1 + r2:
+        return 0.0
+    if d <= abs(r1 - r2):
+        return math.pi * min(r1, r2) ** 2
+    a1 = math.acos((d * d + r1 * r1 - r2 * r2) / (2 * d * r1))
+    a2 = math.acos((d * d + r2 * r2 - r1 * r1) / (2 * d * r2))
+    return r1 * r1 * (a1 - math.sin(2 * a1) / 2) + r2 * r2 * (a2 - math.sin(2 * a2) / 2)
+
+
 # ---------------------------------------------------------------- dates
 MON = {"nov": 11, "november": 11, "dec": 12, "december": 12, "jan": 1, "january": 1, "feb": 2, "february": 2}
 MONRE = r"(?:November|Nov|December|Dec|January|Jan|February|Feb)\b\.?"

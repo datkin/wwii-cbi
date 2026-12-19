@@ -1,0 +1,8 @@
+# Hand shapes for kind=area rows of places.csv. Until a row has a shape, the area is the circle of places.csv acc_m radius around its point.
+# wkt_or_ref: either WKT (lon lat order, EPSG:4326) or a reference: line_buffer:roads_layer:<line id>[+<line id>...]:<buffer km>  (lines in map/campaign/roads_layer.json)
+# Nothing reads this file yet; search/build_index.py and build_place_parents.py still use the circles. Add rows here, then teach the readers.
+id,wkt_or_ref,note
+kranji_jurong_line,line_buffer:roads_layer:kranji_road+jurong_road:1.5,Rough seed: the two road traces that anchor the ends of the Kranji-Jurong switch line (Kranji-Woodlands; Jurong Road). The real line runs along the Kranji and Jurong river heads; replace with a hand polyline from the Percival/Kirby sketch maps.
+kluang_ayer_hitam,line_buffer:roads_layer:kluang_road:3,Seed: the Kluang road trace; the Kluang-Ayer Hitam stretch only - clip to it when a clipper exists.
+kuantan_maran_road,line_buffer:roads_layer:pahang_road+jerantut_maran:3,Seed: the Pahang road Kuantan-Maran; clip to Kuantan-Maran.
+bakri_parit_sulong,line_buffer:roads_layer:bakri_yong_peng:2,Seed (not currently a kind=area row; shows the form): Bakri-Parit Sulong-Yong Peng withdrawal road.

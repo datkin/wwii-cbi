@@ -48,6 +48,10 @@ CREATE TABLE record_sents(rid TEXT, src TEXT, n INTEGER);
 CREATE TABLE record_units(rid TEXT, unit_id TEXT, role TEXT, placing INTEGER, sub INTEGER);
 CREATE TABLE record_places(rid TEXT, role TEXT, raw TEXT, place_id TEXT, lat REAL, lon REAL, acc_m INTEGER, relation TEXT);
 CREATE TABLE dispositions(unit_id TEXT, from_date TEXT, to_date TEXT, place TEXT, lat REAL, lon REAL, acc_m REAL, frontage_m TEXT, basis TEXT, src TEXT, conf TEXT, note TEXT);
+CREATE TABLE regions(id TEXT PRIMARY KEY, name TEXT, kind TEXT, parent TEXT, source TEXT, note TEXT, geojson TEXT);
+CREATE TABLE place_parents(place_id TEXT, parent_id TEXT, relation TEXT, method TEXT);
+CREATE INDEX i_pp ON place_parents(place_id);
+CREATE INDEX i_pp2 ON place_parents(parent_id);
 CREATE TABLE places(id TEXT PRIMARY KEY, name TEXT, alt TEXT, kind TEXT, lat REAL, lon REAL, acc_m REAL, n_refs INTEGER);
 CREATE TABLE units(id TEXT PRIMARY KEY, side TEXT, short TEXT, name TEXT, echelon TEXT, type TEXT, parent TEXT, ech_w REAL);
 CREATE TABLE oob_timeline(unit_id TEXT, parent_id TEXT, rel TEXT, from_date TEXT, to_date TEXT, src TEXT, conf TEXT, note TEXT);
@@ -565,6 +569,13 @@ def main():
     for pid, p in places.items():
         con.execute("INSERT INTO places VALUES (?,?,?,?,?,?,?,?)", (pid, p["name"], p["alt"], p["kind"], float(p["lat"]) if p["lat"] else None,
                     float(p["lon"]) if p["lon"] else None, float(p["acc_m"]) if p["acc_m"] else None, int(p["n_refs"] or 0)))
+    # --- regions (1941 polygons) and the place hierarchy (map/geodata/build_regions_1941.py, map/campaign/build_place_parents.py)
+    for f in json.load(open(os.path.join(ROOT, "map", "geodata", "regions_1941.geojson")))["features"]:
+        q = f["properties"]
+        con.execute("INSERT INTO regions VALUES (?,?,?,?,?,?,?)", (q["id"], q["name"], q["kind"], q["parent"], q["source"], q["note"], json.dumps(f["geometry"])))
+    for r in csv.DictReader(open(os.path.join(ROOT, "map", "campaign", "place_parents.csv"))):
+        con.execute("INSERT INTO place_parents VALUES (?,?,?,?)", (r["place_id"], r["parent_id"], r["relation"], r["method"]))
+    log(f"regions {con.execute('SELECT count(*) FROM regions').fetchone()[0]}, place_parents {con.execute('SELECT count(*) FROM place_parents').fetchone()[0]}")
     for uid, u in units.items():
         con.execute("INSERT INTO units VALUES (?,?,?,?,?,?,?,?)", (uid, u["side"], u["short"], u["name"], u["echelon"], u["type"], u["parent"], ECH_W.get(u["echelon"], 2)))
     for r in csv.DictReader(open(os.path.join(ROOT, "map", "campaign", "island_dispositions.csv"))):

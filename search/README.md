@@ -5,6 +5,8 @@ A SQLite database (`search/corpus.sqlite`, git-ignored, ~89 MB) built by script 
 ## Rebuild
 
 ```sh
+python3 map/geodata/build_regions_1941.py   # only when the polygons change (fetches Natural Earth)
+python3 map/campaign/build_place_parents.py # after build_places.py: place_parents.csv; read by build_index
 python3 search/build_index.py           # ~25 s, 89 MB (books + records ~8 s; docs layer ~15 s, mostly unit/place tagging)
 python3 search/build_index.py --cands   # + ~570 extra unit mentions from phrase patterns via units/build_aliases rules; ~2.5 min; noisy, off by default
 python3 search/make_reports.py          # search/reports/gaps_J.md, conflicts.md (reads reports/fp_estimate.txt)
@@ -28,6 +30,8 @@ transcripts exist, since a download alone adds nothing searchable (a full text i
 | `record_places(rid,role,raw,place_id,lat,lon,acc_m,relation)` | record place strings via `place_map.csv` (offsets/midpoints as built there), fallback `places.csv` names |
 | `doc_passages(id,src,path,item,ref,frame_or_page,date_lo,date_hi,lang,heading,text,date_basis)` | the docs layer, 13,239 passages (see below). `doc_passages_fts`: FTS5 trigram over `heading`, `text` |
 | `doc_mentions(pid,kind,id,surface,conf,method,start)` | unit / place mentions of a passage (`pid` = `doc_passages.id`), same tagger and `conf` codes as `mentions`; English text only |
+| `regions(id,name,kind,parent,source,note,geojson)` | 19 polygons of `map/geodata/regions_1941.geojson`: Malay states, Straits Settlements parts (`penang` = island + Province Wellesley, `malacca_settlement`, `singapore_island`), Thai `songkhla`/`pattani`/`yala`/`narathiwat`, and the unions `malaya`, `straits_settlements`, `siam_south`. Natural Earth 10m admin-1 (public domain), modern boundaries adjusted to 1941 (each adjustment in `note`; KL merged into Selangor; Labuan outside the box) |
+| `place_parents(place_id,parent_id,relation,method)` | `map/campaign/place_parents.csv`: `in` / `near_border` (within 2 km of a border, or snapped from the generalised coast within 5 km; one row per candidate) = part_of; `contains` = place_id contains parent_id (read as member): region -> child region, area -> places inside its `acc_m` circle |
 | `dispositions`, `places`, `units`, `oob_timeline` | copies of `island_dispositions.csv`, `places.csv`, `units.csv` (+ `ech_w` echelon weight), `oob_timeline.csv` |
 
 ### Sentence dates (`date_lo`/`date_hi`, `date_basis`)
@@ -68,7 +72,9 @@ python3 search/q.py doc 138高地 --src jacar: -n 5                             
 python3 search/q.py doc 戦車                                                        # terms under 3 characters (most two-kanji words) fall back to LIKE scans (slower, unranked)
 python3 search/q.py unit C_2_29AIF --from 1942-01-14 --to 1942-01-20            # sentences naming the unit, each with the records citing it or "NO RECORD" (* = record places it)
 python3 search/q.py unit "Guards" --unextracted                                  # name/short/id substring, or a surface string; only sentences with no record on that unit
-python3 search/q.py near Muar --km 15 --from 1942-01-18 --to 1942-01-20 --side J # placing records + sentences with places within 15 km (place id/name or "lat,lon")
+python3 search/q.py near Muar --km 15 --from 1942-01-18 --to 1942-01-20 --side J # placing records + sentences whose place circle meets the 15 km circle (place id/name or "lat,lon")
+python3 search/q.py near yong_peng --km 10 [--precise]                           # precise first; Johore-only mentions flagged VAGUE and last; --precise drops them (--include-vague = default)
+python3 search/q.py in johore                                                    # anything tagged with a place whose part_of chain includes it (also singapore_island, perak, malaya, siam_south, an area id)
 python3 search/q.py gaps --side J --from 1941-12-08 --to 1942-02-15 -n 30        # see below; --src S, --no-plans, --max-per-unit N
 python3 search/q.py conflicts --from 1942-01-01 --to 1942-01-31 --km 30 --sents  # --same-src also allows two records of one source
 python3 search/q.py ctx jm54 760 -k 5                                            # sentence +-5 with heading, mentions and records
@@ -87,3 +93,12 @@ All take `--json` (and `--full` for untrimmed text). Record marks: `<rid type* d
 ## Limits
 Docs layer: unit tagging needs the alias table to know the string, so the extracts' compact unit codes (`2/12FF`, `2/1GR` in the CSV `unit` columns) are not tagged, and Japanese unit/place names only by the `ja_rule` pass (jacar only) (`unit C_2_12FF` finds the Condon passages only where the text spells out "2/12 Frontier Force Regiment"); search them with `doc`. `gaps` and `conflicts` (and so `make_reports.py`) stay on book sentences + records: documents have no extracted records, so every unit/place passage would read as a gap. The trigram index cannot rank terms under 3 characters. Full-text page numbers (`p~N`) are guessed from running heads.
 J gaps are few because J unit mentions are only found where the alias table already has the string (about 1,750 J mentions, 805 sentences with a J unit and a place in range). Wigmore/Kirby/Prasad refer to "the Japanese" or to anaphors for most Japanese actions, which no sentence-level tagging resolves; use `--cands` or extend `units/aliases.csv`. Place tagging has no disambiguation for generic names ("the Gap", "the Causeway" resolve to one place each).
+
+## Regions and uncertainty-aware place matching
+- **Regions** (`map/geodata/regions_1941.geojson`, built by `map/geodata/build_regions_1941.py`): one feature per 1941 unit, properties `id, name, kind (state|settlement|province|country), parent (malaya|straits_settlements|siam), source, note`. Ids match `places.csv` where one exists (`johore`, `singapore_island`, `penang`); `malacca_settlement` avoids the town `malacca`. Coastlines are Natural Earth's generalised ones (Singapore reclamation is modern).
+- **Hierarchy** (`map/campaign/build_place_parents.py` -> `place_parents.csv`): smallest region containing the point (shapely, local km projection). Within 2 km of a border: `near_border` rows for every candidate; outside all polygons but within 5 km (coast): `near_border`, method `coast_snap5km`. 52 places (Saigon, Japan, Java ...) lie outside the box and get no parent. `places.csv` is untouched; `build_places.py` could read `place_parents.csv` later.
+- **`in X`** (region id/name or place id): `place_parents` chain closure. Places reached only via a `near_border` link are tagged `border` (ranked after `in`). Areas use their `contains` (circle) members. The place row with the same id (`Johore` mentions) is included.
+- **`near P --km K`**: each mention is a circle of `acc_m` (capped 50 km for scoring; a missing `acc_m` counts as 1 km); it matches when it meets the K-km circle. `score` = overlap of the two circles / mention-circle area (1.0 = the mention lies wholly within K km); ordering is vague flag, then -score, then date (`--by-date` restores date order). `vague` = uncapped mention radius > 5 x K. Applies to sentences, placing records (`record_places.acc_m`) and document passages.
+- **Operational areas** stay circles; hand shapes go in `map/campaign/area_shapes.csv` (nothing reads it yet).
+- **Not done (linear references)**: `place_map` rows `along_road:a|b` and `between:a|b` and milestone ranges ("MS 60-79", "Slim River area (MS 68-77)") are not tagged as mentions (the matcher skips those relations), so there is nothing to index as a polyline. Future work: tag them as segments of `map/campaign/roads_layer.json` lines and match by distance to the line.
+- `python3 search/test_regions.py` checks the containments (parit_sulong in johore, bukit_timah in singapore_island, singora in siam_south ...).

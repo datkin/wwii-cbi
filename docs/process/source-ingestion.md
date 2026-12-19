@@ -213,6 +213,9 @@ Old and new kanji forms are folded at index and query time, so 戰車 and 戦車
 | `map/campaign/milestones.csv` | road milestones (count, ms, lat, lon, basis); Perak count from Ipoh, increasing southward | hand / tactical pilot |
 | `map/campaign/places.csv` | **canonical gazetteer** (generated): `id,name,alt,kind,lat,lon,acc_m,method,src,n_refs` | `build_places.py` |
 | `map/campaign/place_map.csv` | every raw string seen → place id + relation + confidence, or `unresolved` + reason (generated) | `build_places.py` |
+| `map/geodata/regions_1941.geojson` | 1941 region polygons (Malay states, Straits Settlements parts, Thai provinces; `malaya`, `siam_south`). Natural Earth 10m admin-1 (public domain), modern boundaries adjusted to 1941, adjustments in `note` | `map/geodata/build_regions_1941.py` |
+| `map/campaign/place_parents.csv` | part_of chain per place by point-in-polygon: `place_id,parent_id,relation[in\|near_border\|contains],method` (near_border = within 2 km of a border or a coast snap; `contains` = area circle / region members) | `map/campaign/build_place_parents.py` |
+| `map/campaign/area_shapes.csv` | hand polygons / line buffers for `kind=area` rows (`id,wkt_or_ref,note`); areas are `acc_m` circles until a row exists | hand |
 | `map/campaign/gazetteer.csv` | 2026-12-18 prototype, read only as method `existing` | frozen |
 
 - **Ids:** snake_case of the period spelling (`parit_sulong`, `alor_star_aerodrome`). Ids are permanent.
@@ -230,6 +233,7 @@ Old and new kanji forms are folded at index and query time, so 戰車 and 戦車
 - **Proposals:** automated passes write `search/reports/place_proposals.csv`
   (`name_as_written,romanised,place_id|NEW,lat,lon,acc_m,method,evidence,conf`). After review they go into `places_seed.csv` / `place_alias.csv`,
   followed by `build_places.py`.
+- **Regions and uncertainty:** a place's `acc_m` is a circle, and search treats it as one (`q.py near`: circle meets circle, precise first, vague flagged; `q.py in <region>`: the part_of chain). So keep `acc_m` honest, and give a vague mention the vague place (`johore`, `west_coast`), not a guessed point. Add new states/settlements to the regions builder, not to places.csv.
 - **Modern versus period:** reclaimed land, reservoirs and renamed places. The period map wins for 1941 geography. Modern names go in `alt`.
 
 ### 8.4 LLM passes for resolution
@@ -263,6 +267,7 @@ Old and new kanji forms are folded at index and query time, so 戰車 and 戦車
 python3 units/rebuild.py
 python3 units/build_strength.py $(python3 <landed.py>)       # never bare
 python3 map/campaign/build_places.py
+python3 map/campaign/build_place_parents.py                  # place_parents.csv (regions_1941.geojson is built by map/geodata/build_regions_1941.py, rarely)
 python3 map/campaign/build_state.py                           # campaign.json
 python3 analysis/stands/analyse.py
 python3 search/build_index.py && python3 search/make_reports.py
