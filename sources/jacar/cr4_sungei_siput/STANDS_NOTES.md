@@ -1,5 +1,7 @@
 # Proposed changes to `analysis/stands/stands.csv` from I/4 Gds combat report No. 4 (Sungei Siput, 26-27 Dec 1941)
 
+**Status: APPLIED 2026-12-19** to `analysis/stands/stands.csv` and `units/strength_manual.csv` (v0.30): S09 changes applied except `night` (kept n); S09a not added; the derived after_loss strength row not written; the Masaki/Kunishi question left for the user; see `analysis/stands/CHANGELOG_jacar_cr4_sungei_siput.md`.
+
 These are proposals only: stands.csv has **not** been edited. Citations use `jacar:<ref>@<frame>`. Stand times are Malayan civil time
 (= Tokyo − 1:30); Tokyo time is given in brackets. Each item gives **field: current → proposed**, then the evidence.
 Priority: **A** = a number or time from the unit's own account; **B** = adding a unit or a note; **C** = a new stand candidate.

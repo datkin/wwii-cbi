@@ -1,5 +1,7 @@
 # Proposed changes to `analysis/stands/stands.csv` from I/4 Gds combat report No. 5 (Klang, 10-11 Jan 1942)
 
+**Status: APPLIED 2026-12-19** to `analysis/stands/stands.csv` and `units/strength_manual.csv` (v0.31): S16 changes applied (start 12:00 kept; J_II_4GDS not added); S15 `alt_ja` applied, its `att_units` addition not; the derived after_loss strength row not written; the S29/S30 note applied in the cr6 pass (v0.32); see `analysis/stands/CHANGELOG_jacar_cr5_klang.md`.
+
 Proposals only: stands.csv has **not** been edited. Citations `jacar:<ref>@<frame>`. Stand times are Malayan civil time (= Tokyo − 1:30), Tokyo in
 brackets. Priority **A** = number/time from the unit's account; **B** = unit or note; **C** = new stand candidate.
 Caveat: battalion report; enemy strengths and "destroyed" claims are estimates; Japanese tables reliable.

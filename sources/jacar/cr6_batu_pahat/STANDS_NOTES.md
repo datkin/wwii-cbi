@@ -1,5 +1,7 @@
 # Proposed changes to `analysis/stands/stands.csv` from I/4 Gds combat report No. 6 (JACAR C14110710100 to C14110711600)
 
+**Status: APPLIED 2026-12-19** to `analysis/stands/stands.csv` and `units/strength_manual.csv` (v0.32): S29, S30 and S26 changes applied (times corrected from the transcript); S29a not added (no British unit identified); the JM-54 clause and the derived after_loss strength row not written; see `analysis/stands/CHANGELOG_jacar_cr6_batu_pahat.md`.
+
 These are proposals only. stands.csv has **not** been edited. Citations are `jacar:<ref>@<frame>`. Each item is **field: current → proposed**, followed by the evidence.
 
 Times are Malayan, with the document's Tokyo time in brackets (Malaya = Tokyo − 1:30).
