@@ -28,7 +28,8 @@ Phase 0 is done; phase 1 (extraction) and phase 2 (map) have been piloted.
 
 ## Process
 
-New sources, transcription, the gazetteer and the unit resolver follow `docs/process/source-ingestion.md`: register every URL,
+New sources, transcription, the gazetteer and the unit resolver follow the `historical-source-corpus` skill (datkin/ai-resources)
+plus this project's profile, `docs/process/source-ingestion.md`: register every URL,
 build a page map, transcribe and translate into `sources/<collection>/<item>/`, index, resolve units and places through
 `units/resolve.py` and `map/campaign/places.csv`, and send proposals through a review list before they are applied.
 

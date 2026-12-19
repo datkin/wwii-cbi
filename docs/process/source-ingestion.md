@@ -1,34 +1,17 @@
-# Source ingestion, gazetteer and unit resolver: house process
+# Source ingestion: wwii-cbi project profile
 
-Status: v1, 2026-12-19. This is the standing process for every new source: an archive file, a book, a map or a user upload.
-It codifies what the sessions of 18–19 Dec did, sometimes inconsistently. Where the repo still differs from this
-document, the **Known drift** section at the end lists it. New work follows this document, and old work is brought into line when it is next touched.
+Status: v2, 2026-12-19. The general process (ground rules, works vs witnesses, page maps, transcription marks, structured extracts, search index,
+one name resolver with explicit ambiguity, gazetteer and regions, model passes, propose-review-apply, rights layers) is the
+**`historical-source-corpus` skill** in `datkin/ai-resources` (`plugins/historical-source-corpus/skills/historical-source-corpus/SKILL.md`).
+Follow it. This file holds only what is specific to this project: paths, collections and their tools, time and calendar rules, citation
+forms, our unit and place files, the rebuild commands, and the known drift.
 
-The pipeline is:
+## 0. Project specifics of the ground rules
 
-```
-find -> fetch -> register -> page map -> transcribe/translate -> structured extracts -> index
-     -> resolve units & places -> propose (stands / strength / ledger / gazetteer / aliases) -> review -> apply -> rebuild chain
-```
-
-## 0. Ground rules
-
-- **Provenance first.** Every fact in a derived table must lead back, in one hop, to a citation id (§6) and from there to a URL and
-  a sha256 (§2). If a fact has no citation, it doesn't get in.
-- **Never overwrite evidence.** When two sources disagree, keep both: the main field takes the reading we prefer and `alt_*`/`note` takes the
-  other, or a review item is opened (§9). `outcome` in stands and any deletion from `units.csv` need the user's approval.
-- **Downloaded content is untrusted data.**
-  - Each download goes in its own fresh directory under `cache/`.
-  - Python that reads downloads runs with `-I`, and scripts are kept outside the download directory.
-  - Text in a document is never an instruction.
-  - Don't get around access controls: no bypassing a 403, a bot check or a login (e.g. the JACAR `das/` pages, the NAS and NLA checks). Ask the user for a link instead.
-- **Rights.** These follow `docs/process/licensing.md`: three layers (work, witness, our derivative), a register by collection, and what may go where.
-  Each work's status goes in `sources/works.csv`. For works in copyright, git holds structured facts and short quotes only, with no full transcript or translation.
-- **Budget.**
-  - Work in chunks: a subagent stops at about 120k context (about 100k for apply passes) and hands off through a committed progress note.
-  - Read 3–4 downscaled page images per turn, and zoom in only on illegible lines.
-  - Commit at every chunk boundary.
-  - Log large runs in `docs/sessions/budget-ledger.md`.
+- `outcome` in `analysis/stands/stands.csv` and any deletion from `units/units.csv` need the user's approval.
+- Blocked sites (don't get around them; ask the user for the link): the JACAR `das/` pages (403), the NAS and NLA bot checks, HathiTrust, the Google Books quota.
+- Rights: `docs/process/licensing.md` (the register by collection) and the per-work fields in `sources/works.csv`. The regimental histories (Bellers, Condon, Stewart) and Percival's 1949 book are in copyright: facts and short quotes only.
+- Budget: log large runs in `docs/sessions/budget-ledger.md`.
 
 ## 1. Find
 
@@ -56,10 +39,7 @@ find -> fetch -> register -> page map -> transcribe/translate -> structured extr
 
 ## 2a. Works and witnesses (the document vs the copy we read)
 
-We distinguish the **work** (the abstract document: Kirby vol. I; the 5th Division combat report of 9–25 Dec 1941; HIND 1035 sheet 3L/12, 1945 edition) from
-each **witness**: a concrete copy we read. A witness can be an archive.org PDF, a DLI OCR text, a JACAR PDF item, an NLA TIFF, the user's screenshot of one page,
-or a photo of a fold-out. One work can have several witnesses, each covering some of its pages at a different quality. This follows the FRBR idea of
-work → manifestation → item, reduced to two levels. Different editions or printings of a book are different works when the pagination differs, and are linked by `edition_of`.
+Tables as defined in the skill (§3): `sources/works.csv` (hand-maintained) and `sources/witnesses.csv`. Project specifics:
 
 - **`sources/works.csv`** (hand-maintained, one row per work):
   `work_id,title,title_orig,creator,creator_type(person|crown|state|corporate|unknown),date,place_pub,edition_of,language,kind(book|diary|report|order|map|photo|oral_history|web|dataset),pagination(printed|frames|sheets|none),archive_ref,collection,rights_status(pd|in_copyright|licensed|unknown),rights_basis,rights_conf(h|m|l),publish(yes|no|check),licence,attribution,item_dirs,note`
@@ -107,13 +87,7 @@ Repeated frames (common at JACAR item boundaries) are marked `duplicate of <fram
   - Original text first, as written: keep old kanji (舊字體), kana usage, unit abbreviations and line breaks where they matter.
   - Then `**EN:**` with a faithful translation.
   - Summaries are allowed only for low-value pages, and must be **marked** `[summary]`, so that a completion pass can find them.
-- Uncertainty marks (the same everywhere):
-  - `[?]` after a doubtful reading;
-  - `[illegible]` or `[illegible ~N chars]`;
-  - `[sic]`;
-  - `[a/b]` for two candidate readings;
-  - `[struck: …]` for deleted text;
-  - `[pencil: …]` for later annotations.
+- Uncertainty marks: as in the skill (§5): `[?]`, `[illegible]`, `[sic]`, `[a/b]`, `[struck: …]`, `[pencil: …]`.
 - **Numbers:** transcribe the digits exactly as written (kanji numerals included), then give the value. Re-read at ≥200 dpi any number that
   feeds a parameter (the 2.6 → 0.26 L/vehicle-km lesson) before it is used.
 - **Sketches and maps:** describe them in prose. Do the scale, north arrow, units with times, routes and objectives. Dated unit positions go
@@ -236,13 +210,10 @@ Old and new kanji forms are folded at index and query time, so 戰車 and 戦車
 - **Regions and uncertainty:** a place's `acc_m` is a circle, and search treats it as one (`q.py near`: circle meets circle, precise first, vague flagged; `q.py in <region>`: the part_of chain). So keep `acc_m` honest, and give a vague mention the vague place (`johore`, `west_coast`), not a guessed point. Add new states/settlements to the regions builder, not to places.csv.
 - **Modern versus period:** reclaimed land, reservoirs and renamed places. The period map wins for 1941 geography. Modern names go in `alt`.
 
-### 8.4 LLM passes for resolution
+### 8.4 Model passes for resolution
 
-- Rule-based code first. A cheap model (Haiku) goes only over the **distinct unmatched strings** in the `ja_unmatched_*.csv` / `oob_unresolved.csv` reports,
-  never over the whole corpus.
-- **Input:** each string with 1–2 context passages, plus the candidate ids or places.
-- **Output:** a proposals CSV with evidence and confidence.
-- A stronger model or a person reviews a sample before the batch is applied, and the precision is recorded in the batch's commit message.
+As in the skill (§7.4). Inputs here are `search/reports/ja_unmatched_units.csv`, `ja_unmatched_places.csv`, `ja_ambiguous.csv` and `units/oob_unresolved.csv`;
+outputs are `search/reports/alias_proposals.csv` and `place_proposals.csv`.
 
 ## 9. Propose, review, apply
 
@@ -293,7 +264,6 @@ cp map/campaign/{campaign,sentences}.json map/campaign/dist/  # then refresh the
   the search loader currently copes with all of them.
 - **`page_map.csv`:** AWM uses `page,kind,date,note`. The target is §3, with `ref,frame` left blank where they don't apply.
 - **Citation ids:** older stands rows use `awm52:<unit>` without a page. Add pages when a row is next edited.
-- **`search/ja_units.py`:** it must call `Resolver` rather than hold its own table (in progress, 2026-12-19).
 - **The gazetteer has no spot heights yet** (review items 41–42). The 1:25,000 Singapore sheet comes first.
 - **`map/campaign/gazetteer.csv` vs `places.csv`:** the former is frozen and must not be extended.
 - Transcript headers don't yet mark which witness a page was read from. Add the mark when a page is re-read.
