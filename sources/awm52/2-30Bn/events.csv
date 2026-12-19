@@ -1,0 +1,70 @@
+date,time_local,place,type,detail,quantities,page,conf
+1942-01-14,15:30,Gemas road 57-61 MP,enemy_observed,"Lone enemy recce plane over posns (narr. ~15:40), returned towards Tampin ~10 min later",1 aircraft,"059:p.7,45",high
+1942-01-14,16:00,Sungei Gemencheh 57 MP,enemy_observed,"4-5 cyclists, then ~150x behind compact column 4-5 abreast; 3 motorcyclists; no trucks",~250 through + ~500 in ambush + 400-450 W of bridge,059:p.45-46,high
+1942-01-14,16:02,Sungei Gemencheh 57 MP,enemy_observed,"Phone report ""enemy cyclists moving through""; wire then cut",,"059:p.7,39",high
+1942-01-14,16:10,Sungei Gemencheh 57 MP,bridge_destroyed,"Bridge blown on Coy Comd order (log 16:10; narr. ~16:20, ""sprung approx 1615"")",1 wooden road bridge,"059:p.7,46,57",high
+1942-01-14,16:10,Sungei Gemencheh 57 MP,ambush,B Coy (3 Pls) fires on cyclist column for 15-20 min; arty never fired (lines cut),"J cas claimed 350-400 W of bridge (Coy Comd); ""app. 600"" (App A); ~800 total (narr. p.77)","059:p.46-47,77,151",med
+1942-01-14,16:30,Gemencheh-Quarry Rd,contact,Enemy cyclists allowed through double back and engage rear posts; Lt Head wounded,,059:p.48,high
+1942-01-14,17:00,Quarry Rd jungle,casualty,First fatal casualty: L/Sjt killed in jungle while Coy HQ party lay up,1 KIA,059:p.50; 061:p.58,high
+1942-01-14,17:00,Gemas posn,contact,17:00-24:00 patrol brushes with enemy patrols,2 wounded,059:p.7,high
+1942-01-14,23:35,58.5 MP,contact,"Enemy patrol ""completely wiped out"" by party under two Sjts; enemy digging in at 58.5 MP",,059:p.7,high
+1942-01-15,04:30,58.5 MP,attack,A Coy fighting patrol (1 Pl) to attack enemy at wire-break and reach B Coy,,059:p.8,high
+1942-01-15,08:00,61 MP,contact,"Narr.: first enemy tanks approach, fire on A/Tk guns (log 09:15: two tanks down road)",,"059:p.8,60",med
+1942-01-15,09:25,61 MP,attack,Tank attack: 2 tanks destroyed by A/Tk 09:25-30; 2 more 09:40 + 1 damaged by A/Tk rifle grenade,"4 destroyed, 1 damaged",059:p.8,high
+1942-01-15,09:50,57 MP bridge,shelled,Own 25-pdrs fire on bridge/road: smoke-HE-smoke signal to ambush Coy,,059:p.8,high
+1942-01-15,11:00,61 MP,attack,General battle; enemy tank attack stopped by arty at close range; own mortars very effective,,059:p.8,high
+1942-01-15,12:10,61 MP Bn HQ,air_attack,Dive bombing of Bn HQ; 1 vehicle damaged; delayed D Coy attack,,"059:p.8,64-65",high
+1942-01-15,12:45,Hill 1000x fwd of 61 MP,attack,D Coy bayonet attack; penetrates 300x; stopped by MG fire; withdrawn,claimed >100 J for ~20 own (narr.),"059:p.8,66-67",med
+1942-01-15,13:15,61 MP,air_attack,Heavy dive bombing and MG from air on Bn area,,059:p.8,high
+1942-01-15,13:30,61 MP,air_attack,Third air attack ~13:30-14:00 destroys SAA truck (narr.),1 SAA truck,059:p.69,med
+1942-01-15,14:00,61 MP C Coy,attack,"Tank attack on C Coy (1 medium, 2 light); 1 destroyed (log); light tank knocked out by A/Tk rifle after >30 rds; medium by mortar",3 tanks; 1-2 destroyed,"059:p.8,70",high
+1942-01-15,14:15,61 MP,withdrawal,"General withdrawal ordered; 1 of 4 25-pdrs saved, 3 abandoned (breech blocks removed); both A/Tk guns disabled","3 x 25-pdr, 2 A/Tk guns lost","059:p.8,72-73",high
+1942-01-15,15:15,61 MP -> Gemas,withdrawal,Contact broken; withdrawal by rly and rubber; troops banked up ~30 min under air attack,,"059:p.8,75",high
+1942-01-15,,Gemas (14-15 Jan),casualty,"Narr. final: 1 off + 17 OR killed, 4 off + 51 OR wounded, 8 OR missing (excl. gunners); roll call ~120 incl. missing","18 K, 55 W, 8 M",059:p.77,high
+1942-01-15,,Gemas (14-15 Jan),casualty,"Appendix lists 14-15 Jan: 11 KIA + 1 DOW, 5 missing, 3 MBW; +4 cut-off men shot at Muar 3 Feb, +1 DOW KL gaol",~22-27,061:p.58-63,high
+1942-01-15,,Gemas,enemy_observed,"Enemy force ""one Regt (3 Bns) plus Arty + Tanks"" (ms note); ""upwards of a Bde""",3 Bns + arty + tanks,"059:p.71,76",med
+1942-01-16,18:30,"Fort Rose Estate, right flank",ambush,C Coy fighting patrol ambushed by est. 2 enemy coys; patrol leader & Cpl wounded and missing,"1 K, 2 W&M",059:p.10,high
+1942-01-16,19:00,Gemas,shelled,Own arty shells Gemas all night; enemy counter-battery,,059:p.10,high
+1942-01-17,14:30,Fort Rose Estate,contact,12 Pl patrol meets enemy in strength preparing to attack right fwd Coy; heavy mortar & SA fire; casualties,,059:p.10,high
+1942-01-17,20:00,Rubber Estates of Johore,shelled,New area heavily shelled by enemy arty,,059:p.11,high
+1942-01-18,10:00,Batu Anam,air_attack,Shelling and aerial bombing,,059:p.11,high
+1942-01-20,21:30,115 MP Segamat,bridge_destroyed,Road and rail bridge demolished; armd cars cover withdrawal,2 bridges,059:p.12,high
+1942-01-23,14:00,Yong Peng,air_attack,Heavy bombing of D Coy,1 KIA,059:p.13,high
+1942-01-24,00:01,Yong Peng,bridge_destroyed,Yong Peng bridge demolished before C & D Coys withdraw,1 bridge,059:p.14,high
+1942-01-24,,Ayer Hitam crossroads,air_attack,"Heavy bombing near D Coy (18 bombs), no casualties; CO made 9 requests for air support",18 bombs,059:p.14,high
+1942-01-25,08:00,Lalang hill 60.5 MP,contact,12 Pl patrols contact enemy fwd of lalang hill,,059:p.14,high
+1942-01-25,11:00,Ayer Hitam,enemy_observed,Enemy ~1 Coy on right of A Coy dispersed by mortar; 11:30 field gun crew dispersed; 14:00 two MGs knocked out by mortar,,059:p.14-15,high
+1942-01-25,16:00,Ayer Hitam fwd coys,attack,Attack by at least 1 Bn (narr.: >=2 coys halted 80 yd out); broken up with heavy loss; preceding arty landed in swamp,J >=1 Bn,"059:p.15,82",high
+1942-01-25,17:00,Ayer Hitam,attack,Further attack on right flank defeated,,059:p.15,high
+1942-01-25,17:45,Ayer Hitam crossroads,shelled,"Barrage at regular intervals until 19:30 (narr.: probably 5.9-in, ~1.5 h; >200 shells at Sembrong bridge, no hit)",13 K&W,"059:p.15,81,83",high
+1942-01-25,18:30,Ayer Hitam left flank,attack,Heavy attack; Coy of 2 Loyals forced back with heavy casualties; enemy sets up 4 MGs + 2 mortars on captured hill,,059:p.15,high
+1942-01-25,19:00,Ayer Hitam main rd,contact,7 Pl defeats enemy crossing main rd; 3 MG posts silenced (narr.: grenaded MG crews setting up),2 own cas,059:p.15,high
+1942-01-25,21:00,Sembrong bridge,bridge_destroyed,Bridge blown 30 min after last troops crossed (20:30),1 bridge,059:p.15,high
+1942-01-25,,Ayer Hitam,casualty,"Narr. 2 totals: own 4 OR K, 12 W, 1 M; J est 250-300; 3-in mortars jettisoned after >1000 yd swamp",4K 12W 1M,059:p.85-86,med
+1942-01-26,04:00,40.5 MP,ration,"First hot meal for 7 days (1/2 tin stew, 1/2 pint tea)",,059:p.16,high
+1942-01-27,,Namazie Estate,air_attack,"Bombing of estate and main rd junc; several cas A Coy, A/Tk and arty",,059:p.16,high
+1942-01-28,13:45,"Namazie Estate, D Coy",contact,D Coy fighting patrol engages enemy (~1 Coy),1 K 3 W,059:p.17,high
+1942-01-28,16:00,"Namazie Estate, D Coy",attack,Attack by ~1 Bn on D Coy; pinned by fire; B Coy reinforces,J ~1 Bn,059:p.17,high
+1942-01-28,16:40,Namazie Estate,attack,Counter-attack (2 Pls C Coy + 1 Pl D Coy) with bayonet; enemy retreats under lachrymatory smoke; armd cars inflict heavy cas,,059:p.17,high
+1942-01-28,,Simpang Rengam 27-29 Jan,casualty,"Appendix: 7 KIA, 2 MBW (28 Jan)","7 K, 2 MBW",061:p.58-61,high
+1942-01-29,02:00,29 MP,rest_fatigue,"After 12-mile night march ""greatly fatigued""; hot tinned rations",12 miles,059:p.18,high
+1942-01-30,07:00,23 MP,contact,Enemy patrol dispersed by C Coy; 1 wounded prisoner; maps from dead,1 PW,059:p.19,high
+1942-01-30,07:00,23 MP area,air_attack,Armd cars on patrol attacked and bombed; Sjt killed,1 K,059:p.19,high
+1942-01-31,07:30,Causeway,bridge_destroyed,Causeway blown,,059:p.20,high
+1942-02-08,,Johore Strait,contact,Boat patrol fired on by MG; WO2 missing; ~1 h MG/LMG exchange across Strait,1 M,059:p.23,high
+1942-02-09,,Causeway sector,shelled,All Coy areas heavily shelled; 4.5-in only ~40 rpg with troops,~40 rpg,059:p.24,high
+1942-02-09,21:00,Kranji / S. Mandai,enemy_observed,Enemy landing on 2/26 Bn front; mortar & MG fire on S. Mandai,,059:p.24,high
+1942-02-10,00:01,S. Mandai Kechil,night_attack,Barges land troops on mud-spit; MG & mortar fire; narr.: barrage ~03:30 15-20 min from 6 x 3-in mortars + 4 MMGs,,"059:p.24,129",med
+1942-02-10,04:30,Causeway,ammunition,4.5-in tps withdraw with only 4-5 rpg; mortars fire all bombs before moving (narr.: 360 rds),360 mortar rds,"059:p.25,130",high
+1942-02-10,05:30,Causeway / Woodlands,bridge_destroyed,Fuel dumps/oil tanks blown (narr.: 2 million gal aviation spirit),,"059:p.25,130",high
+1942-02-10,13:00,Mandai Rd,shelled,Heavy shelling at 1/2-3/4 h intervals 13:00-17:00 several HQ Coy cas,,059:p.25,high
+1942-02-11,10:40,Pipeline / Mandai Rd junc,attack,"D Coy heavily engaged by enemy from S. Mandai, surrounded front/flanks/rear; Baluch attack (zero 11:00) never arrives","D Coy 6 K, 8 W (Booth)","059:p.26-27,138-142",high
+1942-02-11,10:45,Mandai Rd crossroads,contact,C Coy patrol pinned (several cas); HQ Coy patrol inflicts 10-15 cas on J patrol,10-15 J cas,059:p.27,high
+1942-02-11,11:00,Mandai Rd,withdrawal,Withdrawal to RV 759208; armd cars shoot way through; MG truck abandoned; enemy follows up for first time,,"059:p.27,136",high
+1942-02-11,,Mandai 10-11 Feb,casualty,"Appendix: 7 KIA, 2 DOW, 2 MBK, 2 M&W, 2 MBW, 3 M",18,061:p.58-63,high
+1942-02-12,09:30,Seletar / Pierce Reservoir,contact,Enemy patrol fires on fwd post; 1 killed; ~60 enemy seen 10:00 on B Coy front,1 K,059:p.28,high
+1942-02-12,20:00,Seletar,contact,Enemy movement and firing on B Coy and 2/26 Coy fronts; 1 killed (21:30 another),2 K,059:p.28-29,high
+1942-02-13,02:15,Seletar Rifle Range,bridge_destroyed,Seletar ammunition dump blown during withdrawal (demolition),,059:p.29,high
+1942-02-13,12:30,Ang Mo Kio,bridge_destroyed,Canal bridge to be blown before withdrawal,,059:p.30,med
+1942-02-14,,Tyersall Palace,shelled,Heavy shelling of Trig Hill (B Coy); own arty restricted by higher comd,,059:p.31,high
+1942-02-15,20:00,Tyersall Palace,capture,Cease fire 20:00; capitulation,,059:p.32,high

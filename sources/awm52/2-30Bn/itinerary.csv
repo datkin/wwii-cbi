@@ -1,0 +1,49 @@
+date,time_local,place,unit,activity,mode,detail,page,conf
+1941-12-01,11:14,Batu Pahat,2/30 Bn,alert,static,Code word SEAVIEW; A & D Coys to Batu Pahat aerodrome 17:50,766:p.2,high
+1941-12-08,03:50,Batu Pahat,2/30 Bn,alert,static,Word of Kota Bharu landing,766:p.2,high
+1941-12-08,13:00,Batu Pahat -> Kluang aerodrome (Personnel Hill),2/30 Bn,move,MT,Role defence Kluang aerodrome; Bn HQ est 15:50,766:p.3,high
+1941-12-12,10:10,Kluang -> Jemaluang,2/30 Bn less C Coy,move,MT,Positions 3H/12 HQ 838267 A 843271 B 843274 D 763263; in posn 15:00,766:p.4,high
+1941-12-22,,Jemaluang,C Coy,rejoin,MT,C Coy rejoins from Kluang,766:p.6,med
+1942-01-09,15:15,Jemaluang -> Batu Anam,C Coy,move,MT,Advance guard; arr 23:45 at 128 MP covering posn,059:p.4,high
+1942-01-09,22:15,Jemaluang -> Batu Anam,2/30 Bn,move,MT,"Night move, heavy rain; carriers by road via Kluang (3 handed in)",059:p.4,high
+1942-01-10,06:30,Batu Anam,2/30 Bn,arrive/deploy,MT,Defence of road/rail crossing; Coys disposed 11:00,059:p.4,high
+1942-01-11,15:30,61 MP Gemas road,D Coy,move,MT,Covering position for Bn deployment,059:p.5,high
+1942-01-12,10:00,"Gemas position, 61 MP",2/30 Bn,occupy,MT,"O Gp 08:00; all ferried fwd by 10:30 (2/2 Res MT); no digging, concealment from air",059:p.36-37,high
+1942-01-13,16:30,Sungei Gemencheh bridge 57 MP,B Coy,move,foot,Ambush posn; sections at >=500x intervals; last sec left Bn area 17:30; in posn by dusk,"059:p.7,38,41",high
+1942-01-14,11:00,61 MP -> Segamat 110.25/112.75 MP,Rear A Ech / B Ech,move,MT,Transport back to Bde harbours,059:p.7,high
+1942-01-14,16:20,Sungei Gemencheh 57 MP,B Coy,ambush,foot,Bridge blown ~16:10-16:20; withdrawal into jungle after 15-20 min firing; Coy splits in two groups,"059:p.7,46-49",high
+1942-01-15,10:45,61 MP,B Coy (main body),rejoin,foot,Main body under Lt Jones rejoins via D Coy posn (log: 11:15); 5 rearguard men cut off,"059:p.8,50",high
+1942-01-15,14:15,61 MP,2/30 Bn,withdrawal ordered,foot,General withdrawal; clean break 15:15 via rly and rubber to Gemas,059:p.8,high
+1942-01-15,18:00,Fort Rose Estate,2/30 Bn less A Coy,arrive,foot,Night perimeter; A Coy to 2/26 Bn; B Coy 2/26 Bn (Schwartz) under comd,059:p.8,high
+1942-01-16,09:00,Fort Rose Estate,B Coy HQ party (Duffy),rejoin,foot,38-strong party back (narr. ~12:00),"059:p.10,51",med
+1942-01-17,18:50,Fort Rose -> Rubber Estates of Johore,2/30 Bn,withdrawal,foot,"In new posn 20:30, fwd posts 1500x W of estate village",059:p.11,high
+1942-01-18,06:00,Rubber Estates of Johore -> 2 MP N of Batu Anam,2/30 Bn,relieved/withdrawal,foot,Relieved by 2/26 Bn; hot meal 13:00,059:p.11,high
+1942-01-18,20:00,Batu Anam -> Buloh Kasap,2/30 Bn,withdrawal,foot,Along rly line; fwd Coy arr Buloh Kasap 00:30 19 Jan,059:p.11-12,high
+1942-01-19,03:30,Buloh Kasap -> Labis Bahru Estate (114 MP),2/30 Bn,move,MT,Arr 05:00; rest; no rations until 16:00-18:00,059:p.12,high
+1942-01-19,20:00,115 MP,2/30 Bn,occupy,foot,Reserve posn behind 2/26 Bn & Sikhs,059:p.12,high
+1942-01-20,21:00,115 MP -> Yong Peng,2/30 Bn,withdrawal,foot+MT,5 miles on foot then MT (2/3 Res MT); bridges 115 MP blown 21:30,059:p.12,high
+1942-01-21,05:30,"Yong Peng, 1 mile W on Muar Rd",2/30 Bn,occupy,MT,Cover Westforce withdrawal along Muar Rd,059:p.12-13,high
+1942-01-23,07:30,Yong Peng -> 1.5 mi S of Yong Peng,"2/30 Bn less C,D Coys",withdrawal,foot,RAF cover 1 hr,059:p.13,high
+1942-01-23,11:30,Yong Peng -> Ayer Hitam (59-60.5 MP),"2/30 Bn less C,D Coys",move,MT,Posns taken 16:00; A Coy + 12 Pl on lalang hill 60.5 MP fwd of Sembrong bridge,059:p.13,high
+1942-01-24,00:01,Yong Peng -> Ayer Hitam,C & D Coys,withdrawal,MT,After demolition of Yong Peng bridge,059:p.14,high
+1942-01-25,04:00,Ayer Hitam -> Simpang Rengam rd junc,D Coy,move,MT,Under comd 2 Gordons,059:p.14,high
+1942-01-25,19:20,Sembrong bridge -> 54 MP,2/30 Bn,withdrawal,foot,"Last across bridge 20:30, blown 21:00; assembled 54 MP 23:00",059:p.15,high
+1942-01-26,02:30,52 MP -> 40.5 MP Simpang Rengam,2/30 Bn,move,MT,Arr 04:00; first hot meal for 7 days,059:p.16,high
+1942-01-27,09:30,Namazie Estate 40.5 MP,D Coy,rejoin,MT,Coy positions re-sited (App C),059:p.16,high
+1942-01-28,19:20,40.5 MP -> 29 MP (Ayer Bemban),2/30 Bn less A Coy,withdrawal,foot,12-mile night march; arr 02:00 29 Jan greatly fatigued,059:p.18,high
+1942-01-29,12:00,29 MP -> 25 MP,2/30 Bn,withdrawal,foot,Arr 17:00; harassed by air,059:p.18,high
+1942-01-29,22:00,25 MP -> 23 MP,2/30 Bn,withdrawal,foot,Arr 00:10 30 Jan,059:p.18,high
+1942-01-30,13:30,23 MP -> 21 MP,2/30 Bn,withdrawal,foot,In posn 15:30,059:p.19,high
+1942-01-30,20:00,21 MP -> 19 MP,2/30 Bn,withdrawal,foot,Compass march across country; arr 21:00,059:p.19,high
+1942-01-30,23:00,19 MP -> 14 MP,2/30 Bn,withdrawal,foot,Arr 01:00 31 Jan,059:p.19-20,high
+1942-01-31,01:15,"14 MP -> Woodlands Estate, Singapore Is.",2/30 Bn,move,MT,Via Tebrau Rd; arr 03:30; Causeway blown 07:30,059:p.20,high
+1942-02-01,,Causeway sector (Woodlands/Marsiling),2/30 Bn,occupy,foot,"A Coy 755279, C 755273, B 745262, D 753264, Bn HQ 753261",059:p.21,high
+1942-02-10,04:30,Causeway -> Pipeline/Mandai Rd junc,2/30 Bn,withdrawal,foot,Clear of control point 06:00; assembled 07:00,059:p.25,high
+1942-02-10,19:00,Pipeline junc -> Woodlands Rd front (S of Mandai Rd),2/30 Bn less D Coy,move,foot,Night perimeter 22:30; dispositions 06:30 11 Feb,059:p.26,high
+1942-02-11,11:00,Mandai Rd -> RV 759208,2/30 Bn,withdrawal,foot,"Arr 12:45; C Coy 13:00, D Coy 13:10",059:p.27,high
+1942-02-11,13:15,RV 759208 -> 9 MP Thomson Rd (27 Bde HQ),2/30 Bn,withdrawal,foot,E through catchment area N of Pierce Reservoir; arr 17:30,059:p.27-28,high
+1942-02-11,18:30,Seletar Rifle Range / Nee Soon,2/30 Bn,occupy,foot,Covering left flank approaches N from Pierce Reservoir,059:p.28,high
+1942-02-13,02:00,Seletar -> Ang Mo Kio / Island Golf Club,2/30 Bn,withdrawal,foot,02:00-02:30; ammn dump blown; in areas 04:00-04:30,059:p.29,high
+1942-02-13,12:30,Ang Mo Kio -> Braddell Rd,2/30 Bn,withdrawal,foot,Arr 13:10; no contact,059:p.30,high
+1942-02-13,14:30,Braddell Rd -> Tyersall Palace (Tanglin),2/30 Bn,move,MT,A.I.F. perimeter; arr 15:00,059:p.30,high
+1942-02-15,20:00,Tyersall Palace,2/30 Bn,cease fire,static,Capitulation; cease fire 20:00,059:p.32,high
