@@ -142,6 +142,7 @@ C_2_26AIF,1942-02-11,470,,,,,,,,,after_loss,approx,awm52-27bde:p72,m,"I O 2/26 t
 C_2_29AIF,,900,,,,,,,,,establishment,stated,kirby/app10_oob.md,m,units.csv est_men/est_tanks: ,
 C_2_29AIF,,130,,,,,,,,,after_loss,stated,wig12:884,h,only 130 men mustered,the 2/29th Battalion
 C_2_29AIF,1941-12-06,878,,,,,,,,,reported,stated,awm52-2-29:p36,h,"AF W.3008/3009 field return: 37 offrs, 841 ORs; incl. 69 reinfs marched in 6 Dec (awm52-2-29:p36; awm52-2-29:p38)",2/29 Bn
+C_2_29AIF,1941-12-10,850,,,,,,,,,reported,approx,awm52-adminhq:dec-p33,l,"ration strength fed by 2 AASC Coy at Kluang as at 10 Dec, 'approx. strength', includes attached; officers and ORs not split; excludes the rear coy at Segamat (R Coy 86, fed by 8 Sup Pers Sec), so not the whole battalion; field return 6 Dec 878 (awm52-2-29:p36); Segamat det 1 offr 85 ORs (awm52-adminhq:dec-p32)","2/29 Bn (at Kluang, less R Coy)"
 C_2_29AIF,1941-12-28,793,,,,,,,,,reported,stated,awm52-2-29:p88,h,"AF W.3008 (27 Dec) / W.3009 (28 Dec) field return: 35 offrs, 758 ORs (awm52-2-29:p88; awm52-2-29:p90)",2/29 Bn
 C_2_29AIF,1941-12-31,792,,,,,,,,,reported,stated,awm52-2-29:p22,h,"diary end of month: 33 offrs, 759 ORs, plus 3 offrs and 7 ORs attached (awm52-2-29:p22)",2/29 Bn
 C_2_29AIF,1942-01-19,197,,,,,,,,,reported,stated,awm52-2-29:p114,m,"Maher group only, after the break-up 19 Jan: 7 offrs, 190 ORs inside 2/19 Bn perimeter; corroborates wig12:392; Jan-Feb log written from memory, signed 1 Apr 42 (awm52-2-29:p104)",2/29 Bn (Maher group)
@@ -155,6 +156,7 @@ C_2_2GR,,800,,,,,,,,,establishment,stated,kirby/app10_oob.md,m,units.csv est_men
 C_2_2GR,1942-01-08,,,,400,,,,,,reported,approx,kirby1:4894,h,approximate strength on the 8th; nq=approx,2/2nd Gurkha Rifles
 C_2_30AIF,,900,,,,,,,,,establishment,stated,kirby/app10_oob.md,m,units.csv est_men/est_tanks: ,
 C_2_30AIF,1941-12-06,853,,,,,,,,,reported,stated,awm52-2-30:dec-p45,h,"AF W.3008/3009 field return: 36 offrs (1 Lt-Col, 3 Maj, 9 Capt, 23 Lt), 817 ORs; 29 OR reinfs required (awm52-2-30:dec-p45; awm52-2-30:dec-p47)",2/30 Bn
+C_2_30AIF,1941-12-10,991,,,,,,,,,reported,approx,awm52-adminhq:dec-p33,l,"ration strength fed by 2 AASC Coy at Kluang as at 10 Dec, 'approx. strength', includes attached; officers and ORs not split; the Det 2/30 at Batu Pahat (1 offr, 40 ORs) drew from the unit at Kluang (awm52-adminhq:dec-p32); a feeding figure, above the field returns of 6 Dec (853) and 13 Dec (806) (awm52-2-30:dec-p45; awm52-2-30:dec-p50)",2/30 Bn
 C_2_30AIF,1941-12-13,806,,,,,,,,,reported,stated,awm52-2-30:dec-p50,h,"field return: 34 offrs, 772 ORs; 3 OR reinfs required (awm52-2-30:dec-p50; awm52-2-30:dec-p52)",2/30 Bn
 C_2_30AIF,1941-12-20,800,,,,,,,,,reported,stated,awm52-2-30:dec-p55,h,"field return: 33 offrs, 767 ORs; 9 OR reinfs required (awm52-2-30:dec-p55; awm52-2-30:dec-p58)",2/30 Bn
 C_2_30AIF,1941-12-27,791,,,,,,,,,reported,stated,awm52-2-30:dec-p60,h,"field return, last before contact: 35 offrs, 756 ORs (prev. 767 ORs), 37 on detachment, 20 OR reinfs required; Bn brought to W.E. 9 Jan from 30 reinfs training with it, figure not stated (awm52-2-30:dec-p60; awm52-2-30:dec-p62-63; awm52-2-30:p4)",2/30 Bn

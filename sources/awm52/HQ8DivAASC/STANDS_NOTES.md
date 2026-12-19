@@ -1,5 +1,9 @@
 # Proposed changes from the HQ 8 Div AASC war diary (AWM52 10/2/23/5-7)
 
+**Status: APPLIED 2026-12-19** to `analysis/stands/stands.csv` (v0.19), `docs/design/rule-ledger.md` and
+`docs/design/logistics-evidence.md`; see `analysis/stands/CHANGELOG_awm52_aasc.md` for every change, the options chosen and the
+proposals not applied. The text below is the proposal as written.
+
 Proposals only: `analysis/stands/stands.csv` and `units/*` have **not** been edited. Citations: `awm52-aasc:pNN` = 10/2/23/6 (AWM2021.62.434,
 Jan-Feb 1942); `awm52-aasc:pow-pNN` = 10/2/23/7 (AWM2021.62.435); `awm52-aasc:dec-pNN` = 10/2/23/5 (AWM2021.62.433, Oct-Dec 1941). PDF page
 numbers. Each item says **field: current -> proposed**. Priority A/B/C as in `../2-29Bn/STANDS_NOTES.md`.

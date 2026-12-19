@@ -1,5 +1,7 @@
 # Proposed changes from the Adm HQ AIF Malaya war diary (AWM52 1/5/19/7, 1/5/19/8)
 
+**Status: APPLIED 2026-12-19** to `units/strength_manual.csv` (v0.21; no stand changed), `docs/design/rule-ledger.md` and `docs/design/logistics-evidence.md`; see `analysis/stands/CHANGELOG_awm52_adminhq.md` for what was applied, applied differently or not applied.
+
 Proposals only: `analysis/stands/stands.csv` and `units/*` have **not** been edited. Citations: `awm52-adminhq:dec-pNN` = 1/5/19/7
 (4478793.PDF, Dec 1941); `awm52-adminhq:feb-pNN` = 1/5/19/8 (4478794.PDF, Feb 1942 - Feb 1943). PDF page numbers. Priority A/B/C as in
 `../2-29Bn/STANDS_NOTES.md`. The December log is contemporary.

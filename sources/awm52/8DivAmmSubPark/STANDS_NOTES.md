@@ -1,5 +1,7 @@
 # STANDS_NOTES: 8 Div Amn Sub Park (awm52-asp)
 
+**Status: APPLIED 2026-12-19** to `analysis/stands/stands.csv` (v0.22), `docs/design/rule-ledger.md` and `docs/design/logistics-evidence.md`; see `analysis/stands/CHANGELOG_awm52_asp.md` for what was applied, applied differently or not applied.
+
 These are proposals only. The Sub Park fought no stand. Its relevance is logistic and contextual.
 
 ## Stand proposals

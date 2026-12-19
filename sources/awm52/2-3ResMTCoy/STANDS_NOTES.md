@@ -1,5 +1,7 @@
 # Proposed changes to `analysis/stands/stands.csv` from the 2/3 Reserve MT Coy war diary (AWM52 10/11/3/3, 10/11/3/4)
 
+**Status: APPLIED 2026-12-19** to `analysis/stands/stands.csv` (v0.20), `docs/design/rule-ledger.md` and `docs/design/logistics-evidence.md`; see `analysis/stands/CHANGELOG_awm52_2-3mt.md` for what was applied, applied differently or not applied.
+
 These are proposals only: stands.csv has **not** been edited. Citations: `awm52-2-3mt:pNN` = 10/11/3/4 (AWM2022.5.1045, Jan 1942);
 `awm52-2-3mt:dec-pNN` = 10/11/3/3 (AWM2022.5.1044, Oct-Dec 1941). PDF page numbers. Times are Malayan local. Each item says
 **field: current -> proposed**. Priority: **A** = a fix backed by the unit's own account; **B** = adding a unit or a note; **C** = a new stand candidate.
