@@ -1,0 +1,599 @@
+id,kind,text_ja,text_en,value,pixel_x,pixel_y,lat,lon,conf,area,placement
+JG0001,note,此ノ附近一帯極メテ遠浅ニシテ海岸ハ「マングローブ」樹密生シ泥土ニシテ上陸ニ適セズ,The whole area here is very shallow; the shore is dense mangrove on mud and unsuitable for landing,,5260,1720,9.61787,99.54684,0.85,main,polynomial
+JG0002,airfield,水上飛行場,Seaplane base (Ko Samui),,6080,1790,9.56875,100.09917,0.8,main,polynomial
+JG0003,place,"A. Bhun Don (6,000)","Ban Don (Amphoe), pop. 6,000",pop=6000,5040,2430,9.14721,99.38055,0.85,main,polynomial
+JG0004,note,満潮時小蒸汽船(五〇屯級?)ハ「バンドン」迄航行ス 尚「スラードタニ」迄水運ノ便アリ,At high tide small steamers (c. 50 t class?) run up to Ban Don; there is also water transport to Surat Thani,50 t,5200,2760,8.92705,99.48143,0.7,main,polynomial
+JG0005,road,自動車道ナシ,No motor road,,5620,2800,8.8984,99.7641,0.9,main,polynomial
+JG0006,note,「ナコーンスリタムラート」ハ海ヨリ運河ヲ通ジ小船交通シアリ 沿岸一帯ハ水際樹草密生シ上陸ニ適セズ,Nakhon Si Thammarat is reached from the sea by small boats through a canal; the whole coast has dense waterside vegetation and is unsuitable for landing,,6240,3100,8.6973,100.17519,0.8,main,polynomial
+JG0007,place,"M. Nagorn Sriharmraj (10,000)","Nakhon Si Thammarat (Muang), pop. 10,000",pop=10000,5950,3510,8.42564,99.97183,0.95,main,polynomial
+JG0008,airfield,井,"Military airfield, Nakhon Si Thammarat",,6060,3550,8.39876,100.04504,0.8,main,polynomial
+JG0009,place,A. Pak Bhanang,Pak Phanang,,6290,3650,8.33184,100.19769,0.95,main,polynomial
+JG0010,rail,「トンネル」長約二〇〇米,"Railway tunnel, length about 200 m",200 m,5750,3600,8.36662,99.83556,0.85,main,polynomial
+JG0011,road,約30km,About 30 km,30 km,5860,3680,8.31309,99.90811,0.8,main,polynomial
+JG0012,place,A. Dhung Sang,Thung Song,,5520,3940,8.1421,99.67478,0.95,main,polynomial
+JG0013,place,Ron Phi Bul,Ron Phibun,,5700,3900,8.16775,99.79659,0.6,main,polynomial
+JG0014,note,「ハジャイ」-「サダオ」国境間橋梁状況：永久橋架替ハ合計六ケ所 何レモ橋脚ノミ完成シアルモ橋床作業ヲ急ギアル模様ヲ認メズ 情勢上故意ニ之ガ構築ヲ遅延シアルニアラザルカ 假橋ハ約五噸ノ荷重ニ堪フ（一六、七、四調査）,Bridges on the Hat Yai - Sadao (border) road: six sites are being rebuilt as permanent bridges; at each only the piers are finished and there is no sign of haste on the decks; construction may be being delayed on purpose. The temporary bridges carry about 5 t. (surveyed 4 Jul 1941),5 t,2940,2400,,,0.75,diagram,
+JG0015,place,"M. Surard Dhani (1,000)","Surat Thani (Muang), pop. 1,000(?)",pop=1000,4780,2490,9.10915,99.20323,0.75,main,polynomial
+JG0016,airfield,井,"Military airfield, Surat Thani",,4840,2410,9.16184,99.24565,0.75,main,polynomial
+JG0017,place,Wang,Wang (Tha Chang?),,4760,1980,9.44806,99.20155,0.5,main,polynomial
+JG0018,place,M. Takua Pa,Takua Pa,,3520,2850,8.88334,98.34104,0.95,main,polynomial
+JG0019,place,M. Bhangnga,Phang Nga,,3800,3480,8.46228,98.52014,0.95,main,polynomial
+JG0020,bridge,"永 15m, 永 30m",Hat Yai - Ban Phru: permanent bridges 15 m and 30 m,15 m; 30 m,2024,1988,,,0.85,diagram,
+JG0021,bridge,"永10m, 15m, 15m, 〃10m, 〃6m, 〃15m（約16km）","Ban Phru - Thung Lung (about 16 km): six bridges 10, 15, 15, 10, 6, 15 m (permanent)",16 km; 10/15/15/10/6/15 m,2024,2340,,,0.8,diagram,
+JG0022,bridge,永15m 木6m 永10m 木10m(同下) 永15m（「コンクリート」橋脚完成 假橋ハ自動車ヲ通ズ）（約7km）,"Thung Lung - Khlong Ngae (about 7 km): permanent 15 m, wooden 6 m, permanent 10 m, wooden 10 m (as below), permanent 15 m (concrete piers finished; motor vehicles use the temporary bridge)",7 km; 15/6/10/10/15 m,2024,2820,,,0.75,diagram,
+JG0023,bridge,永5m 木6m 永10m 〃20m 10m(同下) 21m（「コンクリート」橋脚完成 假橋ハ自動車ヲ通ズ）木6m 木10m 20m 木6m 木10m 木30m 5m（「コンクリート」橋脚完成 西側ノ假橋自動車ヲ通ズ）（約20km）,"Khlong Ngae - Sadao (about 20 km): 13 bridges 5-30 m, mixed permanent and wooden; at the 21 m and 30 m sites concrete piers are finished and vehicles use temporary bridges (on the west side)",20 km; max span 30 m,2024,3300,,,0.7,diagram,
+JG0024,bridge,長サ各約15m「コンクリート」橋脚完成シアリ 自動車ハソノ側方ヲ通過ス（約13km）,"Sadao - border - towards Alor Star (about 13 km): three bridges, each about 15 m; concrete piers finished, vehicles pass alongside on detours",13 km; 3x15 m,2024,3764,,,0.8,diagram,
+JG0025,place,Banbhru,Ban Phru,,1736,2092,,,0.8,diagram,
+JG0026,place,Tung Lung,Thung Lung,,1768,2612,,,0.8,diagram,
+JG0027,place,Glohngngea,Khlong Ngae,,1768,3028,,,0.8,diagram,
+JG0028,place,Sadao,Sadao,,1704,3596,,,0.9,diagram,
+JG0029,note,「プケット」島 1.東海岸 遠浅泥海ニシテ干潮時数哩ノ干潟ヲ生ズ 乾季東北季節風ヲ受クルモ其ノ影響比較的大 2.西海岸 山地緩ナル傾斜ヲナシテ海ニ迫リ岩崖アリ 海浜ハ一般ニ砂浜ナリ 西南季節風期ハ荒天多ク船舶ノ出入港困難ヲ生ズ 干満差小ニシテ約一米,"Phuket Island. 1. East coast: shallow muddy sea, with tidal flats several miles wide at low water; exposed to the NE monsoon in the dry season. 2. West coast: hills slope gently to the sea with rocky cliffs; beaches are generally sand; in the SW monsoon rough weather makes entering and leaving harbour difficult; tidal range small, about 1 m",tide 1 m,2360,4820,7.59925,97.52585,0.6,main,polynomial
+JG0030,note,「パタニ」附近上陸要点図,Inset: key landing points near Patani,,8760,2760,6.869,101.25,0.95,inset:Patani,inset_anchor
+JG0031,note,泊地 二百屯位帆船ノ碇泊可能,Anchorage: sailing vessels of about 200 t can anchor,200 t,8200,2980,6.8717,101.24705,0.6,inset:Patani,inset_anchor
+JG0032,note,上陸ニ適ス 西方ニ至ルニ従ヒ陸上ノ交通不便トナル,Suitable for landing; land communications get worse further west,,8460,3600,6.86336,101.25049,0.8,inset:Patani,inset_anchor
+JG0033,other,燈台（近接スルニヨリ好目標トナル）,Lighthouse (a good mark when approaching),,9280,3360,6.8745,101.25422,0.8,inset:Patani,inset_anchor
+JG0034,note,湾内所々浅瀬アリ,Shoals here and there inside the bay,,9000,3700,6.86761,101.24212,0.8,inset:Patani,inset_anchor
+JG0035,note,至ル処上陸可能ナルモ海浜沿ヒニ一日行軍セザレバ「パタニ」ニ到着セズ,"Landing is possible anywhere, but it takes a day's march along the beach to reach Patani",,9520,3620,6.8642,101.25755,0.75,inset:Patani,inset_anchor
+JG0036,terrain,ゴム林,Rubber plantation,,9560,3400,6.87846,101.24746,0.6,inset:Patani,inset_anchor
+JG0037,terrain,塩田,Salt pans,,9480,4080,6.85961,101.24512,0.85,inset:Patani,inset_anchor
+JG0038,terrain,椰子林,Coconut grove,,9140,4160,6.87288,101.26063,0.85,inset:Patani,inset_anchor
+JG0039,terrain,遮蔽地,Covered (concealed) ground,,8420,4380,6.87358,101.23891,0.7,inset:Patani,inset_anchor
+JG0040,other,桟橋,Jetty,,8920,4060,6.85754,101.25536,0.8,inset:Patani,inset_anchor
+JG0041,note,通過不能,Impassable,,8600,4080,6.88166,101.25397,0.6,inset:Patani,inset_anchor
+JG0042,river,河ノ水深六-七尺位 橋梁迄約三〇〇屯ノ木船ヲ通ズルモ其レヨリ上流ハ手漕舟ノミ,"River depth about 6-7 shaku (c. 2 m); wooden boats of about 300 t reach the bridge, above it only rowing boats",depth 2 m; 300 t,8100,4800,6.86205,101.23801,0.55,inset:Patani,inset_anchor
+JG0043,road,自動車ヲ通ズ,Passable to motor vehicles,,8260,5040,6.8659,101.26409,0.85,inset:Patani,inset_anchor
+JG0044,bridge,100,Bridge / river 100 m wide,100 m,8880,5060,6.88124,101.24139,0.6,inset:Patani,inset_anchor
+JG0045,other,県庁,Provincial office,,8700,5140,6.85364,101.24801,0.8,inset:Patani,inset_anchor
+JG0046,other,監獄,Prison,,9020,5160,6.87931,101.26223,0.85,inset:Patani,inset_anchor
+JG0047,place,パタニ市街,Patani town,,9320,4860,6.86968,101.23352,0.95,inset:Patani,inset_anchor
+JG0048,note,人家稠密ニシテ余地全然ナク宿舎ニ適セズ,Houses packed close with no open space; unsuitable for billeting,,9700,5000,6.85703,101.26203,0.8,inset:Patani,inset_anchor
+JG0049,road,自動車ヲ通ズ,Passable to motor vehicles,,9520,4840,6.88642,101.2492,0.8,inset:Patani,inset_anchor
+JG0050,place,"Pattani (30,000)","Patani, pop. 30,000",pop=30000,8120,5760,6.93417,101.38718,0.9,main,polynomial
+JG0051,note,後方補給基地ニ適ス,Suitable as a rear supply base,,8080,5540,7.07991,101.36335,0.8,main,polynomial
+JG0052,note,上陸ニ適ス 他海岸ニ比シ遠浅ノ程度少ナルタメ自動車等ノ揚陸ニ便ナリ,"Suitable for landing: less shallow than other beaches, so convenient for landing motor vehicles",,9040,5640,7.02,101.99863,0.7,main,polynomial
+JG0053,road,「パタニ」-「ベトン」道 軽砲若干ヲ有スル一支隊ノ作戦路ニ適ス,Patani - Betong road: fit as the line of operations for a detachment with a few light guns,,9620,5540,7.09226,102.38356,0.8,main,polynomial
+JG0054,note,港口ニ二〇〇屯級「ライター」及一〇〇-一五〇屯「モーターボート」アリ,At the port mouth: lighters of 200 t and motor boats of 100-150 t,200 t; 100-150 t,8840,5920,6.8325,101.8626,0.6,main,polynomial
+JG0055,road,此附近水流ニヨリ崩壊シ路面脆弱ナル箇所アリ,Near here the road has been washed out in places and the surface is weak,,8260,6120,6.69616,101.47603,0.65,main,polynomial
+JG0056,place,Saiburi,Saiburi (Teluban),,8520,5870,6.86342,101.65124,0.95,main,polynomial
+JG0057,place,Naradhiwas,Narathiwat,,8800,6480,6.46084,101.83,0.95,main,polynomial
+JG0058,airfield,「ツンパット」港内附近及「ケランタン」河口ニ水上機ノ発着可能,Seaplanes can land and take off near Tumpat harbour and at the Kelantan river mouth,,9120,6540,6.42357,102.04089,0.75,main,polynomial
+JG0059,note,上陸可能,Landing possible,,9600,6580,6.40162,102.35717,0.9,main,polynomial
+JG0060,place,B. Kota baru,Ban Kota Baru (Thai side),,8120,6510,6.43711,101.37948,0.7,main,polynomial
+JG0061,place,B. Bannangsata,Bannang Sata,,8120,6760,6.27157,101.37748,0.8,main,polynomial
+JG0062,road,15,15 miles (distance),15 mi,8070,6690,6.31772,101.34487,0.5,main,polynomial
+JG0063,note,一般ニ遠浅ニシテ一五〇〇噸級船舶ハ概ネ距岸四粁附近ニ碇泊ス 季風ニ於ケル荒天期間ハ静穏期ト数日ヲキニ変換スルヲ以テ静穏期ヲ選定セバ敢テ困難ナラズ,"The coast is generally shallow; 1,500 t ships anchor about 4 km offshore. In the monsoon, rough spells alternate with calm spells every few days, so landing is not too difficult if a calm spell is chosen",1500 t; 4 km,10600,6000,6.79964,103.02257,0.7,main,polynomial
+JG0064,place,Tumpat,Tumpat,,9200,6900,6.18565,102.09043,0.95,main,polynomial
+JG0065,place,B. Chehe,Ban Che He (Tak Bai),,9040,6790,6.25721,101.98576,0.6,main,polynomial
+JG0066,place,"Kotabharu (18,483)","Kota Bharu, pop. 18,483",pop=18483,9400,6980,6.13445,102.22164,0.95,main,polynomial
+JG0067,other,御宮殿,Sultan's palace,,9600,7100,6.05689,102.35241,0.5,main,polynomial
+JG0068,airfield,井(軍) 4×10（単位ハ北東）1200 1200,"Military airfield (Kota Bharu), two runways about 1,200 m",runway 1200 m,9860,6860,6.2188,102.52564,0.75,main,polynomial
+JG0069,note,浅瀬 泊地,Shoals; anchorage,,9320,6800,6.25299,102.17044,0.6,main,polynomial
+JG0070,note,「コタバル」附近上陸点 有力部隊ノ上陸ニ適ス,Landing points near Kota Bharu: suitable for landing a strong force,,10500,7200,6.00152,102.94303,0.9,main,polynomial
+JG0071,other,兵営 格納庫ヲ有ス,Barracks; has hangars,,10120,7320,5.91697,102.69263,0.6,main,polynomial
+JG0072,place,Yong Kede,Kampong Yong Kede? (Bachok area),,10020,7490,5.80313,102.62572,0.5,main,polynomial
+JG0073,place,Pasir Mas,Pasir Mas,,9180,7150,6.01988,102.0753,0.95,main,polynomial
+JG0074,river,水深一-二米,Water depth 1-2 m,depth 1-2 m,9000,6980,6.13103,101.95781,0.7,main,polynomial
+JG0075,river,河口ノ外水深ノ為二千噸以上ノ汽船ハ入レズ 保有船舶小舟ノ外見ルベキモノナシ,"Outside the river mouth the depth bars steamers over 2,000 t; apart from small boats there is no shipping worth mentioning",2000 t,8700,7000,6.11568,101.75953,0.5,main,polynomial
+JG0076,rail,鉄道ハ山地ニ於テ橋梁多シ,Railway: many bridges in the hill country,,8460,6920,6.16724,101.60142,0.4,main,polynomial
+JG0077,note,「ベトン」以南ノ国境附近道路,Roads near the border south of Betong,,8520,7580,5.73087,101.63729,0.5,main,polynomial
+JG0078,river,小形汽船ハ河口ヨリ八哩ノ地点迄遡航ス,Small steamers go up 8 miles from the river mouth,8 mi,9200,7400,5.85452,102.08684,0.65,main,polynomial
+JG0079,terrain,「コタバル」附近ハ水田多キモ乾燥期ニハ行動ニ支障ナカルベシ,"Much paddy around Kota Bharu, but movement should be unimpeded in the dry season",,9580,7360,5.88446,102.33733,0.6,main,polynomial
+JG0080,river,ケランタン河,Kelantan River,,9320,7500,5.78934,102.1653,0.95,main,polynomial
+JG0081,place,Kg. Kelai,Kampong Kelai?,,8640,7560,5.74475,101.71662,0.5,main,polynomial
+JG0082,road,経路不明ナルモ自動車ヲ通ズル,"Route uncertain, but passable to motor vehicles",,8700,7680,5.66574,101.7557,0.6,main,polynomial
+JG0083,other,(32) K.Bharu-K.Krai 44,44 miles Kota Bharu - Kuala Krai,44 mi,9100,7810,5.58246,102.01888,0.9,main,polynomial
+JG0084,river,ベルガウ河,Pergau River,,8960,7840,5.56161,101.92653,0.8,main,polynomial
+JG0085,place,Kuala Krai,Kuala Krai,,9410,7900,5.52546,102.22256,0.95,main,polynomial
+JG0086,river,ガラス河,Galas River,,9200,8080,5.4047,102.08377,0.8,main,polynomial
+JG0087,river,レビール河,Lebir River,,9480,8160,5.35415,102.26767,0.8,main,polynomial
+JG0088,place,ゲムブ,Unidentified station on the Kelantan line (Gemumbu?),,9160,8240,5.29864,102.05704,0.3,main,polynomial
+JG0089,road,経路不明ナルモ自動車ヲ通ズルモノノ如シ,"Route uncertain, but apparently passable to motor vehicles",,9400,8360,5.22126,102.2146,0.6,main,polynomial
+JG0090,road,「トレンガヌ」-「コタバル」道 自動車ヲ通ズル良道ナルモ中間三十ケ所ノ河川ニハ橋梁ナク渡船ヲ利用スルノ不便アリ,"Trengganu - Kota Bharu road: good, passable to motor vehicles, but some thirty rivers on the way have no bridges and ferries must be used",30 ferries,9840,8000,5.46349,102.50472,0.75,main,polynomial
+JG0091,other,K.Kerai-K.T. 110,110 miles Kuala Krai - Kuala Trengganu,110 mi,10130,7990,5.47337,102.69505,0.6,main,polynomial
+JG0092,other,K.Bharu-K.T. 103,103 miles Kota Bharu - Kuala Trengganu,103 mi,10430,8000,5.47052,102.89162,0.85,main,polynomial
+JG0093,place,"Kuala Trengganu (13,972)","Kuala Trengganu, pop. 13,972",pop=13972,10800,8220,5.33003,103.13269,0.95,main,polynomial
+JG0094,airfield,◎,"Civil landing ground, Kuala Trengganu",,10830,8160,5.3702,103.15258,0.75,main,polynomial
+JG0095,note,滑走路アリ,Has a runway(?),,10780,8000,5.4754,103.12072,0.4,main,polynomial
+JG0096,place,K. Brang,Kuala Berang,,10600,8660,5.03612,103.00043,0.9,main,polynomial
+JG0097,river,トレンガヌ河,Trengganu River,,10660,8500,5.14275,103.04009,0.9,main,polynomial
+JG0098,road,「クアラブラン」ニ至ル約三・五米幅ノ牛車道,Ox-cart track about 3.5 m wide to Kuala Berang,3.5 m,10360,8340,5.24462,102.84434,0.5,main,polynomial
+JG0099,note,沿岸ハ人口比較的稠密ニシテ附近一帯ハ未だ開墾セラレアリ,The coast is fairly densely populated and the surrounding area is cultivated,,10820,8480,5.15826,103.14472,0.4,main,polynomial
+JG0100,road,「ベラー」-「ベトン」道 (5)二三(木七、鉄九、焼(?)五)永久橋ニ架換中ノモノ二アリ,"Grik(?) - Betong road: 23 bridges (7 wooden, 9 steel ...), two being rebuilt as permanent bridges",23 bridges,8520,8360,5.21551,101.63533,0.45,main,polynomial
+JG0101,note,「クワンタン」-「クアラブラン」道 一箇師團ノ作戰並ニ兵站路ニ適スルモ但シ沿道ノ村落少ク利得ベキ物資乏シ,"Kuantan - Kuala Berang road: fit for the operations and line of supply of one division, but there are few villages on the way and little to be had locally",,9980,8520,5.12112,102.59492,0.55,main,polynomial
+JG0102,other,"グラー山(?) 2,103","Mountain (Gunong Gerah?), 2,103 m",2103 m,8640,8700,4.99168,101.71439,0.4,main,polynomial
+JG0103,other,"ノーリシ山(?) 1,878","Mountain, 1,878 m",1878 m,8660,8120,5.37471,101.72798,0.4,main,polynomial
+JG0104,other,"ラロシ山(?) 1,936","Mountain, 1,936 m",1936 m,9200,8960,4.82351,102.08291,0.4,main,polynomial
+JG0105,bridge,(木)ニシテ五屯以下 北側ニ橋梁架設中(一六、四),"Wooden bridge, 5 t or less; a new bridge being built on the north side (Apr 1941)",5 t,5840,4180,7.98142,99.88612,0.55,main,polynomial
+JG0106,road,自動車道ナシ 作戦進捗後補助兵站線タルニ適ス,"No motor road; once operations progress, fit as an auxiliary line of supply",,5660,4400,7.83636,99.76177,0.7,main,polynomial
+JG0107,road,自動車ヲ通ズ,Passable to motor vehicles,,5200,4520,7.75963,99.45064,0.85,main,polynomial
+JG0108,road,道路ノ普通部ハ建設中ト云フモ空中偵察ニヨレバ車輌ノ通過可能ナルモノノ如シ,"The road is said to be under construction in parts, but air reconnaissance suggests vehicles can pass",,6740,4260,7.92638,100.48856,0.6,main,polynomial
+JG0109,note,発動機付「ライター」二 小舟 四〇〇 三輪車 四〇〇〇-五〇〇〇 バス 約四〇〇,"(Singora resources) motor lighters 2; small boats 400; tricycles 4,000-5,000; buses about 400",boats 400; buses 400,7040,4460,7.79372,100.68597,0.45,main,polynomial
+JG0110,road,「シンゴラ」-「サダオ」-「アロールスター」道 主作戦路ニ適ス 「シンゴラ」-国境間約九〇粁,Singora - Sadao - Alor Star road: fit as the main line of operations; Singora to the border about 90 km,90 km,7460,4500,7.76792,100.96588,0.85,main,polynomial
+JG0111,river,河巾約一〇〇米ナルモ河岸至ル所ニ椰子樹アリテ上陸点少ク 貨物ハ税関附近ニ揚陸スルヲ便トス,"(Patani river) about 100 m wide, but coconut palms line the banks so landing places are few; cargo is best landed near the customs house",width 100 m,7880,4440,7.8093,101.24704,0.6,main,polynomial
+JG0112,note,上陸ニ適ス 砂浜ナルモ稍々遠浅,"Suitable for landing; sand beach, but rather shallow",,7840,5440,7.14524,101.20509,0.8,main,polynomial
+JG0113,note,最モ上陸ニ適ス 砂浜ニシテ上陸後ノ行動便且上陸掩護陣地ニ適スル高地ヲ有ス,"Best for landing: sand beach, easy movement inland, and high ground for covering positions",,7520,5440,7.14428,100.9921,0.75,main,polynomial
+JG0114,note,延長約五粁上陸ニ適ス,About 5 km of beach suitable for landing,5 km,7260,4940,7.47543,100.82553,0.45,main,polynomial
+JG0115,note,「シンゴラ」以北ノ海岸ハ砂浜ニシテ上陸可能ナルモ陸上交通路ナキタメ上陸ニ適セズ,"North of Singora the coast is sand and landing is possible, but with no land routes it is unsuitable for landing",,6980,4920,7.48844,100.63885,0.7,main,polynomial
+JG0116,place,"Songkhla (6,000)","Singora (Songkhla), pop. 6,000",pop=6000,6910,5340,7.20995,100.58656,0.9,main,polynomial
+JG0117,note,村落ニ露営セバ二ケ師團,Billeting in villages: two divisions,2 div,7240,5400,7.17032,100.80601,0.5,main,polynomial
+JG0118,place,"B. Hat Yai (5,000)","Hat Yai, pop. 5,000",pop=5000,6720,5650,7.00471,100.45618,0.95,main,polynomial
+JG0119,road,約30km,About 30 km (Hat Yai - Singora),30 km,6880,5540,7.07743,100.56419,0.85,main,polynomial
+JG0120,terrain,ゴム林,Rubber plantation,,6600,5600,7.03801,100.37655,0.9,main,polynomial
+JG0121,place,Gharnieng,Khuan Niang,,6480,5400,7.17072,100.29853,0.6,main,polynomial
+JG0122,place,B. Phahin,Ban Phahin?,,6680,5050,7.40234,100.43656,0.4,main,polynomial
+JG0123,place,B. Pakbhayun,Pak Phayun,,6540,5120,7.35613,100.34202,0.85,main,polynomial
+JG0124,place,Bhadhalung,Phatthalung,,6120,4740,7.60906,100.06575,0.95,main,polynomial
+JG0125,road,自動車道ナシ,No motor road,,6160,5120,7.3571,100.08764,0.8,main,polynomial
+JG0126,rail,泰国内ノ物資利用上価値大ナリ,(This line) is of great value for using resources inside Thailand,,6280,5220,7.29047,100.1668,0.4,main,polynomial
+JG0127,road,延長約七〇粁 路巾五-六米 雨期ニモ自動貨車ヲ通ジ得,"Length about 70 km, road width 5-6 m; trucks can use it even in the rainy season",70 km; 5-6 m,5960,4980,7.45061,99.95531,0.6,main,polynomial
+JG0128,road,分水嶺ヨリ西方約十五粁間ハ山腹道ニシテ屈曲多ク降雨時崩壊ノ虞アリ,"For about 15 km west of the watershed it is a hillside road with many bends, liable to slips in rain",15 km,5760,5060,7.39853,99.82017,0.65,main,polynomial
+JG0129,road,赤土鋪装ノ道ニシテ雨期モ通行ニ支障ナシ 橋梁(永)五(木)九 修理中ノモノ三アリ 重車輌ノ通過ヲ許ス(一六、三),"Laterite-surfaced road, usable in the rainy season; bridges: 5 permanent, 9 wooden, 3 under repair; takes heavy vehicles (Mar 1941)",14 bridges,6040,5660,6.99999,100.00143,0.6,main,polynomial
+JG0130,road,牛車道ニシテ平素ハ自動車ノ通行シアラザルモ通行ハ可能ナリ,Ox-cart track; motor vehicles do not normally use it but can pass,,5360,5720,6.96422,99.5451,0.7,main,polynomial
+JG0131,place,B. Blonngkua,Ban Khlong Kua?,,6240,5720,6.9595,100.13469,0.5,main,polynomial
+JG0132,place,B. Pakia-ngu,Ban Pak Nam (La-ngu),,5640,5840,6.88299,99.7319,0.5,main,polynomial
+JG0133,road,駄馬道ニシテ此間徒歩ニテ約二時間ヲ要ス,Pack-horse track; about two hours on foot,2 h,6460,5820,6.89265,100.28082,0.6,main,polynomial
+JG0134,note,西海岸地方ノ状況（見出シ）,Heading: Conditions on the west coast,,5100,6040,6.75477,99.36822,0.95,main,polynomial
+JG0135,place,Satul,Setul (Satun),,6180,6250,6.60909,100.09019,0.95,main,polynomial
+JG0136,airfield,格納庫 20×40,Hangar 20 x 40 m,20x40 m,5720,6220,6.63126,99.7827,0.5,main,polynomial
+JG0137,place,Padang Besar,Padang Besar,,6600,6120,6.69377,100.37167,0.9,main,polynomial
+JG0138,place,"B. Sadau (1,000)","Sadao, pop. 1,000",pop=1000,6700,6200,6.64064,100.43774,0.9,main,polynomial
+JG0139,airfield,此附近一帯ノ地形ハ乾期若干ノ作業ニヨリ良好ナル飛行場タラシメ得,The ground around here could be made into a good airfield with a little work in the dry season,,7220,6200,6.64029,100.78425,0.7,main,polynomial
+JG0140,road,此間自動車道ナシ,No motor road on this stretch,,7320,6300,6.57416,100.84995,0.75,main,polynomial
+JG0141,road,「パタニ」-「ヤラー」路 「アスファルト」鋪装良好 鋪装下ノ凹凸多ク雨期ハ破壊スル恐アリ,"Patani - Yala road: good asphalt surface, but uneven base; may break up in the rainy season",,7520,6120,6.69362,100.98459,0.5,main,polynomial
+JG0142,place,B. Dhebha,Thepha,,7480,5860,6.86579,100.9606,0.9,main,polynomial
+JG0143,place,"Yala (10,000)","Yala, pop. 10,000",pop=10000,7920,6340,6.54895,101.24831,0.6,main,polynomial
+JG0144,place,Tunjang,Jitra area (Tunjang),,6560,6780,6.25742,100.34058,0.9,main,polynomial
+JG0145,place,Alor Star,Alor Star,,6620,6980,6.1251,100.37961,0.95,main,polynomial
+JG0146,place,K. Nerang,Kuala Nerang,,6980,6760,6.26984,100.62043,0.9,main,polynomial
+JG0147,place,Taningou,Padang Terap / Naka?,,7160,6980,6.12428,100.73895,0.3,main,polynomial
+JG0148,other,国境,Thai - Malayan frontier (line of crosses),,6300,6400,6.50945,100.16933,0.8,main,polynomial
+JG0149,note,湿地ノ状況（見出シ）,Heading: Conditions of swamps,,5100,7500,,,0.95,notes,
+JG0150,note,森林ノ状況（見出シ）,Heading: Conditions of forests,,5080,9160,,,0.9,notes,
+JG0151,river,河口ノ砂洲部ハ干潮時水深一米弱ナルモ内部ニテハ三米以上ニシテ満潮時小蒸汽船航行ヲ許ス 河口外ニ四哩ノ干渉アリテ大船ニ適セザルモノノ如シ,"(Kedah river) at low tide the bar at the mouth is under 1 m deep, but inside it is over 3 m and small steamers can navigate at high tide; four miles of shallows outside the mouth make it unfit for large ships",bar <1 m; 3 m,6040,7320,5.90298,99.99188,0.45,main,polynomial
+JG0152,river,河口ノ巾約一〇〇米 上流一〇哩迄約三米ノ水深ヲ有ス,River mouth about 100 m wide; about 3 m deep for 10 miles upstream,width 100 m; depth 3 m,6280,7740,5.62471,100.15134,0.55,main,polynomial
+JG0153,place,Sungei Patani,Sungei Patani,,6800,7710,5.64264,100.49732,0.95,main,polynomial
+JG0154,place,Penaga,Penaga,,6640,7870,5.53755,100.39083,0.6,main,polynomial
+JG0155,place,George Town,George Town (Penang),,6540,8010,5.44558,100.32435,0.95,main,polynomial
+JG0156,place,Penang,Penang Island,,6380,8110,5.38033,100.21802,0.95,main,polynomial
+JG0157,place,Butterworth,Butterworth,,6820,8050,5.41832,100.51043,0.95,main,polynomial
+JG0158,place,Kulim,Kulim,,6900,8120,5.37197,100.56357,0.95,main,polynomial
+JG0159,place,Bukit Mertajam,Bukit Mertajam,,6560,8140,5.35981,100.33774,0.6,main,polynomial
+JG0160,place,Nibong Tebal,Nibong Tebal,,6760,8420,5.17461,100.471,0.95,main,polynomial
+JG0161,place,Selama,Selama,,7120,8350,5.21991,100.7097,0.95,main,polynomial
+JG0162,place,Baling,Baling,,7500,7640,5.68824,100.96213,0.9,main,polynomial
+JG0163,place,Kroh,Kroh,,7600,7640,5.68833,101.02841,0.9,main,polynomial
+JG0164,place,"B. Betong (2,000)","Betong, pop. 2,000",pop=2000,7820,7540,5.75475,101.17448,0.85,main,polynomial
+JG0165,place,Grik,Grik,,7680,8050,5.41771,101.08064,0.85,main,polynomial
+JG0166,other,"山ンタンビ 1,8--","Mountain (Gunong ...) 1,8xx m",,7360,8010,5.44395,100.86871,0.3,main,polynomial
+JG0167,place,"Port Weld (1,000)","Port Weld, pop. 1,000",pop=1000,7000,8930,4.83806,100.63166,0.8,main,polynomial
+JG0168,place,Taiping,Taiping,,7180,8920,4.84428,100.75082,0.95,main,polynomial
+JG0169,place,K. Kangsar,Kuala Kangsar,,7400,9080,4.73867,100.897,0.95,main,polynomial
+JG0170,place,Ipoh,Ipoh,,7680,9310,4.58719,101.083,0.95,main,polynomial
+JG0171,place,Gopeng,Gopeng,,7880,9480,4.47543,101.21581,0.95,main,polynomial
+JG0172,place,Batu Gajah,Batu Gajah,,7600,9520,4.449,101.0313,0.95,main,polynomial
+JG0173,place,Lumut,Lumut,,7000,9880,4.21333,100.63746,0.95,main,polynomial
+JG0174,place,Simpang Anpat,Sitiawan / Simpang Empat,,7300,9860,4.22574,100.83553,0.8,main,polynomial
+JG0175,other,Ipoh-Tapah 37,37 miles Ipoh - Tapah,37 mi,7880,9680,4.34383,101.21695,0.8,main,polynomial
+JG0176,other,K.Kangsar-Ipoh 31,31 miles Kuala Kangsar - Ipoh,31 mi,7860,9060,4.75195,101.20082,0.8,main,polynomial
+JG0177,other,Taiping-K.Kangsar 21,21 miles Taiping - Kuala Kangsar,21 mi,7320,9160,4.68609,100.84444,0.75,main,polynomial
+JG0178,other,Taiping-Lumut 65,65 miles Taiping - Lumut,65 mi,7080,9520,4.4497,100.6877,0.7,main,polynomial
+JG0179,other,Ipoh-Lumut 55,55 miles Ipoh - Lumut,55 mi,7240,9760,4.29157,100.79514,0.6,main,polynomial
+JG0180,river,「イポー」上流ハ浅瀬ニシテ,Above Ipoh the river is shallow,,7900,9200,4.65979,101.22773,0.55,main,polynomial
+JG0181,river,ペラク河 「イポー」迄四時小舟ヲ通ズ,Perak River: small boats can reach Ipoh(?) at all seasons,,7480,9620,4.38328,100.95269,0.45,main,polynomial
+JG0182,river,キンタ河,Kinta River,,7640,9920,4.18595,101.06036,0.85,main,polynomial
+JG0183,river,ディンディン河,Dinding River,,7000,9680,4.34474,100.6359,0.75,main,polynomial
+JG0184,rail,隧道 延長約一〇〇〇米(?),"Railway tunnel (Bukit Berapit), length about 1,000 m(?)",1000 m,7160,9120,4.71266,100.73841,0.4,main,polynomial
+JG0185,river,四〇哩間ハ吃水約一米ノ蒸汽船ノ航行ヲ許ス 帆船ハ八〇哩上流ニ達ス 之ヲ波浪ニ對テル木材ノ輸出ニ利用セラル,(Perak River) for 40 miles steamers of about 1 m draught can navigate; sailing craft reach 80 miles upstream; used for floating out timber,40 mi; draught 1 m; 80 mi,6440,9100,4.72828,100.26116,0.4,main,polynomial
+JG0186,river,河口ヨリ上流五〇哩間ハ共ニ平低ナル沢地ニシテ ヨリ上流ハ概ネ河岸高シ,For 50 miles above the mouth both banks are low swamp; above that the banks are generally high,50 mi,6760,9700,4.33243,100.47725,0.5,main,polynomial
+JG0187,airfield,井(軍),Military airfield (Ipoh),,7620,9400,4.52795,101.04384,0.7,main,polynomial
+JG0188,other,"タハン山 2,190","Gunong Tahan, 2,190 m",2190 m,9400,9260,4.62711,102.21465,0.85,main,polynomial
+JG0189,place,Kuala Lipis,Kuala Lipis,,9100,9930,4.18355,102.02048,0.95,main,polynomial
+JG0190,other,W (無線電信所),"Wireless station, Kuala Lipis",,9140,9880,4.21671,102.04643,0.6,main,polynomial
+JG0191,other,W (無線電信所),"Wireless station, Kuala Krai",,9440,7800,5.59188,102.24273,0.6,main,polynomial
+JG0192,place,Cameron High Lands,Cameron Highlands,,8120,9490,4.46922,101.37405,0.95,main,polynomial
+JG0193,other,C.Highlands-Tapah 40,40 miles Cameron Highlands - Tapah,40 mi,8180,9720,4.31798,101.41481,0.8,main,polynomial
+JG0194,other,"バトプテ山 2,100","Gunong Batu Puteh, 2,100 m",2100 m,8180,9880,4.21272,101.41581,0.6,main,polynomial
+JG0195,airfield,"1,600×200 格納庫ナシ 丁字三方向","Airfield 1,600 x 200 m, no hangars, T-shaped runways in three directions",1600x200 m,8120,9160,4.68654,101.37267,0.45,main,polynomial
+JG0196,other,鉄山,"Iron mine (Bukit Besi, Dungun)",,10800,9140,4.72161,103.1304,0.7,main,polynomial
+JG0197,road,高地ノ脚ニ沿ヒ道路屈折多シ 但シ重車輌自動車ノ通過ニ不便ナシ,"The road follows the foot of the high ground with many bends, but heavy motor vehicles have no difficulty passing",,10160,9840,4.25173,102.71375,0.4,main,polynomial
+JG0198,note,鐵道ノ概要（見出シ）,Heading: Outline of the railways,,5060,10560,,,0.95,notes,
+JG0199,airfield,滑走路鋪装 別ニ増築中 格納庫ナシ 950×300（1200×300ニ擴張中）L字形 950/640/300,"Airfield plan (L-shaped): paved runways 950 x 300 m, being extended to 1,200 x 300 m; extra construction in progress; no hangars",950x300 m -> 1200x300 m,5760,10600,3.74859,99.82408,0.55,main,polynomial
+JG0200,river,河口ノ幅稍狭キモ水深大ニシテ満潮時吃水三米ノ汽船ヲ通過セシメ得 河口通過後ハ航行容易ニシテ「テロクアンソン」迄三〇〇-四〇〇噸ノ蒸汽船ヲ通ジ満潮時小蒸汽船ハ其ノ上流四〇哩「コタ」迄遡江シ得,(Perak River) the mouth is fairly narrow but deep: at high tide ships drawing 3 m can pass; beyond it navigation is easy; steamers of 300-400 t reach Telok Anson and small steamers can go 40 miles further up to Kota (Setia) at high tide,draught 3 m; 300-400 t; 40 mi,6680,10600,3.74213,100.43322,0.6,main,polynomial
+JG0201,river,「テロクアンソン」港ノ干満差約三米 干潮時ノ流速一時間二-三節 河岸ニ船舶数隻ノ繋留設備ヲ有ス,Telok Anson port: tidal range about 3 m; ebb current 2-3 knots; mooring for several ships along the bank,tide 3 m; 2-3 kn,7080,10580,3.7536,100.69716,0.6,main,polynomial
+JG0202,place,Kota Stia,Kota Setia,,7280,10120,4.05497,100.8245,0.85,main,polynomial
+JG0203,place,"Telok Anson (10,859)","Telok Anson, pop. 10,859",pop=10859,7560,10120,4.05457,101.00922,0.95,main,polynomial
+JG0204,place,Bagan Datok,Bagan Datoh,,7200,10260,3.96323,100.773,0.95,main,polynomial
+JG0205,airfield,井,Airfield near Telok Anson,,7500,10340,3.91015,100.97166,0.6,main,polynomial
+JG0206,river,バイダ河,(Sungei) Bidor,,7700,10150,4.03479,101.10176,0.5,main,polynomial
+JG0207,river,小舟ハ河口ヨリ九〇哩迄航行可能 吃水一・五米ノ汽船ハ河口ヨリ一四哩迄航行可能 支流ハ諸鉄山ニ通ズ,(Bernam River) small boats can go 90 miles from the mouth; steamers of 1.5 m draught 14 miles; tributaries lead to the mines,90 mi; 14 mi,7440,11000,3.47728,100.93951,0.5,main,polynomial
+JG0208,place,K. Selangor,Kuala Selangor,,7920,11220,3.33261,101.25803,0.95,main,polynomial
+JG0209,other,K.Selangor-Klang 29,29 miles Kuala Selangor - Klang,29 mi,7800,11380,3.22781,101.18136,0.8,main,polynomial
+JG0210,river,「クラン」河 河口巾約四〇〇米 吃水三米以下ノ蒸汽船ハ二〇哩上流迄往来スルヲ得,Klang River: mouth about 400 m wide; steamers drawing under 3 m can go 20 miles upstream,width 400 m; 20 mi,7800,11580,3.09682,101.18424,0.6,main,polynomial
+JG0211,river,「クラン」河合流点ヨリ上流三哩迄小蒸汽船ノ往来ヲ許ス,Small steamers can go 3 miles above the Klang confluence,3 mi,7880,12000,2.8219,101.24335,0.5,main,polynomial
+JG0212,note,「モリブ」…上陸…,Morib: landing (text faint),,7500,11800,2.9533,100.99058,0.3,main,polynomial
+JG0213,note,港内ノ水深一〇-一一米 「クラン」島ハ港口ヲ遮蔽シ港内概ネ静穏ナルヲ以テ大ナル船舶モ比較的海岸ニ近ク安全ニ碇泊シ得ベシ 港内ニ長サ約一五〇米巾約八米ノ繋船岸及約五〇米ノ木造桟橋アリ 船二隻ヲ横着シ得,(Port Swettenham) depth in harbour 10-11 m; Klang island shelters the entrance so the harbour is generally calm and large ships can anchor safely fairly close inshore; a quay about 150 m long and 8 m wide and a wooden jetty of about 50 m; two ships can berth alongside,depth 10-11 m; quay 150 m,7600,12660,2.39109,101.07182,0.5,main,polynomial
+JG0214,note,道路ノ概要：英領馬来ニ於ケル道路ノ総延長ハ約三、七〇〇粁 其ノ内訳 海峡植民地・馬来聯邦・馬来非聯邦ノ如シ 標準道路ノ幅員ハ五米 路面ハ…勾配ハ概ネ四十分ノ一以下 急角度ノ屈曲少シ 道路ニハ総テ一哩毎ニ距離標ヲ有シ半哩毎ニ標識アリ 海岸地方ヲ除キ…石灰岩… 各州ノ道路ハ各々連絡シ馬来作戦ニ於ケル作戦路トシテ交通量・雨期等ヲ考慮シ諸材料ノ準備ヲ豊富ナラシムルヲ要ス,"Outline of roads (faint): total road length in British Malaya about 3,700 km(?), broken down by Straits Settlements, FMS and Unfederated States; standard width 5 m; gradients mostly under 1 in 40 and few sharp bends; mileposts every mile and markers every half mile; ... the state road systems are all linked; for operations in Malaya, plenty of road materials should be prepared, given the traffic and the rainy season",width 5 m; grade <1/40,6800,11800,,,0.35,notes,
+JG0215,note,自動車数（一九三八年十二月統計局発表）区分：海峡殖民地・馬来聯邦州・同非聯邦州・計・内新嘉坡 自家用乗用車 一三、一八三・一一、九〇二・三、九五七・二九、〇四二・九、五三四 自家用貨運搬車 一、一一七・六九三・一、二三八・三、〇四八・七八〇 営業用ヲ合セタル合計 …・一五、四〇四・七、〇四七・四〇、六八八・…,"Motor vehicles (Dec 1938 statistics; SS / FMS / UMS / total / of which Singapore): private cars 13,183 / 11,902 / 3,957 / 29,042 / 9,534; private lorries 1,117 / 693 / 1,238 / 3,048 / 780; commercial vehicles total 6,285 cars + 2,313 lorries; grand total of all motor vehicles 40,688 (FMS 15,404, UMS 7,047)",cars 29042; lorries 3048; all 40688,5600,13100,,,0.6,notes,
+JG0216,place,Sung Kai,Sungkai,,8040,10200,4.00211,101.32606,0.95,main,polynomial
+JG0217,place,Tanjong Malim,Tanjong Malim,,8200,10700,3.67392,101.4359,0.9,main,polynomial
+JG0218,place,Frasers Hill,Fraser's Hill,,8640,10640,3.71445,101.72412,0.9,main,polynomial
+JG0219,place,Raub,Raub,,8830,10520,3.79405,101.84763,0.95,main,polynomial
+JG0220,place,Benta,Benta,,9000,10190,4.01187,101.95653,0.95,main,polynomial
+JG0221,place,Jerantut,Jerantut,,9600,10300,3.94352,102.35012,0.95,main,polynomial
+JG0222,other,Gap-K.Kubu(?) 21,21 miles (The Gap - Kuala Kubu),21 mi,8660,10720,3.66197,101.73801,0.6,main,polynomial
+JG0223,other,Raub(?)-Gap 60,60 miles (distance ring),60 mi,8800,10100,4.07008,101.82473,0.4,main,polynomial
+JG0224,other,K.Lipis-Benta(?) 55,55 miles (distance ring),55 mi,9160,10090,4.0786,102.06075,0.4,main,polynomial
+JG0225,other,Benta-Jerantut 34,34 miles Benta - Jerantut,34 mi,9320,10180,4.02041,102.16612,0.5,main,polynomial
+JG0226,place,K. Kubu (Bharu),Kuala Kubu Bharu,,8460,10860,3.56943,101.60826,0.9,main,polynomial
+JG0227,place,Bentong,Bentong,,8920,10900,3.54482,101.91017,0.85,main,polynomial
+JG0228,place,Karak,Karak,,9100,11100,3.41439,102.03008,0.95,main,polynomial
+JG0229,place,Rawang,Rawang,,8420,11220,3.33314,101.58617,0.95,main,polynomial
+JG0230,other,(Rawang-K.Kubu) 30(?),Distance ring (Rawang - Kuala Kubu),,8340,11060,3.43792,101.53177,0.3,main,polynomial
+JG0231,place,Kuala Lumpur,Kuala Lumpur,,8520,11500,3.14981,101.65531,0.95,main,polynomial
+JG0232,airfield,井(民),"Civil landing ground, Kuala Lumpur",,8540,11550,3.11709,101.66909,0.75,main,polynomial
+JG0233,place,Klang,Klang,,8180,11660,3.04444,101.43476,0.95,main,polynomial
+JG0234,other,K.Lumpur-Klang 23,23 miles Kuala Lumpur - Klang,23 mi,8200,11560,3.10995,101.44643,0.85,main,polynomial
+JG0235,place,Port Swettenham,Port Swettenham,,8120,11740,2.99202,101.39661,0.95,main,polynomial
+JG0236,airfield,井(民),"Civil landing ground, Klang / Port Swettenham",,8100,11680,3.03129,101.3826,0.6,main,polynomial
+JG0237,other,Klang-Morib 28,28 miles Klang - Morib,28 mi,8360,11840,2.92678,101.5554,0.6,main,polynomial
+JG0238,place,Kajang,Kajang,,8720,11720,3.0062,101.78927,0.95,main,polynomial
+JG0239,airfield,井(民),Civil landing ground near Kajang,,8720,11660,3.04551,101.78843,0.5,main,polynomial
+JG0240,other,Bentong-K.Lumpur 48,48 miles Bentong - Kuala Lumpur(?),48 mi,8940,11320,3.26925,101.92794,0.5,main,polynomial
+JG0241,other,Bentong-Temerloh 48,48 miles Bentong - Temerloh,48 mi,9400,11300,3.28485,102.22836,0.7,main,polynomial
+JG0242,other,K.Lumpur-S.Ban 42,42 miles Kuala Lumpur - Seremban,42 mi,8940,11860,2.91526,101.93512,0.85,main,polynomial
+JG0243,place,Morib,Morib,,8200,12080,2.76955,101.45443,0.95,main,polynomial
+JG0244,airfield,井(民),"Civil landing ground, Morib",,8260,12120,2.74342,101.49438,0.5,main,polynomial
+JG0245,other,Morib-Sepang 28(?),Distance ring Morib - Sepang,,8420,12140,2.73052,101.59945,0.4,main,polynomial
+JG0246,place,Sepang,Sepang,,8640,12180,2.70479,101.74399,0.95,main,polynomial
+JG0247,place,Seremban,Seremban,,8910,12080,2.77107,101.91883,0.95,main,polynomial
+JG0248,airfield,井(民),"Civil landing ground, Seremban (Rasah)",,8920,12160,2.71874,101.92662,0.6,main,polynomial
+JG0249,note,「セランゴール」州ノ首都 人口約二一一、〇〇〇(?),"(Kuala Lumpur) capital of Selangor; population about 111,000(?)",pop=111000?,8760,11260,3.30789,101.80942,0.35,main,polynomial
+JG0250,road,「セレンバン」迄ノ道 十三哩ハ鋪装中,Road to Seremban: 13 miles being surfaced,13 mi,9160,11900,2.89003,102.07938,0.45,main,polynomial
+JG0251,place,"(21,453)","Seremban, pop. 21,453",pop=21453,9120,12040,2.79814,102.05534,0.7,main,polynomial
+JG0252,place,K. Pilah,Kuala Pilah,,9400,12120,2.74721,102.23918,0.95,main,polynomial
+JG0253,other,S.Ban-K.Pilah(?) 41 (S.Ban-Bahau),41 miles Seremban - Bahau,41 mi,9390,12020,2.81265,102.23118,0.6,main,polynomial
+JG0254,place,Bahau,Bahau,,9660,12020,2.81439,102.40714,0.95,main,polynomial
+JG0255,airfield,井(民),Civil landing ground near Bahau,,9600,11950,2.85985,102.36706,0.5,main,polynomial
+JG0256,airfield,約一五〇〇米ニ擴張可能 「タムピン」-「ゲマス」…,"(Landing ground near Bahau) can be extended to about 1,500 m",1500 m,9840,11960,2.85505,102.52351,0.4,main,polynomial
+JG0257,airfield,← 700 →,Landing ground 700 m,700 m,9100,11640,3.06014,102.0366,0.5,main,polynomial
+JG0258,airfield,500,Airfield plan ~500 m,500 m,9800,11640,3.0646,102.4933,0.4,main,polynomial
+JG0259,other,S.Ban-Malacca 52,52 miles Seremban - Malacca,52 mi,9320,12300,2.6289,102.18983,0.8,main,polynomial
+JG0260,other,S.Ban-Gemas 64,64 miles Seremban - Gemas,64 mi,9560,12280,2.6434,102.34588,0.8,main,polynomial
+JG0261,place,Port Dickson,Port Dickson,,8740,12440,2.53497,101.81373,0.95,main,polynomial
+JG0262,airfield,井,Airfield near Port Dickson,,8780,12400,2.56124,101.83916,0.5,main,polynomial
+JG0263,note,「ポートディクソン」附近上陸ニ適ス,Landing suitable near Port Dickson,,8080,12700,2.3643,101.38704,0.85,main,polynomial
+JG0264,place,Linggi,Linggi,,9100,12510,2.49044,102.04988,0.95,main,polynomial
+JG0265,place,Tampin,Tampin,,9400,12540,2.47227,102.24591,0.95,main,polynomial
+JG0266,place,Alor Gajah,Alor Gajah,,9320,12670,2.38682,102.19605,0.95,main,polynomial
+JG0267,place,Jasin,Jasin,,9700,12790,2.31057,102.44546,0.95,main,polynomial
+JG0268,place,Malacca,Malacca,,9280,12960,2.19706,102.17533,0.95,main,polynomial
+JG0269,airfield,井(民),"Civil landing ground, Malacca",,9440,12900,2.23708,102.27834,0.6,main,polynomial
+JG0270,place,Gemas,Gemas,,9980,12430,2.54823,102.62148,0.95,main,polynomial
+JG0271,place,Segamat,Segamat,,10300,12500,2.50521,102.83042,0.95,main,polynomial
+JG0272,place,Labis,Labis,,10600,12710,2.3707,103.02829,0.95,main,polynomial
+JG0273,airfield,井(民),Civil landing ground near Labis,,10500,12710,2.36966,102.96348,0.5,main,polynomial
+JG0274,other,Gemas-Labis 77(?),Distance ring Gemas - A.Hitam(?),,10400,12600,2.44068,102.89687,0.4,main,polynomial
+JG0275,other,Malacca 27,27 miles (Malacca - ?),27 mi,9880,12900,2.23989,102.56439,0.4,main,polynomial
+JG0276,place,Mentakab,Mentakab,,9590,10980,3.4963,102.34908,0.95,main,polynomial
+JG0277,place,Temerloh,Temerloh,,9700,11080,3.43145,102.42186,0.95,main,polynomial
+JG0278,place,Marang,Maran,,10220,10860,3.58077,102.75894,0.85,main,polynomial
+JG0279,place,Cambang,Gambang,,10660,10620,3.74367,103.04369,0.85,main,polynomial
+JG0280,other,Jerantut(?)-Kuantan 187(?),Distance ring to Kuantan,,10400,10420,3.87226,102.87312,0.4,main,polynomial
+JG0281,river,150/4,"River 150 m wide, 4 m deep",width 150 m; depth 4 m,9680,10160,4.03632,102.40157,0.75,main,polynomial
+JG0282,river,50/2,"River 50 m wide, 2 m deep",width 50 m; depth 2 m,10500,10580,3.76808,102.93927,0.75,main,polynomial
+JG0283,river,100/5,"River 100 m wide, 5 m deep",width 100 m; depth 5 m,10900,10530,3.80604,103.19926,0.75,main,polynomial
+JG0284,other,スンゲイレムビン,Sungei Lembing (tin mine),,10620,10500,3.82219,103.0169,0.8,main,polynomial
+JG0285,rail,軽便鉄道,Light railway,,10760,10420,3.87664,103.10757,0.7,main,polynomial
+JG0286,terrain,山地脚ニ沿フ起伏波状地帯ニシテ沿道ハ概ネ「ゴム」園開拓セラレアリ 道路ノ屈折勾配稍々大ナルモ自動車ノ通過ニ支障ナシ,Rolling ground along the foot of the hills; the road is lined mostly with rubber estates; bends and gradients rather steep but no obstacle to motor vehicles,,9200,10600,3.7434,102.09068,0.55,main,polynomial
+JG0287,other,"山ガイ(?) 2,1--","Mountain 2,1xx m",,9240,10480,3.82254,102.11588,0.3,main,polynomial
+JG0288,other,"山トスーインア 1,933","Mountain 1,933 m",,8500,10460,3.83224,101.63062,0.3,main,polynomial
+JG0289,river,渡船場 渡船ハ重車輌ヲ渡シ得ズ(?),Ferry crossing; ferry cannot take heavy vehicles(?),,9840,10580,3.7613,102.5089,0.45,main,polynomial
+JG0290,road,経路不明ナルモ自動車道ナルモノノ如シ（舗装道）,"Route uncertain, apparently a motor road (surfaced)",,9940,10740,3.65696,102.57541,0.45,main,polynomial
+JG0291,road,道路屈折勾配少シ,Few bends or gradients on the road,,10260,10660,3.71275,102.78346,0.7,main,polynomial
+JG0292,terrain,「ジャングル」地帯 両側ハ大部分沼地,Jungle belt; both sides mostly swamp,,10220,10260,3.97564,102.75483,0.45,main,polynomial
+JG0293,terrain,平地上ノ「ジャングル」地帯,Jungle on flat ground,,10500,10840,3.59697,102.94112,0.75,main,polynomial
+JG0294,road,「クワンタン」-「クアラクブ」道 路巾六米 良好ナル「タール」道 椰林ヲ伐リ自動車通過ニ支障ナシ,"Kuantan - Kuala Lipis(?) road: 6 m wide, good tar road through cleared plantations; no obstacle to motor vehicles",width 6 m,10260,11460,3.18687,102.7907,0.5,main,polynomial
+JG0295,terrain,湖沼作戦上大ナル價値ナシ,The lakes are of no great operational value,,10480,11320,3.28116,102.93235,0.55,main,polynomial
+JG0296,river,チニ湖,Tasek Chini,,10460,11120,3.41238,102.91744,0.8,main,polynomial
+JG0297,river,タセク湖,Tasek (Bera),,10080,11660,3.05386,102.67587,0.6,main,polynomial
+JG0298,river,ロムピン河 河口ヨリ三〇哩迄小舟艇ノ溯航ヲ許ス,Rompin River: small craft can go 30 miles up from the mouth,30 mi,10800,12000,2.83836,103.14779,0.6,main,polynomial
+JG0299,river,軽舟ハ「セガマット」近ク迄溯航ス,Light boats go up nearly to Segamat,,10400,12200,2.70276,102.8909,0.65,main,polynomial
+JG0300,river,ムアル河 河口ヨリ一五哩間小舟航行ス 上流数哩迄吃水一米ノ汽船溯航ス,Muar River: small boats navigate 15 miles from the mouth; steamers of 1 m draught go a few miles further,15 mi; draught 1 m,10060,12880,2.25437,102.68092,0.5,main,polynomial
+JG0301,river,ケサン河,Kesang River,,9760,12900,2.23904,102.48643,0.7,main,polynomial
+JG0302,river,河口ヨリ…哩迄小舟通ズ,Small boats can go up from the mouth for some miles,,9560,12900,2.23776,102.3564,0.4,main,polynomial
+JG0303,river,「マラッカ」河 両側ハ約…泥地 河口ヨリ一〇哩迄小舟航行ス 防波堤…桟橋…,"Malacca River: both banks mud; small boats navigate about 10 miles from the mouth; breakwater, jetties...",10 mi,9240,12840,2.27529,102.14703,0.35,main,polynomial
+JG0304,river,河口ヨリ三〇哩間小舟溯航ス（リンギ河）,Linggi River: small boats go 30 miles up from the mouth,30 mi,9060,12700,2.36603,102.02717,0.45,main,polynomial
+JG0305,terrain,両側ノ地形ハ通過ニ支障ナシ 開拓セラル自然林,Ground on both sides presents no obstacle; cleared and natural forest,,10960,12860,2.27659,103.26379,0.4,main,polynomial
+JG0306,river,二〇〇-三〇〇噸ノ小汽船…,Small steamers of 200-300 t ...,200-300 t,10480,12860,2.27127,102.953,0.3,main,polynomial
+JG0307,river,ランカット河,Langat River,,8260,11980,2.83502,101.4921,0.7,main,polynomial
+JG0308,river,セランゴール河,Selangor River,,8120,11060,3.4376,101.38738,0.75,main,polynomial
+JG0309,place,"(38,042) 一九三二年調","Malacca, pop. 38,042 (1932)",pop=38042,9360,13040,2.14517,102.22893,0.7,main,polynomial
+JG0310,note,「マラッカ」港附近上陸点 有力部隊ノ上陸ニ適ス,Landing points near Malacca port: suitable for landing a strong force,,9440,13640,1.75389,102.29329,0.9,main,polynomial
+JG0311,note,「マラッカ」港 1.港内ノ水深浅ク大船舶ノ碇泊ヲ許サズ 且ツ泊地ハ岬島嶼ノ遮蔽ナク暴風雨ニハ海面ニ一千噸以上ノ汽船ハ海岸ヨリ一浬半ノ沖合ニ碇泊セザルベカラズ 2.干満差ハ八呎 潮速一時間二浬 干潮時沿岸一面ニ泥土ヲ現出シ潮流アルモ渉ハ定ナク小舟ノ運行ニ大ナル障碍ヲ與フ,"Malacca port: 1. shallow, large ships cannot anchor inside; the anchorage has no shelter from headlands or islands, and ships over 1,000 t must anchor 1.5 nautical miles offshore. 2. Tidal range 8 ft, current 2 knots; at low tide the whole shore is mud, a serious obstacle to small boats",1000 t; 1.5 nmi; tide 8 ft,8900,13760,1.67366,101.94485,0.5,main,polynomial
+JG0312,note,「マラッカ」市街背後ノ高地（旧城址）ハ同海岸ヲ瞰制シ要点ヲ形成ス 若干ノ防禦施設ヲ有ス,The high ground behind Malacca town (old fort site) commands the coast and is a key point; it has some defences,,9720,13500,1.8468,102.47213,0.6,main,polynomial
+JG0313,river,「ムアル」河 河口ノ巾員約一哩 水深ハ低潮時一米余 満潮時吃水三米弱ノ船ノ航行ヲ許ス,Muar River: mouth about 1 mile wide; depth just over 1 m at low tide; at high tide ships drawing almost 3 m can navigate,depth 1 m; draught 3 m,9840,13400,1.91287,102.54796,0.55,main,polynomial
+JG0314,airfield,水上機ノ発着可能,Seaplanes can operate (Muar),,9840,13200,2.04351,102.544,0.5,main,polynomial
+JG0315,place,Bandar Maharani (Muar),Muar (Bandar Maharani),,9920,13190,2.05062,102.59575,0.95,main,polynomial
+JG0316,airfield,井(民),"Civil landing ground, Muar",,9960,13120,2.09666,102.62038,0.6,main,polynomial
+JG0317,place,Parit Jawa,Parit Jawa,,10020,13320,1.96643,102.66315,0.95,main,polynomial
+JG0318,other,Muar-B.Pahat 32,32 miles Muar - Batu Pahat,32 mi,10000,13480,1.86178,102.65338,0.9,main,polynomial
+JG0319,place,Batu Pahat,Batu Pahat,,10460,13440,1.89182,102.95062,0.95,main,polynomial
+JG0320,airfield,井(民) 8×2.5,"Civil landing ground, Batu Pahat",8x2.5,10580,13510,1.84725,103.02965,0.5,main,polynomial
+JG0321,place,Xnggarang (Senggarang),Senggarang,,10520,13620,1.77481,102.99303,0.85,main,polynomial
+JG0322,terrain,湿地,Swamp,,10200,13520,1.83724,102.78383,0.9,main,polynomial
+JG0323,terrain,湿地帯,Swampy belt,,10440,13680,1.73488,102.9425,0.9,main,polynomial
+JG0324,terrain,沿道「ゴム」園,Rubber estates along the road,,10500,13840,1.63099,102.98467,0.85,main,polynomial
+JG0325,note,「バトパハト」附近上陸点 小部隊ノ作戦上陸溯江ニ適ス（海上二浬ノ所ニ大船舶ノ碇泊ヲ許ス）,Landing points near Batu Pahat: suitable for small forces landing and going up the river (large ships can anchor 2 nautical miles out),2 nmi,10300,14160,1.42049,102.86242,0.8,main,polynomial
+JG0326,other,(山鉄鉱),Iron mine (hill),,10400,13180,2.06118,102.90682,0.5,main,polynomial
+JG0327,place,Yong Peng,Yong Peng,,10540,13260,2.01024,102.99897,0.95,main,polynomial
+JG0328,place,Kluang,Kluang,,10840,13200,2.05268,103.19199,0.9,main,polynomial
+JG0329,place,Ayer Hitam,Ayer Hitam,,10840,13400,1.9219,103.19567,0.9,main,polynomial
+JG0330,airfield,飛行場 800 / 250(?) 1200×200(?),Airfield plan (Kluang?) runways about 800 m and 850 m,800 m,10660,13900,1.59339,103.08938,0.4,main,polynomial
+JG0331,airfield,飛行場 200×200,Airfield plan 200 x 200 m(?),,10640,14180,1.41053,103.08262,0.35,main,polynomial
+JG0332,road,大兵團ノ作戦路トシテ適ス,Fit as the line of operations for a large force,,10940,13940,1.57027,103.27106,0.6,main,polynomial
+JG0333,bridge,「ジョホール」側ニ閘門ヲ設ク 閘門ノ長…米 重量五〇〇〇〇ノ可動橋ヲ有ス 電力ニヨリ操作ス,"(Johore Causeway) a lock on the Johore side; a movable bridge (lift bridge) of 50,000(?) weight, worked by electricity",,10860,14600,1.139,103.23443,0.4,main,polynomial
+JG0334,note,「バトパハト」附近上陸要点図,"Inset: key landing points near Batu Pahat (1:70,000)",,9900,15360,1.84,102.92,0.95,inset:BatuPahat,inset_anchor
+JG0335,note,主要各地間距離表 経由欄（Malacca経由、Gemas経由、…pier 2 Miles for Ferry）,"Distance table, routing column (via Malacca, via Gemas, ...; pier 2 miles for ferry)",,8400,15120,,,0.6,table,
+JG0336,airfield,250 … 地上…,Airfield plan fragment 250 m,,8360,13280,1.9858,101.58205,0.3,main,polynomial
+JG0337,place,Kuantan,Kuantan,,11080,10540,3.80195,103.31633,0.95,main,polynomial
+JG0338,airfield,井(軍),"Military airfield, Kuantan",,11120,10640,3.73665,103.34289,0.85,main,polynomial
+JG0339,note,「クワンタン」河口上陸点 有力部隊ノ上陸竝ニ兵站基地ニ適ス,Landing point at the Kuantan river mouth: suitable for landing a strong force and as a supply base,,11900,10500,3.84149,103.84815,0.9,main,polynomial
+JG0340,note,上陸ニ適ス,Suitable for landing,,11400,10460,3.85946,103.52375,0.9,main,polynomial
+JG0341,airfield,河口ハ水上機ノ発着ニ適ス,The river mouth is suitable for seaplanes,,11420,10720,3.68846,103.53811,0.7,main,polynomial
+JG0342,place,Kuala Pahang,Kuala Pahang,,11240,10960,3.5277,103.42291,0.95,main,polynomial
+JG0343,place,Pekan,Pekan,,11180,11050,3.4676,103.38465,0.95,main,polynomial
+JG0344,river,河口ハ巾約七〇〇米ナルモ三角洲アリテ二分シアリ,(Pahang River) mouth about 700 m wide but split in two by a delta,width 700 m,11360,11120,3.42419,103.50193,0.6,main,polynomial
+JG0345,river,渡船場アリ,Ferry crossing,,11180,11220,3.35577,103.38603,0.7,main,polynomial
+JG0346,river,河口ヨリ三〇哩迄…溯江ヲ許ス,(Kuantan River) navigable some 30 miles from the mouth,,11080,10140,4.06558,103.31447,0.4,main,polynomial
+JG0347,river,渡船場,Ferry crossing,,11060,10420,3.88072,103.3027,0.7,main,polynomial
+JG0348,terrain,此ノ間河川ニヨリ外部ヨリ入ル方法ナシ,No way into this stretch from outside except by the rivers,,11080,11760,2.99947,103.32647,0.55,main,polynomial
+JG0349,place,K. Ronpin,Kuala Rompin,,11320,12050,2.81238,103.48525,0.95,main,polynomial
+JG0350,note,「ロンピン」河口附近上陸点 小部隊ノ上陸ニ適ス,Landing point near the Rompin river mouth: suitable for small forces,,11640,11800,2.98138,103.68943,0.9,main,polynomial
+JG0351,ford,徒渉可,Fordable,,11480,12080,2.79502,103.58911,0.7,main,polynomial
+JG0352,terrain,湿地,Swamp,,11420,12200,2.71537,103.55179,0.8,main,polynomial
+JG0353,river,河口浅キモ満潮ヲ利用セバ小舟艇ノ出入不可能ナラズ,"The river mouth is shallow, but small craft can enter and leave at high tide",,11060,12300,2.64481,103.32017,0.6,main,polynomial
+JG0354,place,Endau,Endau,,11550,12260,2.67792,103.63658,0.95,main,polynomial
+JG0355,note,「エンドウ」上陸点 小部隊ノ相当兵力ノ上陸ニ適ス,Landing point at Endau: suitable for landing a fair-sized small force,,12180,11600,3.1221,104.03639,0.7,main,polynomial
+JG0356,road,自動車ノ通行ヲ許ス,Open to motor vehicles,,11800,12120,2.77376,103.79637,0.8,main,polynomial
+JG0357,road,「ボンテアン」自動車ヲ通ズ,(Endau - Pontian?) passable to motor vehicles,,11400,12360,2.6101,103.54093,0.4,main,polynomial
+JG0358,river,エンドウ河,Endau River,,11480,12400,2.58503,103.59318,0.8,main,polynomial
+JG0359,ford,此ノ附近遠浅ニシテ干潮時殆ド徒渉可能,Very shallow here; almost fordable on foot at low tide,,12160,12120,2.77991,104.02869,0.7,main,polynomial
+JG0360,note,砂浜約一〇〇〇米,"Sand beach about 1,000 m",1000 m,11940,12340,2.63164,103.8894,0.75,main,polynomial
+JG0361,note,砂浜約五〇〇米,Sand beach about 500 m,500 m,12140,12500,2.53006,104.02038,0.75,main,polynomial
+JG0362,place,P. Tioman,Pulau Tioman,,12380,12060,2.82338,104.16985,0.95,main,polynomial
+JG0363,place,"Mersing (1,000)","Mersing, pop. 1,000",pop=1000,11860,12660,2.42038,103.84205,0.95,main,polynomial
+JG0364,note,「メルシン」附近上陸点 有力部隊ノ上陸竝ニ大兵站基地ニ適ス,Landing points near Mersing: suitable for landing a strong force and for a large supply base,,12640,12600,2.47372,104.3435,0.9,main,polynomial
+JG0365,note,小部隊ノ上陸ニ適ス,Suitable for landing small forces,,12240,12760,2.36126,104.08829,0.7,main,polynomial
+JG0366,ford,干潮時徒渉可能 70,Fordable at low tide; 70,70,11600,12580,2.46877,103.67316,0.45,main,polynomial
+JG0367,other,56,56 (distance/height),,11700,12600,2.45719,103.73799,0.3,main,polynomial
+JG0368,place,Jemarang,Jemaluang,,11880,12880,2.27648,103.85815,0.85,main,polynomial
+JG0369,other,Mersing-J.Bahru 83,83 miles Mersing - Johore Bahru,83 mi,11960,12900,2.26467,103.91,0.8,main,polynomial
+JG0370,place,Kahan,Kahang,,11500,12920,2.24446,103.61367,0.85,main,polynomial
+JG0371,road,「メルシン」-「エヤーヒタム」道 路巾大-七米 赤粘土道 一部砕石道及「アスファルト」,"Mersing - Ayer Hitam road: 6-7 m wide, red clay, partly macadam and asphalt",width 6-7 m,11160,12760,2.3446,103.39155,0.45,main,polynomial
+JG0372,terrain,森林ハ「ジャングル」ニ類シ兵ノ通過困難ナルモ沿道所々ニ点在スル「ゴム」園ハ宿營ニ利用シ得,"The forest resembles jungle and is hard for troops to cross, but the rubber estates dotted along the road can be used for billets",,13000,12760,2.37604,104.57682,0.55,main,polynomial
+JG0373,terrain,此附近ハ湿地ヲ形成シアリ 行動不能,The area here is swamp; movement impossible,,12800,10520,3.8,103.345,0.8,inset:Kuantan,inset_anchor
+JG0374,terrain,マングローブ樹,Mangrove,,12560,10640,3.8027,103.34205,0.85,inset:Kuantan,inset_anchor
+JG0375,other,埠頭,Wharf,,12540,10360,3.79436,103.34549,0.7,inset:Kuantan,inset_anchor
+JG0376,other,病院,Hospital,,12200,10680,3.8055,103.34922,0.85,inset:Kuantan,inset_anchor
+JG0377,river,2kt,Current 2 knots,2 kn,13340,10300,3.79861,103.33712,0.7,inset:Kuantan,inset_anchor
+JG0378,river,1/4kt 18 12,"Current 1/4 knot; soundings 18, 12",0.25 kn,13600,10760,3.7952,103.35255,0.5,inset:Kuantan,inset_anchor
+JG0379,note,約3000m,"About 3,000 m",3000 m,13840,10420,3.80946,103.34246,0.7,inset:Kuantan,inset_anchor
+JG0380,note,"1/約27,000","Inset scale about 1:27,000",,13600,12680,2.43,103.84,0.8,inset:Mersing,inset_anchor
+JG0381,note,河口附近海岸一帯ニハ「トーチカ」鉄條網ノ設ケアルモノノ如シ,Pillboxes and wire appear to have been built along the coast near the river mouth,,11400,7600,6.17,102.22,0.75,inset:KotaBharu,inset_anchor
+JG0382,terrain,砂浜,Sand beach,,11700,7280,6.1727,102.21705,0.9,inset:KotaBharu,inset_anchor
+JG0383,terrain,椰子林,Coconut grove,,11580,7560,6.16436,102.22049,0.9,inset:KotaBharu,inset_anchor
+JG0384,other,約三〇噸ノ「ライター」横付可能 鉄鉱石ハ鉄道線路ヨリ「ライター」ヘ運搬車ニヨリ直接積込ム,Lighters of about 30 t can come alongside; iron ore goes straight from the railway to the lighters by trolley,30 t,11840,7880,6.1755,102.22422,0.6,inset:KotaBharu,inset_anchor
+JG0385,other,桟橋,Pier (Tumpat),,12140,7280,6.16861,102.21212,0.8,inset:KotaBharu,inset_anchor
+JG0386,other,倉庫,Warehouses,,11980,7700,6.1652,102.22755,0.8,inset:KotaBharu,inset_anchor
+JG0387,other,燈台,Lighthouse,,12000,7500,6.17946,102.21746,0.6,inset:KotaBharu,inset_anchor
+JG0388,place,ツンパット駅,Tumpat station,,12180,7720,6.16061,102.21512,0.9,inset:KotaBharu,inset_anchor
+JG0389,other,測風装置,Anemometer,,12280,7700,6.17388,102.23063,0.7,inset:KotaBharu,inset_anchor
+JG0390,other,気象観測所,Weather station,,12340,7740,6.17458,102.20891,0.85,inset:KotaBharu,inset_anchor
+JG0391,other,低潮時桟橋,Low-tide pier,,12360,7320,6.15854,102.22536,0.6,inset:KotaBharu,inset_anchor
+JG0392,river,水深一-二米,Water depth 1-2 m,depth 1-2 m,12440,7060,6.18266,102.22397,0.7,inset:KotaBharu,inset_anchor
+JG0393,note,三浬,3 nautical miles,3 nmi,12600,7120,6.16305,102.20801,0.7,inset:KotaBharu,inset_anchor
+JG0394,terrain,椰子林,Coconut grove,,12860,7480,6.1669,102.23409,0.9,inset:KotaBharu,inset_anchor
+JG0395,river,ケランタン河,Kelantan River,,12320,8400,6.18224,102.21139,0.95,inset:KotaBharu,inset_anchor
+JG0396,place,コタバル駅,Kota Bharu station,,12200,8800,6.15464,102.21801,0.9,inset:KotaBharu,inset_anchor
+JG0397,place,コタバル市街 人口約五万,"Kota Bharu town, population about 50,000",pop=50000,12700,8800,6.18031,102.23223,0.85,inset:KotaBharu,inset_anchor
+JG0398,other,約三〇〇屯ノ渡船ヲ以テ市ト駅ト連絡ス,A ferry of about 300 t links the town and the station,300 t,12520,9160,6.17068,102.20352,0.6,inset:KotaBharu,inset_anchor
+JG0399,airfield,"飛行場（長辺ハ北東） 400m×1,000m","Airfield (long side NE), 400 x 1,000 m",400x1000 m,13200,8080,6.15803,102.23203,0.85,inset:KotaBharu,inset_anchor
+JG0400,road,3000m,"3,000 m",3000 m,13400,7460,6.18742,102.2192,0.8,inset:KotaBharu,inset_anchor
+JG0401,road,5000m,"5,000 m",5000 m,12800,8040,6.15627,102.20854,0.8,inset:KotaBharu,inset_anchor
+JG0402,note,"「クワンタン」河口上陸要点図 1/約75,000","Inset: key landing points at the Kuantan river mouth (about 1:75,000)",,13400,8560,3.79061,103.34012,0.85,inset:Kuantan,inset_anchor
+JG0403,place,Kuala Trengganu,Kuala Trengganu,,11140,8240,5.32203,103.35472,0.95,main,polynomial
+JG0404,river,河口ハ低潮時ト雖モ約三米ノ水深ヲ有シ市街附近ニ於テハ大ナル船舶ノ碇泊ニ適ス,The (Trengganu) river mouth has about 3 m of water even at low tide; near the town it is fit for large vessels to anchor,depth 3 m,11220,8560,5.11149,103.40555,0.55,main,polynomial
+JG0405,place,K. Dungun,Kuala Dungun,,11220,9080,4.76754,103.40429,0.95,main,polynomial
+JG0406,place,Chukai,Chukai (Kemaman),,11260,9860,4.25298,103.4307,0.95,main,polynomial
+JG0407,river,ケママン河,Kemaman River,,11100,9860,4.25056,103.32662,0.75,main,polynomial
+JG0408,note,東海岸地方ノ状況：十一月-三月間北東信風ノ影響ヲ被リ上陸ニ困難ヲ伴フコトアルモ…,"Conditions on the east coast: from November to March the NE monsoon can make landings difficult, but ... (continues: calm spells alternate with rough ones every few days)",,11420,5960,,,0.7,notes,
+JG0409,note,"「コタバル」附近及「ツンパット」港要図 1/約63,000","Inset: Kota Bharu area and Tumpat harbour (1:63,000)",,12900,6280,6.17244,102.23817,0.9,inset:KotaBharu,inset_anchor
+JG0410,other,沿岸航路 汽船投錨位置,Coastal route; steamer anchorage,,11920,6580,6.18072,102.2046,0.7,inset:KotaBharu,inset_anchor
+JG0411,other,航路標 木製,Wooden channel marker,,12040,6660,6.15128,102.22421,0.5,inset:KotaBharu,inset_anchor
+JG0412,note,上陸可能,Landing possible,,13700,6840,6.187,102.22974,0.85,inset:KotaBharu,inset_anchor
+JG0413,terrain,砂浜（遠浅）,Sand beach (shallow),,12640,4400,7.198,100.595,0.85,inset:Singora,inset_anchor
+JG0414,terrain,遮蔽地ニシテ一帯ニ水田(乾田)アリ,Covered ground with paddy (dry paddy) throughout,,12520,4360,7.2007,100.59205,0.7,inset:Singora,inset_anchor
+JG0415,road,非鋪装道,Unsurfaced road,,12240,4440,7.19236,100.59549,0.85,inset:Singora,inset_anchor
+JG0416,note,上陸ニ適スルモ陸上ノ地形上車輌等ニハ適当ナラズ,"Suitable for landing, but the ground inland is unsuited to vehicles",,13020,4300,7.2035,100.59922,0.7,inset:Singora,inset_anchor
+JG0417,road,至ヤラー,To Yala,,11320,4700,7.19661,100.58712,0.8,inset:Singora,inset_anchor
+JG0418,road,至サダオ,To Sadao,,11080,4560,7.1932,100.60255,0.8,inset:Singora,inset_anchor
+JG0419,note,"「シンゴラ」附近上陸要点図 1/約110,000","Inset: key landing points near Singora (1:110,000)",,12520,1800,7.20746,100.59246,0.95,inset:Singora,inset_anchor
+JG0420,legend,凡例 No.1-No.6ハ写真ノ箇所ヲ示ス,Inset legend: No.1 - No.6 mark where the photographs were taken,,12900,2200,7.18861,100.59012,0.85,inset:Singora,inset_anchor
+JG0421,place,猫島,Ko Maeo (Cat Island),,13200,2440,7.20188,100.60563,0.8,inset:Singora,inset_anchor
+JG0422,place,鼠島,Ko Nu (Mouse Island),,13080,2820,7.20258,100.58391,0.8,inset:Singora,inset_anchor
+JG0423,road,此ノ地域ニハ自動車道ナシ,No motor road in this area,,12060,2440,7.18654,100.60036,0.85,inset:Singora,inset_anchor
+JG0424,terrain,全山樹木少ク草山ナリ,"Hill with few trees, grass-covered",,12280,2520,7.21066,100.59897,0.8,inset:Singora,inset_anchor
+JG0425,river,河口ノ水深八尺,Depth at the river (lagoon) mouth 8 shaku (c. 2.4 m),2.4 m,12620,2660,7.19105,100.58301,0.6,inset:Singora,inset_anchor
+JG0426,river,此附近水深三米,Depth here 3 m,depth 3 m,12800,2800,7.1949,100.60909,0.65,inset:Singora,inset_anchor
+JG0427,note,八尺位ノ水深アルモ通路ニ暗礁多シ 大船ノ出入困難 二〇〇屯ノ「ライター」ハ入リ得,"Depth about 8 shaku, but many hidden rocks in the channel; large ships enter with difficulty; 200 t lighters can get in",200 t,12200,3040,7.21024,100.58639,0.6,inset:Singora,inset_anchor
+JG0428,note,三ケ所ニ桟橋アルモ軍隊ヲ揚陸スベキ余地ナシ,"There are piers at three places, but no room to land troops",,11880,3000,7.18264,100.59301,0.65,inset:Singora,inset_anchor
+JG0429,other,警察署,Police station,,12740,2980,7.20831,100.60723,0.7,inset:Singora,inset_anchor
+JG0430,other,燈台,Lighthouse,,12920,3100,7.19868,100.57852,0.85,inset:Singora,inset_anchor
+JG0431,note,上陸ニ適ス,Suitable for landing,,13360,3300,7.18603,100.60703,0.9,inset:Singora,inset_anchor
+JG0432,terrain,砂浜,Sand beach,,12800,3360,7.21542,100.5942,0.9,inset:Singora,inset_anchor
+JG0433,terrain,草地,Grassland,,12680,3200,7.18427,100.58354,0.8,inset:Singora,inset_anchor
+JG0434,road,路巾十米 鋪装巾六米,"Road 10 m wide, 6 m paved",10 m; 6 m,12180,3440,7.20044,100.61317,0.75,inset:Singora,inset_anchor
+JG0435,other,領事館(?),(Flag symbol) consulate?,,12560,3480,7.20872,100.5796,0.3,inset:Singora,inset_anchor
+JG0436,road,至盤谷,To Bangkok,,11240,3480,7.17928,100.59921,0.85,inset:Singora,inset_anchor
+JG0437,terrain,高地ハ概ネ樹木密生シ展望射界ヲ妨グルモ所々伐採セラレタル処アリ,"The high ground is mostly thickly wooded, blocking view and fields of fire, but cleared in places",,11916,4050,7.215,100.60474,0.6,inset:Singora,inset_anchor
+JG0438,road,アスファルト鋪道,Asphalt road,,12366,4100,7.19192,100.57595,0.85,inset:Singora,inset_anchor
+JG0439,terrain,樹木少ク概ネ草山,Few trees; mostly grassy hills,,12500,3900,7.18944,100.61351,0.75,inset:Singora,inset_anchor
+JG0440,note,「クワンタン」河口上陸要点図,"Inset: key landing points at the Kuantan river mouth (1:75,000)",,14400,8600,3.80388,103.35563,0.95,inset:Kuantan,inset_anchor
+JG0441,terrain,砂浜 約3000m,"Sand beach about 3,000 m",3000 m,14480,9260,3.80458,103.33391,0.85,inset:Kuantan,inset_anchor
+JG0442,note,上陸ニ適ス,Suitable for landing,,14820,9460,3.78854,103.35036,0.9,inset:Kuantan,inset_anchor
+JG0443,place,Kluang,Kluang,,11060,13240,2.02911,103.33491,0.6,main,polynomial
+JG0444,airfield,井(軍) 15×10 ニ拡張根本完了 地下格納庫 油庫 橋梁,"Military airfield (Kluang): extended to 15 x 10 (?), basically finished; underground hangars, fuel store",15x10,11140,13240,2.03011,103.38659,0.45,main,polynomial
+JG0445,other,A.Hitam-? 49,49 miles (Ayer Hitam - ?),49 mi,11400,13160,2.0859,103.55306,0.4,main,polynomial
+JG0446,terrain,両側ノ地形ハ概ネ「ゴム」林森林「ジャングル」「ララン」草繁茂ス,"Ground on both sides mostly rubber, forest, jungle and lalang grass",,11460,13340,1.96894,103.59489,0.6,main,polynomial
+JG0447,road,「メルシン」-「マワイ」-「シンガポール」道 路巾七-八米 砕石道 重車輌ノ高速度通過ヲ許ス 橋梁ハ概ネ木橋ニシテ五噸程度ナリ 主トシテ制限荷重ニ…,"Mersing - Mawai - Singapore road: 7-8 m wide, macadam, allows heavy vehicles at speed; bridges mostly wooden, about 5 t capacity",width 7-8 m; bridges 5 t,11580,13260,2.023,103.67088,0.6,main,polynomial
+JG0448,terrain,此ノ辺「ゴム」園主トシテ耕作地ナシ,Mainly rubber estates here; little cultivated land,,11760,13680,1.75092,103.7944,0.45,main,polynomial
+JG0449,other,A.Hitam-J.Bahru 58,58 miles Ayer Hitam - Johore Bahru,58 mi,11260,13820,1.65247,103.47501,0.85,main,polynomial
+JG0450,road,「エヤーヒタム」-「シンガポール」道 完全ナル鋪装道,Ayer Hitam - Singapore road: fully surfaced,surfaced,11040,13900,1.59753,103.33475,0.75,main,polynomial
+JG0451,other,J.Bahru-S.Pore 17,17 miles Johore Bahru - Singapore,17 mi,11920,13920,1.59649,103.90195,0.8,main,polynomial
+JG0452,place,"Johore Bahru (21,463)","Johore Bahru, pop. 21,463",pop=21463,11580,14080,1.48695,103.68648,0.9,main,polynomial
+JG0453,bridge,鉄道道路併用 一四五〇米 干潮時…,"(Causeway) road and railway combined, 1,450 m; at low tide ...",1450 m,11260,14100,1.46964,103.48083,0.4,main,polynomial
+JG0454,other,大石堤,Causeway,,11760,14040,1.51566,103.80147,0.65,main,polynomial
+JG0455,place,Singapore,Singapore,,11860,14200,1.41266,103.86908,0.95,main,polynomial
+JG0456,other,W (無線電信所),"Wireless station, Singapore",,11920,14160,1.4397,103.90681,0.6,main,polynomial
+JG0457,river,河中部ノ水深…大ニシテ…噸程度ノ船舶航行ス,(Johore River) mid-river depth is ample; ships of ... t navigate,,11980,13240,2.04227,103.92824,0.35,main,polynomial
+JG0458,place,Dohol,Kota Tinggi area (Dohol),,11980,13420,1.92443,103.93129,0.4,main,polynomial
+JG0459,place,Mawai,Mawai,,12060,13490,1.87993,103.98398,0.7,main,polynomial
+JG0460,place,Kota Tinggi,Kota Tinggi,,11980,13690,1.74779,103.93613,0.85,main,polynomial
+JG0461,terrain,湿地帯,Swampy belt,,12260,13500,1.87677,104.11274,0.85,main,polynomial
+JG0462,place,Jasa Bay,Jasa (Sedili?) Bay,,12400,13480,1.89233,104.20235,0.4,main,polynomial
+JG0463,note,「セディリベッサル」河上陸点 小部隊ノ溯江作戦ニ適ス 河口ハ北東信風季ニ於テモ舟艇ノ接着困難ナラザルモ 水深干潮時ニ於テ二米ナルヲ以テ潮汐ヲ要ス,"Sedili Besar river landing point: suitable for small forces going up the river; boats can come in even in the NE monsoon, but depth is 2 m at low tide, so the tide must be used",depth 2 m,13020,13660,1.78644,104.6031,0.55,main,polynomial
+JG0464,terrain,湿地,Swamp,,12160,14040,1.52192,104.05854,0.85,main,polynomial
+JG0465,place,Pengerang,Pengerang,,12280,14200,1.4194,104.1388,0.9,main,polynomial
+JG0466,place,Bunta,Tanjong Penyusop? (Bunta),,12460,14240,1.39639,104.25507,0.35,main,polynomial
+JG0467,place,Punggai,Punggai,,12580,14140,1.46389,104.32999,0.8,main,polynomial
+JG0468,place,Kg. Besar,Kampong Besar?,,12100,14300,1.35112,104.02536,0.4,main,polynomial
+JG0469,note,小部隊ノ通過ヲ許ス,Allows small units to pass,,12380,14380,1.30355,104.20668,0.6,main,polynomial
+JG0470,note,「ペンガラン」上陸点 小部隊ヲ以テスル「ペンガラン」要塞攻撃ノタメノ上陸点トシテ適ス,Pengerang landing point: suitable as a landing place for a small force attacking the Pengerang fort,,12760,14440,1.27124,104.45138,0.8,main,polynomial
+JG0471,terrain,湿地ニテ行動不能,"Swamp, movement impossible",,13280,14300,1.33,103.96,0.9,inset:SingaporeEast,inset_anchor
+JG0472,river,メルシン河,(Sungei) Mersing,,13540,14400,2.4327,103.83705,0.6,inset:Mersing,inset_anchor
+JG0473,note,「シンガポール」人口六八、七九七人（一九三七年ニ於ケル推定） 船舶修理工場二 船渠五 船台五アリ 埠頭ハ東・中央・西「ジョルダイン」及「C.S.S」會社ノ埠頭アリ 倉庫ノ収容量ハ合計三〇万噸ナリ 石炭ノ常時貯蔵量ハ一〇万噸 石油ハ英国亜細亜石油會社及米国「スタンダード」石油會社之ヲ貯藏ス,"Singapore: population 687,97x? (1937 estimate); 2 ship-repair yards, 5 docks, 5 slipways; wharves East, Central, West, Jardine and C.S.S. company wharves; warehouse capacity 300,000 t in all; coal normally stocked 100,000 t; oil stored by the Asiatic Petroleum Co. and Standard Oil (US)",docks 5; storage 300000 t; coal 100000 t,13200,15000,0.91436,104.74482,0.5,main,polynomial
+JG0474,other,(九一四) 円形要塞図,"Circular fort plan, 914 (yards?) diameter",914,12660,15160,0.79969,104.40366,0.4,main,polynomial
+JG0475,note,新嘉坡東側上陸点 大部隊ノ上陸ニ適ス,Landing points on the east side of Singapore: suitable for landing a large force,,12280,14920,0.94957,104.1547,0.85,main,polynomial
+JG0476,note,新嘉坡西側上陸点 小部隊ノ上陸ニ適ス,Landing points on the west side of Singapore: suitable for small forces,,11480,14900,0.95084,103.64088,0.85,main,polynomial
+JG0477,airfield,「セレタ」鋪装路格納庫アリ 「テンガー」格納庫アリ 「ジョホール」(?)格納庫アリ,"Seletar: paved runway, hangars; Tengah: hangars; (also) hangars at ...",,11880,15060,0.85214,103.90169,0.5,main,polynomial
+JG0478,other,要塞砲台（至「ラブアン」「バタビア」海底電線）,Fortress batteries; submarine cables to Labuan and Batavia,,11920,14640,1.12645,103.9173,0.45,main,polynomial
+JG0479,other,「ジョホール」大石堤（鉄道堤）上部ニ於テ巾員一八・三米 延長一、〇五五米 鋪装道路ヲ通ズ 鉄道ト自動車…,"Johore Causeway (railway causeway): 18.3 m wide on top, 1,055 m long; carries a surfaced road and the railway",width 18.3 m; length 1055 m,11120,14600,1.14187,103.40197,0.55,main,polynomial
+JG0480,other,（海底電信）,Submarine cable,,11800,14360,1.30733,103.83395,0.6,main,polynomial
+JG0481,note,大部隊ノ上陸ニ適ス,Suitable for landing a large force,,14180,11100,3.81266,103.34897,0.9,inset:Kuantan,inset_anchor
+JG0482,river,1/4kt 4 18,"Current 1/4 knot; soundings 4, 18",0.25 kn,14340,10400,3.79305,103.33301,0.5,inset:Kuantan,inset_anchor
+JG0483,note,"「メルシン」附近上陸要点図 1/約27,000","Inset: key landing points near Mersing (about 1:27,000)",,14600,11800,2.42436,103.84049,0.85,inset:Mersing,inset_anchor
+JG0484,ford,此ノ附近海ニ浅ク干潮時殆ド徒渉連絡可能,The sea is shallow here; at low tide one can almost wade across,ford,14680,12360,2.4355,103.84422,0.75,inset:Mersing,inset_anchor
+JG0485,note,所々ニ岩礁アリ要注意,Rocks here and there; caution,,14660,13460,2.42861,103.83212,0.85,inset:Mersing,inset_anchor
+JG0486,note,小部隊ノ上陸ニ適ス,Suitable for landing small forces,,15200,13660,2.4252,103.84755,0.9,inset:Mersing,inset_anchor
+JG0487,terrain,砂浜約500m,Sand beach about 500 m,500 m,14840,13880,2.43946,103.83746,0.85,inset:Mersing,inset_anchor
+JG0488,terrain,砂浜約1000m,"Sand beach about 1,000 m",1000 m,14360,13160,2.42061,103.83512,0.85,inset:Mersing,inset_anchor
+JG0489,ford,干潮時徒渉 70m,"Fordable at low tide, 70 m",70 m,14200,13840,2.43388,103.85063,0.75,inset:Mersing,inset_anchor
+JG0490,terrain,岩礁,Rocks,,14500,13800,2.43458,103.82891,0.85,inset:Mersing,inset_anchor
+JG0491,place,Mersing,Mersing (inset),,14100,14440,2.41854,103.84536,0.9,inset:Mersing,inset_anchor
+JG0492,other,兵営 病院,Barracks; hospital,,14520,14380,2.44266,103.84397,0.85,inset:Mersing,inset_anchor
+JG0493,other,射撃場,Rifle range,,14880,14520,2.42305,103.82801,0.85,inset:Mersing,inset_anchor
+JG0494,other,H=30m,"Hill, height 30 m",30 m,14700,14640,2.4269,103.85409,0.85,inset:Mersing,inset_anchor
+JG0495,note,土民兵約五〇 昭十五年末現在,Native troops about 50 (end of 1940),50 men,14360,14700,2.44224,103.83139,0.75,inset:Mersing,inset_anchor
+JG0496,place,"Puket (120,000)","Phuket town (island pop. 120,000?)",pop=120000,3640,4380,7.8686,98.39899,0.8,main,polynomial
+JG0497,place,M. Krabi,Krabi,,4420,4140,8.01809,98.92982,0.95,main,polynomial
+JG0498,place,B. Huainam,Ban Huai Nam (Huai Yot?),,4780,4380,7.85571,99.16953,0.5,main,polynomial
+JG0499,other,郵便電信局 火力発電所等アリ 港内水深浅ク「カンタン」行連絡船ハ埠頭ヨリ一〇〇〇-一五〇〇米ノ沖合ニ碇泊ス 港内設備トシテ埠頭二 桟橋一アリ,"(Phuket) post and telegraph office, thermal power station; the harbour is shallow, the Kantang ferry anchors 1,000-1,500 m off the wharf; 2 wharves and 1 pier",1000-1500 m,4120,4600,7.71691,98.72116,0.6,main,polynomial
+JG0500,other,「プケット」-「カンタン」間定期船大食アリ,Regular steamer service Phuket - Kantang,,4300,5280,7.26511,98.83573,0.6,main,polynomial
+JG0501,other,「プケット」附近ニテ入手シ得ル船舶：定期船ノ外 汽船二〇-五〇屯 約…隻 三〇人乗発動船 約五〇,"Craft obtainable near Phuket: besides the regular steamer, steamers of 20-50 t and about 50 motor boats taking 30 men each",20-50 t; 30 men,4000,5400,7.18949,98.63232,0.4,main,polynomial
+JG0502,other,二〇〇〇屯級汽船ハ河口ニ達ス 河口ヨリ汽船ニテ約一時間ヲ要ス 小桟橋多数ニシテ荷役ニ便 大桟橋二 鉄道引込線アリ 自動車数約二〇〇,"(Kantang) 2,000 t steamers reach the river mouth, an hour's steaming from the port; many small piers convenient for cargo, 2 large piers and a railway siding; about 200 motor vehicles",2000 t; 200 vehicles,4800,5180,7.32601,99.1736,0.55,main,polynomial
+JG0503,road,全長三五粁 「タキアン」ヨリ五粁間「アスファルト」鋪装 路巾四-五米 沿道ハ「ゴム」林椰子林混合,(Phuket) 35 km in all; asphalt for 5 km from Thalang(?); 4-5 m wide; rubber and coconut along the road,35 km; 4-5 m,2960,4280,7.94508,97.93893,0.55,main,polynomial
+JG0504,road,延長一九粁 「アスファルト」鋪装,"19 km, asphalt surfaced",19 km,3320,4500,7.79389,98.18076,0.6,main,polynomial
+JG0505,road,延長七粁 一〇粁ハ「アスファルト」鋪装 他ハ砕石道ニシテ良道ナリ 路巾四-五米 沿道ハ「ゴム」林及椰子林ニシテ所々水田ヲ交フ,"(Phuket) 17 km: 10 km asphalt, the rest good macadam; 4-5 m wide; rubber and coconut along the road with some paddy",4-5 m,3560,4940,7.49948,98.33887,0.5,main,polynomial
+JG0506,road,延長四四粁 路巾四-五米 路面概シテ良好ナルモ北部三粁ハ所々凹凸アリ 沿道ノ地形「ゴム」林「ジャングル」相半ス 沿道ヨリ稍々離ルレバ全ク通視ヲ許サザル熱帯性「ジャングル」ナリ,"(Phuket) 44 km, 4-5 m wide, generally good surface but rough in places for 3 km in the north; half rubber, half jungle along the road; a little way off the road the tropical jungle blocks all view",44 km; 4-5 m,2940,4920,7.52254,97.91895,0.55,main,polynomial
+JG0507,note,十一月-三月間ハ北東信風ノ影響ヲ被ルコト少ク且沿岸ニ於ケル道路網良ク発達シアルモ「マラッカ」海峡通過ノ危険ヲ伴フヲ以テ上陸作戦ニハ特ニ敵海軍ノ状況ヲ考慮スルヲ要ス 尚海岸一帯ハ概ネ泥床ヲ形成シ熱帯樹繁茂シアリテ上陸困難ナル所アリ,"(West coast) from November to March it is little affected by the NE monsoon and the coastal road network is well developed, but passing the Malacca Strait is risky, so landings must take particular account of the enemy navy. The coast is mostly mud with thick tropical growth, and landing is difficult in places",,4300,6200,,,0.75,notes,
+JG0508,note,海岸ニ近キ附近ノ地形一般状況（断面図）海 砂浜 3-5m 20-30m 諸車ノ通過困難,"Typical profile of the ground near the coast: sea, sand beach rising 3-5 m, 20-30 m wide; behind it vehicles cannot pass",3-5 m; 20-30 m,3800,6500,,,0.75,notes,
+JG0509,terrain,湿地ハ概ネ河川海岸ニ近キ鬱蒼タル「ジャングル」地帯内ニ在リテ其ノ状態一様ナラズト雖モ「ロンピン」河（東海岸「メルシン」北方百粁地方）地方地区ニ在ル湿地ノ一例左図ノ如ク其ノ他ノ方面ニ於ケルモノモ概ネ之ニ類似ノ状態ナルベシト判断セラル 之等湿地ハ本地方ニ於ケル作戦上極メテ大ナル障碍ヲ呈スルモノニシテ往々単独兵ト雖モ其ノ行動ヲ許サザルコトアリ,"Swamps lie mostly in dense jungle near rivers and coasts. They vary, but the example in the section (Rompin river area, east coast, about 100 km north of Mersing) is judged typical elsewhere too. These swamps are a very great obstacle to operations here; often not even a single soldier can move through them",,4460,7600,,,0.85,notes,
+JG0510,terrain,断面図：樹木 水 枯葉腐蝕土 1.5尺 泥土 10-15尺 砂土,Section of a swamp: trees standing in water; 1.5 shaku (0.45 m) of rotted leaf litter over 10-15 shaku (3-4.5 m) of mud on sandy subsoil,litter 0.45 m; mud 3-4.5 m,3360,8000,,,0.85,notes,
+JG0511,terrain,備考 1.湿地一面「ジャングル」ヲ以テ蔽ハレタルモノ少カラズ 2.単独者ハ木ノ根傳ヒニ通リ得ルモ馬及車等ハ通過不能ナリ 3.腐蝕土層ハ三〇尺以上ノモノアリテ地方ニヨリ多少ノ差異アリ,"Remarks: 1. Many swamps are entirely covered with jungle. 2. A man alone can get through by stepping on tree roots, but horses and vehicles cannot pass. 3. The humus layer is over 30 shaku (9 m) deep in places and varies by district",humus >9 m,2400,7800,,,0.85,notes,
+JG0512,terrain,全半島ノ五分ノ四ハ熱帯植物ノ森林地帯ヲ形成シアリ 一般森林 概ネ樹高百尺余ノ大樹密林ヲ形成シ其ノ間ハ極メテ大ナル雑樹類ハ…ナキヲ以テ概ネ二三十米ノ通視ヲ許シ単独兵ノ行動必ズシモ不可能ニ非ズ 又森林ハ上空ニ対シ極メテ完全ニ遮蔽シアリ,"Four-fifths of the peninsula is tropical forest. Ordinary forest: big trees over 100 shaku (30 m) tall form dense forest, but with little undergrowth one can usually see 20-30 m and single soldiers can move; the forest gives almost complete cover from the air",visibility 20-30 m,4860,9300,,,0.7,notes,
+JG0513,terrain,「ジャングル」 雑樹ノ密生地帯ニシテ同地帯内ノ行動ハ極メテ困難ナリ,Jungle: belts of dense undergrowth; movement inside them is extremely difficult,,3900,9400,,,0.85,notes,
+JG0514,terrain,椰子林 海岸地帯ニ多ク内陸方面ニテハ河川道路ノ沿線ニ所々点在シアルモ其ノ数少シ 林中行進方向ノ維持困難ナレドモ下枝ナク土質概ネ砂質堅硬ナルヲ以テ小部隊ノ行動ニハ支障少シ 上空ニ對スル遮蔽ノ度ハ「ゴム」園ニ比スレバ小ナルモ臨時之ガ利用ハ価値アルベシ,"Coconut groves: mostly on the coast, inland only here and there along rivers and roads. Keeping direction is hard, but with no low branches and firm sandy soil small units move easily; less air cover than rubber but worth using",,3380,9600,,,0.8,notes,
+JG0515,terrain,護謨園 「ジョホール」州南部及主要道路ノ沿線ニ多ク経営セラレアリ 植樹ノ方法ハ距離間隔五-六米ノ整然タル区劃ヲナスモ或ハ方向ニ正規ニシテ他方向ハ不規ナル等種々ノ形式ヲトリアリ 樹林ニハ概ネ一尺余ノ直径ヲ有スル植樹多シ 護謨園ハ土質堅硬ニシテ乾燥シアリ 所々排水溝ヲ有スルモ部隊ノ行動ニハ比較的便利ナリ,"Rubber estates: common in south Johore and along the main roads. Trees planted 5-6 m apart in regular blocks (some regular in one direction only); trunks mostly over 1 shaku (30 cm) thick. Soil firm and dry; there are drainage ditches in places, but movement of troops is comparatively easy",spacing 5-6 m,2600,9600,,,0.8,notes,
+JG0516,rail,1.馬来半島ノ鉄道ハ馬来聯邦鉄道局（クアラルンプール）ノ経営下ニアリ 2.延長（一九三四年調査）一、七二八粁（内複線区間二三粁） 3.軌間一米,"Railways 1-3: the Malayan railways are run by the FMS Railways (Kuala Lumpur); length (1934) 1,728 km, of which 23 km double track; gauge 1 m",1728 km; gauge 1 m,4840,10800,,,0.75,notes,
+JG0517,rail,4.軌條ハ幹線及「スウェッテンハム」枝線三九・六五瓩 其ノ他ノ枝線二九・九瓩 但シ一部三三瓩ノ区間アリ 5.枕木 半島産硬木 長一・九八〇粍(米) 切口一二七粍×二五四粍 平均使用年数十四ヶ年半 6.道床 主要線ハ石灰石砕石（径最大五七粍）閑散線ハ砂利,"Railways 4-6: rail 39.65 kg/m on the main line and Port Swettenham branch, 29.9 kg/m on other branches (33 kg in parts); sleepers of local hardwood 1.98 m long, 127 x 254 mm, average life 14.5 years; ballast crushed limestone (max 57 mm) on main lines, gravel on minor lines",rail 39.65 kg/m,4480,10840,,,0.65,notes,
+JG0518,rail,7.橋梁 洪水殊ニ著シク大ナルタメ水面上特ニ高ク架設スルコト普通ナリ ①西部幹線及枝線 概ネ径間三〇米・四六米ノ構桁ヲ用フ 一般ニ河底軟泥深キタメ橋台橋脚ニ井筒基礎等施工ニ当リ困難シヲレリ ②東部線「ケランタン」河筋ニ七六米数連ノ構桁ヲ架セル橋梁三ヶアリ 上流ノモノ二ヶハ水害ノタメ七六米構桁ヲ流失シタル例アリ,"Railways 7, bridges: floods are severe, so bridges are usually set well above the water. (1) West main line and branches: mostly truss spans of 30 m and 46 m; river beds are deep soft mud, so well foundations for piers were hard to build. (2) East line: three bridges on the Kelantan river with several 76 m truss spans; two upstream ones have lost 76 m spans to floods",spans 30/46/76 m,3700,11000,,,0.7,notes,
+JG0519,rail,8.隧道 西部幹線「タイピング」附近ニ四箇所 其ノ他ニ延長九四乃至七一三米ノモノ九箇所 総延長二、三六〇米アリテ内八箇所ハ「クアラグリス」附近ニアリ,"Railways 8, tunnels: four near Taiping on the west main line; nine others of 94-713 m, 2,360 m in all, eight of them near Kuala Gris (east line)",13 tunnels; 2360 m,2940,10900,,,0.6,notes,
+JG0520,rail,9.勾配 西部幹線「タイピング」附近約四十粁ニ亘リ一〇‰ノ区間アル外ハ極メテ緩ナルガ如シ 10.曲半径 前記ノ勾配区間ニハ相当ノ曲線存在スルモノノ如キモ最小半径其ノ他不明 11.停車場本線有効長 二〇〇乃至二五〇米程度ト認メラル 12.停車場数及区間距離 停車場総数ハ三〇一ニシテ停留場九〇ヲ有ス,"Railways 9-12: gradient 10 per mille for about 40 km near Taiping, otherwise very gentle; curves on that section, minimum radius unknown; station loops 200-250 m long; 301 stations plus 90 halts",grade 1%; loops 200-250 m,2720,10800,,,0.6,notes,
+JG0521,rail,14.燃料 一九二九年以後専ラ「クアラルンプール」ヲ去ル三〇粁ノ地ヨリ産出スル「バトゥアラン」炭ヲ使用ス 15.保安施設 運転方式ハ通票閉塞器式ヲ使用 常置信号機及聯動装置等ノ施設明カナラザレドモ色燈式信号機等ヲ使用シアル点ヨリ見テ相当整備セルモノノ如シ,"Railways 14-15: since 1929 fuel is Batu Arang coal mined 30 km from Kuala Lumpur; tablet/token block working; signalling and interlocking not clear, but colour-light signals suggest it is fairly well equipped",,4840,12200,,,0.6,notes,
+JG0522,rail,16.輸送材料（一九三六年末現在）機関車一七八 客車 普通車三九一 蒸気動車六 計三九七 貨車五、二七〇 連絡用自動車一一〇 汽船一一隻 艀船八〇,"Railways 16, rolling stock (end 1936): locomotives 178; coaches 391 + 6 steam railcars = 397; wagons 5,270; road motor vehicles 110; steamers 11; lighters 80",locos 178; wagons 5270,3700,12100,,,0.6,notes,
+JG0523,rail,17.従業員（一九三六年末）二一、六四三人（印度人七六%、馬来人一四%） 18.列車速度ハ概ネ次ノ如ク判断セラル 急行旅客列車四四粁時 普通旅客列車三五粁時 貨物列車二五粁時,"Railways 17-18: staff (end 1936) 21,643 (76% Indian, 14% Malay); train speeds estimated: express 44 km/h, ordinary passenger 35 km/h, goods 25 km/h",44/35/25 km/h,2960,12000,,,0.65,notes,
+JG0524,rail,19.貨物輸送力 幹線ニ於ケル貨物輸送力ハ日々二四乃至四八〇〇瓲程度ナリ(?) 之ヲ要スルニ同地ニ於ケル作戦ニ於テハ鉄道ノ利用ハ特ニ緊要トス,"Railways 19: freight capacity on the main line roughly 2,400-4,800 t a day (reading uncertain). In sum, use of the railway is especially vital for operations there",2400-4800 t/day?,2300,12000,,,0.35,notes,
+JG0525,note,(宿営力) 1.東部海岸地方ハ人口稀薄ニシテ大部落ニ利用スベキ家屋若干アル外一般ニ宿営ノタメ利用シ得ル家屋少シ 然レドモ大護謨園ニアリテハ事務室宿舎及井戸ノ設備アルヲ以テ護謨樹下ヲ利用セバ相当大部隊ヲ露営セシメ得ベシ 2.西海岸地方及南部「ジョホール」州等ニ於ケル村落都邑ハ相当ノ宿営力アリ 又蚊ソノ他害虫ニ対スル防御ノ法ヲ講ゼバ露営最モ有利ナルベシ,"(Billeting) 1. The east coast is thinly peopled: apart from some houses in the larger villages there are few buildings for billets; but big rubber estates have offices, quarters and wells, so a fairly large force can bivouac under the rubber trees. 2. Villages and towns on the west coast and in south Johore have considerable billeting capacity; bivouacking is best if precautions are taken against mosquitoes and other pests",,4600,13500,,,0.75,notes,
+JG0526,note,給養力（見出シ）,Heading: Supply (local resources),,4060,13360,,,0.9,notes,
+JG0527,note,1.人糧 米・玉蜀黍等ノ徴発ハ困難ナルベク一般ニ携行糧秣追送補給ニ俟タザルベカラズ 雑魚ノ数相当見ルベキモノアリテ給養用トシテ稍々価値アルベシ 椰子ノ実及新嘉坡「ジョホール」州等ニ於ケル「パインアップル」ハ給養ノ補助トシテ利用シ得ベシ,"1. Rations: requisitioning rice, maize etc. will be hard, so troops must generally rely on carried rations and supply from the rear. Fish are fairly plentiful and of some value; coconuts, and pineapples in Singapore and Johore, can supplement rations",,3700,13800,,,0.75,notes,
+JG0528,note,2.馬糧 馬糧トシテ多量ニ求メ得ルモノ少ク 玉蜀黍ハ稗・黍・さとうきび・鳩麦等ト共ニ小規模ノ栽培アルヲ以テ稈藁トシテ若干利用シ得ベクモ作戦ノ当初ニ於テハ給養ノ準備ハ欠クベカラザルモノナリ,"2. Fodder: little can be had in quantity; maize, millet, sugar cane and Job's tears are grown on a small scale and their straw can be used a little, but fodder must be provided for at the start of operations",,3200,13800,,,0.7,notes,
+JG0529,note,3.給水 水ハ高山地ノ外至ル処ニ存在シ殊ニ東半部ハ河川小流ハ概シテ清水ニシテ濾過装置アレバ給水ニ不便ヲ感ズルコトナシ 西海岸ノ河川「クリーク」ノ水ハ混濁セルモノ多キヲ以テ作戦ニヨリ防疫給水ノ編成装備ヲ必要トス 馬飲用及諸機械用水ハ主要作戦路附近ニ於テハ豊富ナリ,"3. Water: available everywhere except high mountains; in the eastern half the rivers and streams are mostly clean, so with filters there is no difficulty; on the west coast rivers and creeks are often muddy, so water-purification units are needed; water for horses and machinery is plentiful near the main routes",,2720,13800,,,0.75,notes,
+JG0530,note,4.薪炭 森林ハ各地ニ分布シ各種ノ材木ヲ産シ殊ニ湿叢地ニハ薪材アルヲ以テ…,"4. Fuel: forest everywhere yields timber of all kinds, and swampy thickets give firewood...",,2160,13900,,,0.6,notes,
+JG0531,note,"主要各地間距離表（哩）Singapore-Seremban 208 / 217, Singapore-Malacca 154, Singapore-Mersing 100(?), Malacca-Kuala Lumpur 93, Seremban-Kuala Lumpur 42, Singapore-Kuala Lumpur 247 / 258, Kuala Lumpur-Ipoh 142, -Fraser's Hill 64, -Kuala Lipis 119, -Kuantan 248, -Penang 254, -Taiping 53(?), Taiping-Penang 60, Penang-Alor Star 61",Distance table between main places (miles; the second figure of a pair is by the alternative route): Singapore-Seremban 208 / 217; Singapore-Malacca 154; Singapore-Mersing 100?; Malacca-KL 93; Seremban-KL 42; Singapore-KL 247 / 258; KL-Ipoh 142; KL-Fraser's Hill 64; KL-Kuala Lipis 119; KL-Kuantan 248; KL-Penang 254; (Ipoh?)-Taiping 53; Taiping-Penang 60; Penang-Alor Star 61,miles,7400,14200,,,0.7,table,
+JG0532,note,"新嘉坡西側上陸要点図 1/約63,000","Inset: key landing points on the west side of Singapore (1:63,000)",,6660,15160,1.275,103.8,0.95,inset:SingaporeWest,inset_anchor
+JG0533,other,油槽 英亜細亜石油会社 約三〇,"Oil tanks of the Asiatic Petroleum Co. (Shell), about 30",,5880,15680,1.2777,103.79705,0.7,inset:SingaporeWest,inset_anchor
+JG0534,other,送油管,Oil pipeline,,6200,15600,1.26936,103.80049,0.85,inset:SingaporeWest,inset_anchor
+JG0535,other,兵営（アタップ葺）,Barracks (atap-thatched),,6620,15720,1.2805,103.80422,0.8,inset:SingaporeWest,inset_anchor
+JG0536,road,発達セル道路ハ重車輌ノ通過ニ毫モ支障ナシ,The well-developed roads take heavy vehicles without any difficulty,,7000,15700,1.27361,103.79212,0.7,inset:SingaporeWest,inset_anchor
+JG0537,terrain,此ノ附近ハ干潮時泥砂地帯ヲナス,At low tide this area becomes mud and sand flats,,5640,16600,1.2702,103.80755,0.85,inset:SingaporeWest,inset_anchor
+JG0538,other,25K(2) 砲台,Coast battery: 25 cm(?) guns x2 (range arrows),25 cm x2,5480,16480,1.28446,103.79746,0.5,inset:SingaporeWest,inset_anchor
+JG0539,terrain,「ジャングル」湿地帯,Jungle swamp belt,,5840,16220,1.26561,103.79512,0.85,inset:SingaporeWest,inset_anchor
+JG0540,note,小部隊ノ上陸ニ適ス 稍泥土ヲ混ヘル砂浜,Suitable for landing small forces; sand beach mixed with some mud,,6060,17200,1.27888,103.81063,0.85,inset:SingaporeWest,inset_anchor
+JG0541,note,高地上陸地点ヲ見下ス要点ナリ,The high ground overlooks the landing points: a key point,,6300,16400,1.27958,103.78891,0.7,inset:SingaporeWest,inset_anchor
+JG0542,other,馬来軍兵舎（アタップ葺）,Malay Regiment barracks (atap-thatched),,6360,17120,1.26354,103.80536,0.8,inset:SingaporeWest,inset_anchor
+JG0543,other,油槽二千屯（三基）,"Oil tanks, 2,000 t (three)",3x2000 t,6480,17240,1.28766,103.80397,0.75,inset:SingaporeWest,inset_anchor
+JG0544,note,此ノ間一五〇米置キニ「トーチカ」ヲ構築シアリ 其ノ射線ノ方向ハ主トシテ西南ニ向フ,"Pillboxes built every 150 m along here, firing mainly to the south-west",150 m,6660,17300,1.26805,103.78801,0.8,inset:SingaporeWest,inset_anchor
+JG0545,other,白人兵舎（コンクリート三階建）,European barracks (three-storey concrete),,6580,16400,1.2719,103.81409,0.7,inset:SingaporeWest,inset_anchor
+JG0546,other,兵舎 納口（二三万屯?）,"Barracks; store (230,000 t?)",,6640,16640,1.28724,103.79139,0.3,inset:SingaporeWest,inset_anchor
+JG0547,other,兵舎,Barracks,,7120,16640,1.25964,103.79801,0.85,inset:SingaporeWest,inset_anchor
+JG0548,place,Jalak Blanga,Telok Blangah,,7100,16520,1.28531,103.81223,0.8,inset:SingaporeWest,inset_anchor
+JG0549,other,発電所（市営）,Power station (municipal),,7300,17000,1.27568,103.78352,0.8,inset:SingaporeWest,inset_anchor
+JG0550,place,新嘉坡市街,Singapore town,,7760,16600,1.26303,103.81203,0.95,inset:SingaporeWest,inset_anchor
+JG0551,other,陰顕,Battery (disappearing guns),,7540,17000,1.29242,103.7992,0.5,inset:SingaporeWest,inset_anchor
+JG0552,other,15K(2),Coast battery 15 cm x2,15 cm x2,7800,17140,1.26127,103.78854,0.55,inset:SingaporeWest,inset_anchor
+JG0553,other,陰顕砲台 25(4),"Disappearing-gun battery (Blakang Mati), 25 cm x4(?)",25 cm x4,7300,17500,1.27744,103.81817,0.5,inset:SingaporeWest,inset_anchor
+JG0554,other,陰顕砲台,Disappearing-gun battery,,6920,17440,1.28572,103.7846,0.8,inset:SingaporeWest,inset_anchor
+JG0555,note,上陸可能,Landing possible,,7080,17520,1.25628,103.80421,0.85,inset:SingaporeWest,inset_anchor
+JG0556,other,25K(4),Coast battery 25 cm x4 (range arrow),25 cm x4,7560,17640,1.292,103.80974,0.5,inset:SingaporeWest,inset_anchor
+JG0557,other,衛戍病院 士官集会所,Garrison hospital; officers' club,,6240,16120,1.26892,103.78095,0.7,inset:SingaporeWest,inset_anchor
+JG0558,road,車輌ノ通過ニ…,(roads) ... vehicles pass ...,,7080,16200,1.26644,103.81851,0.4,inset:SingaporeWest,inset_anchor
+JG0559,place,Batupahat,Batu Pahat (inset),,10180,16080,1.8427,102.91705,0.9,inset:BatuPahat,inset_anchor
+JG0560,terrain,湿地,Swamp,,9560,16500,1.83436,102.92049,0.9,inset:BatuPahat,inset_anchor
+JG0561,terrain,湿地帯,Swampy belt,,10100,17040,1.8455,102.92422,0.9,inset:BatuPahat,inset_anchor
+JG0562,terrain,沿道「ゴム」園,Rubber estates along the road,,10140,16640,1.83861,102.91212,0.85,inset:BatuPahat,inset_anchor
+JG0563,place,ピアヒ岬,Tanjong ... (cape at river mouth),,9560,16620,1.8352,102.92755,0.4,inset:BatuPahat,inset_anchor
+JG0564,other,燈台,Lighthouse,,9660,17060,1.84946,102.91746,0.9,inset:BatuPahat,inset_anchor
+JG0565,note,海上二浬ノ箇処ニ大船舶ノ碇泊ヲ許ス,Large ships can anchor 2 nautical miles offshore,2 nmi,9400,17200,1.83061,102.91512,0.85,inset:BatuPahat,inset_anchor
+JG0566,note,小部隊ノ作戦上陸溯江ニ適ス,Suitable for small forces to land and go up the river,,9080,16840,1.84388,102.93063,0.85,inset:BatuPahat,inset_anchor
+JG0567,road,至「エヤーヒタム」,To Ayer Hitam,,10580,16260,1.84458,102.90891,0.8,inset:BatuPahat,inset_anchor
+JG0568,road,至「センガラン」,To Senggarang,,10600,16800,1.82854,102.92536,0.85,inset:BatuPahat,inset_anchor
+JG0569,place,新嘉坡市街,Singapore town,,11840,16900,1.3327,103.95705,0.95,inset:SingaporeEast,inset_anchor
+JG0570,other,砲台,Battery,,11680,16840,1.32436,103.96049,0.85,inset:SingaporeEast,inset_anchor
+JG0571,other,極東軍司令部並陸軍司令部,Far East Command and Army (Malaya Command) HQ,,11260,17520,1.3355,103.96422,0.8,inset:SingaporeEast,inset_anchor
+JG0572,other,海軍空軍司令部,Navy and Air Force HQ,,11840,17900,1.32861,103.95212,0.8,inset:SingaporeEast,inset_anchor
+JG0573,other,三千屯六基（船ヘ補給）,"Six 3,000 t (oil) tanks, for bunkering ships",6x3000 t,11600,18000,1.3252,103.96755,0.7,inset:SingaporeEast,inset_anchor
+JG0574,other,防波堤,Breakwater,,11980,17640,1.33946,103.95746,0.85,inset:SingaporeEast,inset_anchor
+JG0575,other,陰顕砲台 市中交通ノ要点ニハ「トーチカ」,Disappearing-gun battery; pillboxes at key points of the town's traffic,,12080,17700,1.32061,103.95512,0.5,inset:SingaporeEast,inset_anchor
+JG0576,airfield,飛行場（民間飛行場ハ現在一部ヲ軍用ニ使用シアリ 軍用機十数機格納セラレアリ）,Airfield (Kallang): the civil airport is now partly in military use; a dozen or so military aircraft are housed there,,12260,17160,1.33388,103.97063,0.75,inset:SingaporeEast,inset_anchor
+JG0577,other,天幕（印度兵）,Tents (Indian troops),,12400,16760,1.33458,103.94891,0.8,inset:SingaporeEast,inset_anchor
+JG0578,other,兵営（アタップ葺）,Barracks (atap-thatched),,12520,17660,1.31854,103.96536,0.85,inset:SingaporeEast,inset_anchor
+JG0579,note,此附近要塞施設アルモノノ如シ,There appear to be fortifications around here,,12640,17240,1.34266,103.96397,0.8,inset:SingaporeEast,inset_anchor
+JG0580,note,此附近要塞施設アルガ如キモ内容不明ナリ,"Fortifications seem to exist here, details unknown",,12800,17580,1.32305,103.94801,0.8,inset:SingaporeEast,inset_anchor
+JG0581,other,（船舶ト通信ス）無線,Wireless station (communicates with ships),,12880,16580,1.3269,103.97409,0.75,inset:SingaporeEast,inset_anchor
+JG0582,terrain,三十米程度ノ丘陵地,Hills about 30 m high,30 m,13300,16820,1.34224,103.95139,0.85,inset:SingaporeEast,inset_anchor
+JG0583,other,掩蓋機関銃座,Covered machine-gun posts,,13520,16660,1.31464,103.95801,0.8,inset:SingaporeEast,inset_anchor
+JG0584,terrain,椰子林,Coconut grove,,13360,17080,1.34031,103.97223,0.85,inset:SingaporeEast,inset_anchor
+JG0585,terrain,砂浜,Sand beach,,13200,17220,1.33068,103.94352,0.9,inset:SingaporeEast,inset_anchor
+JG0586,note,大部隊ノ上陸ニ適ス,Suitable for landing a large force,,13340,17520,1.31803,103.97203,0.95,inset:SingaporeEast,inset_anchor
+JG0587,other,火薬庫（相当量ノ弾薬貯蔵セリト云フ）,Magazine (said to hold a large stock of ammunition),,13600,17520,1.34742,103.9592,0.75,inset:SingaporeEast,inset_anchor
+JG0588,other,探照燈（一米級）,Searchlight (1 m class),1 m,13700,17400,1.31627,103.94854,0.8,inset:SingaporeEast,inset_anchor
+JG0589,note,要塞施設アルガ如キモ内容不明,"Fortifications apparently present, details unknown",,13780,17120,1.33244,103.97817,0.8,inset:SingaporeEast,inset_anchor
+JG0590,road,至要塞,To the fortress (Changi),,13840,16520,1.34072,103.9446,0.75,inset:SingaporeEast,inset_anchor
+JG0591,other,兵舎（アタップ葺）,Barracks (atap-thatched),,13900,16720,1.31128,103.96421,0.75,inset:SingaporeEast,inset_anchor
+JG0592,other,将校宿舎,Officers' quarters,,14280,16400,1.347,103.96974,0.75,inset:SingaporeEast,inset_anchor
+JG0593,note,"新嘉坡東側上陸要点図 1/約63,000","Inset: key landing points on the east side of Singapore (1:63,000)",,14840,16360,1.32392,103.94095,0.9,inset:SingaporeEast,inset_anchor
+JG0594,note,英領馬来兵要地誌図（一分ノ百万）,"Title: Military geography map of British Malaya (1:1,000,000)",,9018,1012,,,0.95,title,
+JG0595,note,昭和十六年十月一日調製 富集団司令部,"Prepared 1 October 1941 (Showa 16), Tomi Group (25th Army) Headquarters",,1472,16658,,,0.95,title,
+JG0596,legend,凡例,Legend (see legend.md),,2760,15000,,,0.95,legend,
+JG0597,other,0133-0156,Archive frame numbers on the edge of the sheet (not part of the map),,736,1196,,,0.9,archive,
+JG0598,other,牧,Handwritten archive mark (not part of the map),,16198,1288,,,0.4,archive,

@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>英領馬来兵要地誌図 1:1M (Oct 1941), translated overlay</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.css">
+<style>
+ html,body{margin:0;height:100%;font:13px/1.35 system-ui,sans-serif;color:#222}
+ #map{position:absolute;inset:0 330px 0 0;background:#dfe7ee}
+ #side{position:absolute;top:0;right:0;bottom:0;width:330px;overflow:auto;background:#fafafa;border-left:1px solid #ccc;padding:10px 12px;box-sizing:border-box}
+ h1{font-size:15px;margin:0 0 4px} h2{font-size:13px;margin:12px 0 4px}
+ .small{color:#555;font-size:12px}
+ label{display:block;margin:2px 0}
+ .sw{display:inline-block;width:10px;height:10px;border-radius:50%;margin-right:5px;vertical-align:-1px;border:1px solid #333}
+ .note{border-top:1px solid #e3e3e3;padding:5px 0}
+ .note .ja{color:#666;font-size:11px}
+ .lbl{background:rgba(255,255,255,.8);border:0;box-shadow:none;padding:0 2px;font-size:11px;color:#111}
+ .leaflet-popup-content{max-width:340px} .pja{color:#555;font-size:12px;margin-top:4px}
+ input[type=range]{width:150px;vertical-align:middle}
+</style>
+</head>
+<body>
+<div id="map"></div>
+<div id="side">
+ <h1>英領馬来兵要地誌図 (1:1,000,000)</h1>
+ <div class="small">Military-geography map of British Malaya, 25th Army HQ, 1 Oct 1941 (JACAR C14110770800). 24 photographs stitched, warped to EPSG:3857 with a 2nd-order polynomial from <span id="ngcp"></span> town GCPs (RMS <span id="rms"></span> km). Translations are hand readings; see conf.</div>
+ <h2>Base layers</h2>
+ <label><input type="checkbox" id="jp" checked> Japanese 1941 map</label>
+ <label>&nbsp;&nbsp;style <select id="jpstyle"><option value="img">sheet (white paper)</option><option value="ink">ink only (red, transparent)</option></select></label>
+ <label>&nbsp;&nbsp;opacity <input type="range" id="op" min="0" max="100" value="85"></label>
+ <label><input type="checkbox" id="hind"> HIND 1076 mosaic (repo ../mosaic/preview.webp)</label>
+ <label><input type="checkbox" id="osm"> OpenStreetMap (modern reference)</label>
+ <h2>Annotations</h2>
+ <div id="kinds"></div>
+ <label><input type="checkbox" id="labels"> show English labels on the map</label>
+ <label><input type="checkbox" id="insets" checked> include inset items (clustered at their town)</label>
+ <label>min confidence <input type="range" id="conf" min="0" max="100" value="0"> <span id="confv">0.00</span></label>
+ <h2>Notes boxes, tables and diagram (not placed)</h2>
+ <div id="notes" class="small"></div>
+</div>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.js"></script>
+<script>
+const COL = {place:'#1f77b4',road:'#d62728',bridge:'#ff7f0e',river:'#17becf',ford:'#2ca02c',terrain:'#8c564b',rail:'#000000',airfield:'#9467bd',note:'#e377c2',legend:'#7f7f7f',other:'#bcbd22'};
+const map = L.map('map', {zoomSnap: 0.25, preferCanvas: true}).setView([4.5, 101.5], 7);
+const osm = L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', {maxZoom: 13, attribution: '&copy; OpenStreetMap'});
+let jpImg = null, jpInk = null, hind = null, geo = null, feats = [];
+const groups = {}; const esc = s => String(s ?? '').replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+function jpLayer(){ return document.getElementById('jpstyle').value === 'ink' ? jpInk : jpImg; }
+function refreshBase(){
+  [jpImg, jpInk].forEach(l => l && map.removeLayer(l));
+  if (document.getElementById('jp').checked && jpLayer()) { jpLayer().addTo(map).setOpacity(document.getElementById('op').value / 100); jpLayer().bringToFront(); }
+  if (hind) document.getElementById('hind').checked ? hind.addTo(map).bringToBack() : map.removeLayer(hind);
+  document.getElementById('osm').checked ? osm.addTo(map).bringToBack() : map.removeLayer(osm);
+}
+['jp','jpstyle','op','hind','osm'].forEach(id => document.getElementById(id).addEventListener('input', refreshBase));
+fetch('georef.json').then(r => r.json()).then(g => {
+  geo = g; const w = g.warped;
+  document.getElementById("rms").textContent = g.residuals.poly2.rms_km; document.getElementById("ngcp").textContent = g.residuals.n_used;
+  jpImg = L.imageOverlay(w.image, w.bounds_wgs84, {opacity: .85});
+  jpInk = L.imageOverlay(w.ink_image, w.bounds_wgs84, {opacity: .85});
+  map.fitBounds(w.bounds_wgs84); refreshBase();
+});
+fetch('../mosaic/preview.json').then(r => r.ok ? r.json() : null).then(m => {
+  if (!m) { document.getElementById('hind').disabled = true; return; }
+  hind = L.imageOverlay('../mosaic/' + m.image, m.bounds_wgs84, {opacity: 1}); refreshBase();
+}).catch(() => { document.getElementById('hind').disabled = true; });
+function popup(p){
+  return `<b>${esc(p.text_en)}</b><div class="pja">${esc(p.text_ja)}</div>` +
+    (p.value ? `<div>value: ${esc(p.value)}</div>` : '') +
+    `<div class="small">${esc(p.id)} · ${esc(p.kind)} · ${esc(p.area)} · conf ${esc(p.conf)} · sheet px ${p.pixel_x},${p.pixel_y}</div>`;
+}
+function rebuild(){
+  const minc = document.getElementById('conf').value / 100; document.getElementById('confv').textContent = minc.toFixed(2);
+  const withIns = document.getElementById('insets').checked, lab = document.getElementById('labels').checked;
+  Object.values(groups).forEach(g => g.clearLayers());
+  for (const f of feats) {
+    const p = f.properties; if (!f.geometry || +p.conf < minc) continue;
+    if (!withIns && p.area.startsWith('inset')) continue;
+    const [lon, lat] = f.geometry.coordinates;
+    const m = L.circleMarker([lat, lon], {radius: p.kind === 'place' ? 4 : 5, color: '#222', weight: 1, fillColor: COL[p.kind] || '#999', fillOpacity: .9,
+                                          dashArray: p.area.startsWith('inset') ? '2,2' : null}).bindPopup(popup(p));
+    if (lab) m.bindTooltip(p.text_en.length > 40 ? p.text_en.slice(0, 38) + '…' : p.text_en, {permanent: true, direction: 'right', className: 'lbl', offset: [5, 0]});
+    m.addTo(groups[p.kind]);
+  }
+}
+fetch('annotations.geojson').then(r => r.json()).then(fc => {
+  feats = fc.features; const kinds = {};
+  feats.forEach(f => kinds[f.properties.kind] = (kinds[f.properties.kind] || 0) + (f.geometry ? 1 : 0));
+  const box = document.getElementById('kinds');
+  Object.keys(COL).filter(k => k in kinds).forEach(k => {
+    groups[k] = L.layerGroup().addTo(map);
+    const on = k !== 'other';
+    box.insertAdjacentHTML('beforeend', `<label><input type="checkbox" data-k="${k}" ${on ? 'checked' : ''}> <span class="sw" style="background:${COL[k]}"></span>${k} (${kinds[k]})</label>`);
+    if (!on) map.removeLayer(groups[k]);
+  });
+  box.addEventListener('change', e => { const g = groups[e.target.dataset.k]; e.target.checked ? g.addTo(map) : map.removeLayer(g); });
+  const notes = feats.filter(f => !f.geometry);
+  document.getElementById('notes').innerHTML = notes.map(f => `<div class="note"><b>${esc(f.properties.id)}</b> [${esc(f.properties.kind)}] ${esc(f.properties.text_en)}<div class="ja">${esc(f.properties.text_ja)}</div></div>`).join('');
+  rebuild();
+});
+['conf','insets','labels'].forEach(id => document.getElementById(id).addEventListener('input', rebuild));
+</script>
+</body>
+</html>

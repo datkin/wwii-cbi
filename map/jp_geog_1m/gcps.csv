@@ -1,0 +1,83 @@
+name,label_ja,lat,lon,coord_source,pixel_x,pixel_y,snap,used,resid_km,loo_km
+Nakhon Si Thammarat,"M. Nagorn Sriharmraj (10,000)",8.432,99.963,modern town centre,5942.5,3513.5,circle,1,1.06,1.23
+Pak Phanang,A. Pak Bhanang,8.352,100.199,modern,6283.5,3606.5,circle,1,1.12,1.33
+Thung Song,A. Dhung Sang,8.165,99.68,modern,5519.5,3937.5,circle,1,2.46,2.68
+Surat Thani,"M. Surard Dhani (1,000)",9.139,99.333,modern,4962.5,2451.5,circle,1,0.87,1.11
+Takua Pa,M. Takua Pa,8.866,98.344,modern,3515.5,2850.5,circle,1,2.03,2.69
+Phang Nga,M. Bhangnga,8.451,98.531,modern,3800.5,3480.5,circle,1,1.7,2.11
+Krabi,M. Krabi,8.086,98.906,modern,4401.5,4057.5,circle,1,2.02,2.28
+Phuket,"Puket (120,000)",7.89,98.398,modern,3651.5,4363.5,circle,1,1.56,2.22
+Phatthalung,Bhadhalung,7.617,100.077,modern,6131.5,4734.5,circle,1,0.62,0.66
+Songkhla,"Songkhla (6,000)",7.198,100.595,modern,6909.5,5356.5,circle,1,1.0,1.06
+Hat Yai,"B. Hat Yai (5,000)",7.006,100.468,modern,6739.5,5635.5,circle,1,0.94,0.99
+Patani,"Pattani (30,000)",6.869,101.25,modern,7927.5,5858.5,circle,1,0.91,0.98
+Saiburi,Saiburi,6.7,101.617,modern,8496.5,6098.5,circle,1,2.21,2.4
+Narathiwat,Naradhiwas,6.426,101.823,modern,8788.5,6543.5,circle,1,0.83,0.89
+Satun,Satul,6.624,100.067,modern,6130.5,6250.5,circle,1,2.01,2.1
+Sadao,"B. Sadau (1,000)",6.639,100.424,modern,6675.5,6190.5,circle,1,0.93,0.98
+Thepha,B. Dhebha,6.832,100.963,modern,7475.5,5861.5,circle,1,3.72,3.93
+Betong,"B. Betong (2,000)",5.773,101.073,modern,7696.5,7480.5,circle,1,3.21,3.37
+Alor Star,Alor Star,6.121,100.367,modern,6600.5,6988.5,circle,1,0.17,0.18
+Sungei Patani,Sungei Patani,5.647,100.488,modern,6787.5,7718.5,circle,1,1.11,1.17
+George Town,George Town,5.414,100.329,modern,6565.5,8019.5,circle,1,3.13,3.29
+Butterworth,Butterworth,5.399,100.363,modern,6613.5,8082.5,circle,1,1.15,1.21
+Kulim,Kulim,5.365,100.562,modern,6891.5,8120.5,circle,1,0.87,0.91
+Nibong Tebal,Nibong Tebal,5.166,100.478,modern,6762.5,8423.5,circle,1,0.92,0.96
+Taiping,Taiping,4.85,100.74,gazetteer,7160.5,8912.5,circle,1,0.25,0.26
+Kuala Kangsar,K. Kangsar,4.773,100.941,modern,7458.5,9041.5,circle,1,1.17,1.22
+Ipoh,Ipoh,4.597,101.09,gazetteer,7698.5,9278.5,circle,1,1.34,1.39
+Lumut,Lumut,4.233,100.629,modern,6980.5,9855.5,circle,1,0.65,0.71
+Telok Anson,"Telok Anson (10,859)",4.025,101.02,gazetteer,7578.5,10152.5,circle,1,0.93,0.97
+Kuala Selangor,K. Selangor,3.34,101.252,gazetteer,7913.5,11216.5,circle,1,0.6,0.64
+Klang,Klang,3.044,101.446,gazetteer,8193.5,11658.5,circle,1,0.31,0.34
+Kuala Lumpur,Kuala Lumpur,3.148,101.695,gazetteer,8533.5,11537.5,circle,1,4.21,4.37
+Kajang,Kajang,2.993,101.789,gazetteer,8720.5,11734.5,circle,1,0.42,0.44
+Rawang,Rawang,3.322,101.577,gazetteer,8408.5,11227.5,circle,1,0.72,0.74
+Tanjong Malim,Tanjong Malim,3.686,101.52,gazetteer,8334.5,10681.5,circle,1,0.45,0.46
+Raub,Raub,3.793,101.857,modern,8831.5,10527.5,circle,1,1.02,1.05
+Bentong,Bentong,3.52,101.91,gazetteer,8902.5,10924.5,circle,1,1.56,1.6
+Karak,Karak,3.418,102.034,modern,9103.5,11104.5,circle,1,0.75,0.77
+Kuala Lipis,Kuala Lipis,4.184,102.042,modern,9124.5,9916.5,circle,1,1.14,1.19
+Jerantut,Jerantut,3.936,102.362,modern,9607.5,10315.5,circle,1,0.82,0.86
+Mentakab,Mentakab,3.483,102.35,modern,9588.5,10995.5,circle,1,0.4,0.41
+Temerloh,Temerloh,3.449,102.418,modern,9681.5,11056.5,circle,1,0.97,1.01
+Kuantan,Kuantan,3.81,103.33,gazetteer,11079.5,10537.5,circle,1,1.71,1.85
+Pekan,Pekan,3.49,103.39,modern,11189.5,11017.5,circle,1,0.12,0.12
+Kuala Rompin,K. Ronpin,2.808,103.486,modern,11321.5,12054.5,circle,1,0.16,0.18
+Endau,Endau,2.65,103.62,gazetteer,11537.5,12285.5,circle,1,1.57,1.72
+Mersing,"Mersing (1,000)",2.43,103.84,gazetteer,11861.5,12654.5,circle,1,0.74,0.84
+Seremban,Seremban,2.733,101.945,gazetteer,8949.5,12143.5,circle,1,0.38,0.4
+Port Dickson,Port Dickson,2.522,101.796,gazetteer,8711.5,12456.5,circle,1,0.24,0.27
+Kuala Pilah,K. Pilah,2.74,102.25,gazetteer,9421.5,12126.5,circle,1,0.5,0.52
+Bahau,Bahau,2.81,102.405,modern,9663.5,12032.5,circle,1,0.66,0.68
+Tampin,Tampin,2.478,102.235,gazetteer,9395.5,12538.5,circle,1,1.03,1.07
+Malacca,Malacca,2.196,102.248,gazetteer,9399.5,12962.5,circle,1,0.57,0.62
+Gemas,Gemas,2.58,102.6,gazetteer,9922.5,12367.5,circle,1,2.11,2.18
+Segamat,Segamat,2.508,102.812,gazetteer,10294.5,12495.5,circle,1,1.64,1.71
+Labis,Labis,2.393,103.036,gazetteer,10600.5,12708.5,circle,1,2.51,2.63
+Muar,Bandar Maharani (Muar),2.045,102.568,gazetteer,9879.5,13185.5,circle,1,0.93,0.99
+Batu Pahat,Batu Pahat,1.85,102.93,gazetteer,10407.5,13520.5,circle,1,1.81,1.95
+Yong Peng,Yong Peng,2.012,103.066,modern,10660.5,13257.5,circle,1,1.22,1.29
+Kluang,Kluang,2.03,103.32,gazetteer,11027.5,13228.5,circle,1,0.98,1.06
+Ayer Hitam,Ayer Hitam,1.917,103.18,modern,10845.5,13401.5,circle,1,2.18,2.34
+Johore Bahru,"Johore Bahru (21,463)",1.46,103.76,gazetteer,11685.5,14132.5,circle,1,0.82,0.94
+Kota Tinggi,Dohol,1.733,103.9,modern,11951.5,13693.5,circle,1,2.39,2.75
+Kota Bharu,"Kotabharu (18,483)",6.13,102.24,gazetteer,9462.5,6995.5,circle,1,2.59,2.86
+Tumpat,Tumpat,6.198,102.171,modern,9345.5,6865.5,circle,1,2.18,2.41
+Pasir Mas,Pasir Mas,6.044,102.14,modern,9247.5,7124.5,circle,1,2.34,2.51
+Kuala Krai,Kuala Krai,5.531,102.199,modern,9376.5,7905.5,circle,1,1.07,1.12
+Kuala Trengganu,"Kuala Trengganu (13,972)",5.33,103.14,modern,10798.5,8229.5,circle,1,1.16,1.45
+Kuala Dungun,K. Dungun,4.78,103.42,modern,11230.5,9077.5,circle,1,1.54,1.91
+Chukai,Chukai,4.233,103.418,modern,11238.5,9869.5,circle,1,1.5,1.69
+Kroh,Kroh,5.711,101.0,modern,7553.5,7631.5,circle,1,1.93,2.03
+Grik,Grik,5.437,101.124,modern,7764.5,8053.5,circle,1,2.77,2.92
+Fraser's Hill,Frasers Hill,3.712,101.737,modern,8647.5,10647.5,circle,1,0.92,0.94
+Morib,Morib,2.753,101.443,gazetteer,8195.5,12089.5,circle,1,1.5,1.72
+Gopeng,Gopeng,4.472,101.17,modern,7837.5,9491.5,circle,1,2.04,2.11
+Batu Gajah,Batu Gajah,4.469,101.041,modern,7603.5,9492.5,circle,1,0.86,0.9
+Alor Gajah,Alor Gajah,2.393,102.215,gazetteer,9337.5,12670.5,circle,1,1.1,1.16
+Jasin,Jasin,2.31,102.394,gazetteer,9605.5,12778.5,circle,1,1.41,1.47
+Sungkai,Sung Kai,3.995,101.31,gazetteer,8019.5,10207.5,circle,1,0.38,0.39
+Port Swettenham,Port Swettenham,3.0,101.392,gazetteer,8128.5,11729.5,circle,1,1.12,1.23
+Kuala Berang,K. Brang,5.07,103.01,modern,10602.5,8605.5,circle,1,0.9,1.01
+Padang Besar,Padang Besar,6.66,100.32,modern,6532.5,6173.5,circle,1,0.71,0.74
