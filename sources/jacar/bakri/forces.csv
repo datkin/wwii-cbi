@@ -1,0 +1,29 @@
+side,unit,strength_or_equipment,role,page,conf
+J,Imperial Guards Division (近衞師團),5694 engaged (284 officers + 5410 other ranks) in the units of Table 2; artillery/engineer/signals/medical not counted in Table 2,the attacking division; GOC Nishimura (not named in J),0897;0912,high
+J,4th Guards Infantry Regt (Kunishi pursuit unit 國司追擊隊),less I Bn (Oka Bn landed near Batu Pahat); 88 officers + 1662 OR engaged,parallel pursuit Muar-Parit Sulong(-Batu Pahat); from 19th sent by coast road to NE of Batu Pahat / Ayer Hitam,0896;0897;0900;0912,high
+J,II/4 Guards (Ito Bn 伊藤大隊),1 bn,advanced guard of Kunishi; frontal attack on the T-junction position W of Bakri from early 18th; took 2 days; left behind on 19th because it could not disengage,0896;0897;0900;0909,high
+J,III/4 Guards (Yoshida Bn 吉田大隊),1 bn,failed sea move 17th; coast road 18th; crossed Simpang R.; seized Parit Sulong bridge 16:00 20th; held it 21-22nd (block no. 2),0900;0901;0902;0907,high
+J,I/4 Guards (Oka Bn 岡大隊),1 bn,landed earlier near Batu Pahat (not in this battle),0900,high
+J,5th Guards Infantry Regt (Iwaguro pursuit unit 岩畔追擊隊),less I Bn; 125 officers + 2370 OR engaged,main pursuit Muar-Parit Sulong-Yong Peng; joined the Bakri fight evening 18th,0895;0896;0897;0912,high
+J,II/5 Guards (大梯 Bn; name reading uncertain),1 bn,infiltrated round the left of the Bakri position night 18th; road block E of Bakri (block no. 1) from 10:00 (printed 20th); 7 counter-attacks repulsed; bn commander killed 20th,0898;0905,high
+J,III/5 Guards,1 bn; part relieved II/5 at the front 19th morning,took Hill 453 position 3 km E of Bakri; attacked enemy flank/rear 2 km E of Bakri on 20th,0898;0899,high
+J,I/5 Guards (Yamamoto Bn 山本大隊),1 bn (listed 'less I Bn' in the regimental strength but operating as the coast-road detachment),swung round by coast road; took the hillside position W of Pelandok from ~800 enemy before dawn 20th; held Pelandok 20-24 Jan (block no. 3),0895;0901;0907,high
+J,Kojima Bn (兒島大隊),1 bn; number not stated (Map 1 shows II/5Gi W of Parit Sulong 21-22nd),led the pursuit from 10:00 19th; attacked the pocket W of Parit Sulong 21st; destroyed it with Yoshida Bn 22nd,0901;0902;0907,med (identity)
+J,3rd Tank Group (第三戰車團) main body,placed under Guards Div near Muar on 17th,armour pool,0896,high
+J,2nd Coy 6th Tank Regt (戰車第六聯隊第二中隊),1 tank coy; Table 2 shows 6 Tk Regt 25 officers + 603 OR engaged,listed in own strength; no action described in the text,0897;0912,high
+J,14th Tank Regt light tank coy: printed '2nd Coy' in the strength list (0897) but '3rd Coy (Gotanda Coy 五反田中隊)' in the lessons (0906) and Map 2 (0909),1 light tank coy; number of tanks not stated; Table 2 shows 14 Tk Regt 34 officers + 379 OR engaged,charged the Bakri T-junction position along the road; 'most of it died' near the enemy second line; 'wiped out' in the position,0897;0899;0906;0909;0912,high (loss) / med (coy number)
+J,Tank Group engineers (戰車團工兵隊),12 officers + 396 OR engaged,with the tanks,0912,high
+J,Guards Field Artillery Regt main body (Col. Nomura 野村),Kimura field artillery bn + 1 platoon 15-cm howitzers forward; half a 15-cm how battery on the Muar coast against gunboats,joined at Bakri night 18th; harassing fire 20th; silenced the British guns at Parit Sulong evening 21st,0897;0899;0901;0902,high
+J,Guards Engineer Regt main body,not stated,support,0897,high
+J,Guards Div signals (1 platoon) and part of medical unit,not stated,support,0897,high
+J,Japanese aircraft,several bombing sorties on the Parit Sulong pocket,close support 21-22nd,0902,high
+C,Indian 45th Independent Infantry Brigade (Japanese estimate),about 3000 men in all,main enemy; 'completely destroyed' 22nd; brigade commander killed,0896;0902;0903,high
+C,remnant of 3rd Reconnaissance Regt of Indian 11th Div (3rd Cavalry),remnant,with 45 Bde,0896,high
+C,Australian 8th Div 15th Field Artillery Regt 30th Battery (as printed; = 65 Bty 2/15 Fd Regt),25-pdr field guns: 8,artillery; used for AT fighting at Parit Sulong (Map 3),0896;0910,high (as printed)
+C,Australian 15th Battery 4th AT Regt (as printed; 2/4 AT Regt),2-pdr AT guns: 8,AT guns; AT guns dense in the first line at Bakri; 'none' in the Parit Sulong position,0896;0897;0909;0910,high (as printed)
+C,light tanks (as printed),10,probably carriers; Table 1 counts 19 'carriers and tanks' captured,0897;0911,med
+C,Bakri T-junction position (= 2/29 AIF + AT troop),about 1000 with several guns; covered MG emplacements; 2 localities each side of the road (70-130 m wide and 80 m deep); branch road block across the road; exposed (reserve[?]) AT gun; pits at 5-6 m spacing,held 2 days against Ito Bn; destroyed the 14 Tk light coy,0897;0909,high
+C,enemy W of Pelandok (53 Bde: 6 Norfolk / 3/16 Punjab),about 800,lost the hillside position before dawn 20th; counter-attacked I/5 Gds 20-24th,0901,high
+C,Parit Sulong W position,about 1 bn on one side of the road (similar on the other); circular perimeters ~80 m dia each held by a company or less; depth 70-80 m; no AT guns: '10-cm how class' gun sited at the rear to enfilade the road; mortars and guns unprotected behind; lorries in front of guns,last stand 21-22 Jan,0910,high
+C,British aircraft,2 sorties; bombed/strafed J front line and HQ and guns; dropped ammunition and food,22nd,0902,high
+C,enemy main body withdrawing (as printed: 11 Ind Div '5/16 Bde' and 2/29 Bn of 27 Aus Bde),not stated,J claims its capture was hastened,0903,med
