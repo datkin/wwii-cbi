@@ -1,231 +1,169 @@
-# Stand notes: III/114i Singapore combat report (PRELIMINARY, chunk 1 of 4)
+# Stand notes: III/114i Singapore combat report (final)
 
-Status: these notes come from the front matter only (C14110616400: force tables 0560-0564, enemy assessment 0565-0569,
-orders 0575-0595). The day-by-day chapters (C14110616500 to C14110616900) have not been read yet. **The last chunk is to
-turn these notes into proper proposals** in the house format (`field: current -> proposed`, priority A/B/C), after
-reading the current rows and `units/strength_timeline.csv`. Times below are Tokyo time with Malaya (−1:30) in brackets.
+Source: 戰鬪詳報 of III Bn, 114th Infantry (18th Division), 1-15 Feb 1942 (JACAR C14110616200 to C14110617000; see README).
+Proposals against `analysis/stands/stands.csv` in the house format: `field: current -> proposed`, evidence, priority
+(A = do now, B = worth doing, C = optional). Times are Malayan civil time with Tokyo time (as written) in brackets.
+Japanese figures that conflict with Commonwealth ones go to `alt_ja`. No `outcome` is changed.
 
-## Mapping of the battalion's actions to stands (to be confirmed)
+All Japanese figures here are for **one battalion group** (III/114i with attachments: regt-gun coy or a platoon of it, 2nd Coy
+12th Engineer Regt, 5th Independent AT Coy, part of the regimental signals). They are a lower bound for the 18 Div side of each stand.
 
-| date | III/114i action (Part 2) | enemy (J estimate) / enemy bodies found | likely stand | note |
-|---|---|---|---|---|
-| 9 Feb | strait crossing, Pt 140, 2 km SE of the "Karanji" river mouth (jacar:C14110616400@0560) | ~400 with mountain guns / 82 | S34 (NW beaches) or S35 | III Bn was Left Wing **reserve** in order Ko 45 (jacar:C14110616400@0594), but is credited with the Pt 140 fight, the objective of the left first line (1 Coy). |
-| 10 Feb | Pt 85, 180[?]/280 m E of the 12-mile post on Jurong Rd (jacar:C14110616400@0561) | ~1,000 with mountain guns, many HMG/LMG / 218 | S37 (Jurong Line) | candidate `alt_ja` on defender strength and losses |
-| 11 Feb | Pt 45 [145?], 1 km SW of Bukit Timah (jacar:C14110616400@0562) | ~700 Br/Aus with field/mountain guns and mortars / 102 | S39 (Jurong Rd MS 9 / Pt 138 / Sleepy Valley) | |
-| 12 Feb | Pt 200, 500 m SE of the Reformatory School (jacar:C14110616400@0563, 0565) | ~1,000 Br/Aus with tens of guns, heavy guns, AT guns / 214; counter-attack "mostly Australian" | S41 (Holland Rd arc, 22 Aus Bde) | the Australian counter-attack fits 2/18 and 2/29 in the Holland Rd arc |
-| 15 Feb | Pt 135, ~3 km NW of Empire Dock (jacar:C14110616400@0563-0564) | ~200 British with mountain and AT guns / 13 | S44 (Depot Rd - Alexandra) | "British ~200" may be 2 Loyals (S44 has ~130) |
+## Mapping of the battalion's fights to stands
 
-## Points for the last chunk to check
+| date | III/114i action | J estimate of enemy / bodies counted | stand |
+|---|---|---|---|
+| 9 Feb | crossing (third trip), then Pt 140, ~2 km SE of the landing | ~400 Aus/Ind with mountain guns, armoured car / 82 | **S34** (time 07:50-09:50 falls inside S34; S35 possible, see "For the user") |
+| 10 Feb | Jurong Rd 12-mile post: Pts 45, 85, 86, 95 (AA position) | ~1,000 Br/Aus/Ind with several guns / 218 | **S37** |
+| night 10/11 | holds Pts 155/186 SW of Bukit Timah; "several counter-attacks" repulsed | - | **S39** (plausible) |
+| 11 Feb | Pt 145 / Pt 125, ~1 km SW of Bukit Timah | ~700 Br/Aus with field and mountain guns, mortars / 102 | **S41** (feature 127 of the 2/18 diary); S40 for Bukit Timah village |
+| 12 Feb | dusk attack on Pt 200, 500 m SE of the Reformatory; night counter-attacks | ~1,000 Br/Aus, counter-attacks of 300-600 / 214 | **S41** |
+| 13-14 Feb | reserve behind II and I Bns towards Pasir Panjang / Alexandra | enemy "firmly holds" Pts 220-100-105 | S44 (lead-in) |
+| 15 Feb | Gillman Barracks (Pt 135), Alexandra Rd | ~200 British and Australian / 13 | **S44** |
 
-- **S34/S35, artillery timing:** order Ko 45 planned the 18 Div artillery opening at 12:00 [10:30] on X day
-  (jacar:C14110616400@0591). The 5 Div report has registration 15:00-17:00 [13:30-15:30] and preparation from 18:00 [16:30]. Look in
-  C14110616500 for the actual start, and for when III Bn crossed and landed.
-- **S34, air:** the 75th Air Regiment and 71st Independent Air Company supported 18 Div directly (jacar:C14110616400@0587). Compare with
-  the `air` field.
-- **S41:** the J force at Pt 200 was III/114i less 11 Coy, plus the 114i regimental-gun company main body, 2/12 Engr less
-  1 pl, and 1 wire section (jacar:C14110616400@0563). The J attacker strength comes from annex 2-4 (in 616800).
-- **Attacker strengths:** the personnel annexes 附表第二ノ一 to ノ五 should give III/114i strength per action. Put them in
-  `strength.csv` and propose rows for `units/strength_manual.csv` (`J_114INF`; there is no battalion-level id, so
-  list it as missing if needed).
-- **Missing ids, provisionally:** III/114i, the 12th Engineer Regiment (18 Div), the 5th and 12th Independent Anti-tank
-  Companies, the 18th Mountain Artillery Regiment, and the 75th Air Regiment. Check them against `units/units.csv`.
+## S34 Sarimbun / NW beaches
 
-## For the user (preliminary)
+- `notes`: append "J (III/114i, 18 Div Left Wing reserve): began crossing 23:20 8 Feb (00:50 T 9 Feb) in the third trip after
+  II Bn; first boat landed 00:00 (01:30 T) under shellfire and illumination; landing complete ~03:20 (04:50[?] T) near Pt 105
+  (jacar:C14110616500@0603-0607). J lessons: far-shore cliffs judged climbable were not, which cut the exits; boat breakdowns
+  broke the landing order and units landed mixed (jacar:C14110617000@0767)". **B**
+- `att_arty_note`: append "J (114i): Army attack-preparation fire planned 10:30-22:30 8 Feb (12:00-24:00 T)
+  (jacar:C14110616500@0602; order Ko 45, jacar:C14110616400@0591)". **C** (consistent with the existing field)
+- `air`: append "J: 75th Air Regt and 71st Independent Air Coy in direct support of 18 Div (jacar:C14110616400@0587)". **C**
+- `alt_ja`: append "J (III/114i): moving SE from the landing via Pts 105-102-140, met at 07:50 (09:20 T) an enemy pushed off the
+  5 Div front and rallied on prepared positions on Pts 140 and 120; attack ~08:30 (10:00 T), Pt 140 taken 09:50 (11:20 T),
+  enemy fled E and SE; J est. ~400 Aus/Ind with several mountain guns and armoured car(s); 82 bodies counted
+  (jacar:C14110616500@0609-0614, 0623; jacar:C14110616400@0560)". **B**
+- `j_losses`: append "III/114i (less 11 Coy) at Pt 140, 9 Feb: killed 1 offr, 2 NCOs, 3 men; wounded 1 offr, 6 NCOs, 13 men; one
+  Type 92 bn gun destroyed by an enemy aircraft's bomb (jacar:C14110616500@0613, 0623, 0627-0628)". **B**
+- `c_losses` (notes): captures at Pt 140: 1 HMG, 2 carriers, 6 motor vehicles, a searchlight with generator truck, a wireless set;
+  1 armoured car knocked out (jacar:C14110616500@0616, 0629). **C**
+- `att_units`: J_5DIV;J_18DIV;J_42INF;J_11INF -> J_5DIV;J_18DIV;J_42INF;J_11INF;J_114INF. **B**
 
-- Should Japanese "bodies left" counts per action go into `c_losses` as `alt_ja`? The figures are 82, 218, 102, 214 and
-  13. They are battalion-front counts, so only part of a stand's total.
+## S35 Tengah airfield - Bulim
 
-## Chunk 2 additions (C14110616500, C14110616600; 9-10 Feb) — still preliminary
+- No change unless the user prefers to file the Pt 140 fight here (see "For the user"). If so, the S34 `alt_ja`, `j_losses` and
+  `att_units` items above move to S35 unchanged. S35 already has `air` "dive-bombing ... all day"; the J bn gun lost to an enemy
+  bomb (above) would then go to S35 `air` as "C aircraft bombed III/114i, one bn gun destroyed (jacar:C14110616500@0613)".
 
-Times Tokyo, Malaya in brackets. Everything below is to be turned into `field: current -> proposed` rows by the last chunk.
+## S37 Jurong Line
 
-### 9 Feb: III/114i crossing and Pt 140 (S34 / S35)
+- `att_units`: J_5DIV;J_18DIV;J_SUGIURA;J_21INF;J_42INF;J_9BDE;J_11INF -> append ;J_114INF;J_18MTNART (II/18 Mtn Arty attached
+  to 114i by Ko 53, jacar:C14110616600@0632-0633). **A**
+- `alt_ja`: append "J (III/114i, the afternoon phase on the Jurong Rd): heads at the 12-mile post 12:30 (14:00 T), enemy unaware
+  until 200 m; Pt 45 13:25, Pt 85 main position 14:30, Pt 86 15:25, AA position Pt 95 15:55 (17:25 T); fresh fire from SW of
+  Bukit Timah 19:30 (jacar:C14110616600@0637-0643, 0650). J est. ~1,000 British, Australian and Indian inf, arty and AA units with
+  several guns; 218 bodies, 30 PW; several hundred enemy trapped in the hollow S of Pt 85 threw away their weapons; stragglers
+  'shot or disarmed' (jacar:C14110616600@0643-0644, 0659, 0666)". **A** (J organised resistance on this axis to ~16:00 vs `end`
+  15:00; `end` not changed, matching the existing 5 Div `alt_ja` of 14:30.)
+- `j_losses`: append "III/114i + attachments, 10 Feb: killed 3 offrs (incl. 9 Coy commander), 3 NCOs, 7 men; wounded 9 NCOs,
+  19 men (jacar:C14110616600@0659, 0664)". **A**
+- `c_losses`: append "J captures, Jurong Rd 12-mile post: 15 HMG, 12 LMG, 4 AA guns, 2 mortars, 71 rifles, 54 motor vehicles,
+  6 carriers, 16 motorcycles, sound locator, searchlight, 600 shells (jacar:C14110616600@0666)". **B**
 
-- **Crossing timing (S34):** III Bn left E of Pt 153 at 20:30 [19:00] on 8 Feb, reached the crossing points at 23:00 [21:30],
-  began crossing at 00:50 [23:20 on 8 Feb] in the **third trip, after II Bn**, and its first boat landed at 01:30 [00:00]
-  under shellfire and illumination; landing complete by about 04:50[?] [03:20] near Pt 105 (jacar:C14110616500@0603-0607).
-  The Army attack-preparation fire was planned for 12:00-24:00 [10:30-22:30] on 8 Feb (jacar:C14110616500@0602), i.e. the
-  same window as order Ko 45. S34 `start` 1942-02-08T22:30 is consistent with the reserve battalion crossing ~1.5 h later.
-- **The Pt 140 fight (answers the chunk-1 question):** III Bn did not cross with the first wave. As Left Wing reserve it
-  marched SE from the landing area via Pts 105-102-140 to catch up and at 09:20 [07:50] ran into an enemy that the report
-  says had been pushed off the **5th Division's front** and had rallied on prepared positions on Pts 140 and 120
-  (jacar:C14110616500@0609-0610). Attack ordered ~10:00 [08:30], Pt 140 taken 11:20 [09:50], enemy fled E and SE
-  (jacar:C14110616500@0614). This fits **S35** (Tengah - Bulim, start 07:15 Malaya) better than S34: an encounter with
-  troops falling back from the beaches toward Tengah. Candidate `alt_ja` note on S35: "J: ~400 Aus/Ind (濠印軍) with several
-  mountain guns, armoured car(s); 82 bodies at Pt 140 (jacar:C14110616500@0623)". Priority B.
-- **J losses (S35 `j_losses`, partial):** III/114i killed 1 offr, 2 NCOs, 3 men; wounded 1 offr, 6 NCOs, 13 men (26 total)
-  (jacar:C14110616500@0623, 0627). One Type 92 battalion gun destroyed **by an enemy aircraft's bomb**
-  (jacar:C14110616500@0613, 0628) — check the `air` field of S35 (the J account also mentions enemy light bombers overhead,
-  0610). Priority B.
-- **Captures at Pt 140:** HMG 1, 2 light armoured vehicles (carriers), 6 motor vehicles, a searchlight with its generator
-  truck, a wireless set (jacar:C14110616500@0629); 1 armoured car knocked out by the 3rd MG Coy (0616). Suggests the position
-  included a searchlight post (beach-defence searchlight?) and carrier platoon elements.
-- **Strength:** III/114i (less 11 Coy) took part with 22 officers, 17 NCOs, ~488[?] men (+ AT pl 1/2/~23)
-  (jacar:C14110616500@0627). Proposed `units/strength_manual.csv` row (no battalion id exists; use J_114INF with unit_raw):
+## S38 Bukit Panjang - Bukit Timah road
 
-  | unit_id | date | src | action | men | kind | basis | conf | note | unit_raw |
-  |---|---|---|---|---|---|---|---|---|---|
-  | J_114INF | 1942-02-09 | jacar:C14110616500@0627 | Pt 140 | 527 | engaged | annex 2-1 (22 offrs + 17 NCOs + ~488 men) | med | III Bn less 11 Coy; men figure cramped | 歩兵第百十四聯隊第三大隊 |
+- `notes`: append "18 Div did not join the night attack on Bukit Timah: III/114i was ordered 18:40 (20:10 T) to cut the retreat SW
+  of Bukit Timah and night-attack the village (Kame 33), changed 22:00 (23:30 T) by 114i Ko 56 to a dawn attack on 11 Feb
+  (jacar:C14110616600@0652-0655)". **C**
 
-- **Night 9/10 Feb:** PW said ~5,000 enemy 2 km SE of the bivouac SW of Tengah (jacar:C14110616500@0621) — fits 22 Aus Bde +
-  44 Ind Bde regrouping on the Jurong Line (S37).
+## S39 Jurong Road / Point 138 / Sleepy Valley
 
-### 10 Feb: Jurong road, Pts 45 / 85 / 86 / 95 (S37, and toward S38/S39)
+- `alt_ja`: add "J (III/114i): on Pts 155/186 (~1,500 m SW of Bukit Timah) 'repulsing several enemy counter-attacks' under
+  shellfire all night 10/11 Feb (jacar:C14110616600@0655-0659; jacar:C14110616700@0668); possibly the X Bn / Merrett parties
+  from the other side (not proven)". **B**
+- `att_units`: no change (J_18DIV covers 114i; the identification is not firm enough to add J_114INF).
 
-- **Command change:** 114i Op Order Ko 53 made 114i the Right[?] Wing (with II/18 Mtn Arty less 2nd Bty attached) and 56i the
-  Left[?] Wing; III/114i was the regiment's first line on the Jurong road (jacar:C14110616600@0632-0633). Reading of the wing
-  names is uncertain.
-- **Timing (S37 start/end):** III Bn left its bivouac 13:00[?] [11:30], its heads reached the Jurong Rd 12-mile post at 14:00
-  [12:30] and found the enemy unaware (closed to 200 m) (jacar:C14110616600@0637-0638). Pt 45 taken 14:55 [13:25], Pt 85 main
-  position 16:00 [14:30], Pt 86 16:55 [15:25], AA position at Pt 95 17:25 [15:55] (0642-0643, 0650, map 0661-0662).
-  S37 has `end` 1942-02-10T15:00 Malaya; the J record has organised resistance on this axis until ~15:55 Malaya and fresh
-  fire from SW of Bukit Timah / Pt 180 at 21:00 [19:30]. Candidate: `end` 15:00 -> 16:00 (or note in `alt_ja`). Priority B.
-  Note that S37's `start` (06:00 Malaya) is earlier than III Bn's arrival; the battalion's fight is the afternoon phase only.
-- **Defender (alt_ja):** "~1,000 British, Australian and Indian infantry, artillery and AA units with several guns" (0659);
-  enemy with field guns and mortars ~1 km E of Ulu Jurong village on the main road (0639); an AA position (4 AA guns captured)
-  at Pt 95 (0650, 0666). **Cut-off:** "several hundred enemy" trapped in the hollow S of Pt 85 by 10 Coy's pursuit, throwing
-  away their weapons (0643) — candidate `cut_off_men` note in `alt_ja`. Priority B.
-- **C losses (alt_ja):** 218 bodies counted (0659), 30 PW (1 offr, 4 NCOs, 25 men) (0666). Stragglers were "shot or disarmed"
-  (射殺シ或ハ武裝解除, 0644): bodies counts may include men killed after surrender; flag in notes.
-- **Captures (S37 notes):** 15 HMG, 12 LMG, 4 AA guns, 2 mortars, 71 rifles, 54 motor vehicles, 6 carriers, 16 motorcycles,
-  sound locator, searchlight, 600 shells (jacar:C14110616600@0666). The vehicle haul suggests a transport/AA park on the
-  Jurong road. Priority B.
-- **J losses (S37 `j_losses`, partial):** killed 3 offrs (incl. 9 Coy commander, and 12 Coy's Takani platoon commander), 3 NCOs,
-  7 men; wounded 9 NCOs, 19 men (jacar:C14110616600@0659, 0664). J force: III/114i (all four rifle coys from 10 Feb), regt-gun
-  pl, 5th Independent AT Coy, 2nd Coy 12th Engineer Regt (less 3rd pl), regimental signals, supported by II/18 Mtn Arty
-  (0633, 0663). The strength rows of annex 2-2 are illegible on the film (0664).
-- **Ammunition (10 Feb, III Bn + attached):** LMG 6,025, HMG 1,860, rifle 1,070, discharger 49, grenades 20, Type 98 110, Type
-  92 bn gun 16, regimental gun 25, AT 17 (0665). Compare 9 Feb: HMG 2,340, LMG 665 (0628). For LEDGER_NOTES (ammunition
-  expenditure per battalion-day of attack) in the last chunk.
-- **S38/S39 lead-in:** at 20:10 [18:40] III Bn was ordered to cut the retreat SW of Bukit Timah and night-attack the village
-  (Kame 33, 0652); at 23:30 [22:00] 114i Ko 56 changed this to a dawn attack on 11 Feb, with III Bn holding the high ground SW
-  of Pt 155 and Pt 186 and repelling several counter-attacks in the night (0655-0659). Pt 186 = "1,500 m SW of Bukit Timah"
-  (0632). Check S38 (Bukit Panjang - Bukit Timah, 2/29 and 12 Bde, 19:15-24:00 Malaya) and S39 for these night
-  counter-attacks.
+## S40 Racecourse / Bukit Timah Rd
 
-### Readings settled / still open
+- `alt_ja`: append "J (III/114i): about to break into Bukit Timah village from the SW when a friendly unit that had closed in
+  overnight broke in first, ~11:30-13:00 (13:00-14:30 T) 11 Feb; 114i Ko 60, 13:30 (15:00 T): the Bukit Timah enemy 'almost
+  entirely surrounded and destroyed', pursuit to Keppel Harbour ordered (jacar:C14110616700@0681-0682)". **C**
 
-- **Pt 45 vs 145:** both exist. Pt 45 is on the Jurong road just W of Pt 85 (taken 14:55 on 10 Feb); Pt 145 is N of Pt 186
-  (0651, 0656). The 11 Feb chapter title (0667) should be re-read with this in mind.
-- **180 vs 280 m:** annex tables 3-2 and 4-2 (0665, 0666) write **一八〇米** east of the 12-mile post; the chapter title (0630)
-  looks like 二八〇. Prefer 180 m.
-- **「カランジ」 river:** the annex titles of 9 Feb say Pt 140 is "2 km SE of the カランジ river mouth" (0626-0629), and the
-  narrative puts Pt 140 2 km SE of the landing point; consistent with a stream mouth in the 18 Div landing sector, not Sungei
-  Kranji. Still open.
-- **Missing ids:** 5th and 7th Independent Anti-tank Companies, 2nd Coy 12th Engineer Regt, II/18th Mountain Artillery, 56i
-  (check `units/units.csv`).
+## S41 Holland Road arc (22 Aus Bde)
 
-## Chunk 3 additions (C14110616700, C14110616800; 11-12 Feb) — still preliminary
+- `att_units`: J_18DIV;J_56INF;J_114INF -> J_18DIV;J_23BDE;J_56INF;J_114INF;J_55INF (from ~09:30 (11:00 T) 11 Feb 114i was the
+  left front line under Maj Gen Takumi, 23 Bde, with a bn of 55i on its right; 114i Ko 58, jacar:C14110616700@0674). **B**
+- `alt_ja`: append "J (III/114i), 11 Feb: attack from E of Pt 186 10:05 (11:35 T) towards Pt 145, stopped by concentrations and a
+  withdrawal barrage from guns near Bukit Timah; Pt 125 NE of Pt 120 taken ~10:50 (12:20 T) (jacar:C14110616700@0679-0680; J
+  spot heights = the British 1:25,000 heights, cf. 2/18 feature 127). J est. ~700 Br/Aus with field and mountain guns and mortars;
+  102 bodies, 31 PW (jacar:C14110616700@0687, 0692)". **B**
+- `alt_ja`: append "J (III/114i), 12 Feb, Pt 200 (500 m SE of the Reformatory): shelled all night 11/12 (peak 02:30); dusk attack
+  ordered 15:20 (16:50 T); assault 18:20 (19:50 T); plateau NW of Pt 200 with the bayonet ~19:00, Pt 200 ~19:30[?]; counter-attacks
+  from 19:45 (21:15 T), the main one ~21:05, hand-to-hand till ~22:30; enemy gone after 00:30 13 Feb (02:00 T)
+  (jacar:C14110616800@0703-0706, 0715, 0717). J est. at least 200 on Pt 200, counter-attacks 300-600 'mostly Australian', day
+  total ~1,000 with strong artillery, 'tenacity of their counter-attacks unlike anything seen before'; mines on Pt 200; 214
+  bodies, 16 PW (jacar:C14110616800@0704, 0710-0718, 0724; jacar:C14110616400@0565)". **A**
+- `j_losses`: "'heavy casualties' admitted (kirby1:6816)" -> append "; III/114i + attachments: 11 Feb (Pt 145) killed 1 offr,
+  3 NCOs, 6 men, wounded 2 offrs, 10 NCOs, 33[?] men, mostly to shellfire (jacar:C14110616700@0687, 0690); 12 Feb (Pt 200) killed
+  2 offrs (both 10 and 12 Coy commanders fell), 10 NCOs, 21 men, wounded (3)4 offrs, 12 NCOs, (3)30 men
+  (jacar:C14110616800@0718, 0722)". **A**
+- `att_arty_note`: append "J (114i): on Pt 200 only the regt-gun coy (14 rds) and bn gun (54 rds); 18 Div mountain artillery
+  engaged the enemy guns only after midnight 12/13 (jacar:C14110616800@0716-0717, 0723)". **B**
+- `c_losses` (J captures): append "69 rifles, 1 mortar, 9 SMG/automatic rifles, 18[?] LMG, 50 telephones, 2 switchboards,
+  3 searchlights, a generator, a sound locator, barbed wire, heavy oil (jacar:C14110616800@0724)". **C**
+- `end`: keep 23:00 (see "For the user"); the J last contact at 00:30 13 Feb is in the `alt_ja` item above.
 
-Times are Tokyo with Malaya (−1:30) in brackets. Final `field: current -> proposed` wording is left to chunk 4.
+## S44 Depot Road - Alexandra (1 Malaya Bde)
 
-### 11 Feb: Pt 145 / Pt 186, SW of Bukit Timah (S39, S40, S41)
+- `alt_ja`: append "J (III/114i), 15 Feb, Gillman Barracks (Pt 135): 18 Div artillery programme 07:00-08:30 (08:30-10:00 T) on
+  positions and houses, then counter-battery (Ko 69, jacar:C14110616900@0748); III Bn deployed at the Tiger brewery, Alexandra Rd,
+  ~13:50[?] (15:20[?] T), pinned ~2.5 h by C artillery until ~15:30 (17:00 T); attacked along the main road against ~200 British
+  and Australian troops, reached the Gillman Barracks hill 17:30 (19:00 T), took Pt 210 and received word of the unconditional
+  surrender 17:50 (19:20 T) (jacar:C14110616900@0748-0754, 0760). ~1,500 PW at Gillman Barracks (50 offrs, 200 NCOs, 1,250
+  men), 'of whom ~500 fit combatants' (jacar:C14110616900@0764)". **A** (the J time 17:50 agrees with 5 Div's cease-fire order at
+  18:30, jacar:C14110575100 via div5_cr_singapore README)
+- `j_losses`: "18 Div outline ... no figure" -> append "; III/114i + attachments 13-15 Feb: no killed; wounded 2 NCOs + 2 men
+  (13 Feb), 1 man (14 Feb), 1 offr, 1 NCO, 7-8 men (15 Feb) (jacar:C14110616900@0735, 0747, 0762)". **A**
+- `def_men_basis`: append "; J: ~200 British [and Australian] at Pt 135 on 15 Feb (jacar:C14110616400@0563-0564;
+  jacar:C14110616900@0753)". **B**
+- `att_arty_note`: append "; J: 14 Feb opened with an artillery duel; 15 Feb C artillery held III/114i ~2.5 h
+  (jacar:C14110616900@0736, 0753)". **B**
+- `notes`: append "J (114i), 13 Feb: II Bn leading, I Bn second, III Bn reserve from 10:30 (12:00 T); enemy 'firmly holds' Pts
+  220-100-105, no advance in the afternoon; 14 Feb: attack on Pts 225/226 from 10:30, first-line bns 'not yet advanced as planned'
+  by 19:30; enemy seen escaping by boat through the Keppel channel 14:30-15:30 (16:00-17:00 T) (jacar:C14110616900@0726-0743)". **B**
 
-- **Chapter title settled:** the 11 Feb fight is at **Pt 145** (一四五高地), not Pt 45 (jacar:C14110616700@0667). Pt 145 is
-  ~1 km SW of Bukit Timah village (annex titles, 0690-0692).
-- **Night 10/11:** "repulsing several enemy counter-attacks" under shellfire all night on Pts 155/186 (0668). This fits S39
-  (X Bn's perimeter N of Jurong trig, attacked 03:00 Malaya; Merrett's force surrounded N of Reformatory Rd 23:00) from the
-  other side: III/114i was plausibly one of the forces the X Bn/Merrett parties ran into (not proven). Candidate S39 `notes`/`alt_ja`: "J (III/114i)
-  report several counter-attacks on Pts 155/186 SW of Bukit Timah in the night 10/11 Feb, all repulsed"
-  (jacar:C14110616700@0668; jacar:C14110616600@0659). Priority B.
-- **Command change:** from ~11:00 [09:30] 11 Feb 114i came under Maj Gen Takumi (23 Bde) as the left front line, with a
-  battalion of 55i on its right (114i Ko 58, 0674). S41/S40 `att_units` could add J_23BDE / J_55INF (ids exist). Priority B.
-- **Attack and artillery (S41 / S40 boundary):** III Bn attacked from the plateau E of Pt 186 at 11:35 [10:05] toward the S side
-  of Pt 145; enemy guns near Bukit Timah put down concentrations and then a withdrawal barrage that stopped the main body;
-  10 Coy's Kimura platoon took **Pt 125 NE of Pt 120** at ~12:20 [10:50] (0679-0680). The 2/18 diary in S41 has feature 127
-  (756130) attacked "shortly after 08:00 and ~13:00" (Malaya) on 11 Feb: the 114i/56i numbering (Pts 120/125/127) matches
-  the Commonwealth feature 127, so Japanese spot heights here are the British 1:25,000 heights (feet). Candidate S41 note.
-  Priority B.
-- **Bukit Timah village:** III Bn was about to break into the village (with 11 Coy, the engineers and heavy weapons) when "a
-  friendly unit that had pushed close to Bukit Timah overnight" broke in first (~13:00-14:30 [11:30-13:00]); 114i Ko 60 at
-  15:00 [13:30] states the Bukit Timah enemy "almost entirely surrounded and destroyed" and orders pursuit to Keppel Harbour
-  (0681-0682). Useful for S40 (Racecourse/Bukit Timah Rd) timing. Priority C.
-- **J force (S41 `att_*` or S40):** III/114i less 12 Coy (regimental reserve) + 1 pl regt-gun coy + 2/12 Engr Coy + 5th
-  Independent AT Coy + part regt signals; officers (3)25 (annex 2-3, 0690). Men totals illegible.
-- **C (alt_ja):** enemy ~700 British/Australian[?] with field and mountain guns and mortars; 102 bodies; PW 1 offr, 3 NCOs,
-  27 men (0687, 0692). Captures small (2 LMG, 16 rifles, 2,400 AA shells).
-- **J losses:** killed 1 offr (the adjutant), 3 NCOs, 6 men; wounded 2 offrs, 10 NCOs, 33[?] men (narrative 0687; table 2-3:
-  (3)1 / 10 / (3)29) (0687, 0690). Mostly to shellfire, including a direct hit on the battalion command group (0680).
-- **Ammunition (11 Feb):** rifle 1,743, LMG 1,970, HMG 1,200, grenades 32, discharger 69, bn gun 17 (0691); rifle rounds were
-  fed to the LMGs. For LEDGER_NOTES (chunk 4).
+## Proposed rows for `units/strength_manual.csv`
 
-### 12 Feb: Pt 200, 500 m SE of the Reformatory School (S41)
-
-- **Place:** 「二〇〇高地」, 500 m SE of the Reformatory School, near the Reformatory Rd 10-mile post fork; the battalion gun was
-  sited "left of the 炎[鐵?] line" (probably 鐵線路, the railway), and the bn HQ was 900 m NW of Pt 200 (0693, 0702, 0706-0707).
-  S41's `place` ("Holland Road / railway / Point 200") fits. 56i was to take tri. pt 127 (Ko 62, 0699).
-- **Timeline for S41 (Tokyo [Malaya]):** III Bn shelled all night 11/12 in its assembly area 500 m W of Pt 158 (24:00-08:30
-  [22:30-07:00], peak 04:00 [02:30]) (0694). Dusk attack ordered 16:50 [15:20] (Ko 62); 10 Coy moved 19:00 [17:30], saddle N
-  of Pt 200 19:40 [18:10]; the assault went in 19:50 [18:20]; plateau NW of Pt 200 taken with the bayonet ~20:30 [19:00]; Pt
-  200 itself ~21:00[?] [19:30] (0703-0706). Counter-attacks from 21:15 [19:45] (Bn report 0715), the main one ~22:35 [21:05],
-  hand-to-hand until about midnight; enemy withdrew after 02:00 [00:30] 13 Feb (0717). S41 has the 22 Aus Bde withdrawal ordered
-  ~22:00 and 2/18 moving at 23:00 Malaya: the Japanese counter-attacks at 19:45-~22:30 Malaya are then the Australian rearguard
-  fight before the withdrawal, and "after 02:00 Tokyo" = 00:30 Malaya is the last contact. Candidate S41 `notes`; consider
-  whether `end` 23:00 should note the J last contact at 00:30 13 Feb (Malaya) in `alt_ja`. Priority A.
-- **J force (S41 `att_men`):** III/114i less 11 Coy + regt-gun coy (less 1 pl) + 2/12 Engr Coy (less pls) + 5th Independent
-  AT Coy + part regt signals; officers (3)22; III Bn officers (3)14 (annex 2-4, 0722). III Bn had been through three days of
-  fighting (killed 3+1+2 officers so far) and both its 10 and 12 Coy commanders fell on Pt 200. Men totals faint; a
-  reasonable reading of the cells is a few hundred men. Reinforced in the night by 8 Coy (II Bn) under 114i Ko 63 (0716-0717).
-  Priority B, with the figures marked faint.
-- **C (alt_ja):** at 19:40 [18:10] only snipers and sentries, main body "in barracks to the rear"; at least 200 on Pt 200 when
-  the assault went in; counter-attacks put at 300-400 (10 Coy), ~500 (12 Coy) and 500-600 (Bn report); day total "about 1,000
-  British and Australian with strong artillery", "the tenacity of their counter-attacks unlike anything seen before" (0704,
-  0710, 0714-0715, 0718). Enemy mines on Pt 200 (0712-0713). 214 bodies; PW 4 NCOs, 12 men (0718, 0724). Priority A for the
-  `alt_ja` (J view of the Pt 200 counter-attack), B for the mines (`prep`/`notes`).
-- **Captures (S41 notes):** 69 rifles, 1 mortar, 9 automatic rifles/SMGs, 18[?] LMG, 50 telephones, 2 switchboards, 3
-  searchlights, a generator, a sound locator, 1,000 [coils] of barbed wire, 500 [cans] of heavy oil (0724): a signals/AA/stores
-  area, consistent with the Reformatory/Holland Rd depots.
-- **J losses (S41 `j_losses`):** killed 2 offrs, 10 NCOs, 21 men; wounded (3)4 offrs (narrative 5), 12 NCOs, (3)30 men
-  (0718, 0722). S41 currently has only "'heavy casualties' admitted (kirby1:6816)". Priority A.
-- **Artillery:** III Bn was shelled heavily and accurately on both nights; its own support was the regimental-gun coy (14
-  rounds of Type 41 on 12 Feb) and the battalion gun (54 rounds); the "mountain artillery" opened on the enemy guns only after
-  midnight (0716-0717, 0723). Consistent with S41 `att_arty_note` (only one mountain artillery bn of 18 Div across). Priority B.
-- **Ammunition (12 Feb):** rifle 2,760, LMG 4,430, HMG 3,610, grenades 115, discharger 121, bn gun 54, regt gun 14 (0723).
-
-### Proposed `units/strength_manual.csv` rows (draft; final in chunk 4)
+No battalion-level id exists for III/114i; rows use J_114INF with `unit_raw`.
 
 | unit_id | date | src | action | men | kind | basis | conf | note | unit_raw |
 |---|---|---|---|---|---|---|---|---|---|
-| J_114INF | 1942-02-11 | jacar:C14110616700@0690 | Pt 145 SW of Bukit Timah | | engaged | officers (3)25 incl. attachments; men illegible | l | III Bn only; no battalion id | III/114i + attachments |
-| J_114INF | 1942-02-12 | jacar:C14110616800@0722 | Pt 200 (Reformatory) | | engaged | officers (3)22 incl. attachments; men faint | l | III Bn only; no battalion id | III/114i + attachments |
+| J_114INF | 1942-02-09 | jacar:C14110616500@0627 | Pt 140 | 527 | engaged | annex 2-1: 22 offrs + 17 NCOs + ~488 men | m | III Bn less 11 Coy; men cramped | 歩兵第百十四聯隊第三大隊 |
+| J_114INF | 1942-02-13 | jacar:C14110616900@0735 | Pasir Panjang approach (reserve) | 494 | engaged | annex: 2 offrs (+3), 17 NCOs, 475 men | m | III Bn only, after four days' fighting | 歩兵第百十四聯隊第三大隊 |
+| J_114INF | 1942-02-13 | jacar:C14110616900@0735 | Pasir Panjang approach (reserve) | 540 | engaged | ~7 offrs + 533 men incl. 2/12 Engr and 5 AT Coy | m | battalion group | III/114i + attachments |
+| J_114INF | 1942-02-15 | jacar:C14110617000@0777 | campaign 9-15 Feb, losses | 207 | casualties | annex 2 summary: killed 62, wounded 145 (+11 bracketed) | h | III Bn group; III Bn alone killed 55, wounded 116 | III/114i + attachments |
 
-(The `men` cells are left blank because the men's columns are not reliably legible; a re-read at 300 dpi of the III Bn cells
-of 0690 and 0722 might recover them.)
+The 11 and 12 Feb strength cells (annexes 2-3, 2-4) and the men cells of the summary (annex 2, 0777) are not reliably legible
+and are not proposed.
 
-### Readings settled / still open (chunk 3)
+## Missing unit ids
 
-- **荻野竜馬** belongs to the 5th AT Coy (table 1-4, 0721), not the engineers (0689 reading).
-- **「炎[鐵?]線路」** (0702-0703): probably 鐵線路 (railway); compare 「兩[?]兵[?]線路」 at 0616/0647 and 0679.
-- **Kame 36 time:** the insertion reads 12[?]3[?]0 but the order sets the advance for 11:40 and the attack began 11:35; the
-  insertion is probably 一一[?]〇〇 or similar.
-- **Pt 200 timings:** 0708 reads the first counter-attack at 2[?]1[?]:25, which conflicts with Pt 200 being taken ~21:00 and
-  Kame 40 at 21[?]5[?]0; the Bn report gives 21:15 for the start of the counter-attacks (0715).
-- **Unidentified captured item** 「[コンニテ?]彈」 2,000 rounds (0724).
-- **Missing ids (add to chunk-1 list):** none new; J_23BDE, J_55INF, J_56INF exist.
+- III/114i (battalion level) — not in `units/units.csv`; all rows above use J_114INF.
+- 5th and 12th Independent AT Companies — only the generic J_ATKCOY exists.
+- 75th Air Regiment and 71st Independent Air Company — only J_3AIR / J_1AIRBDE exist.
+- Exist and used: J_114INF, J_18DIV, J_23BDE, J_55INF, J_56INF, J_18MTNART, J_12ENG.
 
-### For the user (chunk 3)
+## For the user
 
-- **S41 end time:** the Japanese record contact on Pt 200 until 00:30 13 Feb (Malaya), after S41's 23:00 end. Options: (a) keep
-  23:00 and put the J time in `alt_ja`; (b) extend `end`. Recommendation: (a), since the later contact may be with units other
-  than 22 Aus Bde (e.g. the Gordons on its left).
-- **Japanese spot heights = British 1:25,000 heights:** 127, 200 etc. match the Commonwealth feature numbers. Should a
-  gazetteer of 18 Div "Pt nnn" be built from the 1:25,000 sheet (punch-list item 2)? Recommendation: yes, it would locate
-  every 114i order.
-
-## Chunk 4 (13-15 Feb, C14110616900): preliminary evidence (to be turned into proposals in chunk 5)
-
-These are notes, not yet checked against the stands.csv rows.
-- **13 Feb (S-day of the Pasir Panjang / Buona Vista front):** 114i attacks with II Bn leading, I Bn second, III Bn in reserve
-  (Ko 64, 1200 Tokyo / 1030 Malaya). By 2000 (1830) the regiment reports the enemy "firmly holding" Pts 220-100-105 and the
-  division "holds and prepares to attack on the 14th" (jacar:C14110616900@0726-0733). III Bn strength in this phase: 2 officers
-  (+3), 17 NCOs and 475 men; with 2/12 Engr and 5 AT Coy about 7 officers and 533 men (@0735). `alt_ja` evidence for a
-  stand on the Alexandra / Pasir Panjang ridge.
-- **14 Feb:** artillery duel in the morning; attack on Pts 225/226 set for 1200 (1030). By 2100 (1930) the first-line battalions
-  have "not yet advanced as planned" (@0736-0743). Japanese report at 1600-1700 Tokyo: the enemy escaping by boat through the
-  Keppel channel (@0740).
-- **15 Feb (Gillman Barracks, Pt 135):** about 200 British and Australian defenders. Commonwealth artillery fired for about
-  2.5 h and held the attack from about 15[20?] to 1700 Tokyo (13[50?]-1530 Malaya). The attack went in at 1700 (1530), reached
-  the barracks hill at 1900 (1730), and the surrender was reported at 1920 (1750). III Bn losses: 0 killed; 1 officer, 1 NCO
-  and 7-8 men wounded. Captures: ~1,500 prisoners (500 fit combatants), 4 HMG, 6 LMG, 1 AT gun, 35 lorries (@0753-0764).
-  Candidate `alt_ja` timing for any 15 Feb stand on the Alexandra sector. Check which C units held Gillman Barracks (possibly
-  1st Bn Middlesex or 2nd Loyals with the Malay Bde; not checked).
+1. **Pt 140 (9 Feb): S34 or S35?** The fight ran 07:50-09:50 Malaya on 9 Feb, ~2 km SE of the 18 Div landing, against troops the
+   J report says had fallen back from the 5 Div front. Options: (a) S34 (inside its time window, 22 Aus Bde beach battalions
+   withdrawing); (b) S35 (Tengah regrouping, starts 07:15). Recommendation: (a), since Pt 140 is near the landing area, far from
+   Tengah, and S34 runs to 10:00.
+2. **S41 end time.** The J record contact on Pt 200 until 00:30 13 Feb, after S41's 23:00 end. Options: (a) keep 23:00 with the J
+   time in `alt_ja`; (b) extend `end`. Recommendation: (a): the later contact may be with units other than 22 Aus Bde.
+3. **S44 and the Gillman Barracks fight.** S44 ends 14:30 15 Feb with 1 Malaya Bde withdrawing to the line Alexandra - Gillman
+   Barracks - Keppel Golf Course (Percival and Prasad, as extracted in `units/_runs/per06.jsonl`, `pra08.jsonl`). III/114i's
+   attack on Gillman Barracks (15:30-17:50) is therefore against that fall-back line. Options: (a) keep S44 as is and record the
+   fight in `alt_ja`; (b) a new stand "Gillman Barracks" (priority C) with: axis singapore; place Gillman Barracks / Pt 135,
+   Alexandra Rd; start 1942-02-15T13:50, end 1942-02-15T17:50; def_units C_1MALAYABDE (battalion not identified, see 4);
+   def_men ~200 (J est.); att_units J_18DIV;J_114INF; att_men ~540; night n; outcome: cease-fire (the user decides);
+   j_losses 0 killed, ~10 wounded; c_losses ~1,500 PW (most non-combatants). Recommendation: (a), the fight is short and ends in
+   the surrender.
+4. **Who held Gillman Barracks?** Not established in the repo. The J say "British and Australian, ~200"; 2 Loyals (S44, ~130
+   fighting men) is the likely British unit, and the ~1,500 prisoners, only ~500 fit, point to the barracks hospital. The
+   Australian element is unexplained (stragglers or 2/4 MG detachment?). Recommendation: check Kirby/Percival on 1 Malaya Bde
+   dispositions on 15 Feb before naming a unit.
+5. **Bodies counted into `c_losses`?** The J counts (82, 218, 102, 214, 13) are battalion-front counts and may include men shot
+   after surrender (0644). Recommendation: `alt_ja` only, never `c_losses`.
+6. **18 Div spot heights.** "Pt nnn" in 114i orders are the British 1:25,000 heights (127, 200 ...). Recommendation: build a
+   gazetteer of them from the 1:25,000 sheet (punch-list item 2); it would place every 114i order.

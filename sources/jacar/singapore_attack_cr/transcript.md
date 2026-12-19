@@ -4479,3 +4479,286 @@ Situation of both sides after the fighting. Mistakes and errors in this operatio
   The enemy tends to fight a counter-attacking defence. In the dusk attack on tri. pt 200 [12 Feb], careful reconnaissance
   beforehand did not show a large enemy force; after we took the height, [the enemy] massed closely at various points S of
   Pt 200 and ...
+
+## C14110617000 p.7, frame 0771: lessons (cont.): the enemy (end); (4) countering enemy artillery
+
+（前頁ヨリ續ク）
+アリシ敵ハ大部隊逐次吾ヲ包圍シ濃密ナル火力
+ヲ我ニ集中セシカ如キ之ナリ
+之カ對策トシテハ要點占領ニ當リテハ機ヲ失
+セス逆襲阻止又ハ要點制壓ノ火力ヲ予メ準備
+シアルヲ要ス
+（四）敵砲兵射撃ニ對スル對策
+　工事ヲ施スコトハ作[戰?]要[務令]並ニ歩操ニ強調セラレ
+　シ所ナルモ身ヲ以テ體驗セサルニ於テハ之ヲ
+　勵行セサリシ愚ヲ演セリ
+　尚殲滅的砲兵射撃タリト雖モ立姿高ク各箇掩
+　體ヲ據リ之ニ待避セハ極メテ輕微ナル損害ニ
+　止ルノミ
+　之カ爲一兵ト雖モ工具ヲ裝備セシムルハ必須
+　ノ對策トス
+（頁番號 21[6?]；frame 0771）
+
+      (continued from 0770: "... after we took the height, [the enemy] massed closely at various points S of Pt 200 and,)
+      in large bodies, successively enveloped us and concentrated dense fire on us." That is the example.
+      As a counter: when a key point is taken, fire to stop counter-attacks or to neutralise the key point must be prepared
+      in advance, without losing the moment.
+  (4) Countering enemy artillery fire.
+      Digging in is stressed in the Field Service Regulations (作[戰?]要[務令]) and the Infantry Manual (歩操 = 歩兵操典),
+      but until men have experienced [shellfire] in their own bodies they do not do it, and we committed that folly.
+      Even under annihilating artillery fire, if each man digs a standing-depth (立姿高ク) individual pit and takes cover in it,
+      losses are kept extremely light.
+      To this end it is an essential measure that every single soldier be equipped with an entrenching tool.
+
+## C14110617000 p.8, frame 0772: lessons (cont.): (5) night fighting; 2. Equipment (heading)
+
+（五）夜間戰鬪
+（1）敵ノ火力重視並ニ火力依存主義ハ夜間戰鬪
+　ニ於テモ遺憾ナク發揮サレ且相當ノ效果ア
+　リシヲ認メサルヲ得ス
+　即チ敵ニ近接シ又[?]接近セル際自動短銃ノ掃
+　射ハ[猛烈?]ニシテ接近セル我部隊ニ大ナル損害
+　ヲ與ヘリ
+　損害ヲ輕減スルノ爲夜襲隊形火力ノ運用ニ工夫ヲ
+　要スヘキヲ痛感セリ
+（2）敵砲兵ノ要點ニ對スル阻止射撃ハ亦[?]適時適切
+　ニ行ハレタル感アリ之ハ敵性住民ノ各種手
+　段ヲ以テスル連絡ニ據ルモノト判斷サレ之
+　等ニ對シ特別ノ注意ヲ要スルモノト認ム
+二　裝備
+（頁番號 217；frame 0772）
+
+  (5) Night fighting.
+      (1) We must admit that the enemy's emphasis on and reliance upon firepower was displayed to the full at night too, and
+          to considerable effect. When we closed with the enemy, or [he] approached, the sweeping fire of his sub-machine guns
+          was [heavy?] and caused great losses to our closing units.
+          We felt keenly that the night-attack formation and the use of fire must be worked out to reduce losses.
+      (2) The enemy artillery's interdiction fire on key points also seemed timely and apt. This is judged to rest on
+          communication by hostile inhabitants by various means; special attention to these is needed.
+2. Equipment
+
+## C14110617000 p.9, frame 0773: equipment: (1) weapons: mortars, SMGs, grenades
+
+（一）兵器
+　特ニ裝備スヘキヲ要スルモノト認メラレタル
+　モノ左ノ如シ但シ本兵器ハ昭南島ノ如キ特殊地
+　形ニ於テ必要ト認メラルルモノアルヲ顧慮ス
+　ルヲ要ス
+（1）迫撃砲
+　大隊毎ニ概ネ二―四門ヲ適當トス之カ爲大隊
+　砲ハ必要ニ應シ迫撃砲ニ改裝シ得ルカ如キ構
+　造ナラハ可ナリ
+（2）自動短銃[又?]ハ自動小銃ヲ擲彈筒分隊ニ兩樣
+　裝備セシムルハ一案ナラン
+　尚自動小銃ハ狙撃手ニ携行セシムル如クス
+（3）手擲彈
+　携行量ヲ增加セシムルト共ニ其ノ構造ハ飛
+（頁番號 21[8?]；frame 0773）
+
+  (1) Weapons.
+      Those judged to need issuing in particular are as follows. It must be borne in mind that some of these were judged
+      necessary for special terrain such as Syonan island.
+      (1) Mortars. About 2-4 per battalion is right. For this, it would do if the battalion gun were so built that it could
+          be converted to a mortar when needed.
+      (2) One idea is to give the grenade-discharger squads both [kinds]: sub-machine guns [or] automatic rifles. Further,
+          automatic rifles should be carried by the snipers.
+      (3) Hand grenades. The quantity carried should be increased and their design [improved by a leap; cont.] ...
+
+## C14110617000 p.10, frame 0774: equipment (cont.): grenades; insulated wire; entrenching tools; leather gear
+
+　躍的ニ改造スルノ要アリ
+　英軍支那軍ノ手榴彈遙カニ優秀ナリト認ム
+（4）被覆線
+　友軍使用ノ被覆[線]ハ脆弱ナリ英軍ノハ優秀ナ
+　ル護謨被覆ニシテ「ペンチ」ニテ五、六度捩[?]ラサ
+　レハ護謨ハ切斷サレス
+　國軍ニ於テモ全部ゴム被覆トセハ斷線ノ度
+　合減ツス[減少ス?]ヘシ
+（5）土工具ノ增加
+　土工具ハ第三類兵器ノ程度ニテ可ナリ簡單
+　輕量ナルモノヲ全員裝備トスルヲ要ス
+　特ニ將來戰ニ於ケル火力益々熾烈トナラント
+　スル時ニ於テ然リ
+（6）革具類
+（頁番號 219；frame 0774）
+
+      ... need to be redesigned by a leap. The British and Chinese armies' hand grenades are judged far superior.
+      (4) Insulated (field-telephone) wire. Our own army's insulation is fragile. The British wire has excellent rubber
+          insulation: unless twisted five or six times with pliers the rubber is not cut. If our army also used fully rubber-
+          insulated wire, line breaks would be fewer.
+      (5) More entrenching tools. Entrenching tools of the class-3 weapon standard will do; a fairly simple, light one must be
+          issued to every man, all the more so when the firepower of future wars is becoming ever fiercer.
+      (6) Leather equipment. (cont.)
+
+## C14110617000 p.11, frame 0775: equipment (cont.): leather gear; (2) clothing; (3) rations
+
+　綿製品ニ依ル代用品ノ方カ實用的ナリ即チ取
+　扱容易ナルト共ニ手入簡單ナルニ依ル
+（[二?]）被服
+（1）背嚢
+　英軍使用ノ背嚢ハ日本軍ニ比シ收容量多ク
+　且背負フニ便ナリ
+　日本軍ノ背嚢ハ遺憾乍前時代ノ遺物タルノ
+　感アリ
+（2）被服ニ使用シアル革具類ハ全部強靭ナル綿
+　製品ニテ可ナリ
+（3）防暑帽
+　折疊式ニ改造スルヲ要ス
+（二[sic; 三?]）糧秣
+（1）パン類ノ携行
+（頁番號 220；frame 0775）
+
+      ... substitutes made of cotton are more practical, since they are easy to handle and simple to maintain.
+  ([2?]) Clothing.
+      (1) Pack. The pack used by the British army holds more than the Japanese one and is easier to carry. The Japanese
+          pack, regrettably, feels like a relic of a past era.
+      (2) The leather fittings used on clothing could all be strong cotton goods.
+      (3) Sun helmet. It must be redesigned to fold.
+  ([3]; numbered (二) in the original) Rations.
+      (1) Carrying bread-type food. (cont.)
+
+## C14110617000 p.12, frame 0776: rations (cont.): emergency ration
+
+　携帶口糧乙ハ最惡ノ狀況トシ食スヘキモノ
+　トシテ保有スヘキ外携帶口糧甲トノ中間ニ
+　位スル餅又[ハ]「パン」類ヲ加工給養ニ供スルヲ適
+　當トスヘシ
+（頁番號 221；frame 0776；下半空白）
+
+      Besides keeping the type-B carried ration (携帶口糧乙) as something to be eaten only in the worst situation, it would be
+      right to provide, as processed rations, rice cakes or bread placed midway between it and the type-A carried ration
+      (携帶口糧甲).
+
+## C14110617000 p.13, frame 0777: annex table 2 (summary), killed and wounded 9-15 Feb
+
+Landscape sheet; the table is on the left half, the right half is blank. Read at 250 dpi. Bracketed figures as in the daily
+annexes (2-1 to 2-7): written in parentheses before the main figure; their meaning is not stated (in the wounded columns they
+are probably the wounded who stayed in the line).
+
+戰鬪詳報　附表第二　第三大隊
+自二月九日至二月十五日　新嘉坡攻略作戰戰鬪死傷表
+
+| 區分＼部隊號 | 第三大隊 | 配屬部隊: 獨立速射砲第十二[?]中隊第一小隊 | 聯隊砲中隊 | 第十八師團工兵第十二聯隊第二中隊 | 獨立速射砲第五中隊 | 聯隊通信ノ一部 | 合計 |
+|---|---|---|---|---|---|---|---|
+| 戰鬪參加人員 將校 | (一四)二二 | 一 | 四 | 九 | 二[一?]四 | | (一四)五〇 |
+| 同 准士官 | | | | | | | |
+| 同 下士官 | (三)(二)[二?]四[?] | 二 | 一七 | 三六 | (三)(一)[一?]四[?] | 六 | (三)(二)九九 |
+| 同 兵 | ([二?])(六)(六[?]) 三[?]三[?]九[?] | (三)二三 | (三)七四 | (八)二六 | (三)(六八[?]) [?] | 四五 | (八)(三)(八) [四?]三三 |
+| 死 將校 | 七 | | | | | | 七 |
+| 死 准士官 | | | | | | | |
+| 死 下士官 | 一五 | | | 三 | | | 一八 |
+| 死 兵 | 三三 | | | 二 | 二 | | 三七 |
+| 傷 將校 | (三)六 | | | 一 | | | (三)七 |
+| 傷 准士官 | | | | | | | |
+| 傷 下士官 | (三)三四 | | | 五 | | | (三)三九 |
+| 傷 兵 | (五)七六 | | | 一〇 | 八 | 五 | (五)九九 |
+| 生死不明 | | | | | | | |
+| 備考 | | | | | | | |
+
+English: Battle report, annex table 2, III Battalion. Killed and wounded, Singapore capture operation, 9-15 Feb [1942].
+- Units: III Bn; attached: 1st Pl, 12th[?] Independent AT Coy; regimental-gun coy; 2nd Coy, 12th Engineer Regt (18 Div);
+  5th Independent AT Coy; part of the regimental signals.
+- **Killed:** officers 7 (all III Bn), NCOs 18 (III Bn 15, engineers 3), men 37 (III Bn 33, engineers 2, 5th AT Coy 2).
+  Total 62.
+- **Wounded:** officers (3)7 (III Bn (3)6, engineers 1), NCOs (3)39 (III Bn (3)34, engineers 5), men (5)99 (III Bn (5)76,
+  engineers 10, 5th AT Coy 8, signals 5). Total 145 (+11 bracketed).
+- Missing: none.
+- **Taking part (strength):** officers (14)50 in all (III Bn (14)22; the 5th AT Coy cell reads 二四 or 一四, and only 14 makes the
+  total 50). NCOs total (3)(2)99; the III Bn and 5th AT Coy cells are cramped (24 + 14 makes the total). Men: the cells are
+  crowded with bracketed figures and do not add up as read (III Bn 三三九[?] = 339[?]; total [四?]三三 = [4?]33); left as read.
+  The killed and wounded columns add up exactly; the strength columns are unreliable.
+
+## C14110617000 p.14, frame 0778: annex table 3 (summary), ammunition expended and weapons lost 9-15 Feb
+
+Landscape sheet; table on the left half. Read at 250 dpi.
+
+戰鬪詳報　附表第三　第三大隊
+自二月九日至二月十五日　新嘉坡攻略作戰兵器彈藥損耗表
+
+消費彈藥 (ammunition expended):
+
+| 區分 | 第三大隊 | 配屬部隊 聯隊砲中隊 | 獨立速射砲第五中隊 | 合計 |
+|---|---|---|---|---|
+| 小銃彈 rifle | 5,839 | | 67 | 5,906 |
+| 輕機彈 LMG | 14,520 | | | 14,520 |
+| 重機彈 HMG | 10,190 | | | 10,190 |
+| 手榴彈 grenades | 226 | 2 | | 228 |
+| 拳銃彈 pistol | 151 | 5 | | 156 |
+| 八九式榴彈 Type 89 discharger HE | 324 | | | 324 |
+| 九二式步兵砲榴彈 Type 92 bn gun HE | 117 | | | 117 |
+| 發射發煙筒 projected smoke candles | 8 | | | 8 |
+| 信號彈 signal cartridges | 1 | | | 1 |
+| 四一式山砲榴彈 Type 41 (regt gun) HE | | 3[9?] | | 39 |
+| 榴彈 HE (AT gun) | | | 5 | 5 |
+| 徹甲彈 AP | | | 12 | 12 |
+
+損耗兵器 (weapons lost), III Bn: ◎九二式步兵砲 1, ◎同彈藥函 2, ◎三八式步兵銃 24, ◎三〇式銃劍 8, ◎同帶革 2, ◎同劍差 2,
+◎十一年式輕機關銃 3, ◎十一年式輕機關銃々身 1, ◎十一年式輕機彈函[?] 4, ◎擲彈筒 1, ◎發煙筒 2, ◎[九三?]式[眼鏡?][?] 1.
+Regimental-gun coy: ◎小圓匙 2.
+
+備考: ◎小銃彈ノ一部ハ輕機彈トシテ射耗セリ　◎損失兵器ハ敵砲彈及空爆ニ依ル破壞若シクハ爆死ニ依リ原形ヲトドメザルニ至ルモノ
+
+English: Battle report, annex table 3, III Battalion. Weapons and ammunition expended, 9-15 Feb. Rifle 5,906 (III Bn 5,839, 5th AT
+Coy 67), LMG 14,520, HMG 10,190, grenades 228, pistol 156, discharger HE 324, bn gun HE 117, smoke candles 8, signal 1, regimental
+gun HE 39, AT gun HE 5 and AP 12. Weapons lost (III Bn): 1 Type 92 bn gun and 2 ammunition boxes, 24 rifles, 8 bayonets with 2
+belts and 2 frogs, 3 Type 11 LMGs, 1 LMG barrel, 4 LMG magazine boxes[?], 1 grenade discharger, 2 smoke candles, 1 Type
+[93?] [binoculars?]; regt-gun coy 2 small shovels. Remarks: some rifle ammunition was fired in the LMGs. The weapons lost were
+destroyed by enemy shells and air bombs, or wrecked beyond recognition when their men were killed by blast.
+Check against the daily tables: LMG 665 + 6,025 + 1,970 + 4,430 + 1,430 = 14,520 and HMG 2,340 + 1,860 + 1,200 + 3,610 + 1,150 =
+10,160 (30 short of 10,190: one daily HMG figure is probably misread by 30); the summary confirms the daily tables.
+
+## C14110617000 p.15, frame 0779: annex table 4 (summary), captures 9-15 Feb
+
+Landscape sheet; table on the left half. Read at 250 dpi.
+
+戰鬪詳報　附表第四　第三大隊
+自二月九日至二月一五日　新嘉坡攻略作戰鹵獲表
+
+| 種類 | 區分 | 第三大隊 |
+|---|---|---|
+| 俘虜 | 將校 | 52 |
+| | 下士官 | 211 |
+| | 兵 | 1,314 |
+| 戰利品 兵器 | 重機 | 2[2?] |
+| | 重機脚 | 1 |
+| | 輕機 | 38 |
+| | 高射砲 | 4 |
+| | 迫撃砲 | 3 |
+| | 小銃 | 185 |
+| | 自動小銃 | 14 |
+| | 拳銃 | 6 |
+| | 對戰車砲 | 1 |
+| 彈藥 | 小銃彈 | 27,500 |
+| | 手榴彈 | 201 |
+| | 輕機彈 | 2,250 |
+| | 重機彈 | 2,720 |
+| | 迫撃砲彈 | 11 |
+| | 火砲彈 | 600 |
+| | 拳銃彈 | 500 |
+| | 「[テ?]コ[?]エ[?]」彈 | 2,000 |
+| | 自動小銃彈 | 5,000 |
+| | 高射砲彈 | 2,400 |
+| 其ノ他 | 裝甲車 | 8 |
+| | 自動車 | 95 |
+| | 照空燈 | 5 |
+| | 照空燈搭[?]載車 | 1 |
+| | 無線機 | 1 |
+| | オートバイ | 17 |
+| | 聽音機 | 2 |
+| | 電話機 | 50 |
+| | 交換機 | 2 |
+| | 發電機 | 1 |
+| | 有刺鐵線 | 100卷 |
+| | 重油 | 500罐 |
+| | 馬 | 8 |
+| | 醫療材料 | 多數 |
+
+備考: ◎陣地構築材料多數
+
+English: Battle report, annex table 4, III Battalion. Captures, Singapore capture operation, 9-15 Feb. Prisoners: 52 officers,
+211 NCOs, 1,314 men (1,577). Weapons: HMG 2[2?], HMG tripod 1, LMG 38, AA guns 4, mortars 3, rifles 185, automatic rifles/SMGs 14,
+pistols 6, AT gun 1. Ammunition: rifle 27,500, grenades 201, LMG 2,250, HMG 2,720, mortar 11, artillery shells 600, pistol 500,
+"[?]" rounds 2,000 (the unidentified item of the 12 Feb table, 0724), automatic-rifle 5,000, AA 2,400. Other: armoured vehicles
+(carriers) 8, motor vehicles 95, searchlights 5, searchlight vehicle 1, wireless set 1, motorcycles 17, sound locators 2,
+telephones 50, switchboards 2, generator 1, barbed wire 100 coils, heavy oil 500 cans, horses 8, medical stores many. Remarks:
+much position-building material.

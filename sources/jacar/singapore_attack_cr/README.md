@@ -46,7 +46,7 @@
   prisoners and captures.
 - `orders.csv`: 24 orders (114i Ko 35, 41, 45, 48, 52, Ko 53-56; Kame 15, 16, 21, 23-34).
 - `strength.csv`: III/114i strength taking part from the annex 2 tables (9 Feb read; 10 Feb illegible).
-- `STANDS_NOTES.md`, `LEDGER_NOTES.md`: started with preliminary notes; to be completed by the last chunk.
+- `STANDS_NOTES.md`: final stand proposals (S34, S35, S37, S38, S39, S40, S41, S44), strength rows, missing ids, "For the user". `LEDGER_NOTES.md`: final rule-ledger and logistics-evidence proposals (ammunition per battalion-day, counter-attacks, night attacks, artillery, mortars, rubber navigation).
 
 ## Legibility and conventions
 
@@ -224,39 +224,45 @@ Parts 2-3 also assess the enemy's quality and tactics, the weather, terrain and 
   "西南[?]約三粁"); "△一[三?]五" in Ko 66 (0737); time of Kame 47 and of III Bn's departure (0751); deployment time
   "一五[?]二〇[?]" (0753); the place 「ダイビ[?]ビ[?]ン」 (0766); the men cells of tables 2-6 and 2-7.
 
+## (f) Findings from chunk 5 (lessons and summary annexes, C14110617000 pp.7-15)
+
+- **The enemy and the counter-attack (0770-0771):** after the dusk capture of Pt 200 the enemy massed S of it, enveloped the captors
+  and concentrated dense fire on them. The battalion's remedy: have fire ready to stop counter-attacks before the point is taken.
+- **Shellfire (0771, 0774):** digging in was in the manuals but was not done until the men had been under fire; a standing-depth
+  individual pit kept losses "extremely light" even under annihilating fire, so every man needs a light entrenching tool.
+- **Night fighting (0772):** C fire-reliance "was displayed to the full at night too"; SMG sweeping fire at close quarters caused
+  great losses to the closing J units. C interdiction fire on key points was "timely and apt", which the J put down to hostile
+  inhabitants signalling.
+- **Equipment wanted (0773-0776):** 2-4 mortars per battalion (the bn gun convertible to a mortar); SMGs or automatic rifles in the
+  discharger squads and for snipers; better grenades (British and Chinese ones "far superior"); rubber-insulated field wire like
+  the British; cotton instead of leather; a pack like the British one (the J pack "a relic of a past era"); a folding sun helmet;
+  a processed ration (rice cake or bread) between carried rations A and B.
+- **Summary annex 2, casualties 9-15 Feb (0777):** battalion group killed 62 (7 offrs, 18 NCOs, 37 men), wounded 145 (+11
+  bracketed) ((3)7 offrs, (3)39 NCOs, (5)99 men); III Bn alone killed 55, wounded 116. No missing. The killed and wounded columns
+  add up; the strength cells are crowded with bracketed figures and do not add up (officers (14)50 in all, III Bn (14)22).
+- **Summary annex 3, ammunition and weapons lost 9-15 Feb (0778):** rifle 5,906, LMG 14,520, HMG 10,190, grenades 228, pistol 156,
+  discharger 324, bn gun 117, regt gun 39, AT 5 HE + 12 AP, smoke 8. The LMG, rifle and bn-gun totals equal the sums of the daily
+  tables. Weapons lost: 1 bn gun, 24 rifles, 3 LMG, 1 discharger and fittings, all to shells and air bombs.
+- **Summary annex 4, captures 9-15 Feb (0779):** 1,577 PW (52 offrs, 211 NCOs, 1,314 men); 38 LMG, 2[2?] HMG, 185 rifles, 14 SMG,
+  4 AA guns, 3 mortars, 1 AT gun; 95 motor vehicles, 8 carriers, 17 motorcycles, 5 searchlights, 2 sound locators, 50 telephones;
+  27,500 rifle, 5,000 automatic-rifle and 2,400 AA rounds.
+- **Uncertain readings in this chunk:** 「作[戰?]要」 (= 作戰要務令, 0771); 「[猛烈?]」 (0772); the item numbers (二)/(三) of
+  被服 and 糧秣 (0775, the original repeats (二)); the 12th[?] Independent AT Coy platoon and all the men's strength cells of
+  annex 2 (0777); the HMG figure 2[2?] and the 「[テ?]コ[?]エ[?]」 rounds of annex 4 (0779, the unidentified item of 0724); the
+  last lost-weapon item 「[九三?]式[眼鏡?]」 (0778).
+- **Gillman Barracks defender:** not identified in the repo; see STANDS_NOTES "For the user" 3-4.
+
 ## Coverage
 
-- **Transcribed in full:** C14110616200 pp.1-3, C14110616300 p.1, C14110616400 pp.1-44 (frames 0552-0599); C14110616500
-  pp.1-30 (0600-0629); C14110616600 pp.1-38 (0630-0666, plus the unnumbered target sheet p.32); C14110616700 pp.1-26
-  (0667-0692); C14110616800 pp.1-32 (0693-0724); **C14110616900 pp.1-40 (0725-0764)**; **C14110617000 pp.1-6 (0765-0770)**.
-  220 pages in total. Page 0553 is a blank redacted sheet (one line).
+- **Transcribed in full: the whole item.** C14110616200 pp.1-3, C14110616300 p.1, C14110616400 pp.1-44 (frames 0552-0599);
+  C14110616500 pp.1-30 (0600-0629); C14110616600 pp.1-38 (0630-0666, plus the unnumbered target sheet p.32); C14110616700
+  pp.1-26 (0667-0692); C14110616800 pp.1-32 (0693-0724); C14110616900 pp.1-40 (0725-0764); C14110617000 pp.1-15 (0765-0779).
+  229 pages. Page 0553 is a blank redacted sheet (one line). Pages 0777-0779 are landscape sheets with the table on the left half
+  and the right half blank.
 - **Partly legible:** annex table 2-2 (0664), where a dark gutter band hides most of the strength rows. The men's strength cells
-  of tables 2-3 (0690), 2-4 (0722), 2-6 (0747) and 2-7 (0762) are faint and marked `[?]`. In 617000 pp.3-6 (0767-0770) the
-  hand is smaller and fainter; a few words are marked `[?]` or `[illeg]`.
-- **Not reached:** C14110617000 pp.7-15 (frames 0771-0779): lessons (cont.) and three annex tables. Their page_map rows are still
-  typed from the contact sheet.
-
-## Progress (for continuation)
-
-- **Last done:** C14110617000 p.6 (frame 0770). C14110616900 is complete (transcript, page_map, events/forces/results/orders/
-  strength rows, README (e)). C14110617000 pp.1-6 are transcribed and their page_map rows refined. There are no CSV rows for the
-  lessons yet; they belong in LEDGER_NOTES.
-- **Next (chunk 5):** (1) transcribe C14110617000 pp.7-15 (frames 0771-0779). 0771 continues the "enemy" lesson in mid-sentence
-  ("...密集集結シ"); pp.13-15 are annex tables, probably summary tables for 1-15 Feb. Refine their page_map rows and add results/
-  strength rows for the summary tables. (2) Turn the preliminary STANDS_NOTES.md into final proposals in the house format for
-  stands S34/S35, S37, S38, S39, S40, S41 and S44 (`field: current -> proposed`, priority A/B/C, "For the user" section). Read the
-  stand rows with a short python script and compare with div5_cr_singapore, singapore_summary and awm52 2-18Bn, 2-20Bn, 2-19Bn
-  and 22bde. (3) Write LEDGER_NOTES.md in full: ammunition per battalion-day from annex tables 3-1 to 3-5, night and dusk
-  attacks, the counter-attack pattern, artillery (the 15 Feb Commonwealth shelling of ~2.5 h; the Japanese 0830-1000
-  programme) and the lessons on 0767-0771. (4) Finalise this Coverage section and remove this Progress section.
-- **What a fresh agent must know:**
-  - **Workflow:** scratch `/tmp/claude-0/s/046771463014/scratchpad/work/sgatk4/` holds 100-dpi renders of both refs (`a/p-NN.png`
-    = 616900, `b/p-NN.png` = 617000) and `prep4.sh <dir> <out> n1 n2 n3` (three pages in a row). Pages 0734, 0735, 0746, 0747 and
-    0761-0764 are landscape spreads with the content on one half: crop them at 150-250 dpi. Annex-table titles run down the
-    right-hand column.
-  - **Annex numbering for 13-15 Feb:** 1-5 (officers, 15 Feb), 2-5 (casualties 13-15 Feb), 2-6 (14 Feb), 2-7 (15 Feb), 3-5
-    (ammunition, 15 Feb), 4-5 (captures, 15 Feb). There is no 3-x or 4-x table for 13-14 Feb.
-  - **Names:** battalion orders Kame Nos. 42-48 in this chunk; regimental orders 114i Ko Nos. 64-71. From 14 Feb evening 114i is
-    the 18th Division's Right Wing (55i Left Wing); on 13 Feb it was the Left Wing (56i Right Wing). Place names: 「タイガビール」會社
-    = Tiger brewery, Alexandra Rd; 「ギルマン」兵舍 = Gillman Barracks (Pt 135); 「ダングリンハルト」 = Tanglin Halt;
-    「パッセルパンジョング」 = Pasir Panjang; 「バッテリナンバー」四 = "Battery No. 4"; 「バツアナム」 = Batu Anam.
+  of tables 2-3 (0690), 2-4 (0722), 2-6 (0747), 2-7 (0762) and the summary table 2 (0777) are faint or crowded and marked `[?]`.
+  In 617000 pp.3-8 (0767-0772) the hand is smaller and fainter; a few words are marked `[?]` or `[illeg]`.
+- **Not reached:** nothing.
+- **Outputs:** page_map.csv (all 229 pages), transcript.md, events/forces/orders/results/strength CSVs, STANDS_NOTES.md (final
+  proposals for S34, S35, S37, S38, S39, S40, S41, S44), LEDGER_NOTES.md (final). The lessons (0767-0776) have no CSV rows; they
+  are in LEDGER_NOTES and section (f).
