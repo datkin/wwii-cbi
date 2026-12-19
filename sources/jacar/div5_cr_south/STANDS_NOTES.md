@@ -1,5 +1,7 @@
 # Proposed changes to `analysis/stands/stands.csv` from the 5th Division Southern Malaya combat report (JACAR C14110572800 to C14110574000)
 
+**Status: APPLIED 2026-12-19** to `analysis/stands/stands.csv` and `units/strength_manual.csv` (v0.28); see `analysis/stands/CHANGELOG_jacar_div5_cr_south.md`. Applied with changes: S52 `att_units` J_9BDE;J_11INF (the railway force was the Kawamura/ex-Watanabe echelon, 11 Inf; Okabe/41 Inf joined only at Kluang), J_SUGIURA used for 21 Bde (no J_21BDE added), C_4ATKAUS not added to S24, several frame and time corrections (S23 0843, S33 0962, S46 bridges, S52 0908); loss rows written as `annotate` notes on the 1941-12-08 rows; S51 gains the MS 102 fuse-cutting match; no new stand. The text below is the proposal as written.
+
 These are proposals only. `stands.csv`, `units/` and `docs/` have **not** been edited.
 
 - **Citations:** `jacar:<ref>@<frame>`.
