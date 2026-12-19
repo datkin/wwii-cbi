@@ -1,0 +1,50 @@
+date,time_local,unit,activity,from_place,to_place,distance_mi,vehicles,tons,gallons,troops_lifted,commodity,duration_h,losses,detail,page,conf
+1941-11-30,0815,8 Div Amn Sub Park,vehicle_issue,Johore Bahru BOD,Kuba Park Malacca,,26,,,,vehicles,,,Lt Stewart + 52 ORs collect 26 vehicles on loan from BOD (taken over 28-30 Nov),dec-8,high
+1941-12-01/1941-12-03,,8 Div Amn Sub Park A Sec,troop_lift,Jasin,Rubber Camp Kluang,,,,,,8 Div Mob Laundry & FD Unit,,,"Movement Order QD129/1/903; A Sec with B Sec det; convoy out 0700 2 Dec, back 1900 3 Dec",dec-62;98,high
+1941-12-02,0900,8 Div Amn Sub Park,detachment,,No.1 (or No.2) Coy AASC,,,,,,drivers,,,"69 ORs detached before hostilities; diary dec-p62 says No2 AASC Coy, supplement p98 and returns dec-p189 say No.1 Coy; one driver per vehicle thereafter",dec-62;98;dec-189,high
+1941-12-06,1945,8 Div Amn Sub Park,vehicle_issue,Johore Bahru (VRP),Kuba Park,,7,,,,technical vehicles,,,Potter brings 7 new technical vehicles from JB (10 to be taken over from VRP),dec-63,high
+1941-12-07,,8 Div Amn Sub Park,ammo_lift,Malacca,Segamat,,3,,,,ammunition,,,3 vehicles under Sgt Kassulke take ammunition to Segamat,dec-63,high
+1941-12-06/1941-12-08,1830,8 Div Amn Sub Park B Sec,troop_lift,Segamat,Kluang then Kahang,,27,,,,2/29 Bn,12.5,,"27 vehicles to 29 Bn (dec-p63); supplement: 1730 7 Dec - 0600 8 Dec Segamat-Kluang, same day to Kahang; 21 vehicles then left with 2/29 for 10 days",dec-63;98,med
+1941-12-06/1941-12-07,1830,8 Div Amn Sub Park A Sec,troop_lift,Jasin,34 MP Kota Tinggi-Mersing Rd,,21,,,,2/26 Bn,,,21 vehicles to 26 Bn under Stewart,dec-63;98,high
+1941-12-07,0600,8 Div Amn Sub Park,unit_move,Kuba Park Malacca,"Jalan Larkin, Johore Bahru",,,,,,unit,8.5,,late start through heavy rain and bogging; in No.1 AASC camp 1430,dec-64,high
+1941-12-08/1941-12-18,,8 Div Amn Sub Park A Sec,ammo_lift,Johore Bahru,Mersing; Tampin,,,,,,ammunition,,,"""ten days"" on Mersing-JB Rd and to Tampin carrying amn; hopelessly undermanned; continuous blackout driving; then ordered to bivouac at Kahang for rest",98,med
+1941-12-16,1000,8 Div Amn Sub Park,unit_move,Jalan Larkin JB,Kahang,,,,,,unit,5,,relieve 2/2 Res MT Coy; 14 personnel and 16 vehicles incl U/S left at Jalan Larkin under 2/2 Res MT,dec-65;dec-66,high
+1941-12-17,0700,8 Div Amn Sub Park,detachment,Kahang,2/29 Bn,,12,,,,vehicles + 20 ORs,,,transport duties until further notice; 19 Dec 27 Bde transport demand could not be met,dec-66,high
+1941-12-22,0600,8 Div Amn Sub Park,troop_lift,Kahang,2/29 Bn new position,,21,,,,2/29 Bn,15,,"convoy under Stewart, move 0700-2100; 21 vehicles left with 2/29 Bn",dec-67,high
+1942-01-08,0700,8 Div Amn Sub Park,vehicle_exchange,Kahang,B.O.D.,,5,,,,vehicles,,,"5 loan vehicles returned; received 2x3-ton, 2x30-cwt, 2x1-ton ex VRP in exchange; 10 vehicles carrying salvage left",42,high
+1942-01-09,,8 Div Amn Sub Park A Sec,troop_lift,Jemaluang,Jementah,,,,,,2/26 Bn,,,App II date; supplement: after Stewart's Senai det,108;98,med
+1942-01-09,,8 Div Amn Sub Park B Sec,troop_lift,Kahang (via Kluang),Tenang,,21,,,,2/29 Bn,,,"App II 9 Jan; recon 1 has Evans at Tenang 12 Jan, unit move 13 Jan",108;42;43,med
+1942-01-13,0700,8 Div Amn Sub Park,organisation,Kahang,Tenang,,60,,,,3-ton lorries,7,,"unit divided at Tenang into A Sec 34 x 3-ton and B Sec 26 x 3-ton; extra drivers from 2/2 Res MT Coy; App II: A Sec = 15 impressed vehicles + 2/2 Res MT drivers to 34, B Sec 26 (9 Jan); capacity 180 t nominal",43;108,med
+1942-01-13,,8 Div Amn Sub Park,recovery,Tenang,Segamat; Bukit Sipit,,2,,,,recovery lorries,,,"two recovery lorries, 4 men each",108;98,med
+1942-01-14,,8 Div Amn Sub Park,ammo_lift,Admin HQ,45 Ind Bde,,2,,,,explosives,,,"2 x 3-ton to Maj Lock, Admin HQ",43,high
+1942-01-14/1942-01-16,,8 Div Amn Sub Park,ammo_draw,camp,J.M.F. Barracks,,18,,,,ammunition,,,"Smith O.C. convoy of 18 (App II: 6 then 12 more, 14 Jan; recon 1: 16 Jan); 54 t nominal",44;109,med
+1942-01-15,,8 Div Amn Sub Park A Sec,ammo_lift,Yong Peng,Muar,,,,,,ammunition; aircraft petrol back,,,Sgt Kassulke convoy delivered amn to front line and salvaged aircraft spirit under rifle and MG fire; 45 Ind Bde 1st and 2nd line,43;98;109,high
+1942-01-15,,8 Div Amn Sub Park B Sec,loss,,near Ayer Hitam,,1,,,,,,1 x 3-ton Bedford lost,,43,high
+1942-01-14/1942-01-20,,8 Div Amn Sub Park B Sec,ammo_lift,Bukit Siput (Sipit),Socfin; Menkibol (Mengkibol) Est,,21,,,,ammunition,,,dump backloading under Adv HQ AIF; 21 vehicles on 18 Jan (63 t nominal per lift); also cleared supply trains Labis and Segamat to Bukit Sipit,44;108;109;98,high
+1942-01-18,,8 Div Amn Sub Park B Sec,stores_lift,,Rengam,,4,,,,engineer stores,,,,44,high
+1942-01-19,,8 Div Amn Sub Park B Sec,air_attack,Bukit Siput,Socfin,,,,,,,,slight damage to vehicles; 1 slight cut,"returning vehicles bombed and machine-gunned; App II ""no casualties""",44;109,high
+1942-01-20/1942-01-22,,8 Div Amn Sub Park B Sec,troop_lift,Socfin area,Rengam,,,,,,personnel and supplies,,,"last ASC section north of Yong Peng, 2 days without supplies; Potter warned he might have to destroy vehicles",45;109;98,med
+1942-01-21,,8 Div Amn Sub Park B Sec,ammo_lift,,Bekok railway siding,,,,,,ammunition,,,"""day and night"" (App II); recon 1: all B Sec vehicles moved supplies to Bekok and Rengam",45;109,med
+1942-01-21,0300,8 Div Amn Sub Park HQ+A Sec,unit_move,Yong Peng / Paloh Rd,Coronation Estate then 24/25 MP Sedenak,,,,,,unit,10,1 x 30-cwt CVT lost near Ayer Hitam,"recon 1: 0400-0500 Yong Peng-Coronation, 1000-1300 to 25 MP JB-Kluang Rd; App II: 0300 from Paloh Rd, 1000 to 24 Mile Peg Sedenak",45;109,med
+1942-01-22,,8 Div Amn Sub Park B Sec,ammo_lift,Menkibol,B.O.D. (JB),,12,,,,ammunition,,,"loaded 22 Jan, left for BOD 23 Jan; 36 t nominal",45;46,high
+1942-01-23,,8 Div Amn Sub Park B Sec,fuel_lift,Kluang aerodrome,Kluang railway station,,,,,,petrol,,,,46;98,high
+1942-01-24,,8 Div Amn Sub Park B Sec,fuel_lift,,Bukit Timah,,8,,,,petrol,,,,46,high
+1942-01-24,1900,8 Div Amn Sub Park A Sec,ammo_point,Johore Bahru,Fraser Estate then 22/24 MP Sedenak,24,24,,,,ammunition,,,"Stewart establishes Amn Point; recon 1: 21 vehicles to 22 MP JB-Kluang Rd, +8 from B Sec 25 Jan; App I/II: 24 vehicles, Fraser Est unsuitable, 24 Mile Peg for 5 days; ""most advanced AASC unit""; 72 t nominal",46;109;99,med
+1942-01-24,,8 Div Amn Sub Park,driver_state,,,,34,,,,,,,operating section 40 drivers for 34 lorries; 15 lorries idle for lack of drivers; men exhausted; refused further one-driver runs without written orders,99,high
+1942-01-25/1942-01-27,,8 Div Amn Sub Park,detachment_return,No.1 and No.2 Coys AASC,unit,,,,,,drivers,,,"recon 1: 53+3 (25), 5+2 (26), 7 (27) = 70; App II: 56, 7, 4 = 67; 13 2/2 Res MT drivers returned 27 Jan 1600",46;47;109;110,high
+1942-01-25/1942-01-27,,8 Div Amn Sub Park A Sec,air_attack,,22 MP JB-Kluang Rd,,,,,,,,,"bombed 25 and 27 Jan, bombs near troops, no losses stated",46;47,high
+1942-01-28,,8 Div Amn Sub Park B Sec,vehicle_return,,V.R.P.,,1,,,,vehicle U/S,,,,47,high
+1942-01-28/1942-01-30,,8 Div Amn Sub Park,unit_move,Johore Bahru,"Singapore, C.C.K. Rd",,,,,,unit,,,harbour set up 27/28 Jan (Evans + 6 men); workshops 28/29; HQ and balance 29/30; A Sec via 13 MP 30 Jan,47;110;99,med
+1942-02-02,,8 Div Amn Sub Park,vehicle_return,,Malaya Command,,,,,,impressed vehicles,,,all impressed vehicles returned; 3 platoons offered for infantry,263,high
+1942-02-03,,8 Div Amn Sub Park,vehicle_exchange,Malaya Command,No.1 and No.2 Coys AASC,,,,,,30-cwt vehicles,,,loan vehicles returned and replaced by 30-cwt from No.1 and No.2 Coys; role 3rd-line ammunition,263,high
+1942-02-04/1942-02-06,,8 Div Amn Sub Park,ammo_lift,C.C.K. Rd,44 Ind Bde,,,,,,ammunition,,,,263,high
+1942-02-07,,8 Div Amn Sub Park A Sec,detachment,C.C.K. Rd,"Jurong Rd (No.3 Coy AASC, Capt Mull)",,,,,,,,,,263;99,high
+1942-02-08,,8 Div Amn Sub Park A Sec,shelling,,Jurong Rd,,4,,,,,6,"3 lorries, 1 van lost; 2 wounded + Lt Smith hit; 1 Indian killed, 1 broken leg","shelled 6 hours, area with 44 Ind Bde",263;99;90,high
+1942-02-08,,8 Div Amn Sub Park B Sec,air_attack,,Nee Soon Rd,,3,,,,troops,,3 vehicles out of action; drivers unhurt,,70;99,high
+1942-02-09,,8 Div Amn Sub Park HQ+B Sec,air_attack,,C.C.K. Rd,,4,,,,,,,harbour MG'd and bombed after all but 4 vehicles moved to Jurong Rd,70;99,high
+1942-02-09,1900,8 Div Amn Sub Park,demolition,,Jurong Rd,,10,,,,vehicles,,10 vehicles sabotaged by engineers,HQ+B to Botanical Gdns; A to Bukit Timah Rd near RASC supply store,70;99,high
+1942-02-10/1942-02-12,,8 Div Amn Sub Park A Sec,ammo_lift,,field batteries,,,,,,ammunition,,,via Scott Rd then Geylang Rd; B Sec troop carrying,70;99,high
+1942-02-12,,8 Div Amn Sub Park,organisation,,Geylang Rd,,,,,,,,,CAASC: Sub Park ceases to function from this date,70,high
+1942-02-13,,8 Div Amn Sub Park,demolition,,Geylang-Katong Rd harbour,,,,,,spare/empty AASC vehicles,,all assembled spare AASC vehicles later sabotaged,"Glasgow forms VRP; Potter, Smith, Stewart dets to No.2 Coy AASC (App I: Maj Parry) for amn supply",72;99,high
+1942-02-13/1942-02-15,,8 Div Amn Sub Park Potter det,ammo_lift,,front,,,,,,ammunition,,,continued until cease fire,72;99,high
+1942-02-14,,8 Div Amn Sub Park,reroled_infantry,Chatsworth Rd / Farrer Rd,2/26 and 2/30 Bns,,,,,,,,,"Glasgow, Smith, Stewart, Evans and all spare personnel drafted to infantry reinforcements",72;99,high
