@@ -1,0 +1,27 @@
+side,unit,strength_or_equipment,role,page,conf
+J,25th Army total,27 infantry battalions; 168 guns (excl. infantry and AT guns); 135 tanks; 180 boats,assault on Singapore Island,0923,high
+J,Imperial Guards Division (less 3 Gds Regt at Saigon),+ 1st Indep AT Bn; 14th Tank Regt; 20th Epidemic Prevention and Water Supply Unit,left; feint east of causeway; Pulau Ubin raid; main crossing west of causeway night 9/10,0919;0954,high
+J,Pulau Ubin detachment (Lt-Col Sato),indep AT bn HQ + 1 coy; recce regt; 1 mtn gun coy; 1 eng plt,diversionary landing on Pulau Ubin 00:45 8 Feb,0954,high
+J,Guards infantry group (Maj-Gen Kobayashi),4 Gds Regt + III/3 Gds[?]; left flank guard II/5 Gds (later Col Sawamura),first Guards crossing 21:45 9 Feb,0954;0955,medium
+J,Guards: Kunishi unit / Kunishi Det,battalions Ito; Yoshida; Oka; Hatae (III/5 Gds),Paya Lebar - Kallang axis 13-15 Feb,0958;0959,medium
+J,Guards: Yamamoto Det; Nakajima bn; Hatae Det; Nomura artillery (incl. Arikawa mtn bn; Kimura field bn); tank unit,not stated,Nee Soon; Hill 90; causeway repair; support,0957;0958;0959,medium
+J,5th Division (Matsui),+ 1st and 2nd Indep AT coys; 1st Tank Regt; 14th Indep Mortar Bn; 15th Indep Eng Regt; 5th Indep Eng Coy; 3rd Tank Group engineers; coy 26th Indep Eng Regt; 21st river-crossing coy; 27th bridging coy,centre; crossing west of Malai R. 24:00 8 Feb; Tengah; Bukit Timah; cemetery heights,0920;0921;0953,high
+J,5 Div: Sugiura unit (21st Inf Bde: 21 and 42 Inf),not stated,Bukit Timah road; point 255; received British envoys,0953;0960;0970,high
+J,5 Div: Kawamura unit (9th Inf Bde: 11 and 41 Inf),not stated,Racecourse,0953;0960,high
+J,18th Division less Kawaguchi Det (35 Bde); II/55; 6/114 as printed[?]; 22nd Cav Bn,+ 4/5/6/7/12 Indep AT coys; 21st Field Heavy Arty Bn; 23rd Indep Eng Regt; 21 IMB engineers; 15th river-crossing coy; 22nd bridging coy,right; crossing south of Perpat R. 24:00 8 Feb; Bukit Timah west; Pasir Panjang; Keppel,0921;0922;0955,high
+J,18 Div right wing (Maj-Gen Takumi; 23 Inf Bde),4 infantry bns,first crossing,0955,high
+J,18 Div left wing (Col Okubo[?]; 114 Inf),3 infantry bns,first crossing,0955,medium
+J,18 Div reserve 55 Inf (Col Koba) less 1 bn; 56 Inf (Col Nasu),not stated,committed 11 Feb; left wing 14 Feb,0960;0961;0962,high
+J,Army artillery (Col Nagaya),3rd FHA Regt; 18th FHA Regt; 2nd Indep Heavy Arty Bn; 1st Balloon Coy; heavy artillery about 50 guns,counter-battery; supported 5 Div front then Guards from 15:00 9 Feb; attached to 18 Div 12 Feb,0918;0922;0947-0951,high
+J,Army AA (Col Ninomiya),17th Field AA HQ; 51st Field AA Bn; 21st and 26th Indep Field AA coys,cover crossing points; ground fire on artillery and city,0922;0951-0953,high
+J,Army River-Crossing Working Unit (Col Koike),23rd Indep Eng Regt etc.,crossing work from second night,0922;0932,medium
+J,Crossing craft,about 180 motor boats; about 20 rafts (門橋); about 30 small landing craft; Guards given 60 Type 95 folding boats; 10 raft deck sets; Type 100 equipment (1 coy) and ~20 small landing craft (coy 26 Indep Eng Regt) on 9th; 5th and 18th Divs keep up to 30 folding boats each,opposed crossing,0918;0946,high
+J,Ammunition,stocked about 10 units of fire for artillery (1.5 registration; 4.0 preparation; 2.5 to Bukit Timah; 2.5 reserve); stock target 2/3 of a battle allowance,,0918;0931;0941,high
+J,3rd Air Group,60 heavy bombers; 40 light bombers and assault aircraft; 40 fighters,ground support; bombing; air superiority,0923,high
+J,83rd Independent Air Unit,14 Type 99 army recon; 8 Type 97 direct-cooperation recon,artillery and army recon,0923,high
+C,Garrison (Japanese pre-attack estimate),about 30000; 5-6 field brigades + 2 volunteer brigades; mainly white,,0924,high
+C,British 18th Division,arrived end January; 53 Bde already smashed at Batu Pahat,,0924,high
+C,Garrison (Japanese estimate ~12 Feb),only about 10000 left (wrong),,0974,high
+C,Garrison (post-battle),about 100000 on the island; POW about 100000 of whom about 50000 white,,0972;0979,high
+C,Enemy in front of 18 Div,1500 at landing; counter-attacks by 2000 with guns and tanks (9 Feb); 2000 (10 Feb); 2000 + 3000 fresh (11 Feb); 1500 (13 Feb); 1000 with tanks (14 Feb),,0956;0960;0961;0962,high
+C,Fortress artillery,casemated guns at Changi and Blakang Mati; fired on causeway; crossing points; Tengah; Bukit Timah,,0925;0975,high

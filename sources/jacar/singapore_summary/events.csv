@@ -1,0 +1,53 @@
+date,time,time_malaya,place,type,detail_en,quantities,page,conf
+1942-01-31,evening,evening,Johore Strait north shore,advance,leading units of 5th Division reach the north shore of the Johore Strait,,0918,high
+1942-02-02,,,Tebrau,deployment,Guards Division moves battle CP to Tebrau; Kunishi unit at Tebrau; Iwakuro unit (5 Gds Regt) at Masai; Kitayama unit at New Kinkin[?]; recce and feints east of causeway,,0954,high
+1942-02-03,,,Johore,preparation,crossing-working-unit commanders draw up divisional crossing plans and allot materiel; Army artillery occupies positions after sunset (ready on the 4th),,0942;0947,high
+1942-02-04,afternoon,afternoon,Johore Bahru gun area,artillery,enemy artillery shells Japanese OPs and battery positions heavily; several wounded; no great damage,several wounded,0948,high
+1942-02-04,09:00,07:30,Johore Bahru gun area,air,5 enemy aircraft strafe gun positions; AA shoots one down,1 aircraft shot down,0948,high
+1942-02-05,,,Johore,preparation,infantry-engineer details fixed; cutting approach routes to crossing points and carrying equipment and ammunition begins; Guards (Nomura) artillery fires on far-shore batteries and gunboats from early 5 Feb,,0942;0954,high
+1942-02-05,night,night,Johore Strait west,preparation,nights 5th and 6th: motor boats pushed forward to the bank and motorised-raft materiel carried; infantry of first and second crossings carry boats by hand through jungle; most carrying finished by dawn 7th,,0942,high
+1942-02-06,11:00,09:30,Skudai,orders,25th Army attack order issued: cross night of 8th; 18 Div south of Perpat R.; 5 Div both sides of Malai R. mouth; Guards Pulau Ubin raid X-1 night and main crossing from causeway night 9th,,0943-0947,high
+1942-02-06,night,night,Johore,preparation,by night of 6th most of the artillery ammunition brought forward,,0942,high
+1942-02-07,night,night,Johore causeway,feint,5th Division part makes feint near the causeway; one battalion of 10 cm guns supports Guards feint,,0945;0953,high
+1942-02-08,00:45,23:15 (7th),Pulau Ubin NW corner,landing,Guards Pulau Ubin detachment (Lt-Col Sato: indep AT bn HQ + 1 coy; recce regt; 1 mtn gun coy; eng plt) lands by surprise; western half by 09:00 (07:30); whole island gradually; holds under attack until Guards main body crosses (p.25 dates the landing simply 'the 7th'),,0942;0954,high
+1942-02-08,09:00,07:30,Johore Strait,artillery,Army artillery fire for effect begins; 10:00 concentration on Mandai Hill 422 OP; enemy artillery 'almost silenced' during the day,,0948;0949,medium
+1942-02-08,15:00,13:30,Johore Strait,artillery,divisional artillery opens fire about 15:00 (p.33 gives 14:00); counter-battery concentration 16:00-18:00 planned,,0931;0942;0950,medium
+1942-02-08,,,Johore Strait,air,no enemy aircraft seen all day; Japanese hold the air,,0967,high
+1942-02-08,24:00,22:30,Johore Strait west (Perpat R. to Malai R.),crossing,5th and 18th Divisions begin the opposed crossing with ~180 motor boats ~20 rafts ~30 small landing craft (plan had simultaneous landing 24:30 / 23:00 Malaya),180 boats; 20 rafts; 30 landing craft,0918;0932;0953;0955,high
+1942-02-09,00:10,22:40 (8th),south of Perpat R. (18 Div front),landing,18th Division first wave lands under intense small-arms and artillery fire; defeats ~1500 enemy; breaks several counter-attacks by ~2000 with guns and tanks; ~3 km deep by dawn,enemy 1500 + 2000,0955;0956,high
+1942-02-09,00:20,22:50 (8th),west of Malai R. (5 Div front),landing,5th Division first line lands under intense fire and takes shore positions in one rush; losses at the water's edge light,,0953;0978,high
+1942-02-09,03:00,01:30,Johore Strait west,crossing,5th Division first-line units across by ~03:00; by morning most infantry and part of artillery; 5th and 18th fighting units completely across by dawn,,0953;0978,high
+1942-02-09,10:40,09:10,Hill 60,command,5th Division battle CP moves to Hill 60 on the far shore; Sugiura (21 Bde) HQ Hill 85; Kawamura (9 Bde) HQ Hill 55,,0953,high
+1942-02-09,10:00,08:30,over Johore,air,7 enemy fighters at 4000 m; 51st Field AA Bn shoots down 2,2 aircraft shot down,0967,high
+1942-02-09,15:00,13:30,Johore Bahru,artillery,Army artillery main body switches to support the Guards crossing,,0949,medium
+1942-02-09,evening,evening,Tengah airfield,capture,5th Division takes Tengah airfield; 18th Division reaches area SW of Tengah,,0953;0956,high
+1942-02-09,21:45,20:15,west of causeway (Kranji-Woodlands),landing,Guards infantry group (Kobayashi: 4 Gds Regt core + III/3 Gds[?]) and left flank guard II/5 Gds land by surprise; enemy sets fire to oil on the water; allotted boats not arrived so Guards forced to reorganise,,0954;0955,high
+1942-02-10,09:45,08:15,Mandai,advance,Guards infantry group takes heights north of Mandai hill along the water pipeline; left flank guard takes Woodlands,,0955,high
+1942-02-10,13:00,11:30,south of Tengah,advance,18th Division sets out; defeats ~2000 enemy east of Tesiga[?]; night: right wing Hill 186 (1 km WSW Bukit Timah) and left wing Hill 160 (2 km WNW),enemy 2000,0960,high
+1942-02-10,16:00,14:30,Pengsin[?] river line,advance,5th Division reaches river line and prepares attack on Penjan[?] position; breaks in at dusk,,0960,high
+1942-02-10,23:00,21:30,south of Bukit Panjang,advance,5th Division head reaches area south of Bukit Panjang,,0960,high
+1942-02-11,10:00,08:30,west of Bukit Timah,attack,18th Division commits reserve 55 Inf (less 1 bn) against ~2000; then ~3000 fresh enemy counter-attack from SE under heavy concentrated artillery; 'great decisive battle'; enemy routed,enemy 2000 + 3000,0961,high
+1942-02-11,morning,morning,Bukit Timah,capture,Army first line reaches Bukit Timah on the morning of the 11th (Kigensetsu); surrender summons dropped by aircraft (29 copies; 4 reached Percival),29 leaflets,0919;0956;0970;0980,high
+1942-02-11,evening,evening,Racecourse / Bukit Timah,advance,5th Div Kawamura unit at north side of racecourse; Sugiura unit at triangulation point 255 east of Bukit Timah,,0960,high
+1942-02-11,night,night,Mandai hill,capture,Guards (Kobayashi with Nakajima bn) secure Mandai hill completely,,0957,high
+1942-02-11,sunset,sunset,Bukit Timah area,artillery,heavy enemy fire on the Bukit Timah area from sunset; 18th Div concentration area shelled all night with casualties; 18th FHA cannot concentrate; only one mountain-artillery battalion of 18 Div across; 18 Div attack postponed to 13th,,0950;0961,high
+1942-02-12,,,Nee Soon road,attack,Guards Yamamoto Det + Nakajima bn + Kita unit attack enemy west of Nee Soon with infantry-tank cooperation,,0957,high
+1942-02-12,03:05,01:35,Singapore city,artillery,AA guns fire on the city centre to panic the population,,1017,medium
+1942-02-12,,,Johore Bahru / Bukit Timah,command,18th FHA Regt and 3rd FHA Regt (less II) attached to 18th Division,,0950,high
+1942-02-13,dawn,dawn,NE end northern reservoir,advance,Guards infantry group reaches NE end of northern reservoir,,0957,high
+1942-02-13,13:00,11:30,SW of Bukit Timah,attack,18th Division attacks after artillery concentrated before dawn; defeats ~1500; right wing (Takumi) takes Hill 240[?],enemy 1500,0962,medium
+1942-02-13,afternoon,afternoon,Nee Soon,capture,Nee Soon taken with infantry-tank cooperation and Fujiwara Kikan work on Indian troops,,0957,high
+1942-02-13,16:00,14:30,Paya Lebar,contact,Guards Kunishi Det passes Mental Hospital 14:20 and meets enemy with several guns at Paya Lebar,,0958,high
+1942-02-13,evening,evening,Hill 90 east of reservoirs,contact,Guards infantry group meets superior enemy firmly entrenched at Hill 90; fierce fighting; communications break down,,0958,high
+1942-02-14,,,Hill 226 / Pasir Panjang,attack,18th Div right wing takes the Hill 226 fortress area after breaking a counter-attack by ~1000 with tanks; left wing (Koba; 55 Inf) reaches near Hill 135,enemy 1000 with tanks,0962,high
+1942-02-14,,,Hill 130-150 / Keppel barracks,contact,18th Division meets enemy last line of resistance: pillboxes and houses; accurate concentrated artillery; many casualties; little progress for a day and a night,,0962,high
+1942-02-14,16:00,14:30,2 km SE Paya Lebar,attack,Guards Kunishi Det attacks enemy main position; desperate resistance into the evening; Nakajima bn takes Hill 90 and attacks Hill 80,,0958,high
+1942-02-14,dusk,dusk,cemetery heights (Hills 160/138),attack,5th Division combined infantry-tank-artillery-engineer attack destroys mines and wire and takes the cemetery heights ('key of N Singapore') in one rush,,0960;0970,high
+1942-02-15,dawn,dawn,Siglap / Alkaff Gardens,attack,Guards left wing (Ito Yoshida Oka bns; Hatae reserve) with tanks from Paya Lebar advance towards Kallang airfield,,0959,high
+1942-02-15,afternoon,afternoon,Hill 150 (Keppel),capture,18th Division takes Hill 150; by evening line of Hill 312[?],,0962,medium
+1942-02-15,13:00,11:30,Bukit Timah road (Sugiura front),surrender,British envoys (Newbigging; colonial secretary; Maj Wild) under white and British flags reach Sugiura unit; met by Lt-Col Sugita on Hill 95; p.43 gives 14:00 for white flag,,0919;0960;0970;0982,high
+1942-02-15,19:00,17:30,Ford factory ~1 km N of Bukit Timah,surrender,Percival (with Torrance; Newbigging; Wild) arrives ~18:30 and meets Yamashita at 19:00,,0970;0986,high
+1942-02-15,19:30,18:00,all fronts,ceasefire,Army artillery ordered to stop firing,,0963,high
+1942-02-15,19:50,18:20,Ford factory,surrender,unconditional surrender pledged and signed; British allowed full ceasefire by 22:00 and 1000 armed men for order in the city,1000 armed men,0919;0970;0986,high
+1942-02-15,20:15,18:45,Guards front,ceasefire,Guards receive Army order on the surrender and stop all attacks,,0960,high
+1942-02-16,11:00,09:30,Fort Canning,occupation,Sugita party reaches Fort Canning under the Hinomaru along the Bukit Timah road; committees from ~12:00 under CoS Suzuki and Governor Shenton Thomas,,0990,high
