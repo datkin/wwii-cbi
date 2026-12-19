@@ -1,0 +1,386 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Slim River tactical layer: HIND 1035 3B/2 Sungkai inspector</title>
+<meta name="claude:search" content="An inspector for the pilot tactical map layer of the Slim River battlefield (7 January 1942), extracted from the British HIND 1035 one-inch sheet 3B/2 Sungkai (4th edition 1945, National Library of Australia). The full-resolution sheet can be zoomed to detail, with switchable extracted layers: vegetation and land-use areas, roads by class, railway, rivers and streams, bridges, buildings, milestones and named points, with hand edits marked. Hover or tap any feature for all its properties and confidence. A 100-yard grid overlay shows movement cost on foot, by motor transport and by tracked vehicle, plus cover and line-of-sight classes. A history panel checks distances along the trunk road from Trolak (MS 60) to the Slim River bridge (MS 76.16) and MS 79, where the Japanese tanks were halted, against Kirby, Bellers and JACAR sources. A QA panel gives hand-check accuracy by class.">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.css">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#151515);--ink:light-dark(#151515,#ededed);--mute:light-dark(#666,#9a9a9a);--line:light-dark(#e6e6e6,#2b2b2b);--acc:#0b6b3a;--paper:#f4f2ec;--ok:#0a7d2c;--bad:#c62828}
+*{box-sizing:border-box;min-width:0}
+html,body{height:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:12.5px/1.4 Inter,system-ui,sans-serif;overflow:hidden;display:grid;grid-template-columns:minmax(0,1fr) 300px;grid-template-rows:100%}
+#stage{position:relative;height:100%}
+#map{position:absolute;inset:0;background:var(--paper)}
+aside{border-left:1px solid var(--line);overflow:auto;padding:10px 12px 28px}
+h1{font:600 15px/1.2 Inter,sans-serif;margin:0 0 2px}
+h1 span{display:block;font:400 11.5px/1.3 Inter,sans-serif;color:var(--mute);margin-top:2px}
+h2{font:600 11px/1.2 Inter,sans-serif;text-transform:uppercase;letter-spacing:.04em;color:var(--mute);margin:12px 0 4px}
+h3{font:600 11.5px/1.2 Inter,sans-serif;margin:6px 0 1px}
+p{margin:0 0 6px;color:var(--mute);font-size:11.5px}
+details>summary{cursor:pointer;font:600 11px Inter,sans-serif;text-transform:uppercase;letter-spacing:.04em;color:var(--mute);margin:10px 0 4px}
+label{display:flex;align-items:center;gap:6px;min-height:21px;cursor:pointer}
+label.sub{padding-left:18px;min-height:19px}
+input[type=checkbox]{width:14px;height:14px;margin:0;accent-color:var(--acc);flex:none}
+input[type=range]{flex:1;accent-color:var(--acc)}
+:focus-visible{outline:2px solid var(--acc);outline-offset:1px}
+.n{color:var(--mute);font-size:11px;margin-left:auto;font-variant-numeric:tabular-nums}
+.sw{flex:none;width:22px;height:12px;display:block}
+.seg{display:flex;flex-wrap:wrap;border:1px solid var(--line);margin:4px 0}
+.seg button{flex:1 1 auto;font:600 11.5px Inter,sans-serif;padding:4px 5px;border:0;background:transparent;color:var(--mute);cursor:pointer}
+.seg button[aria-pressed=true]{background:var(--ink);color:var(--bg)}
+.ramp{display:flex;margin:4px 0 0}
+.ramp div{flex:1;text-align:center;font-size:10px;color:var(--mute);font-variant-numeric:tabular-nums;line-height:1.2}
+.ramp i{display:block;height:10px;margin:0 0 2px}
+.ramp div+div i{margin-left:1px}
+.hatch{background:repeating-linear-gradient(45deg,#2a2a2a 0 3px,transparent 3px 6px)}
+table{border-collapse:collapse;width:100%;font-size:11px;font-variant-numeric:tabular-nums}
+th,td{text-align:right;padding:1px 3px;border-top:1px solid var(--line)}
+th:first-child,td:first-child{text-align:left}
+th{font-weight:600;color:var(--mute)}
+.hist{border-top:1px solid var(--line);padding:4px 0;cursor:pointer}
+.hist:hover{background:light-dark(#faf6e6,#222)}
+.hist b{font-weight:600}
+.hist .r{color:var(--mute);font-size:11px;font-variant-numeric:tabular-nums}
+.badge{display:inline-block;min-width:16px;height:16px;line-height:16px;text-align:center;background:#111;color:#ffd400;font:600 10.5px Inter,sans-serif;margin-right:4px}
+.mut{color:var(--mute)}
+/* readout */
+#xy{position:absolute;z-index:500;left:0;bottom:0;background:rgba(22,22,22,.86);color:#eee;font-size:11px;padding:2px 6px;font-variant-numeric:tabular-nums;pointer-events:none;max-width:100%;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+/* tooltip card */
+#tip{position:fixed;z-index:1000;pointer-events:none;max-width:min(330px,90vw);background:#161616;color:#f1f1f1;padding:4px 6px;font-size:11.5px;line-height:1.3;box-shadow:0 2px 8px rgba(0,0,0,.25);display:none}
+#tip.pin{pointer-events:auto}
+#tip .h{font-weight:600;font-size:12px}
+#tip .m{color:#9a9a9a;font-size:10.5px;font-variant-numeric:tabular-nums}
+#tip .kv{display:grid;grid-template-columns:auto 1fr;column-gap:6px;margin-top:2px}
+#tip .kv span:nth-child(odd){color:#9a9a9a}
+#tip .kv span:nth-child(even){overflow-wrap:anywhere}
+#tip hr{border:0;border-top:1px solid #3a3a3a;margin:3px 0}
+#tip .ok{color:#6fdc8c}#tip .bad{color:#ff8a80}
+#tip::before{content:"";position:absolute;width:0;height:0;border:0 solid transparent}
+#tip.tl::before{top:-7px;left:0;border-bottom:7px solid #161616;border-right:7px solid transparent}
+#tip.tr::before{top:-7px;right:0;border-bottom:7px solid #161616;border-left:7px solid transparent}
+#tip.bl::before{bottom:-7px;left:0;border-top:7px solid #161616;border-right:7px solid transparent}
+#tip.br::before{bottom:-7px;right:0;border-top:7px solid #161616;border-left:7px solid transparent}
+.leaflet-container{font:inherit}
+.leaflet-control-attribution{font-size:10px}
+.grid-img{image-rendering:pixelated}
+.hm{background:#111;color:#ffd400;font:600 10.5px/16px Inter,sans-serif;padding:0 4px;white-space:nowrap;border:1px solid #ffd400;width:auto!important;height:auto!important}
+.hm b{color:#fff;font-weight:600;margin-right:3px}
+.rl{background:rgba(17,17,17,.88);color:#ffd400;font:600 11px/1.3 Inter,sans-serif;padding:1px 5px;white-space:nowrap;width:auto!important;height:auto!important}
+@media(max-width:760px){
+ body{grid-template-columns:100%;grid-template-rows:58% 42%}
+ aside{border-left:0;border-top:1px solid var(--line)}
+ .hm span{display:none}
+}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
+</style>
+</head>
+<body>
+<div id="stage"><div id="map" aria-label="Sheet with extracted layers"></div><div id="xy">Move over the sheet</div></div>
+<aside>
+ <h1>Slim River tactical layer<span>HIND 1035 sheet 3B/2 “Sungkai”, 4th edn 1945 · pilot extraction inspector</span></h1>
+ <p>Extracted layers over the full-resolution sheet, in sheet pixels. Hover or tap a feature for its properties. Zoom in to load full detail.</p>
+
+ <details id="about"><summary>About</summary>
+  <p><b>Sheet.</b> HIND 1035, Sheet 3 B/2 “Sungkai”, 4th edition, Survey Production Centre ALFSEA 1945 (reproduced by 110 Map Production Coy RE, June 1945); scan NLA nla.obj-257424152, 600 dpi, 12188 × 15728 px, 2.68 m/px. 1:63,360, contours 50 ft.</p>
+  <p><b>Caveat.</b> The 1945 revision may show wartime changes: rubber felled or replanted 1942–45 and Japanese-era clearings. Basic survey to Dec 1917 (Selangor part 1930); road classes from ISTD (SEAC), “NOT based on recce”. Check that a feature existed in January 1942 before treating it as period.</p>
+  <p><b>Georeference.</b> <span id="georef"></span></p>
+  <p><b>Rules.</b> Classes, costs, cover and LOS are proposals (docs/design/tactical-map-schema.md §6–7), not calibrated.</p>
+ </details>
+
+ <h2>Layers</h2>
+ <div id="layers"></div>
+
+ <h2>Grid 100 yd</h2>
+ <div class="seg" role="group" aria-label="Grid metric" id="gridseg"></div>
+ <label>Opacity <input type="range" id="gop" min="10" max="100" value="60" aria-label="Grid opacity"></label>
+ <div id="glegend"></div>
+
+ <h2>History checks</h2>
+ <label><input type="checkbox" id="route" checked><span class="sw" id="routesw"></span><span id="routelab">Trunk road</span></label>
+ <label><input type="checkbox" id="hmarks" checked>Check markers</label>
+ <div id="hist"></div>
+
+ <h2>QA: area hand check</h2>
+ <label><input type="checkbox" id="hc"><span class="sw" id="hcsw"></span>Hand-check points<span class="n" id="hcn"></span></label>
+ <div class="seg" role="group" aria-label="Hand-check subset" id="hcseg"><button data-s="all" aria-pressed="true">All points</button><button data-s="random" aria-pressed="false">Random only</button></div>
+ <div id="qa"></div>
+ <p id="qanote"></p>
+ <h3>Hand edits</h3>
+ <div id="edits"></div>
+</aside>
+<div id="tip" role="tooltip"></div>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.js"></script>
+<script>
+{
+const $=id=>document.getElementById(id);
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const touch=matchMedia('(hover:none)').matches;
+const tip=$('tip');
+let D=null,G=null,cells=null,gridMetric=null,gridLayer=null,hot=null,tapHot=null,pinned=false,lastMouse=null;
+
+/* ---------- styles: one source for map and legend ---------- */
+const AREA={open:'#e8c95a',rubber:'#8bc34a',jungle:'#1b5e20',swamp_tree:'#00838f',swamp_open:'#4dd0e1',kampong:'#d4622a',water:'#1565c0'};
+const AREA_N={open:'Open',rubber:'Rubber',jungle:'Jungle',swamp_tree:'Swamp, tree',swamp_open:'Swamp, open',kampong:'Kampong',water:'Water (river)'};
+const ROAD_N={aw_2:'All weather 2-way (trunk)',uncl:'Unclassified',cart:'Cart / jeep track'};
+const WATER_N={river_double:'River (double line)',stream:'Stream'};
+const PT_N={place:'Named places',spot_height:'Spot heights',station:'Stations',building:'Buildings of note'};
+const MS_N={perak:'Road milestones (Perak count)',fmsr:'Railway mileposts (FMSR)'};
+const BR_N={read:'Bridges read by eye',auto:'Auto crossings (culvert/uncl)'};
+const LAYER_N={areas:'Areas',roads:'Roads',railways:'Railway',water:'Water',bridges:'Bridges',buildings:'Buildings (auto)',milestones:'Milestones',points:'Points'};
+const STYLE={
+ areas:p=>({color:AREA[p.class]||'#888',weight:.7,opacity:.8,fillColor:AREA[p.class]||'#888',fillOpacity:.22}),
+ roads:p=>p.class==='aw_2'?{color:'#d81b60',weight:4,opacity:.9}:{color:'#e65100',weight:p.class==='cart'?2:2.6,opacity:.95,dashArray:p.class==='cart'?'6 4':null},
+ railways:()=>({color:'#111',weight:3,opacity:.9,dashArray:'10 5'}),
+ water:p=>p.class==='river_double'?{color:'#0d47a1',weight:3,opacity:.85}:{color:'#2196f3',weight:1.3,opacity:.85},
+ bridges:p=>({radius:p.src==='read'?6:4,color:'#111',weight:1.2,fillColor:p.src==='read'?'#ffd600':'#fff59d',fillOpacity:1}),
+ buildings:()=>({radius:2.2,color:'#000',weight:.6,fillColor:'#444',fillOpacity:1}),
+ milestones:p=>p.count==='perak'?{radius:5,color:'#fff',weight:1.4,fillColor:'#c62828',fillOpacity:1}:{radius:4,color:'#111',weight:2,fillColor:'#fff',fillOpacity:1},
+ points:p=>({radius:p.class==='place'?4.5:3.5,color:'#fff',weight:1,fillOpacity:1,fillColor:{place:'#6a1b9a',spot_height:'#795548',station:'#000',building:'#37474f'}[p.class]||'#555'}),
+};
+const EDIT={color:'#ff00ff',weight:11,opacity:.45,dashArray:'2 5',lineCap:'butt'};
+const ROUTE=[{color:'#111',weight:9,opacity:.55},{color:'#ffd400',weight:4.5,opacity:1}];
+const HC=ok=>ok?{radius:4,color:'#fff',weight:1,fillColor:'#0a7d2c',fillOpacity:1}:{radius:6,color:'#c62828',weight:3,fillColor:'#fff',fillOpacity:.9};
+const SUB={areas:p=>p.class,roads:p=>p.class,water:p=>p.class,railways:()=>'all',bridges:p=>p.src,buildings:()=>'all',milestones:p=>p.count,points:p=>p.class};
+const SUBN={areas:AREA_N,roads:ROAD_N,water:WATER_N,bridges:BR_N,milestones:MS_N,points:PT_N};
+const ORDER=['areas','water','railways','edits','roads','bridges','buildings','milestones','points'];
+const OFF=new Set(['buildings:all']);
+/* legend swatch from a style object */
+function swatch(kind,s){
+ const d=s.dashArray?` stroke-dasharray="${s.dashArray}"`:'';
+ if(kind==='poly')return `<svg class="sw" viewBox="0 0 22 12"><rect x=".5" y=".5" width="21" height="11" fill="${s.fillColor}" fill-opacity="${Math.max(s.fillOpacity,.45)}" stroke="${s.color}" stroke-width="1"/></svg>`;
+ if(kind==='line')return `<svg class="sw" viewBox="0 0 22 12"><line x1="1" y1="6" x2="21" y2="6" stroke="${s.color}" stroke-opacity="${s.opacity??1}" stroke-width="${Math.min(s.weight,8)}"${d}/></svg>`;
+ if(kind==='route')return `<svg class="sw" viewBox="0 0 22 12">${s.map(t=>`<line x1="1" y1="6" x2="21" y2="6" stroke="${t.color}" stroke-opacity="${t.opacity}" stroke-width="${t.weight}"/>`).join('')}</svg>`;
+ const r=Math.min(s.radius,5);return `<svg class="sw" viewBox="0 0 22 12"><circle cx="11" cy="6" r="${r}" fill="${s.fillColor}" stroke="${s.color}" stroke-width="${Math.min(s.weight,2)}"/></svg>`;
+}
+const kindOf=g=>g.type.includes('Polygon')?'poly':g.type.includes('Line')?'line':'pt';
+
+/* ---------- map: CRS.Simple, 1 unit = 1 sheet px, latLng = [y, x] ---------- */
+const CRS=L.extend({},L.CRS.Simple,{transformation:new L.Transformation(1/64,0,1/64,0)});
+const map=L.map('map',{crs:CRS,minZoom:-1,maxZoom:7,zoomSnap:.25,zoomDelta:.5,wheelPxPerZoomLevel:90,preferCanvas:true});
+map.attributionControl.setPrefix(false).addAttribution('Sheet: HIND 1035 3B/2, 1945 (NLA)');
+map.createPane('img').style.zIndex=350;map.createPane('chunk').style.zIndex=351;map.createPane('grid').style.zIndex=410;map.getPane('grid').style.pointerEvents='none';
+map.createPane('hist').style.zIndex=640;
+const rend=L.canvas({padding:.4,tolerance:touch?8:3}),histR=L.svg({pane:'hist'});
+const P=c=>[c[1],c[0]];
+const bb=b=>[[b[1],b[0]],[b[3],b[2]]];
+const ll2=e=>({x:e.latlng.lng,y:e.latlng.lat});
+
+/* detail chunks */
+let chunks=[];const CHZ=3.5;
+function refreshChunks(){
+ const on=map.getZoom()>=CHZ,vb=map.getBounds().pad(.1);
+ for(const c of chunks){const want=on&&vb.intersects(c.bounds);
+  if(want&&!c.on){c.layer.addTo(map);c.on=true}else if(!want&&c.on){map.removeLayer(c.layer);c.on=false}}
+}
+map.on('moveend zoomend',refreshChunks);
+
+/* ---------- card ---------- */
+function place(x,y){
+ const g=9,w=tip.offsetWidth,h=tip.offsetHeight,right=x+g+w<=innerWidth-4,down=y+g+h<=innerHeight-4;
+ tip.className=(down?'t':'b')+(right?'l':'r')+(pinned?' pin':'');
+ tip.style.left=Math.max(4,right?x+2:x-2-w)+'px';tip.style.top=Math.max(4,down?y+g:y-g-h)+'px';
+}
+function hideTip(){tip.style.display='none';pinned=false}
+const fmt=v=>v===null||v===undefined?'—':typeof v==='boolean'?(v?'yes':'no'):typeof v==='number'?String(+v.toFixed(3)):String(v);
+function kv(o){return '<div class="kv">'+Object.entries(o).map(([k,v])=>`<span>${esc(k)}</span><span>${esc(fmt(v))}</span>`).join('')+'</div>'}
+function featureCard(h){
+ const p=h.p,L_=h.layer;
+ if(L_==='hc'){const ok=p.pred===p.truth;return `<div class="h">Hand-check point ${p.id} <span class="${ok?'ok':'bad'}">${ok?'✓ right':'✗ wrong'}</span></div>`+kv({sample:p.sample,'truth (by eye)':p.truth,'areas layer':p.pred,'first run':p.pred_v1,'inside a polygon':p.in_poly,note:p.note||'—','sheet px':p.xy.join(', ')})}
+ if(L_==='hist')return histCard(p);
+ if(L_==='route'){const r=D.history.route;return `<div class="h">Trunk road ${esc(r.from)} → ${esc(r.to)}</div>`+kv(Object.fromEntries([['length',`${(r.len_m/1000).toFixed(2)} km (${(r.len_m/1609.34).toFixed(2)} mi)`],...legs().map(l=>[l[0],l[1]])]))+'<div class="m">chainage along the traced trunk road, interpolated between printed milestones</div>'}
+ const cls=p.class,sub=SUBN[L_]?.[SUB[L_](p)];
+ let conf=p.conf?`conf ${p.conf}`:'conf —';
+ if(L_==='areas'){const s=D.handcheck.score.all.per_class[cls];if(s)conf+=` · class hand-check P ${fmt(s.precision)} R ${fmt(s.recall)} (n ${s.n_true})`}
+ const props=Object.assign({},p);
+ const ed=p.src==='edit'?'<div class="m" style="color:#ff8cff">hand-edited (edits.geojson)</div>':'';
+ return `<div class="h">${esc(p.name||(L_==='areas'?AREA_N[cls]:sub)||cls)} <span class="m">${esc(LAYER_N[L_])} · ${esc(cls)}</span></div><div class="m">${esc(conf)} · src ${esc(p.src)} · ${esc(p.id)}</div>${ed}`+kv(Object.assign(props,{sheet:'HIND1035-3B2-4ed-1945'}));
+}
+function histCard(m){
+ let s=`<div class="h">${esc(m.title)}</div>`;
+ if(m.pos)s+=`<div class="m">position: sheet ${esc(m.pos.sheet)} · ${esc(m.pos.source)} ${esc(m.pos.verdict)}</div>`;
+ for(const c of m.checks)s+=`<hr><div><b>${esc(c.check.replace('->','→'))}</b></div>`+kv({measured:`${c.sheet_km} km (${c.sheet_mi} mi)`,source:c.expect,ref:c.source,verdict:c.verdict});
+ return s;
+}
+function cellAt(x,y){
+ if(!G||!cells)return null;
+ const [E,N]=poly(G.px2grid,x,y),col=Math.floor((E-G.e0)/100),row=Math.floor((G.n1-N)/100);
+ if(col<0||row<0||col>=G.nx||row>=G.ny)return null;
+ const o=(row*G.nx+col)*G.rec,b=cells;
+ const u16=i=>{const v=b[o+i]|b[o+i+1]<<8;return v===65535?Infinity:v/100};
+ const fr={};G.classes.forEach((c,i)=>{if(b[o+i])fr[c]=b[o+i]});
+ return {gr:String(90+col).padStart(3,'0').slice(-3)+String((G.n1-100-row*100)%100000/100).padStart(3,'0'),col,row,fr,
+  cls:G.classes[b[o+7]],road:G.roads[b[o+8]],rail:!!(b[o+9]&1),river:!!(b[o+9]&2),stream:!!(b[o+9]&4),slope:b[o+10],slope_est:b[o+11]/100,
+  conceal:b[o+12],los:G.los[b[o+13]],foot:u16(14),mt:u16(16),trk:u16(18)};
+}
+const cst=v=>v===Infinity?'∞':String(v);
+function cellCard(c){
+ const g=String(c.gr);
+ return `<div class="h">Grid cell ${g.slice(0,3)} ${g.slice(3)} <span class="m">100 yd · Malay grid</span></div>`+
+ `<div class="m">cost min/100 m: foot <b style="color:#fff">${cst(c.foot)}</b> · MT <b style="color:#fff">${cst(c.mt)}</b> · tracked <b style="color:#fff">${cst(c.trk)}</b></div>`+
+ kv({class_major:c.cls,fractions:Object.entries(c.fr).map(([k,v])=>`${k} ${v}%`).join(', '),road_best:c.road||'—',rail:c.rail,river:c.river,stream_cross:c.stream,
+  slope_class:`${c.slope} (est ${c.slope_est})`,conceal_m:c.conceal,los_class:c.los});
+}
+function showCard(cx,cy,x,y){
+ let html='';const h=pinned?tapHot:hot;
+ if(h)html+=featureCard(h);
+ if(gridMetric&&cells){const c=cellAt(x,y);if(c)html+=(html?'<hr>':'')+cellCard(c)}
+ if(!html){tip.style.display='none';return}
+ tip.innerHTML=html;tip.style.display='block';place(cx,cy);
+}
+
+/* ---------- coordinate readout ---------- */
+function poly(f,x,y){const u=(x-f.mx)/f.s,v=(y-f.my)/f.s,t=[];for(let i=0;i<=f.deg;i++)for(let j=0;j<=f.deg-i;j++)t.push(u**i*v**j);return f.c.map(c=>c.reduce((a,k,i)=>a+k*t[i],0))}
+let MS=[];
+function readout(x,y){
+ if(!D)return;
+ const [lon,lat]=poly(D.georef.px2ll,x,y);let best=null,bd=1e18;
+ for(const m of MS){const d=(m.x-x)**2+(m.y-y)**2;if(d<bd){bd=d;best=m}}
+ const dm=Math.sqrt(bd)*D.georef.m_per_px;
+ $('xy').textContent=`px ${Math.round(x)}, ${Math.round(y)} · ${lat.toFixed(5)}°N ${lon.toFixed(5)}°E · nearest MS ${best.ms} (${dm<1000?Math.round(dm)+' m':(dm/1000).toFixed(2)+' km'})`;
+}
+map.on('mousemove',e=>{const {x,y}=ll2(e);lastMouse=e;readout(x,y);if(!pinned&&!touch)showCard(e.originalEvent.clientX,e.originalEvent.clientY,x,y)});
+map.on('mouseout',()=>{if(!pinned)tip.style.display='none'});
+map.on('click',e=>{
+ const {x,y}=ll2(e);readout(x,y);
+ if(touch||tapHot){pinned=true;showCard(e.originalEvent.clientX,e.originalEvent.clientY,x,y);if(tip.style.display==='none')pinned=false}
+ else if(pinned)hideTip();
+ tapHot=null;
+});
+map.on('movestart',()=>{if(pinned)hideTip()});
+
+/* ---------- features ---------- */
+const buckets={};let fg=L.layerGroup().addTo(map);
+function hov(l,h,base,hs){
+ l.on('mouseover',e=>{if(touch)return;hot=h;if(l.setStyle&&hs)l.setStyle(hs);if(!pinned){const {x,y}=ll2(e);showCard(e.originalEvent.clientX,e.originalEvent.clientY,x,y)}});
+ l.on('mouseout',()=>{if(touch)return;if(hot===h)hot=null;if(l.setStyle&&hs)l.setStyle(base)});
+ l.on('click',()=>{tapHot=h});
+}
+function addB(key,l){(buckets[key]=buckets[key]||[]).push(l)}
+function build(){
+ for(const name of Object.keys(D.layers)){
+  for(const f of D.layers[name]){
+   const p=f.p,s=STYLE[name](p),k=kindOf(f.g),key=name+':'+SUB[name](p),h={layer:name,p};
+   let l;
+   if(k==='pt')l=L.circleMarker(P(f.g.coordinates),Object.assign({renderer:rend},s));
+   else{const t=f.g.type,c=f.g.coordinates;
+    const ll=t==='Polygon'?c.map(r=>r.map(P)):t==='MultiPolygon'?c.map(pp=>pp.map(r=>r.map(P))):t==='LineString'?c.map(P):c.map(r=>r.map(P));
+    l=(k==='poly'?L.polygon:L.polyline)(ll,Object.assign({renderer:rend},s));
+    if(p.src==='edit'&&k==='line')addB('edits:all',L.polyline(ll,Object.assign({renderer:rend,interactive:false},EDIT)));
+   }
+   const hs=k==='poly'?Object.assign({},s,{weight:2.2,fillOpacity:.4}):k==='line'?Object.assign({},s,{weight:s.weight+2.5,opacity:1}):Object.assign({},s,{weight:s.weight+1.5,color:'#ffd400'});
+   hov(l,h,s,hs);addB(key,l);
+  }
+ }
+}
+function enabled(){const s=new Set();document.querySelectorAll('#layers input[data-k]').forEach(i=>{if(i.checked)s.add(i.dataset.k)});return s}
+function applyLayers(){
+ const on=enabled();fg.clearLayers();hot=null;
+ for(const name of ORDER)for(const key of Object.keys(buckets).filter(k=>k.startsWith(name+':')))if(on.has(key))buckets[key].forEach(l=>fg.addLayer(l));
+}
+function panel(){
+ let h='';
+ for(const name of ORDER){
+  if(name==='edits'){const n=(buckets['edits:all']||[]).length;h+=`<label><input type="checkbox" data-k="edits:all" checked>${swatch('line',EDIT)}Hand-edited (edits.geojson)<span class="n">${n}</span></label>`;continue}
+  const fs=D.layers[name],subs={};for(const f of fs){const k=SUB[name](f.p);(subs[k]=subs[k]||[]).push(f)}
+  const ks=Object.keys(subs),kind=kindOf(fs[0].g);
+  if(ks.length===1&&ks[0]==='all'){const key=name+':all';h+=`<label><input type="checkbox" data-k="${key}" ${OFF.has(key)?'':'checked'}>${swatch(kind,STYLE[name](fs[0].p))}${LAYER_N[name]}<span class="n">${fs.length}</span></label>`;continue}
+  h+=`<label><input type="checkbox" data-g="${name}" checked>${LAYER_N[name]}<span class="n">${fs.length}</span></label>`;
+  const order=Object.keys(SUBN[name]||{}).filter(k=>k in subs).concat(ks.filter(k=>!(k in (SUBN[name]||{}))));
+  for(const k of order){const key=name+':'+k;h+=`<label class="sub"><input type="checkbox" data-k="${key}" data-p="${name}" ${OFF.has(key)?'':'checked'}>${swatch(kind,STYLE[name](subs[k][0].p))}${esc(SUBN[name]?.[k]||k)}<span class="n">${subs[k].length}</span></label>`}
+ }
+ $('layers').innerHTML=h;
+ $('layers').addEventListener('change',e=>{
+  const g=e.target.dataset.g;if(g)document.querySelectorAll(`#layers input[data-p="${g}"]`).forEach(i=>i.checked=e.target.checked);
+  const p=e.target.dataset.p;if(p){const all=[...document.querySelectorAll(`#layers input[data-p="${p}"]`)];const gi=document.querySelector(`#layers input[data-g="${p}"]`);gi.checked=all.some(i=>i.checked);gi.indeterminate=gi.checked&&!all.every(i=>i.checked)}
+  applyLayers();
+ });
+}
+
+/* ---------- grid ---------- */
+const GN={foot:'Foot',mt:'MT',trk:'Tracked',cover:'Cover',los:'LOS'};
+const GTITLE={foot:'Movement cost on foot, min per 100 m',mt:'Movement cost, wheeled MT, min per 100 m',trk:'Movement cost, tracked, min per 100 m',cover:'Concealment: hidden from observation beyond…',los:'Line-of-sight class'};
+let cellsP=null;
+function loadCells(){return cellsP=cellsP||fetch(G.bin).then(r=>r.text()).then(t=>{const s=atob(t.trim()),u=new Uint8Array(s.length);for(let i=0;i<s.length;i++)u[i]=s.charCodeAt(i);cells=u})}
+function setGrid(m){
+ gridMetric=m||null;
+ document.querySelectorAll('#gridseg button').forEach(b=>b.setAttribute('aria-pressed',String((b.dataset.m||null)===gridMetric)));
+ if(gridLayer){map.removeLayer(gridLayer);gridLayer=null}
+ if(!gridMetric){$('glegend').innerHTML='<p>Off. Pick a metric to show the 100-yd cells (Malay grid; one six-figure reference each). Hover for cell values.</p>';return}
+ const M=G.metrics[m];
+ gridLayer=L.imageOverlay(M.f,bb(G.bounds),{pane:'grid',opacity:$('gop').value/100,interactive:false,className:'grid-img'}).addTo(map);
+ $('glegend').innerHTML=`<p style="margin:2px 0 0">${GTITLE[m]}</p><div class="ramp">`+M.legend.map(([lab,c])=>`<div><i class="${lab.startsWith('∞')?'hatch':''}" style="${lab.startsWith('∞')?'':'background:'+c}"></i>${esc(lab.replace(' impassable',''))}</div>`).join('')+'</div>'+(M.kind==='cost'?'<p style="margin-top:3px">∞ = impassable (hatched). Road cost where a road crosses the cell.</p>':'');
+ loadCells().then(()=>{window.APP.cells=true});
+}
+$('gop').addEventListener('input',()=>{if(gridLayer)gridLayer.setOpacity($('gop').value/100)});
+
+/* ---------- history ---------- */
+let histG=L.layerGroup(),routeG=L.layerGroup();
+function legs(){const s=D.history.route.stops,n=l=>l.split(' ').slice(0,2).join(' '),o=[];for(let i=1;i<s.length;i++){const d=s[i].chain_m-s[i-1].chain_m;o.push([`${n(s[i-1].label)} → ${n(s[i].label)}`,`${(d/1000).toFixed(2)} km (${(d/1609.34).toFixed(2)} mi)`])}return o}
+function history(){
+ const H=D.history,r=H.route;
+ const ll=r.xy.map(P);
+ ROUTE.forEach((s,i)=>{const l=L.polyline(ll,Object.assign({renderer:rend,interactive:i===1},s));if(i===1)hov(l,{layer:'route',p:r},s,Object.assign({},s,{weight:6.5}));routeG.addLayer(l)});
+ const mid=ll[Math.floor(ll.length*0.45)];
+ routeG.addLayer(L.marker(mid,{pane:'hist',interactive:false,icon:L.divIcon({className:'rl',html:`MS 60 → MS 79 · ${(r.len_m/1000).toFixed(1)} km`,iconAnchor:[-8,8]})}));
+ $('routesw').outerHTML=swatch('route',ROUTE);
+ $('routelab').innerHTML=`Trunk road MS 60 (Trolak) → MS 79 <span class="n">${(r.len_m/1000).toFixed(1)} km</span>`;
+ H.marks.forEach((m,i)=>{
+  const mk=L.marker(P(m.xy),{pane:'hist',icon:L.divIcon({className:'hm',html:`<b>${i+1}</b><span>${esc(m.label)}</span>`,iconAnchor:[-6,-6]}),keyboard:false});
+  const dot=L.circleMarker(P(m.xy),{pane:'hist',renderer:histR,radius:5,color:'#111',weight:2,fillColor:'#ffd400',fillOpacity:1});
+  [mk,dot].forEach(l=>{l.on('mouseover',e=>{if(!touch){hot={layer:'hist',p:m};showCard(e.originalEvent.clientX,e.originalEvent.clientY,m.xy[0],m.xy[1])}});l.on('mouseout',()=>{if(!touch&&hot&&hot.p===m)hot=null});l.on('click',()=>{tapHot={layer:'hist',p:m}})});
+  histG.addLayer(dot);histG.addLayer(mk);
+ });
+ $('hist').innerHTML=H.marks.map((m,i)=>`<div class="hist" data-i="${i}" tabindex="0"><span class="badge">${i+1}</span><b>${esc(m.title)}</b>`+
+  (m.pos?`<div class="r">sheet ${esc(m.pos.sheet)} · ${esc(m.pos.source)} ${esc(m.pos.verdict)}</div>`:'')+
+  m.checks.slice(0,1).map(c=>`<div class="r">${esc(c.check.replace('->','→'))}: <b>${c.sheet_km} km</b> (${c.sheet_mi} mi) vs ${esc(c.expect)} · ${esc(c.verdict)}</div>`).join('')+'</div>').join('')+
+  `<p style="margin-top:4px">Legs along the road: ${legs().map(l=>`${esc(l[0])} ${esc(l[1])}`).join('; ')}. Milestones 54–84 average ${H.spacing.mean} mi apart (sd ${H.spacing.sd}); resolve source positions by milestone number.</p>`;
+ const go=i=>{const m=H.marks[i];map.flyTo(P(m.xy),5,{duration:.6});map.once('moveend',()=>{const pt=map.latLngToContainerPoint(P(m.xy)),o=$('map').getBoundingClientRect();tapHot={layer:'hist',p:m};pinned=true;showCard(o.left+pt.x,o.top+pt.y,m.xy[0],m.xy[1])})};
+ $('hist').addEventListener('click',e=>{const n=e.target.closest('.hist');if(n)go(+n.dataset.i)});
+ $('hist').addEventListener('keydown',e=>{const n=e.target.closest('.hist');if(n&&e.key==='Enter')go(+n.dataset.i)});
+ const upd=()=>{$('route').checked?routeG.addTo(map):map.removeLayer(routeG);$('hmarks').checked?histG.addTo(map):map.removeLayer(histG)};
+ $('route').onchange=upd;$('hmarks').onchange=upd;upd();
+}
+
+/* ---------- QA ---------- */
+let hcG=L.layerGroup(),hcSub='all';
+function qa(){
+ const Q=D.handcheck,pts=Q.points;
+ $('hcsw').outerHTML=swatch('pt',HC(true)).replace('class="sw"','class="sw" style="width:11px"')+swatch('pt',HC(false)).replace('class="sw"','class="sw" style="width:14px"');
+ const draw=()=>{
+  hcG.clearLayers();const ps=pts.filter(p=>hcSub==='all'||p.sample==='random');let ok=0;
+  for(const p of ps){const r=p.pred===p.truth;ok+=r;const s=HC(r),l=L.circleMarker(P(p.xy),Object.assign({renderer:rend},s));hov(l,{layer:'hc',p},s,Object.assign({},s,{weight:s.weight+1.5}));hcG.addLayer(l)}
+  $('hcn').textContent=`${ok} ✓ / ${ps.length-ok} ✗`;
+  const S=Q.score[hcSub];
+  $('qa').innerHTML=`<table><tr><th>${hcSub==='all'?'All 235':'130 random'} · acc ${S.accuracy}</th><th>prec.</th><th>recall</th><th>n true</th><th>n pred</th></tr>`+
+   S.classes.map(c=>{const v=S.per_class[c];return `<tr><td>${swatch('poly',STYLE.areas({class:c})).replace('class="sw"','class="sw" style="display:inline-block;vertical-align:-2px;width:14px;margin-right:4px"')}${esc(AREA_N[c])}</td><td>${fmt(v.precision)}</td><td>${fmt(v.recall)}</td><td>${v.n_true}</td><td>${v.n_pred}</td></tr>`}).join('')+'</table>';
+ };
+ draw();
+ $('qanote').innerHTML=`Scores from handcheck_score.json (raster). Points on the map are coloured against the vectorised areas layer, which agrees on ${pts.filter(p=>p.pred===p.truth).length} of ${pts.length}. Rules were tuned after the first run (0.877 overall), so later scores are optimistic. Kampong is under-detected (recall .46).`;
+ $('hc').onchange=()=>{$('hc').checked?hcG.addTo(map):map.removeLayer(hcG)};
+ $('hcseg').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;hcSub=b.dataset.s;$('hcseg').querySelectorAll('button').forEach(x=>x.setAttribute('aria-pressed',String(x===b)));draw()});
+ $('edits').innerHTML=D.edits.map(e=>`<p><b>${esc(e.id)}</b> ${esc(e.op)} ${esc(e.layer)} ${esc(e.class||'')} (conf ${esc(e.conf||'—')}): ${esc(e.note||'')}</p>`).join('');
+}
+
+/* ---------- load ---------- */
+window.APP={map,ready:false,cells:false,chunksOn:()=>chunks.filter(c=>c.on).length,setGrid,cellAt:(x,y)=>cellAt(x,y)};
+fetch('data.json').then(r=>r.json()).then(d=>{
+ D=d;G=d.grid;const S=d.sheet,full=[[0,0],[S.h,S.w]];
+ L.imageOverlay(S.overview,full,{interactive:false,pane:'img'}).addTo(map);
+ chunks=S.chunks.map(c=>({bounds:L.latLngBounds(bb(c.b)),layer:L.imageOverlay(c.f,bb(c.b),{interactive:false,pane:'chunk'}),on:false}));
+ map.setMaxBounds(L.latLngBounds(full).pad(.15));map.fitBounds(full);
+ MS=d.layers.milestones.filter(f=>f.p.count==='perak').map(f=>({ms:f.p.ms,x:f.g.coordinates[0],y:f.g.coordinates[1]}));
+ const g=d.georef;
+ $('georef').textContent=`${g.n_gcp} intersections of the printed 1000-yd Malay grid, 2nd-order fit, RMS ${g.grid_rms_m} m (max ${g.grid_max_m} m). Independent check on the printed graticule (${g.graticule_n} offsets): RMS ${g.graticule_rms_m} m, max ${g.graticule_max_m} m. Readout lat/lon is WGS84 (Kertau datum shift applied).`;
+ build();panel();applyLayers();history();qa();
+ $('gridseg').innerHTML='<button aria-pressed="true">Off</button>'+Object.keys(G.metrics).map(m=>`<button data-m="${m}" aria-pressed="false">${GN[m]}</button>`).join('');
+ $('gridseg').addEventListener('click',e=>{const b=e.target.closest('button');if(b)setGrid(b.dataset.m)});
+ setGrid(null);refreshChunks();window.APP.ready=true;
+});
+}
+</script>
+</body>
+</html>

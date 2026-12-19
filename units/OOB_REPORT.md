@@ -1,6 +1,6 @@
 # OOB and unit-normalisation report
 
-Generated 2026-12-19 from 57 landed batches (bpo01, jma01, jma02, jma03, kir01, kir02, kir03, kir04, kir05, kir06, kir07, kir08, per01, per02, per03, per04, per05, per06, pra01, pra02, pra03, pra04, pra05, pra06, pra07, pra08, wgm01, wgm02, wgm03, wgm04, wgm05, wgm06, wgm07, wgm08, wgm09, wgm10, wgm11, wgm12, jmb01, jmb02, supp01, fix01, mal01, mal02, mal03, mal04, mal05, bpp1_01, bpp1_02, bpp3_01, bpp3_02, percp1_01, percp1_02, percp1_03, percp4_01, percp4_02, percp4_03); 11747 records; 317 units (209 Commonwealth, 108 Japanese). Rebuild: `python3 units/rebuild.py`.
+Generated 2026-12-19 from 57 landed batches (bpo01, jma01, jma02, jma03, kir01, kir02, kir03, kir04, kir05, kir06, kir07, kir08, per01, per02, per03, per04, per05, per06, pra01, pra02, pra03, pra04, pra05, pra06, pra07, pra08, wgm01, wgm02, wgm03, wgm04, wgm05, wgm06, wgm07, wgm08, wgm09, wgm10, wgm11, wgm12, jmb01, jmb02, supp01, fix01, mal01, mal02, mal03, mal04, mal05, bpp1_01, bpp1_02, bpp3_01, bpp3_02, percp1_01, percp1_02, percp1_03, percp4_01, percp4_02, percp4_03); 11747 records; 321 units (213 Commonwealth, 108 Japanese). Rebuild: `python3 units/rebuild.py`.
 
 ## 1. Coverage of unit names
 
@@ -55,9 +55,9 @@ By record type (records whose primary unit names all resolve / records with a pr
 
 ## 2. Units added this round
 
-2 added to the 315 that existed before (previous round); total now 317. Ids of the prototype are unchanged; 16 prototype parents were corrected to the Dec 1941 charts (units/units_parent_fixes.txt).
+6 added to the 315 that existed before (previous round); total now 321. Ids of the prototype are unchanged; 16 prototype parents were corrected to the Dec 1941 charts (units/units_parent_fixes.txt).
 
-**Commonwealth** (2): `C_6381BTY`, `C_351BTY`
+**Commonwealth** (6): `C_6381BTY`, `C_351BTY`, `C_8DIVAASC`, `C_8DIVAMSP`, `C_2_3RESMT`, `C_JVE`
 
 **Japanese** (0): 
 

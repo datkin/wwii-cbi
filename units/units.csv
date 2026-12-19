@@ -63,10 +63,10 @@ C_80ATK,C,80 A/Tk,80th Anti-Tank Regiment,regt,arty,C_11DIV,,,kirby/app10_oob.md
 C_215ATK,C,215 A/Tk Bty,215th Anti-Tank Battery (80 A/Tk Regt),bty,arty,C_80ATK,,,gold kirby/prasad,
 C_272ATK,C,272 A/Tk Bty,272nd Anti-Tank Battery,bty,arty,C_9DIV,,,gold kirby 4735,parent corrected from C_LOC: Kirby App.10 '1st Bty. 80th A/Tk. Regt.' under 9th Indian Div = 272 Bty (prasad:2950 '80 A/Tk Regt (less 272 Battery with the 9th Indian Division)'; bmh/9ind note 9); with Moir's L of C force only from 2 Jan (prasad:4619; kirby1:4735)
 C_2ATK,C,2 A/Tk Bty,2nd Anti-Tank Battery,bty,arty,C_11DIV,,,gold prasad 4638,parent not in OOBs
-C_16ATK,C,16 A/Tk Bty,16th Anti-Tank Battery,bty,arty,C_11DIV,,,gold prasad,parent not in OOBs
+C_16ATK,C,16 A/Tk Bty,16th Anti-Tank Battery,bty,arty,C_11DIV,,,gold prasad,"parent not in OOBs; not the Australian 16 A/Tk Bty of 2/4 A-Tk Regt (Jemaluang, Dec 41; awm52-2-19 dec-p.119, dec-p.148), which is C_4ATKAUS"
 C_16LAA,C,16 LAA Bty,16th Light Anti-Aircraft Battery H.K.S.R.A.,bty,arty,C_IIICORPS,,,gold kirby 4853,
 C_73BTY,C,73 Fd Bty,73rd Field Battery,bty,arty,C_5FD,,,gold kirby 4719,"parent corrected from C_LOC: 73 Fd Bty is a battery of 5th Fd Regt (bmh/9ind, divisional troops); supporting 8 Bde at 8 Dec, transferred 'from 8th Brigade' to Moir 1 Jan (kirby1:4719); L of C was a dated attachment, see oob_reorg.csv"
-C_350BTY,C,350 Fd Bty,350th Field Battery,bty,arty,C_11DIV,,,gold kirby 4863,
+C_350BTY,C,350 Fd Bty,350th Field Battery,bty,arty,C_11DIV,,,gold kirby 4863,"HQ RAA has 350 Fd Bty as ""135[sic] Fd Regt RA"" (awm52-raa:feb-p79) and ""7[?] Fd Regt RA"" (awm52-raa:p.144); regiment unresolved, parent kept"
 C_352BTY,C,352 Fd Bty,352nd Field Battery (88 Fd Regt),bty,arty,C_88FD,,,gold prasad 4818/4836,
 C_464BTY,C,464 Fd Bty,464th Field Battery,bty,arty,C_LOC,,,gold prasad 4700,
 C_23FDCOY,C,23 Fd Coy,23rd Field Company S. & M.,coy,eng,C_11DIV,,,kirby/app10_oob.md,
@@ -125,7 +125,7 @@ C_LAYCOL,C,Laycol,"Laycol (6 Bde column, Brig Lay)",force,inf,C_11DIV,,,extract 
 C_BANCOL,C,Bancol,Bancol,force,inf,C_11DIV,,,extract,
 C_MASSY,C,Massy Force,"Massy Force (55th Bde, Brig Massy-Beresford)",force,inf,C_18DIV,,,extract (kirby/prasad),
 C_TOM,C,Tomforce,Tomforce,force,inf,C_MALAYA,,,extract,
-C_MERRETT,C,Merrett's Force,Merrett's Force,force,inf,C_8AUSDIV,,,extract,Lt-Col Merrett (2/26 Bn)
+C_MERRETT,C,Merrett's Force,Merrett's Force,force,inf,C_8AUSDIV,,,extract,"Maj R.O. Merrett (2/20 Bn, OC A Coy); composite 2/19-2/20 force, 9-11 Feb 1942; wounded night 10/11 Feb (awm52-2-20:p25-26)"
 C_MURRAY,C,Murray Force,Murray Force,force,inf,C_MALAYA,,,extract,
 C_MACFORCE,C,Macforce,Macforce,force,inf,C_MALAYA,,,extract,
 C_HOLMES,C,Holmes Force,Holmes Force (Lt-Col Holme),force,inf,C_MALAYA,,,extract,
@@ -285,7 +285,7 @@ C_COASTAL,C,Coastal area,Selangor coastal area force (Brig Moorhead from 5 Jan 1
 C_EASTFLEET,C,Eastern Fleet,Eastern Fleet / RN Far East (naval; not a ground unit),fleet,naval,C_FEC,,,bp:914; perc:1229,Phillips (killed 10 Dec 1941) then Layton
 C_RNSING,C,RN Singapore,"Senior Naval Officer, Singapore",command,naval,C_FEC,,,perc:1754,Rear-Admiral Spooner from 5 Jan 1942
 C_FEC,C,Far East Command,"C-in-C Far East (Brooke-Popham, then Pownall; then ABDA)",command,hq,C_ABDA,,,bp; perc:1755,
-C_65BTY,C,65 Bty,65th Battery (Australian anti-tank/field battery with the 2/29th at Bakri),bty,arty,C_8AUSDIV,,,wig12:113,supported 2/29th Bn at Bakri 17-19 Jan 1942
+C_65BTY,C,65 Bty,"65th Field Battery, 2/15th Field Regiment AIF (25-pdr)",bty,arty,C_2_15FD,,,wig12:113,"formed 30 Dec 41 from B Tp 29 Bty and D Tp 30 Bty (awm52-2-15fd:p184); under 45 Ind Bde at Muar, Bakri and Parit Sulong 15-22 Jan 1942; supported 2/29th Bn at Bakri 17-19 Jan 1942"
 J_LOCTPS,J,25 Army L of C,"25th Army line-of-communication, duty and service units (motor transport, land/sea duty, construction, airfield, anchorage, hospital, ordnance...)",grp,svc,J_25ARMY,,,kirby/app15.md B; jm54:269,"36,719 men (Kirby App.15 B)"
 J_21CAV,J,21 Cav,21st Cavalry Regiment (6th Division),regt,recce,J_25ARMY,,,jm54:1132-1137,"attached to 5th Division, then Army Crossing Operations Unit"
 J_15CAV,J,15 Cav,15th Cavalry Regiment,regt,recce,J_25ARMY,,,jm54:1133-1137,"attached to 18th Division, then Army Crossing Operations Unit"
@@ -316,3 +316,7 @@ J_BORNEOBASE,J,Borneo Base Force,Borneo Base Force (Yokosuka 2nd Special Naval L
 J_YOK2SNLF,J,Yok 2 SNLF,Yokosuka 2nd Special Naval Landing Force (naval infantry),bn,naval,J_BORNEOBASE,,,"jm107 (JM-107, Japanese Navy) Chart 2c, 3b","naval landing troops; Borneo, not Malaya"
 J_UNODET,J,Uno Det,"Uno Detachment, 15th Army (3 inf bns of 55th Div, 1 arty coy, 1 signal unit)",det,inf,J_55DIV,,,"jm107 s185, 242","landed Nakhon, Prachuap, Chumphon, Bandon 8 Dec (Thailand, not Malaya); the 143rd Inf Regt is the 55th Div regiment in Malaya sources (kirby p.3184), identity not stated in JM-107"
 J_33DIV,J,33 Div,Japanese 33rd Division,div,hq,J_15ARMY,,,jm107 s121,assigned to 15th Army (Thailand/Burma) by the Army-Navy Agreement of 10 Nov 1941; not in Malaya
+C_8DIVAASC,C,8 Div AASC,HQ AASC 8 Aust Div (CASC Westforce),hq,svc,C_8AUSDIV,,,awm52-aasc,
+C_8DIVAMSP,C,8 Div Amn Sub Park,8 Div Ammunition Sub Park (1 Aust Corps Amn Park),coy,svc,C_8DIVAASC,,,awm52-asp,
+C_2_3RESMT,C,2/3 Res MT Coy,2/3 Reserve MT Company AASC,coy,svc,C_IIICORPS,,,awm52-2-3mt,"worked for III Corps to 15 Jan 1942, then AIF/Westforce"
+C_JVE,C,JVE,Johore Volunteer Engineers,coy,eng,C_MALAYA,,,awm52-22bde:p118,parent not verified

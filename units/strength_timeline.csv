@@ -66,9 +66,9 @@ C_2_10FD,1941-12-06,665,,,,,,,,,reported,stated,awm52-2-10fd:dec-p74,h,"AF W.300
 C_2_10FD,1941-12-13,649,,,,,,,,,reported,stated,awm52-2-10fd:dec-p75,h,"field return: 37 offrs, 612 ORs; OR deficit 38 (awm52-2-10fd:dec-p75; awm52-2-10fd:dec-p81-82); officer return dated by page order; contemporary",2/10 Fd Regt
 C_2_10FD,1941-12-20,649,,,,,,,,,reported,stated,awm52-2-10fd:dec-p76,h,"field return: 38 offrs, 611 ORs; OR deficit 19 (awm52-2-10fd:dec-p76; awm52-2-10fd:dec-p83-84); officer return dated by page order; contemporary",2/10 Fd Regt
 C_2_10FD,1941-12-27,656,,,,,,,,,reported,stated,awm52-2-10fd:dec-p77,h,"field return: 38 offrs, 618 ORs; 3 surplus, 15 deficit; last return in the files (awm52-2-10fd:dec-p77; awm52-2-10fd:dec-p85-86); officer return dated by page order; contemporary",2/10 Fd Regt
-C_2_10FD,1942-02-09,200,,,,,,,,,reported,stated,wig15:191,m,,the 2/10th Field Company
 C_2_10FDCOY,1942-02-09,240,,,,,,,,,reported,approx,awm52-2-10fdcoy:p20,m,"all ranks, split not given: '4 Bren Guns & 4 Tommy Guns for 240 men' before Ama Keng (awm52-2-10fdcoy:p20); Feb log reconstructed after the surrender (awm52-2-10fdcoy:p23)",2/10 Fd Coy
 C_2_10FDCOY,1942-02-09,155,,,,,,,,,after_loss,stated,awm52-2-10fdcoy:p21,m,5 offrs + 150 ORs reassembled at Bulim 14:00 after Ama Keng; ~30 more went straight to G.B.D. (awm52-2-10fdcoy:p20-21); Feb log reconstructed after the surrender (awm52-2-10fdcoy:p23),2/10 Fd Coy
+C_2_10FDCOY,1942-02-09,200,,,,,,,,,reported,stated,wig15:191,m,,the 2/10th Field Company
 C_2_10FDCOY,1942-02-10,197,,,,,,,,,reported,stated,awm52-2-10fdcoy:p21,m,5 offrs + 192 ORs at Stevens Rd with reinforcements from G.B.D. (awm52-2-10fdcoy:p21); Feb log reconstructed after the surrender (awm52-2-10fdcoy:p23),2/10 Fd Coy
 C_2_10FDCOY,1942-02-15,177,,,,,,,,,reported,approx,awm52-2-10fdcoy:p51,m,armistice nominal roll in the field: 6 offrs + ~171 ORs (count +-3); plus 1 offr and 17 ORs in hospital (awm52-2-10fdcoy:p51; awm52-2-10fdcoy:p54-56),2/10 Fd Coy
 C_2_12FDCOY,1941-12-06,250,,,,,,,,,reported,stated,awm52-2-12fdcoy:dec-p141,h,"AF W.3008/3009 field return: 6 offrs (dec-p133) + 244 ORs (WO2 1, S/Sgt 1, Sgts 6, Cpls 20, Sprs 216; deficit 2) (awm52-2-12fdcoy:dec-p133; awm52-2-12fdcoy:dec-p141); contemporary",2/12 Fd Coy
@@ -162,6 +162,8 @@ C_2_30AIF,1941-12-20,800,,,,,,,,,reported,stated,awm52-2-30:dec-p55,h,"field ret
 C_2_30AIF,1941-12-27,791,,,,,,,,,reported,stated,awm52-2-30:dec-p60,h,"field return, last before contact: 35 offrs, 756 ORs (prev. 767 ORs), 37 on detachment, 20 OR reinfs required; Bn brought to W.E. 9 Jan from 30 reinfs training with it, figure not stated (awm52-2-30:dec-p60; awm52-2-30:dec-p62-63; awm52-2-30:p4)",2/30 Bn
 C_2_30AIF,1942-01-14,38,,,,,,,,,reported,stated,wig11:462,m,the party with Duffy,Duffy
 C_2_30AIF,1942-02-15,1160,,,,,,,,,after_loss,stated,awm52-2-30:app-p4,m,"PW-camp summary (~1945): 1,160 PW (57 offrs) of 1,300 ever on strength in Malaya (60 offrs); battle casualties (dead + missing) 97 (2 offrs); 43 repatriated; PW total, not a field strength at the cease-fire (awm52-2-30:app-p4)",2/30 Bn
+C_2_3RESMT,1941-10-04,396,,,,,,,,,reported,stated,awm52-2-3mt:dec-p10,h,"Pro-forma AFW 3009 W/E 4.10.41: ORs posted 396 against war establishment 471 (deficiency 77, surplus 2); officers not on the form",2/3 Res MT Coy
+C_2_3RESMT,1941-10-04,471,,,,,,,,,establishment,stated,awm52-2-3mt:dec-p10,h,War establishment ORs (AFW 3009 pro-forma),2/3 Res MT Coy
 C_2_4MG,,2000,,,,,,,,,reported,quoted,prasad:5280,m,"'From Australia came a machine-gun battalion and 2,000 reinforcements'; nq=exact","a machine-gun battalion and 2,000 reinforcements"
 C_2_4MG,1942-01-24,863,,,,,,,,,reported,stated,awm52-2-4mg:p10,m,"ms 'Strength 863 All Ranks' on landing at Singapore 24 Jan; officer/OR split not stated; includes the 144 2nd-4th Reinforcements embarked at Fremantle 16 Jan and kept with the Bn on Div orders (awm52-2-4mg:p8; awm52-2-4mg:p12); 94 men left at Fremantle (awm52-2-4mg:p8), which may account for Wigmore's 942 (wig13:206); diary reconstructed from memory (awm52-2-4mg:p4)",2/4 MG Bn
 C_2_4MG,1942-01-24,,,,942,,,,,,reported,stated,wig13:206,h,arrived 24 January,the 2/4th Australian Machine Gun Battalion
@@ -211,6 +213,10 @@ C_7_6RAJ,1942-01-16,,2,120,,,,,,,after_loss,stated,kirby1:5240,h,'all but two of
 C_7_6RAJ,1942-01-17,90,,,,,,,,,reported,approx,prasad:5022,m,each of about 90 rifles; nq=approx; sub-unit of C_7_6RAJ,two companies
 C_80ATK,,,,,,,36,,,thirty-six 2-pounders,reported,stated,perc:1136,h,,the 80 Anti-Tank Regiment
 C_85ATK,,,,,,,48,,,,reported,stated,kirby1:4414,h,,85th Anti-Tank Regiment
+C_8DIVAASC,1941-12-06,82,,,,,,,,,reported,stated,awm52-aasc:dec-p96,m,HQ AASC only: weekly field return incl. Ind Workshop Sec 1/40 formed 2 Dec,HQ AASC
+C_8DIVAASC,1942-02-15,1907,,,,,,,,,reported,stated,awm52-aasc:pow-p2,m,"Strength of the AASC 8 Aust Div at capitulation (HQ, 1 and 2 Coys, Amm Sub Park, Sec 2/2 Res MT, 2/4 Res MT, Sec 2/2 MAC, 2/3 MAC, 8 and 9 SPS, bakery sub-sec); written Changi 1942-43",AASC 8 Aust Div
+C_8DIVAMSP,1941-11-29,189,,,,,,,,,reported,stated,awm52-asp:dec-76,h,5 off + 184 OR (est 202),8 Div Amn Sub Park
+C_8DIVAMSP,1942-01-31,201,,,,,,,,,reported,stated,awm52-asp:dec-188/245,m,5 off + 196 OR,8 Div Amn Sub Park
 C_9DIV,,,,,,,,,60,,reported,approx,prasad:4964,m,'just sixty per cent of its total strength',the 9th Indian Division
 C_AADEF,,,,,,,150,,,,reported,approx,kirby1:6173,h,'about one hundred and fifty guns' at the end of January; nq=approx,the anti-aircraft defences
 C_ASRB,,440,,,,,,,,,reported,stated,kirby1:6185,h,'440 strong'; three companies; nq=exact,a Special Reserve Battalion
