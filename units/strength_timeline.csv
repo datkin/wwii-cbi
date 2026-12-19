@@ -206,6 +206,7 @@ C_BRITBN,1942-02-11,130,,,,,,,,,reported,stated,prasad:6221,h,on reaching the Re
 C_BRITBN,1942-02-11,400,,,,,,,,,reported,approx,wig16:389,h,nq=approx,the Punjabis and the British Battalion
 C_CMDRESERVE,,,,,,,,,,One Brigade Group,reported,stated,perc:2335,h,,Command Reserve
 C_DALFORCE,,2000,,,,,,,,,establishment,stated,reconstructed/oob_1942-02-08.csv,m,"units.csv est_men/est_tanks: 'initial 2,000 planned'; companies attached to Area commands",
+C_DALFORCE,1942-02-01,3000,,,,,,,,,reported,approx,awm52-8divgs:p14,l,"09:00 1 Feb Malaya Comd advised a force of Chinese irregulars 'approx 3000 strong, being formed' under Lt-Col Dalley, coys 'approx 200 strong' to 22 and 44 Bdes for patrolling the mangrove coast; a figure for the force being formed, not a count; officer/OR split not stated; against units.csv 'initial 2,000 planned'; Div HQ Feb log, a reconstruction headed 'All times approximate'",DALFORCE
 C_EASTFORCE,,,,,,,,,,One Brigade Group at full strength,reported,approx,perc:2330,h,,Eastforce
 C_FLTSQN,,,,,,,,,,establishment raised from 4 I.E. Singapore III to 6 I.E. Catalinas; no additional crews,reported,stated,maltby:455,h,,No. 205 Squadron
 C_FLTSQN,1941-11-22,,,,,,,,,10 Buffaloes serviceable,reported,stated,maltby:3092,m,,"No. 21(F) Squadron, R A A F"
@@ -255,6 +256,7 @@ C_MERRETT,1942-02-10,200,,,,,,,,,reported,stated,awm52-22bde:p122,m,"10:00 Bde o
 C_MERRETT,1942-02-10,200,,,,,,,,,reported,approx,wig16:315,h,nq=approx,Merrett Force
 C_MERRETT,1942-02-10,500,,,,,,,,,reported,approx,wig16:68,m,total strength at this stage; nq=approx,the 2/18th and Merrett Force
 C_MUARFORCE,,4000,,,,,,,,,reported,stated,prasad:5092,h,total,the Muar force
+C_MUARFORCE,1942-01-22,80,,,,,,,,,after_loss,stated,awm52-8divgs:p9,m,"Anderson's party only: Lt-Col Anderson (comd Muar Force) 'picked up with 80 personnel immediately NORTH of YONG PENG X rds', 22:00 22 Jan; a further party 'approx 100' reached Yong Peng 17:00 23 Jan, more expected (awm52-8divgs:p9); not the force's total survivors; officer/OR split not stated; Div HQ Jan log, compiled from memory (awm52-8divgs:p57)",MUAR force
 C_PENANG,,,,,,,2,,,,reported,stated,perc:266,m,"one Infantry Volunteer battalion, two 6-in. batteries with searchlights; fixed-d",The Penang Garrison
 C_PERAKFLOT,,,,,,,,,,only two motor launches,after_loss,stated,kirby1:4743,h,,the Perak Flotilla
 C_RAAF,1941-12-08,,,,,,,,,each reduced to 4 serviceable aircraft,after_loss,stated,maltby:869,h,,Nos. 21 (F) R.A.A.F. and 27 (NF) Squadrons
@@ -272,6 +274,7 @@ C_SINGFORT,,,,,,,,,,Two weak Infantry Brigades and the Straits Settlements Volun
 C_TESTER,1942-01-11,,,,200,,,,,,after_loss,approx,kirby1:5000,h,reduced to some 200 all ranks; nq=approx,Tester’s force
 C_WESTFORCE,,,,,,,,,,The equivalent of one strong division,reported,approx,perc:2331,h,,Westforce
 C_XBN,1942-02-10,450,,,,,,,,,reported,approx,awm52-22bde:p140,m,"formed at GBD 10 Feb from the 'fit men of 22 Aust Inf Bde, approx 550': 3 coys of 4 pls 'approx strength 150' each (2/18, 2/19, 2/20 men) plus Bn HQ and HQ Coy (awm52-22bde:p140-141); men = the three rifle coys; officer/OR split not stated; against Wigmore's ~200 (wig16:258); 22 Bde App A (X Bn narrative compiled from survivors' reports, fair copy at Changi)",X Bn
+C_XBN,1942-02-10,600,,,,,,,,,reported,approx,awm52-8divgs:p46,l,"'a Bn of 600 was formed at the Union Jack Club', called X Bn, under Lt-Col Boyes, 16:00 10 Feb; officer/OR split not stated; probably the planned figure (cf. 22 Bde App A ~450 in coys of 'approx 550' fit men, awm52-22bde:p140; Wigmore ~200, wig16:258); Div HQ Feb log, a reconstruction headed 'All times approximate' (awm52-8divgs:p14)",X Bn
 C_XBN,1942-02-10,200,,,,,,,,,after_loss,approx,wig16:258,h,about 200 Australians mustered by Lieut Colonel Boyes; nq=approx,"""X"" Battalion"
 C_XBN,1942-02-11,,,,,,,,,,after_loss,stated,kirby1:6727,m,'Only a few survivo[rs] succeeded in finding their way back to Reformatory Road'; nq=few; loss cat survivors,‘X’ Battalion
 J_114INF,,3500,,,,,,,,,reported,stated,wig07:307,h,"each regiment 3,500 strong",114th and 124th Regts

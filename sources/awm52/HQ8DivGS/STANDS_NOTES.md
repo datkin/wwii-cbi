@@ -1,5 +1,9 @@
 # Proposed changes to `analysis/stands/stands.csv` from the HQ 8 Aus Div GS war diary (AWM52 1/5/17/4) and notes (AWM52 1/5/17/5)
 
+**Status: APPLIED 2026-12-19** to `analysis/stands/stands.csv`, `units/strength_manual.csv`, `docs/design/rule-ledger.md` and
+`docs/design/logistics-evidence.md` (stands v0.12); see `analysis/stands/CHANGELOG_awm52_8divgs.md` for every change, the options chosen and
+the proposals not applied (the 2/15 Fd Regt gun losses went to S34, not S35; R-ARTY-1 and R-CA-1 not added; outcome questions S36 and S37 open). The text below is the proposal as written.
+
 These are proposals only: `stands.csv` and `units/*` have **not** been edited.
 
 **Citation prefixes.**
