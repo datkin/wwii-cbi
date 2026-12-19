@@ -1,0 +1,30 @@
+side,unit,strength_or_equipment,role,page,conf
+J,Takumi Detachment (佗美支隊) HQ: Maj-Gen Takumi Hiroshi CO 23rd Inf Bde,about 5310 all ranks (text); 5318 took part 8-11 Dec (193 officers + 259 NCO + 4839 men + 26 civilians; Table 2),Kota Bharu landing force under 25th Army; HQ incl. Army propaganda team,0745;0748;0763,high
+J,23rd Infantry Brigade HQ,97 took part (Table 2),detachment HQ,0763,high
+J,56th Infantry Regiment (歩兵第五十六聯隊): Col Nasu CO,2903 took part (101 officers + 2770 NCO/men + 12 civ),first-line regiment less 2nd Bn (less 5th Coy); right bn Matsuoka (on Ayatosan Maru) and left bn Shikii (on Awajisan Maru) made the first trip,0745;0749;0763;0766-0769,high
+J,2nd Bn 56th Inf (less 5th Coy and 1 plt): Maj Nakamura,strength in 56 Inf total,detachment reserve; 1 plt with landing-work unit; 5th Coy with first line,0766-0769,high
+J,2nd Battery 18th Mountain Artillery Regt,100 took part (4 off + 96),with first-line regiment; the only artillery landed,0745;0763;0766-0769,high
+J,2nd Company 12th Engineer Regt,211 took part,with first-line regiment; wire breaching,0745;0763,high
+J,6th Independent Anti-Tank Company,181 took part,with first-line regiment,0745;0763;0766-0769,high
+J,7th Independent Anti-Tank Company,130 took part; 17 killed 20 wounded,under detachment HQ,0745;0763;0766-0769,high
+J,21st Independent Field AA Company,143 took part,under detachment HQ; also AA on transports [?],0745;0763,med
+J,14th Independent Engineer Regt (less 2 coys),402 took part; 22 killed 53 wounded,landing-work unit (boat crews),0745;0763;0766-0769,high
+J,"Landing-work unit (揚陸作業隊): Lt-Col Moriki","49th Anchorage HQ (57), 47th Water Duty Coy less 1 plt (173), 106th Land Duty Coy less 2 plts (107), 1 plt 58th Construction Duty Coy (141), parts 1st+2nd Shipping AA Regts (167), part Shipping Signal Regt (28), 1 plt 2/56 Inf, 14 Ind Engr",beach and boat work,0766-0769;0763,high
+J,"Services: Div signals part (44), 1/3 Div medical unit (207), field hospital (135; 2nd on 0746, 3rd in Table 2), 1 motor section 12th Transport (12), 1/4 11th EPWS unit (24), wireless plt 1st Telegraph Regt (35)",see strength column,support,0745;0746;0763,high
+J,Army air ground units attached (軍區處下部隊),"5th Airfield Coy, 8th Field Airfield Construction Unit, part 15th Air Signal Unit, part 1st Weather Coy; not in Table 2",to open Kota Bharu airfield,0746;0766-0769,high
+J,"Transports Awajisan Maru, Ayatosan Maru, Sakura Maru",3 new ships of about 10000 t each,carried the whole detachment; Awajisan burnt out; Ayatosan 6 hits; Sakura 2 hits,0749;0750;0754,high
+J,Naval escort: light cruiser Sendai and 6 others,7 warships; convoy 16 kn; about 1200 nm in 89 h from Samah (Hainan),escort and gunfire,0750;0751,med
+J,Landing craft (大發/小發 not distinguished),number not stated; more than 10 capsized beached or destroyed,two trips planned; second trip delayed (left 1 h after the first instead of 20 min),0746;0752;0753,med
+C,Japanese pre-war estimate (Fig. 1),NE Malaya about 9000 (70% Indian 30% white); about 12000 with Trengganu and frontier; HQ at Tanah Merah; 27 heavy bombers; coast guns mostly coconut-trunk dummies (real 1/10),intelligence picture before landing,0743;0764-0765,high
+C,Force actually met: 8th Inf Bde 9th Ind Div + 2/12 Frontier Force (22 Bde),about 5000-6000 (text); Fig. 2 'about 5000',defence of Kelantan,0743;0748;0766-0769,high
+C,Artillery and heavy weapons (as found),"4 x 15 cm howitzers (tractor-drawn), 20-odd field and mountain guns, 4 AA guns, 14 mortars, 12 machine-cannon",fire support; wide sudden concentrations but no shifting of fire,0743;0748;0749,high
+C,Aircraft (as found),about 30-40 aircraft (Lockheed; 'Curtiss Hawk'; 'Fokker' as printed),attacks on transports and boats from 02:50-03:00 Tokyo,0743;0748;0753,high
+C,Light armoured vehicles (as found),about 30 light armoured cars; held within battalions; used as mobile pillboxes after the airfield fell,mobile reserve,0743;0748;0749;0750,high
+C,8th Bde HQ,location south of the airfield,command,0748,high
+C,1st Hyderabad (Indian State Forces),"on the airfield; CO Lt-Col 'Hendrick' [sic] captured with 90 others per J (British sources: CO killed)",airfield defence,0748;0758,med
+C,3/17 Dogra + part 2/12 Frontier Force,coast from Tumpat to Bachok,beach defence,0748,high
+C,2/12 Frontier Force main body,not stated,reserve,0748,high
+C,Beach defences at Sabak (Fig. 3),"concrete pillboxes 400-500 m apart, timber MG posts between; mine line a few m apart along the beach; wire belts up to 4 rows, about 2 m deep; guns sited near water's edge; airfield guns registered on the beach",fixed defence,0749;0770-0773,high
+C,Airfield garrison engaged,about 300; about 80 POW; about 50 dead left,airfield fight night 8 Dec,0766-0769,high
+C,Remnants SE of Kota Bharu town 9 Dec,about 300 destroyed about 11:00 Tokyo,rearguard with armoured cars,0755;0776-0779,med
+C,Kuala Krai position,about 2000,last stand in Kelantan; attacked from 16 Dec; taken 19 Dec 21:00 Tokyo,0755;0756,high

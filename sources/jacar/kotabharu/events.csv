@@ -1,0 +1,38 @@
+date,time,place,type,detail_en,quantities,page,conf
+1941-03,,Malaya,type,"British (per J) from March 1941 reinforce Malaya; on the east coast concentrate on Kota Bharu (with Mersing), 'most strongly fortified'",,0743,high
+1941-11-15,00:00,,type,18th Division enters 25th Army order of battle; Takumi Detachment formed directly under Army to land at Kota Bharu ahead of the division,,0744;0745,high
+1941-11-25,18:00,Samah (Hainan),type,Army commander's address and Army order received; plan changed from Sabak (main) + Tumpat (part) to whole force at Sabak,,0745;0750,high
+1941-11-27,15:30,Samah,type,Army-Navy agreement with commander 3rd Destroyer Squadron; same day plan finally fixed: full strength near Sabak; 22:30 orders to unit commanders,,0751,high
+1941-12-02,,Samah,type,Combined landing training 2-3 Dec; Sakura Maru misses it (late transhipment),,0751;0758,high
+1941-12-04,07:00,Samah,movement,Convoy of 3 transports weighs anchor from Samah,3 transports (~10000 t each),0751,high
+1941-12-06,10:00,off SE coast of French Indochina,type,(per POW) British detect many Japanese transports steaming west,,0744,med (POW statement)
+1941-12-07,10:00,at sea,type,Awajisan Maru stops 30 min with engine failure,30 min,0758,high
+1941-12-07,11:00,Point G,movement,Takumi convoy parts from Army main convoy; heads SW for Kota Bharu at 16 kn escorted by cruiser Sendai and 6 other warships; weather worsening (squalls),7 escorts; 16 kn,0747;0751,high
+1941-12-07,20:00,off Kota Bharu,type,"Sendai reports coast fit for landing: cloudy, wind 7 m/s, waves 1 m",,0751,high
+1941-12-07,22:10,30 nm off Kota Bharu,type,Lights seen flashing toward Tumpat; troops begin landing preparations,30 nm,0751,high
+1941-12-07,23:30,Kota Bharu anchorage,movement,Awajisan Maru anchors first; Ayatosan and Sakura Maru follow; all anchored by 00:00 8 Dec; NE wind ~10 m/s; waves 1.5-2 m; moonlit; boats lowered at once,~1200 nm in 89 h,0751;0752,high
+1941-12-07,23:50,Kota Bharu anchorage,landing,First trip of first echelon begins transfer into boats (23:50-24:00); one-side-only transfer from 2nd trip on because of cross seas,,0752,high
+1941-12-08,01:20,Kota Bharu anchorage,landing,Transfer of first trip complete; Ayatosan Maru (Matsuoka Bn main body + regt HQ + engineers; right) signals ready at 01:10 or 01:20 [?]; Awajisan Maru (Shikii Bn main body + bde HQ; left) at 01:28,,0752,med (time: 01:10 or 01:20)
+1941-12-08,01:30,Kota Bharu anchorage,landing,Detachment commander hoists landing signal; boats set off; second echelon leaves ~1 h later instead of the planned 20 min,,0752;0766,high
+1941-12-08,02:00,beach W of planned point (N of Sabak),landing,"First wave drifts west with current, cannot regain Sabak beach under fire; battalion commanders land on the beach in front of them; map gives first-trip beaching 02:10-02:20",,0753;0766,high
+1941-12-08,02:50,anchorage,air_attack,Enemy aircraft first arrive (Fig. 2); from ~03:00 2-3 aircraft every ~20 min bomb and strafe transports,2-3 aircraft every 20 min,0753;0767,high
+1941-12-08,03:20,anchorage,landing,First-trip boats return in ones and twos; second trip lands but boat losses badly slow the rate,>10 boats capsized/beached/destroyed,0747;0753,high
+1941-12-08,02:00,beach and wire,attack,"Fight at water's edge: several belts of wire with flanking fire hold up the landing; later boats all make for the one guide light, units intermix, casualties mount",,0754;0774,high
+1941-12-08,05:10,anchorage to beach,movement,Detachment commander (Maj-Gen Takumi) goes ashore in a single boat; air attacks increase and now target boats too,,0753,high
+1941-12-08,05:30,anchorage,air_attack,Awajisan Maru catches fire after more than ten direct hits (Fig. 5: attacked 03:00-07:15 in 9 runs; 2 shot down 1 damaged by her guns),>10 hits,0754;0775,high
+1941-12-08,06:30,anchorage,movement,Transports to weigh at 06:30 and sail 07:00 at Navy's request after second trip lands (Awajisan Maru left burning),,0753,high
+1941-12-08,08:00,sandbar island behind beach,attack,Left bn reaches line of 'Matsuoka River' NE of island centre; right bn island centre; remaining units land both sides of 'Nasu River' and come under control,,0754,high
+1941-12-08,10:00,Kota Bharu area,air_attack,Japanese aircraft arrive; British air attacks gradually diminish (Fig. 2),,0767,high
+1941-12-08,18:30,Matsuoka River crossing,attack,Main body crosses 'Matsuoka River' after sunset and advances on airfield N end; part holds crossing,,0755;0768,high
+1941-12-08,20:10,approach to airfield,type,Torrential thunderstorm; forest tracks turn to mud streams; movement badly hampered in darkness,,0755,high
+1941-12-08,21:00,Kota Bharu airfield SW corner,night_attack,Left bn reaches SW corner of airfield and on own initiative rushes it judging the enemy about to withdraw (map: 22:30 assault),,0755;0768,high (map says 22:30)
+1941-12-08,23:00,Kota Bharu airfield,capture,Airfield completely taken; ~300 enemy engaged; ~80 POW; ~50 dead; 1 intact fighter + 2 light bombers + 2 trainers captured (map),POW ~80; dead ~50,0755;0769,high
+1941-12-09,06:30,Kota Bharu airfield,attack,Advance party leaves airfield and pursues in captured motor vehicles; remnants resist with armoured cars on airfield-Kota Bharu road,,0755;0776,high
+1941-12-09,11:00,SE edge of Kota Bharu town,attack,Regimental main body catches and destroys ~300 enemy (map: armoured cars on the road 11:20; 12:00 'greater part surrendered' [?]),~300 enemy,0755;0776,high
+1941-12-09,14:00,Kota Bharu town,capture,Kota Bharu town occupied,,0755,high
+1941-12-10,,Tumpat; Melor,type,Part takes Tumpat (supply point); front line at Melor [?]; mopping up and preparation,,0755,high
+1941-12-12,,Melor,movement,Advance south from Melor,,0755,high
+1941-12-13,09:00,Tanah Merah,capture,Tanah Merah airfield taken,,0755,high
+1941-12-13,11:00,Machang,capture,Machang taken,,0755,high
+1941-12-16,,10 km S of Machang,attack,Attack on ~2000 enemy at Kuala Krai begins,~2000 enemy,0755;0756,high
+1941-12-19,21:00,Kuala Krai,capture,Kuala Krai completely taken; part continues pursuit; Army order received to move toward Kuantan,,0756,high
