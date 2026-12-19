@@ -1,0 +1,56 @@
+date,time_as_written,time_24,time_malaya,place_as_written,place_en,unit,activity,mode,detail_en,page,conf
+1942-01-21,(evening),,,(house; Buloh Kasap area),Buloh Kasap area (NW of Segamat),company + colour guard 2nd Pl,bivouac,,Bivouac in one house with colour-guard 2nd Pl (date inferred; entry begins in previous segment),1469,med
+1942-01-22,〇八〇〇,08:00,06:30,「ブローカサツプ」西北方約四粁,c.4 km NW of Buloh Kasap,company,held,,Reveille; prepare to move,1469,high
+1942-01-22,〇九〇〇,09:00,07:30,「ブローカサツプ」西北方約四粁,c.4 km NW of Buloh Kasap,company,held,,Coy commander to Regt HQ for orders (渡作命第四〇號 issued 11:40),1469,high
+1942-01-22,一二三〇,12:30,11:00,本道上,trunk road NW of Buloh Kasap,company (43 men),moved,bicycle,Formed up and joined regimental bicycle column toward Labis,1473,high
+1942-01-22,十四時三十分,14:30,13:00,「セガマット」,Segamat,company (bicycle element),arrived,bicycle,Long halt; heavy fatigue from heat and hilly road (~2 h from Buloh Kasap area),1474,high
+1942-01-22,一五四〇,15:40,14:10,「セガマット」,Segamat,company,moved,bicycle,Continue toward Labis in same march order,1474,high
+1942-01-22,十七時四十五分,17:45,16:15,橋梁破壊箇所,demolished bridge Segamat–Labis,company,halt,bicycle,40 min halt at demolished bridge,1474,high
+1942-01-22,二十時,20:00,18:30,道側ゴム林,rubber estate by road N of Labis,company,halt,bicycle,Supper; dep 20:45,1474,high
+1942-01-22,二十一時,21:00,19:30,「ラビス」,Labis,company,arrived,bicycle,Entered Labis; bivouac in houses; day's march ~42.6 km[?] no stragglers; motor force still held at bridge,1474-1475,high
+1942-01-23,七時,07:00,05:30,「ラビス」,Labis,company (65 men) + Colours,held,,Formed up; colour-guard platoon now also on bicycles,1478,high
+1942-01-23,〇七四〇,07:40,06:10,「ラビス」,Labis,company,moved,bicycle,Left Labis toward Paloh,1478,high
+1942-01-23,〇八四〇,08:40,07:10,道標88,milestone 88 (S of Labis),company,halt,bicycle,Long halt ~1 h,1478,high
+1942-01-23,〇九三〇,09:30,08:00,道標88 → 「ベコック」,milestone 88 → Bekok (by-road east through rubber),company,moved,bicycle,Turned off trunk road onto hill track through rubber; at Bekok turned south,1478,high
+1942-01-23,一一〇〇,11:00,09:30,ゴム林中,rubber estate S of Bekok,company,halt,bicycle,Lunch; long halt; dep 12:45 through hills (bicycles mostly pushed on climbs),1478,high
+1942-01-23,一五〇〇,15:00,13:30,ゴム林中,rubber estate S of Bekok,company,halt,bicycle,Rest in shade waiting for stragglers; dep 16:20,1479,high
+1942-01-23,十七時二十分,17:20,15:50,ゴム林内,rubber estate N of Berajin,company,halt,bicycle,Cooked supper and next breakfast; dep 18:00,1479,high
+1942-01-23,十八時三十分,18:30,17:00,「ベラジン」,"""Berajin"" (4 km N of Paloh)",company,arrived,bicycle,~32+ km from Labis; Colours in hilltop house; 2nd Pl double sentry on Paloh road,1479,high
+1942-01-24,八時,08:00,06:30,「パロー」北方四粁,Berajin (4 km N of Paloh),company + Colours,moved,bicycle,Joined march column toward Paloh,1484,high
+1942-01-24,〇九〇〇,09:00,07:30,「パロー」,Paloh,company,passed,bicycle,Passed Paloh; hill/rubber road; signs of heavy fighting,1484,high
+1942-01-24,一二〇〇,12:00,10:30,「チヤメック」,Chamek,company + Colours,halt,bicycle,Colours in hilltop house; lunch (~12 km in 4 h),1484-1485,high
+1942-01-24,一五〇〇,15:00,13:30,「チヤメック」→鐵道線路,Chamek → railway line toward Kluang,company,moved,bicycle,Rode bicycles along the railway track (both sides) toward Kluang,1485,high
+1942-01-24,一七一〇,17:10,15:40,「ニヨル」,Niyor (N of Kluang),company + Colours,arrived,bicycle,Halt in roadside rubber; front units in action ahead (Chamek–Niyor along railway),1486,high
+1942-01-24,二〇〇五,20:05,18:35,「ニヨル」,Niyor,company,bivouac,,Colours in house with 11-man guard (Cpl Itō); coy bivouacs in rubber,1487,high
+1942-01-25,〇八〇〇,08:00,06:30,「ニヨル」,Niyor,company,held,,Reveille; await order to advance; enemy shells falling in hills ahead,1487,high
+1942-01-25,一二〇〇,12:00,10:30,「ニヨル」,Niyor,company,halt,,Lunch; standing by,1489,high
+1942-01-25,十四時二十分,14:20,12:50,「ニヨル」,Niyor,company (61 men),moved,bicycle,Released as Colour Company; ordered back to I Bn; hurried by bicycle toward Bn HQ,1489,high
+1942-01-25,,(c.15:00),(c.13:30),道路上 (ニヨル南方約三粁),road ~3 km S of Niyor toward Kluang,company,moved,foot,Under shellfire: bicycles left at roadside with 2-man guard; continue on foot in light order,1489,med (time inferred)
+1942-01-25,,,,「ジヤングル」,jungle SW of road NW of Kluang,company,moved,foot,~3 km further; left rubber track and entered jungle to join I Bn's flanking move,1489,high
+1942-01-25,,,,大隊本部 (ジヤングル内),jungle/swamp SW of road NW of Kluang,company,arrived,foot,~2 km through scrub and knee-deep swamp; joined Bn HQ; halt,1490,high
+1942-01-25,一八四五,18:45,17:15,ジヤングル→ゴム林,jungle → rubber NW of Kluang,company (complete),moved,foot,Silent approach march on enemy position,1490,high
+1942-01-25,十九時四十分,19:40,18:10,敵砲兵陣地,enemy artillery position NW of Kluang,company,arrived,foot,Reached enemy gun position already abandoned (enemy driven off by friendly troops on the road),1490,high
+1942-01-26,〇〇〇〇,00:00,22:30 (25th),「ニヨル」–「クルワン」道路上,Niyor–Kluang road,company (I Bn column behind 2 Coy),moved,bicycle,Night bicycle march in the dark,1491,high
+1942-01-26,,(c.00:30),(c.23:00 25th),道側,~1 km on,company,halt,,Long halt; men doze in clothes wet from swamp,1491,med
+1942-01-26,〇八〇〇,08:00,06:30,間道→本道,by-road → main road W of Kluang,company,moved,bicycle,Moved off; breakfast at roadside 08:20 then south,1496,high
+1942-01-26,〇九二〇,09:20,07:50,「クルアン」南方三粁,3 km S of Kluang (roadside rubber),company,halt,bicycle,Long halt until evening; heavy gunfire close ahead,1496,high
+1942-01-26,十七時,17:00,15:30,「クルアン」南方三粁,3 km S of Kluang,company (2nd Pl as Bn point),moved,bicycle,Under Bn order 102; 2nd Pl point 100 m ahead of Bn HQ,1496,high
+1942-01-26,一七一〇,17:10,15:40,「メンキボール」,Mengkibol (S of Kluang),company,halt,,Dispersed in rubber; dug trenches; bivouac; friendly field guns firing from hill ahead,1496-1497,high
+1942-01-27,〇八〇〇,08:00,06:30,「メンキボール」,Mengkibol,company,held,,Waiting all morning; fighting ahead not progressing,1497,high
+1942-01-27,一四四〇,14:40,13:10,「メンキボール」,Mengkibol,company (I Bn column),moved,bicycle,Order to advance toward Rengam,1497,high
+1942-01-27,一六二〇,16:20,14:50,「レンガム」西北方約三粁,~3 km NW of Rengam,company,halt,bicycle,Bn order 104 received on the march,1497,high
+1942-01-27,一六三五,16:35,15:05,「レンガム」西北方約三粁,~3 km NW of Rengam,company (Bn advance party + MG pl + No.6 wireless),moved,bicycle,Company order issued; pursuit toward Layang Layang with 2 Pl as point,1502,high
+1942-01-27,,,,「レンガム」,Rengam,company,passed,bicycle/foot,3 km on entered Rengam; point (2 Pl) dismounts and advances on foot through roadside rubber; main body 100 m behind; 2 POW taken at S edge,1503,high
+1942-01-27,,,,「レンガム」南方一粁ノ無名部落十字路,crossroads 1 km S of Rengam,company,passed,bicycle,Questioning natives; many forks and hill tracks; no enemy,1503,high
+1942-01-27,,,,「レンガム」東南四、六粁ノ三叉路,road junction ~4.6 km SE of Rengam,company,moved,bicycle,New order: occupy height 252 (1.5 km on); bicycles dumped after 1 km; continue on foot,1503,high
+1942-01-27,二十一時二十分,21:20,19:50,二五二高地,height 252 (~5.5–6 km SE of Rengam),company (on foot),arrived,foot,Night approach 500 m; height found empty; occupied; supper,1506,high
+1942-01-27,二十二時,22:00,20:30,二五二高地,height 252,2nd Pl,moved,foot,2 Pl sent to occupy height 243 further on,1506,high
+1942-01-27,二十四時,24:00,22:30,二五二高地麓三叉路,road junction at foot of height 252,company,halt,,Rejoined Bn HQ; advance-party role handed to 4 Coy; MG pl and wireless released,1506,high
+1942-01-28,,,,二四三高地下,foot of height 243,company + Bn HQ,moved,bicycle,Collected 2 Pl (sent back to Rengam for its bicycles); main body follows 4 Coy toward Layang Layang on narrow rubber-estate track,1507,high
+1942-01-28,四時三十分,04:30,03:00,道路一側,track SE of Rengam toward Layang Layang,company,halt,bicycle,Night march on narrow rubber-estate defile (pushing and riding bicycles); dozed at roadside,1510,high
+1942-01-28,〇六四〇,06:40,05:10,道路一側,track SE of Rengam,company,moved,bicycle,Bn order 106; left at once behind Bn HQ,1510,high
+1942-01-28,八時四十五分,08:45,07:15,「ラヤンラヤン」西北方約二粁,~2 km NW of Layang Layang,company,halt,bicycle,Breakfast; prepared lunch and supper; stood by,1510,high
+1942-01-28,,,,「ラヤンラヤン」,Layang Layang,company (−2 Pl),arrived,bicycle,~1 km; posted 3 Pl by railway below artillery hill N of town; main body + 1 Pl 500 m S by road; covering artillery,1510-1511,high
+1942-01-28,二〇〇〇,20:00,18:30,「ラヤンラヤン」,Layang Layang,company,held,,11-man close guard sent to artillery position; Bn to Okabe unit; bicycles to be left; advance on foot hereafter,1511,high
+1942-01-28,(dusk),,,「ラヤンラヤン」,Layang Layang,I Bn (−3 Coy),moved,foot,Bn follows Okabe unit south toward Kulai on foot,1518,high
+1942-01-28,(evening),,,「ラヤンラヤン」道路上警戒位置,road security position E of Layang Layang,company,bivouac,,Stays covering artillery until it displaces; cooked in houses; 3 Pl bivouacs at its post. Text ends.,1518,high

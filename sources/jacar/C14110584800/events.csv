@@ -1,0 +1,84 @@
+date,time,place,type,detail_en,quantities,page,conf
+1942-01-21,(evening),Buloh Kasap area,rest_fatigue,Company and colour guard bivouac together in one house,,1469,med
+1942-01-21,,Buloh Kasap area,supply,Strength return: coy cdr and below 83 (margin: main body 42[?]; colour guard 22; division[?] guard 19),83 all ranks,1469,high (breakdown med)
+1942-01-22,11:40,Segamat-Labis road,bridge_destroyed,Order 40 reports about six bridges demolished between Segamat and Labis,~6 bridges,1469-1470,high
+1942-01-22,11:40,NW of Labis,enemy_observed,Sugiura unit pursuing enemy toward Ayer Hitam; its front line was 5 km NW of Labis on evening of 21 Jan,,1469,high
+1942-01-22,12:30,Buloh Kasap,supply,Company marches by bicycle with only 43 men (rest detached as colour guard / division guard),43 men,1473,high
+1942-01-22,(day),Buloh Kasap–Segamat,rest_fatigue,Equatorial sun and hilly road with almost no level stretches: considerable fatigue on bicycle march,,1474,high
+1942-01-22,17:45-18:25,Segamat–Labis,bridge_destroyed,Bicycle column halted 40 min at a demolished bridge,40 min delay,1474,high
+1942-01-22,21:00,Labis,bridge_destroyed,Motor-vehicle force (colour guard/Regt HQ vehicles) not yet arrived – waiting for bridge repair; order 41 says bridges to Labis expected complete by dawn 23 Jan,vehicle delay >~12 h,1474-1475,high
+1942-01-22,20:00,N of Labis,ration,Supper in roadside rubber plantation,,1474,high
+1942-01-22,21:00,Labis,rest_fatigue,Day's march about 42.6[?] km by bicycle with no stragglers,~42.6 km,1475,med (figure)
+1942-01-22,,Labis,supply,Strength return 83 (main body 43; colour guard 21; division[?] guard 19),83,1475,high
+1942-01-23,01:35[?],milestone 88 (S of Labis),contact,Sugiura unit front line at ~milestone 88 attacking enemy with artillery since afternoon of 22 Jan,,1475,high
+1942-01-23,03:30,Labis,bridge_repaired,Bridge repaired: colour-guard 2nd Pl (21 men; motor element) catches up at Labis (~6.5 h behind the bicycle element),21 men,1477,high
+1942-01-23,09:30-15:00,Bekok by-road,rest_fatigue,Hill track through rubber: many slopes; fierce heat; bicycles almost unrideable uphill; men covered in sweat and dust,,1478,high
+1942-01-23,(afternoon),S of Bekok,casualty,Two men show heat-stroke symptoms on the march (Pte 1st Cl …tomo[?] + 1),2 heat cases,1478,high
+1942-01-23,15:00-16:20,S of Bekok,rest_fatigue,80-min rest in shade waiting for stragglers to catch up,,1479,high
+1942-01-23,17:20,N of Berajin,ration,Cooked meals up to next morning's breakfast in rubber estate,,1479,high
+1942-01-23,(evening),5 km ahead of Berajin (N of Paloh),contact,Report that leading unit (大本[?]) is fighting about 100[?] enemy 5 km ahead,~100 enemy[?],1479,med
+1942-01-23,18:30,Berajin,rest_fatigue,Day's bicycle march Labis–Berajin a little over 32 km (07:40-18:30),~32 km,1479,high
+1942-01-23,07:00,Labis,supply,Strength paraded 65 (coy cdr and below) with colours,65,1478,high
+1942-01-23,22:00,Paloh,capture,Ōkawa company occupies Paloh at 22:00 (per order 42),,1480,high
+1942-01-23,(night),~2 km SE of Paloh (railway),contact,Leading unit (大本[?]) engaging enemy force with armoured cars on the railway SE of Paloh,enemy with armoured cars,1480,high
+1942-01-23,23:45,Paloh–Kluang,enemy_observed,Natives report enemy positions on several lines between Paloh and Kluang,several lines,1480,med
+1942-01-23,,Labis–Berajin,casualty,Pte 1st Cl Hiratani Iwaichi unable to march from heat-stroke; evacuated in Regt HQ vehicle,1 heat casualty (non-battle),1483,high
+1942-01-23,23:45,Paloh–Kluang road,bridge_destroyed,Order 42 tasks independent engineer coy to repair road demolitions to motor standard and clear enemy mines as front advances,,1482,high
+1942-01-23,23:45,Berajin,supply,10 empty lorries to be held ready to lift Watanabe Unit forward from Chamek,10 lorries,1483,high
+1942-01-23,,Berajin,casualty,Two fever patients (Ptes 1st Cl Matsumura Mitsumasa and Yokota Sadamaru) kept in Colours vehicle,2 sick,1484,high
+1942-01-23,,Berajin,supply,Strength return 80 (main body 61; brigade guard 19),80,1484,high
+1942-01-24,09:00,Paloh–Chamek,enemy_observed,Traces of heavy fighting seen in many places along the road,,1484,high
+1942-01-24,18:30[?],Kluang,enemy_observed,Enemy with several guns holds positions at Kluang; front line at N edge of rubber N of Kluang,several guns,1485,high
+1942-01-24,17:10-,Niyor–Kluang,shelled,Front-line units in action; continuous gunfire heard all evening and through the night; enemy shells fall in hills ahead,,1486-1487,high
+1942-01-24,17:10,Niyor,ration,Supper eaten and food prepared through next breakfast in rubber,,1486,high
+1942-01-24,(night),Niyor,air_attack,One enemy aircraft flew over during the night (no attack recorded),1 aircraft,1487,high
+1942-01-24,,Niyor,supply,Strength return 80 (main body 61; brigade guard 19),80,1487,high
+1942-01-25,09:42,~5 km NW of Kluang,contact,Enemy holds heights ~5 km NW of Kluang blocking Ōmoto (I) Bn; first line of Kluang position on heights 165–172,,1487,high
+1942-01-24/25,(night)-07:00,heights ~5 km NW of Kluang,attack,Ōmoto (I) Bn attacking heights NW of Kluang from evening 24 Jan; front line took N end at 07:00 25 Jan,,1488,high
+1942-01-25,14:20,Niyor,supply,Company (61 men) released from Colour Company duty and returned to I Bn,61 men,1489,high
+1942-01-25,(afternoon),~3 km S of Niyor,shelled,Enemy shells burst frequently near road; company dismounts and leaves bicycles with 2 guards; proceeds in light order with weapons and tools only,,1489,high
+1942-01-25,(afternoon),NW of Kluang,contact,I Bn front-line troops hold enemy on road while main body outflanks through jungle to SW onto enemy right flank/rear,,1489,high
+1942-01-25,(afternoon),NW of Kluang,rest_fatigue,Flanking move: cut through dense scrub and knee-deep swamp for ~2 km to reach Bn HQ,~2 km,1490,high
+1942-01-25,18:25,NW of Kluang,supply,Brigade-guard detachment (Sgt-Maj Furumoto + 18 = 19) rejoins; company complete,19 men,1490,high
+1942-01-25,19:40,NW of Kluang,capture,Reached enemy artillery position after silent approach; enemy already driven off by friendly troops advancing along road,,1490,high
+1942-01-25,(night),Niyor–Kluang,supply,One man per section (under Cpl Miura) walks ~12 km round trip to fetch the dumped bicycles,~12 km round trip,1490,high
+1942-01-25,(night),Niyor–Kluang,casualty,Pte 1st Cl Higashi Chōgo collapses with fever on bicycle-fetching trip; evacuated by Bn HQ vehicle,1 sick,1491,high
+1942-01-25,,NW of Kluang,supply,Strength return 79,79,1491,high
+1942-01-26,00:00,Niyor–Kluang road,air_attack,2-3 enemy aircraft heard overhead at night; no effect; enemy aircraft seldom seen by day but often at night,2-3 aircraft,1491,high
+1942-01-26,(night),Niyor–Kluang road,rest_fatigue,Long halt after 1 km; men doze in clothes soaked from swamp,,1491,high
+1942-01-25,20:00[?],NW of Kluang,ration,Bn order 100: meals up to next day's lunch to come from rations carried; hide cooking fires; beware enemy-poisoned water,~1.5 days carried rations,1492-1493,high
+1942-01-25,20:00[?],NW of Kluang,enemy_observed,Bn order 100: enemy routed toward Kluang by I Bn attack; III Bn advancing on Kluang along railway,,1492,high
+1942-01-25,23:40,Kluang,capture,Bn order 101: III Bn seems already to have entered Kluang,,1494,med
+1942-01-26,09:20-17:00,3 km S of Kluang,rest_fatigue,Long halt in roadside rubber all day (~7.5 h) while fighting continues close ahead,,1496,high
+1942-01-26,(day),3 km S of Kluang,supply,Paymaster issues rations; side-dishes and sweets,,1496,high
+1942-01-26,(evening),Mengkibol,shelled,Heavy gunfire ahead; friendly field guns on hill fire ceaselessly; company disperses in rubber and digs in,,1496-1497,high
+1942-01-26,(night),Mengkibol,ration,Cooking inside native houses to hide firelight,,1497,high
+1942-01-26,,Mengkibol,supply,Strength return 79,79,1497,high
+1942-01-27,(morning),Mengkibol,shelled,Gunfire continuous since previous night; enemy shells fall ahead only,,1497,high
+1942-01-27,(morning),Mengkibol–Rengam,contact,Fighting ahead (toward Rengam) not progressing; battalion held all morning,,1497,med
+1942-01-26,16:40,Kluang,capture,Bn order 102: enemy withdrawing under III Bn attack; 2 Coy detached as Kluang town and airfield garrison,,1498,high
+1942-01-26,06:00,Ayer Hitam,capture,Sugiura unit takes positions near Ayer Hitam and pursues south (per Bn order 103),,1500,high
+1942-01-26,20:30,~4 km NW of Rengam,contact,Enemy with 3 guns and est. not less than ~1000 men holds position 4 km NW of Rengam and resists stubbornly; regiment plans night attack (III Bn right; II Bn left); I Bn in reserve,~1000 enemy; 3 guns,1500,high
+1942-01-27,16:35,NW of Rengam,enemy_observed,Enemy seems to have begun retreating under II Bn attack; I Bn passes through II Bn to pursue,,1502,high
+1942-01-27,(evening),S edge of Rengam,capture,Two enemy soldiers taken prisoner on road at S edge of Rengam and questioned,2 POW,1503,high
+1942-01-27,(evening),Rengam–Layang Layang,enemy_observed,No enemy seen S of Rengam; natives questioned; country of many forks and hill tracks,,1503,high
+1942-01-27,21:20,height 252 SE of Rengam,capture,Company (advance party) occupies height 252 by night after 500 m approach; enemy already gone,,1506,high
+1942-01-27,22:00,height 243,capture,2 Pl ordered to occupy height 243 ahead; held it overnight,1 pl,1506-1507,high
+1942-01-27,(night),height 252,ration,Supper eaten on the height while awaiting orders,,1506,high
+1942-01-27,24:00,height 252 junction,supply,Advance-party role passed to 4 Coy; MG pl and No.6 wireless detached,,1506,high
+1942-01-28,,Rengam area,casualty,Pte 1st Cl Matsumura Mitsumasa (fever patient since 23 Jan) admitted to 4th Field Hospital; suspected malaria,1 sick (malaria?),1507,high
+1942-01-27,,Rengam area,supply,Strength return 79,79,1507,high
+1942-01-27/28,(night),Rengam–Layang Layang,rest_fatigue,Night bicycle march along narrow rubber-estate defile extremely hard (pushing/riding); men doze at roadside 04:30-06:40,,1507;1510,high
+1942-01-28,08:45,NW of Layang Layang,ration,Breakfast on arrival; lunch and supper prepared in advance,,1510,high
+1942-01-28,(day),Layang Layang (railway),enemy_observed,Defeated enemy stragglers retreating along the railway; 4 Coy / 2 Coy / MG coy sent to trap them; 3 Coy 2 Pl occupies railway facing jungle,,1510,high
+1942-01-28,(day),Layang Layang,contact,Company covers friendly artillery position N of Layang Layang against retreating enemy; double sentry on railway,,1511,high
+1942-01-28,(day)-18:20,near Layang Layang,capture,2 Pl holds a railway bridge near Bn HQ until 18:20,1 pl,1511,high
+1942-01-28,(evening),Layang Layang,supply,Bn order 108: battalion to Okabe unit; bicycles left at Layang Layang; advance on foot from now,,1511,high
+1942-01-28,10:10,S of Layang Layang,bridge_destroyed,Bridge S of Layang Layang demolished (Bn order 107),1 bridge,1514,high
+1942-01-28,10:10,2 km S of Layang Layang,contact,Enemy force with guns 2 km S of the blown bridge; 4 Coy crosses swamp and engages it; Bn gun pl and MG pl sent in support,enemy with artillery,1514-1515,high
+1942-01-28,10:10,~1 km W of Layang Layang (railway),contact,41st Inf troops fighting enemy remnants of unknown strength near railway milestone 437[?],,1514,high
+1942-01-28,17:50,S of Layang Layang,contact,Enemy S of the blown bridge retreats south under 4 Coy attack; enemy facing Tomono[?] Bn scattered; 41st Inf (Miyamoto unit) passes through toward Kulai,,1516,high
+1942-01-28,17:50,Layang Layang,ration,Bn order 108: rations up to next day's lunch from carried rations,,1517,high
+1942-01-28,(evening),Layang Layang,supply,Bicycles stripped of kit; half the men wheel two bicycles each back to Bn HQ dump; unit goes on foot thereafter,~40 men x 2 bicycles,1518,high
+1942-01-28,(evening),Layang Layang,ration,Company cooks in houses near road security position,,1518,high
+1942-01-28,(evening),Layang Layang,casualty,Three men earlier evacuated sick in Regt/Bn lorries rejoin (first named Pte 1st Cl Higashi Chōgo; others on next item),3 returned,1518,high

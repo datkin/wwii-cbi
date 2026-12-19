@@ -1,0 +1,56 @@
+date,time,place,type,detail_en,quantities,page,conf
+1942-01-12,09:00,Kuala Lumpur,enemy_observed,KL entered unopposed; British had expected to resist but withdrew; many bridges and waterworks in city demolished; railway station still burning,,1420,high
+1942-01-12,09:00,Kuala Lumpur,enemy_observed,Bn order 85: enemy retreated ~20 ri[?]/km south; part of enemy air force still active,,1422,med
+1942-01-12,20:00,Kuala Lumpur,ration,Carried 'A' ration until supper 12 Jan; thereafter field-depot (captured/army depot) rations,,1421,high
+1942-01-12,,Kuala Lumpur,rest_fatigue,Rest day: weapon and clothing maintenance; timetable reveille 08:00 lights out 21:00 (Tokyo),,1421-1424,high
+1942-01-12,,Kuala Lumpur,supply,Men returning by motor rejoin: 1 ashes escort (since Taiping); 2 motor-borne since 2.5 km S of Sungkai; 1 beriberi case from 7 Jan march,4 returned,1424-1425,high
+1942-01-12,,Kuala Lumpur,casualty,Strength return,87 all ranks,1425,high
+1942-01-13,08:10-17:30,Kuala Lumpur airfield,supply,Company provides labour for airfield levelling (3rd Air Group); 31 men then +16 at 12:00,47-48 men ~9 h,1426-1427,high
+1942-01-13,,Kuala Lumpur,casualty,Strength return,87,1427,high
+1942-01-14,14:00,Kuala Lumpur,supply,Bn order 86: regiment hands KL security to tank unit; whole battalion to airfield levelling 15 Jan with 40 lorries; caution against mines,40 lorries,1432-1435,high
+1942-01-14,16:00-17:30,Kuala Lumpur,rest_fatigue,Weapons inspection: after a month of fighting since Alor Star a small number of weapons damaged or lost and maintenance poor,,1430-1431,high
+1942-01-14,,Kuala Lumpur,casualty,Strength return,87,1431,high
+1942-01-15,08:00-19:20,Kuala Lumpur airfield,supply,OC + 30 men on airfield levelling,31 men ~11 h,1431-1436,high
+1942-01-15,20:00,Kuala Lumpur,ration,Company dinner with a little sake,,1436,high
+1942-01-15,,Kuala Lumpur,casualty,Strength return,87,1436,high
+1942-01-16,09:00,Kuala Lumpur,supply,Company gets 1 lorry for baggage; colour escort (17) in 2 lorries; bicycle element 66+OC,1 + 2 lorries,1437,high
+1942-01-16,,Kuala Lumpur,casualty,Pte Tomita hospitalised (neuralgia) on departure; 2 men detailed to ride with baggage lorry,1 sick,1443,high
+1942-01-16,19:20-21:30,~12 km short of Rembau,ration,2 h long halt to cook supper and next day's breakfast and lunch,,1442,high
+1942-01-16,21:30,~12 km short of Rembau,rest_fatigue,Section (Koshimichi[?]) left behind to collect regiment's stragglers from bicycle accidents etc.,1 section,1442-1444,high
+1942-01-16,23:00,Rembau,rest_fatigue,>95 km by bicycle in one day (09:00-23:00); men slept in full equipment from fatigue,95 km / 14 h,1443,high
+1942-01-16,,Rembau,casualty,Strength return,84 (main 67 + colour escort 17),1443,high
+1942-01-16,14:25,Semenyih,enemy_observed,渡作命36: enemy holds position ~4 km W of Gemas resisting stubbornly; Mukaide Det attacking; Hanawa Bn joined,,1440-1441,high
+1942-01-17,02:30,Rembau,enemy_observed,渡作命37: enemy at Gemas right bank with 10+ guns; enemy aircraft active over Gemas since dawn 16th with heavy bombing; Guards took Muar evening 15th,10+ guns,1446,high
+1942-01-17,08:20,Rembau–Tampin road,air_attack,Several enemy aircraft fly high overhead during breakfast in rubber; no attack,several aircraft,1447,high
+1942-01-17,10:40-19:45,1 km E of Tampin,enemy_observed,Friendly aircraft fly south continuously,,1447,high
+1942-01-17,19:45-21:20,Tampin–Gemas road,rest_fatigue,Night bicycle march in hills: pitch dark and steep grades meant bicycles could not exploit mobility,,1448,high
+1942-01-17,,en route,casualty,Pte Takemori face injury bicycle overturned; Pte Ota stomach pains; Sup Pte Noji head injury hitting lorry; Ptes Todo and Aizawa fall out (to colour escort lorry),3 injured/sick + 2 stragglers,1449,high
+1942-01-17,,Kampong 'Pondoru',casualty,Strength return,83 (main 62 + colour escort 21),1453,high
+1942-01-16,,Gemas (rly marker 350),capture,Hanawa Bn captures officer of B Coy 2nd Bn 26th Regt (= 2/26 Bn AIF); enemy confirmed Australian,1 officer POW,1450,high
+1942-01-16/17,,Gemas,capture,Prisoner: lieutenant adjutant of '16th Bn 4th AT Regt' (= 2/4 Anti-Tank Regt AIF); regt HQ Labis; bn HQ Segamat,1 officer POW,1450-1451,high
+1942-01-17,,Batu Anam,enemy_observed,POW: enemy artillery 10+ 15cm[?] guns north of Batu Anam (reliability B); enemy main body near Segamat = Australian 8th Div + Indian troops,10+ guns,1451,med
+1942-01-16/17,,Gemas E of river (milestone 54),contact,Kawamura Force attacking enemy holding several lines E of Gemas river; enemy resists stubbornly with artillery; 3 enemy counter-attacks on Hanawa Bn front repulsed,3 counter-attacks,1450-1452,high
+1942-01-17,~14:00,E of Gemas,bridge_repaired,Tank-group engineers repair demolished railway bridge E of Gemas under enemy artillery fire; completed ~14:00 17 Jan,,1452,high
+1942-01-17,16:10,Tangkak–Segamat road,enemy_observed,Air report: Tangkak–Segamat road paved and not yet demolished,,1451,high
+1942-01-17,,Muar,river_crossing,Imperial Guards Div crossed Muar River and attacking E of Muar,,1453,high
+1942-01-17/18,night,E of Gemas,shelled,Enemy used sensitive microphones at demolished bridges/houses wired to gun lines to call fire; artillery crossing bridge E of Gemas on night of 17th seriously hampered,,1457,high
+1942-01-18,,Gemas,bridge_repaired,Part of 2nd engineer unit repairing footbridge E of Gemas,,1456,high
+1942-01-18,afternoon,Gemas,contact,Enemy begins withdrawal under Kawamura attack; pursuit from ~16:00 by Hanawa and 'Mitsue' Bns toward Batu Anam,,1454-1455,high
+1942-01-18,12:30-15:00,Tangkak / Jementah,contact,Ando Force (42i) on Tangkak–Segamat road links with Guards 3 km NE of Tangkak 12:30; bicycle element reaches milestone 32 S of Jementah ~15:00,,1456,high
+1942-01-18,,Kampong 'Pondoru',shelled,Continuous distant gunfire all night and day (Gemas front heard),,1453,high
+1942-01-18,,Kampong 'Pondoru',casualty,Strength return,83 (62+21),1458,high
+1942-01-19,night,Kampong 'Pondoru',supply,Motor vehicles pass frequently all night; tank units move up to front in the morning,,1458,high
+1942-01-19,21:40,3 km W of Gemas,air_attack,Enemy aircraft heard overhead at night; continuous gunfire all night,,1459,high
+1942-01-19,,3 km W of Gemas,casualty,Strength return,83 (62+21),1459,high
+1942-01-20,,3 km W of Gemas,air_attack,Enemy aircraft 2-3 at a time slip between friendly patrols; fly off without attacking,2-3 aircraft,1459-1460,high
+1942-01-20,,3 km W of Gemas,ration,Cooking done 300-400 m behind bivouac for smoke/fire discipline,,1460,high
+1942-01-20,,3 km W of Gemas,rest_fatigue,Rest day; 2 injured/sick rejoin from colour lorry; 2 men with fever taken into colour lorry,2 back / 2 sick,1459-1460,high
+1942-01-20,11:30,Segamat,capture,5th Recon Regt occupies Segamat with 2 coys; main body enters,,1461,high
+1942-01-20,,Kampong 'Rabokku' E,bridge_destroyed,Bridge E of 'Kampong Rabokku'[?] destroyed; Sugiura vehicles divert via Batu Anam,,1461,med
+1942-01-20,23:00,E of Segamat,enemy_observed,About 2 batteries (10+ guns) ~8 km E of Segamat firing concentrations on W Segamat; enemy at Bakri withdrawing since night 19th,~2 btys,1464,high
+1942-01-20,,3 km W of Gemas,casualty,Strength return,83 (62+21),1464,high
+1942-01-21,10:00,3 km W of Gemas,air_attack,Formation of 9 enemy aircraft overhead; no attack; for 2-3 days enemy aircraft fly over without bombing and Japanese do not fire,9 aircraft,1464-1465,high
+1942-01-21,,3 km W of Gemas,supply,Lorries run ammunition to the front all day,,1465,high
+1942-01-21,18:00,3 km W of Gemas,ration,Cooked food to next day's lunch before move; every man to carry an entrenching tool (hoes/shovels collected),,1465,high
+1942-01-21,19:20,Gemas,enemy_observed,Abandoned enemy weapons ammunition equipment and dead strewn along road; road generally not demolished into Johore,,1468,high
+1942-01-21,21:40,en route to Buloh Kasap,supply,3rd Pl (WO Furumoto + 19) detached as Brigade HQ close guard,20 men,1468,high
