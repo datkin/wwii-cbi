@@ -1,0 +1,40 @@
+date,time_local,place,type,detail,quantities,page,conf
+1941-10-04,,Ipoh,strength,"Pro-forma AFW 3009: war establishment 471 ORs, posted 396, deficiency 77 (Group 1 specialists 46 vs 32)",WE 471; posted 396,dec-p10,high
+1941-10-15,0900-1600,Kuala Lumpur-Ipoh,move,Convoy 21 vehicles (19 x 3-ton M.H. taken over at KL) KL to Coy HQ Ipoh in 7 h,21 veh; ~130 mi,dec-p2,high
+1941-10-20,0001,Ipoh,organisation,"'L' Force Company formed under Maj C.M. Black: 2 secs 47 (Chinese Perak) Res MT Coy + HQ, W/shops det, 2 secs 2/3 Res MT Coy",,dec-p3,high
+1941-10-30,0200,Kuala Lumpur,vehicles,1 offr 66 ORs by train to KL to take over 11 x 3-ton M.H. for 2/3 Res MT and 17 for 47 Chinese MT Coy,28 x 3-ton,dec-p3,high
+1941-11-01,,Port Dickson-Ipoh,move,"'L' Res MT Coy movement table: 4 secs x 41 vehicles + HQ/E Sec 10, 20 MIH, VTM 17, 199 mi start 0500 to Ipoh 1606 (11 h incl halts and lunch)",174 veh; 199 mi,dec-p122,high
+1941-11-23,,Perak,exercise,1-23 Nov 'L' Res MT Coy exercises with 12 Ind Inf Bde; principal work troop carrying,,dec-p57,high
+1941-12-07,,Butterworth-Kroh,lift,D Sec moved 5/14 Punjab from Butterworth ferry to Kroh,1 bn,dec-p130,high
+1941-12-08,1300,the Ledge (Patani rd),air attack,"D Sec, having moved 5/14 Punjab to 33 1/2 km peg in Thailand via Betong, bombed and strafed at the 'Ledge'",,dec-p130,high
+1941-12-09,,Ipoh-Bukit Mertajam,move,"HQ, B, C and workshops moved Ipoh to Bukit Mertajam ('NO co-ordinating authority'); Val d'Or Estate from 10 Dec",,dec-p130-131,high
+1941-12-11,,52 km peg (Patani rd),vehicle loss,"1 x 3-ton M.H. lost over a cliff (road congestion, no traffic control)",1 veh,dec-p131,high
+1941-12-12,1700,Penang,ammunition,"B & C Secs moved ammunition from Penang; drivers manned 3 ferries deserted by their crews, under constant air raids (12-14 Dec)",3 ferries,dec-p131-132,high
+1941-12-16,,Val d'Or-Gedong-Taiping,withdrawal,"HQ evacuated; 'complete lack of organisation and co-ordination by 3 Ind Corps', 'utmost confusion'; armoured car section 4 cars manned by Australians for Grik Rd",4 armd cars,dec-p133,high
+1941-12-18,,Parit Buntar,lift,D Sec moved 2 A&SH under MG fire; B & C picked up stragglers under LMG fire,,dec-p134,high
+1941-12-20,,Chenderoh,recovery,"A Sec pulled armoured cars from ditches under fire; B Sec amm aerodrome-Ipoh stn (bombed, no casualties); C Sec aviation spirit",,dec-p134-135,high
+1941-12-26,,Ipoh rly stn,ammunition,A Sec loaded ammunition at Ipoh station with oil tanks burning; D Sec petrol Ipoh-KL,,dec-p136,high
+1941-12-28,,Telok Anson-Kuala Kubu,dump move,D Sec sub-sec evacuated priority stores from Telok Anson 'on the initiative of 2/3 Res MT',,dec-p136,high
+1941-12-29,2000,Kg Dipang-Bidor,lift,C Sec moved A&SH and 5/2 Punjab under mortar fire,2 bns,dec-p137,high
+1942-01-04,0945,Batang Malacca-Jasin,lift,"D Sec embussed 851 personnel 7th Rajah [Rajputana] Rifles and baggage from first train, to Jasin; 228[?] Jat, 45 Bde HQ by 2300",851 men,2-3,high
+1942-01-05,0445,Kajang,air attack,"Kajang station bombed, no casualties",,3,high
+1942-01-05,0800,Trolak-Rawang,air attack,"C Sec moving 3/16 Punjab heavily attacked by light guns [aircraft], 8[?] vehicles affected (tyres punctured)",8[?] veh,3,high
+1942-01-05,0900,KL-Seremban,casualty,"A Sec 15 vehicles ammunition; 1 killed (L/Cpl Tucker), 2 wounded",1 k; 2 w,3,high
+1942-01-07,,Tanjong Malim-Rasa,lift,Slim River: C Sec all vehicles moved remnants of 11 Div from Tanjong Malim rly crossing to Rasa (7 vehicles to amm KK-Segamat); B Sec 12 Bde same,,4,high
+1942-01-10,1900,Sungei Buloh,c2,"RASC 11 Div directed B Sec to the wrong Sungei Buloh, in enemy hands; corrected during recce",,5,high
+1942-01-11,0300,Klang-Batu Rd,vehicle loss,"B Sec lifting Leicester/Surrey Bn: tank mine laid between main convoy and rear guard destroyed 1 vehicle and 1 carrier; 2 drivers wounded, 4 British ORs killed, 7 wounded; convoy cleared Batu X-rds/KL 5 h after covering force retired",1 veh; 4 k 7 w,5-6,high
+1942-01-11,1600,Segamat,casualty,"Car accident: Sgt Badman and Cpl Wilson killed, Dvr Rossberg injured",2 k,6,high
+1942-01-12,2359,Seremban,demolition,"Seremban bridge prematurely blown as B Sec went to harbour: 1 vehicle destroyed, 2 drivers killed",1 veh; 2 k,7,high
+1942-01-13,1500,Jasin-Muar,lift,D Sec Garhwalis and a Jat coy for Muar N bank; ferry disorganised by bombing so taken to Segamat,,7,high
+1942-01-14,0800[?],Tangkak-Kluang,air attack,"C Sec moving Leicester/Surrey Bn and 3/16 Punjab bombed and machine-gunned; no casualties, slight damage",,7,high
+1942-01-15,0900,,organisation,Company came under AIF from 3 Ind Corps,,8,high
+1942-01-17,0930,Segamat-Bakri,lift,"D Sec moved '2/19' [prob. 2/29] AIF from 6 mi N of Segamat to Bakri, 99[?] MS from JB; harboured at 82 MS",1 bn,8,high
+1942-01-18,0400,near 82 MS,tank attack,'A Japanese Tank attack close by D Sec harbour. 9 of these tanks were destroyed',9 tanks,8,med
+1942-01-18,0700,Segamat-Socfin,air attack,"B Sec bombed moving stores; Dvr Wittaker killed, 1 vehicle destroyed",1 k; 1 veh,8,high
+1942-01-19,1000,Yong Peng,withdrawal,D Sec could not contact 2/29; enemy within 1 mile of Batu Pahat Rd junction; moved back to 400 yds E of Yong Peng; bombing; sniper shot through OC's windscreen,,9,high
+1942-01-20,1900,110 MS-Ayer Hitam,lift,D Sec 2/30 Bn from 110 MS to 1 mi W of Ayer Hitam (complete 0730 21 Jan); B Sec Loyals; C Sec 2/26,,9,high
+1942-01-22,1100,Yong Peng-Sedenak,lift,"D Sec 17 vehicles moved 2/29, 2/19 and Norfolks from Yong Peng area to Sedenak",17 veh,10,high
+1942-01-23,1200,69 MS,recovery,M/C Orderly McKenzie saved a burning abandoned amm limber/tractor (unhooked gun and carriage single-handed),,10,high
+1942-01-25,1400,Choa Chu Kang Rd,move,"Coy HQ to CCK Rd, Singapore",,11,high
+1942-01-30,1900,13 1/2 MS,lift,D Sec embussed 8 Bde at 13 1/2 MS (complete 2359); A Sec 28 Bde; B & C Secs 2/26 and 2/30,,11,high
+1942-01-31,0001,Johore-Singapore,withdrawal,All sections moved off; C Sec debussed 2/30 at 14 MS; D Sec confusion with 9 Div HQ over 8 Bde area; harbours CCK Rd and 5 1/2 MS Bukit Timah Rd,,12,high

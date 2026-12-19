@@ -1,0 +1,52 @@
+date,time_local,battery,troop,guns,target,grid_ref,task_type,rounds,ammo_type,observed_effect,supported_unit,page,conf
+1942-01-15,~1100,2/15 Fd Regt / 30 Bty,C,4,area of the br (Gemas ambush),,support,,25pr,,2/30 Bn,54,high
+1942-01-15,~1130,2/15 Fd Regt / 30 Bty,C,4,4 med and ~8 light tanks attacking coy and C Tp gun posn,,direct,,25pr,"with 2 A Tk guns: 4 light tanks destroyed for certain, probably 1+ med (claim)",2/30 Bn,54,high
+1942-01-15,1145,2/15 Fd Regt,,,D Coy 2/30 Bn counter-attack,,support,,25pr,"attack drove enemy back ~500 yds, objective not reached",2/30 Bn,54,high
+1942-01-15,night,2/15 Fd Regt (12 x 25pr) + RA 9 Div (8 x 25pr),,20,"Gemas, Gemas Baru, crossings on S Gemas, front of 2/26 and 2/30 Bns; few OPs",,HF,,25pr,,27 Aus Bde,56,high
+1942-01-16,night,2/15 Fd Regt + 12 x 25pr RA,,,"Gemas area (HF and CP fire), continued after first light 17 Jan",,HF,,25pr,,27 Aus Bde,58-60,high
+1942-01-20,~0550,2/15 Fd Regt,,,Segamat br (after demolition),,HF,,25pr,,27 Aus Bde,80-86,high
+1942-01-27,from first light,2/15 Fd Regt / 29 Bty,,,tasks requested by the inf,,predicted,,25pr,,27 Aus Bde,124,high
+1942-01-29,day,2/15 Fd Regt / 29 Bty,,,"attacks on fwd tps N of Kulai; one ""estimated to be of bde strength""",,support,,25pr,"""completely broken up by arty fire with heavy casualties to the enemy"" (inf report, claim)",27 Aus Bde,142-152,med
+1942-01-29,last light-2200,2/15 Fd Regt / 29 Bty,,,time programme on predicted tasks covering 27 Bde Gp withdrawal,,predicted,,25pr,,27 Aus Bde,142-152,high
+1942-01-29,,2/10 Fd Regt + 88 Fd Regt comp (16 x 25pr) + 350 Fd Bty (8 x 25pr),,,"Outer and Inner Bridgehead plan: one bty per fwd bn, 3 btys superimposed; area concentrations fwd of Lines E, F, G",,fire_plan,,25pr,,22 Aus Bde (Outer Bridgehead); 2 A&SH (Inner),144-146,high
+1942-01-30,to 2030/2230,2/15 Fd Regt / 30 Bty,B; D,,"HF and CP tasks in support of 27 Bde; B Tp to 2030, D Tp to 2230 covering the withdrawal",,HF,,25pr,,27 Aus Bde,158,high
+1942-02-01,,2/10 and 2/15 Fd Regts,,,targets in Johore Bahru area,,observed,,25pr,,,feb-p12,high
+1942-02-02,,2/10 and 2/15 Fd Regts,,,"enemy OPs, vehicles in Johore Bahru area",,observed,,25pr,,,feb-p15,high
+1942-02-02,,2/10 Fd Regt,,4 tps,DF tasks: N end Causeway; mouth S Mandai; Kranji Pier; mouth S Kranji (No 4 not registered: flame obstacle/mines),,registration,,25pr,first three registered,27 Aus Bde,feb-p16,high
+1942-02-03,,2/10 Fd Regt,,,area E of Johore Bahru,,CB,,25pr,,,feb-p19,high
+1942-02-03,,65 Fd Bty,,,SW sect zone,,registration,,25pr/4.5how,,44 Ind Bde,feb-p19,high
+1942-02-04,,2/10 Fd Regt,,,observed and CB targets in Johore Bahru area,,CB,,25pr,,27 Aus Bde,feb-p22,high
+1942-02-05,,2/10 and 2/15 Fd Regts,,,,,observed,,,,,feb-p25,med
+1942-02-07,first light,2/10 Fd Regt,,,house at 768318 ordered by GOC,768318,observed,,25pr,engaged approx one hr,,feb-p29,high
+1942-02-07,~1600,2/10 and 2/15 Fd Regts,,,enemy observation balloon ground area,717315,observed,,25pr,,,feb-p29,high
+1942-02-07,night,2/10 Fd Regt,,,DF on 2/26 Bn signal (patrol boat clash); cancelled,,DF,,25pr,DF ceased when no landing,2/26 Bn,feb-p30,high
+1942-02-07,,2/10 Fd Regt,,,"HF, CB and observed targets Johore Bahru area",,CB,,25pr,,27 Aus Bde,feb-p30,high
+1942-02-08,day,2/15 Fd Regt,,,"enemy located by 22 Bde patrols opposite 2/19 and 2/18 Bns (598222, 582248, 584255)",598222,observed,,25pr,"""dealt with to the satisfaction of Comd 22 Bde""",22 Aus Bde,feb-p32,high
+1942-02-08,day,2/10 Fd Regt,all tps,,mortar OPs near Bukit Meldrum; CB Sun Palace and Johore Bahru railway station,753294,CB,,25pr,,27 Aus Bde,feb-p33,high
+1942-02-08,afternoon,5 Fd Regt RA,,,S Kemudi Estate area,5923,CB,,4.5how,,44 Ind Bde,feb-p34,high
+1942-02-08,2015,Arty Gp SW Sect,,,S Kemudi Estate area,5923,CB,,4.5how/25pr,,44 Ind Bde,feb-p34,high
+1942-02-08,2030,2/15 Fd Regt,,,areas S of S Malayu and areas shot on patrol info (opposite 2/19 and 2/18 Bns),,CB,,25pr,,22 Aus Bde,198; feb-p34,high
+1942-02-08,2030,5 Fd Regt RA,,,area opposite 2/19 Bn,,CB,,4.5how,,22 Aus Bde,198,high
+1942-02-08,2130,2/15 Fd Regt / 29 Bty,,,"DF tasks front of 2/19 Bn, mouth S Murai",633236,DF,"4800 (regt, 8 Feb and night 8/9; 90% after 2130)",25pr/18pr/4.5how,OPs out of comn; fired on inf requests until guns surrounded or withdrawn,22 Aus Bde,feb-p35; feb-p40; 198,high
+1942-02-08,~2230,Arty Gp SW Sect (5 Fd Regt OP),,,~9 boats in mouth of S Poyan,630195,observed,,4.5how,"one boat sunk, others moved off north; reported 2305; Notes for GOC give 2350[?]",44 Ind Bde,feb-p35; 198,high
+1942-02-09,0045,2/10 Fd Regt / 60 Bty,,,"mouth of S Skudai and mainland coast SW to S Malayu, Tg Malayu",666288,HF,400 (regt night 8/9),25pr,,22 Aus Bde,feb-p37; feb-p40,high
+1942-02-09,0725,2/10 Fd Regt / 20 and 60 Btys,all guns,,"island W of 70 N-S grid and N of 26 E-W grid, esp roads (GOC order)",,HF,"800 (to evening, approx)",25pr,,22 Aus Bde,feb-p39; feb-p43; 200,high
+1942-02-09,1045-1145,Arty Gp SW Sect,,,enemy at Malayan Farms Ltd,668212,observed,,4.5how/25pr,,Western Area,feb-p40,high
+1942-02-09,AM,2/10 Fd Regt / 60 Bty,,,enemy batteries,754298; 728296; 772322,CB,,25pr,,27 Aus Bde,feb-p40,high
+1942-02-09,day,2/15 Fd Regt / 29 Bty,,,Tengah aerodrome area,,HF,180,25pr,only bty firing; no inf requests (front unknown),22 Aus Bde,feb-p42; 200,high
+1942-02-09,1500,2/10 Fd Regt / 60 Bty,,,enemy MLCs crossing from S Skudai wharf to NW sect,699311,observed,~500,25pr,,27 Aus Bde,feb-p43; 200,high
+1942-02-09,2100-2200,2/10 Fd Regt (G Tp first),,30,"SOS/DF: mouths S Mandai, S Kranji, S Mandai Kechil; Kranji Pier; N end Causeway; JB foreshore W of Causeway; one sec S Skudai 0230",,DF,2100 (to withdrawal 0600),25pr/4.5how,landing attempt at S Mandai,27 Aus Bde,feb-p46; 200,high
+1942-02-09,night,RA 11 Div,,,pre-arranged DF Ayer Molek ~1000 yds W of Causeway,742288,DF,,25pr,,27 Aus Bde,feb-p46; 202,high
+1942-02-09/1942-02-10,night,2/15 Fd Regt,,,predicted tasks Tengah aerodrome and Bulim village (HF from Singapore Dairy Farm),,predicted,,25pr,,22 Aus Bde,feb-p48; 202,high
+1942-02-10,AM,2/15 Fd Regt,,,HF in front of 22 Bde,,HF,1250,25pr,,22 Aus Bde,202,high
+1942-02-10,1000,2/10 Fd Regt,,,targets on orders direct from GOC and G1,,observed,,25pr,,22 Aus Bde,202,med
+1942-02-11,AM,2/10 and 2/15 Fd Regts,,,requests from 22 Bde relayed via HQ AIF,,support,"""considerable amount""",25pr,,22 Aus Bde,feb-p55,high
+1942-02-11,day,2/10 Fd Regt / 60 Bty,,,targets at request of GOC AIF,,observed,,25pr,,Western Area,feb-p56,high
+1942-02-11,night,fortress guns (Malaya Comd),,,Bukit Timah village area,,HF,,,"""carried out during the night""",Western Area,feb-p58,med
+1942-02-11,2300,"2/10, 2/15, 5 Fd Regt Gp",half guns each regt,,fire plan line knoll 761145 - 750150 - 750120 in front of 22 Aus and 44 Ind Bdes,761145,fire_plan,"8 bursts/hr x 5 rpg, then 5 bursts/hr x 4 rpg",25pr,"fire ""most effective""; complaints of shorts (attributed to one 4.5 how; 4.5 not fired by 2/10 or 2/15)",22 Aus Bde; 44 Ind Bde,feb-p57; feb-p58; feb-p59,high
+1942-02-12,0400-0530,"2/10, 2/15, 5 Fd Regt Gp",,,fire plan contd; range increased 400 yds twice; ceased 0530,,fire_plan,5 bursts x 4 rpg per regt per hr,25pr,,22 Aus Bde,feb-p59,high
+1942-02-12,0900-1200,"2/10 and 2/15 less one bty, 5 Fd Regt Gp",,,large bodies of troops and vehicles in Bukit Timah village and main rd N,,observed,~100 rpg,25pr/4.5how,"""hy casualties to enemy personnel and vehs"" (later Aus and Japanese offrs)",Western Area,feb-p59; feb-p60,high
+1942-02-12,day,"2/10, 2/15, 5 Fd Regt Gp",,,"inf requests, CB, HF Bukit Timah and roads in front of FDLs",,HF,,25pr/4.5how,,Western Area,feb-p60,high
+1942-02-12,~1930,2/15 Fd Regt,,,fire plan ~600 yds in front of 22 Bde FDLs,,fire_plan,,25pr,,22 Aus Bde,feb-p62,high
+1942-02-14,day,"2/10, 2/15, 5 Fd Regt Gp",,,"Chinese High School, high ground sq 7913, Ford Works, balloon near Bukit Timah, tracks and roads",7913,CB,,25pr/4.5how,,AIF perimeter,feb-p66,high
+1942-02-15,afternoon,"5 Fd Regt Gp (bulk), 2/10, 2/15",,,enemy concentration incl tanks Buona Vista (Malaya Comd request); high ground sq 7808-7510 for 44 Bde,7808,observed,,25pr/4.5how,,Malaya Comd; 44 Ind Bde; 22/27 Bdes,feb-p69,high

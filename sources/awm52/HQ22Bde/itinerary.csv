@@ -1,0 +1,35 @@
+date,time_local,place,unit,activity,mode,detail,page,conf
+1941-11-01,,Mersing,HQ 22 Aust Inf Bde,static,static,Bde Gp battle HQ trial manning; Bde in Mersing sector since Aug 41,2,high
+1942-01-01,,Mersing,HQ 22 Aust Inf Bde,static,static,Dispositions unchanged since 6 Dec 41,59,high
+1942-01-18,12:30,Mersing,HQ 22 Aust Inf Bde,command,static,HQ becomes HQ EASTFORCE (under 3 Ind Corps) as well as Bde HQ,68-69,high
+1942-01-22,19:30,Mersing -> Nithsdale,HQ 22 Aust Inf Bde,move,MT,Bde HQ moved with the readjustment of EASTFORCE (time from log),73,med
+1942-01-24,14:00,Kluang Rd 122.5 mile harbour (843269),HQ 22 Aust Inf Bde,move,MT,Bde HQ moved,76,high
+1942-01-25,16:00,"62 Mile harbour, Kota Tinggi Rd",HQ 22 Aust Inf Bde,move,MT,Bde HQ opened,78,high
+1942-01-27,16:30,"29 Mile harbour, Kota Tinggi Rd",HQ 22 Aust Inf Bde,move,MT,"Bde HQ less Bde Comd, SC, arty comd moved; Adv HQ kept fwd until 2300",82,high
+1942-01-29,08:00,3 Ind Corps HQ -> Bt Meldrum 754294,HQ 22 Aust Inf Bde,command,MT,Taylor to comd OUTER BRIDGEHEAD FORCE; Lt-Col Varley acting comd EASTFORCE,85; 90,high
+1942-01-29,11:00,Bt Meldrum 754294 (House No 8),Outer Bridgehead Force HQ,open,static,Bridgehead Force HQ established,91,high
+1942-01-29,11:00,"22.25 Mile, Kota Tinggi Rd",EASTFORCE HQ (rear Bde HQ),move,MT,EASTFORCE HQ moved from 29.5 Mile,85,high
+1942-01-30,15:00,"12.75 Mile harbour, Kota Tinggi Rd",EASTFORCE HQ (rear Bde HQ),move,MT,Bde HQ established,87,high
+1942-01-30,23:00,Bt Meldrum 754294,Outer Bridgehead Force HQ,join,MT,BM and SC joined Bridgehead HQ,88,high
+1942-01-30,24:00,Lim Chu Kang Rd 671225,Rear Bde HQ,open,MT,Rear Bde HQ established on the island,88,high
+1942-01-31,07:00,Bt Meldrum -> Causeway,Outer Bridgehead Force HQ,close,foot/MT,Force HQ closed; Taylor crossed Causeway 0800,98,high
+1942-01-31,09:00,Lim Chu Kang Rd 671225,HQ 22 Aust Inf Bde,open,MT,"Bde HQ established, 100 yds E of rd",88; 104,high
+1942-02-09,06:00,Rd junc 664192 (fwd); 13 Mile harbour (rear),HQ 22 Aust Inf Bde,move,foot/MT,Fwd Bde HQ at rd junc; rear HQ 13 Mile harbour,115,high
+1942-02-09,08:00,Bulim Village,HQ 22 Aust Inf Bde,move,MT,Adv Bde HQ,117,high
+1942-02-09,13:00,13 Mile 699190,HQ 22 Aust Inf Bde,move,MT,Bde HQ to move to 13 Mile (ordered 1300; log headed 13 MILE HARBOUR 699190 from p.120),118; 120,high
+1942-02-09,19:30,Racecourse Village 777145,Rear Bde HQ and B Ech,open,MT,Rear Bde HQ and B Echelon established,119,high
+1942-02-10,06:00,699190 -> 777145,HQ 22 Aust Inf Bde,move,MT,Bde HQ to close 0600 and open at Racecourse Village 777145; Bde Comd arrived 0730,120-121,high
+1942-02-10,08:10,Jurong Rd about 759149,HQ 22 Aust Inf Bde,move,MT,Moved fwd; area heavily shelled and too exposed; moved back,121,high
+1942-02-10,09:00,777145,HQ 22 Aust Inf Bde,open,MT,Bde HQ established,121,high
+1942-02-10,11:00,Rd triangle 786117,HQ 22 Aust Inf Bde,move,MT,Bde HQ established,122,high
+1942-02-10,19:00,Reformatory Rd 755129,HQ 22 Aust Inf Bde,move,MT,Bde HQ established,123-124,high
+1942-02-11,05:00,755129,HQ 22 Aust Inf Bde,fight,static,Bde HQ attacked; held until dawn; counter-attack 0520-0700,126; 125,high
+1942-02-11,09:30,Ulu Pandan Rd 767128,HQ 22 Aust Inf Bde,move,foot/MT,"Bde Comd, LO1, sigs moved 0915; HQ staff complete 1130",127-128,high
+1942-02-11,16:00,775121,HQ 22 Aust Inf Bde,move,foot/MT,Bde HQ established,129,high
+1942-02-12,07:00,775121,HQ 22 Aust Inf Bde,command,static,Taylor hands over to Lt-Col Varley (administering comd),131,high
+1942-02-12,22:45,House 796113,HQ 22 Aust Inf Bde,move,MT,Faint entry: Bde HQ established House 796113 (reading uncertain; conflicts with 0030/0100 13 Feb),134,low
+1942-02-13,00:30,Junc Holland and Farrar Rds 795115,HQ 22 Aust Inf Bde,move,MT,Temporary Bde HQ,134,high
+1942-02-13,01:00,House 796113,HQ 22 Aust Inf Bde,open,static,Bde HQ established; held until cease-fire 2030 15 Feb,134; 138,high
+1942-02-15,11:50,Tanglin Barracks,HQ 22 Aust Inf Bde,command,MT,Bde Comd to Div conference; returned to HQ,137,high
+1942-02-15,20:30,House 796113,HQ 22 Aust Inf Bde,ceasefire,static,All firing ceased,138,high
+1942-02-17,,Changi (Selarang area),HQ 22 Aust Inf Bde,move,foot,POW camp (date of march not in this file; POW diary from 1 Mar),161-162,low

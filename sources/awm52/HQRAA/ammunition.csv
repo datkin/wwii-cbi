@@ -1,0 +1,53 @@
+date,unit,nature,held_or_fired,rounds,detail,page,conf
+1942-01-06,AIF arty,25pr supercharge,allotted,800,"800 supercharges for 25 pr allotted to AIF; CRA recommended scale of 8, 4 and 4 [supercharges?] for 1st, 2nd, 3rd lines and asked for 12, 5 and 3[?]",14,med
+1942-01-07,2/10 Fd Regt,25pr,held,1st-3rd line,"re-arming order: draw 1st, 2nd and 3rd line 25 pr amn, 1st line on wheels, 2nd and 3rd dumped at guns",16,high
+1942-01-11,RAA regts,all,restriction,,0830: 1st line amn only; no dumping without HQ RAA sanction,28-32,high
+1942-01-13,Westforce dumps,25pr,shortage,,SC (Amn) found 25 pr shortage in Westforce dumps and shortage of supercharges in Malaya,38-42,high
+1942-01-31,Malaya Comd,all,check,,complete check of island amn stocks begun 31 Jan,feb-p82,high
+1942-02-01,RAA (BRA Malaya Comd),25pr,ration,12 rpg/day,non-operational periods; applies only to guns that fired (4 Feb ruling),feb-p11; feb-p21,high
+1942-02-01,RAA (BRA Malaya Comd),18pr,ration,25 rpg/day,non-operational periods,feb-p11; 196,high
+1942-02-01,RAA (BRA Malaya Comd),4.5 how,ration,29 rpg/day,non-operational periods (2/10 diary has 28; p196 confirms 29),feb-p11; 196,high
+1942-02-01,Malaya Comd,25pr,held,155520,"144 x 25 pr x 12 rpg x 90 days (diary prints 155,600); no battle reserve",feb-p82,high
+1942-02-02,Singapore Island,25pr supercharge,held,0,no supercharges for 25 pr on island,feb-p13; feb-p83,high
+1942-02-02,Singapore Island,Breda,held,400,only 400 rds Breda on island; 4 A Tk had 4 Bredas,feb-p13; feb-p83,high
+1942-02-03,Pasir Laba Fort,6in CD HE,held,~1000,not to expend more than 30% (approx 300 rds) without ref to HQ RAA,feb-p17,med
+1942-02-08,2/15 Fd Regt,25pr,dumped,100 rpg,permission to dump 100 rpg at guns on 22 Bde request,feb-p34,high
+1942-02-08,Malaya Comd,25pr,held,72000,"additional 72,000 rds discovered ~8-9 Feb; would raise ration only to 18 rpg",feb-p82,high
+1942-02-08/1942-02-09,2/15 Fd Regt,all,fired,4800,8 Feb and night 8/9; >90% after first DF signal (2130),feb-p40; 198,high
+1942-02-09,2/10 Fd Regt,25pr,fired,400,HF night 8/9,feb-p40,high
+1942-02-09,2/10 Fd Regt,25pr,fired,800,HF morning and afternoon on roads NW sect,feb-p43; 200,high
+1942-02-09,2/10 Fd Regt / 60 Bty,25pr,fired,500,at MLCs crossing from S Skudai,feb-p43; 200,high
+1942-02-09,2/15 Fd Regt,25pr,fired,180,"HF Tengah aerodrome area, early afternoon until withdrawn",200,high
+1942-02-09/1942-02-10,2/10 Fd Regt,all,fired,2100,DF and inf tasks from DF signal (2100-2200) to withdrawal 0600,feb-p46; 200,high
+1942-02-09,Malaya Comd,all,restriction,,2000: limits on non-operational expenditure cancelled,feb-p43,high
+1942-02-10,2/15 Fd Regt,25pr,fired,1250,"HF in front of 22 Bde, AM",202,high
+1942-02-11,RAA regts,all,supply,,all available vehs to draw amn direct from BOD and keep replenished,feb-p55,high
+1942-02-12,"2/10, 2/15 less one bty, 5 Fd Regt Gp",25pr/4.5how,fired,~100 rpg,Bukit Timah village 0900-1200,feb-p59,high
+1942-02-12,Singapore Island,25pr,held,46000,"= 320 rpg; plus 46,000 HE at Changi (security doubtful; later blown)",feb-p64; feb-p83; 191,high
+1942-02-12,Changi dump (RA 18 Div info),25pr,held,46000 HE + 1120 super,"""Security doubtful""; supercharges moved to Paya Lebar, never traced",191,med
+1942-02-13,RAA regts,all,restriction,,GOC: no HF; only observed targets and HQ RAA tasks,feb-p64,high
+1942-02-14,Singapore Island,25pr,held,160-240 rpg,RA Malaya Comd estimate; 4.5 how supplies greater,feb-p83,high
+1942-02-14,AASC / BOD,25pr,supply,0,"none in dumps; BOD in enemy hands, on fire",feb-p66,high
+1942-02-15,Singapore Island,25pr,held,~240 rpg,AIF LO Malaya Comd message to GOC AIF,feb-p69,high
+1942-02-15,Singapore Island,25pr,held,2-3 days at 80 rpg/day,estimate at termination of hostilities,225,med
+1942-02-15,5 Fd Regt Gp RA,25pr,held,312 rpg,8 x 25 pr at capitulation,feb-p84,high
+1942-02-15,5 Fd Regt Gp RA,4.5 how,held,69 rpg,16 x 4.5 how,feb-p84,high
+1942-02-15,2/10 Fd Regt,25pr,held,430 rpg,21 x 25 pr,feb-p84,high
+1942-02-15,2/10 Fd Regt,4.5 how,held,250 rpg,6 x 4.5 how,feb-p84,high
+1942-02-15,2/15 Fd Regt,25pr,held,509 rpg,12 x 25 pr,feb-p84,high
+1942-02-15,2/15 Fd Regt,18pr,held,24 rpg,1 x 18 pr Mk IV,feb-p84,high
+1942-02-15,2/15 Fd Regt,4.5 how,held,301 rpg,arms column blank (9 x 4.5 how on 10 Feb),feb-p84,high
+1942-02-15,155 Fd Regt,25pr,held,200 rpg,8 x 25 pr (+8 x 4.5 how 170 rpg); regt interview p182 says ~200 rpg both types,feb-p84; 182,high
+1942-02-15,155 Fd Regt,4.5 how,held,170 rpg,8 x 4.5 how,feb-p84,high
+1942-02-15,22 Mtn Regt,3.7 how,held,195 rpg,20 x 3.7 how,feb-p84; 184,high
+1942-02-15,22 Mtn Regt,6in how,held,200 rpg,2 x 6 in how,feb-p84; 184,high
+1942-02-15,135 Fd Regt,25pr,held,20 rpg,24 x 25 pr,feb-p84,high
+1942-02-15,88 Fd Regt,25pr,held,20 rpg,24 x 25 pr,feb-p84,high
+1942-02-15,118 Fd Regt,25pr,held,20 rpg,24 x 25 pr,feb-p84,high
+1942-02-15,148 Fd Regt,25pr,held,20 rpg,24 x 25 pr,feb-p84,high
+1942-02-15,FMSVF Lt Bty,18pr,held,20 rpg,4 x 18 pr Mk II,feb-p84,high
+1942-02-15,122 Fd Regt,4.5 how,held,13 rpg,24 x 4.5 how; regt interview gives 320 rds on hand and ~130 rds/gun/day after 12 Feb,feb-p84; 193,med
+1942-02-05/1942-02-12,RA 18 Div,25pr,fired,14400,~200 rpg (72 guns),191,med
+1942-02-13/1942-02-15,RA 18 Div,25pr,fired,32400,~450 rpg; ~1600 rds destroyed by enemy shellfire; ~70 rpg left at capitulation,191,med
+1942-02-01,RA 18 Div,25pr,ration,20 rpg max,BRA order 1 Feb; 500 rpg dumped at guns; 12 rpg from 4 Feb not adhered to (GOC 18 Div ordered return of all enemy fire),189; 191,med
+1942-02-01/1942-02-15,22 Mtn Regt,3.7 how; 6in how,ration,15 rpg; 10 rpg,"""not strictly adhered to""; 20,000 rds 6in on island (unverified)",183; 184,med

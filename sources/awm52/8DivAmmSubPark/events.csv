@@ -1,0 +1,31 @@
+date,time_local,place,type,detail,quantities,page,conf
+1941-11-02,1700,Port Melbourne,embark,"Embarked HMAT ""Z"", departed 1800",205 all ranks,dec-4,high
+1941-11-20,2000,Singapore,arrive,Disembarked; 11 ORs evacuated to 13 AGH; train 2135 to Malacca,11 sick,dec-6,high
+1941-11-30,1700,"Kuba Park, Malacca",strength,Strength 5 officers 184 ORs; 26 loan vehicles from BOD,5 off / 184 OR; 26 veh,dec-8,high
+1941-12-02,0900,Malacca,detachment,69 ORs detached to No.1 Coy AASC (diary says No.2); remaining drivers one per vehicle,69 OR,dec-62;98;dec-189,high
+1941-12-06,1830,Malacca,move,Vehicles to 2/29 Bn (27) and 2/26 Bn (21) to lift them to battle stations,48 veh,dec-63,high
+1941-12-07,0600,Kuba Park - Jalan Larkin JB,move,"Unit moved to No.1 AASC camp, arriving 1430",,dec-64,high
+1941-12-08,0315,Jalan Larkin JB,air,Japanese planes bombed Singapore ~3 miles away; AA LMGs mounted,,dec-64,high
+1941-12-16,1000,Jalan Larkin - Kahang,move,Relieved 2/2 Res MT Coy in Kahang area; arrived 1500; 14 men and 16 vehicles left at Jalan Larkin,14 men; 16 veh,dec-65;dec-66,high
+1941-12-22,0600,Kahang,lift,Stewart convoy moved 2/29 Bn; complete 2100; 21 vehicles left with 2/29,21 veh,dec-67,high
+1941-12-27,1400,HQ 27 Bde,training,Officers and NCOs at Maj C.B. Dawkins lecture on Japanese tactics,,dec-69,high
+1942-01-08,0700,Kahang,vehicles,"5 loan vehicles returned to BOD; 2x3-ton, 2x30-cwt, 2x1-ton received ex VRP",5 out / 6 in,42,high
+1942-01-11,,Tenang,air,A and B Secs machine-gunned when railway siding bombed (App II; recon 1 has no entry),,108;98,med
+1942-01-13,0700,Kahang - Tenang,organisation,"Unit to Tenang, divided into A Sec 34 x 3-ton and B Sec 26 x 3-ton; 2/2 Res MT drivers attached; under HQ AASC",60 x 3-ton,43,med
+1942-01-15,1500,Tenang - Yong Peng; Muar,contact,"HQ+A to Yong Peng; convoy picked up petrol at Muar under MG fire (Sgt Kassulke, after delivering amn to front line)",,43;109;98,high
+1942-01-15,,near Ayer Hitam,loss,B Sec lost 1 x 3-ton Bedford,1 veh,43,high
+1942-01-19,,Bukit Siput - Socfin,air,B Sec vehicles returning from amn lift bombed and MG'd; slight damage; one slight cut,1 slight cut,44;109,high
+1942-01-21,0400,Yong Peng - Coronation Est - 25 MP,move,HQ+A withdrew; 1 x 30-cwt CVT lost near Ayer Hitam,1 veh,45,med
+1942-01-24,,Johore Bahru,fatigue,40 drivers for 34 lorries; 15 lorries idle; OC refuses one-driver runs without written orders; detached men restored next day,40 drivers / 34+15 lorries,99,high
+1942-01-24,1900,Fraser Est - 22/24 MP Sedenak,ammo_point,A Sec (Stewart) set up amn point with 24 vehicles; 5 days; most advanced AASC unit,24 veh,46;109;99,med
+1942-01-25,,22 MP JB-Kluang Rd,air,"A Sec bombed, some near troops (again 27 Jan)",,46;47,high
+1942-01-29,,Singapore,move,HQ and balance to Singapore (C.C.K. Rd per App II/App I),,47;110,high
+1942-02-02,,C.C.K. Rd,organisation,AASC units to form infantry; Sub Park offered 3 platoons; impressed vehicles returned,3 pl,263,high
+1942-02-04,,C.C.K. Rd,tasking,Unit to supply 44 Ind Bde (3rd line ammunition),,263,high
+1942-02-08,,Jurong Rd,shelling,"A Sec (under No.3 Coy AASC, with 44 Ind Bde) shelled 6 h; 3 lorries 1 van lost; 2 wounded; Lt Smith hit; 1 Indian killed, 1 broken leg",4 veh; 3 wounded; 1 killed,263;99;90,high
+1942-02-08,,Nee Soon Rd,air,B Sec troop-carrying vehicles bombed and MG'd; 3 out of action; drivers unhurt,3 veh,70;99,high
+1942-02-09,1900,C.C.K. Rd - Botanical Gdns / Bukit Timah Rd,move,"After air attack on harbour, HQ+B to Botanical Gdns, A to Bukit Timah Rd; 10 vehicles left at Jurong Rd sabotaged by engineers",10 veh,70;99,high
+1942-02-12,,Botanical Gdns - Geylang Rd,organisation,"Bofors firing through lines, area MG'd; moved to Geylang Rd; CAASC: Sub Park ceases to function",,70;99,high
+1942-02-13,,Geylang-Katong Rd,demolition,"Glasgow forms VRP of spare AASC vehicles, later sabotaged; dets under Potter/Smith/Stewart to No.2 Coy AASC (Maj Parry) for amn",,72;99,high
+1942-02-14,,Farrer Rd,reroled,Officers and spare personnel drafted as infantry reinforcements to 2/26 and 2/30 Bns; Potter det still carrying amn,,72;99,high
+1942-02-16,,Tanglin Barracks,reform,Unit re-formed under Glasgow,,72;99,high

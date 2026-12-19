@@ -1,0 +1,74 @@
+date,time_local,place,type,detail,quantities,page,conf
+1941-12-06,21:30,Segamat -> Jemaluang,move,Adv Bde HQ Segamat to Battle HQ Jemaluang (code RAFFLES),,dec-p67,high
+1941-12-07,,836266 sheet 3 H/12,location,Adv Bde HQ at 836266; Rear HQ 490229; 2/26 HQ 983740; 2/29 HQ 182993; 2/30 area 8426 (Location Statements 3-7),,dec-p67; dec-p78-83,high
+1941-12-08,02:05,Jemaluang,alert,Message: fighting at Kota Bharu; 02:30 code word COLLAR,,dec-p67,high
+1942-01-09,23:00,122 MP Jemaluang-Kluang,move,"Bde HQ moved for Segamat (WESTFORCE take-over); 2/30 head of column left 15:30, clear 22:15",,15-16,high
+1942-01-10,14:00,Segamat Masonic Hall,location,Bde HQ opened Masonic Hall; report centre in Area Comd's office from 06:30,,17,high
+1942-01-11,12:00,115 MP,location,"Bde HQ to red brick house 115 MP; 2/26 at 40 MP Jementah X-rds 11:00; 2/29 (less C, D Coys) to Buloh Kasap",,19,high
+1942-01-12,14:30,61/62 1/2 MP Gemas rd,position,2/30 occupied position 61/62 1/2 MP,,20,high
+1942-01-13,15:00,3 mi W of Gemas,position,2/30 moved to position 3 miles W of Gemas; 3 Corps clear,,20,high
+1942-01-14,16:00,Gemencheh (ambush),ambush,2/30 lines to ambush coy and fwd OP cut about 16:00; ambush coy (Capt Duffy) action reported to Bde 09:30 15 Jan,,21-22,high
+1942-01-15,08:00-09:00,Gemas rd block,tank_attack,"Two enemy medium tanks hull-down engaged rd block; A/Tk guns fired, tanks withdrew (BM report at 14:00)",2 tanks,22,high
+1942-01-15,12:00-14:00,Gemas (2/30 area),air_attack,"2/30 area dive-bombed by about 12 aircraft, Bn HQ strafed; heavy shelling from about 13:00",12 aircraft,23,high
+1942-01-15,14:30,Gemas,withdrawal_order,Bde Comd concurred with CO/BM decision; 2/30 to withdraw if necessary E of S. Gemas to Fort Rose Estate (withdrawal from ~14:45; 2/30 diary orders 14:15),,23,med
+1942-01-15,19:30,S. Gemas / Fort Rose Estate,withdrawal,"Bde Comd returned: withdrawal successfully carried out, all demolitions blown, enemy hesitant",,23,high
+1942-01-16,08:00,Batu Anam,casualty,2/30 total casualties Gemas: killed 1 off 17 OR; wounded 3 off 37 OR; missing believed wounded 3 OR; missing 5 OR,"K 18, W 40, M 8",24,high
+1942-01-17,15:00,Batu Anam (2/30 B Coy),attack,Enemy about two coys attacked B Coy 2/30; held; 1 killed 3 wounded; mortar fire effective,2 coys; 1K 3W,27,high
+1942-01-18,17:00,Segamat,withdrawal_order,Force HQ: 9 Ind Div and AIF to withdraw to line of S. Segamat in three phases; 27 Bde covers FFR,,28-29,high
+1942-01-18,19:30,HQ 8 Ind Bde,withdrawal_order,"FFR reported surrounded; agreed 2/30 withdraw immediately via rly line, 2/26 via Jementah rd",,29,high
+1942-01-19,05:00,Jementah rd junc,withdrawal,"2/26 reached embussing point at first light after contact; casualties 2 killed, 1 off 2 OR wounded",2K 3W,29-30,high
+1942-01-20,06:30,S. Segamat,handover,9 Ind Div cleared FDLs and handed front to Bde 06:30 (demolitions delayed),,30,high
+1942-01-21,04:30,Yong Peng,move,Column reached Yong Peng X-rds with one hour of darkness left; guides led units to areas; Bde HQ 7 MP Paloh-Yong Peng,,32,high
+1942-01-22,12:00,7 MP -> 49 MP,admin,Office lorry destroyed by fire on move to 49 MP; all Bde records burnt,,34,high
+1942-01-23,16:00,Yong Peng,stragglers,Party about 100 of Muar force reached Yong Peng; 30 more admitted MDS night 23/24,130,35-36,high
+1942-01-24,21:00,49 MP,strength,"2/29 returned from Muar 130 all ranks; casualty return (officer list; OR: 29 KIA, 2 DOW, 59 W, 166 M, 68 MBW, 1 MBK, 4 WRD)",130,37-38,high
+1942-01-25,10:00,S. Sembrong,position,"2 Loyals (about two coys, organised as three) under 2/30",,38,high
+1942-01-25,15:00,S. Sembrong / Ayer Hitam,attack,Enemy est. 2-3 coys then one Bn with arty attacking 2/30 fwd coys and Loyals; held,1 Bn,39,high
+1942-01-25,16:00,49 MP,codeword,'Coates' received (withdrawal),,39,high
+1942-01-25,19:00,49 MP,withdrawal,Withdrawal commenced with 2/30 still in contact; 2 Gordons under comd 19:00,,40-41,high
+1942-01-25,20:00,S. Sembrong bridge,demolition,"A Coy 2/30 covered Loyals, blew Sembrong bridge under fire; contact broken; 2/26 in position 44 MP 24:00",,41,high
+1942-01-25,23:00,49 MP,casualty,"2/26: 1 OR killed, 1 off 7 OR wounded; 2/30: 1 OR killed, 9 OR wounded",2K 17W,41,high
+1942-01-26,10:00,30 MP,air_attack,"Bde HQ bombed, 7 casualties; HQ moved to 27 1/2 MP",7,41,high
+1942-01-26,17:30,27 1/2 MP,plan,"HQ AIF outline plan: hold present line 26/27, 42 MP 28th, 30 MP 29th, 23 MP 30/31st, onto island night 31/1",,42,high
+1942-01-26,19:00,49 MP -> 42 1/2 MP,withdrawal_unordered,"CO Gordons reported Bn withdrawing to 42 MP; ordered to remain, said move already under way; halted 42 1/2 MP (21:00). Gordons diary: order to withdraw to 41 1/2 MP received from Bde HQ 18:30",,42; 2,high
+1942-01-27,07:00,Namazie,rejoin,"D Coy 2/30 rejoined, having had no orders from Gordons",,43,high
+1942-01-27,14:30-16:00,2/26 front,attack,Attack on 2/26 by enemy 'posing as Indians' driven off; 1 killed 4 wounded,1K 4W,43,high
+1942-01-28,18:00,2/30 B Coy,attack,Attack est. 3 coys on B Coy 2/30; counter-attack with pl bayonet charge and 2 armd cars; enemy 'gas' halted pursuit,3 coys,46,high
+1942-01-28,19:00,Namazie -> 30 MP,withdrawal,"Withdrawal commenced, 2/30 still in contact; fwd Bns in position 23:30, 2/30 23:50; Bde HQ 23 MP 23:30",,46,high
+1942-01-29,10:00,2/26 front,loss,Arty reported maps showing plan for withdrawal onto island lost when truck captured fwd of 2/26,,47,high
+1942-01-29,15:00,2/26 front,counter_attack,D Coy 2/26 bayonet counter-attack cleared enemy force; weapons captured,,48,high
+1942-01-29,17:00,23 MP -> 14 MP,withdrawal,"Bde HQ to 14 MP 17:00; Bns in position 22:30; 2/26 1 off missing believed killed, 7 OR killed, 28 OR wounded",1M 7K 28W,48; 49,high
+1942-01-30,11:00,14 MP,withdrawal_order,Force HQ: final withdrawal onto island night 30/31 via Tebrau loop; none before 22:00; embussing point 13 3/4 MP; postponed 2 h at 15:30,,49-50,high
+1942-01-30,20:30,Kulai,withdrawal,"Withdrawal commenced; coordinating line Kulai rly bridge: 2/26 22:00, 2/30 less one coy 23:00",,51,high
+1942-01-31,02:00,Tebrau loop,move,"2/26 embussed 00:00, 2/30 01:40, all moving 02:00; rear vehicles across Causeway 04:45; Bns in perimeter 06:00",,51-52,high
+1942-01-31,09:15,Causeway,relief_order,Force HQ: 2/30 with one pl 2/4 MG to relieve 2 Loyals at Causeway by 07:00 1 Feb,,52,high
+1942-02-01,13:00,757182,move,Bde HQ to Chinese Consul's house 757182 (Dairy Farm),,57,high
+1942-02-08,08:30,757182,command,Lt-Col Oakes took comd 2/26 vice Boyes (2/26 diary: 07:45 9 Feb),,64,med
+1942-02-08,21:00,Causeway,boat_clash,"2/30 boat patrol collided with enemy barge; own boat lost, enemy boat thought sunk; 1 missing",1M,64,high
+1942-02-09,02:15,757182,detach,Force HQ: 2/29 to move immediately (to 22 Bde); Bde left with 2/26 and 2/30,,65,high
+1942-02-09,11:00,757182,withdrawal_request,Bde asked Force HQ to withdraw Bde to line Kranji Rd/Woodlands Rd junc-12 MP; no troops available; authorised subject to further authority for actual move,,66,high
+1942-02-09,14:00,757182,withdrawal_order,"Orders to COs: on command withdraw to FDLs along rly from Mandai X-rds to 733222, 2/30 right; not until Causeway oil tanks demolished; Galleghan to AGH, Maj Ramsay comd 2/30",,66,high
+1942-02-09,16:00,757182,withdrawal_order,"Force HQ sanctioned withdrawal in event of threat to left flank, as soon as oil tanks demolished",,66,high
+1942-02-09,21:30,Causeway,landing_repulsed,"CDF; 2/30 repulsed attempted landing at Causeway, 25-30 craft sunk",25-30 craft,66,med
+1942-02-09,22:00,S. Mandai / S. Mandai Kechil,landing,2/26 reported landing attempts; enemy landed just W of Causeway but held,,66,high
+1942-02-09,22:30,757182,withdrawal_order,"Final permission requested, granted subject to demolition of oil wells; Force HQ to inform 11 Ind Div (23:00: notified)",,67,high
+1942-02-09,23:15,Causeway,demolition_delay,"RAE explosives truck destroyed, 2-3 h delay; all 2/10 Fd Regt lines cut",,67,high
+1942-02-10,04:00,Causeway oil tanks,demolition,2/30 reported oil wells demolished; Bn ordered to withdraw per previous instructions,,67,high
+1942-02-10,05:45,757182,withdrawal,Bde HQ closed (re-open Adam Rd); fwd Bns withdrawing; 2/30 patrol contacted Gurkha left coy,,67,high
+1942-02-10,07:00,Mandai,withdrawal,"2/26 withdrawing, casualties slight",,67,high
+1942-02-10,11:30,Bulim / Keat Hong,report,"2/29 (under 22 Bde) driven back to Keat Hong, ~2 coys",,68,high
+1942-02-10,15:00,771135,command,Bde under 11 Ind Div from 19:00,,68,high
+1942-02-10,18:30,771135,counter_attack_order,"Key's orders: Garhwalis/Baluchs to occupy 105 feature 743242, Kranji V 740245, Hill 120 745249 by 06:00; counter-attack to main road line by 09:00",,68-69,high
+1942-02-10,22:00,771135,dispute,Adjt 2/30: CO refused Key's order without Bde confirmation; Bde Comd confirmed,,69,high
+1942-02-11,07:30,811207,counter_attack_order,"Malaya Comd: 27 Bde to recapture Bt Panjang; zero 11:00, assembly 766208, SL pipeline, 2/30 right 2/26 left",,70,high
+1942-02-11,10:00,811207,cancelled,Attack cancelled by 11 Ind Div; arty had reverted to AIF without notice (12:00 note),,70-71,high
+1942-02-11,13:30,774197,withdrawal,"2/30 at 774197, ~20 wounded, withdrawing along the cable; reached Bde HQ site 18:00",~20W,71,high
+1942-02-11,15:00,Bt Panjang,report,2/26 B Coy remnants: tanks took Bt Panjang,,71,high
+1942-02-11,16:45,811207,order,Key ordered close perimeter Seletar Rifle Range/Peirce,,71,high
+1942-02-11,22:00,Swiss Rifle Club,strength,2/26 about 470 strong; C Coy ~70 at Thompson Village 18:15,470,72,med
+1942-02-12,11:00,811207,command,2/30 under 53 Bde (Brig Dukes) from 13:00; Bde HQ to 888159 13:15,,74,high
+1942-02-12,21:00,,strength,22 Bde Bns about 300 strong,~300 each,74,low
+1942-02-13,13:00,Tyersall Palace,move,2/30 already embussed to Tyersall Palace 804115 though Malaya Comd (12:30) said it could not be released,,75,high
+1942-02-13,16:00,Tanglin,command,"GOC AIF placed 2/26, 2/29, 2/30, 2 Gordons, coy SSVR under Bde from 18:00",,75,high
+1942-02-14,18:35,Holland Rd,attack,Gordons repulsed a coy attack on Holland Rd,1 coy,77,high
+1942-02-15,16:00,Tanglin,ceasefire,'Finish' received for 20:30; no organised escape,,78,high

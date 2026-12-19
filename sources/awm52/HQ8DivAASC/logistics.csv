@@ -1,0 +1,23 @@
+date,time_local,unit,activity,from_place,to_place,distance_mi,vehicles,tons,gallons,troops_lifted,commodity,duration_h,losses,detail,page,conf
+1941-11-08,,1 AASC Coy,dump establish,Bukit Timah,Johore Bahru,,,,5000,,petrol,,,"1 Coy petrol dump feeding PPs JB, Kota Tinggi, Mersing",dec-p60,high
+1941-11-08,,2 AASC Coy,dump establish,Bukit Timah,Segamat/Kluang,,,,50000,,petrol,,,"2 Coy petrol dump feeding PPs Segamat, Kluang, Batu Pahat, Jasin, Malacca, Tampin; 3rd line by rail",dec-p60,high
+1941-12-08,,HQ AASC,ammunition run,Singapore,Johore Bahru,,,500,,,ammunition,,,500 tons amn across the Causeway for 3rd line and 2nd-line adjustment,dec-p90,high
+1942-01-02,,2 AASC Coy,supply run,MSD Bukit Timah,Kluang,~70,,,,,perishables,,,Road lift of perishables because rail uncertain and Malaya Comd provided no 3rd-line transport,3,med
+1942-01-11,,HQ AASC,dump establish,,Bukit Siput,,,,50000,,ammunition; supplies; petrol,,,"Ordered: 2 complete echelons amm + 5 days' supplies + 50,000 gal (CAASC objected: too far forward)",3,med
+1942-01-15,,HQ AASC,dump move,Bukit Siput,Socfin Estate,,,,50000,,ammunition; supplies; petrol,,,"Revised: Bukit Siput 1 ech + 2 days + 20,000 gal; Socfin 1 ech + 3 days + 30,000 gal",4,med
+1942-01-16,,45 Bde Tpt Coy,supply run,Yong Peng,Muar,,,,,,perishables,18,,3rd-line perishables arriving up to 18 h late; supplies to 45 Bde to await armoured convoy,4-5,med
+1942-01-19,,8 Div Amm Sub-Pk,ammunition run,Majedie/JMF Barracks,Mengkibol,,,,,,ammunition,,,Mengkibol could not meet demands; lorries diverted to JB depots; 3rd-line reserve put on wheels,5,med
+1942-01-20,,2 AASC Coy + Amm Sub-Pk,dump move,Socfin Estate,Mengkibol/JMF Barracks/Coronation Estate/Rengam,,all available,,,,ammunition; supplies,,,"1 ech amm to Mengkibol, rest to JMF Bks; 3 days AIF supplies to Coronation Estate, balance to Rengam",5,med
+1942-01-22,,8 Div Amm Sub-Pk,dump move,Mengkibol,Johore Bahru,,12,,,,ammunition,,,12 vehicles lent to DADOS to clear Mengkibol,6,med
+1942-01-22,,8 Div Amm Sub-Pk,petrol run,Kluang aerodrome,Kluang station (rail to Bukit Timah),,,,180000,,aviation spirit,,,"~180,000 gal aviation spirit cleared and railed",6,med
+1942-01-22,,MSD Bukit Timah,dump establish,,Jerom Choh,,,,,,supplies,,,"90 days' supplies for AIF (18,000 men) in reserve",6,med
+1942-01-28,,1 + 2 AASC Coys,dump move,9 SPS (Johore),Singapore Island,,all available,300,100000,,supplies; petrol,,,9 SPS stock cleared to the island,7,med
+1942-02-02,,1 AASC Coy,vehicle state,,44 Bde Tpt Coy,,6,,,,,,,"6 x 3-ton lent, 1 driver each",8,med
+1942-02-03,,8 Div Amm Sub-Pk,vehicle state,,Malaya Comd,,,,,,,,,3-ton Fords returned to Malaya Comd; replaced by 30-cwt CVT from 1 and 2 Coys,8,med
+1942-02-04,,2 AASC Coy + Amm Sub-Pk,ammunition run,Causeway area dumps,,,14,,,,25-pdr ammunition,,,"10 + 4 vehicles for 44 Bde amm; nearly 7,000 rds 25-pdr in six dumps moved",8,med
+1942-02-04,,8 Div Amm Sub-Pk,vehicle state,,,,,,,1 Bn,,,,"To keep enough vehicles, by dumping amm, to carry a battalion",8,med
+1942-02-05,,AIF artillery lorries,ammunition run,British regts' old locations,gun positions,,,~100,,,25-pdr/18-pdr/4.5 how,,,Amm of two British arty regts moved and mostly expended,9,med
+1942-02-10,,2 AASC Coy,vehicle state,Jurong Rd,,,2,,,,ammunition,,2 lorries ditched (traffic),2 amm lorries ditched and lost in Jurong Rd traffic jam,9-11,med
+1942-02-11,,HQ AASC,vehicle state,Balmoral House,,,3,,,,,,3 cars damaged (air),7 bombs in HQ area,10,med
+1942-02-13,,AASC,dump establish,,NAAFI bldg near HQ 8 Div,,,170,,,rations,,,Nights 13/14 Feb,pow-p2,med
+1942-02-17,,AASC,lift,Singapore,Changi,~15,10,~120[?],,,rations,,,IJA allotted 10 vehicles; only ~120 tons of the 170 moved,pow-p2,med

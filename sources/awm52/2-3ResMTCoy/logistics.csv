@@ -1,0 +1,34 @@
+date,time_local,unit,activity,from_place,to_place,distance_mi,vehicles,tons,gallons,troops_lifted,commodity,duration_h,losses,detail,page,conf
+1941-10-15,0900,2/3 Res MT Coy,other,Kuala Lumpur,Ipoh,~130,21,,,,,7,,Delivery convoy of newly taken-over 3-ton M.H.,dec-p2,high
+1941-11-01,0500,'L' Res MT Coy,other,Port Dickson (5 MS),Ipoh,199,174,,,,,11.1,,"Planned movement table: serial 1 start 0500, Sepang 0548, Kajang 0712, KL 0754, Tg Malim 1036, Tapah 1412, Ipoh 1606; 20 MIH, VTM 17, 10 min halt per hour, lunch 1200-1300; serials 30 min apart",dec-p122,high
+1941-12-07,,D Sec,lift,Butterworth ferry,Kroh,~80,,,,5/14 Punjab,,,,Krohcol move,dec-p130,high
+1941-12-08,1000,D Sec,lift,Kroh,33 1/2 km peg (Thailand) via Betong,,,,,5/14 Punjab,,,air (no loss stated),bombed and strafed 1300 at the Ledge,dec-p130,high
+1941-12-10,,A Sec,ammunition run,Kroh,Thailand (3/16 Punjab),,15,,,,ammunition; stores,,,,dec-p131,high
+1941-12-11,,D Sec,vehicle state,,52 km peg,,1,,,,,,1 x 3-ton over cliff (breakdown/accident: congestion),no traffic control,dec-p131,high
+1941-12-12,,B + C Secs,ammunition run,Penang,Butterworth/Prai,~3 (ferry),,,,,ammunition,,,"drivers manned 3 ferries abandoned by crews, under air raids 12-14 Dec",dec-p131-132,high
+1941-12-14,,A Sec,vehicle state,,3/16 Punjab,,,,,,,,,19 drivers lent as 3/16 Punjab 1st-line transport,dec-p132,high
+1941-12-20,,C Sec,petrol run,,Ipoh,,,,,,aviation spirit,,,,dec-p135,high
+1941-12-26,,D Sec,petrol run,Ipoh,Kuala Lumpur,~125,,,,,petrol,,,A Sec loading amm at Ipoh stn with oil tanks burning,dec-p136,high
+1941-12-28,,D Sec sub-sec,dump move,Telok Anson,Kuala Kubu,~70,,,,,priority stores,,,on the company's own initiative,dec-p136,high
+1942-01-03,,A Sec,petrol run,,Kuala Lumpur,,20,,,,petrol,,,,2,high
+1942-01-03,2100,D Sec,lift,,Batang Malacca,,30,,,,,,,to meet 45 Bde trains,2,high
+1942-01-04,0945,D Sec,lift,Batang Malacca rly stn,Jasin,~15,30,,,851,troops + baggage,3.25,,"7/6 Rajputana Rif from first train; first move complete 1300; Jat, 45 Bde HQ and part Fd Amb to Jasin by 2300",2-3,high
+1942-01-05,0800,C Sec,lift,Trolak,Rawang,~45,,,,3/16 Punjab,,,8[?] veh tyres punctured (air),attacked by light guns,3,high
+1942-01-05,0900,A Sec,ammunition run,Kuala Lumpur,Seremban,~40,15,,,,ammunition,,1 killed 2 wounded,,3,high
+1942-01-07,0700,D Sec,supply run,Supply depot,Jasin/Malacca/Muar,,28,,,,supplies,,,in batches of 6,4,high
+1942-01-07,,C Sec,lift,Tanjong Malim rly crossing,Rasa,~10,all,,,remnants 11 Div,,,,7 vehicles also amm Kuala Kubu-Segamat,4,high
+1942-01-09,,A Sec,supply run,Kuala Lumpur,Gedah,,30,,,,stores,,,,5,high
+1942-01-11,0300,B Sec,lift,Klang-Batu Rd,Lebu,,,,,British Bn (Leicesters/Surreys),,6,1 veh + 1 carrier destroyed (enemy mine); 2 drivers wounded,4 British ORs killed 7 wounded; embussing delay put convoy 5 h behind covering force,5-6,high
+1942-01-12,1000,A Sec,ammunition run,5 MS Segamat,,,10,,,,ammunition,,,16 vehicles back from Seremban; 10 more to withdraw 28 Bde,6,high
+1942-01-12,,D Sec,lift,,Alor Gajah,,30,,,British Bn; 22 Bde,,,,10 vehicles 28 Bde to Jasin,6,high
+1942-01-12,2359,B Sec,vehicle state,Seremban,,,1,,,,,,"1 veh destroyed, 2 drivers killed (own demolition: bridge blown prematurely)",,7,high
+1942-01-13,,A Sec,lift,Tampin[?],Pontian Kechil,~120,21,,,2/2 and 2/9 Gurkhas,,,,,7,high
+1942-01-14,0800[?],C Sec,lift,Tangkak,Kluang via Segamat and Ayer Hitam,~95,all available,,,British Bn; 3/16 Punjab,,,slight damage (air),bombed and machine-gunned,7,high
+1942-01-17,0930,D Sec,lift,6 mi N of Segamat,Bakri (99[?] MS),~40,,,,2/29 Bn (diary '2/19'),,,,harboured at 82 MS,8,high
+1942-01-18,0700,B Sec,supply run,Segamat,Socfin Estate,~30,,,,,stores,,"1 veh destroyed, 1 driver killed (air)",,8,high
+1942-01-20,1900,D Sec,lift,110 MS,1 mi W of Ayer Hitam,~25,,,,2/30 Bn,,12.5,,complete 0730 21 Jan,9,high
+1942-01-22,1100,D Sec,lift,Yong Peng area,Sedenak,~30,17,,,"2/29, 2/19 Bns, Norfolks",,,,Bakri survivors,10,high
+1942-01-22,,B Sec,ammunition run,,,,2 sub-secs,,,,ammunition,,,lent to 2/2 Res MT Coy,10,high
+1942-01-26,,D Sec,lift,,41 MS,,,,,"2/30, 2/26 Bns, Loyals",,,,back 0500,11,high
+1942-01-30,1900,D Sec,lift,13 1/2 MS,Singapore Island,~14,,,,8 Ind Bde,,5,,embussing complete 2359; debussing confusion 0300 31 Jan,11-12,high
+1942-01-31,0001,C Sec,lift,13 1/2 MS,14 MS (Singapore),~14,,,,2/30 Bn,,,,,12,high

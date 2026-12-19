@@ -1,0 +1,62 @@
+date,time_local,place,type,detail,quantities,page,conf
+1941-12-06,1830,Jemaluang,alert,"Code word RAFFLES; zero hour 1830; at 2310 Jemaluang defences manned, with 16 A/Tk Bty and X Bty 2/10 Fd Regt",,dec-119,med
+1941-12-07,,Jemaluang,strength,"Strength 38 offrs, 840 ORs; 62 ORs away over the week-end to G.B.D.; 2400 Japan declared war",38 off / 840 OR,dec-119; dec-120,med
+1941-12-10,2010,Jemaluang,alarm,Report of paratroops landing; proved false,,dec-120,med
+1941-12-11,1833,"Jemaluang, Hill 167 (8438)",deployment,"Op Order No 2: C Coy with 1 sec carriers and 1 sec 16 A/Tk Bty to hold Hill 167 8438, fwd edge rubber 8533 and track junc 862343 by 1800; C Coy HQ 852336 at 1833",,dec-148; dec-120,med
+1941-12-18,,Jemaluang,equipment,Anti-tank ditch begun; A/Tk minefields laid through late Dec,,dec-122; dec-124,med
+1941-12-23,1056,Jemaluang,air,Japanese Army 97 bomber over area; 7 ORs to Rose Force,,dec-122; dec-123,med
+1942-01-07,1000,Jemaluang - Endau,deployment,D Coy ordered fwd to Endau to reinforce a Coy of 2/20 Bn under Maj Robertson; start delayed by premature blowing of Mersing-Endau bridge,,16,med
+1942-01-17,,Jemaluang,orders,"D Coy (less 16 Pl) returned; Bn instructed to move to Muar district under 45 Ind Inf Bde, move from Jemaluang 0400 18 Jan",,18; 36,high
+1942-01-18,0400,Jemaluang,deployment,"Carriers left 0200, main body 0400; Ayer Hitam 0730 (App B 0700); Yong Peng 0830 (App B 0800), picked up GSO 1",,19; 36,high
+1942-01-18,0945,"Bakri, 45 Bde HQ",orders,"Briefing: enemy in some force with tanks, '9 of which were destroyed by the 2/29 Bn the previous day' (sic: the 2/29 and 2/4 A-Tk diaries put the tank attack on the morning of 18 Jan)",9 tanks,36,med
+1942-01-18,1345,Bakri,deployment,"Bn took up position covering Bakri road junction (C.2118 1345; summary B Coy at junction ~1030, Bn HQ at 100.5 M.P. ~1100); 1 Pl D Coy (Varley) left at Parit Sulong bridge",,19; 3; 37,high
+1942-01-18,1600,Bakri X rds - 2/29 Bn,roadblock,"Road block between Bakri and 2/29 Bn: C.2118 'C Coy attack on road block successful and contact effected 2/29 Bn' 1600; App B block reported 1300, cleared 1510 by 13/14 Pls with carriers; death of Lt Col Robertson (2/29) learned 1630",,19; 37,med
+1942-01-19,0700,"A Ech, ~98 M.P. Bakri-Parit Sulong rd",attack,A Echelon attacked from 0700; QM Capt McDuncan killed; echelon broke out 1715,,34,med
+1942-01-19,0800,"Bakri, A Coy ridge S of rd",attack,"Enemy attack on left flank (A Coy) 0800; A Coy counter-attack 0845 successful (App B ridge taken 0830 by Weily's Pl with B Coy behind the enemy); enemy withdrew 0930; App B 12 killed, 10 wounded in A Coy","A Coy 12 k, 10 w",19; 38,high
+1942-01-19,1000,"Bakri, 45 Bde HQ",command,Bde HQ hit by an air bomb; all Bde staff except Brig Duncan and A/BM Maj Anderson killed or wounded; Lt Col Anderson asked to assume command of the force,,19; 38,high
+1942-01-19,1400,Bakri,reinforcement,2 Coys Jats arrived under Maj White,2 coys,19,med
+1942-01-19,1500,"Bakri, B Coy front S of rd",attack,"Enemy attack on left flank beaten back with carriers and 2-in mortars (App B: contact 1430, attack ~1500, broken by 1600; RSM Middleton's mortar; Lt Austin wounded); Westforce ordered withdrawal to Yong Peng",,19; 39,high
+1942-01-19,1600,Bakri,orders,"Message by armoured car (App B: Sgt Quinn, 2 Loyals) to 2/29 Bn to withdraw at 1800 (App B 1830)",,19; 39,high
+1942-01-19,2000,Bakri perimeter,withdrawal,"Three parties of 2/29 Bn totalling approx 200 joined the perimeter (App B 2000-2100: ~50, ~50 and ~100 under Capt Maher; summary A 50, B 100, C 50)",~200,20; 40; 4,high
+1942-01-19,2330,Bakri X rds,withdrawal,"Bakri evacuated; road behind reported cut 2030 (1 Pl A Coy sent); heavy shelling from 2400, direct hit on a 25-pdr of 65 Bty",,20; 40,high
+1942-01-20,0700,Bakri - Parit Sulong rd,withdrawal,"Plan issued 0430, rearguard 0645; advance guard (B Coy) moved 0700, column following",,20; 40,high
+1942-01-20,0800,"~99 M.P., near A Ech area",roadblock,"Advance guard held up by ambush 1 mile from perimeter; A Coy attacked the right flank 0845; ambush destroyed 1100 (Lt Ibbott killed, Lt Quinlan wounded)",,20; 41,high
+1942-01-20,1230,Mile 96.5 (App B) / 97.5 M.P. (summary),roadblock,Advance guard (A Coy) held 1 mile further on by strong road blocks of MT and felled rubber trees astride the road; D Coy attacked left flank with carriers; column shelled; Brig Duncan killed in a counter-attack at the rear; 1600 attack on rearguard driven off by Jats,,20; 41; 4,high
+1942-01-20,1730,Mile 96.5 road blocks,attack,"C Coy bayonet assault (Capt Snelling, wounded) after mortar preparation; a 25-pdr blew the first block at 75 yds; 3 road blocks cleared (C.2118); column moved on 1930 with C Coy as advance guard",3 blocks,20; 42; 62,high
+1942-01-20,2230,~Mile 91,deployment,Column halted; DRs reported the Parit Sulong bridge suspect; App A: Norfolks detachment reported the bridge lost to the enemy on 20 Jan,,42; 35,med
+1942-01-21,0200,4 miles from Parit Sulong,deployment,Force 4 miles from Parit Sulong (App B halt 3 mi short at 0230); C Coy patrol to the bridge 0400; force moved 0600,,21; 43,high
+1942-01-21,0715,"Parit Sulong, 3/4 mile from bridge",contact,"C Coy patrol fired on from the S bank; advance guard fired on from a flank, attackers disposed of; main force into cover of rubber",,21; 43,high
+1942-01-21,0830,"Parit Sulong, rear of column",tank_action,"Tanks reported at the rear; British A/Tk guns over-run (2 tanks hit, unconfirmed); rear troop 65 Bty destroyed 1 tank with a direct hit, lost 1 bogged gun",,43,med
+1942-01-21,1030,"Parit Sulong, N bank",attack,Lt Pickup's carriers cleared MG nests; B Coy secured the N bank (C.2118 puts 'MG nests on North bank cleared out & North bank secured' at 1730),,43; 21,med
+1942-01-21,1200,Parit Sulong,equipment,Artillery reported 100 rounds remaining,100 rds,21,med
+1942-01-21,1615,Parit Sulong,air,Two large bombs; heavy casualties incl Lt Gill (Sig Offr); arty and mortar ammunition low; air support and morphia requested 1700,,21; 44,high
+1942-01-21,1800,Parit Sulong bridge,casualty,Ambulances with wounded sent towards the bridge refused passage except on surrender of the force; CO refused; ambulances back ~2400; ~400+ wounded in the perimeter (Cahill),400+ wounded,21; 44; 2,med
+1942-01-21,2200,Parit Sulong perimeter,tank_action,"Tank penetrated the perimeter, destroyed by Sgt Tate's 25-pdr (65 Bty) with HE at 30 yds; Tate destroyed a second later that night; Westbrook's tank-hunting parties claimed 6 certain + 1 doubtful; C.2118: total 11 for the force, plus 9 earlier by 2/29",11 claimed,21; 44; 58; 62,med
+1942-01-22,0700,Parit Sulong,air,"Air drop of supplies (Cahill: 3 containers, 2 medical + 1 food; C.2118 morphia & food)",3 containers,21; 45; 2,high
+1942-01-22,0800,Parit Sulong,attack,"A Coy attack on bridge disclosed enemy in strength (C.2118); B Coy heavy casualties, CSM Moody killed, Capt Maher (2/29) wounded, BM Maj Anderson killed; 'Eight tanks were now attacking from the WEST flank' (App B)",8 tanks,21; 45,med
+1942-01-22,0930,Parit Sulong,breakout,"Withdrawal began on bearing 340 deg through swamp, transport and non-walking wounded abandoned; 68 wounded of 2/19 came out",68 wounded out,21; 45; 46,high
+1942-01-23,,Yong Peng,withdrawal,By nightfall (App B: before midnight 23 Jan) most coy groups reached Yong Peng (summary: first elements B & C Coys 1500 '24 Jan' = 23 Jan),,21; 46; 9,high
+1942-01-24,,G.B.D. Johore Bahru,strength,"After the action: 219 offrs and men fit for duty, 72 killed, 76 wounded & missing, 52 wounded who came out, remainder missing (summary; written later)",219 fit,8,med
+1942-01-25,,G.B.D. Johore Bahru,reinforcement,"New establishment approved: 4 rifle coys of 4 pls; 34 offrs + DMO and padre, 922 men; ~100 trained men from 22 Bde units and ~530 almost untrained reinforcements landed 24 Jan; 15 officers joined 26 Jan",34 off / 922,22; 9; 47,high
+1942-01-30,,Johore Bahru outer bridgehead,deployment,"Outer bridgehead (2/19 right, 2/30 centre, 2 Gordons left) with 2 armd cars, 1 British 25-pdr bty and A/Tk guns under comd; Bn to blow Tebrau bridges",,22; 10,high
+1942-01-31,0600,Johore causeway,withdrawal,"Last Westforce demolition party through 0500; rearguard withdrawal ordered 0600; across causeway through Argylls (all over ~0730, summary); to west coast sector the same day",,23; 11,high
+1942-01-31,,"NW Singapore island, S. Murai - S. Berih",deployment,"Sector: N to and excl S. Murai, S to and incl S. Berih, E to rd junc 7019. A Coy Choa Chu Kang village (6419, 6519) with 1 Pl 2/4 MG Bn; B Coy right fwd (2 pls on water front); D Coy left fwd (3 pls fwd); C Coy reserve 6421; Bn HQ 6421; frontage 3800 yds, depth up to 9000 yds, no fieldworks prepared",,11; 12; 23; 63,high
+1942-02-06,,Johore Strait,contact,"Lt Ottley and 2 ORs (B Coy) crossed the Strait by canoe, returned following night",,23; 12,high
+1942-02-07,2300,NW island,command,CO Anderson evacuated to hospital; Maj Oakes to command 2/26 Bn; Maj A.E. Robertson (2/20 Bn) arrived ~2300 and took command 1200 8 Feb with Maj Vincent 2 i/c,,23; 24; 50,high
+1942-02-08,1830,647212,deployment,Bn HQ and C Coy moved ~600 yds E along the dirt rd to 647212,,24; 50; 63,high
+1942-02-08,2030,"Coconut Grove (7 Pl), S. Berih mouth",contact,"B and D Coys reported enemy crossing the Strait in small craft (C.2118 time corrected from 2230 to 2030); >=50 boats landed at Coconut Grove; 5 boats driven off at the S. Berih; flares sent up, no artillery fire came",50+ boats,24; 50,med
+1942-02-08,2100,NW island,contact,"Line to Bde HQ cut; D Coy attack at S. Berih repulsed; B Coy heavy fighting at Coconut Grove (C.2118 2100, corrected from 2300)",,24,med
+1942-02-08,2130,B Coy area,attack,"Contact lost with B Coy left fwd Pl; 8 Pl heavy casualties, forced back; enemy penetration in force between right flank and 2/18 Bn (C.2118 2130, corrected from 2330)",,24; 50,med
+1942-02-08,2255,641219,deployment,C Coy (less 1 pl) to creek area 641219 against flanking moves; reported at least 3 enemy coys moving along rd in 2/18 Bn sector,3 coys,24; 50,high
+1942-02-09,0400,647212,withdrawal,Remnants of B Coy withdrew to Bn HQ (Maj Keegan); C Coy pulled back N of Bn HQ,,24; 50,high
+1942-02-09,0530,ridge 649213,attack,Enemy E of Bn HQ on ridge 649213; patrol to A Coy fired on from S bank of S. Berih; attack on perimeter repulsed,,24; 50,high
+1942-02-09,0700,647212 - dirt rd E,attack,"Counter-attack E along the dirt rd (C Coy N of rd, Bn HQ and D Coy S), carriers in support; gained ~200 yds; Maj (Capt) Hughes killed, 4 carriers disabled",4 carriers,24; 51,high
+1942-02-09,0800,S. Berih swamps - Jurong Rd,breakout,Position judged untenable 0730; CO ordered withdrawal 0800 across the swamps and upper S. Berih; parties reached Jurong Rd and Bulim,,24; 51,high
+1942-02-09,0900,Choa Chu Kang rd,withdrawal,"A Coy, enemy round its right flank from 0800, withdrew along Choa Chu Kang rd to the rd junction (App D 664192)",,27; 48,high
+1942-02-10,1815,Reformatory Rd,deployment,A Coy and attached 2/19 men in Merrett's force debussed at Reformatory Rd; perimeter 800 yds fwd of the road (App D 756136),,27; 28; 49,med
+1942-02-10,2000,Reformatory Rd - Jurong trig,deployment,"No 2 Coy 'X' Bn (~150 men of 2/19, Maj Keegan) moved from Reformatory Hill through burning Bukit Timah village to Jurong trig, in perimeter 2400",~150,25,med
+1942-02-11,0300,Jurong trig,attack,"X Bn attacked frontally and on both flanks; petrol dump fired; coy many casualties and forced back; Maj Keegan wounded; Lts Wilson, Ritchie, Yeild[?] and Maj Bradley missing",,26,med
+1942-02-11,0545,Reformatory Rd,withdrawal,"Merrett force withdrew under fire, Maj Merritt wounded; reassembled at collection post near Div HQ (App D: Div HQ CP ~1000)",,28; 49,med
+1942-02-13,1800,795105,deployment,Bn reformed under Anderson: 180 men in one coy (Capt Cousins) + 147 mixed details (Capt Luscott[?]); 2 pls and a mortar det to 2/20 Bn; in position at 795105 by 1800,327,29,med
+1942-02-14,0900,"Hill 115, 789100",deployment,"Line rectified, 1 coy to Hill 115 (789100); GBD details on left, a coy of Gordons and 2/4 MG Bn on right; heavy shelling",,29,med
+1942-02-15,1000,789100,casualty,"Enemy massing 1500 yds S; heavier shelling; Lt Gardner killed, 2 ORs wounded; Sgt Riley killed on patrol ~1600; warning order of cease-fire negotiations",,30,med

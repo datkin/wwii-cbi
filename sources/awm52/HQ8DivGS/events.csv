@@ -1,0 +1,74 @@
+date,time_local,place,type,detail,quantities,page,conf
+1942-01-09,0900,Malaya Comd,orders,GOC at Malaya Comd conference: report of Slim River withdrawal; AIF to occupy defensive posn Gemas-Muar with 9 Ind Div and 45 Ind Bde under comd,,2,med
+1942-01-10,1300,Yong Peng Estate,hq_move,Adv Div HQ opened Yong Peng Estate (rd Yong Peng-Paloh),,4,med
+1942-01-10,2350,Yong Peng,orders,"Westforce O.O. No 1: 27 Aus Bde Gp, 9 Ind Div, 45 Ind Bde to deny line Gemas-S. Muar-Muar; 2/30 fwd of Gemas, 2/26 Jementah-Batu Anam rd junc, 2/29 force reserve at Buloh Kasap",,4,med
+1942-01-11,0800,Yong Peng,organisation,Dalforce formed: ~30 European policemen under Lt-Col Dalley as guides and scouts under Westforce,30 men,5,med
+1942-01-13,1150,Labis,hq_move,Adv Force HQ opened at Labis,,5,med
+1942-01-14,1130,Labis,report,"27 Bde: 2/30 Bn heavily engaged, enemy casualties heavy, ours slight. Time is a reconstruction artefact (2/30 diary has the Gemencheh ambush at ~1620)",,5,low
+1942-01-15,0430,Gemas,demolition,27 Bde: bridge over R. Gemas demolished at 0400,,6,med
+1942-01-15,1100,Gemas,report,27 Bde sitrep: enemy tanks crossed Gemas bridge; six tanks destroyed by 2/30 Bn; 2/15 Fd Regt ordered to fire on Gemas bridge,6 tanks destroyed,6,med
+1942-01-17,0600,Muar,report,45 Ind Bde: enemy landed at Muar and captured the town; touch lost with Jats N of river,,6,med
+1942-01-17,0700,Labis,orders,GOC verbal orders: 2/29 Bn by troop-carrying MT to recapture Muar; 2/19 Bn to follow and stabilise the front,,6,med
+1942-01-18,1745,Segamat,orders,GOC: 2/29 unable to hold Muar; 9 Div and 27 Aus Bde to withdraw to line of S. Segamat,,7,med
+1942-01-19,1600,Labis,orders,"Muar Force (45 Bde remnants, 2/19, 2/29) ordered to withdraw to Yong Peng",,7,med
+1942-01-20,1000,Parit Sulong,report,Muar Force cut off by enemy holding Parit Sulong bridge,,8,med
+1942-01-21,1100,Yong Peng,command,53 Bde placed under comd Westforce; GSO I arranges attack on Bt Payong defile that afternoon to relieve Muar Force,,8,med
+1942-01-21,1700,Yong Peng,orders,53 Bde not prepared to attack in the afternoon; verbal orders for attack at first light 22 Jan (App B: postponed to 1700 then first light),,8;59,med
+1942-01-22,0600,Bt Payong,attack,53 Bde attack postponed from first light to 0800 for insufficient arty preparation; heavy dive bombing of fwd tps from 0740,,8,med
+1942-01-22,1000,Yong Peng,orders,"W/T with Muar Force broken, ciphers destroyed; GOC sends message in clear: destroy equipment and scatter",,8,med
+1942-01-22,2200,Yong Peng X rds,report,Lt-Col Anderson (comd Muar Force) arrives with 80 personnel picked up N of Yong Peng X rds,80 men,9,med
+1942-01-23,1700,Yong Peng,report,further party of Muar Force (~100) reached Yong Peng,~100 men,9,med
+1942-01-24,1500,Rengam,organisation,GOC instructs Anderson to reorganise 2/19 Bn on a new establishment based on Bakri-Parit Sulong lessons,,9,med
+1942-01-25,2000,S. Sembrong,demolition,Loyals withdrew; coy 2/30 demolished bridge over S. Sembrong under fire; contact broken,,10,med
+1942-01-26,2100,~42.5 MP trunk rd,withdrawal,CO Gordons withdrew Bn to ~42 1/2[?] MP without orders from 27 Bde; culvert not demolished,,10,med
+1942-01-26,2200,Kulai,orders,"outline plan of withdrawal to Singapore Island: 27 Bde lines 42 MP, 30 MP, 23[?] MP with days to be held",,11,med
+1942-01-28,1400,Layang Layang,report,"22 Ind Bde surrounded, moved E of rly; Maj Gen Barstow ambushed and missing; Col Coates to command 9 Ind Div",,11,med
+1942-01-28,1830,Namazie Est,attack,"27 Bde: 2/30 heavily attacked, counter-attacked with bayonet; enemy retreated in disorder and released a yellow powder thought to be gas",,11,med
+1942-01-29,0820,Kulai,orders,all withdrawal times advanced 24 h for pressure on right flank and threat from Pontian Ketchil; 23 MP posn held one day only,,12,med
+1942-01-30,1800,Jurong Rd 753158,hq_move,"Adv HQ Westforce closed Johore Bahru, opened Jurong Rd near Bt Timah village",,12,med
+1942-01-31,0500,Causeway,withdrawal,last of AIF across the Causeway (G1 and AQ waiting); 9 Ind Div ceased to exist; HQ 8 Aus Div becomes HQ Western Area (8 Aus Div + 44 Ind Bde),,12;13,med
+1942-01-31,0530,Causeway,withdrawal,App C: last vehicles over the Causeway about 0530; culverts nearly failed under Marmon Harringtons,,62,med
+1942-02-01,0900,Western Area,organisation,Dalforce Chinese irregulars about 3000; companies of about 200 to 22 and 44 Bdes,~3000; coys ~200,14,med
+1942-02-02,0900,Western Area HQ,orders,GOC conference: 'aggressive defence'; 2/29 Bn force reserve; fwd posts to change position every 48 h,,17;19,med
+1942-02-02,0930,Western Area HQ,logistics,"ammunition limits per gun per day: 25pr 13[?], 18pr 25, 4.5 How 39[?]",25pr 13[?] rpg; 18pr 25; 4.5H 39[?],17;19,low
+1942-02-02,1500,Western Area HQ,command,Taylor (22 Bde) asks for Fd Regts 'under comd'; GOC did not concur,,19,med
+1942-02-03,,Western Area,organisation,RAA equipment state (see strengths.csv); Robertson (2/20) to form reserve bn from surplus AASC; Wyett and Frazer to recce S. Jurong-S. Kranji line,,23,med
+1942-02-04,1500,Tengah,other,Tengah aerodrome evacuated by RAF,,27,med
+1942-02-05,1100,Western Area,orders,"RAA to recce S. Jurong-S. Kranji line, 'already reconnoitred by the inf'; 22 and 27 Bdes to patrol the mainland",,27,med
+1942-02-07,1130,Western Area,command,Robertson to comd 2/19 vice Anderson (hospital); Saggers to Res Bn; X Bn formed under Boyes; Maj Oakes (2/19) appointed to command 2/26 Bn,,28,med
+1942-02-08,0800,Western Area,organisation,"arty layout: Causeway 2/10 less bty 16x25pr; 22 Bde 2/15 with C tp 16x25pr+4x18pr+10x4.5H; SW 5 Fd RA 16x4.5H, 350 Bty 8x25pr, 19[?] Bty 8x25pr",,30,med
+1942-02-08,2240,2/19 Bn front,landing,"report of landings on the 2/19 front at about 2130; line comms out, W/T ineffective; 'NOT thought to be serious'",,31;32,med
+1942-02-08,2315,S. Poyan mouth 630195,artillery,44 Bde arty engaged boats; one sunk,1 boat sunk,32,med
+1942-02-08,2350,Tengah,orders,2/29 Bn ordered to Tengah under 22 Bde (transport 2/3 Res MT Coy),,32,med
+1942-02-09,0030,Western Area HQ,orders,GOC to A/CRA: 2/15 Fd Regt to continue 22 Bde tasks; 2/10 to fire S. Skudai mouth to Tg Melayu 666280,,32;34,med
+1942-02-09,0300,22 Bde,report,contact lost with 2/20; 22 Bde HQ at 664192; 0430 Bde HQ withdrawing to Bulim village,,34,med
+1942-02-09,0930,Tengah,orders,GOC by phone orders Comd 22 Bde to counter-attack with 2/29 Bn ('Note B'),,36,med
+1942-02-09,1100,22 Bde sector,loss,"2/15 Fd Regt lost 4x25pr, 3x18pr, 1x4.5 How; RHQ 722193",4x25pr; 3x18pr; 1x4.5H,36;38,med
+1942-02-09,1300,Tengah,report,2/29 'had not counter attacked as situation too confused',,38,med
+1942-02-09,1400,Bulim,orders,Malaya Comd orders Kranji ammo dump blown; GOC orders 22 Bde to deny Bulim until 0600 10 Feb then form line with 12 Bde 707196-705167,,38,med
+1942-02-09,1430,Western Area HQ,command,Maj Moses brings 44 Bde request to withdraw; BM 22 Bde and 44 Bde concerted plan to occupy Jurong-Kranji line; 'GOC refused',,38,med
+1942-02-09,1500,Western Area HQ,orders,"G1 tells RAA to prepare fire support for Jurong-Kranji line: 'No decision had yet been made by GOC to occupy this line, but GSO 1 considered this would be necessary'",,38;40,med
+1942-02-09,1600,Western Area HQ,orders,GOC returned from Malaya Comd conference: 'Orders issued for JURONG - KRANJI line to be occupied',,40,med
+1942-02-09,1800,Jurong Rd,loss,44 Bde HQ cut off on Jurong Rd with heavy casualties; 6/15 Ind Bde (Coates) to right of 44 Bde,,40,med
+1942-02-09,1900,Holland Rd 773180[?],hq_move,Div HQ opens at Holland Rd,,40,med
+1942-02-09,2100,Causeway-Kranji,landing,27 Bde reports landings at Causeway area and Kranji; no entry 9/10 Feb records any 27 Bde withdrawal request or permission,,42,med
+1942-02-10,0300,Kranji,demolition,Kranji ammo dump not blown; site in enemy hands,,44,med
+1942-02-10,0700,Mandai Rd 738236,withdrawal,27 Bde 'had withdrawn': 2/30 astride Mandai Rd at rd junc 738236 (2/26 part struck through),,44,med
+1942-02-10,0800,Western Area HQ,orders,O.O. for final perimeter issued 'NOT to be acted on until further advice'; 2/26 to hold until Causeway petrol dump blown,,44,med
+1942-02-10,0930,Causeway,demolition,petrol dump blown; 2/26 withdrew to line Mandai-Bt Panjang,,44,med
+1942-02-10,1300,Bt Panjang,orders,22 Bde found withdrawing to final perimeter on the O.O.; ordered to cease and remain in Bt Panjang area,,44,med
+1942-02-10,1500,Western Area HQ,orders,"GOC orders through GSO II (~~without consultation of G.S.O. I~~): three-bde counter-attack Paris/Coates/Taylor, 'no recces ... Orders were issued piecemeal'; phase lines to 1800 11 Feb; 27 Bde and 2/10 Fd to 11 Div",,46,med
+1942-02-10,1600,Reformatory Rd,orders,22 Bde to 733153-732140; X Bn of 600 formed at Union Jack Club under Boyes,X Bn 600,46,med
+1942-02-10,2200,Bt Panjang,attack,large enemy force with tanks through Bt Panjang village going S; 12 Bde attack timed 1800 had not taken place; tps withdrawing in confusion; enemy between 12 and 27 Bdes,,46;48,med
+1942-02-10,2200,Bt Timah Rd,loss,"2/29 'disintegrated': 3 coys under 12 Bde; Bn HQ, 1 coy and stragglers to Hall Rd",,48,med
+1942-02-11,0500,22 Bde HQ,loss,22 Bde HQ surrounded; reopened 0930 at 767128,,50,med
+1942-02-11,0900,Tanglin Bks,hq_move,Div HQ to Tanglin Bks,,50,med
+1942-02-11,0945,Bt Timah,loss,Maj Dawkins (GSO2) killed in a British carrier,,50,med
+1942-02-11,0945,Western Area,other,surrender ultimatum dropped from the air,,51,med
+1942-02-11,1030,Catchment area,withdrawal,2/26 withdrew down the pipeline to the Racecourse; ambushes in the Catchment area; ended S end of golf links,,51,med
+1942-02-12,1000,Tanglin,command,"Wyett made GSO II; Taylor relieved[?], Varley to 22 Bde; Callaghan back as CRA",,52,med
+1942-02-13,1200,Tanglin,organisation,Div HQ defence: 180 men No 2 Coy AASC at 2100,180 men,53,med
+1942-02-13,1400,Singapore,logistics,water supply cut,,53,med
+1942-02-13,2000,Bueno Vista,withdrawal,Varley's withdrawal to Bueno Vista approved; Percival objected (Gordons left 'in the air'); 0300 14 Feb Gordons put into gap 2/19-2/26,,53;54,med
+1942-02-14,,AIF perimeter,artillery,"GOC restricts arty fire to AIF front, observed/CB/HF targets only",,55,med
+1942-02-15,2030,Singapore,surrender,"flag of truce 1100; cease fire 2030; arms to be dumped, concentration by noon 16 Feb",,56,med

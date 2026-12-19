@@ -1,0 +1,41 @@
+date,time_local,place,type,detail,quantities,page,conf
+1941-12-01,1107,Kluang,alert,"""SEAVIEW - action taken""",,dec-p67,high
+1941-12-06,1655,Kluang,alert,"""RAFFLES""; IO to Adv HQ with acting CRA (CRA administering comd AIF Malaya)",,dec-p67,high
+1941-12-07,0200,Kluang,command,Lt Col McEachern acting CRA; Capt Julius acting BM; Lt Col Walsh to command 2/10,,dec-p67,high
+1941-12-24,,Johore Bahru,orders,HQ AIF: Sedili Boom tp (3in mortars) to re-arm with 25 pr; 13 A Tk Bty to Kluang; 75 mm A Tk guns to convert to 2 pr except beach guns,,dec-p70,high
+1942-01-09/1942-01-12,,Johore,equipment,2/10 re-armed with 25 pr one bty at a time: 9 Jan 8 x 25 pr for 8 x 4.5 how; 10 Jan 8 x 25 pr for 8 x 4.5 how; 12 Jan 8 x 25 pr for 8 x 18 pr,24 x 25 pr,16,med
+1942-01-15,0800-1445,Gemas,engagement,tanks at rd block 0800-0900; C Tp 30 Bty attacked ~1130; withdrawal ordered 1445,3 x 25 pr and 2 x 2 pr lost,54-56,high
+1942-01-20,0550,Segamat,demolition,Segamat br blown approx 0550 after withdrawal of 9 Ind Div (2/15 report),,80-86,high
+1942-01-28,,Singapore,planning,"BM review: Malaya Comd expected landing SE, AIF expected NW/SW; no A Tk plan; no co-ordination of fd and A Tk plans",,128-p140,med
+1942-01-31,0830,Causeway,demolition,"Causeway blown; only 20-30 yds at N end, ~1 ft at low tide; stragglers waded across 31 Jan - 7 Feb",,160; feb-p6,high
+1942-02-01,AM,Western Area,orders,no HF without HQ Western Area approval; JB buildings not to be engaged indiscriminately; RAA fire restricted to 5 categories,,feb-p10,high
+1942-02-01,PM,Western Area,ammunition,BRA limits 12/25/29 rpg per day for 25pr/18pr/4.5 how,,feb-p11,high
+1942-02-02,1000,HQ Western Area,planning,"GOC conference: ""aggressive defence""; CRA: aggressive policy difficult with limited amn; GOC: observed targets by day not HF",,feb-p13,high
+1942-02-02,,Singapore,shelling,"enemy shelling began on 18 Div front, Sembawang, Seletar",,feb-p14,high
+1942-02-03,~1100,Jurong,equipment,2/10 and 2/15 each form G Tp of 6 x 4.5 how from B Ech,12 x 4.5 how,feb-p17,high
+1942-02-03,PM,Western Area,comms,2/15 has 9 wireless sets (2 doubtful) instead of 20; W/T ineffective OP-guns,9 of 20 sets,feb-p17,high
+1942-02-03,1500,Malaya Comd,planning,BRA conference: CB organisation by 3 Ind Corps for 11 and 18 Div only; AIF and 122 Fd to do own,,feb-p18,high
+1942-02-03,PM,22 Bde sect,planning,22 Bde asked for 32 primary DF tasks in one bn sector; cut to one primary per tp; brigs against HF at night,32 tasks,feb-p19,high
+1942-02-04,AM,Tengah aerodrome,shelling,Tengah aerodrome shelled; evacuated by RAF,,feb-p22,high
+1942-02-04,PM,Western Area,command,no AIF CB organisation possible (no svy eqpt or personnel),,feb-p22,high
+1942-02-05,PM,Western Area,command,CRA to Rear HQ with malaria,,feb-p25,high
+1942-02-06,0900,Western Area,command,Lt Col McEachern A/CRA; Brig Callaghan to hospital (10 AGH per Appx D),,feb-p26; feb-p28; feb-p81,high
+1942-02-06,2000,Tengah aerodrome,deployment,3 x 75 mm (X Tp 13 Bty) sited on aerodrome defence,3 x 75 mm,feb-p27,high
+1942-02-07,,Western Area,command,Capt St John (2/10) made CBO Western Area; reported 2230,,feb-p30; feb-p31,high
+1942-02-08,1030,Adv HQ RAA Bukit Timah,shelling,Adv HQ RAA shelled all day by 5.9in how type gun; one veh destroyed,,feb-p32,high
+1942-02-08,2130,S Murai (2/19 Bn front),landing,"29 Bty opens DF; landing on 2/19 Bn front; HQ Western Area ""did not appear to be serious""",,feb-p35,high
+1942-02-08,2345,Pasir Laba Fort,equipment,both 6in guns out of action (bomb; jammed recoil); lights fused,2 x 6in,feb-p35; feb-p36,high
+1942-02-09,0200,NW sect,landing,15 A Tk Bty: landings in strength on 2/20 Bn front; beach lights with one exception had not functioned,,feb-p37,high
+1942-02-09,0445,22 Bde,withdrawal,22 Bde withdrawing; some fwd guns overrun; A/CRA orders fwd A Tk guns withdrawn,,feb-p38,high
+1942-02-09,1630,Western Area,orders,arty ordered to occupy S Kranji - S Jurong line,,feb-p41,high
+1942-02-09,2000,Malaya Comd,ammunition,non-operational expenditure limits cancelled,,feb-p43,high
+1942-02-10,0845,Western Area,orders,final perimeter (Civil Airport - Bidadari - Woodleigh - Pierce Res - Bukit Batok - S Jurong) to be recced,,feb-p47,high
+1942-02-10,1615,Western Area,orders,"counter-attack to retake S Kranji - S Jurong line; lines by 1800 10 Feb, 0900 and 1800 11 Feb; orders issued piecemeal",,feb-p49,high
+1942-02-10,1745,Western Area,intelligence,"false report: 11 Div attack successful, 600 enemy aircraft destroyed; ""intense optimism""",,feb-p50,high
+1942-02-10,2200,Bukit Timah rd,withdrawal,12 Ind Bde attack did not take place; troops withdrawing in confusion; enemy holding road Bukit Panjang - Bukit Timah,,feb-p51,high
+1942-02-11,~0345,Holland Rd,withdrawal,Adv HQ RAA evacuated on foot under small-arms fire; enemy at Bukit Panjang with tanks,,feb-p53,high
+1942-02-11,0830,Tanglin Bks,intelligence,Japanese surrender ultimatum dropped by aircraft,,feb-p55,high
+1942-02-12,0400-0530,22 Bde front,friendly_fire,complaints of shorts in 2/4 MG Bn area; range lengthened 800 yds; fire stopped 0530,,feb-p59,high
+1942-02-13,PM,Western Area,water,water supply cut off,,feb-p64,high
+1942-02-14,early,BOD,ammunition,no 25 pr amn obtainable; BOD in enemy hands and on fire,,feb-p66,high
+1942-02-15,~1800,Singapore,capitulation,cease fire 2030; no amn or eqpt to be destroyed,,feb-p70,high

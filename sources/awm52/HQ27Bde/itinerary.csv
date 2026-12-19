@@ -1,0 +1,25 @@
+date,time_local,place,unit,activity,mode,detail,page,conf
+1941-11-01,,Segamat,27 Bde HQ,static,static,"Bde HQ Segamat, training (Nov log)",dec-p2,high
+1941-12-06,21:30,Jemaluang (836266 3 H/12),27 Bde HQ,move,road,Adv HQ Segamat to Battle HQ Jemaluang (RAFFLES); Rear HQ 490229,dec-p67,high
+1942-01-01,,122 MP Jemaluang-Kluang rd,27 Bde HQ,static,static,Bde HQ 122 MP; Rear HQ 93 MP,10,high
+1942-01-09,23:00,122 MP -> Segamat,27 Bde HQ,move,road,Bde HQ moved 23:00; detachment under LO3 to close on re-opening at Segamat,16,high
+1942-01-10,06:30,Segamat (Area Comd's office),27 Bde HQ,report_centre,static,Report centre opened 06:30,17,high
+1942-01-10,14:00,Segamat Masonic Hall,27 Bde HQ,open,static,Bde HQ opened Masonic Hall,17-18,high
+1942-01-11,12:00,115 MP (red brick house),27 Bde HQ,move,road,Sig centre stayed JVE Barracks; rear HQ 108 1/4 MP,19,high
+1942-01-18,23:00,108 1/2 MP,27 Bde HQ,move,road,Bde HQ moved during withdrawal behind S. Segamat (log heads 19 Jan '108 1/2 Mile peg'),29-30,med
+1942-01-20,23:00,Socfin Estate / Labis,27 Bde HQ,move,road,Withdrawal by MT to Labis night 20/21,31-32,med
+1942-01-21,04:30,7 MP rd Paloh-Yong Peng,27 Bde HQ,open,road,Column at Yong Peng X-rds with one hour of darkness left,32,high
+1942-01-22,12:00,49 MP rd Johore Bahru-Ayer Hitam,27 Bde HQ,move,road,"Moved immediately on LO3's recce; office lorry burnt, all records lost",34,high
+1942-01-25,21:00,30 MP,27 Bde HQ,move,road,Withdrawal from 49 MP; HQ opened 30 MP 02:00 26 Jan,41,high
+1942-01-26,10:00,27 1/2 MP,27 Bde HQ,move,road,"After bombing (7 casualties) HQ moved to 27 1/2 MP; report centre at 30 MP until 15:00, at 42 MP from 17:00",41-42,high
+1942-01-28,23:30,23 MP,27 Bde HQ,move,road,Bde HQ in position 23 MP 23:30,46,high
+1942-01-29,17:00,14 MP,27 Bde HQ,move,road,"Bde HQ moved 14 MP; 'O' Gp only, rest to 10 1/4 MP",48,high
+1942-01-31,04:45,Singapore Is. 725231,27 Bde HQ,move,road,Across Causeway by 04:45; HQ at 725231,51-52,high
+1942-02-01,13:00,"757182 (Chinese Consul's house, Dairy Farm)",27 Bde HQ,move,road,Bde HQ moved 13:00,57,high
+1942-02-10,05:45,757182 -> Adam Rd,27 Bde HQ,move,road,"HQ closed 05:45, re-opening Adam Rd (rear HQ)",67,high
+1942-02-10,09:30,771135,27 Bde HQ,open,static,Battle HQ opened 771135; rear HQ Adam Rd,67-68,high
+1942-02-10,,809237 Nee Soon cantonment,27 Bde HQ,move,road,Night 10/11 Feb at Nee Soon cantonment,69,med
+1942-02-11,06:00,811207,27 Bde HQ,open,static,Battle HQ 811207,70,high
+1942-02-12,13:15,888159,27 Bde HQ,move,road,Bde HQ to 888159,74,high
+1942-02-13,10:00,Seton Close 823109,27 Bde HQ,move,road,Bde HQ and B Echs at Seton Close; comd post at HQ AIF (Tanglin),75,high
+1942-02-15,,Botanical Gardens,27 Bde HQ,static,static,Rear HQ Botanical Gardens at the capitulation,78,med

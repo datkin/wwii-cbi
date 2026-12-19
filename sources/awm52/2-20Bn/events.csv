@@ -1,0 +1,63 @@
+date,time_local,place,type,detail,quantities,page,conf
+1941-10-15,1400,Mersing,works,digging and wiring per defence plan at advanced stage,,dec-p55,high
+1941-11-07,1400,Mersing,exercise,Brigade manning exercise to 1400 8 Nov,,dec-p57,high
+1941-11-18,1400,Mersing,exercise,Div exercise 18-19 Nov,,dec-p58,high
+1941-12-02,1400,Mersing,reinforcement,5 offrs and 122 ORs joined ex G.B.D.,offrs=5;ors=122,dec-p94,high
+1941-12-06,1630,Mersing,alert,warning order RAFFLES; 1800 all troops to prepared defensive positions; transport moved 1820-1850,,dec-p94,high
+1941-12-08,0430,Mersing,alert,"stand-to ordered, became regular practice (later 0530 by Bde)",,dec-p94,high
+1941-12-16,1200,Mersing,accident,Sgt Robinson killed by explosion of A/T mine,killed=1,dec-p94,high
+1941-12-23,0900,Mersing,accident,"Pte Horne died, accidental grenade explosion; 1400 1 cpl + 6 ORs to Rose Force",killed=1;detached=7,dec-p95,high
+1941-12-31,1450,Mersing,accident,"Pte Greese drowned in Mersing river; month summary: civilians evacuated, Mersing township demolitions completed, no bombing",killed=1,dec-p95,high
+1942-01-07,,Endau,deployment,"Endau Force formed under Maj A.E. Robertson: C Coy 2/20 (Capt Carter), D Coy 2/19 (Maj Vincent), HMS Shunan, HMS Kelana, launches, tugs",,p9,high
+1942-01-08,,Endau,deployment,Endau Force diary: D Coy 2/19 arrived from Jemaluang; Robertson appointed O.C. (main diary has 7 Jan),,p20,med
+1942-01-14,1100,Rompin,sighting,Endau Force recce patrol saw about 30 Japanese crossing the river at Rompin,enemy=30,p10,med
+1942-01-14,,Pontian,contact,first contact by D Coy 2/19 patrol with about 50 enemy at Pontian,enemy=50,p20,med
+1942-01-15,,N of S. Endau,contact,"Endau Force engaged about 30 enemy 8 mi N of S. Endau; 16 Pl delaying action, withdrew across river at dusk; Endau bombed",own_missing=3;wounded=3,p11;p20,med
+1942-01-16,0907,Mersing,air,"Mersing bombed (1 plane, 4 bombs); 8 Pl A Coy to Bukit Sawah with standing patrol at Mayang Estate; 1 OR KIA",killed=1,p3;p11,high
+1942-01-16,,S. Endau / S. Anak Endau,contact,D Coy 2/19 pl landed for flank attack; enemy est 20 dead; own 1 killed,own_killed=1;enemy_killed_est=20,p20,low
+1942-01-18,0200,Endau,withdrawal,last elements of C Coy left Endau village; to Bt Langkap by river,,p11;p21,high
+1942-01-18,0500,Endau-Mersing road,demolition,road demolished and cratered south to Tenglu Br (excl) by 2/10 Fd Coy,,p11,high
+1942-01-19,,Tenglu,demolition,Tenglu bridge demolished,,p12,high
+1942-01-20,,Robertsons Wharf,withdrawal,C Coy (Endau Force) by HMS Shunan to Robertsons Wharf about 0800; deployed on Kahang Rd 110 M.P.,,p21,med
+1942-01-21,,Padi Test Stn 810517,ambush,"7 Pl A Coy (Lt Ramsbotham) ambushed enemy party: 10 enemy killed, 3 own wounded; fell back to Lalang Trig 8248; A/P mines failed (immersion); enemy losses about 45 killed overall",enemy_killed=10;own_wounded=3;enemy_killed_est=45,p12;p13;p3,med
+1942-01-21,1400,N of Mersing Br,works,road block N of Mersing Br completed under fire; Mayang Estate concentration shelled by 19 Bty 2/10 Fd Regt,,p13,med
+1942-01-21,1900,S. Mersing,withdrawal,No.5 Sec 7 Pl withdrew to S bank as planned,,p13;p3,med
+1942-01-22,0500,Mersing Br,attack_repulsed,"enemy rushed bridge approaches, routed by 1 mortar, 2 VMGs, 4 LMGs, 2 secs; sec of 8 Pl crossed river; enemy est 220 killed; own KIA 1, missing believed killed 1, missing 2, wounded 4",own_killed=1;own_missing=3;own_wounded=4;enemy_killed_est=220,p13;p4,med
+1942-01-22,2000,838457,hq_move,Bn HQ moved to 838457; Bde HQ and 2/18 HQ to Nithsdale Estate,,p13;p14,high
+1942-01-24,0400,Mersing Br 833471,demolition,"Mersing Br demolished, 150 ft gap; arty on concentration at K. Jamari",,p14,high
+1942-01-25,1400,Mersing,orders,"Bde conference: 2/20 to withdraw to Jemaluang X-rds night 25/26, not before 2100; 1530 CO orders: Bde falling back to conform with Westforce",,p14,high
+1942-01-25,2330,Johore North Estate 847415,withdrawal,Bn embussed; B.E.L. and Bosche light at Mersing demolished,,p15,high
+1942-01-26,0200,Jemaluang X-rds 862265,deployment,"Bn HQ opened; D Coy Kluang Rd, B Coy K.T. Rd/tin mine, A Coy 69 Mile, C Coy 67 Mile (rejoined); bridge 76 Mile, culvert 73 Mile, W.P. 72 3/4 Mile demolished",,p15,high
+1942-01-26,1000,Jemaluang,orders,Bde conference at 2/20 HQ: 2/18 ambush at Nithsdale; 2/18 withdrawal through 2/20,,p16,high
+1942-01-27,0330,Jemaluang,contact,firing heard in 2/18 ambush area (Luo Tye Estate),,p15,med
+1942-01-27,1130,Jemaluang,withdrawal,"2/18 completed withdrawal through 2/20 (began 0900), covered by 2/10 Fd Regt",,p15;p17,med
+1942-01-27,2100,67 Mile Harbour,withdrawal,"Bn withdrew on foot to 67 Mile, embussed to Ulu Sidilli and 29 1/2 Mile Harbour; ""a clean break was made""",,p17,high
+1942-01-28,0245,29 1/2 Mile Harbour,deployment,Bn complete in perimeter; wooden bridge blown and road cratered behind,,p17,high
+1942-01-29,0830,Johore Bahru outer bridgehead,deployment,"to outer bridgehead as centre Bn (2/19 right, 2 Gordons left), lines E and F",,p17;p18,high
+1942-01-31,0630,Causeway,withdrawal,Bn crossed Causeway 0630-0800 (Version A: withdrew from bridgehead 0530); 0900-1200 Marsiling Estate; 1300 Lim Chu Kang Rd as right Bn of 22 Bde,strength_offrs=32;strength_ors=757,p18;p19;p5,high
+1942-02-01,,Lim Chu Kang Rd sector,deployment,"A Coy NE on W bank S. Kranji; D Coy centre; C Coy west; B Coy reserve Namazie Estate; Bn HQ E of Lim Chu Kang Rd 1 1/2 mi S of Strait; 1 bty 2/15 Fd, 1 tp 15 A/Tk [sic], 1 pl 2/4 MG, 1 coy Dalforce",,p23,med
+1942-02-06,,Johore Strait,patrol,C Coy patrol (Lt R. Homer) crossed Strait; returned about 2300 7 Feb,,p23,med
+1942-02-08,,Bn area,bombardment,intensive shelling by arty and mortar in early evening (no start time); arty and aircraft active all day,,p23,med
+1942-02-08,2200,C/D Coy and Dalforce areas,landing,"definite reports of landings in strength in C and D Coy areas and Dalforce area; earlier reports Pulau Buloh, mouth S. Buloh Besar, Namazie House, W sector",,p23,med
+1942-02-08,2200,C Coy area,withdrawal,2200-2400 C Coy forced back disorganised onto Bn HQ area; Lt Read KIA; Lt MacLean wounded,,p23,med
+1942-02-09,0200,"Bn HQ, Lim Chu Kang Rd",deployment,"perimeter round Bn HQ (C, B, HQ Coy details, B Ech); 0315 7 Pl and Dalforce in; 0345 60 Dalforce",dalforce=60,p24,med
+1942-02-09,0500,Bn HQ,orders,D Coy ordered to withdraw to perimeter; 0545 heavy fire from W on 200-300 yd front,,p24,med
+1942-02-09,0700,D Coy area,ambush,"D Coy unable to reach perimeter, ambushed, heavy casualties, withdrew towards aerodrome",,p24,med
+1942-02-09,0730,Lim Chu Kang Rd,infiltration,"enemy in large numbers crossed Lim Chu Kang Rd W to E; 12 Pl + HQ Coy counter-attack drove enemy back over Fighter Strip Rd; Capt Lowe killed, Lt Tipping DOW",,p24,med
+1942-02-09,0915,Ama Keng,withdrawal,"withdrawal to Ama Keng ordered; Lennon (IO) killed, Ewart wounded in ambush; B Coy found Ama Keng held; force withdrew to Tengah aerodrome; Maj Cohen and Capt Betteridge (B Ech) killed",,p24;p25,med
+1942-02-09,1000,N of Tengah,withdrawal,"A Coy (less 7 Pl) held delaying position till 1000, then broke up; Maj Merrett, Gaven, Brooks through Tengah to Bulim",,p25,med
+1942-02-09,1130,Tengah aerodrome,casualty,Lt Col C.F. Assheton KIA leading mixed 2/18-2/20 party; Lts Porter and Chave believed killed,killed=1,p25,med
+1942-02-09,1300,S of Tengah aerodrome,rally,Capt Ewart and about 40 ORs reported to Brig Taylor; rest in small groups,ors=40,p25,med
+1942-02-09,,Bulim / NW of Tengah,deployment,Maj Merrett with about 50 men sent to left flank of 2/29 NW of aerodrome; found 2/29 withdrawing and conformed; back to Bulim; composite 2/19-2/20 force on reserve line S. Kranji - S. Jurong,men=50,p25,med
+1942-02-10,1700,Racecourse Village,deployment,composite 19/20 Bn under Maj Merrett to Reformatory Rd area; X Bn (Boyes) with 2/20 officers left G.B.D.; Y Bn (Robertson) one coy to Holland-Ulu Pandan junction by first light 11 Feb,,p25,med
+1942-02-10,,Reformatory Rd,cut_off,"night 10/11: composite 19/20 Bn surrounded, fought back; Homer fatally wounded, Merrett wounded; regrouped near Botanical Gardens; X Bn dispersed",,p26,med
+1942-02-11,,"the Fort, Reformatory Rd",deployment,"Robertson coy joined 2/18 near 44 Ind Bde HQ; held RA position ""the Fort"" with 2/4 MG right and Punjabis left; own arty casualties, O'Keefe fatally and Cowden wounded",,p26,med
+1942-02-12,,the Fort / Holland-Ulu Pandan,attack,enemy took 2/4 MG positions and right-flank hill in late afternoon/evening; Gaven coy of 60 (2/19+2/20) under 2/18,men=60,p26,med
+1942-02-12,2130,Holland-Ulu Pandan junction,withdrawal,"disengaged through 2/18 to Buena Vista Rd triangle, then Holland/Farrar Rds",,p27,med
+1942-02-13,,"Hill 90, Holland Hill Rd",deployment,"2/20 on Hill 90 with 2/19 mortars, half coy 2/19, 100 Ord Fd Park, B Coy 2 Gordons; Robertson promoted Lt Col; Gaden 100 men E of Tyersall Palace",,p27,med
+1942-02-14,,Hill 90,patrol,Gaven coy destroyed a cyclist patrol; 10 wounded by mortar,own_wounded=10,p27,med
+1942-02-15,2030,Hill 90,ceasefire,two intensive barrages in late afternoon; Rowe + 5 wounded; cease fire 2030,own_wounded=6,p27,med
+1942-02-16,,Singapore,reorganisation,attached troops reverted; Carter 2i/c; D.F. Thompson Adjt,,p27,med
+1942-02-17,1700,Changi,pow,marched to Changi; strength 24 offrs 465 ORs,offrs=24;ors=465,p28,med
+1942-03-28,,Changi,casualty_return,"battle casualty list 15 offrs, 315 ORs (missing 245)",offrs=15;ors=315,p32,med
+1942-04-04,,Changi,casualty_return,"Full Casualty List: killed & missing 336 (15 offrs, 27 NCOs, 294 ORs), wounded 176; total 512",km=336;wounded=176,p33,med

@@ -1,0 +1,41 @@
+date,time_local,place,unit,activity,mode,detail,page,conf
+1941-12-06,1900,Mersing deployment area,RHQ,deploy,road,"RHQ in deployment area on Raffles; 19 and 20 Btys Mersing, X (60) Bty Jemaluang",dec-p46,high
+1942-01-23,dark,Nithsdale Estate,20 Bty,deploy,road,20 Bty into selected positions in Nithsdale Estate,6,med
+1942-01-23,1800,Mawai-Kota Tinggi rd junction,RHQ,move,road,RHQ (less Kerr) and Sig Sec back to the junction to recce withdrawal positions,6,med
+1942-01-24,2030,Mawai-Kota Tinggi rd junction,19 Bty,withdraw,road,"19 Bty HQ, then B Tp, then A Tp; under 2/17 Dogras from 25 Jan",8,med
+1942-01-27,1200,65 and 67 MP Kota Tinggi-Jemaluang rd,20 Bty C Tp,withdraw,road,"one section to 65 MP, one stayed at 67 MP (withdrew 1930 and 2115)",10,med
+1942-01-27,1300-1500,Mawai area,20 Bty D Tp; 60 Bty E and F Tps,withdraw,road,gun by gun under air attack; F Tp stayed until afternoon (60 Bty log),"10, 55",med
+1942-01-27,2135,Mawai area,2/10 Fd Regt,withdraw,road,"last vehicles clear of Jemaluang; 19 Bty N of Kota Tinggi R., 20 Bty S, 60 Bty N",10,med
+1942-01-28,1930,across Kota Tinggi bridge (sq 87-59),60 Bty,move,road,,"12, 55",high
+1942-01-29,1900,Singapore Island: Kranji rd junction; Marsiling Estate,RHQ; 19 Bty; 60 Bty,move,road,19 Bty near Kranji rd junction; 60 Bty and RHQ in Marsiling Estate (60 Bty sq 76-24),"12, 56",high
+1942-01-29,,1 mi S of Mawai rd junction,20 Bty C Tp,deploy,road,under Dogras in lieu of 19 Bty,12,high
+1942-01-30,1930,Causeway (crossed 2105); E end Marsiling Estate,20 Bty,withdraw,road,,14,high
+1942-01-31,,Kranji area; 745252 (F Tp); 757249[?] (E Tp),20 Bty; 60 Bty,deploy,road,RHQ with HQ 27 Bde NW of Yew Tee,"14, 56",high
+1942-02-01,0001,Jurong Brickworks 689160/689158,19 Bty,deploy,road,"OPs 659126 (Schulte), 678124 (Berry); HQ 691164","16, 50",high
+1942-02-01,0001,715230 / 717230,20 Bty,deploy,,"C and D Tps, Kranji area; HQ 718229; OP 736271","16, 50",high
+1942-02-01,0001,752253 / 745252,60 Bty,deploy,,"E and F Tps; HQ 739251; OPs 755280 (Arvier), 757283 (Sutton)","16, 50",high
+1942-02-03,1300,755184 (Singapore Dairy Farm),RHQ,move,road,from 725230,18,high
+1942-02-07,,758249 (747249 on p.52),G Tp,deploy,road,"6 x 4.5 how, attached 60 Bty","20, 52",high
+1942-02-08,2000,742196 (C Tp); 717230 + sec 716200 (D Tp),20 Bty,deploy,,dispositions at 2000 8/2/42,"42, 52",high
+1942-02-08,2000,760236 (E Tp); 766234 (F Tp); 747249 (G Tp),60 Bty,deploy,,HQ 767232; CP moved 300 yd along Mandai Rd ~1600 after shelling,"42, 52",high
+1942-02-09,before dawn,sq 7320 near Bukit Panjang (CP 733194),20 Bty,move,road,from 715232,"22, 44",med
+1942-02-09,1830,8 MP Jurong Rd (harbour); A Tp sec 10 MP,19 Bty,withdraw,road,daylight withdrawal; 2 A Tp guns abandoned; harboured near rly bridge E of Bukit Timah village before dawn 10 Feb,"24, 44, 57",high
+1942-02-09,dark,"Mandai Rd: C Tp 762232/768232 (2400), D Tp 764233 (2000), HQ 777237",20 Bty,move,road,2 tractors lost,"24, 44, 59",high
+1942-02-09,2300,791229 (established 0400 10 Feb),RHQ,move,road,fwd RHQ sq 7923,"40, 46",high
+1942-02-10,0430,"harbour Mandai Rd ~760235, then 838160",G Tp,withdraw,road,out of ammunition,"46, 61",high
+1942-02-10,0600-0800,Thomson Rd S of Nee Soon (60 Bty 3-5 MP),20 Bty; 60 Bty,withdraw,road,1 F Tp gun overturned and abandoned,"28, 48",high
+1942-02-10,afternoon,"sq 7714: A 775146, B 774146, HQ 778147, G 782147",19 Bty + G Tp,deploy,road,did not fire,"28, 57",high
+1942-02-10,1700-1900,Queens Rd 805129/803128 (20 Bty); Raffles College 822125/816126 (60 Bty),20 Bty; 60 Bty,deploy,road,did not fire on the night 10/11,"28, 59, 61",high
+1942-02-10,1400,814150,RHQ,move,road,,40,high
+1942-02-11,1500,"Norfolk Rd 846121 (A and B, 6 guns); G Tp Newton Rd 843126",19 Bty,deploy,road,via Botanic Gardens harbour; 3 B Tp guns detoured to Grange Rd,"32, 57",high
+1942-02-11,,Mt Pleasant Rd 831142/827141; 2030 Govt House 845104/846106,20 Bty,deploy,road,,"30-32, 59",high
+1942-02-11,1830,"Farrer Park area 851118 (after Govt House, 893143, F Tp 844113)",60 Bty,deploy,road,several moves in the day,"32, 61",med
+1942-02-11,1430,844121,RHQ,move,road,B Ech to Cocoanut Grove near Serangoon Rd (900135),"30, 40",high
+1942-02-12,1900-2400,"Ardmore Park and Goodwood Park Hotel (A 824113, B 831115, G 811111)",19 Bty,move,road,under shelling; 1 vehicle lost,"34, 57",high
+1942-02-12,2300,"812112 area (833107/828109, deployed 0400 13 Feb)",60 Bty,move,road,,"34, 61",high
+1942-02-12,2300,805108 / 3 Ardmore Park,RHQ,move,road,,"34, 40",med
+1942-02-13,1130-1230,Tanglin Golf Course 814106 (807106 on p.40),RHQ,move,road,AIF perimeter,"34, 40",high
+1942-02-13,1200-1600,"Chatsworth House / Rochalie Dr (A 819102, B 818101); G Tp 812108 and Japanese Golf Links",19 Bty + G Tp,deploy,road,AIF perimeter,"34, 57",high
+1942-02-13,1200,Grange Rd 826101/821103,20 Bty,deploy,road,AIF perimeter,"34, 59",high
+1942-02-13,1200,"Tanglin Hill / Golf Course 811106, 809093",60 Bty,deploy,road,AIF perimeter,"34, 61",high
+1942-02-15,2000,Tanglin golf course / Tanglin Barracks,2/10 Fd Regt,surrender,road,harboured for the capitulation,"36, 59, 61",high

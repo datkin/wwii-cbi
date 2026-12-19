@@ -1,0 +1,63 @@
+date,time_local,place,type,detail,quantities,page,conf
+1941-12-01,1120,Mersing-Jemaluang,alert,"""Seaview"" (2nd degree of readiness); ammunition moved from peace to war dumps; 22 reinforcements at 1400",22 reinforcements,dec-p45,high
+1941-12-03,,Mersing,equipment,3 Bren carriers arrived for use as armoured OPs,3 carriers,dec-p45,high
+1941-12-06,1810,Mersing-Jemaluang,alert,"""Raffles"" (1st degree) from HQ 22 Aust Inf Bde; zero hour 1820 for 22 Bde Group; RHQ in deployment area 1900; C Tp 20 Bty guns bogged",,dec-p45-46,high
+1941-12-07,0010,Mersing,deployment,19 Bty all in position and laid on zero lines; 0024 D Tp 20 Bty ready to fire CDF from 0140; C Tp ready less one gun,,dec-p46,high
+1941-12-07,,Mersing,command,Lt-Col A.W. Walsh assumed command of the regiment,,dec-p47,high
+1941-12-10,,Mersing,equipment,"No.3 gun A Tp (19 Bty, 18-pr) out of action, loss of pressure in air recuperator; LAD seeking packings",1 gun u/s,dec-p48,high
+1941-12-20,,Jemaluang,organisation,Div R/O: X Fd Bty renamed 60 Fd Bty,,dec-p53,high
+1941-12-23,,Mersing-Jemaluang,ammunition,"ammunition held by battery (table in transcript): 19 Bty 6,338; 20 Bty 3,922; 60 Bty 2,186","12,446 rds all natures",dec-p55,high
+1941-12-24,,Jemaluang Kechil,signals,Lt Schwenke (beach post sq 8742) to call DF by Verey: red = beach N of Jemaluang Kechil; red+green = SE; red+white = SW,,dec-p55-56,high
+1941-12-26,,Jemaluang,ammunition,60 Bty transferred ammunition to 20 Bty; 19 Bty returned all HE LP 101E to BOD for HE 117,"70 HE 101E + 1,034 HE 106E",dec-p56-57,high
+1942-01-09,,Jemaluang,equipment,"60 Bty issued 8 x 25-pr, calibrated same day; 8 x 4.5 how, stores and how amn returned to VRP Johore Bahru",+8 x 25-pr; -8 x 4.5 how,2,high
+1942-01-10,,Mersing,equipment,"20 Bty issued 8 x 25-pr (C Tp calibrated 10th, D Tp 11th); 8 x 4.5 how returned",+8 x 25-pr; -8 x 4.5 how,2,high
+1942-01-12,,Mersing,equipment,"19 Bty issued 8 x 25-pr, calibrated; 8 x 18-pr, stores and ammunition returned to VRP. Daily dive bombing of Mersing area began (Flagstaff Hill first)",+8 x 25-pr; -8 x 18-pr; regiment 24 x 25-pr,2,high
+1942-01-14,,Jemaluang,command,"Maj R.H. Barraclough back from Div HQ, resumed 60 Bty",,"2, 54",high
+1942-01-17,0015,Jemaluang,infantry_support,"2/19 Bn left 60 Bty area; CP personnel and F Tp manned infantry posts; 5 Norfolks (as ""53rd Norfolks"") in 18 Jan, out 1430 19 Jan; 60 Bty left without infantry",,"8, 54",high
+1942-01-21,1100,"N of Lalang Hill, Mersing",contact,first contact: 2/20 outpost pl N of Lalang Hill; arty called ~1215; all regt OPs manned from 1200,,4,med
+1942-01-23,1800,Nithsdale Estate,command,Bde HQ to Nithsdale Estate House; RHQ (less Kerr) back to Mawai-Kota Tinggi junction; 19 Bty under 2/20 Bn from 2000,,6,med
+1942-01-23,,Jemaluang,air,Bofors bty (4 guns) moved into 60 Bty area,4 Bofors,55,high
+1942-01-24,2030,Mersing,air,"British Bofors troop under command; ""officially claimed four planes for 360 rounds expended""",4 aircraft claimed; 360 rds,8,med
+1942-01-24,,Nithsdale,fire_plan,60 Bty: barrages completed for three tasks around Nithsdale Est and 75 MP,3 tasks,55,high
+1942-01-26,,Nithsdale,fire_plan,barrage prepared for the 2/18 ambush; FOO Lt Hardie with 2/18 HQ; Barraclough group commander of 20 + 60 Btys under Kerr at Bde HQ,,"8, 67-69",high
+1942-01-27,0310,Nithsdale,engagement,prepared barrage called through FOO; ~900 rds by 20 and 60 Btys; southern half repeated after first light; FOO Hardie on Hill 167 withdrew to Cemetery Hill carrying the wireless,~900 rds,"10, 55",med
+1942-01-27,1100,Nithsdale,withdrawal,BGS 3 Ind Corps ordered withdrawal to Mawai and the island; troops moved gun by gun under air attack with Bofors cover; regiment clear of Jemaluang 2135 with no casualties,0 casualties; 0 equipment lost,10,med
+1942-01-28,1900,Kota Tinggi,command,"Lt-Col Walsh evacuated sick; Maj Kerr A/CO, Barraclough 2 i/c, Capt Rowell commanding 60 Bty",,12,high
+1942-01-28,2300,Kota Tinggi,logistics,"non-essential vehicles (kitchens, stores, LAD) sent to the island under the RQM",,12,high
+1942-01-29,,Johore Bahru,casualty,first casualty: Gnr H. Thompson (Kerr's driver) killed by bombing,1 killed,12,high
+1942-01-30,,Causeway,fire_plan,"Kerr ran Causeway artillery plan with 88 Fd Regt also under command; lines E, F, G; large ammunition dumps at each troop; Argylls only 200 men",,12-14,high
+1942-01-31,0800,Causeway,demolition,Causeway demolished by the Engineers; no artillery fire required in the withdrawal,,14,high
+1942-01-31,,Singapore Island,command,regiment less 19 Bty to support 27 Aus Bde; 19 Bty to SW sector (44 Ind Bde) under Maj Hellyer,,"14, 16",high
+1942-02-01,,Kranji-Causeway,fire_plan,"DF tasks 1-4 (N end Causeway, mouth S. Mandai, Kranji Pier, mouth S. Kranji); rate 2 min rapid + 3 min normal; call by phone or 4 red Verey lights",4 DF tasks,16,high
+1942-02-01,,27 Bde area,friendly_fire,6-in how shells from a British battery fell short in 2/30 area,,16,med
+1942-02-02,,27 Bde area,ammunition,"first-line scale only to be held; surplus bridgehead dumps removed; Malaya Command limit 12 rpg 25-pr and 28 rpg 4.5 how (""total allowance of 208 rds ... far too low"")",12 rpg / 28 rpg; 208 rds,16-18,high
+1942-02-03,1300,Dairy Farm 755184,organisation,"RHQ to 755184; G Tp formed with 6 x 4.5 how from VRP (Lt Thomas TC, Lt Bell GPO), crews from 20 and 60 Btys, under 19 Bty in SW group; shelling of 27 Bde area began",+6 x 4.5 how,18,high
+1942-02-04,,Nee Soon / Mandai,fire_plan,mutual fire support arranged with 135 Fd Regt RA on the right flank,,18,high
+1942-02-04,,20 Bty area,casualty,"Gnr B.R. Cameron killed, Gnr H. Winning wounded; Bukit Sembawang OP (765267) burnt out","1 killed, 1 wounded",20,high
+1942-02-06,,SW sector,organisation,"5 Fd Regt relieved 65 Bty and G Tp; 19 Bty (A, B Tps, 4 x 25-pr each) under 5 Fd Regt for operations",19 Bty 8 x 25-pr,20,high
+1942-02-07,,758249,organisation,G Tp attached to 60 Bty; St John to HQ RAA as AIF counter-battery officer,,20,high
+1942-02-08,,27 Bde area,signals,"line breaks ""an average of one break every 10 yards""; W/T tried and failed",,20-22,med
+1942-02-08,~2300,27 Bde area,report,HQ RAA reported enemy landed on 22 Bde sector,,22,med
+1942-02-09,,20 Bty area 715232 -> sq 7320,withdrawal,20 Bty moved before dawn to near Bukit Panjang (no infantry protection after 2/29 went to 22 Bde),,22,med
+1942-02-09,1200,20 Bty HQ (CP 733194),casualty,"20 Bty HQ dive-bombed: Maj R.S. Bucknell (BC) lost right arm, Capt Heaslop BC; 4 vehicles destroyed; Gnr Reynolds DOW, Gnr Anell wounded; 3-ton amn lorry bogged and destroyed","1 DOW, 2 wounded; 5 vehicles","22, 44",high
+1942-02-09,~1200,60 Bty E Tp,loss,"E Tp heavily bombed, 2 trailers destroyed",2 trailers,44,med
+1942-02-09,,Jurong (19 Bty),loss,"19 Bty withdrew in daylight with the main road blocked; 2 guns and 2 tractors of A Tp bogged on alternative road and abandoned ""after being rendered unserviceable""",-2 x 25-pr; -2 tractors,"24, 44",high
+1942-02-09,,Mandai Rd,loss,"20 Bty move to Mandai Rd at dark: 2 tractors lost, Gnr Drennan wounded",-2 tractors; 1 wounded,44,med
+1942-02-09,1800,Mandai Rd,command,Lt-Col Walsh returned from 13 AGH and resumed command,,"24, 48",high
+1942-02-09,~2100,Kranji-Causeway,signals,2/26 CDF Verey lights not seen by battery sentries or by FOO Lt Andrews; FOOs had no communications and were recalled; first response by G Tp on the order of LO 2/30; DRs took fire orders to 20 and 60 Btys,,"24-26, 46",high
+1942-02-09,,27 Bde area,signals,cable shortage: none from Malaya Command or 8 Div Sigs; regiment had laid ~8 mi for 2/15 Fd Regt; 6 m/cycles carried fire orders (margin: 20 mi of cable later obtained),~8 mi cable; 6 m/c,24,med
+1942-02-10,0300,G Tp 747249,ammunition,G Tp had expended all its 4.5-in ammunition; none obtainable; withdrawn ~0430 to harbour on Mandai Rd,0 rds left,"26, 46, 61",high
+1942-02-10,0500,Mandai Rd,orders,BCs to move on own responsibility if the front broke and ensure no guns fell into enemy hands; 135 Fd Regt asked to fire CDF on JB foreshore and Causeway,,"26, 48",med
+1942-02-10,0600-0800,Mandai Rd -> Thomson Rd,loss,withdrawal to Thomson Rd S of Nee Soon; one F Tp 25-pr overturned into gully and abandoned (rendered unusable); 2 trailers lost to shellfire,-1 x 25-pr; -2 trailers,"28, 48",high
+1942-02-10,2230,Nee Soon Cantonment,command,27 Bde and 2/10 Fd Regt placed under 11 Ind Div for a dawn counter-attack; conference began 2230 ~805235,,28,med
+1942-02-11,,Bukit Timah Rd,command,Bn HQs 2/26 and 2/30 not found; attack did not happen for 27 Bde; regiment released by 11 Ind Div and back under CRA,,30,med
+1942-02-11,,Grange Rd,other,last 3 guns of B Tp column commandeered by a senior British officer and given a task; recovered after some hours,3 guns delayed,32,med
+1942-02-12,~0900,Bukit Timah,ammunition,"regiment fired ""at least 100 rounds per 25 pr. (2100 rds)"" into Bukit Timah village","2,100 rds; implies 21 x 25-pr",32,med
+1942-02-12,~1900,Norfolk Rd,loss,19 Bty move under heavy shelling; one vehicle lost,1 vehicle,34,med
+1942-02-13,,AIF perimeter,orders,fire restricted by HQ RAA to definitely identified observed targets or HQ RAA tasks,,34,high
+1942-02-14,,AIF perimeter,ammunition,ammunition drawn direct from BOD in regimental vehicles (AASC formed into infantry),,34,high
+1942-02-15,1130,AIF perimeter,orders,no firing near Bukit Timah Rd after 1130 without HQ RAA consent; batteries did not fire again,,36,high
+1942-02-15,2030,Tanglin,surrender,cease fire 2030; guns and vehicles harboured in Tanglin Barracks area; order not to destroy guns or equipment,,36,high
+1942-02-15,2030,Tanglin,ammunition,ammunition on hand at cease fire,"~9,000 rds 25-pr; 1,500 rds 4.5 how; 250,000 rds .303",36,high
+1942-02-15,,campaign,casualty,"campaign losses: 6 KIA/DOW (Cameron, Mathieson, Thompson, Jones J.M., Arnell F.W., Jones J.); missing Burley H.G. and A/Sgt Thomas F.L. (after surrender); Sgt Sparkes wounded then missing believed killed; 18 wounded listed (ms)",6 killed; 2-3 missing; 18 wounded,36-38,high
+1942-02-15,,campaign,loss,"vehicles lost: van lorries and tractors 20, motor cycles 4 (1 lorry and 2 m/c by accident, rest to enemy fire); guns lost per the narrative: 2 (A Tp, 9 Feb) + 1 (F Tp, 10 Feb) x 25-pr",20 lorries/tractors; 4 m/c; 3 x 25-pr,"24, 28, 38",high

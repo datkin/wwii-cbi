@@ -1,0 +1,29 @@
+date,time_local,place,unit,activity,mode,detail,page,conf
+1942-01-24,0900,Singapore Docks - Woodlands - Naval Base Camp,Bn,arrival,"rail, march",From ss Van Swoll / Van der Linj,10,high
+1942-01-30,,Div Res Area 708169,A Coy less 4 Pl,move,MT,,14,high
+1942-01-30,1000,Causeway (Causeway Gully HQ),B Coy + 4 Pl A Coy,position,,"7 Pl right, 9 Pl centre, 8 Pl left of Causeway, 4 Pl high ground above",14,high
+1942-01-30,,Tuas 603125 / Tg Terratip 615105 / Damar Darat 684114; Coy HQ 647138,"C Coy (10, 11, 12 Pls)",position,27 Bde MT,under 44 Ind Bde,14,high
+1942-01-30,,assembly area 669224,D Coy,move,27 Bde MT,22 Bde area,16,high
+1942-01-31,,Bn HQ 707172; Liaison HQ 751160,Bn HQ,position,,,16,high
+1942-01-31,,678278,13 Pl (D Coy),position,,att 2/20 Bn,16,high
+1942-02-01,,638198,14 Pl (D Coy),position,,under 2/19 Bn (Lt Tomkins),18,high
+1942-02-02,,634239,15 Pl (D Coy),position,,under 2/18 Bn,18,high
+1942-02-02,,Yew Tee 734215,7 Pl (B Coy),position,,under 2/29 Bn,18,high
+1942-02-02,,746272,8 Pl (B Coy),position,,"fire W across mouth of Kranji, Mk VIII ammn; moved to 2/30 area after 4 Feb (2/30 diary: C Coy area 6 Feb)","18, 20",high
+1942-02-02,0900,2/30 Bn area (rly line),9 Pl (B Coy),position,,under 2/30 Bn; counter-penetration posns along rly from 5 Feb,"16, 20",high
+1942-02-03,,667114 / Hill 40 598128 / Teramboul Sefat 635098 / Tg Terratip 614104,C Coy,position,,2 extra guns each to 12 Pl (667114) and 10 Pl (Hill 40),"18, 20",high
+1942-02-04,,618202,16 Pl (D Coy),position,,"under 2/19 Bn, 4 guns from 2/20",20,high
+1942-02-09,0500,Bulim 690191 / NE cnr Tengah aerodrome / X-rds 673206,"A Coy (4, 5, 6 Pls)",position,,with 22 Bde / 2/29 Bn,24,med
+1942-02-09,first light,"rd fork 678192, then 706196",7 Pl (B Coy),position,,with 2/29 Bn,24,med
+1942-02-09,2330,"E of anti-tank ditch, Jurong Rd (705167)",C Coy + 14 Pl,position,march; guns by truck,44 Bde withdrawal,26,med
+1942-02-09,0500-1730,"W of anti-tank ditch (Nui Sooi[?] E of Jurong Rd), then high ground E of ditch",HQ Coy (4 rifle pls),position,,under Maj Robertson 2/20 from 1730,28,med
+1942-02-10,1200,Coy HQ 786116; 762135; 759133; 784118 after dark,"A Coy (4, 5, 6 Pls)",position,,"contact 2/18, 2/19, 2/20 at Reformatory Rd",28,med
+1942-02-10,1730,Reformatory Rd sq 7513,C Coy,position,across country,with 2/18 Bn and 22 Bde Adv HQ,30,med
+1942-02-10,1615-1945,"Reformatory Rd / West Coast Rd 752094, then 758108",12 Pl,position,march,as infantry with Malay Regt,32,med
+1942-02-10,1600,Holland Hill 792113 (via Dunearn Rd 793138),"HQ Coy, D Coy remnants",move,overland,,34,med
+1942-02-11,0800-1700,"Mt Echo 813098, then Ulu Pandan-Holland Rd junc (766129, 764132, BHQ 767127)","Bn HQ, HQ Coy, D Coy",move,overland,B Echelon and 1 pl C Coy left at Mt Echo,36,med
+1942-02-11,2000,Rifle Range - Magazine Rd bend sq 8120,"8, 9 Pls (B Coy)",position,,with 2/30 Bn; 12 Feb 9 Pl rifle range 812213,"36, 38",med
+1942-02-12,1800,"Ulu Pandan-Holland Rd: BHQ 768127, HQ 767130, D Coy 765130, AA/Sig 764132, C Coy 760132/762129",Bn (~400),position,,22 Bde perimeter; A Coy fwd to 764126 at 1900,40,med
+1942-02-13,0200-0600,Buona Vista Rd 783113; BHQ 785112,Bn,position,march,22 Bde perimeter; BHQ 785115 on 14 Feb,"42, 44",med
+1942-02-13,0300-1300,Ang Mo Kio Village; Thomson Rd; Botanic Gardens,"8, 9 Pls (B Coy)",move,"march, MT","with 2/30 Bn; then 9 Pl to 2/30, 8 Pl to 2/26 (sq 8012)","42, 44",med
+1942-02-12,2300,Pasir Panjang ridge 757096; 773077 (13 Feb),7 Pl (B Coy),position,carriers,under Malay Regt (Col Andre),"38, 44",med

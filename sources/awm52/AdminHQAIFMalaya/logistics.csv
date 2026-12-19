@@ -1,0 +1,21 @@
+date,time_local,unit,activity,from_place,to_place,distance_mi,vehicles,tons,gallons,troops_lifted,commodity,duration_h,losses,detail,page,conf
+1941-12-08,,AIF Concert Party lorries,lift,13 AGH,2 Con Depot,,6,,,52 patients,,,,"4 lorries + 1 lorry + 1 van, because rail services cancelled",dec-p4,high
+1941-12-09,,Movt Control (rail),ammunition run,Johore Bahru goods yard,Kluang (2 Coy AASC),~65,5 x 10-ton wagons,20,,,25-pdr ammunition,4,,goods train dep JB 1430 arr Kluang 1830 10 Dec,dec-p5-6,high
+1941-12-09,1500,Adm HQ,dump establish,on wheels (JB),Camp Dressing Station bldgs JB,,,,,,3rd-line ammunition,8,,off-loaded by 2300,dec-p6-7,high
+1941-12-10,,8 Sup Per Sec,supply run,Segamat,Segamat/Tampin/Malacca/Jasin,,2 x 30-cwt + 2 insulated vans,,,,rations,,,"area supply for ~1,300 men; 11 days reserve held",dec-p30; dec-p33,high
+1941-12-10,,8 Sup Per Sec,dump establish,,Segamat,,,,138000,,petrol,,,"camp 50,000 gal + railway 88,000 gal",dec-p30,high
+1941-12-12,,2/3 MAC,dump establish,,Kubu Park (Malacca),,,,5000,,POL,,,"plus 200 gal Segamat emergency, 100 gal per camp; existing Tampin 400, Jasin I 700, 2/3 MAC 300",dec-p63,high
+1941-12-14,,Petrol Segamat,petrol run,Segamat petrol dump,Bde camp,,,,200,,petrol,24,,proposed 200 gal per day by convoy,dec-p13,high
+1941-12-16,,4 Res MT Coy + labour,dump move,Tampoi (attap bldgs),Majedie Estate,~3,,156,,,3rd-line ammunition,,,with Tebrau Estate coolies,dec-p14-15,high
+1941-12-20,1030,Adm HQ labour,other,JB rly stn (special train),JMF Barracks/2-2 Res MT/Sigs/HQ AIF/salvage dump/2-6 Fd Park,,,,,,mixed: 25 wagons to JMF Bks; petrol 3 wagons; ord 5; cement 2; food 1 to Senai,12.5,,unloaded 1030-2300 by coolie shifts and 2 x 40 soldiers,dec-p20,high
+1941-12-21,1000,Adm HQ labour,other,Train No 3 JB,JMF Barracks,,,,,,10 wagons amm; 4 ord; 2 petrol; 1 firewood; 1 cement; 2 pipes; 2 tyres; 4 pickets,10,,,dec-p20,high
+1941-12-21,2100,Adm HQ labour,other,Train No 4 JB (26 wagons),JB,,,,,,3 petrol drums; 1 food; 5 Bren carriers; 3 tyres; 3 ord; 11 MT ord,,,Train No 5 Senai 14 wagons food 2300-0600,dec-p21,high
+1941-12-22,,Adm HQ labour,other,Trains 6-8 JB/Senai,,,,,,,"Train 7 Senai 33 wagons supplies; Train 8 JB 28 wagons (amm 15, petrol 5, MT 6, wire 2)",,,Senai gangs 2 x 80 coolies; JB 3 x 8 h shifts; 3 x 50 soldiers,dec-p22,high
+1941-12-22,,DDST Malaya Comd,petrol run,,Segamat,,,,1500,,"500 gal diesel; 1,000 gal petrol",,,emergency stock for units passing through,dec-p22,high
+1941-12-23,0800,Sec 42 Res MT Coy,vehicle state,,Johore Bahru,,36 x 3-ton; 2 x 30-cwt; 1 car; 1 m/c,,,,,,,60 Malay drivers; replaces 2/2 Res MT Coy on railhead clearance,dec-p23,high
+1941-12-23,,Amm Sub Park + 42 Res MT,other,Senai rly,Galang Pahat pine factory,~9,24,,,,supplies,,,"14 + 10 vehicles; 42 Res MT recommended withdrawal (inexperienced drivers, bad roads)",dec-p24,high
+1941-12-24,,Adm HQ labour,other,Trains 9-14,JB/Senai,,,,,,Train 9 31 wagons (30 wire); Nos 10-14 92 wagons,,,,dec-p24,high
+1941-12-25,1800,POL point Adm HQ,other,,,,,,400,,petrol,0.17,400 gal burnt (fire),,dec-p25,high
+1941-12-30,,No 2 Coy AASC,ammunition run,2/29 Bn,VRP/3rd echelon,,,,,,1900 x 3-in mortar HE,,,with 7 x 3-in mortars withdrawn,dec-p28,high
+1942-02-22,,AIF (POW),lift,ration point ~8 mi,Changi,~8,"hand carts, rickshaws",,,,rations,,,all vehicles manhandled to Changi gaol,feb-p11,med
+1942-02-24,,AIF (POW),lift,,Changi,,lorries,70,,,rations,,,"= 3 days for the whole force; at c. 15,000 AIF POWs [editorial estimate] this is c. 3.5 lb per man per day",feb-p14,med

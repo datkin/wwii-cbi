@@ -1,0 +1,35 @@
+date,time_local,place,type,detail,quantities,page,conf
+1942-01-06,2300,Tenglu,demolition,premature crater charge partly destroys prepared Tenglu bridge (lightning via telephone line?),,3,high
+1942-01-10,,Jemaluang,roadblock,100 lorry-loads of precast concrete cylinders arrive (15 more 12 Jan),115 loads,3,high
+1942-01-13,0800,Ulu Tiram,other,2-span concrete bridge on JB-Kota Tinggi road destroyed by floods; temporary bridge by 1400,,4,high
+1942-01-15,,Kota Tinggi-Jemaluang,other,"road impassable, up to 4 ft of flood water at six points; passable to 3-ton lorries 0900 17 Jan",,4,high
+1942-01-15,,Endau,air,Endau dive-bombed; 2/10 under fire for the first time,,4,high
+1942-01-17,2000,Endau-Mersing rd,demolition,"demolitions Endau to Tenglu, 2,000 lb explosive, completed 0700 18 Jan",10 sites,4,high
+1942-01-21,1400,Mersing bridge,roadblock,1 Sec closes road block at Mersing bridge under close enemy fire; enemy MG silenced by artillery,,5,high
+1942-01-23,0600,Nithsdale Estate,orders,OC reports S&M not preparing Kahang bridge; 2/10 ordered to complete it before 1200 24 Jan,"4,800 lb gelignite",6,high
+1942-01-24,0500,Mersing,demolition,Mersing bridge blown on Lt Col Asheton's order; gap ≥150 ft,,6; 27,high
+1942-01-25,0230,Kahang,demolition,Kahang bridge blown on Cdr 22 Bde's order,,7; 31,high
+1942-01-25,2130,Lenggor,demolition,"Lenggor bridge group blown, 450 ft gap after second firing",,7; 26,high
+1942-01-26,1700,Coy HQ 52 M,orders,OC declines CE 3 Corps order to erect floating bridge at Kota Tinggi (current; both bridges at risk),,8,high
+1942-01-27,1100,Kluang rd 122.4 M,contact,demolition party under fire from enemy advancing from north,,9,high
+1942-01-29,1045,Johore Bahru,air,high-level bombing; Maj Lawrence cut in leg,1 w,10,high
+1942-01-30,0145,Kota Tinggi,demolition,Kota Tinggi bridge blown on Lt Col Scott's order (App 9: 0115),,13; 34,high
+1942-01-31,0530,Johore Bahru rd 3 M,demolition,final mainland demolition; party crosses Causeway 0630,,14,high
+1942-01-31,,Endau-Johore Bahru,demolition,"Jan explosive totals: 34,000 lb gelignite + 3,300 lb guncotton used; 14,000 lb destroyed at dump","37,300 lb",14,high
+1942-02-08,1500,Ama Keng,casualty,first fatal casualty: Spr Mason killed by shell; 1 wounded,1 k 1 w,16,high
+1942-02-08,2300,Ama Keng,deployment,Coy stands to in perimeter with 2/18 Bn after landings,~240,16,high
+1942-02-09,0100,Ama Keng,orders,CRE (via Lt Barratt): Coy to remain and fight with infantry,,17,high
+1942-02-09,0215,Ama Keng,command,Coy under command 2/18 Bn for the night; vehicles not to be moved,,17,high
+1942-02-09,0300,Ama Keng,deployment,"Coy holds sector Murai Rd 666,231 to Lim Chu Kang Rd and east to AA gun",,17,high
+1942-02-09,0830,Ama Keng,attack,"C Coy 2/18 (Capt Oakie), 2 and 3 Secs 2/10 and Dalforce charge the ridge; hand-to-hand; driven back 0850",,19,high
+1942-02-09,0925,Ama Keng,withdrawal,engineers withdraw east of road to Bde HQ hill; Lt Heathcote killed rescuing wounded,,19,high
+1942-02-09,1115,Tengah,casualty,"Coy casualties: 11 killed (incl Mason 8 Feb), 5 missing, Lt Miller + 20 OR wounded; ~30 more reported to GBD","11 k, 5 m, 21 w",20,high
+1942-02-09,1400,Bulim,strength,Coy reassembled: 5 offrs 150 ORs; all transport and equipment lost,5 / 150,21,high
+1942-02-10,1000,Stevens Rd,strength,with reinforcements from GBD 5 offrs 192 ORs,5 / 192,21,high
+1942-02-11,1100,Stevens Rd,air,"CRE conference bombed (Ferguson, Cross wounded); 1530 Coy site shelled, Capt Dolamore + 5 wounded",6 w,21; 22,high
+1942-02-13,0600,Holland Rd,demolition,64 A/T mines laid in 2 belts,64,22,high
+1942-02-13,1200,Japanese Golf Links,deployment,"RAE perimeter; 2/10 sector at road junction 812,097",,22,high
+1942-02-13,2300,Tanglin,other,OC + 12 men on special mission (escape party) with 2/12 under Maj Shaw; returned 0530 15 Feb,13,22; 23,high
+1942-02-14,0700,Buona Vista Rd,demolition,bridge over railway blown,,23,high
+1942-02-15,2030,Japanese Golf Links,surrender,cease fire; arms handed in 16 Feb; march to Selerang 17 Feb,,23,high
+1942-02-15,,Singapore,strength,"armistice: 6 offrs + ~171 ORs in field, 1 offr + 17 ORs in hospital",6/171 + 1/17,51; 54-56,med

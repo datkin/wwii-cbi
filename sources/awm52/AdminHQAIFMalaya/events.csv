@@ -1,0 +1,37 @@
+date,time_local,place,type,detail,quantities,page,conf
+1941-12-02,,Johore Bahru,supply,All units under Adm HQ to draw supplies from 9 SPS with 1st-line transport,,dec-p2,high
+1941-12-06,1600,Johore Bahru,alert,Code word RAFFLES received,,dec-p2,high
+1941-12-08,0320,Johore Bahru,air raid,First raid: two groups of 3 and 6 aircraft passed over camp; PAD scheme in part operation; all clear 0340,9 aircraft,dec-p3,high
+1941-12-08,0910,Johore Bahru,rail,All trains cancelled; patients moved by MT instead (4 + 1 lorries and 1 van carried 52 patients to 2 Con Depot),52 patients,dec-p4,high
+1941-12-09,0217,Johore Bahru,air raid,"Dispersal of transport began within 2 min of warning, all dispersed within 5 min; spotter warnings 5-10 min ahead of HQ AIF's",,dec-p5,high
+1941-12-09,,Johore Bahru-Kluang,ammunition,HQ AIF: 20 tons 25-pdr amm from JB goods yard to 2 Coy AASC Kluang by rail (5 x 10-ton wagons; goods train 1430-1830 10 Dec),20 tons,dec-p5-6,high
+1941-12-09,1500,Johore Bahru,dump,Adm HQ takes over 3rd-line ammunition then on wheels dispersed in JB; temporary site Camp Dressing Station bldgs; off-loaded by 2300,,dec-p6-7,high
+1941-12-10,,Segamat,supply,"Q Report: 8 Sup Per Sec Segamat (2 x 30-cwt lorries, 2 insulated vans) supplying Segamat, Tampin, Malacca, Jasin; ~11 days reserve; petrol camp 50,000 gal, railway 88,000 gal","11 days; 138,000 gal",dec-p30,high
+1941-12-10,,Kluang,supply,Q Report: Kluang supplied by pack train; emergency supply and petrol from Segamat; 2 AASC Coy 50 men short,,dec-p30,high
+1941-12-10,,Tampin,ammunition,"Det 2/15 Fd Regt holds 216 boxes 25-pdr HE (864 rds), 146 boxes charges; 168 rds to be delivered; 400 gal petrol; no vehicles",864 rds,dec-p31,high
+1941-12-10,,Kluang/Segamat/Malacca,strength,"Ration strengths fed as at 10 Dec: Kluang area 4220 (2/29 Bn 850, 2/30 Bn 991, 2 Coy AASC 340, 2/2 Res MT 95+20), others 1332, total 5552",5552,dec-p33,high
+1941-12-11,,Segamat-Kluang,supply,Supply centre moved from Segamat to Kluang; 14 days emergency rations to be stored at Malacca; reinforcements now forwarded by rail with transport from rear areas,14 days,dec-p9,high
+1941-12-11,,Johore,traffic,"Traffic in air raids: proceed during sirens, stop before aircraft overhead or AA fire; at night side lights only",,dec-p9,high
+1941-12-11,2230,Segamat/Batu Pahat/Jasin,transport,8 Div Amm Sub Park vehicles to move hospital stores to 13 AGH,,dec-p10,high
+1941-12-12,,L of C camps,supply,"QDSM 53: 7 days reserve rations per camp (14 at Malacca), 48 h hard rations when out; each camp to requisition 2 impressed 30-cwt lorries; POL reserve 5,000 gal at Kubu Park (2/3 MAC), 200 gal Segamat, 100 gal per camp","7/14 days; 5,000 gal",dec-p62-63,high
+1941-12-14,,Segamat,petrol,OC Petrol Segamat asks to transfer petrol to Bde camp by convoys at 200 gal per day,200 gal/day,dec-p13,high
+1941-12-15,,Majedie Estate,dump,Permanent guard 1 offr 30 ORs on ammunition dump; 160 coolies hired; 4 Res MT Coy to move 3rd-line amm 16 Dec,,dec-p14,high
+1941-12-16,,Tampoi-Majedie,dump,3rd-line ammunition dump (156 tons) moved from attap buildings near Tampoi to permanent site by 3rd-line transport and plantation labour,156 tons,dec-p15,high
+1941-12-17,1800,Johore Bahru,dump,3rd-line ammunition tarpaulins leaked badly in storm,,dec-p17,high
+1941-12-19,,Johore Bahru,ammunition,Requisition to BOD for balance of 3rd-line ammunition and 1st and 2nd-line requirements; 4 x 2-pdr arrive JB station,,dec-p19,high
+1941-12-20,1030,Johore Bahru/Senai,rail,"Evacuation trains from the north unloaded 20-31 Dec: 14 trains by 24 Dec (special train c. 36 wagons; No 3 26; No 4 26; No 5 14; No 6 7; No 7 33; No 8 28; No 9 31; Nos 10-14 92) of ammunition, petrol, ord and MT stores, wire, food",c. 290 wagons,dec-p20-24,high
+1941-12-22,,Segamat,petrol,"DDST forwards 500 gal diesel and 1,000 gal petrol to Segamat for units passing through","1,500 gal",dec-p22,high
+1941-12-23,0800,Johore Bahru,transport,"Sec 42 Res MT Coy (Malaya Comd) under Adm HQ: 1 offr, 1 Sgt, 5 Cpls British, 1 Cpl Asiatic, 60 Malay drivers; 1 car, 36 x 3-ton, 2 x 30-cwt, 1 m/c; replaces 2/2 Res MT Coy (to 2/30 Bn)",36 x 3-ton,dec-p23,high
+1941-12-23,,Senai,transport,2/2 Res MT replaced by 14 vehicles Amm Sub Park and 10 of 42 Res MT; OC 42 Res MT asks withdrawal from Senai: inexperienced drivers on bad roads,24 veh,dec-p24,high
+1941-12-24,1700,Kulai,rail,Two aerial bombs fell out of a train near Kulai (wagon door open); collected 2300,,dec-p24,high
+1941-12-25,1800,Johore Bahru,fire,400 gallons of petrol ablaze at the POL point; out in 10 min,400 gal,dec-p25,high
+1941-12-26,,Segamat,air attack,"Segamat bombed, train movements delayed, no serious damage to lines; camp machine-gunned from the air; unloading at Senai/JB resumed after 6 h delay",6 h,dec-p25,high
+1941-12-27,,Tampin/Segamat,air attack,Both towns bombed,,dec-p26,high
+1941-12-30,,Bukit Timah,rail,Temporary disorganisation of train arrivals and unloading from a reported aerial torpedo on the line near Bukit Timah,,dec-p28,high
+1941-12-31,,Gemas,rail,"AIF Railway Operating Det (44: 10 drivers, 21 firemen, 4 shunters, 5 platelayers, 1 examiner) to Gemas; Asiatic rail staff unreliable in fighting zone",44,dec-p29,high
+1941-12-31,,South Johore,air raid,"Night raid by ~9 bombers over Singapore and S Johore; 'similar but smaller raids had become an almost nightly occurrence', interrupting railway work",~9 bombers,dec-p29,high
+1942-02-16,,Tanglin Barracks,capitulation,Units stand fast in AIF perimeter; arms collected in central dumps; move to Changi deferred to 17 Feb,,feb-p4,med
+1942-02-17,1600,Tanglin-Changi,move,Collection of arms and amn and concentration of MT; Movement Order No 1; head of column passed SP 1600; HQ AIF opened Selarang 1800,,feb-p5,med
+1942-02-18,,Changi,supply,"No rations issued by Japanese; water exceedingly limited and unfit before chlorination; Red Cross stores worth $90,000 delivered to AIF hospitals",,feb-p6,med
+1942-02-22,,Changi,vehicles,"All vehicles to be manhandled to Changi gaol; rations from a point ~8 mi away, AIF to move them by hand carts and rickshaws",~8 mi,feb-p11,med
+1942-02-24,,Changi,supply,"Lorries permitted to move 70 tons of rations, enough for the whole force for 3 days",70 tons = 3 days,feb-p14,med
