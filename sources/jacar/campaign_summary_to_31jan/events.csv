@@ -1,0 +1,40 @@
+date,time,time_malaya,place,type,detail_en,quantities,page,conf
+1941-12-04,07:00,05:30,Sanya (Hainan),sail,5th Div first landing echelon and Takumi Det convoy (27 transports) sails from Sanya,27 transports,0860,high
+1941-12-06,13:00,11:30,off southern Indochina,air,British aircraft shadows the convoy for about an hour,1 aircraft,0796,high
+1941-12-07,,,"South China Sea, SW of Indochina",air,Army aircraft shoots down an enemy flying boat,1 flying boat,0796,high
+1941-12-08,00:00,22:30 (prev day),Kota Bharu,landing,Takumi Det convoy at Kota Bharu anchorage (attached map 1); text: forced landing against fire,3 transports,0860;0823,medium
+1941-12-08,00:30,23:00 (prev day),Pattani,landing,Ando unit (42nd Inf) convoy at Pattani anchorage (attached map 1),6 transports,0860,medium
+1941-12-08,03:30,02:00,Singora,landing,5th Div main body begins landing at Singora through 2 m waves; unopposed,11 transports,0801,high
+1941-12-08,05:30,04:00,Kota Bharu anchorage,ship_loss,Awajisan Maru catches fire and sinks; Ayatosan Maru and Sakura Maru damaged and grounded; ships withdraw towards Pattani,"1 sunk, 2 damaged",0825,high
+1941-12-08,,,Singora / Pattani airfields,air,"12th Air Brigade fighters cover anchorage until noon, then land at Singora airfield",,0827;0833,high
+1941-12-08,12:00,10:30,Indochina–Thai frontier,advance,Guards main body (under 15th Army) crosses into Thailand towards Bangkok (attached map 1),,0858,medium
+1941-12-08,14:30,13:00,Singora,ceasefire,Cease-fire with Thai forces at Thai request,,0801,high
+1941-12-10,12:00,10:30,off Kuantan,naval,Repulse and Prince of Wales sunk by naval air (22nd Air Flotilla); map prints 8日正午,2 capital ships,0860,medium
+1941-12-11,12:00,10:30,Changlun,contact,Saeki unit passes Changlun after night attack by Tomono unit (II/41i); crushes enemy armoured delaying units,,0802,high
+1941-12-12,18:00,16:30,Jitra,attack,"Night attack planned (41st east, 11th west of road) on 11th Indian Div (6, 15 Bdes) at Jitra; enemy flees while it is prepared; position ""meant to hold 3 months"" falls in a day",,0802;0803,high
+1941-12-13,,,frontier south (railway),demolition,Railway bridges south of the frontier found blown; Miyamoto railway thrust unit released,,0803,high
+1941-12-14,,,Muda River (Gurun–Sungei Patani),demolition,Large Muda bridge destroyed; division halted until rebridged; Muda bridge south of Sungei Patani also completely destroyed (17th),,0803,high
+1941-12-19,,,Lenggong,contact,Ando Det destroys an enemy with 7–8 guns near Lenggong,7–8 guns,0804,high
+1941-12-19,16:30,15:00,Georgetown (Penang),occupy,"Penang Det lands at Georgetown; fortress taken without bloodshed, large stocks captured",,0805,high
+1941-12-21,,,Krian River (Selama),cross,Head of 5 Div (II/11i) crosses the Krian in folding boats south of Selama bridge,,0804,high
+1941-12-23,,,Kuala Kangsar,demolition,Perak railway and road bridges at Kuala Kangsar blown on the morning of 23 Dec,2 bridges,0804;0806,high
+1941-12-24,,,Blanja,demolition,Pontoon bridge at Blanja destroyed by the enemy the day Ando Det arrived,1 pontoon bridge,0804,high
+1941-12-25,18:30,17:00,Taiping,order,"Army order 富集作命甲第四九號: cross the Perak, pursue, take KL; seaborne move ordered; 2nd Railway Unit to make Kuala Kangsar bridge passable",,0807,high
+1941-12-26,20:00,18:30,Blanja,cross,5th Div advance battalion crosses the Perak at Blanja; Guards cross near Kuala Kangsar same day,,0809,high
+1942-01-01,,,Kampar–Degong[?],air,3rd Air Group destroys 50 enemy lorries on the line of retreat,50 lorries,0829,high
+1942-01-01,,,Bernam River mouth,naval,Watanabe seaborne force hampered by enemy aircraft; lands at Hutan Melintang,,0809,high
+1942-01-02,night,night,Kampar,withdrawal,Enemy at Kampar withdraws under cover of darkness; 42nd Inf takes Kampar at midnight with tanks,,0810,high
+1942-01-07,13:30,12:00,Slim River bridge,capture,"Attached tank unit drives through the position and takes Slim bridge intact; 12th Indian Bde annihilated, 28 and 6/15 Bdes routed; position c.20 km deep broken",c.2 brigades routed,0810,high
+1942-01-10,,,Kuala Lumpur,demolition,Enemy blows KL airfield and station; withdrawal nearly complete on 11th,,0813,high
+1942-01-10,10:00,08:30,Ipoh,order,"Army order 富集作命甲第百一號: pursue to Singapore; Guards by coast, 5 Div by trunk road, Mukaide Det to Gemas",,0814,high
+1942-01-11,20:00,18:30,Kuala Lumpur,occupy,11th Inf (5 Div) enters Kuala Lumpur unopposed (day 35; plan X+15),,0810,high
+1942-01-15,,,Muar River,contact,Guards (Kunishi) destroy about 600 enemy; prepare to cross the Muar,c.600 enemy,0817,high
+1942-01-16,22:00,20:30,Gemas,capture,Kawamura unit takes Gemas; fighting continues on right bank of Gemas River,,0817,high
+1942-01-20,16:00,14:30,Parit Sulong bridge,capture,"Yoshida Bn (III/4 Gds) secures Parit Sulong bridge, closing the Bakri pocket",,0818,high
+1942-01-22,,,Bakri–Parit Sulong,annihilation,"Enemy round Bakri (45th Ind Bde and Australians) encircled and destroyed by Yoshida, Yamamoto, Kojima Bns",,0819;0862,high
+1942-01-24,,,Paloh station,air,"3rd Air Group destroys 4 tanks, 1 armoured car, 40 lorries",4 tanks; 1 AC; 40 lorries,0829,high
+1942-01-26,,,Ayer Hitam,air,3rd Air Group destroys 1 armoured car and 3 lorries,1 AC; 3 lorries,0829,high
+1942-01-26,10:30,09:00,Mengkibol (Rengam),contact,5 Div main body breaks 700–800 enemy with several guns in about four lines,700–800 enemy,0820,medium
+1942-01-26,,,Endau,air,"RAF loses 40 aircraft in the air battle over Endau and collapses (document gives no date; 26 Jan is the historical date). Earlier: ~150 first-line aircraft early Jan, ~100 by KL, ~40 after Gemas",40 aircraft,0828,medium
+1942-01-31,,,Johore causeway,demolition,Causeway to Singapore broken in two places; enemy withdraws to the island,,0822,high
+1942-02-15,19:50,18:20,Singapore,surrender,"Enemy surrender (Singapore map, outside date range); c.100,000 prisoners incl. Percival","c.100,000 POW",0866,medium

@@ -1,0 +1,169 @@
+date,time_tokyo,time_malaya,unit_as_written,unit_id,place_as_written,place_en,gazetteer_match,lat,lon,activity,detail_en,page,conf
+1941-12-08,00:00,22:30 (prev day),佗美支隊（附圖第一）,J_23BDE,「コタバル」泊地,Kota Bharu,kota_bharu,6.13000,102.24000,land,Attached map 1: Takumi Det (3 transports) at Kota Bharu anchorage 00:00 8 Dec (time of anchoring/landing start as drawn),0860,medium
+1941-12-08,00:30,23:00 (prev day),安藤隊（5D）（附圖第一）,J_42INF,「パタニー」泊地,Pattani,patani,6.87000,101.25000,land,"Attached map 1: Ando unit, 5 Div (6 transports) at Pattani anchorage 00:30 8 Dec",0860,medium
+1941-12-08,02:15,00:45,佗美支隊,J_23BDE,「サバク」（「コタバル」東北約一〇粁）,Sabak (Kota Bharu),sabak (approx: Sabak),6.21500,102.29000,land,"Takumi Det lands under fire near Sabak, defeats 8 Ind Bde at water's edge",0824,high
+1941-12-08,04:10,02:40,師團主力方面,J_5DIV,「シンゴラ」,Singora,singora,7.20000,100.60000,land,"5th Div main body lands at Singora (landing began 03:30, unopposed)",0801,high
+1941-12-08,04:15,02:45,宮本鐵道突進隊,,「シンゴラ」停車場,Singora station,singora (approx: Singora),7.20000,100.60000,land,"Miyamoto railway thrust unit lands, takes station; sets off by rail 05:40",0801,high
+1941-12-08,04:30,03:00,安藤支隊（步兵第四十二聯隊基幹）,J_42INF,「パタニ」,Pattani,patani,6.87000,101.25000,land,Ando Det (42nd Inf) lands near Pattani (began 03:05),0801,high
+1941-12-08,12:00,10:30,近衞師團主力（第十五軍）（附圖第一）,J_IGD,佛印泰國境,Thai-Cambodia frontier (Sisophon road),,,,advance,"Attached map 1: Guards main body (under 15th Army) crosses the Indochina–Thai frontier at noon 8 Dec, heading for Bangkok",0858,medium
+1941-12-08,14:30,13:00,第五師團,J_5DIV,「シンゴラ」,Singora,singora,7.20000,100.60000,hold,Cease-fire with Thai forces at Thai request,0801,high
+1941-12-08,22:00,20:30,佗美支隊,J_23BDE,「コタベル」飛行場,Kota Bharu airfield,kota_bharu (approx: Kota Bharu),6.13000,102.24000,occupy,Night attack takes Kota Bharu airfield before demolition,0825,high
+1941-12-09,11:00,09:30,佗美支隊,J_23BDE,「コタバル」,Kota Bharu,kota_bharu,6.13000,102.24000,occupy,Kota Bharu completely taken; unloading resumed at night,0825,high
+1941-12-10,03:40,02:10,師團主力方面（先頭）,J_5DIV,國境,Thai-Malay frontier (Sadao road),ban_sadao (approx: Sadao),6.63861,100.42389,cross,Head of 5th Div main body crosses frontier into British Malaya (day 3),0801,high
+1941-12-11,12:00,10:30,佐伯部隊（搜索第五聯隊基幹）,J_SAEKI,「チヨンルン」,Changlun,changlun,6.43180,100.43000,advance,Saeki unit passes through Changlun after Tomono unit (II/41) night attack,0802,high
+1941-12-11,12:00,10:30,友野部隊（II/41i）,,「チヨンルン」,Changlun,changlun,6.43180,100.43000,attack,Tomono unit (II/41) night attack at Changlun (night 10/11),0802,med
+1941-12-11,,,宮本鐵道突進隊,,國境,"Thai-Malay frontier (railway, Padang Besar)",padang_besar (approx: Padang Besar),6.65800,100.32000,cross,Railway thrust unit crosses frontier early on 11th,0801-0802,med
+1941-12-11,,,佐伯部隊,J_SAEKI,「ジツトラ」北側,Jitra (north of),jitra (approx: Jitra),6.26400,100.42500,attack,"Meets 11 Ind Div (6, 15 Bdes) in wired positions; attacks alone, stalls",0802,high
+1941-12-12,18:00,16:30,第四十一聯隊,J_41INF,「ジツトラ」道路東側,Jitra (east of road),jitra (approx: Jitra),6.26400,100.42500,attack,Night attack planned E of road; enemy fled during preparation,0802,high
+1941-12-12,18:00,16:30,第十一聯隊,J_11INF,「ジツトラ」道路西側,Jitra (west of road),jitra (approx: Jitra),6.26400,100.42500,attack,Night attack planned W of road; enemy fled,0802,high
+1941-12-12,,,佗美支隊,J_23BDE,「コタバル」,Kota Bharu,kota_bharu,6.13000,102.24000,advance,Takumi Det sets out from Kota Bharu towards Kuala Krai,0825,high
+1941-12-13,05:00,03:30,佗美支隊,J_23BDE,「タナメラー」飛行場,Tanah Merah airfield,tanah_merah (approx: Tanah Merah),5.81000,102.15000,occupy,Takes Tanah Merah airfield,0825,high
+1941-12-13,09:00,07:30,步兵第十一聯隊主力,J_11INF,「ケパラバダス」,Kepala Batas,kepala_batas,6.21000,100.38500,occupy,11th Inf main body takes Kepala Batas (day 6),0803,high
+1941-12-13,10:30,09:00,先遣隊,J_5DIV,「アロールスター」,Alor Star,alor_star,6.11833,100.36944,occupy,Advance guard takes Alor Star,0803,high
+1941-12-14,evening,,前衞ノ一部,J_5DIV,「グルン」附近,Gurun,gurun,5.82020,100.47732,attack,Part of advance guard meets enemy with several guns near Gurun,0803,high
+1941-12-14,night,,正木支隊（近步四）,J_MASAKI,「ヤラー」,Yala,yala,6.54000,101.28000,advance,Masaki Det (4th Gds Inf) leaves Yala for Betong,0805,high
+1941-12-15,10:30,09:00,安藤支隊（先頭）,J_42INF,國境,Thai-Malay frontier (Betong road),betong (approx: Betong),5.77300,101.07100,cross,Head of Ando Det crosses frontier (day 8),0801,high
+1941-12-15,12:00,10:30,前衞主力,J_5DIV,「グルン」,Gurun,gurun,5.82020,100.47732,occupy,Advance guard main body breaks into Gurun and clears it,0803,high
+1941-12-15,,,佗美支隊ノ一部,J_23BDE,「クアラベスト」飛行場,Gong Kedah / Kuala Besut airfield,"gong_kedah? (gazetteer lat/lon 6.19,100.385 is in west Kedah, not Gong Kedah in Kelantan/Trengganu; coords left blank)",,,occupy,Part takes 'Kuala Besut' airfield (date not stated; 12-19 Dec),0825,low
+1941-12-16,,,軍戰鬪司令所,J_ARMYHQ,「アロルスター」,Alor Star,alor_star,6.11833,100.36944,advance,Army battle HQ moves to Alor Star (day 9),0806,high
+1941-12-17,01:00,23:30 (prev day),正木支隊（先頭）,J_MASAKI,「ベトン」,Betong,betong,5.77300,101.07100,advance,Head of Masaki Det reaches Betong,0806,high
+1941-12-17,,,河村部隊（步兵第四十一聯隊）,J_41INF,「スンゲパタニ」,Sungei Patani,sungei_patani,5.65000,100.50000,occupy,Kawamura unit (41 Inf) takes Sungei Patani unopposed; Muda bridge south destroyed (day 10),0803,high
+1941-12-17,,,近衞工兵聯隊、輜重兵聯隊、師團衞生隊主力,J_GDSENG,「ハヂヤイ」驛,Hat Yai station,hat_yai (approx: Hat Yai),7.00860,100.47470,assemble,"Guards engineers, transport, medical move forward to Hat Yai under Masaki from 17th",0805,med
+1941-12-18,11:00,09:30,正木支隊,J_MASAKI,「クロー」,Kroh,kroh,5.71200,100.99300,advance,Masaki Det reaches Kroh,0806,high
+1941-12-18,,,師團主力（第十一聯隊）,J_11INF,「クリム」,Kulim,kulim,5.37200,100.55200,occupy,Division main body with 11th Inf enters Kulim via Ketil-Nibong Tebal road,0803,high
+1941-12-18,,,佗美支隊ノ一部,J_23BDE,「トレンガヌ」,Kuala Trengganu,kuala_trengganu,5.32917,103.13611,occupy,Part sent ahead takes Trengganu (day 11),0825,high
+1941-12-19,13:30,12:00,「ペナン」支隊（III/41i（二中缺））,J_PENANGDET,「ブツテルウオース」,Butterworth,butterworth,5.39417,100.36639,occupy,"Penang Det crosses Muda night 18/19, takes Butterworth",0805,high
+1941-12-19,16:30,15:00,「ペナン」支隊,J_PENANGDET,「ジヨウジタウン」,Georgetown (Penang),penang (approx: Penang),5.41400,100.32900,land,Lands at Georgetown; Penang taken without bloodshed,0805,high
+1941-12-19,21:30,20:00,佗美支隊,J_23BDE,「クワラクライ」,Kuala Krai,kuala_krai,5.53333,102.20000,occupy,Breaks into and takes Kuala Krai (day 12),0825,high
+1941-12-19,,,河村部隊（步兵第四十一聯隊主力）,J_41INF,「クリム」,Kulim,kulim,5.37200,100.55200,advance,41 Inf main body reaches Kulim,0803,high
+1941-12-19,,,安藤支隊,J_42INF,「レンゴン」附近,Lenggong,lenggong,5.06791,100.97233,attack,Ando Det destroys enemy with 7-8 guns near Lenggong (day 12),0804,high
+1941-12-19,,,正木支隊,J_MASAKI,「ケチル」,Kuala Ketil,kuala_ketil,5.60000,100.65000,advance,Masaki Det reaches Ketil (day 12); concentrates there,0806,high
+1941-12-20,morning,,師團主力,J_5DIV,「ケチル」→「セラマ」,Kuala Ketil towards Selama,kuala_ketil (approx: Kuala Ketil),5.60000,100.65000,advance,5th Div main body sets off for Selama after Ketil bridge repaired,0804,high
+1941-12-21,,,先頭（II/11i）,J_5DIV,「クリアン」河、「セラマ」橋梁南方,Krian River south of Selama bridge,selama (approx: Selama),5.21500,100.69700,cross,"II/11 crosses the Krian in folding boats, gets south of Selama bridge",0804,high
+1941-12-23,08:00,06:30,先遣中隊,J_5DIV,「タイピン」,Taiping,taiping,4.85000,100.74000,occupy,Advance company takes Taiping (day 16); main body concentrates there,0804,high
+1941-12-23,19:20,17:50,近衞師團長,J_IGD,「アロルスター」,Alor Star,alor_star,6.11833,100.36944,advance,Guards Div commander reaches Army battle HQ at Alor Star,0805,high
+1941-12-23,,,佗美支隊先遣隊（步兵一大隊）,J_23BDE,「トレンガヌ」,Kuala Trengganu,kuala_trengganu,5.32917,103.13611,advance,Advance bn leaves Trengganu for Kemaman/Kuantan (day 16),0825-0826,high
+1941-12-24,,,安藤支隊,J_42INF,「クワラカンサル」,Kuala Kangsar,kuala_kangsar,4.76667,100.93333,occupy,Ando Det enters Kuala Kangsar (day 17); bridges blown 23rd,0804,high
+1941-12-24,,,一ケ大隊（第五師團）,J_5DIV,「ブランヂヤ」,Blanja,blanja,4.50800,100.90800,advance,5th Div sends one battalion ahead to Blanja (date approximate),0804,low
+1941-12-24,,,第五師團主力,J_5DIV,「タイピン」,Taiping,taiping,4.85000,100.74000,assemble,Main body concentrated at Taiping preparing Perak crossing (date approximate),0804,med
+1941-12-24,evening,,安藤支隊,J_42INF,「ブランヂヤ」,Blanja,blanja,4.50800,100.90800,occupy,Ando Det enters Blanja; pontoon bridge destroyed same day,0804,high
+1941-12-25,,,戰車團（1K 6K 及步一中）,J_3TKGP,「クラウ」河,Kurau River (Bandar Bharu road),,,,hold,Tank group held up at destroyed Kurau bridge; under Army command from 25th,0804,med
+1941-12-25,,,軍戰鬪司令所,J_ARMYHQ,「タイピン」,Taiping,taiping,4.85000,100.74000,advance,Army battle HQ moves to Taiping (day 18),0806,high
+1941-12-25,,,先遣大隊（第五師團）,J_5DIV,「ブランヂヤ」橋附近,Blanja,blanja,4.50800,100.90800,hold,5th Div advance battalion at Blanja bridge from 25th,0809,high
+1941-12-26,09:40,08:10,正木部隊（4Gi）先頭,J_4GDS,「ペラク」河,Perak River (Kuala Kangsar),kuala_kangsar (approx: Kuala Kangsar),4.76667,100.93333,cross,Head of Masaki unit (4 Gds Inf) crosses the Perak,0810,high
+1941-12-26,20:00,18:30,先遣大隊,J_5DIV,「ペラク」河（「ブランヂヤ」）,Perak River at Blanja,blanja (approx: Blanja),4.50800,100.90800,cross,"Advance battalion crosses the Perak, drives off enemy at the crossing (day 19)",0809,high
+1941-12-26,,,近衞師團,J_IGD,「ペラク」河（「クワラカンサル」方面）,Perak River near Kuala Kangsar,kuala_kangsar (approx: Kuala Kangsar),4.76667,100.93333,cross,Guards cross the Perak,0809,high
+1941-12-27,08:00,06:30,先遣大隊,J_5DIV,東部「ブランヂヤ」,East Blanja,blanja (approx: Blanja),4.50800,100.90800,occupy,Advance battalion reaches East Blanja (day 20); main body begins crossing,0809,high
+1941-12-27,,,佗美支隊先遣隊,J_23BDE,「クワンタン」北方地區,Kuantan (north of),kuantan (approx: Kuantan),3.81000,103.33000,advance,"Reaches area N of Kuantan, prepares attack",0826,high
+1941-12-28,,,近衞師團,J_IGD,「イポー」,Ipoh,ipoh,4.59700,101.09000,occupy,Guards break into Ipoh,0809,high
+1941-12-28,,,第五師團主力,J_5DIV,「ゴペン」,Gopeng,gopeng,4.47170,101.16540,occupy,5th Div main body breaks into Gopeng (day 21),0809,high
+1941-12-28,,,近衞師團（正木部隊）,J_MASAKI,「イポー」,Ipoh,ipoh,4.59700,101.09000,occupy,"Guards break into Ipoh (day 21); clear area, prepare airfield",0810,high
+1941-12-28,,,木庭支隊（55i主力）,J_55INF,「コタバル」,Kota Bharu,kota_bharu,6.13000,102.24000,land,Koba Det (55 Inf main body) lands at Kota Bharu (day 21),0826,high
+1941-12-29,,,佗美支隊,J_23BDE,「クワンタン」,Kuantan,kuantan,3.81000,103.33000,attack,Commits strength step by step against enemy left flank and rear (day 22),0826,high
+1941-12-31,,,第五師團,J_5DIV,「カンパル」北側地區,Kampar (north of),kampar (approx: Kampar),4.31278,101.15325,attack,5th Div meets stubborn enemy with superior artillery north of Kampar,0809,high
+1941-12-31,early,,佗美支隊,J_23BDE,「クワンタン」,Kuantan,kuantan,3.81000,103.33000,occupy,Takes Kuantan,0826,high
+1941-12-31,night,,海上機動部隊（渡邊大佐第十一聯隊基幹）,J_11INF,「ルムト」,Lumut,lumut,4.23300,100.63300,advance,Watanabe seaborne force (11 Inf) leaves Lumut in ~60 craft,0809,high
+1942-01-01,,,第五師團,J_5DIV,「カンパル」北側地區,Kampar (north of),kampar (approx: Kampar),4.31278,101.15325,attack,New Year (day 25) in heavy fighting at Kampar,0809,high
+1942-01-01,,,渡邊支隊,J_11INF,「ベルナム」河口,Bernam River mouth,hutan_melintang (approx: Hutan Melintang),3.88000,100.93000,land,"Reaches Bernam mouth; hampered by aircraft, lands at Merintan to wait",0809,high
+1942-01-01,,,渡邊支隊,J_11INF,「メリンタン」,Hutan Melintang,hutan_melintang,3.88000,100.93000,land,Lands and waits at Merintan,0809,high
+1942-01-01,,,河村部隊（第一線）,J_9BDE,「カンパル」,Kampar,kampar,4.31278,101.15325,attack,Kawamura unit (front line) reinforced with a tank company,0809,med
+1942-01-01,,,吉田支隊（III/4Gi）,J_III_4GDS,「イポー」,Ipoh,ipoh,4.59700,101.09000,advance,Yoshida Det (III/4 Gds) leaves Ipoh down the Kinta River,0811,high
+1942-01-02,,,渡邊支隊,J_11INF,「テロクアンソン」,Telok Anson,telok_anson,4.02500,101.02000,occupy,Watanabe Det reaches Telok Anson; takes Yoshida Det under command,0809,high
+1942-01-02,before dawn,,近衞師團吉田支隊,J_III_4GDS,「テロクアンソン」,Telok Anson,telok_anson,4.02500,101.02000,occupy,Guards Yoshida Det already at Telok Anson before dawn,0809,high
+1942-01-02,before dawn,,吉田支隊（III/4Gi）,J_III_4GDS,「テロクアンソン」,Telok Anson,telok_anson,4.02500,101.02000,land,Surprise landing at Telok Anson,0811,high
+1942-01-02,night,,步兵第四十二聯隊（安藤部隊）,J_42INF,「カンパル」,Kampar,kampar,4.31278,101.15325,occupy,42 Inf pursues as enemy withdraws night of 2nd (day 26); takes Kampar at midnight with tanks,0810,high
+1942-01-03,21:30,20:00,那須部隊（56i）,J_56INF,「クワンタン」飛行場,Kuantan airfield,kuantan (approx: Kuantan),3.81000,103.33000,occupy,Nasu unit (56 Inf) destroys enemy by night attack; airfield completely taken,0826,high
+1942-01-03,,,步兵第四十二聯隊,J_42INF,「タパー」,Tapah,tapah,4.19700,101.26200,pursue,42 Inf breaks successive stand at Tapah (date not stated; between 3rd and 5th),0810,low
+1942-01-04,,,步兵第四十二聯隊,J_42INF,「スンカイ」,Sungkai,sungkai,3.99500,101.31000,pursue,42 Inf breaks successive stand at Sungkai (date not stated; between 3rd and 5th),0810,low
+1942-01-04,,,吉田支隊（III/4Gi）,J_III_4GDS,「スンカイ」,Sungkai,sungkai,3.99500,101.31000,attack,Yoshida Det (under Watanabe) breaks into Sungkai (day 28),0811,high
+1942-01-05,10:00,08:30,步兵第四十二聯隊,J_42INF,「トロラク」西北方,Trolak (north-west of),trolak (approx: Trolak),3.89500,101.38300,attack,42 Inf breaks through enemy with several guns NW of Trolak (day 29),0810,high
+1942-01-05,,,軍戰鬪司令所,J_ARMYHQ,「イポー」,Ipoh,ipoh,4.59700,101.09000,advance,Army battle HQ to Ipoh,0812,high
+1942-01-05,,,木庭支隊,J_55INF,「クワンタン」,Kuantan,kuantan,3.81000,103.33000,assemble,Koba Det concentrates at Kuantan in early January under Takumi (date approx.),0826,low
+1942-01-06,,,吉田支隊（III/4Gi）,J_III_4GDS,「スンカイ」,Sungkai,sungkai,3.99500,101.31000,hold,Returns to parent unit (location not stated),0811,low
+1942-01-06,,,第五師團,J_5DIV,「トロラク」附近隘路,Trolak defile,trolak (approx: Trolak),3.89500,101.38300,attack,5th Div attacking stubborn enemy in Trolak defile,0811,high
+1942-01-07,03:00,01:30,國司支隊（4Gi「III缺」）,J_4GDS,「イポー」,Ipoh,ipoh,4.59700,101.09000,advance,Kunishi Det (4 Gds Inf less III) leaves Ipoh by Bidor-Sabak-Selangor road,0811,high
+1942-01-07,13:30,12:00,配屬戰車部隊（第四十二聯隊）,J_42INF,「スリム」橋梁,Slim River road bridge,slim_river_bridge (approx: Slim River bridge),3.85080,101.48000,occupy,"Attached tank unit drives alone through enemy position to Slim, takes bridge",0810,high
+1942-01-07,before dawn,,步兵第四十二聯隊,J_42INF,「ゴム」林內陣地（「トロラク」）,"Trolak (rubber, wired lines)",trolak (approx: Trolak),3.89500,101.38300,attack,42 Inf storms and destroys enemy in several wired lines in rubber (day 31),0810,high
+1942-01-07,evening,,步兵第四十二聯隊,J_42INF,「スリムリバー」,Slim River,g_the_slim_river,3.84430,101.42810,assemble,42 Inf concentrates at Slim River,0810,high
+1942-01-08,,,第十一聯隊,J_11INF,「タンジヨンマリム」,Tanjong Malim,tanjong_malim,3.68600,101.52000,pursue,"11 Inf brushes aside resistance at Tanjong Malim (date not stated, 8-11 Jan)",0810,low
+1942-01-09,15:30,14:00,伊藤大隊（二中缺）,J_II_4GDS,「セランゴール」,Kuala Selangor,kuala_selangor,3.34000,101.25200,advance,Ito Bn (less 2 coys) sails from Selangor as seaborne force,0812,high
+1942-01-09,,,國司支隊,J_4GDS,「セランゴール」,Kuala Selangor,kuala_selangor,3.34000,101.25200,occupy,Kunishi Det takes Selangor (day 33); heavy weapons arrive by sea from Merintan,0812,high
+1942-01-10,17:30,16:00,伊藤大隊,J_II_4GDS,「モリブ」附近,Morib,morib,2.75300,101.44300,land,Ito Bn lands unopposed near Morib (day 34),0812,high
+1942-01-10,,,第十一聯隊,J_11INF,「セレンダー」,Serendah,serendah,3.37300,101.61000,pursue,"11 Inf brushes aside resistance near Serendah (date not stated, 8-11 Jan)",0810,low
+1942-01-11,12:00,10:30,國司支隊主力,J_4GDS,「クラン」,Klang,klang,3.04400,101.44600,occupy,"Kunishi main body defeats enemy with guns and tanks, takes Klang (day 35)",0812,high
+1942-01-11,20:00,18:30,第十一聯隊（第五師團）,J_11INF,「クワラランプール」,Kuala Lumpur,kuala_lumpur,3.14800,101.69500,occupy,"11 Inf (having cleared Tanjong Malim, Serendah, Rawang) enters KL unopposed (day 35)",0810,high
+1942-01-11,21:00,19:30,伊藤大隊,J_II_4GDS,「カヂヤン」,Kajang,kajang,2.99300,101.78900,occupy,Ito Bn takes Kajang,0812,high
+1942-01-11,,,第十一聯隊,J_11INF,「ラワン」,Rawang,rawang,3.32200,101.57700,pursue,"11 Inf brushes aside resistance near Rawang (date not stated, 8-11 Jan)",0810,low
+1942-01-11,,,木庭支隊,J_55INF,「クワンタン」,Kuantan,kuantan,3.81000,103.33000,advance,"Leaves Kuantan for Endau (printed 11th, after '18th 15:00')",0826,med
+1942-01-12,,,國司追擊隊ノ一部（岡大隊）,,「ポートスエツテンハム」,Port Swettenham,port_swettenham,3.00000,101.39200,advance,Oka Bn (4 Gds) sails from Port Swettenham for Port Dickson,0816,high
+1942-01-12,,,岩畔追擊隊（5Gi）,J_5GDS,「ラワン」以南／「セパン」河,Sepang River (line),sepang (approx: Sepang),2.69000,101.74500,pursue,"Iwaguro pursuit unit (5 Gds) passes 5 Div S of Rawang, pursues via Dengkil to Sepang river line (date approx.)",0816,low
+1942-01-12,early,,軍戰鬪司令所,J_ARMYHQ,「クワラランプール」,Kuala Lumpur,kuala_lumpur,3.14800,101.69500,advance,Army battle HQ to KL,0812,high
+1942-01-13,05:30,04:00,岡大隊,,「ポートデイクソン」,Port Dickson,port_dickson,2.52200,101.79600,land,Oka Bn lands at Port Dickson,0816,high
+1942-01-13,15:00,13:30,國司追擊隊主力（4Gi）,J_4GDS,「ポートデイクソン」,Port Dickson,port_dickson,2.52200,101.79600,advance,Kunishi main body passes Port Dickson by coast road,0816,high
+1942-01-14,10:00,08:30,先遣隊（II/42i）,J_42INF,（本道）,trunk road towards Gemas,,,,pursue,5 Div advance guard II/42 sent forward; placed under Mukaide,0817,med
+1942-01-14,,,國司追擊隊（4Gi）,J_4GDS,「マラツカ」,Malacca,malacca,2.19600,102.24800,occupy,Kunishi pursuit unit reaches Malacca unopposed (day 38); Oka Bn joins,0816,high
+1942-01-14,,,向田支隊（戰車第一聯隊）,J_MUKAIDE,「タムピン」,Tampin,tampin,2.47800,102.23500,advance,Mukaide Det (1 Tk Regt) enters Tampin unopposed (day 38),0817,high
+1942-01-14,evening,,向田支隊,J_MUKAIDE,「ゲマス」西方地區,Gemas (west of),gemas (approx: Gemas),2.58000,102.60000,attack,Meets stubborn enemy with guns W of Gemas; attacks,0817,high
+1942-01-15,,,岡大隊,,「マラツカ」,Malacca,malacca,2.19600,102.24800,advance,Oka Bn leaves Malacca by sea for area south of Batu Pahat,0816,high
+1942-01-15,,,岩畔追擊隊,J_5GDS,「マチー」東南地區（「ムアール」河）,"Muar River (NE bank, near 'Machi'[?])",sungei_muar (approx: Muar River),2.07000,102.59000,attack,Destroys ~600 enemy; prepares Muar crossing by nightfall,0817,med
+1942-01-15,night,,河村部隊,J_9BDE,「ゲマス」西方,Gemas (west of),gemas (approx: Gemas),2.58000,102.60000,advance,Kawamura unit hurried forward to command Mukaide Det and II/42,0817,high
+1942-01-16,03:00,01:30,大柿大隊（岩畔追擊隊）,,「ムアル」河,Muar River,muar (approx: Muar),2.04500,102.56800,cross,Ogaki Bn (5 Gds) crosses the Muar; defeats strong mechanised enemy (day 40),0818,high
+1942-01-16,22:00,20:30,河村部隊,J_9BDE,「ゲマス」,Gemas,gemas,2.58000,102.60000,occupy,Kawamura unit takes Gemas with inf-tank-arty cooperation (day 40),0817,high
+1942-01-16,evening,,國司追擊隊,J_4GDS,「ムアール」,Muar,muar,2.04500,102.56800,cross,Kunishi pursuit unit crosses and clears Muar,0818,high
+1942-01-17,,,河村部隊,J_9BDE,「ゲマス」河右岸地區,Gemas River (right bank),gemas (approx: Gemas),2.58000,102.60000,attack,Continues attacking stubborn enemy (27 Aus Bde) on right bank of Gemas River,0817,med
+1942-01-18,,,杉浦部隊,J_21BDE,「カンポンスンゲイドア」—「タンカク」—「セガマト」道,Tangkak-Segamat road,,,,advance,Newly arrived Sugiura unit (21 Bde) sent along Kg Sungei Dua[?]-Tangkak-Segamat road to cut retreat,0817,med
+1942-01-18,early,,伊藤大隊（國司追擊隊前衞）,J_II_4GDS,「バクリ」附近,Bakri,bakri,2.01300,102.68000,attack,Ito Bn meets enemy with several guns near Bakri (day 42),0818,high
+1942-01-18,evening,,大柿大隊,,「バクリ」東方（敵背後）,"Bakri (east of, road block)",bakri (approx: Bakri),2.01300,102.68000,attack,"Ogaki Bn breaks enemy left wing, infiltrates and cuts retreat; holds 2 days vs 7 counter-attacks",0818,high
+1942-01-19,10:30,09:00,第五師團,J_5DIV,「バツアナム」,Batu Anam,batu_anam,2.58000,102.70600,occupy,5 Div takes Batu Anam (day 43),0817,high
+1942-01-19,,,軍戰鬪司令所,J_ARMYHQ,「ゲマス」,Gemas,gemas,2.58000,102.60000,advance,Army battle HQ moves KL to Gemas,0820,high
+1942-01-19,,,木庭支隊,J_55INF,「エンドウ」附近,Endau,endau,2.65000,103.62000,occupy,Breaks ~300 enemy and takes area near Endau,0826,high
+1942-01-19,morning,,伊藤大隊,J_II_4GDS,「バクリ」,Bakri,bakri,2.01300,102.68000,attack,Ito Bn presses enemy left flank and rear,0818,high
+1942-01-19,night,,岩畔追擊隊主力＋北部隊（戰車第六聯隊）輕戰車一ケ中隊,J_6TK,「バクリ」主陣地,Bakri,bakri,2.01300,102.68000,attack,Night attack on main position led by light tank coy; enemy routed E towards Parit Sulong,0818,high
+1942-01-20,11:30,10:00,第五師團,J_5DIV,「セガマト」,Segamat,segamat,2.50840,102.81240,occupy,5 Div takes Segamat (day 44); front line relieved by Harada unit (21 Inf),0819,high
+1942-01-20,12:00,10:30,木庭支隊主力,J_55INF,「エンドウ」河,Endau River,endau (approx: Endau),2.65000,103.62000,cross,"Crosses Endau River, sets off for Mersing (day 44)",0826-0827,high
+1942-01-20,16:00,14:30,吉田大隊（III/4Gi）,J_III_4GDS,「パリツトスロン」橋梁,Parit Sulong bridge,parit_sulong (approx: Parit Sulong),1.97500,102.88400,occupy,Yoshida Bn secures Parit Sulong bridge (day 44),0818,high
+1942-01-20,before dawn,,山本大隊（I/5Gi）,,「ペランドツク」附近,Bukit Pelandok,bukit_pelandok,1.94000,102.91300,occupy,Yamamoto Bn seizes enemy position near Pelandok after detour; cuts off Bakri enemy,0818-0819,high
+1942-01-21,,,吉田、山本、兒島ノ三大隊,J_III_4GDS,「パリツトスロン」,Parit Sulong,parit_sulong,1.97500,102.88400,attack,Three battalions encircle enemy trying to break out; heavy fire from main road (day 45),0819,high
+1942-01-22,12:00,10:30,河村部隊（9iB）,J_9BDE,「ラビス」北方約五粁→「ベコツク」,Labis (5 km behind Sugiura),labis (approx: Labis),2.39300,103.03600,advance,Kawamura unit (9 Bde) switched from Labis road to railway from Bekok towards Kulai,0819,high
+1942-01-22,,,近衞師團（吉田、山本、兒島大隊）,J_III_4GDS,「パリツトスロン」,Parit Sulong,parit_sulong,1.97500,102.88400,attack,Enemy (45 Ind Bde) surrounded and destroyed at Parit Sulong,0819,high
+1942-01-22,,,杉浦部隊（21iB）原田部隊（21i）,J_21INF,「ラビス」,Labis,labis,2.39300,103.03600,occupy,Sugiura unit takes Labis (date: on or before 22nd noon),0819,med
+1942-01-22,,,佐伯支隊,J_SAEKI,「クルアン」—「メルシン」道,Kluang-Mersing road,,,,advance,Saeki Det ordered along Kluang-Mersing road towards Mersing,0821,med
+1942-01-23,12:00,10:30,近衞師團主力,J_IGD,「バツパハト」,Batu Pahat,batu_pahat,1.83200,102.94500,attack,Guards main body begins attack on Batu Pahat; part faces Yong Peng (day 47),0820,high
+1942-01-23,,,河村部隊,J_9BDE,「パロー」附近,Paloh,paloh,2.20000,103.22000,attack,Destroys enemy of unknown strength with armoured cars near Paloh (date between 22nd and 24th),0819,low
+1942-01-24,08:30,07:00,原田部隊（21i）,J_21INF,「ヨンペン」,Yong Peng,yong_peng,2.01000,103.06000,occupy,Sugiura/Harada unit takes Yong Peng after breaking resistance between Labis and Yong Peng (day 48),0819,high
+1942-01-24,16:20,14:50,河村部隊,J_9BDE,「ニヨー」,Niyor,"niyor (gazetteer lon 103.75 looks wrong: Niyor is just N of Kluang, c.103.3)",2.18000,103.75000,advance,Kawamura unit reaches Niyor; clears enemy to its south,0819,high
+1942-01-24,,,木庭支隊,J_55INF,「メルシン」西北側,Mersing (north-west),mersing (approx: Mersing),2.43000,103.84000,advance,Reaches NW side of Mersing,0827,high
+1942-01-24,before dawn,,近衞師團主力（4Gi）,J_4GDS,「バツパハト」東北,Batu Pahat (north-east of),batu_pahat (approx: Batu Pahat),1.83200,102.94500,attack,4 Gds attacks Batu Pahat from NE; 2 coys under regt cdr from N,0820-0821,high
+1942-01-25,12:00,10:30,4Gi各一部,J_4GDS,「バツパハト」,Batu Pahat,batu_pahat,1.83200,102.94500,attack,Parts break into Batu Pahat,0821,high
+1942-01-25,19:00,17:30,河村部隊ノ一部,J_9BDE,「クルアン」飛行場,Kluang airfield,kluang (approx: Kluang),2.03000,103.32000,advance,Part of Kawamura unit reaches Kluang airfield; then takes Hill 220 (2 km NW of Kluang),0819,high
+1942-01-25,23:15,21:45,河村部隊主力,J_9BDE,「クルアン」,Kluang,kluang,2.03000,103.32000,occupy,Main body goes round E and S of Kluang and takes it,0819,high
+1942-01-25,,,第五師團第一線,J_5DIV,「アエルヒタム」—「クルアン」ノ線,Ayer Hitam,ayer_hitam,1.91700,103.19200,advance,Division front line reaches Ayer Hitam-Kluang line (day 49),0820,med
+1942-01-25,,,岩畔追擊隊,J_5GDS,「スリガデン」→「センガラン」,Senggarang,senggarang,1.74800,103.07100,attack,"Iwaguro unit comes S from Sri Gading to coast road at Senggarang, pincer with 4 Gds",0821,high
+1942-01-25,evening,,近衞師團（4Gi）,J_4GDS,「バツパハト」,Batu Pahat,batu_pahat,1.83200,102.94500,occupy,Batu Pahat taken,0821,high
+1942-01-26,10:30,09:00,第五師團主力,J_5DIV,「メンキボール」南方（「レンガム」北方）,"Mengkibol (south of), Kluang-Rengam road",mengkibol (approx: Mengkibol) (gazetteer coords = Kluang),2.03000,103.32000,attack,Main body attacks 700-800 enemy with several guns in ~4 lines,0820,med
+1942-01-26,,,木庭支隊,J_55INF,「メルシン」,Mersing,mersing,2.43000,103.84000,occupy,Enters Mersing (printed '16th'; probably 26th),0827,low
+1942-01-26,evening,,杉浦部隊（21iB）,J_21BDE,道標49東方及東北方高地,"Milestone 49 (Johore), heights E and NE",,,,hold,"Sugiura unit on crest of heights E/NE of MS 49, under attack from enemy 300 m ahead",0820,high
+1942-01-26,evening,,岩畔追擊隊,J_5GDS,「センガラン」附近,Senggarang,senggarang,1.74800,103.07100,attack,"Encircled enemy (53 Bde, 6/15 Bde) abandons vehicles and scatters",0821,high
+1942-01-27,16:15,14:45,第五師團主力,J_5DIV,「レンガム」,Rengam,rengam,1.88000,103.39000,occupy,Takes Rengam (day 51),0820,high
+1942-01-27,21:30,20:00,杉浦部隊先頭（原田部隊）,J_21INF,「シンパンレンガム」,Simpang Renggam,,,,occupy,"Head breaks in at 16:00, takes Simpang Renggam after close fighting",0820,high
+1942-01-27,before dawn,,原田部隊,J_21INF,道標49東方高地,Milestone 49 (Johore),,,,attack,Harada unit drives off enemy in front,0820,high
+1942-01-27,evening,,岩畔縱隊,J_5GDS,「ベヌト」,Benut,benut,1.63800,103.26200,advance,Iwaguro column reaches Benut,0821,high
+1942-01-27,night,,木庭支隊,J_55INF,「ゼマラン」北方六粁,Jemaluang (6 km north),jemaluang (approx: Jemaluang),2.28333,103.86667,attack,Breaks stubborn enemy 6 km N of Jemaluang,0827,high
+1942-01-28,17:30,16:00,佐伯支隊（先頭）,J_SAEKI,「ゼマラン」三叉路,Jemaluang (road junction),jemaluang (approx: Jemaluang),2.28333,103.86667,advance,Head enters Jemaluang junction (printed day 51),0821,high
+1942-01-28,19:00,17:30,佐伯支隊,J_SAEKI,「ゼマラン」北方三粁,Jemaluang (3 km north),jemaluang (approx: Jemaluang),2.28333,103.86667,advance,Joins hands with Koba Det coming south,0821,high
+1942-01-28,,,軍戰鬪司令所,J_ARMYHQ,「クルアン」,Kluang,kluang,2.03000,103.32000,advance,Army battle HQ to Kluang,0820,high
+1942-01-29,11:00,09:30,岩畔縱隊,J_5GDS,「カンポンアピアピ」,Kampong Api Api,,,,advance,Reaches Kampong Api Api,0821,high
+1942-01-29,,,第五師團,J_5DIV,「セデナク」附近,Sedenak,sedenak,1.66000,103.59000,attack,Breaks part of enemy near Sedenak (date between 28th and 30th),0823,low
+1942-01-29,,,佗美支隊,J_23BDE,「クルアン」,Kluang,kluang,2.03000,103.32000,assemble,"Takumi Det (via Maran, Mentakab, KL on foot) rejoins parent unit at Kluang",0826,high
+1942-01-30,03:00,01:30,岩畔縱隊,J_5GDS,「ポンチヤンベサー」河,Pontian Besar river,pontian_besar (approx: Pontian Besar),1.48000,103.35000,cross,"Crosses Pontian Besar river, advances towards reservoir",0821,high
+1942-01-30,,,長沼縱隊（戰車第十四聯隊）北山部隊,J_14TK,「ポンチヤンケチル」,Pontian Kechil,pontian_kechil,1.48500,103.39000,occupy,Naganuma column (14 Tk Regt) with Kitayama unit takes Pontian Kechil,0821,high
+1942-01-30,evening,,第五師團（杉浦部隊、河村部隊）,J_21BDE,「クライ」,Kulai,kulai,1.66667,103.60000,advance,"5 Div breaks enemy near Sedenak, reaches Kulai (day 54)",0823,high
+1942-01-31,,,第五師團主力,J_5DIV,「スクダイ」,Skudai,skudai,1.53333,103.66667,advance,Main body passes Skudai unopposed,0823,high
+1942-01-31,,,第十八師團主力,J_18DIV,「クルアン」附近,Kluang,kluang,2.03000,103.32000,assemble,18 Div main body (landed Singora late Jan) concentrates near Kluang (day 55); takes over Takumi and Koba Dets,0824,high
+1942-01-31,evening,,岩畔縱隊,J_5GDS,「スクダイ」,Skudai,skudai,1.53333,103.66667,advance,Reaches Skudai,0821,high
+1942-02-01,18:00,16:30,第五師團主力,J_5DIV,哩標十一東北側,Milestone 11 (Johore Bahru road),,,,assemble,Reaches NE side of MS 11; prepares next operations,0823,high
+1942-02-01,,,第五師團,J_5DIV,「ジエロツク」「ゴム」林,Jelok[?] rubber estate,,,,occupy,"Captures and disarms ~1,500 stragglers (22 Bde, 9 Ind Div)",0823,med
+1942-02-01,,,木庭支隊,J_55INF,「クルアン」,Kluang,kluang,2.03000,103.32000,assemble,Rejoins parent unit at Kluang,0827,high
+1942-02-02,,,近衞師團,J_IGD,「スクダイ」西北,Skudai (north-west),skudai (approx: Skudai),1.53333,103.66667,assemble,"Guards break enemy near reservoir, reach NW of Skudai (day 57)",0823,high
+1942-02-02,,,第十八師團,J_18DIV,「スクダイ」西北,Skudai (north-west),skudai (approx: Skudai),1.53333,103.66667,advance,18 Div moves up NW of Skudai,0824,high
+1942-02-04,,,軍戰鬪司令所,J_ARMYHQ,「スクダイ」西北側一、〇〇〇米,Skudai (1 km NW),skudai (approx: Skudai),1.53333,103.66667,advance,Army battle HQ from Kluang,0823,high
