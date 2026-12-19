@@ -1,0 +1,149 @@
+layer,class,name,value,px,py,conf,note
+milestones,ms_perak,MS 54,54,3441,1861,h,red numeral 54 with tick on the trunk road S of Sungkai
+milestones,ms_perak,MS 55,55,3788,2257,h,
+milestones,ms_fmsr,railway milepost 161,161,3374,1900,m,black numeral beside the railway; position = nearest point on the line
+points,spot_height,,162.4,3376,1654,m,Sungkai; '162·4' with dot (bench-mark style height)
+points,trig,Ct Sungkai,168,3485,1771,h,triangle 168
+points,spot_height,,128.41,3502,2014,m,'128·41' beside the trunk road
+points,place,Sungkai,town,3316,1629,h,town; PTO PS CH RH Sch
+points,place,Kg Kelumpang,kampong,3774,1914,m,label position
+points,place,Kg Buloh Telor,kampong,3888,1807,m,label position
+points,place,Kg Lempong,kampong,3645,2214,m,label position
+points,place,MAMBANG ESTATE,estate,3031,2029,m,label position
+points,place,Kg Gimbol,kampong,3059,2257,m,label position
+points,place,Kg Ct Sliman,kampong,3402,2329,m,label position
+points,building,Hospital,hosp,3888,2157,m,label 'Hospital'
+bridges,road,Sungkai south bridge (S Sungkai),,3452,2003,m,trunk road crosses S Sungkai just S of MS 54; JACAR: blown before 6 Jan (12 h delay to the tanks); no type letters legible
+bridges,rail,Sungkai railway bridge (S Sungkai),,3416,2029,m,railway crosses S Sungkai beside the road bridge
+milestones,ms_perak,MS 56,56,4000,2783,h,
+milestones,ms_perak,MS 57,57,4229,3259,h,numeral W of the road
+milestones,ms_perak,MS 58,58,4481,3791,h,
+milestones,ms_perak,MS 59,59,4677,4219,h,JACAR: straight road at MS 59 swept by British guns on 6 Jan
+milestones,ms_fmsr,railway milepost 163,163,3860,2965,m,
+milestones,ms_fmsr,railway milepost 164,164,4131,3469,m,
+points,spot_height,,120.23,4003,3077,m,
+points,spot_height,,158.26,4417,3969,m,beside road and railway S of MS 58
+points,spot_height,,465,3760,4005,m,black figure W of the railway
+points,spot_height,,355,4174,4184,m,
+points,place,SUNGKAI CHEMOR ESTATE,estate,4460,3234,m,label position
+points,place,S KLAH ESTATE,estate,3896,3577,m,label position
+milestones,ms_perak,MS 60,60,4962,4782,m,numeral W of the road; an old double-line loop of the road runs just E of the trunk from here to MS 61 (Kirby's disused loops)
+milestones,ms_perak,MS 61,61,5179,5111,h,
+milestones,ms_fmsr,railway milepost 166,166,4693,4518,m,
+milestones,ms_fmsr,railway milepost 167,167,4893,5075,m,
+points,spot_height,,167.27,4650,4739,m,
+points,spot_height,,535,5465,4811,m,
+milestones,ms_perak,MS 62,62,5489,5596,h,
+milestones,ms_perak,MS 63,63,5950,5950,m,numeral NW of Trolak reads 63 (loops filled; could be misread as 62 or 68); spacing from MS 62 = 1 mile confirms 63
+milestones,ms_fmsr,railway milepost 168,168,5289,5524,m,
+milestones,ms_fmsr,railway milepost 169,169,5704,5874,m,
+points,spot_height,,156.14,4995,5428,m,
+points,spot_height,,355,5512,6040,l,figure may be a contour value
+points,spot_height,,109.38,5800,6100,m,
+milestones,ms_perak,MS 64,64,6361,6130,h,black tick and red numeral 64 SE of Trolak
+milestones,ms_fmsr,railway milepost 170,170,6222,6183,m,
+points,place,Trolak,village,6178,6017,h,"buildings N of the road; PTO, PS, HB"
+points,place,TROLAK ESTATE,estate,6256,5706,h,label position
+points,place,SUNGEI CHINOH ESTATE,estate,5978,6389,h,label position (lettering spans the estate)
+points,spot_height,,186.71,6633,5711,m,
+bridges,road,Trolak bridge (S Trolak),,6272,6033,m,"trunk road crosses the stream that runs S through Trolak village, between MS 63 and 64 (Kirby: Trolak bridge MS 63½; demolition failed, 7 Jan); no type letters legible"
+milestones,ms_perak,MS 65,65,6535,6619,h,numeral in a white cemetery clearing (Cemy) E of the road
+milestones,ms_perak,MS 66,66,6502,7093,h,
+milestones,ms_perak,MS 67,67,6535,7383,h,double-line estate road branches E here
+milestones,ms_perak,MS 68,68,6842,7819,h,Kirby Map 16: 5/14 Punjab overrun at MS 68
+milestones,ms_fmsr,railway milepost 171,171,6335,6745,m,
+milestones,ms_fmsr,railway milepost 172,172,6249,7283,m,
+milestones,ms_fmsr,railway milepost 173,173,6535,7690,m,
+points,place,GOOD HEART ESTATE,estate,6692,7176,h,label position
+points,place,SUNGEI CHINOH EST,estate,6099,7598,h,label position (second label of the estate)
+points,spot_height,,115.93,6221,6683,m,
+points,spot_height,,115,6563,6712,m,
+points,spot_height,,475,6078,7373,m,
+points,spot_height,,96.53,6221,7705,m,
+points,spot_height,,205,5835,7726,m,
+points,spot_height,,115,6963,7716,m,
+milestones,ms_perak,MS 69,69,7103,8248,h,
+milestones,ms_perak,MS 70,70,7567,8569,m,red numeral 70 partly under the road casing at Kg Slim (Kirby: Kg Slim MS 70)
+milestones,ms_fmsr,railway milepost 174,174,6917,8176,m,
+milestones,ms_fmsr,railway milepost 175,175,7296,8719,m,
+points,station,Slim River station,station,7231,8619,m,buildings and station on the railway at Slim River (PO PS HB)
+points,place,Slim River,village,7003,8619,h,label; PO PS HB
+points,place,Kg Slim,kampong,7467,8626,h,label beside the trunk road at MS 70
+points,place,SLIM RIVER ESTATE,estate,7467,8326,h,label position
+points,spot_height,,105,7074,8091,m,
+points,spot_height,,410,7517,8205,m,
+points,spot_height,,90.76,6989,8441,m,
+bridges,foot,FB E of Kg Slim,,7674,8605,m,'FB' footbridge over the stream E of Kg Slim
+milestones,ms_perak,MS 71,71,7835,8166,h,Kirby Map 16 / Bellers: 2/1 GR caught in column of route here
+milestones,ms_perak,MS 72,72,8378,8009,h,Kg Narran
+milestones,ms_perak,MS 73,73,8742,7774,h,Cluny Estate (Kirby: proposed 2/1 GR position)
+points,place,Kg Narran,kampong,8363,8081,h,buildings along the road
+points,place,Kg Bantang,kampong,7920,8359,h,label position
+points,place,CLUNY ESTATE,estate,8435,7631,h,label position (a second label lies S of the road further E)
+points,building,Cemy,cemetery,7863,8088,m,cemetery W of MS 71
+points,spot_height,,360,8185,7574,m,
+points,spot_height,,100,8256,7966,m,
+points,spot_height,,220,8649,8488,m,
+bridges,foot,FB over S Slim near Kg Narran,,8656,8095,m,'FB' footbridge S of the road E of Kg Narran
+milestones,ms_perak,MS 74,74,9223,7725,h,
+milestones,ms_perak,MS 75,75,9723,7718,h,
+points,place,Kg K Rasau,kampong,9244,7547,h,label; buildings along the road
+points,place,Kg Penderas,kampong,9566,7654,h,label; buildings along the road
+points,place,BEDFORD ESTATE,estate,8709,7115,h,label position
+points,place,CLUNY ESTATE,estate,9037,8090,h,second label S of the road
+points,place,Ldg,clearing,9194,7368,m,ladang (clearing) N of Kg K Rasau
+points,spot_height,,260,9551,8125,m,
+bridges,road,road bridge W of Kg K Rasau,,8934,7604,l,trunk road crosses a N-S stream; no bridge letters legible at this point
+milestones,ms_perak,MS 76,76,10272,7680,h,tick on the road ~230 m W of the RCB over the S Slim (Kirby Map 16: Slim River bridge = MS 76)
+milestones,ms_perak,MS 77,77,10660,7983,h,
+bridges,road,Slim River road bridge (RCB),RCB,10357,7691,h,'RCB' (reinforced concrete) at Slim village where the trunk road crosses the S Slim; captured intact 7 Jan (Kirby 08:40)
+points,place,Slim,village,10471,7637,h,village at the bridge; PTO PS HB Sch CH (JACAR 'Slim'; Kirby 'Slim River bridge')
+points,trig,Ct Slim,402,10464,7915,m,dot with 402 S of Slim
+points,place,Kg Lintah,kampong,10850,7530,m,label position
+points,place,Kg Piong,kampong,10693,7130,m,label position
+points,place,Kg Gesa,kampong,10814,7915,m,label position
+points,place,Kg Jerong,kampong,10886,8251,m,label position
+points,building,Cemy,cemetery,10700,7765,m,cemetery E of Slim
+milestones,ms_perak,MS 78,78,10663,8510,h,
+milestones,ms_perak,MS 79,79,10998,8988,h,Kg S Bil; Kirby/Bellers: leading tank stopped near here by a 4.5-in howitzer of 155 Fd Regt
+bridges,road,road bridge over S Bil,,10727,8717,m,trunk road crosses the S Bil between MS 78 and 79; no type letters legible
+points,place,Kg S Bil,kampong,11041,8846,h,label; buildings along the road at MS 79
+points,place,Ladang Batai,clearing,10484,8567,m,label; Ldg clearing
+points,place,Bt Ulu Panas,hill,10427,9210,m,label position
+points,spot_height,,145,10820,8803,m,
+points,spot_height,,440,10320,8296,m,
+points,spot_height,,535,10284,9303,m,
+milestones,ms_perak,MS 82,82,11180,10544,h,
+milestones,ms_perak,MS 83,83,11101,11123,h,Behrang
+milestones,ms_perak,MS 84,84,11061,11580,h,
+points,place,Behrang,village,10940,11180,h,label position
+points,place,Kg Behrang,kampong,10868,11023,m,label position
+points,spot_height,,120,10997,11244,m,
+points,spot_height,,550,10583,10901,m,
+bridges,road,road bridge over S Behrang,,11011,11351,m,trunk road crosses the S Behrang S of MS 83; no type letters legible
+milestones,ms_perak,MS 80,80,10950,9466,h,
+milestones,ms_perak,MS 81,81,11136,9966,h,the road touches the E neatline just S of here (crosses onto sheet 3B/3 for ~100 m)
+milestones,ms_fmsr,railway milepost 176,176,7617,9083,m,
+milestones,ms_fmsr,railway milepost 177,177,7967,9583,m,
+milestones,ms_fmsr,railway milepost 178,178,8400,9933,m,
+milestones,ms_fmsr,railway milepost 179,179,8593,10533,m,
+milestones,ms_fmsr,railway milepost 180,180,8633,11117,m,
+milestones,ms_fmsr,railway milepost 181,181,8783,11550,m,
+points,place,Kg S Darau,kampong,10958,10208,m,label position
+points,place,Kg Chempa,kampong,7800,9217,m,label beside the railway SE of Slim River
+points,place,KLAPA BALI ESTATE,estate,5048,7039,m,label position (read on the 150 dpi image); Kirby: 12 Bde HQ ~1 mile W of MS 64
+points,place,TILAU ESTATE,estate,5567,8445,m,label position (read on the 150 dpi image)
+points,place,LIMA BLAS ESTATE,estate,6460,11030,l,label position (read on the overview)
+points,place,TROLAK FOREST RESERVE,reserve,6642,4534,l,label position (read on the overview)
+points,place,G BESOUT FOREST RESERVE,reserve,3656,4997,l,label position (read on the overview)
+points,place,ULU BERNAM,area,8467,10133,m,label position
+points,place,SERIGALA FOREST RESERVE,reserve,7500,10267,m,label position
+points,spot_height,,160,10886,9594,m,
+points,spot_height,,785,10843,10087,m,
+points,spot_height,,87.98,7800,9100,m,
+points,spot_height,,112.90,8033,9867,m,
+points,spot_height,,870,7500,9850,m,
+points,spot_height,,90.04,8467,11167,m,
+points,station,railway halt S of Ulu Bernam,halt,8607,10583,l,small box on the railway near milepost 179 (station symbol); name not legible at the scale read
+bridges,road,road bridge over S Darau,,11172,10287,l,trunk road crosses the S Darau S of MS 81
+bridges,rail,Slim River railway bridge (S Slim),,7365,8848,m,"railway crosses the S Slim ~0.6 km SE of Slim River station; blown before 7 Jan (S13/S14, Kirby Map 16); position from the blue line under the rail symbol"

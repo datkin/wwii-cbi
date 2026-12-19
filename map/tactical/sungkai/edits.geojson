@@ -1,0 +1,8 @@
+{"type": "FeatureCollection", "name": "edits",
+ "note": "Hand fixes applied by build_layers.py after automatic extraction. Geometry is WGS84 unless properties.coords == 'px' (full-res sheet pixels). Ops: add, delete_within, set.",
+ "features": [
+  {"type": "Feature", "properties": {"id": "e001", "op": "add", "layer": "roads", "coords": "px", "class": "cart", "conf": "m",
+     "alignment_approx": true, "width_m": 2.5, "lanes": 1,
+     "note": "dashed double line labelled 'Alignment approximate' across Sungei Chinoh Estate W of Trolak, missed by the black-line mask (broken by hatching)"},
+   "geometry": {"type": "LineString", "coordinates": [[5640, 6300], [5760, 6290], [5900, 6260], [6000, 6215], [6080, 6150], [6130, 6110]]}}
+ ]}

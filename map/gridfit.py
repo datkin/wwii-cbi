@@ -56,27 +56,39 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("image"); ap.add_argument("--e0", type=float)
     ap.add_argument("--n0", type=float); ap.add_argument("--step", type=float, default=10000)
-    ap.add_argument("--mask", default="purple", choices=["purple", "black"])
+    ap.add_argument("--mask", default="purple", choices=["purple", "black", "brown"])
+    ap.add_argument("--face", type=float, nargs=4, help="x0 y0 x1 y1: only look for grid lines inside this pixel box "
+                    "(keeps margin text and legend tables out of the line profiles)")
     ap.add_argument("--thr", type=float, default=0.25, help="min fraction of strip on a line")
     ap.add_argument("--auto-from", help="neatline frame JSON: label grid lines by predicting their yards")
     ap.add_argument("--clip", type=float, nargs=4, help="x0 y0 x1 y1: keep GCPs inside this pixel box")
     ap.add_argument("--spacing-px", type=float, required=True); ap.add_argument("--strip", type=int, default=300)
     a = ap.parse_args()
-    im = np.asarray(Image.open(a.image)).astype(int)
+    im = np.load(a.image, mmap_mode="r") if a.image.endswith(".npy") else np.asarray(Image.open(a.image))
+    im = np.asarray(im).astype(np.int16)
     r, g, b = im[..., 0], im[..., 1], im[..., 2]
-    if a.mask == "purple":
+    if a.mask == "brown":  # dark red-brown 1000-yd grid of the HIND 1035 one-inch sheets
+        m = ((r - b > 22) & (r - g > 6) & (r < 150)).astype(np.float32)
+    elif a.mask == "purple":
         m = ((b - g > 10) & (r - g > 5) & (r + g + b < 620)).astype(np.float32)
     else:  # thin dark-grey grid lines (HIND 1076)
         mx = np.maximum(np.maximum(r, g), b); mn = np.minimum(np.minimum(r, g), b)
         m = ((mx < 140) & (mx - mn < 45)).astype(np.float32)
+    del im, r, g, b
     H, W = m.shape
     sep = int(a.spacing_px * 0.6)
+    if a.face:
+        fx0, fy0, fx1, fy1 = map(int, a.face)
+        keep = np.zeros_like(m); keep[fy0:fy1, fx0:fx1] = 1; m *= keep
+        yr, xr = range(fy0, fy1 - a.strip, a.strip), range(fx0, fx1 - a.strip, a.strip)
+    else:
+        yr, xr = range(int(0.12 * H), int(0.82 * H), a.strip), range(int(0.12 * W), int(0.85 * W), a.strip)
     # vertical lines: sample in horizontal strips
     vs, hs = [], []
-    for y0 in range(int(0.12 * H), int(0.82 * H), a.strip):
+    for y0 in yr:
         for x in peaks(m[y0:y0 + a.strip].mean(0), a.thr, sep):
             vs.append((y0 + a.strip / 2, x))
-    for x0 in range(int(0.12 * W), int(0.85 * W), a.strip):
+    for x0 in xr:
         for y in peaks(m[:, x0:x0 + a.strip].mean(1), a.thr, sep):
             hs.append((x0 + a.strip / 2, y))
     vs, hs = np.array(vs, float), np.array(hs, float)

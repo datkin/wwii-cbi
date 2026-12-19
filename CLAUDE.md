@@ -21,6 +21,9 @@ Phase 0 is done; phase 1 (extraction) and phase 2 (map) have been piloted.
   (Prasad, Kirby, Percival, Wigmore, JM-54). Not yet run on a model.
 - Map: all 21 HIND 1076 sheets warped to one 25 m EPSG:3857 grid (`map/mosaic.py`, `tiles.py`); preview and viewer in `map/mosaic/`;
   full tiles in cache/. ANU scans can be re-fetched with `map/download_anu.sh` or `map/inventory.py`.
+- Tactical pilot (branch `claude/tactical-sungkai`): HIND 1035 3B/2 Sungkai (Slim River) as WGS84 GeoJSON layers, a 100-yd
+  movement/LOS grid and QA page in `map/tactical/` (report in its README; schema in `docs/design/tactical-map-schema.md`).
+  Milestones on these sheets use the Perak count from Ipoh (increasing southward); resolve source positions by milestone number.
 - Design notes: `docs/design/2026-12-18-*.md` (framing and decisions, trial extraction, JM-54 reconciliation, map pilot and mosaic, book maps).
 
 ## Network
