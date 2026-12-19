@@ -1,0 +1,109 @@
+date,time_local,unit,subunit,location,place_ms,event_type,enemy,description,page,confidence
+1941-09-03,,2/1GR,Bn,Port Swettenham; then Ashley Camp near Ipoh,,move,,"28 Bde lands in Malaya; 2/1 GR goes to Ashley Camp near Ipoh (2/2 GR close by, 2/9 GR at Taiping)",63,h
+1941-12-07,c.1200,2/1GR,adv party,Ipoh to HQ 11 Div,,move,,Brigade advance parties (incl. Capt O'Neal) sent north by road to report to 11 Div,66,h
+1941-12-08,0600,2/1GR,Bn,Ipoh,,other,,28 Bde put at one hour's notice to move (Singapore already bombed),66,h
+1941-12-08,night,2/1GR,Bn,Ipoh to Alor Star,,move,,Main body moves north overnight by train; detrains at Alor Star station at dawn 9 Dec,66-67,h
+1941-12-09,c.1200,2/1GR,Bn,"Bukit Pinang, ~1 mi E of Alor Star airfield",,move,,"Bivouac; transport column joins after an 18 h, 170 mi night drive from Ipoh",67,h
+1941-12-09,afternoon,2/1GR,D Coy,Alor Star airfield,,other,,D Coy detached for airfield protection; does not rejoin until 15 Dec (so misses Asun),67,h
+1941-12-09,afternoon,2/1GR,A Coy + Carrier Pl,Alor Star airfield,,other,air (reported paratroops),"A Coy and carriers form an anti-paratroop mobile column; the ""parachutes"" were AA bursts",67,h
+1941-12-10,c.1 h before dusk,2/1GR,Bn less D Coy,Jitra to Asun,M.S. 15,move,,Placed under 15 Bde for the Asun outpost; ferried forward by MT; arrives M.S. 15 c.2200; one coy deployed for local protection,69,h
+1941-12-11,dawn,2/1GR,"A, B, C Coys",Asun outpost,M.S. 16-16.5,defend,,Companies occupy outpost areas; no prepared position and no wire beyond one Dannert coil round the HQ harbour; wire not due until dusk,70,h
+1941-12-11,0800,2/1GR,"A, C Coys; Bn HQ",Asun bridge (Alor Jali stream causeway) and Bukit Bemban,"M.S. 16, 16.5, 15",defend,,A Coy astride M.S. 16 behind the causeway at M.S. 16.5; C Coy W round Bukit Bemban; two fwd coys cover ~2 mi incl. trunk road; B Coy reserve 0.5 mi S of bridge; Bn HQ + A Ech in rubber E of M.S. 15,70-71,h
+1941-12-11,morning,2/1GR,Bn,Asun,,other,aircraft,"Japanese aircraft fly low sorties along the trunk road, not engaged; an agent caught laying pointer strips",71,h
+1941-12-11,1000,2/1GR,carrier,"N of Asun, near the 1/14 Punjab front",,casualties,mortar,Brig Garrett (15 Bde) and the driver wounded by a mortar bomb while riding in a 2/1 GR carrier: first Bn casualty,71,h
+1941-12-11,c.1200,2/1GR,B Coy less 1 pl + 2 carrier sections,near M.S. 18.5,M.S. 18.5,move,,B Coy sent forward under 1/14 Punjab to cover its withdrawal; the odd platoon goes back to the HQ perimeter at M.S. 15,71,h
+1941-12-11,early afternoon,1/14PJB (context),,Changlun to M.S. 21,M.S. 21,withdraw,infantry,"1/14 Punjab falls back from Changlun under pressure, Changlun bridge only partly demolished",72,h
+1941-12-11,c.1600,2/1GR,Bn HQ,M.S. 15,M.S. 15,other,,1/14 ordered to withdraw to a night position just behind B Coy; GOC tells HQ no serious attack for 48 h; violent monsoon storm from 1600 cuts visibility,72,h
+1941-12-11,c.1700,1/14PJB (context),,M.S. 18-21,M.S. 18-20,attack,tanks + lorried infantry,In the storm an armoured column breaks through the rear coy of 1/14 Punjab and drives down the road through the whole battalion. Bellers: 12 medium + 24 light tanks with ~a battalion in lorries (post-war Japanese account; JACAR has one tank coy),72-74,m
+1941-12-11,c.1700-1800,2/1GR,B Coy,near M.S. 18.5,M.S. 18.5,attack,tanks + infantry,"Seven tanks run over B Coy, immune to Bren fire; following infantry checked and a flank attack repulsed, then the coy is engulfed in the stream of fugitives. 2Lt Martin breaks out E (killed later); Sub Budhilal + ~20 reach Bt Penia; Lt Dominy breaks out W with part of the carrier pl, carriers hidden and abandoned",73-74,h
+1941-12-11,shortly before 1800,2/1GR,Bn HQ,M.S. 15,M.S. 15,other,,The defensive wire arrives by lorry and is sent on to A and C Coys; the lorry is never seen again. A 1/14 vehicle column passes at speed without reporting,72,h
+1941-12-11,soon after 1800,2/1GR,Bn HQ,M.S. 15,M.S. 15,other,tanks,A motor-cycle officer shouts that tanks have reached Asun bridge; CO discounts the warning,72-73,h
+1941-12-11,c.1815,2/1GR,A Coy,Asun bridge,M.S. 16.5,attack,tanks + infantry + mortars,"Tanks hold back while infantry cross the waist-deep marsh under a mortar barrage, then rush the intact causeway",74-75,h
+1941-12-11,c.1815,2/1GR,A Coy; 23 Fd Coy party,Asun bridge,M.S. 16.5,demolition,,"Demolition fails: sapper NCO hit, Maj Bate (OC 23 Fd Coy) presses the plunger without result (wires cut or fuzes wet) and is killed",74-75,h
+1941-12-11,c.1815,2/1GR,A Coy,Asun bridge,M.S. 16.5,contact,tanks,"CHM Manbahadur Gurung with the Bn's only Boys AT rifle hits three tanks (two stop, one slewed into ditch), a fourth turns away; ammunition then exhausted. Tanks wait for infantry to clear the bridge",75,h
+1941-12-11,1815-1830,2/1GR,"A, C Coys",Asun outpost,M.S. 16,attack,infantry + mortars,J infantry infiltrate A Coy area and attack C Coy under heavy mortar fire; C Coy telephone terminal and an A Coy 3-in mortar destroyed by direct hits; both fwd coy lines dead at 1830,75-76,h
+1941-12-11,just after 1830,2/1GR,Bn HQ,M.S. 15,M.S. 15,other,tanks,Last call to 15 Bde: CO reports Japanese through 1/14 Punjab with tanks; line goes dead. Patrols sent out do not return,76,h
+1941-12-11,c.1830-1900,2/1GR,A Coy,Asun bridge,M.S. 16,withdraw,infantry,"A Coy restores the position briefly by bayonet charge; hemmed in on three sides, Capt Seaward breaks out E with ~60 and goes S across country",76,h
+1941-12-11,c.1845,2/1GR,Bn HQ group,HQ harbour E of M.S. 15,M.S. 15,attack,infantry then tanks,"Mortar/automatic fire and two infantry charges beaten off by Bren fire; then seven medium tanks arrive: two drive on S, five rake the perimeter for ~15 min; Molotovs fail in the rain; trucks and a charging carrier knocked out",76-77,h
+1941-12-11,c.1915,2/1GR,Bn HQ group,HQ harbour,M.S. 15,withdraw,tanks,"With tanks turning to enter the harbour, CO orders each group out; HQ group (3 Brens, ~50 rifles) had fought ~30 min; some posts did not hear and fought until overrun; parties go E into jungle",77,h
+1941-12-11,1930,2/1GR,C Coy,Bukit Bemban,,withdraw,infantry + mortars,"C Coy holds about an hour after A Coy, then Gould disengages most of the coy southward into jungle (break-out 1930 per App 4)",76; 334,h
+1941-12-11,night,J Saeki (context),,Jitra front,M.S. 14; M.S. 13.5,attack,tanks,"The tanks overrun a Leicesters patrol near M.S. 14; at the bridge near M.S. 13.5 the demolition again fails, but an AT section knocks out the two leading tanks and four more pile up behind",81,m
+1941-12-11,night,2/1GR,HQ and coy parties,Asun to Jitra,,withdraw,,"Parties lie up in jungle, under own shellfire and fired on by Japanese closing on Jitra; some groups killed or captured",77-78,h
+1941-12-12,c.1000,2/1GR,Fulton/O'Neal party (~12),E of Jitra,,move,,CO's party works round a flank by compass and reaches own lines,77,h
+1941-12-12,morning,2/1GR,Winkfield/Wylie parties,"Jitra, Bata front",,move,,Come through no man's land during the 1/8 Punjab - Jat counter-attack (the two fired on each other by mistake),77-78; 82,h
+1941-12-12,1600,2/1GR,Bn remnant,near 15 Bde HQ S of Tg Pau,,strength,,"Reorganised as one company (HQ + 4 pls), 90 strong; no rest or food",82,h
+1941-12-12,evening,2/1GR,Bn remnant,"~2,000 yd E of trunk road, N of Kelubi track, <1 mi S of Bata",,defend,,Digs a new position until after dark; front line now the Bata (2/2 GR at Iron Bridge),82,h
+1941-12-12,2030; 2230; c.2300,11 Div (context),,Jitra,,other,,Permission to withdraw at 2030; orders reach brigades ~2230; 28 Bde orders out c.2300. Three officers fail to get the order to 2/1 GR through Japanese posts,83-84,h
+1941-12-13,0130-0300,2/2GR (context),,"Iron Bridge, Bata",M.S. 10,withdraw,infantry,2/2 GR gets orders 0130 after beating off a 2300 attack; Iron Bridge blown as it withdraws 0230; through the 2/9 GR rearguard at M.S. 10 by 0300,84,h
+1941-12-13,0430,2/9GR (context),,400 yd S of Iron Bridge,M.S. 10,withdraw,infantry,"2/9 GR rearguard, outflanked, fights its way out at 0430 (27 casualties)",84,h
+1941-12-13,0500-0630,2/1GR,Bn remnant,"Jitra, E of road",,other,infantry,"Patrols find the Bata line empty, Japanese repairing a bridge NE of Iron Bridge and cyclists on the track E of the trunk road at 0630: the division has gone",85,h
+1941-12-13,0645-0730,2/1GR,Bn remnant,Jitra to Bukit Pinang,,withdraw,,Sets off; at 0730 sees a stream of Japanese lorries going S on the trunk road; turns across country; non-swimmers ferried over a deep stream in one boat; ~100 stragglers of other units collected,85-86,h
+1941-12-13,after dark,2/1GR,Bt Penia group (61 of 2/1 GR with a Jat coy),"Bt Penia, E flank of Jitra",,withdraw,infantry (ambush),Last troops to leave Jitra; ambushed soon after moving and broken up; Budhilal continues with 21 men,85; 334,h
+1941-12-13,just before 1800,2/1GR,Bn remnant,Kedah River E of Alor Star,,move,,Reaches the 28 Bde intermediate line as it is being evacuated (2/9 GR fighting to the W); collects 25 own men from 2/2 GR; moves off c.1800,86; 88,h
+1941-12-14,0100-1000,2/1GR,Bn remnant,Pendang; Junun,,move,,Halt at Pendang 0100 (first sleep for 65 h); march 0500; hot meal at Junun 1000,88,h
+1941-12-14,dusk,2/1GR,Bn,"Chempadak Estate, ~2 mi NE of Gurun",,defend,tanks + lorried infantry,Lorried for the last 2 mi; digs and wires on the E flank of the Gurun position as Japanese with tanks press down the main road,88; 90,h
+1941-12-14,2300,2/1GR,Bn,Chempadak Estate,,defend,,Wiring and weapon pits complete,90,h
+1941-12-15,0300-0700,6 Bde (context),,Gurun defile,M.S. 22,attack,tanks + infantry,"Tank/infantry blitz breaks the defile front at 0300 and reaches Gurun by 0700; 6 Bde HQ overrun; 28 Bde HQ attacked, BM killed",91,h
+1941-12-15,dawn; c.0700,2/1GR,"Bn (2 coys, ~250)",spur ~0.5 mi NE of Gurun,M.S. 22,defend,,"""Move west"" message; Bn moves, is halted by Lt-Col Selby (2/9 GR) and takes up a spur position; not engaged",91,h
+1941-12-15,c.0930,11 Div (context),,Gurun,,other,,GOC orders a general withdrawal by lay-backs; 15 Bde withdraws 0930,92,h
+1941-12-15,1300; 1400,2/1GR,Bn,Gurun to East Road,,withdraw,,"Orders reach 2/1 GR only at 1300 (2/2 GR left 3 h earlier); joins Selby's rearguard column (~1,000 mixed); compass march from 1400",92-93,h
+1941-12-15,1700-1730,2/1GR,Bn; D Coy,Harvard Estate lateral rd; S. Tok Pawang,M.S. 26.5; M.S. 27,withdraw,,"Column reaches lateral road at M.S. 26.5; 2/9 GR carriers and mortars trapped by blown bridges, trucks smashed; D Coy covers crossing of the intact Tok Pawang bridge",93,h
+1941-12-15,2200,2/1GR,Bn,Bedong,M.S. 30,demolition,,Bridge found blown; infantry cross in single file (>2 h); remaining MT driven into river,93,h
+1941-12-16,0100; 0200,2/1GR,Bn,S. Lalang; N of Sungei Patani,M.S. 32; M.S. 34.5,move,,Column reaches own troops at S. Lalang bridge (kept unblown by Winkfield); embussed 0200 at M.S. 34.5,93-94,h
+1941-12-16,0700-1300,2/1GR,Bn,S. Patani R.; Tasek-Jerak; Jerak station,,move,,Crosses S. Patani 0700 (bridges blown); meal 1000; entrains 1300 for Simpang Lima. Road congestion: 4 mi in 4 h at one point,96,h
+1941-12-17,morning,2/1GR,Bn,Simpang Lima,,strength,,"Reorganised: Bn HQ, 4 HQ pls (carriers and pioneers dropped), A, B, D rifle coys; ~320 fighting strength",96,h
+1941-12-17,before noon,2/1GR,"A, D, B Coys","Krian estuary, Nibong Tebal sector",,defend,,"A Coy near Titi Serong, D Coy to the E, B Coy reserve at Simpang Lima",97,h
+1941-12-18,midday,2/2GR (context),,Parit Buntar,,air_attack,9 aircraft,"Low-level bombing of the 28 Bde COs' conference; one bomb in the room, no one hit; a 2/2 GR coy outside loses 11 killed and 26 seriously wounded",97,h
+1941-12-18,,2/1GR,escapers (~20),Krian River,,move,,Bt Penia escape party (incl. CHM Manbahadur) ferried over the Krian,97,h
+1941-12-19,,2/1GR,Adjt,Krian River,,demolition,,Capt Wylie destroys 3 barges and 24 sampans from a motor boat,98,h
+1941-12-20,afternoon,2/1GR,Bn,Simpang Lima; Bagan Serai canal,,withdraw,,Krian bridges destroyed; 28 Bde back to Bagan Serai canal line (positions taken early 21 Dec),98,h
+1941-12-21,,2/1GR,Bn,Bagan Serai,,strength,,Jem Ramsaran + 70 first-line reinforcements join: strength just over 400,98,h
+1941-12-21,2000,2/1GR,Bn group,Bagan Serai to Bruas road junction,,move,,"Detached under Div with 10 Mtn Bty, 1 tp 2 A Tk Bty, 17 Fd Coy to cover Blanja pontoon bridge; debussed 0300 22 Dec",98-101,h
+1941-12-23,0800-1800,2/1GR,Bn group,Bruas rd jn to Blanja bridge,,air_attack,"bombers, dive-bombers","Bombing of the bridgeheads by flights of 3 bombers every 15-20 min, dive-bombers from 1100; no Bn casualties; transport crossed singly; main body waits on W bank",100-102,h
+1941-12-23,after dark,2/1GR,Bn,Blanja pontoon bridge,,demolition,,Bn crosses unmolested and covers the W end while 17 Fd Coy breaches the boat bridge,102,h
+1941-12-24,day,2/1GR,Bn,"E bank, Blanja",,air_attack,bombers,"Bombing all day; no tools to dig; 1 GOR killed, 3 wounded, 1 MMG destroyed",102,h
+1941-12-24,1800,2/1GR,Bn,Parit to Pusing,,move,,"Marches ~3 mi to Parit (in flames), lorried to Pusing; covers tracks Blanja-Pusing",102,h
+1941-12-26,evening,2/1GR,Bn,Pusing to Kampar eastern loop road,,move,,32 mi by lorry to a point ~6 mi E of Kampar; 27-29 Dec local protection only; 10 Lewis guns issued,104-105,h
+1941-12-30,dusk,2/1GR,Bn,Temoh station,,move,,"Detached to Stokes Force (5/14 Punjab, 7 Mtn Bty) against Japanese crossing the Kinta valley on the W flank",106-107,h
+1942-01-01,dawn,2/1GR,Bn; coy 2/2 GR attached,Kampar - Ct. Jong road,M.S. 28,defend,,"Bn near M.S. 28, 5/14 near M.S. 27 after J crossed at Cicely ferry on 31 Dec; patrols find no enemy",107,h
+1942-01-02,after dark,2/1GR,Bn,N of Temoh,M.S. 29-31,defend,,Successive positions astride the road; 15 Bde embussed and through by midnight,108,h
+1942-01-03,0200-0500,5/14PJB (context),,Kg Talam / Temoh,M.S. 31.5,defend,infantry,"5/14 Punjab heavily engaged, beats off all attacks, withdraws through 2/1 GR unpursued",108,h
+1942-01-03,1000,2/1GR,Bn,Tapah rearguard (left: Kampar and northern roads),M.S. 37,defend,,"In the 28 Bde rearguard position in front of Tapah, 2/9 GR on the right",108; 110,h
+1942-01-03,1100-c.1200,2/1GR,ambush party (2 carriers with MMGs),bridge on Kampar road,M.S. 32.5,contact,infantry (working party),"Bridge blown 1100; about noon ~60 unarmed Japanese with tools and timber bunch at the bridge and are shot down, few escape; carriers withdraw under mortar fire blowing another bridge (Div HQ first heard ""600"")",110,h
+1942-01-03,1445,2/1GR,D Coy,"Tapah, E of Kampar road",M.S. 37,contact,infantry,"Two cyclists shot; then ~a company halts in rubber to be briefed, bunched, and is hit by a sudden burst of automatic fire",110,h
+1942-01-03,1445-1530,2/1GR,fwd coys; 22 Mtn Regt,Tapah,M.S. 37,defend,infantry,For ~40 min the enemy deploys over open killing ground covered by the fwd coys and 22 Mtn Regt,110-112,h
+1942-01-03,1530,2/1GR,B Coy (Sub Mahabir Rana),"W flank, Tapah",,attack,infantry,Expected outflanking round the attached 2/2 GR coy; pre-planned counter-attack round the W flank routs the enemy after a grenade fight,112,h
+1942-01-03,1600,2/1GR,Bn,Tapah bridge,M.S. 37; M.S. 41,withdraw,,"Withdraws behind 5/14 on S bank, clearing Tapah bridge at 1600; only casualty 1 GOR wounded; embusses near M.S. 41",112,h
+1942-01-04,dawn,2/1GR,Bn,"Slim village area, S of M.S. 69",M.S. 69,move,aircraft,Bivouac between road and railway; constant air searches; 4-6 Jan undisturbed,114,h
+1942-01-06,,2/1GR,Bn,Slim village,M.S. 69; Cluny Estate N of M.S. 73,strength,,"9 BO, 16 GO, 430 ranks, 63 followers on strength; deployment area Cluny Estate; 28 Bde to deploy by noon 7 Jan",115-116,h
+1942-01-07,0345,J tanks (context),,Trolak,M.S. 60,attack,tanks + lorried infantry,"""Another Asun blitz"" in moonlight down the road, led by 15 medium tanks (Bellers); 7 tanks lost and 2 h delay at the 5/2 Punjab mine",116,m
+1942-01-07,0530-0650,11 Div (context),,Slim,,other,,12 Bde DR sent 0530; Div HQ gets it 0630 and orders 28 Bde to deploy; 28 Bde receives 0645 and passes it on 0650. No direct warning from 12 Bde,117,h
+1942-01-07,c.0715-0730,5/14PJB (context),,near M.S. 67,M.S. 67,attack,tanks,5/14 Punjab marching N to the Cemetery area is overrun in column of route,116,h
+1942-01-07,0710-0720,2/1GR,Bn (under Maj Winkfield),Slim village to Cluny Estate,M.S. 69-70,move,,"Leaves bivouac marching E in open file, 50 yd between pls; rounds the bend at M.S. 70 at 0720; CO and recce parties gone ahead to Cluny",117,h
+1942-01-07,c.0730,2/1GR,Bn,road near M.S. 71,M.S. 71,attack,tanks,"About a dozen tanks come up from behind through half the Bn before anyone realises; halt ~10 min firing into the rubber; Bn scatters N into jungle. No AT rifles, grenades or Molotovs",117-118; 120,h
+1942-01-07,morning,2/1GR,Adjt party (~40),near M.S. 71,M.S. 71,attack,tanks,A second batch of tanks scatters the ~40 men Wylie had collected; tanks keep patrolling the road,118-119,h
+1942-01-07,morning,2/1GR,CO,road from Cluny Estate,M.S. 71.5,casualties,tanks,Lt-Col Fulton (pillion) badly wounded running into a tank; rider Hav Manbahadur kills himself rather than be taken; 15 tanks pass before Fulton reaches the ADS; dies a POW at Taiping 8 Feb,121,h
+1942-01-07,morning,11 Div (context),,Cluny Estate; ADS,M.S. 73; M.S. 71.5,other,tanks,Two batteries at Cluny destroy their guns and burn ammunition trucks; 36 Fd Amb ADS blitzed twice,118; 120-121,h
+1942-01-07,day,"2/2GR, 2/9GR (context)",,N and W of Slim road; Slim railway bridge,M.S. 70,defend,infantry,"2/2 and 2/9 GR hold all day, collect stragglers, close on the railway bridge (repaired as a foot-bridge) at dusk; fight at the bridgehead; many drowned crossing elsewhere",121,h
+1942-01-07,c.1700,2/1GR,Adjt + Argyll coy,Slim River E of bridge,,withdraw,tanks,Wylie and Capt Bardwell (Argylls) start for Tanjong Malim; brush with tanks separates SM Dalbahadur; swim the river in spate on a chain of rifle slings,119,h
+1942-01-07,day,J tanks (context),,S of Slim bridge,M.S. 79,contact,tanks,"Blitz halted by 155 Fd Regt guns ~3 mi S of the Slim bridge, 19 mi from its start",121-122,h
+1942-01-07,night,2/1GR,Winkfield party; B Ech,Tanjong Malim; Rasa,,strength,,"Winkfield collects 4 GOs + 20 GORs; Chapman, Pullen, Budhilal and ~50 GORs of B Ech already at Rasa",122,h
+1942-01-08,dawn,2/1GR,Adjt party,Tanjong Malim,,other,,Wylie and Lt-Col Deakin (5/2 Punjab) find Tanjong Malim in Japanese hands; Wylie captured near Kuala Selangor 3 days later,119,h
+1942-01-10,,2/1GR,remnant (30-odd),Rawang,,strength,,Survivors embodied as a platoon of C Coy 2/2 GR under Capt O'Neal,125,h
+1942-01-15,,2/1GR,"""A Coy 2/1 GR"" in 2/2 GR",Pontian Kechil,,move,,28 Bde reaches the SW tip of Johore 11-15 Jan; ~a week after Rawang Lt Palfery + 71 reinforcements arrive and a full company is formed,125-126,h
+1942-01-18,,2/1GR,A Coy 2/1 GR,Pontian Besar,,defend,,Takes over beach defences: ten quiet days digging and patrolling,126,h
+1942-01-29,morning,2/2GR (context),,coast road near Pontian Besar,,contact,infantry,2/2 GR right fwd coy engaged by Japanese coming down the coast road; Lt Lovett killed; 28 Bde disengages that afternoon,127,h
+1942-01-30,before midnight,2/1GR,A Coy 2/1 GR,Johore Causeway to Naval Base,,move,,Drives over the causeway; last troops across 0730 31 Jan; 75 ft gap blown,127,h
+1942-02-01,,2/1GR,A Coy 2/1 GR,"Naval Base, armament section sea-front",,defend,,A week on the sea-front building sandbag breastworks (no digging possible); night patrols,129,h
+1942-02-05,,2/1GR,A Coy 2/1 GR,Naval Base,,other,artillery incl. 240 mm,Heavy Japanese bombardment of the Naval Base and 27 Aus Bde area begins,129,h
+1942-02-06,,2/1GR,1 pl,"underground magazine, Naval Base",,casualties,artillery,"Three shells in the magazine entrance: 10 killed, 13 wounded; L/Nk Chheosing Gurung (MM) puts out the fire",130,h
+1942-02-07,,2/1GR,draft,Singapore,,strength,,"Draft of 3 BO, 3 GO, 200 GOR arrives; 130 GOR + 2 BO + 2 GO posted to 2/9 GR as its D Coy; rest held at the reinforcement camp",130,h
+1942-02-08,night 7/8,2/1GR,A Coy 2/1 GR,"Area III, Naval Command HQ",,move,,Moves to reserve behind 2/2 GR's left,130,h
+1942-02-10,0430 onward,2/1GR,A Coy 2/1 GR,Naval Base W flank,,defend,infantry (infiltrators),2/30 AIF found gone from the left; 2/2 GR D Coy loses Capts Bucknall and Coombe in patrol clashes; 2/1 GR coy faces W but is not attacked,132,h
+1942-02-11,night 11/12,2/1GR,A Coy 2/1 GR,Naval Base to N of Nee Soon,,withdraw,,11 Div ordered out of the Base; unmolested move; 2/2 GR in harbour N of Nee Soon by ~0200 12 Feb,133-135,h
+1942-02-12,1400-2030,2/1GR,2/2 GR incl. A Coy,Nee Soon to Thomson Rd M.S. 5 to rest area,,move,artillery,"Congested march; wrong road, shelled; rest area near the DF station reached 2030 and hit by counter-battery fire; few casualties",135-136,h
+1942-02-14,1100; 1400,2/1GR,2/2 GR incl. A Coy,Thomson/Braddell Rd junction gap,,move,,Under 53 Bde; ordered to fill a gap from the road junction to a Chinese cemetery; moves 1400; one map in the Bn; no food that night,138-139,h
+1942-02-15,c.1130-1145,2/1GR,2/2 GR,Ring Contour,,other,mortars,15 min of accurate mortar fire after the ration lorry is spotted; no casualties (dug in),139,h
+1942-02-15,1345-1400,2/1GR,A Coy 2/1 GR,Ring Contour; Hill 75,,move,,Ordered to fill the gap; A Coy to pass through D Coy to Hill 75; unopposed,140,h
+1942-02-15,1545; 1600; 2100,2/1GR,2/2 GR incl. A Coy,Thomson Rd area,,surrender,,Cease-fire message received 1545 for 1600; firing continues until 2100,140-141,h
+1942-02-16,,2/1GR,GOs and GORs,Farrer Park,,surrender,,Gurkha ranks marched to Farrer Park; BOs to Changi,143,h
