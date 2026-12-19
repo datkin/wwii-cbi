@@ -1,0 +1,13 @@
+date,time_local,place,unit,activity,mode,detail,page,conf
+1941-12-07,0230,Adv HQ 121 mile peg rd Kluang-Jemaluang,Adv HQ RAA,move,road,A/CRA and IO to Adv HQ; rest at Kluang,dec-p67,high
+1941-12-18/1941-12-19,0900,Johore Bahru (Engineers Camp),HQ RAA,move,road,from Kluang to JB,dec-p69,high
+1942-01-30,1800,Bukit Timah 75221598,Adv HQ RAA,open,road,near Adv HQ Western Area,156,high
+1942-01-31,1000,Holland Rd 77451393,Rear HQ RAA,open,road,from 13 MP rd Bukit Panjang,feb-p7,high
+1942-02-09,1730,Holland Rd 77451393,Adv HQ RAA,move,road,from Bukit Timah,feb-p42,high
+1942-02-10,1500,Tanglin House 82321117,Rear HQ RAA,move,road,,feb-p49,high
+1942-02-11,~0400,Holland Rd to Adm HQ AIF,Adv HQ RAA,withdraw,foot,evacuated under fire,feb-p53,high
+1942-02-11,0830,Tanglin Bks 80481070,Adv HQ RAA,open,road,with HQ Western Area,feb-p55,high
+1942-02-11,AM,Police Bks Beach Rd 86150986,Rear HQ RAA,move,road,,feb-p55,high
+1942-02-12,1500,Tanglin Bks 80481070,Rear HQ RAA,move,road,joined Adv HQ,feb-p60,high
+1942-02-17,1555,Tanglin Bks to Changi,HQ RAA and regts,march,foot,"~16 miles, POW",feb-p72,high
+1942-02-18,0100,Selarang Bks 004188,HQ RAA,arrive,foot,"2/10, 2/15, 4 A Tk to Birdwood Camp 007184",feb-p73,high
