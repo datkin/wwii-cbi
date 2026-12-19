@@ -26,6 +26,12 @@ Phase 0 is done; phase 1 (extraction) and phase 2 (map) have been piloted.
   Milestones on these sheets use the Perak count from Ipoh (increasing southward); resolve source positions by milestone number.
 - Design notes: `docs/design/2026-12-18-*.md` (framing and decisions, trial extraction, JM-54 reconciliation, map pilot and mosaic, book maps).
 
+## Process
+
+New sources, transcription, the gazetteer and the unit resolver follow `docs/process/source-ingestion.md`: register every URL,
+build a page map, transcribe and translate into `sources/<collection>/<item>/`, index, resolve units and places through
+`units/resolve.py` and `map/campaign/places.csv`, and send proposals through a review list before they are applied.
+
 ## Search index
 
 `search/corpus.sqlite` (git-ignored) indexes the book sentences, the extracted records and every transcript, extract and appendix
