@@ -1,5 +1,7 @@
 # STANDS_NOTES: map_sg_island_progress (新嘉坡島攻略戦経過要図)
 
+**Status: APPLIED 2026-12-19** to `analysis/stands/stands.csv` (v0.36): S36 `alt_ja` start clause added (start kept 21:00); S43 and S34 no change; no strength rows; see `analysis/stands/CHANGELOG_jacar_map_sg_island_progress.md`.
+
 Times in Malaya time with Tokyo in brackets. Citations `jacar:C14110793700@<frame>`.
 
 ## S36 Kranji - Causeway (27 Aus Bde) - priority B

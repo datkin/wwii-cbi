@@ -1,5 +1,7 @@
 # Stand notes: map_campaign_progress (C14110770100 Sheet B; C14110770200 Sheet C)
 
+**Status: APPLIED 2026-12-19** to `analysis/stands/stands.csv` (v0.37): S25-S28 `alt_ja` clauses added (S27 notes and alt_ja items merged; S25 wording tightened to what the sheet shows); no time changed; the J_25ARMY loss row not written (a loss count, not an engaged strength) and the units.csv label renames left for the user; see `analysis/stands/CHANGELOG_jacar_map_campaign_progress.md`.
+
 Times in stands.csv are Malaya; Sheet B and C give dates only (no times except 11:00 15 Jan = 09:30 Malaya).
 
 ## S27 Parit Sulong (45 Bde column trapped)

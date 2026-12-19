@@ -1,5 +1,7 @@
 # Stand notes: III/114i Singapore combat report (final)
 
+**Status: APPLIED 2026-12-19** to `analysis/stands/stands.csv` and `units/strength_manual.csv` (v0.35): S34, S37-S41 and S44 changes applied (Pt 140 filed in S34 by its time window; unverified details and the 'Pts 220-100-105' clause dropped; priority C `att_arty_note` items not applied); Gillman Barracks kept in S44 `alt_ja` with no defending unit assigned; S35 unchanged; only the stated 527 and 494 strength rows written (540 and 207 not); see `analysis/stands/CHANGELOG_jacar_singapore_attack_cr.md`.
+
 Source: 戰鬪詳報 of III Bn, 114th Infantry (18th Division), 1-15 Feb 1942 (JACAR C14110616200 to C14110617000; see README).
 Proposals against `analysis/stands/stands.csv` in the house format: `field: current -> proposed`, evidence, priority
 (A = do now, B = worth doing, C = optional). Times are Malayan civil time with Tokyo time (as written) in brackets.
