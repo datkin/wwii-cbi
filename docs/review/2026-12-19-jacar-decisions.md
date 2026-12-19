@@ -68,6 +68,11 @@ To approve, reply e.g. "approve all recommendations except 9 and 24".
 | 40 | D | R-MORT-1: J lessons say the British mortars dominated at short range | add the evidence and amend the rule in the next ledger pass |
 | 41 | E | Singapore spot heights and hill numbers (270, 226, 273/275/300, 160, Pt 138, 168, ...) | build a spot-height gazetteer from the 1:25,000 sheet |
 | 42 | E | Batu Pahat places (Cape Siar, Sungei Ayam Kechil, Hills 160/120) | add to the gazetteer (punch list 2) |
+| 43 | F | Fuel container 18-L can vs 180-L drum (5 Div, Jan vs Feb) | re-read the frames before setting a J fuel parameter |
+| 44 | F | MT42 fuel 2.6 L/vehicle-km | treat as a misreading until the fuel tables are read |
+| 45 | F | 5 Div rifle return 1,722,225 (2-15 Feb) | re-read; keep out of the ammunition parameter |
+| 46 | F | IGHQ's 'Oka Battalion near Batu Pahat' vs the I/4 Gds air drop | check the Guards OOB; keep both in R-SUP-1 |
+| 47 | F | Unit ids for 42 Ind MT Bn and Ind MT Coy 299 | add only when the L of C is modelled |
 
 Counts: A 8, B 7, C 21, D 4, E 2 (42 items).
 
@@ -482,5 +487,39 @@ Counts: A 8, B 7, C 21, D 4, E 2 (42 items).
   road (needed for the S29a lat/lon if it is ever added).
 - **Recommendation:** add to the gazetteer with item 41.
 - **Change.** None in data.
+
+## F. Logistics readings and late-pass items
+
+### 43. Fuel container: 18-L can or 180-L drum
+- **Raised by.** logistics-evidence merge (div5_cr_south vs div5_cr_singapore fuel figures).
+- **Points.** The same container word is read as an 18-L can for 13 Jan - 1 Feb and as a 180-L drum for 2-15 Feb: ~2,900-4,800 L a day
+  against ~16,000 L a day. The frames to re-read are named in `docs/design/logistics-evidence.md` (Japanese side, Fuel).
+- **Recommendation:** re-read those frames at 200 dpi before any J fuel parameter is set; until then use neither figure.
+- **Change.** None until re-read.
+
+### 44. MT42 1st Coy fuel: 2.6 L per vehicle-km
+- **Raised by.** mt42_1coy_1942jan_feb (`LEDGER_NOTES.md`).
+- **Points.** Both sampled days (8 and 27 Jan, Sungei Patani - Taiping) give 2.6 L/vehicle-km, several times a plausible 3-ton truck rate.
+- **Recommendation:** treat as a misreading (unit or distance) until C14110629000 pp.34-39 (fuel statistics) are transcribed.
+- **Change.** None; flagged UNRESOLVED in the logistics file.
+
+### 45. 5 Div rifle-ammunition return, 2-15 Feb
+- **Raised by.** logistics-evidence merge (div5_cr_singapore).
+- **Points.** 1,722,225 rounds is out of line with every battalion return; 172,225 is possible.
+- **Recommendation:** re-read the frame; keep it out of the ammunition-demand parameter meanwhile.
+- **Change.** None.
+
+### 46. The 'Oka Battalion near Batu Pahat'
+- **Raised by.** sa_lessons_1942aug (IGHQ) against cr6_batu_pahat.
+- **Points.** IGHQ says air supply failed to sustain it; the I/4 Gds block at Batu Pahat got a drop of ~12,000 rounds, more than its 11-day
+  expenditure. The 'Oka Bn' may be a different unit or a garbled name.
+- **Recommendation:** check the Guards OOB (Kirby App, JM-54) for a commander Oka; until then keep both readings in R-SUP-1.
+- **Change.** None.
+
+### 47. Unit ids for the J line of communication
+- **Raised by.** mt42_1coy_1941oct_dec, mt42_1coy_1942jan_feb.
+- **Points.** 42nd Independent MT Bn (15th Army, not 25th) and Independent MT Coy 299 are not in `units/units.csv`; nothing references them yet.
+- **Recommendation:** add only when the logistics model needs J L of C units; check JM-54 and the 25army OOB for other names first.
+- **Change.** None now.
 
 To approve, reply e.g. "approve all recommendations except 23 and 25".

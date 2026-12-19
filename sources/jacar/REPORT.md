@@ -1,21 +1,106 @@
-# JACAR catalogue: 25th Army, Malaya/Singapore 1941-12-08..1942-02-15. STATUS: BLOCKED, catalogue is empty
+# JACAR Japanese army records: coverage report (2026-12-19)
 
-## What happened (2026-12-18, UTC, from a cloud session going through an egress proxy)
+41 items, 7,397 pages, were downloaded through the `/content/` URLs (all sha256 checks OK against `sources/url_registry.csv`;
+PDFs in `cache/uploads/jacar/<item>/`, not in git). Six items transcribed in earlier sessions (jitra, kotabharu, slimriver, bakri,
+singapore_summary, campaign_summary_to_31jan) and two maps processed under `map/` (map_malaya_geog_1m -> `map/jp_geog_1m/`,
+map_sg_25k -> `map/sg25k/`) are not counted here.
+
+Each item folder follows the house format: `README.md` (status, contents, progress notes for continuation), `page_map.csv`
+(`ref,pdf_page,frame,date,type,legibility,summary_en`), and where transcribed `transcript.md` plus `events/forces/results/orders/
+strength.csv`; maps add `positions.csv` (not georeferenced), lessons items `lessons.csv`, MT diaries `logistics.csv`.
+Citations are `jacar:<ref>@<frame>`. Times are given as written (Tokyo) and as Malaya time (Tokyo - 1:30).
+
+**Scope decision.** The pass began as a full extraction. Part-way through, with the usage limit in view, the user chose a
+prioritised cut (2026-12-19): full transcription for the combat reports, the map items, the lessons/doctrine group and the
+British-intelligence study; page map plus logistics figures for the MT diaries; page map only for everything else. Page maps
+marked `[thumb]` were classified from 30-40 dpi contact sheets, not read.
+
+## Coverage
+
+Status: **full** = every page transcribed; **full\*** = transcribed, but some sketches, signal tables or ration tables were
+summarised rather than transcribed (a completion pass is wanted); **partial** = transcription stopped part-way (README has the
+resume point); **map+fig** = page map plus logistics figures; **map** = page map only.
+
+| Group | Item | Pages | Status | Legibility (page-map counts) | Notes |
+|---|---|---:|---|---|---|
+| Combat reports | div5_cr_landing | 236 | full\* | good 174, fair 39, poor 8 | 5 Div, 25 Nov - 8 Dec 41; also logistics.csv |
+| | div5_cr_north | 255 | full\* | fair 234, good 15, poor 4, illeg 2 | 9-25 Dec 41 |
+| | div5_cr_central | 318 | full\* | fair 279, good 30, poor 7, illeg 2 | 26 Dec - 12 Jan |
+| | div5_cr_south | 227 | full\* | good 196, faint 17, fair 9, poor 3 | 13 Jan - 1 Feb |
+| | div5_cr_singapore | 246 | full\* | good 242, fair 2, illeg 2 | 2-15 Feb; also logistics.csv |
+| | cr4_sungei_siput | 76 | full | good 43, fair 31, illeg 2 | I/4 Gds CR 4 |
+| | cr5_klang | 66 | full | good 44, fair 21, illeg 1 | I/4 Gds CR 5; C14110709300 (frame 1361) missing from the registry |
+| | cr6_batu_pahat | 96 | full | fair 89, good 4, poor 1, illeg 2 | I/4 Gds CR 6 |
+| | cr7_singapore_island | 156 | full | good 152, fair 3 | I/4 Gds CR 7 |
+| | div18_combat_report | 23 | full | good 19, fair 2 | 18 Div outline |
+| | singapore_attack_cr | 229 | full | good 125, fair 102, poor 1, illeg 1 | III/114 Inf, 1-15 Feb |
+| Maps | sg_defence_diagram | 17 | full | good 14, fair 2, illeg 1 | positions.csv |
+| | map_sg_island_progress | 16 | full | fair 13, good 2, illeg 1 | positions.csv |
+| | map_campaign_progress | 17 | full | good 16, fair 1 | positions.csv |
+| | map_malaya_progress | 12 | full | fair 5, good 3, poor 3, illeg 1 | positions.csv |
+| | map_takumi | 8 | full | good 8 | positions.csv |
+| | map_sg_dispositions | 12 | full | fair 9, good 3 | positions.csv |
+| | photos_johore_strait | 9 | full | poor 4, good 2, fair 1, illeg 2 | air photos |
+| | sa_offensive_maps | 54 | partial | good 51, poor 2, illeg 1 | sheets F and L done, K partly |
+| Lessons, doctrine | doctrine_koredake | 98 | full | good 96 | lessons.csv |
+| | lessons_malaya | 244 | partial | fair 194, good 44, poor 3, illeg 2 | ~156 pp done; resume C14110578100 p.37 (frame 1614), 88 pp left |
+| | sa_lessons_1942aug | 164 | partial | good 163, illeg 1 | ~78 pp done, ~86 left |
+| | weapons_opinions | 106 | map | typeset | Singapore heavy-mortar section (items 94-106) first |
+| Intelligence | intel_br_malaya_1941 | 274 | partial | fair 149, good 124 | frames 0001-0029 and part of the 610700 map |
+| Unit diaries | diary_11inf_3coy_1941nov_dec | 339 | partial | | segments 583500-583600 transcribed; 583700-584200 (238 pp) page map only |
+| | diary_11inf_1bn_gun_1942jan | 545 | partial | | segment 596700 transcribed; 596800-597800 (494 pp) thumbnail placeholders, undated |
+| MT diaries | mt42_1coy_1941oct_dec | 550 | map+fig | handwritten | 28 logistics rows |
+| | mt42_1coy_1942jan_feb | 304 | map+fig | typed/handwritten | 6 logistics rows (sample) |
+| Orders, planning | sa_orders | 251 | map | handwritten | |
+| | sa_important_docs_1 / _2 / _3 | 191 / 189 / 109 | map | handwritten | |
+| | sa_special_reports_1 / _2 | 330 / 257 | map | typeset | |
+| | joint_agreement_1941nov | 113 | map | handwritten | key landing figures in README |
+| | shipping_tonnage_charts | 76 | map | handwritten | |
+| | sa_oob_1941nov | 159 | map | typeset | |
+| | sa_offensive_narrative | 126 | map | typeset | postwar; Malaya section items 4-33 |
+| | sa_weather_forecast | 16 | map | handwritten | 5 Feb aviation forecast in README |
+| | army_navy_coop | 396 | map | handwritten; postwar Q&A typeset | Malaya Force escort orders 11 Dec 41 (items 196-213), Nakhon landing (214-225) first |
+| | weapons_study | 487 | map | typeset (pp 1-102) | pp 1-102 a weapons study, probably an earlier draft of weapons_opinions; pp 103-487 an unrelated 16th Army (Java) court-martial file of 1945, out of scope |
+
+## Outputs outside the item folders
+
+- `analysis/stands/stands.csv` and `STANDS.md`: v0.25-v0.37 (13 changelogs `CHANGELOG_jacar_*.md`); two new stands, S55 Ban Sadao
+  and S56 Titi Karangan. `units/strength_manual.csv` and `strength_timeline.csv`: 13 strength rows added (352 -> 365), and
+  Japanese loss figures as annotate rows.
+- `docs/design/rule-ledger.md`: JACAR evidence for 18 rules, 8 new hypothesis rules (R-NIGHT-1, R-BIKE-1, R-JUN-1, R-XING-1,
+  R-LAND-1, R-CB-1, R-FORT-1, R-CAP-1), conflicts noted in Notes.
+- `docs/design/logistics-evidence.md`: Japanese-side section (JACAR, 2026-12-19).
+- `docs/review/2026-12-19-jacar-decisions.md`: 47 questions for the user.
+
+## What remains
+
+1. Completion passes on the five div5 reports for the pages summarised in the first pass.
+2. lessons_malaya (88 pp), sa_lessons_1942aug (~86 pp), intel_br_malaya_1941 (~245 pp), sa_offensive_maps sheet K and the rest.
+3. Unit diaries: date and transcribe the gun-diary segments; 3 Coy 583900 (8-12 Dec landing) and 584100 (strength return,
+   frame 1289) first; then merge the 3 Coy strength series into `11inf_3coy_1942`.
+4. MT diaries: the daily transport blocks in C14110629100 pp.8-44 and the fuel tables (the 2.6 L/vehicle-km figure is probably a
+   misreading).
+5. Everything marked **map**: each README lists the pages worth transcribing first.
+6. C14110709300 (cr5_klang, frame 1361) is not in the registry and was not fetched.
+
+## Earlier catalogue note (2026-12-18, superseded: the items were later fetched through /content/ URLs)
+
+### What happened (2026-12-18, UTC, from a cloud session going through an egress proxy)
 - `https://www.jacar.go.jp/` (static portal) returned 200. Its search form is a plain GET: `action="https://www.jacar.archives.go.jp/aj/search"`, field `kw`. Hidden legacy params are commented out in the HTML (DB_ID=G0000101EXTERNAL, GRP_ID=G0000101, IS_NUMBER=20, IS_SORT_FLD=sort.seq,sort.refc, ...).
 - Every request to `https://www.jacar.archives.go.jp/aj/search` returned **HTTP 403 from CloudFront** (`x-cache: Error from cloudfront`) with the page 「アクセス制限のお知らせ」: "Access is temporarily restricted because of many accesses in a short time; please try again later." This happened on the **very first** request to that path, again after 90 s, and again after a further 5 min with `?kw=歩兵第41聯隊`. That points to a WAF rule on this egress IP or on non-browser clients, not to our request rate. Total requests to /aj/search: 3.
 - Other paths on the same host were not blocked: `/aj/howto/` returned 200 and the JS bundles returned 200. The JS has only one JSON endpoint, `aj/ajax/search?fond=<AIP id>`, which is a fonds-tree child lookup and not a keyword search. Two guessed item URLs (`/aj/meta/listPhoto?REFCODE=…`, `/aj/item/<refcode>`) returned origin 404, so I don't know the item and viewer URL pattern. I made no further guesses and did not try to get around the block (no browser UA spoofing, no other hosts).
 - NDL Search OpenSearch (`https://ndlsearch.ndl.go.jp/api/opensearch?any=…`) returned 0 hits for JACAR-style queries. It does not index JACAR item records.
 
-## How to repeat
+### How to repeat
 `curl -G --data-urlencode "kw=<term>" https://www.jacar.archives.go.jp/aj/search`. Run it from a browser or from an IP that the JACAR WAF doesn't block, with requests about 1 s apart. The HTML structure of the results page and the paging parameters are still unknown because no results page was ever received.
 
-## Counts
+### Counts
 0 items catalogued. `catalogue.csv` has the header row only. There is no sample image.
 
-## Gaps
+### Gaps
 All units. Nothing has been searched yet.
 
-## Search URLs for a human to paste into a browser
+### Search URLs for a human to paste into a browser
 - 第25軍 戦闘詳報: https://www.jacar.archives.go.jp/aj/search?kw=%E7%AC%AC25%E8%BB%8D%20%E6%88%A6%E9%97%98%E8%A9%B3%E5%A0%B1
 - 第二十五軍 作戦: https://www.jacar.archives.go.jp/aj/search?kw=%E7%AC%AC%E4%BA%8C%E5%8D%81%E4%BA%94%E8%BB%8D%20%E4%BD%9C%E6%88%A6
 - 馬来作戦: https://www.jacar.archives.go.jp/aj/search?kw=%E9%A6%AC%E6%9D%A5%E4%BD%9C%E6%88%A6

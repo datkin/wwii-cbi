@@ -19,51 +19,111 @@ value; the matching rule-ledger rows are R-SUP-1, R-LIFT-1 and R-AIR-2. Editoria
 
 - **Ration demand (hypothesis):** 3.5-5 lb a man a day gross; the AIF field scale is ~80 oz = ~5 lb before packing
   (awm52-aasc:dec-p12-14), POW issue 70 t for 3 days for the force = ~3.5 lb for ~15,000 men (awm52-adminhq:feb-p14; editorial), IJA
-  POW scale ~1.65 lb (awm52-aasc:pow-p3). About 2.2 t a day for 1,000 men (editorial).
+  POW scale ~1.65 lb (awm52-aasc:pow-p3). About 2.2 t a day for 1,000 men (editorial). JACAR gives no J ration weight; water is
+  planned at >=10 L a man a day (jacar:C14110549800@0335), and 100 t of captured rice fed 5 Div on the island
+  (jacar:C14110575400@1259).
 - **Reserves in depth (hypothesis):** base ~90 days (Jerom Choh), island depots 28 days, units 7 days plus 48 h hard rations
   (awm52-aasc:p6-7; awm52-8divgs:p21; awm52-adminhq:dec-p63); a forward area before contact ~11 days (Segamat, awm52-adminhq:dec-p30),
-  L of C camps 7-14 days (awm52-adminhq:dec-p63).
+  L of C camps 7-14 days (awm52-adminhq:dec-p63). JACAR, J side: ~5 days on the man + 2-3 days in unit trains at the landing
+  (jacar:C14110568900@0118-0119), ~1 week for the raiding units in the 3rd lift (jacar:C14110569300@0216), 2 weeks carried by an MT
+  battalion on an L of C move (jacar:C14110628200@0288): far shallower than the C depth.
 - **Forward dump in contact (hypothesis):** 1 echelon of ammunition + 2-3 days' supplies + 20,000-30,000 gal a site, two sites a front;
   2 echelons + 5 days + 50,000 gal was judged 'too great to be kept so far forward' (awm52-aasc:p3-4). A new dump issues little for
   ~2 days (awm52-aasc:p5). Stock left when the front passes is lost: ~100 t at Bukit Siput, 78 t + 5,000 gal at Socfin
-  (awm52-2-12fdcoy:p9-12).
+  (awm52-2-12fdcoy:p9-12). JACAR: much of it was not lost but fed the J (see the J captured-stocks hypothesis below). The J
+  equivalent was a ration point issuing 2 days to each unit ~1 1/2 days after a town fell (Alor Star, jacar:C14110570300@0308-0312) and
+  an ammunition issue point on the near bank before a crossing (Honan Estate, jacar:C14110574800@1087-1088).
 - **3rd-line ammunition (hypothesis):** 500 t crossed the Causeway 8 Dec and a 156-t dump at Johore Bahru from 16 Dec
   (awm52-aasc:dec-p90; awm52-adminhq:dec-p15); in the last mainland week the forward holding was a lorry-borne ammunition point of ~25-30
   x 3-ton (~75-90 t nominal) 22-24 miles N of the Causeway for 5 days (awm52-asp:p99; awm52-asp:p46). Demand is gun-heavy and SAA-light
-  (awm52-aasc:p5; awm52-aasc:p11).
+  (awm52-aasc:p5; awm52-aasc:p11). JACAR: 5 FA dumped ~23,450 [?] rounds over two days for the Johore Strait crossing
+  (jacar:C14110578100@1591; jacar:C14110578100@1607), and J demand too was gun-heavy on the island (5 Div 2-15 Feb: ~34,000 artillery,
+  infantry-gun and tank-gun rounds against ~48,000 MG; jacar:C14110575400@1260; editorial sum).
 - **Lorry load (hypothesis):** a 3-ton lorry carries 25-28 men with baggage, or ~3 t; 30 lorries carried 851 men
   (awm52-2-3mt:p2-3). Replacing 3-ton by 30-cwt lorries halves lift (awm52-aasc:p7-8).
   The J loaded a 3-ton lorry with ~60 men and their bicycles, up to ~80 on short hauls (awm52-8divgs:notes-p57;
   awm52-8divgs:notes-p118), against the C practice of 15-20 (awm52-8divgs:notes-p44): see R-LIFT-1.
+  **Conflict (JACAR):** the only J figure read is 190 men in 10 trucks, 19 a truck, on an L of C move (jacar:C14110628200@0291-0293),
+  and J MT lorries carried ~1.4-1.6 t a truck-day on a depot shuttle (jacar:C14110629100@0604; jacar:C14110629100@0628; editorial).
+  Keep both: the 60-80 may hold for short tactical hauls only.
 - **Convoy rate (hypothesis):** by day on the trunk road 18-19 mph overall, 41-vehicle serials 30 min apart, ~150 miles a day
   (awm52-2-3mt:dec-p122; awm52-2-3mt:dec-p2); a night battalion lift in contact 2-5 mph overall from embussing to debussing, i.e. ~25
   miles a night (2/30 Bn 12 1/2 h, awm52-2-3mt:p9; 2/29 Bn 12 1/2 h, awm52-asp:p98; 2/29 Tengah ~7 1/2 h from order to position,
-  awm52-8divgs:p32; awm52-2-29:p139).
+  awm52-8divgs:p32; awm52-2-29:p139). JACAR, J side: MT42 ran 186-240 km a good-road day, planned at 20 km/h (25-30 good, 15-18
+  poor) (jacar:C14110628200@0283-0304); II/5 FA towed its guns 883.8 km in 6 days at 17.1 km/h overall, 150-190 km a day
+  (jacar:C14110578100@1596): close to the C day rate. A single ferry cost most of a day (Mekong, ~6 1/2 h, jacar:C14110628200@0293).
 - **Driver limit (hypothesis):** usable lorries = min(lorries, drivers / d), with d = 1 behind the front by day and d = 2 for night or
   air-threatened running; one-driver running for ~10 days needs ~3-5 days' rest, and without rest ~1/3 of lorries stand idle (40 drivers,
   34 lorries, 15 idle, 24 Jan; awm52-asp:p98; awm52-asp:p99). Driver replacement ran ~17% of establishment a month (82 reinforcements
   on a WE of 471, Jan 1942; awm52-2-3mt:dec-p10; awm52-2-3mt:p3-12).
 - **Railhead capacity (hypothesis):** rail lift is capped by labour at the railhead, ~2 wagons an hour per ~100 labourers (a ~25-wagon
   train in 12 1/2 h; ~290 wagons in 5 days at JB and Senai with 100-160 men a shift; awm52-adminhq:dec-p20-24); a special lift takes ~1
-  day to arrange (awm52-adminhq:dec-p5-6); rail N of Kluang 'useless' for 2-3 days by 13 Jan (awm52-aasc:p4).
+  day to arrange (awm52-adminhq:dec-p5-6); rail N of Kluang 'useless' for 2-3 days by 13 Jan (awm52-aasc:p4). JACAR: the J had no
+  rail lift in the advance; rolling stock was usable only briefly after Singora, the line carried infantry and bicycles, and a
+  frontier rail bridge was a week's work for a railway company (jacar:C14110570000@0246; jacar:C14110570200@0273).
 - **Air interdiction (hypothesis):** each attack on a convoy or loading point costs ~1 h of delay and dispersal and ~0.1 lorries
   destroyed: ~10 attacks on one MT company in 6 weeks destroyed 1 lorry (awm52-2-3mt:dec-p130-136; awm52-2-3mt:p3-9); the Amm Sub Park
   had slight damage only until 3 vehicles were disabled on 8 Feb (awm52-asp:p44; awm52-asp:p70); rail work lost hours, not wagons
-  (awm52-adminhq:dec-p25; awm52-adminhq:dec-p29).
+  (awm52-adminhq:dec-p25; awm52-adminhq:dec-p29). JACAR, C air on J roads: one strafe near Gemas (16 Jan) changed 5 Div's traffic
+  control and brought orders for AA at demolition sites and dispersal (jacar:C14110573800@1006; jacar:C14110573400@0889;
+  jacar:C14110573500@0917); a bomb destroyed one J bn gun on 9 Feb (jacar:C14110616500@0613). The effect was on discipline and
+  delay, not on lift.
 - **Vehicle attrition (hypothesis):** behind the front ~1 lorry a section a fortnight from all causes, spread over accident, mine, own
   demolition and air (awm52-2-3mt:dec-p131; awm52-2-3mt:p5-8); in the island battle abandonment in a hurried move can exceed combat loss
   (Amm Sub Park 8-9 Feb: 4 to shelling, 3 to air, 10 abandoned; awm52-asp:p263; awm52-asp:p70; awm52-asp:p99); own demolitions can catch
-  own transport (Seremban, awm52-2-3mt:p7).
+  own transport (Seremban, awm52-2-3mt:p7). JACAR, J side: 5 Div lost 11 lorries 9-25 Dec, 17 [?] lorries 13 Jan - 1 Feb and 7
+  vehicles 2-15 Feb, and captured 192, 81 and 600 lorries in the same periods (jacar:C14110571000@0472; jacar:C14110571000@0475;
+  jacar:C14110574000@1014; jacar:C14110574000@1016; jacar:C14110575400@1258; jacar:C14110575400@1260); MT42 reached Bangkok with all
+  vehicles after 1,058 km (jacar:C14110628200@0304).
 - **Fuel (hypothesis):** forward holdings 20,000-50,000 gal a site, up to ~138,000 gal at a railhead (Segamat; awm52-aasc:p3-4;
   awm52-adminhq:dec-p30); a brigade camp draws ~200 gal a day (awm52-adminhq:dec-p13); vehicles in the forward area carry 7 days
   (awm52-27bde:p57). Stocks not lifted in a withdrawal are destroyed in bulk (~500,000 gal Kota Tinggi, ~200,000 gal JB;
-  awm52-22bde:p84; awm52-22bde:p87).
+  awm52-22bde:p84; awm52-22bde:p87). JACAR, J side: a division burned ~2,900-4,800 L (~640-1,060 imp gal) of petrol a day on the
+  mainland if its containers are 18-L cans (jacar:C14110571000@0476; jacar:C14110572600@0791; jacar:C14110574000@1017; editorial), or
+  ~16,000 L a day on the island if they are 180-L drums (jacar:C14110575400@1261); the container reading is in conflict (see J Fuel).
+  Captured petrol exceeded own consumption in the north and centre (jacar:C14110571000@0472; jacar:C14110572600@0791).
 - **Staff friction on lifts (hypothesis):** ~1 night lift in 3 loses several hours to wrong or changed orders (awm52-2-3mt:p5;
-  awm52-2-3mt:p5-6; awm52-2-3mt:p12); lift transport arrived late for 2/29 on 8-9 Feb (awm52-8divgs:p32).
+  awm52-2-3mt:p5-6; awm52-2-3mt:p12); lift transport arrived late for 2/29 on 8-9 Feb (awm52-8divgs:p32). JACAR, J side: 5 Div
+  listed traffic control as its second mistake of the northern phase (jacar:C14110570800@0462-0463), and lorry pools diverted to
+  other tasks (90 for 21 Bde and POW on 9 Jan, 100 to Singora for 18 Div on 21 Jan, 50 lent to the air group) took lift out of the
+  pursuit for days (jacar:C14110572100@0735; jacar:C14110573400@0893; jacar:C14110570500@0452).
 - **Service collapse (hypothesis):** when the transport units' men are taken for the line, delivery becomes collection: AASC rifle
   companies from 2 Feb (awm52-aasc:p8), the 3rd-line ammunition service ended 11-12 Feb (awm52-aasc:p10; awm52-asp:p70), and the field
   regiments fetched ammunition from the BOD in their own vehicles (awm52-2-15fd:p97; awm52-raa:feb-p55). Model it as a switch: the unit
   pays the lift from its own transport from that day.
+
+Japanese-side parameters (from the JACAR section below; every one a **hypothesis**, J side only):
+
+- **J self-sufficiency window (hypothesis, J side):** a landed or cut-off J force needs no supply for 4-5 days (doctrine allows 7-10):
+  ~5 days' food on the man + 2-3 in unit trains (jacar:C14110549700@0328-0329; jacar:C14110568900@0118-0119); in towns and Chinese
+  settlements food is then requisitioned locally, with no cap needed in a first model (jacar:C14110577900@1552-1555; jacar:C14110570000@0247); in
+  jungle it is not (jacar:C14060118100@1734).
+- **J captured stocks (hypothesis, J side):** a C dump, vehicle park or town overrun before demolition becomes J supply: captured rice
+  exceeded 5 Div's needs in Johore (650 t at Seremban, 600 t at JB; jacar:C14110574000@1015), captured petrol ~2-8x own use in the
+  north and centre (jacar:C14110571000@0472; jacar:C14110572600@0791), and captured lorries outnumbered lorries lost ~5-85 to 1 (see Vehicle
+  attrition). Gathered centrally by a materials collection team (jacar:C14110572100@0753), so it feeds the division, not the finder.
+- **J bridge repair (hypothesis, J side):** foot/bicycle crossing ~1 h; tank emergency crossing ~2 h; small bridge 1 1/2-6 h for one
+  engineer company; medium 7-12 h; large (50 m+) 12-36 h, ~2 1/2 days under observed fire; a main river (Perak) ~10 days, so bypassed;
+  a rail bridge ~a week for a railway company; +6-12 h for vehicles after rain; a division works 2-3 gaps in parallel with ~6 engineer
+  companies (see J Bridges and engineer repair). Infantry are not gated by the repair; guns, tanks and lorries are.
+- **J ammunition demand (hypothesis, J side):** a J infantry battalion in attack fires ~1,000-5,000 rifle and ~1,800-5,000 MG
+  rounds a fighting day, ~0.45 t a day for a battalion group with its guns (III/114i, I/4 Gds; editorial); divisional artillery fired
+  ~55-270 rounds a day in the mainland pursuit and ~60 a gun a day in the island battle (5 Div returns; editorial). 18 Div was short of
+  infantry ammunition on 11-12 Feb (jacar:C14110761400); 5 Div was not.
+- **J fuel demand (hypothesis, J side):** ~3,000-5,000 L of petrol a division-day in the mainland pursuit on the 18-L can reading;
+  container reading unresolved (see J Fuel); MT42's 2.6 L/vehicle-km is a probable misreading and not used.
+- **J L of C lift (hypothesis, J side):** an Independent MT battalion of ~104 trucks; on a depot shuttle ~1.5 t a truck-day over ~125-140
+  km each way (MT42, two samples); 190-240 km a good-road day on a long move; ~1 ferry point costs most of a day
+  (jacar:C14110627600@0005; jacar:C14110629100@0604; jacar:C14110629100@0628; jacar:C14110628200@0293-0304).
+- **J seaborne hook (hypothesis, J side):** ~1 battalion (-) a lift from engineer landing craft or ~27 small craft, ~100 km overnight;
+  collecting craft for a larger hook takes 2-3 days and half the boats arrive late (jacar:C14110709800@1375-1376;
+  jacar:C14110710400@1409; jacar:C14110570600@0456).
+- **J air resupply (hypothesis, J side):** a cut-off J battalion with a wireless link can be kept in small-arms ammunition by air for
+  ~10 days (one drop of 5 aircraft, ~12,000 rounds; jacar:C14110711600@1494); IGHQ judged air supply undependable in jungle
+  (jacar:C14060118100@1734). Allow it in rubber and open country, not deep jungle.
+- **J strait crossing (hypothesis, J side):** infantry first wave across ~1 km of tidal strait in 20-40 min, a division's infantry in ~6 h,
+  field artillery ~+1 day, heavy artillery ~+2 days, vehicles capped at ~100 a division at first (jacar:C14110574900@1134-1160;
+  jacar:C14110574800@1110-1113); river ferry ~18 vehicles an hour on 6 craft (jacar:C14110571800@0593).
 
 ## Lift and vehicles
 
@@ -399,3 +459,540 @@ value; the matching rule-ledger rows are R-SUP-1, R-LIFT-1 and R-AIR-2. Editoria
 - J repair of demolitions behind a C night withdrawal (place and date not given): '5 bridges were blown, & next morning the enemy were still pressing on having overcome the obstacles overnight', ramps built to the wreckage to make a flat surface (Rifle Coys syndicate, awm52-8divgs:notes-p45); roads and bridges used by troops and vehicles 'within a mere matter of hours' (awm52-8divgs:notes-p27). Reliability l (Changi syndicate treatise, Oct 1942, a generalisation written from memory).
 - J repair methods, Muar - K.L. (seen by a prisoner moved by MT, late Jan 1942): in most bridges only one span was blown; the J jacked up the broken span and pig-styed it with timber, in many cases railway sleepers; craters were timbered round the lips and the centre avoided; occupied houses near the demolition were pulled down for material; the J were 'not harassed by any arty. fire' while crossing (pioneers syndicate, awm52-8divgs:notes-p126); forward J vehicles carried sawn planks under the tray for bridge repair (awm52-8divgs:notes-p57). Reliability l (Changi syndicate treatise, Oct 1942, a generalisation written from memory).
 - Uncovered demolitions: 'in practically every case demolitions were made while the troops moved back from them and allowed the Japanese to repair them unmolested', e.g. the Buloh Kasap bridge, where the ground S of the river suited defence but the troops moved back when it was blown (awm52-8divgs:notes-p62; no date, times or units). Reliability l (Changi syndicate treatise, Oct 1942, a generalisation written from memory).
+
+## Japanese side (JACAR, 2026-12-19)
+
+Facts from the Japanese army records at JACAR, read in the JACAR pass of 2026-12-19: the I/4 Gds combat reports Nos 4-7 (Sungei
+Siput, Klang, Batu Pahat, Singapore Island); the 5th Division combat reports (landing, north, central, south, Singapore); the III/114i
+(18 Div) Singapore combat report; 5th Division's *Lessons of combat* (Feb 1942); the diaries of 1st Coy, 42nd Independent MT Bn (Oct
+1941 - Feb 1942); the 25th Army campaign-progress map; two IGHQ pamphlets (the pre-invasion *Read this alone and the war can be won*,
+late 1941, and *Lessons from the Southern operations*, Aug 1942); and the General Staff's British Malaya intelligence record (Sep 1941).
+Per-item notes are in `sources/jacar/*/LEDGER_NOTES.md`.
+- The documents keep Tokyo time. Times here are Malayan (Tokyo - 1:30); where a time was converted here, the time as written follows in
+  brackets. The MT42 diary times in Indochina and Thailand are given as written.
+- [?] marks a doubtful reading of a handwritten or faint figure.
+- Reliability: **h** a unit's own table or daily log; **m** a division report compiled within weeks, or a page read at low resolution;
+  **l** doctrine, a plan's expectation, intelligence, or a later summary.
+- Japanese fuel and food are counted in containers (cans, drums, bags). Litre and ton conversions are editorial and depend on the
+  container reading (see Fuel).
+
+### Landing and first-flight lift
+
+- 5 Div Singora main body, loading table of 10 Nov 1941: 10 transports of 7,134-9,258 GRT; fitted capacity 273-749 men a ship, actual
+  loads 841-1,715 men all told (579-1,075 of them 5 Div); 1.4-2.6 men a tsubo (1 tsubo ~3.3 m2); 20-60 landing craft a ship; in all
+  11,622 men, ~40 tanks and ~390[?] vehicles (jacar:C14110568700@0093-0095). Reliability m.
+- Ando force (42i, Patani), same table: 6 transports of 6,872-9,301 GRT carrying 7,166 men, 231 vehicles and 10 light tanks; 2.2-3.1
+  men a tsubo; 30-60 craft a ship (jacar:C14110568700@0089-0091). Reliability m.
+- Ship fitting: Ryujo Maru was rated at 1,000 tsubo but only ~300[?] was usable (jacar:C14110568500@0077). Reliability m.
+- Convoy speeds: first flight 15 / 14 / 12 / 9 kt (max / normal / half / slow), second flight 9 / 7.5 / 6 kt
+  (jacar:C14110569000@0137). Sanya to Singora took ~89 h, 05:50 4 Dec (07:20) to anchoring 23:05 7 Dec (00:35 8 Dec); two slow ships
+  (Kansai, Asakasan Maru) sailed a day early (jacar:C14110568300@0055-0056; jacar:C14110568500@0077). Reliability h.
+- Second flight (plan): the 5 Div remainder of 1,070 men and 500 vehicles, 6 Tk Regt with 148 vehicles, heavy artillery, AA and air
+  units, in ~20 + 17 ships at ~9 kt from Camranh Bay; each round to unload in 2-3 days (jacar:C14110568700@0083;
+  jacar:C14110569000@0129-0130). Reliability m.
+- Unloading order: bicycles, vehicles, ammunition, fuel, rations, other cargo (jacar:C14110569300@0215). The 3rd lift took, with
+  priority, ~1/3 of each unit's artillery ammunition, fuel and airfield-construction stores, the vehicles to move them, and ~1 week's
+  rations for the raiding units (jacar:C14110569300@0216). Reliability h (plan).
+- Dumps on landing: temporary dumps on the beach, then a main dump inland by the railway near Singora, dispersed against air attack,
+  with ~1 company of labour from each infantry regiment; a force supply base and a vehicle and bicycle repair shop at Singora; 4 Field
+  Hospital opened at Singora airfield, half of it following the leading units (jacar:C14110568900@0119-0120;
+  jacar:C14110569300@0216-0222). Reliability h (plan).
+- Ammunition lost (not fired) in the landing period, whole of 5 Div: 4,800 rifle, 3,300 MG and 48 AT rounds, 2 HMGs and 5 rifles,
+  mostly to the surf and the Thai fighting (jacar:C14110569500@0227). Reliability h.
+- Doctrine: a voyage from Taiwan of 1,000-2,000+ nm takes a week to nearly ten days, and water on transports is limited to small tanks
+  and rationed (jacar:C14110549500@0317; jacar:C14110549700@0325). Reliability l (IGHQ pamphlet, late 1941).
+
+### Seaborne hooks and river crossings
+
+- Perak, I/4 Gds, 26 Dec 1941: crossed in 10 Gds Engr folding boats, 08:00-11:40 (09:30-13:10), ~3.5 h from order to completion; its
+  bicycle company was in contact at Sungei Siput 20 min later (jacar:C14110708200@1311; jacar:C14110707300@1269;
+  jacar:C14110707600@1274). Reliability h.
+- Perak, 5 Div: first troops across 19:45 26 Dec (21:15), the division across by 18:30 30 Dec (20:00), ~4 days (jacar:C14110571700;
+  jacar:C14110571900). Reliability m.
+- Perak ferry, 29 Dec: 3 ferry sites, 6 craft, ~18 vehicles an hour; the first lift was kept to combat vehicles (tanks, infantry heavy
+  weapons, field and AT guns, light armoured cars), with an officer's traffic post at the ferry (jacar:C14110571800@0593;
+  jacar:C14110571700@0559-0561). Reliability m.
+- Penang, 19 Dec: the Penang Det went from the Muda crossing (08:00) to Butterworth (12:00) and over to Georgetown in native boats in 3 h,
+  landing 15:00; Butterworth yielded 2 steamers, 50 sailing boats and 20 lorries (jacar:C14110570400@0381-0382). Reliability m.
+- Port Weld, 22-25 Dec: 40 small motor landing craft of 26 Indep Engr Regt placed there 22 Dec and 133 boats collected by 24 Dec
+  (jacar:C14110570500@0431; jacar:C14110570500@0448); of 22 boats sailed round from Penang, 11 reached Port Weld at 13:30 25 Dec and the
+  slower 11 had not arrived (jacar:C14110570600@0456). Reliability m. Assembling a hook took days, not hours (editorial).
+- River craft: ~10 folding boats with outboards of 21 River-Crossing Materiel Coy sent to Selama, Dec (jacar:C14110570500@0408); ten
+  folding boats of the same company sent forward at Rasa, 9 Jan, for crossings while a bridge was built (jacar:C14110572100@0731-0732).
+  Reliability m.
+- Watanabe Det (11i less elements), Lumut -> Hutan Melintang, overnight 1/2 Jan 1942: 2 daihatsu, 3 shohatsu and ~60 native craft
+  (jacar:C14110571900@0633-0634); the 25A map credits the detachment with ~650 km by sea down the west coast in all
+  (jacar:C14110770200@0104). Reliability m / l.
+- Selangor coast hook, 9-10 Jan: II/4 Gds (less 2 coys) carried by 26 Indep Engr Coy (less 1 pl) in 1 large and 2 small landing
+  craft; the Sasaki group's guns by small craft and a steamer (jacar:C14110709800@1375-1376; jacar:C14110709800@1379). Reliability h.
+  About one battalion (-) a lift (editorial).
+- Batu Pahat hook, I/4 Gds, 15-16 Jan: 27 small craft of an independent engineer company carried 354 men with 2 bn guns, AT guns,
+  HMGs and wireless from Malacca to Cape Siar, 100-odd km, in ~10 1/2 h (sailed 20:00 15 Jan (21:30), landed 06:30 16 Jan (08:00));
+  the landing was complete in 2 1/2 h at a 40-house fishing village with no paths; the Rengit coast was unusable (mangrove, chest-deep
+  mud) (jacar:C14110710400@1409; jacar:C14110710700@1415; jacar:C14110711300@1466). Reliability h. ~13 men a craft, ~10 km/h
+  (editorial).
+- Selangor river: Ichikawa Det's crossing near Kuala Selangor was put off a day 'for lack of materials' (jacar:C14110572000@0711); the
+  river N of Tanjong Malim was ~60 m wide and ~1 m deep, fordable by infantry (jacar:C14110572000@0717). Reliability m.
+- Johore Strait, 5 Div, 8/9 Feb 1942, equipment: 58 Type 96 large outboard motors, 13 Type 100 rafts, 5 Type 96 heavy rafts, ~33 small
+  motor boats brought overland from Pontian Kechil and 1,500 lifejackets; current 70-80 cm/s, tidal range ~3 m
+  (jacar:C14110574700@1066; jacar:C14110574800@1103; jacar:C14110574800@1110-1113). Reliability h.
+- Johore Strait, 5 Div, timings from the first waves off at 22:30 8 Feb (00:00 9 Feb): right brigade ashore +20 min, left brigade +40
+  min (sandbars; it landed 20 min after the fire lifted and took losses from the bank); second wave +30 min, then shuttle running;
+  brigade HQ +2 h; division reserve +4.5 h; Div CP ashore +6 h (jacar:C14110574900@1134; jacar:C14110574900@1148). Reliability h.
+- Johore Strait, artillery: III/5 FA crossed after the first-line units; FA Regt HQ and I Bn finished crossing the evening of 9 Feb
+  (~+20 h); II Bn fired in flank from the Johore shore until ~12 Feb; one company of II/3 Fd Hy Arty was across by 16:30 10 Feb (18:00)
+  (~+42 h) (jacar:C14110574900@1147; jacar:C14110574900@1160); the engineers handed 30 folding boats on to 18 Div on 11 Feb
+  (jacar:C14110575000@1179-1182). Reliability h.
+- Johore Strait, vehicles: 5 Div crossed on foot, with lorries held back at milestone 6 on a fixed scale (Div HQ 3, brigade HQ 2,
+  infantry regiment 5, recon 3, artillery 10, tank regiment 10, engineers 10); 25A capped each division at <=100 vehicles on the island
+  at first (jacar:C14110574800@1077-1078; jacar:C14110574800@1110-1113). Reliability h.
+
+### Motor transport and road lift
+
+- MT42 establishment, Oct 1941: 25 vehicles a company, 4 companies, plus 4 with the battalion park, so ~104 trucks for an Independent
+  MT battalion at embarkation (jacar:C14110627600@0005). Reliability m (read at moderate resolution).
+- MT42 Saigon - Bangkok move, Dec 1941: the battalion main body was 57 vehicles in 3 echelons (18/18/21 [?]), carrying fuel and rations
+  for 2 weeks; planned loads were a land-duty company of ~500 men plus 8 vehicle-loads of stores and 5 of freight
+  (jacar:C14110628200@0288). Reliability m.
+- MT42 personnel load, 22 Dec 1941: 190 men of 74 Land-Duty Coy in 10 trucks (19 a truck), their stores in ~7 more
+  (jacar:C14110628200@0291-0293). Reliability m. This is an L of C move; C witnesses report 60-80 men a J lorry in the forward area
+  (see Lift and vehicles; conflict noted in the Summary).
+- MT42 planned stages Saigon - Bangkok: 100/250/186/187/145/130/160 km (Baria - Saigon - Phnom Penh - Pursat - Mongkol Borei - Sa Kaeo -
+  Nakhon Nayok - Bangkok), i.e. 1,058 km in 6 daily bounds of 125-250 km; planned convoy speed usually 20 km/h, 25-30 km/h on good
+  roads, 15-18 km/h on poor ones; start 09:00, arrive 17:00-19:00, a 1-h midday halt and 15-20 min halts
+  (jacar:C14110628200@0283-0289). Reliability m-h.
+- MT42 achieved daily runs: 22/23 Dec 240 km (a night march, with the Mekong ferry); 24 Dec 186 km; 25 Dec 217 km; 26 Dec not seen
+  (~230-250 km [?]), arriving Don Muang 22:10 on a dusty red-earth road; 27 Dec 30 km. The column reached Bangkok 10:30 27 Dec, 4 1/2
+  days after leaving Saigon at 21:00 22 Dec, 'all vehicles, no incident' (jacar:C14110628200@0293-0304). Reliability h. A good-road
+  day was 190-240 km in 9-10 h (editorial).
+- MT42 Mekong ferry at Banam, 22/23 Dec: ~6 1/2 h for the company column (arrived 11:00, crossing began ~13:30, complete and
+  reassembled 20:00) (jacar:C14110628200@0293). Reliability h (start time m). One ferry point cost most of a day (editorial).
+- MT42 own-fuel haulage, Saigon 19 Dec: 10 trucks spent 09:30-15:00 moving gasoline for the battalion park and 2 trucks moved
+  lubricating oil (jacar:C14110628300@0320). Reliability h.
+- MT42 1st Pl in Malaya, ~30 Dec 1941: 7 trucks to 3rd Field Freight Depot (3 on Alor Star - Sungei Patani, 2 on Alor Star - Taiping,
+  2 local) and 8 to the Field MT Depot (Alor Star - Sungei Patani), 15 trucks on depot-to-depot work behind 5 Div; Alor Star - Taiping
+  was tasked with one night out, ~2 days for a ~300 km round trip (jacar:C14110628300@0360). Reliability m.
+- MT42 L of C handover, 29 Dec: the Alor Star L of C branch took over issue of rations and fuel near Alor Star as the supply depots moved
+  to Taiping; road signs to be put up on Sungei Patani - Gurun - Taiping (jacar:C14110628300@0355). Reliability m.
+- MT42 lift, 8 Jan 1942: 10-11 trucks and 22 men carried 445 boxes of ammunition, 15 t, from the Sungei Patani field ordnance depot to
+  the Taiping ordnance depot, 2,800 vehicle-km, one night out (jacar:C14110629100@0604). Reliability m.
+- MT42 lift, 27 Jan 1942: 9 trucks and 20 men carried heavy-oil drums and stores, 14 t, Sungei Patani <-> Taiping, 2,520 vehicle-km
+  (jacar:C14110629100@0628). Reliability m. With 8 Jan: ~1.4-1.6 t a truck-day and ~250-280 km a truck-day, i.e. a ~125-140 km
+  shuttle (editorial; two samples only).
+- MT42 working unit: a platoon (Lt Yamamoto, 17 men, 6 trucks) ran a sick convoy Ipoh -> 93 L of C Hospital, Sungei Patani, ~13 Jan,
+  with one night out, returning with field-depot stores to Taiping; the company tasked 6-11 trucks a day (jacar:C14110629100@0610).
+  Reliability m.
+- MT42 daily returns: annex blocks for each platoon-day of 1-31 Jan 1942 give vehicles worked, men, tons carried, vehicle-km and fuel
+  (jacar:C14110629100@0598-0634), not yet transcribed beyond the samples above. A ready-made series.
+- MT42 company move: left Bangkok after 28 Jan by rail and road, at Taiping 30 Jan; the Bangkok - Taiping roads paved, good and
+  uninterrupted (jacar:C14110629000@0554-0555). Reliability m.
+- 5 FA towing speed: lorries towing guns, fully loaded, averaged 15-20 km/h; march-column length norm ~12 km [?]
+  (jacar:C14110578100@1593). Reliability m.
+- 5 FA road move, II/5 FA HQ and 6 Bty, 14-19 Jan 1942: 883.8 km in 6 days from S Thailand to N Johore [route readings uncertain],
+  51 h 45 min including halts (35 h 08 min [?] moving), 17.1 km/h overall; daily stages 72 km (a night march, 10.5 km/h), 170, 189,
+  173.8 [?], 184 and 95 km (jacar:C14110578100@1596). Reliability h (annex table; stages sum to the total). Second-echelon motorised
+  artillery closed ~150-190 km a day behind the front (editorial).
+- 5 FA servicing: a day's vehicle servicing on land after a long voyage; slow night marches drain vehicle batteries; each battalion
+  needs a vehicle repair team and RHQ three more lorries (jacar:C14110578100@1590-1595). Reliability m.
+- 5 Div lorry pool, 9 Jan 1942: 90 lorries pooled from the division's echelons to bring 21 Bde (Sugiura Force, landed Singora 8 Jan)
+  forward and carry 500 POW back to Ipoh (jacar:C14110572100@0735). Reliability m. Ipoh - Tanjong Malim is ~130 km each way, so
+  these lorries were out of the pursuit for ~2 days (editorial).
+- 5 Div lorries for 18 Div, 21 Jan 1942: 100 lorries under Maj Tokoro sent back to Singora, to arrive by 24 Jan, to lift 18 Div
+  forward (jacar:C14110573400@0893). Reliability h.
+- 18 Div lift, 114i, 26-31 Jan 1942: Singora -> Ayer Hitam by motor in 4 echelons, the lorries released as soon as the battalion
+  debussed, the MG company and bn guns ahead by lorry with the first echelon while the infantry marched; then on foot Ayer Hitam 31
+  Jan -> S of Kulai 2 Feb -> the strait 5-6 Feb (jacar:C14110616400@0559; jacar:C14110616400@0575-0581; jacar:C14110616400@0586).
+  Reliability h.
+- Air units' lift: the Army CoS ordered ~100 lorries with drivers to lift 3rd Air Group units into Kedah once the Perak line was reached
+  (jacar:C14110568300@0046-0047); 5 Div lent 50 lorries to 3rd Air Group, ~24 Dec (jacar:C14110570500@0452). Reliability m.
+- Thai and captured lorries: 5 Thai Army lorries with drivers attached to 5 Div 10 Dec; captured lorries 'had grown' by 13 Dec
+  (jacar:C14110570200@0274; jacar:C14110570300@0319). Reliability m. Counts under Captured stocks.
+- Order of march, 5 Div: a vanguard, then 3-4 echelons ~1,500 m behind it and 1,000-1,500 m apart (A-202, 13 Dec), later 1,000-2,000 m
+  (A-223) (jacar:C14110570300@0308-0312; jacar:C14110570400@0387); units to keep one side of the road clear for the tanks to overtake
+  (jacar:C14110570500@0407); Op Order 305, 21:00 10 Jan: a gap of ~30 m every ten vehicles at halts, echelons ~3,000 m apart
+  (jacar:C14110572100@0743-0745). Reliability h (orders).
+- Traffic control: the division's own second listed mistake; order on the road was poor until ~18 Dec (jacar:C14110570800@0462-0463),
+  and improved only after British aircraft strafed and bombed the column near Gemas on 16 Jan ('one blow is worth a hundred lectures';
+  jacar:C14110573800@1006). Reliability m. Supports C witnesses that J convoys 'bunch badly'.
+- Echelon doctrine (IGHQ, Aug 1942): a division on one road moves in three combined-arms echelons, each ~1 infantry regiment + ~1
+  artillery battalion with lorries and bicycles, unit trains marching inside their echelons; vehicles idle during a fight are to haul
+  stores; higher-HQ traffic-control teams patrol the road; one route per division to its rear, army troops on separate routes
+  (jacar:C14060118200@1744-1750; jacar:C14060118100@1713; jacar:C14060118100@1733). Reliability l (later summary).
+- Tank wear: the two tank companies (1st and 4th, 6 Tk Regt) that had led since Slim were pulled out for maintenance on 9 Jan and a fresh
+  medium-tank company sent forward, after ~3 days and ~60 km of pursuit (jacar:C14110572100@0731-0732). Reliability m.
+- Lessons, 11i: RHQ lorries to be pooled for whichever battalion needs them; 2 lorries a battalion as sick-collecting vehicles; the last
+  vehicle of a column as recovery vehicle; drivers taken across demolitions to drive requisitioned lorries on the far bank; folding rail
+  trolleys taken near Segamat used over several km of track (jacar:C14110577900@1545-1549; jacar:C14110577900@1558). Reliability m.
+- Railway: rolling stock was usable 'only briefly after Singora', as blown rail bridges stopped it following the advance; the line was
+  used only by infantry and bicycles (jacar:C14110570000@0246). Reliability m.
+- Doctrine on vehicles: on marches of half a day or more run bicycle and motor tyres ~10% below standard pressure and carry cooling
+  water; 'a vehicle can go wherever a man can', 40-50 men haul a vehicle up a bank; captured vehicles are to be used, and are often
+  broken by men who do not know them (jacar:C14110549900@0338-0339; jacar:C14110550500@0351; jacar:C14110549500@0315). Reliability l.
+
+### Bicycles, foot and pace
+
+- I/4 Gds after the Perak crossing, 26-27 Dec 1941: moved on bicycles requisitioned locally, no battalion motor transport mentioned;
+  bicycles left at the roadside before the 27 Dec attack, and 'many bicycles were lost after the fight, and kit fastened to them',
+  hampering the later advance (jacar:C14110707300@1270; jacar:C14110707800@1298-1299). Reliability h.
+- I/4 Gds at Klang, 10-11 Jan 1942: on bicycles, serviced after the fight until 13:00 11 Jan (14:30); 2 captured motor vehicles used for
+  a 15-man officer patrol (jacar:C14110709200@1360; jacar:C14110709800@1387). Reliability h.
+- I/4 Gds, Singapore: bicycles left on the Johore side for the crossing and the island battle fought on foot; a patrol had bicycles
+  again by 13 Feb (jacar:C14110712400@1510; jacar:C14110712500@1549; jacar:C14110713100@1632). Reliability h.
+- Mobility split, 5 Div north, Dec 1941: infantry crossed bridges under repair, or by boat, while vehicles waited: a bicycle battalion
+  crossed the bridge 14 km N of Kuala Ketil at 11:30 16 Dec while it was under repair; the Kawamura Force was put on foot and bicycles
+  while its lorries waited at the junction; Taiping was entered 'by bicycle and on foot'; the head of the Omoto battalion was ~40
+  sidecars and bicycles (jacar:C14110570300@0345; jacar:C14110570300@0355; jacar:C14110570500@0435; jacar:C14110570500@0447).
+  Reliability m-h.
+- Mobility split, Johore, Jan 1942: infantry crossed blown gaps on foot or bicycle at once while guns and lorries waited (the artillery
+  stuck at MS 82 behind the MS 81 bridge, 23 Jan; jacar:C14110573400@0908); mountain guns were manhandled forward at Buloh Kasap on the
+  night 19/20 Jan with the bridge down (jacar:C14110573400@0882). Reliability h.
+- Lessons, 11i and 21i: 21i fought ~1,000 km [?] on foot and bicycle, dismounting for every fight (jacar:C14110577800@1510); 11i asks
+  for motorcycles in bicycle companies and a repair team (an NCO, 3 lorries, mechanics) for every ~600 bicycles (jacar:C14110577900@1544-1546);
+  a regimental gun company needs 7 motorcycles (2 for commander and observers, 2 to tow the guns, 2 for ammunition carts, 1 spare) and a
+  bicycle for every man (jacar:C14110577900@1547); 21i's man-packed bn guns could not keep up even on good roads and should be towed by
+  motorcycle or on hand-cart trailers (jacar:C14110577800@1521-1522). Reliability m.
+- Bicycle capacity and range: bicycles give ~2.5x the ammunition-carrying capacity of men on foot; a bicycle march standard of 80 km a day
+  at most (jacar:C14110577900@1557; jacar:C14110577900@1563). Reliability m.
+- Pace, Singora -> Hat Yai, 8 Dec 1941: Saeki force, on bicycles and on foot through two Thai delaying positions, Singora 03:50 (05:20) to
+  Hat Yai (~25-30 km) 12:20 (13:50), head 7 km beyond by 16:30 (18:00), ~35 km in ~12 1/2 h (jacar:C14110568300@0062;
+  jacar:C14110568300@0064-0065). Reliability h.
+- Pace, 5 Div north, 12-23 Dec 1941: S of Jitra 20:20 12 Dec -> Alor Star 09:30 13 Dec, ~18 km in ~13 h at night with fighting
+  (jacar:C14110570200@0299; jacar:C14110570300@0320); a bicycle party Alor Star bridge 12:00 14 Dec -> Gurun contact 14:30, ~30 km in
+  2 1/2 h (jacar:C14110570300@0328); Gurun 17:00 15 Dec -> 14 km N of Kuala Ketil 04:00 16 Dec, ~20 km in 11 h by night
+  (jacar:C14110570300@0343; jacar:C14110570300@0345); Kulim 17:00 18 Dec -> Taiping 06:30 23 Dec, ~80 km in ~4 1/2 days, bridge-bound
+  (jacar:C14110570400@0374; jacar:C14110570500@0411; jacar:C14110570500@0435). Reliability m (distances editorial).
+- Pace, Ando force, Patani 8 Dec -> Betong 14 Dec -> Kuala Kangsar 16:30 23 Dec: ~300 km in 15 days with ~45 bridges repaired
+  (jacar:C14110570300@0329; jacar:C14110570500@0444). Reliability m (distance editorial). Singora - Taiping on the main axis averaged
+  ~20 km a day (editorial): bridges, not fighting, set the rate.
+- Pace, I/4 Gds: 27 Dec start 03:30 (05:00) from Sungei Siput, contact 05:00 (06:30) 4-5 km N of Chemor (jacar:C14110707600@1283);
+  Selangor crossing 21:50 9 Jan (23:20) -> Kapar 13:30 10 Jan (15:00) with bridge repairs, then Kapar -> contact 4 km N of Klang
+  15:00 (16:30), ~11 km in 1 1/2 h by bicycle (jacar:C14110709100@1349-1351). Reliability h.
+- Pace, 5 Div battle HQ: 'bounded 60 km in one go' Kuala Lumpur -> Seremban, 15 Jan (jacar:C14110573300@0836); Johore moves of 50-90 min
+  a day (jacar:C14110573500@0945; jacar:C14110573600@0979; jacar:C14110573600@0999). Reliability h.
+- Jungle clearing rate by day (IGHQ, Aug 1942): Malaya rubber and light jungle 0.5-0.8 km/h, against 0.1-0.15 km/h in Bataan's dense
+  jungle (jacar:C14060118100@1728-1729). Reliability l.
+
+### Supply and self-sufficiency
+
+- Doctrine: 'after landing no supply comes from the rear for four or five days, in some cases a week or ten days'; men carry as much
+  ammunition, food and water as mobility allows, extra rations and ammunition rolled in the shelter-half beyond the regulation load
+  (jacar:C14110549700@0328-0329). Reliability l (IGHQ pamphlet, late 1941).
+- Landing scale, 5 Div, Dec 1941: the soldier carried as much ammunition as possible, rice for 3 days, hard biscuit for 2 days, 2 packed
+  meals, 3 tins of meat, 5 days of condiments, sweets for 2 days and 100 cigarettes; unit trains held 2 more days of basic ration and the
+  transport 1 day [?]; the field hospital held a diet for 500 serious cases for 1 day (jacar:C14110568900@0118-0119). Reliability h
+  (orders). About 5 days on the man and 2-3 days in the echelons (editorial).
+- I/4 Gds: rations for 3 days carried at the Perak crossing, 26 Dec (regt order 26, jacar:C14110708200@1313; reading m); at Klang, order
+  261: 'rations thereafter from local resources' (jacar:C14110709800@1377). Reliability h.
+- I/4 Gds cut off behind Batu Pahat, 16-27 Jan 1942: food requisitioned locally from Chinese houses, with biscuit dropped by air
+  (jacar:C14110710500@1411; see Air supply). Reliability h.
+- 5 Div ration point at the Alor Star racecourse, evening 14 Dec: 2 days' rations to each unit (A-202, 14:30 13 Dec), ~1 1/2 days after
+  the town was taken (jacar:C14110570300@0308-0312). Reliability h.
+- Living on local stocks: 5 Div north drew rations from local stocks, including what the enemy abandoned, and water from village wells,
+  streams and squalls 'without serious difficulty' (jacar:C14110570000@0247); IGHQ (Aug 1942): the supply of motorised raiding forces is
+  'bound to be irregular' and they live on local stocks (jacar:C14060118200@1749-1750). Reliability h / l.
+- Forage, 11i and 21i: vegetables from Chinese settlements, pigs 10 to 50-60 a Chinese house, cattle in herds of 20-30, goats, chickens
+  5-30 a house, rice stocks and many rice merchants in the towns; streams in rubber gave potable water unfiltered
+  (jacar:C14110577900@1552-1555); Chinese houses always had chickens, pigs, vegetables and rice (jacar:C14110577800@1512); 21i cooked three
+  meals at a time after the midday meal, food keeping a day (jacar:C14110577800@1511; jacar:C14110577900@1541); section-requisitioned
+  cooking pots beat mess tins and saved firewood (jacar:C14110577900@1557). Reliability m. Forage works in towns and Chinese settlements,
+  not in jungle (editorial).
+- No J supply strain is stated in 5 Div's report for 13 Jan - 1 Feb 1942: no ration or ammunition shortage is mentioned, and captured rice
+  exceeded needs (jacar:C14110574000@1015). Reliability m. The strain was engineering and road space (editorial).
+- 5 Div column, Johore, from 20 Jan: Sugiura force - artillery group - Kawamura echelon - water-purification main body - 4 Field
+  Hospital - materiel collection party - Mukaida echelon (tanks) - 2 Field Hospital - ordnance service unit (jacar:C14110573400@0881);
+  31 Jan (Order 360): the materiel collection party and ordnance service unit forward to MS 23, half of each field hospital to Kulai
+  (jacar:C14110573600@0996). Reliability h.
+- Kuala Lumpur, 11 Jan 1942: requisitioning only by the divisional Materials Collection Team, other units forbidden; 2nd
+  Epidemic-Prevention and Water-Supply Unit to enter behind the leading regiment (jacar:C14110572100@0753; jacar:C14110572100@0755-0756).
+  Reliability h (orders). Captured stocks were gathered centrally, not by the finding unit (editorial).
+- Medical resupply, 11i: replenished from the rear on good roads in the first half; S of Kuala Lumpur the road demolitions stopped water
+  filters and medical stores, and requisitioned cloth was used for bandages ('not a war of hygiene but a war of roads')
+  (jacar:C14110577900@1540-1542). Reliability m.
+- 5 Div on Singapore Island, 8-15 Feb 1942: 3 days' rice and 2 days' biscuit a man; ammunition issue point at Honan Estate on the Johore
+  side (jacar:C14110574800@1087-1088). Reliability h.
+- III/114i (18 Div) approach, 5-8 Feb 1942: half a ration extra carried; lunch and supper cooked before moving and breakfast carried;
+  heavy weapons, ammunition and crossing stores brought forward by night (jacar:C14110616400@0576; jacar:C14110616400@0583-0586); lesson:
+  keep the type-B emergency ration for the worst case and issue a processed ration (rice cake or bread) between types A and B
+  (jacar:C14110617000@0775-0776). Reliability h.
+- Jungle supply (IGHQ, Aug 1942): first-line units carry a larger reserve; ammunition and ration issue points at route junctions, the
+  divisional transport delivering direct to unit trains; the number of weapons is limited by ammunition supply
+  (jacar:C14060118100@1713; jacar:C14060118100@1734). Reliability l.
+- Water and animals (IGHQ, late 1941): at least 10 L a man and 60 L a horse a day; horses fed anything available, salt regularly; water
+  buffalo as pack animals, loaded on the hindquarters, wetted hourly, 2 h of rumination after feeding (jacar:C14110549800@0335;
+  jacar:C14110550900@0363; jacar:C14110550900@0365). Reliability l.
+- Conflict: a C lecture says the IJ Guards 'lived on country drawing no rations' for 40 days and had no B echelon
+  (awm52-8divgs:notes-p95, above). The Guards records support living on local food after Klang (order 261) and at Batu Pahat, but show 3
+  days carried at the Perak and biscuit dropped by air at Batu Pahat; 5 Div had unit trains with 2 days' ration and issued 2 days at
+  Alor Star. Keep both: 'no rations drawn' is too strong as a rule for the J side.
+
+### Ammunition expenditure
+
+- I/4 Gds, Sungei Siput, 26-27 Dec 1941, 548 engaged over two days of attack: bn gun HE 18; HMG 3,575 ball + 210 tracer; grenade
+  discharger HE 113; rifle 5,561; pistol 20; hand grenades 40 [?] (jacar:C14110708000@1307). Reliability h (unit table). ~10 rifle rounds
+  a man over two days; ~950 rounds an HMG if the company had 4 guns (editorial).
+- I/4 Gds less 4 Coy, Klang, 10-11 Jan 1942, 404 engaged, ~18 h of action: HMG 1,836; rifle 4,990 (~12 a man); grenade discharger HE 80;
+  hand grenades 25; no bn-gun rounds entered (jacar:C14110709500@1369). Reliability h.
+- I/4 Gds cut off behind Batu Pahat, 16-27 Jan 1942, 354 all ranks (2 bn guns, 1 MG coy, AT pl), one action (Hill 160, 22 Jan) and nine
+  smaller ones: bn gun HE 24; HMG 2,633 (2,500 AP, 10 ball, 123 tracer); rifle 6,000; grenade discharger HE 70; hand grenades 32
+  (jacar:C14110711100@1462). Reliability h. ~17 rifle rounds a man in 11 days (editorial).
+- I/4 Gds, crossing and Singapore Island, 9-15 Feb 1942, 577 engaged (~480 with the battalion): bn gun HE 13 [? or 18]; HMG 3,621 (3,300
+  ball, 285 AP, 36 tracer); rifle 11,417; grenade discharger HE 86; hand grenades 5 (jacar:C14110712700@1554). Reliability h. ~24 rifle
+  rounds a man in six days, ~4 a man a day (editorial).
+- III/114i battalion group (18 Div; with regt-gun coy or pl, 2 Coy 12 Engr Regt, 5 Indep AT Coy), Singapore, by day: 9 Feb (crossing
+  under fire, then Pt 140; 527 men) rifle 333, LMG 665, HMG 2,340, discharger 14 (+ Type 98 24), bn gun 17
+  (jacar:C14110616500@0628); 10 Feb (Jurong Rd, four positions) rifle 1,070, LMG 6,025, HMG 1,860, grenades 20, discharger 49 (+ Type 98
+  110), bn gun 16, regt gun 25, AT 17 (jacar:C14110616600@0665); 11 Feb (Pt 145, stopped by shellfire) rifle 1,743, LMG 1,970, HMG 1,200,
+  grenades 32, discharger 69, bn gun 17 (jacar:C14110616700@0691); 12 Feb (Pt 200, dusk assault and night counter-attacks, ~6 h) rifle
+  2,760, LMG 4,430, HMG 3,610, grenades 115, discharger 121, bn gun 54, regt gun 14 (jacar:C14110616800@0723); 15 Feb (Gillman Barracks,
+  ~540 men) LMG 1,430, HMG 1,150, grenades 18, bn gun 13 (jacar:C14110616900@0763). Reliability h.
+- III/114i battalion group, summary 9-15 Feb 1942 (5 fighting days, ~500-650 men): rifle 5,906; LMG 14,520; HMG 10,190; grenades 228;
+  discharger 324; bn gun 117; regt gun 39; AT 5 HE + 12 AP (jacar:C14110617000@0778). Reliability h (the rifle, LMG and bn-gun totals
+  equal the daily sums; HMG 10,160 by day; discharger and grenades do not reconcile).
+- III/114i pattern (editorial): LMG + HMG 24,710 rounds against 5,906 rifle (4:1), and some rifle ammunition was fed to the LMGs
+  (jacar:C14110617000@0778; jacar:C14110616700@0691); per fighting day ~2,900 LMG, ~2,000 HMG, ~1,200 rifle, ~23 bn-gun and ~65
+  discharger rounds; ~57 small-arms rounds a man for the operation, ~11 a man a fighting day; the night fight (12 Feb) was the heaviest
+  day, the 15 Feb attack on ~200 men the lightest (~2,600 rounds).
+- III/114i tonnage (editorial estimate, not in the source): at ~0.03 kg a packed 6.5 mm round, ~5 kg a bn-gun round, ~0.8 kg a discharger
+  bomb and ~8 kg a regt-gun round, ~2.2 t in seven days, ~0.45 t a fighting day for a battalion group.
+- 18 Div short of ammunition: 18 Div was 'short even of infantry ammunition' on 11-12 Feb (25A summary, jacar:C14110761400); III/114i's
+  regt-gun company fired only 14 rounds on 12 Feb (jacar:C14110616800@0723). In contrast no shortage is stated for 5 Div on 12-14 Feb,
+  whose stall the report puts down to enemy artillery (jacar:C14110575400@1260). Reliability m.
+- 5 Div incl. attachments, 9-25 Dec 1941 (return of expenditure): rifle 63,247 [?]; pistol 234; MG 43,244 [?]; vehicle-mounted HMG 9,572
+  [?]; hand grenades 291; heavy grenade discharger 1,359; infantry gun 318; 37 mm 277 HE + 148 AP; tank 37 mm 83 + 30; 57 mm tank gun 247
+  + 30; Type 90 field gun 465 HE + 516 (jacar:C14110571000@0475). Reliability h (table) / m (digits marked [?]). ~6 rifle rounds a
+  rifleman for the period: either expenditure was very light or the return counts issues (editorial).
+- 5 Div incl. attachments, 26 Dec 1941 - 12 Jan 1942 (18 days, Kampar and Trolak): rifle 99,096 [?]; MG 17,?05; grenades 215; grenade
+  discharger 954; regimental gun 213 + 2?8 Type 41; 37 mm AT 118 HE + 57 AP; 37 mm tank gun 290 HE + 110 AP; 57 mm tank gun 530 HE; Type
+  94 mountain gun 249 [?]; Type 90 field gun 268 HE + 675 pointed + 33 smoke; 10 cm howitzer 376 [?]; 15 cm howitzer 268; explosive 437
+  [kg?] (jacar:C14110572600@0790). Reliability m. ~55 field-gun rounds a day for the division (editorial).
+- 5 Div incl. attachments, 13 Jan - 1 Feb 1942 (20 days): rifle 100,454; MG 39,563; grenade discharger 1,345; infantry gun 373; 37 mm AT
+  164 HE + 161 AP; Type 41 mountain gun 632; Type 94 mountain gun 953; field gun 415 HE + 2,552 shrapnel [?] + 56 smoke; 10 cm howitzer
+  419; 15 cm howitzer 320; 47 smoke candles; 40 irritant candles (jacar:C14110574000@1016). Reliability m-h (a few column heads
+  uncertain). ~5,371 artillery rounds, ~270 a day for the division (editorial).
+- 5 Div incl. attachments, 2-15 Feb 1942 (Singapore): rifle 1,722,225; MG 48,276; tank MG 25,977; grenades 872; heavy grenade discharger
+  2,282; infantry gun 508; 37 mm AT 687; tank 37 mm 1,242; tank 57 mm 4,554; Type 41 mountain gun 1,007; Type 94 mountain gun 8,897; Type
+  90 field gun 15,291 (incl. 98 smoke); Type 96 15 cm [?] 2,144 (jacar:C14110575400@1260). Reliability h (table). With 5 FA at ~36
+  guns [?], ~60 rounds a gun a day over 7 days of contact (editorial). The rifle figure is out of line with every battalion return
+  above (III/114i 5,906 and I/4 Gds 11,417 for the same week; ~12 battalions would give ~100,000-150,000); treat it as a possible
+  misreading (172,225?) until the frame is re-read (editorial).
+- 5 Div, night 29/30 Jan 1942, MS 28-29: the field-gun and medium battalions fired 'all their fire' in depth on both sides of the road at
+  Sugiura's request; the enemy at MS 29 withdrew at midnight (jacar:C14110573600@0977; jacar:C14110573600@0984). Reliability h; no count.
+- 5 FA, Johore Strait: ammunition dumped by the units for the crossing reached 23,450 [?] rounds (the fifth character may be 'day', not a
+  digit), with two days before the crossing given to dumping and survey (jacar:C14110578100@1591; jacar:C14110578100@1607). Reliability
+  m.
+- 5 FA ammunition train: worked far from the L of C, with only two gunners [per vehicle?] to replenish it, drivers also carrying
+  ammunition, heavy fatigue and accidents; running dumps and issue points weighed on the train commander when much was fired; ammunition
+  'abundant and supplied smoothly' was the base of the artillery's superiority ('one battery = three') (jacar:C14110578100@1591;
+  jacar:C14110578100@1600-1601). Reliability m.
+- 5 FA targets: oil tanks and magazines need many rounds, small calibres almost useless against magazines (jacar:C14110578100@1607).
+  Reliability m.
+
+### Fuel
+
+- 5 Div incl. attachments, 9-25 Dec 1941, fuel consumed in 18-L cans: petrol 2,710 (~48,800 L, ~10,700 imp gal); tank diesel 1,360
+  (~24,500 L); motor oil 2,695 (540 of them for tanks); gear oil 227; grease 217; cleaning oil 190 (jacar:C14110571000@0476).
+  Reliability h. Petrol ~630 imp gal (~2,900 L) a day and tank diesel ~1,440 L a day for a division of ~1,000 vehicles in a
+  bridge-bound pursuit (editorial).
+- 5 Div incl. attachments, 26 Dec 1941 - 12 Jan 1942 (18 days): petrol 4,830, tank petrol 350, motor oil 4,800 (550 for tanks), gear oil
+  520, grease 380, kerosene 250 (jacar:C14110572600@0791; jacar:C14110572600@0787). Reliability m (unit not stated; probably 18-L cans).
+  If cans, petrol ~87,000 L, ~4,800 L a day (editorial).
+- 5 Div incl. attachments, 13 Jan - 1 Feb 1942 (20 days): petrol 4,230, tank diesel 177, motor oil 3,850 (209 for tanks), gear oil 345,
+  grease 210 (6-kg tins), washing paraffin 338; the container is written as '180 [litre-character] capacity', read as 18-L cans
+  (jacar:C14110574000@1017). Reliability m. If cans, petrol ~76,000 L, ~3,800 L (~2.8 t) a day (editorial).
+- 5 Div incl. attachments, 2-15 Feb 1942 (Singapore): 1,250 drums of petrol read as 180-L drums (~225,000 L, ~165 t), plus 10 drums of
+  diesel and ~112 [?] of motor oil (jacar:C14110575400@1261). Reliability m (drum size read from the same '180' container phrase [?]).
+  ~16,000 L a day over 14 days (editorial).
+- Conflict (container unit): the same container phrase is read as an 18-L can for 13 Jan - 1 Feb and as a 180-L drum for 2-15 Feb.
+  On the can reading 5 Div burned ~2,900-4,800 L of petrol a day on the mainland; on the drum reading ten times that. The island figure
+  (16,000 L a day) is 3-5x the mainland can rate, in a fortnight when most lorries were held back on the Johore side. One of the two
+  readings is probably wrong; re-read jacar:C14110574000@1017 and jacar:C14110575400@1261 before calibrating (editorial).
+- MT42 carried fuel and rations for 2 weeks on the Saigon - Bangkok move (jacar:C14110628200@0288). Reliability m.
+- MT42 fuel, Jan 1942 (UNRESOLVED, probable misreading): 7,280 'L' for 2,800 vehicle-km on 8 Jan and 6,555 'L' for 2,520 vehicle-km on 27
+  Jan, both 2.6 L a vehicle-km (jacar:C14110629100@0604; jacar:C14110629100@0628). Reliability l as read. That is 5-10x a plausible rate
+  for a 1.5-2 t truck (~0.25-0.4 L/km); either the unit or the column (fuel per man-km, or tenths of a litre) is misread. Do not use it
+  until the company's statistical table (C14110629000 p39; C14110629300 p37-41) has been read.
+- Doctrine on petrol (IGHQ, late 1941): 'economise every round, every crust and every drop of petrol'; 'a drop of petrol is a drop of
+  blood': petrol evaporates in the heat, so do not over-open the jet and stop engines at every halt; captured enemy petrol and vehicles
+  are planned for (jacar:C14110549500@0315; jacar:C14110550500@0352; jacar:C14110549800@0334). Reliability l.
+
+### Captured stocks
+
+- Doctrine (IGHQ, late 1941): seize installations (oil wells, factories, ports, railways, communications) before they are wrecked,
+  since once wrecked they are not easily restored; seize enemy motor vehicles as fast as possible and fight with enemy petrol and rations
+  where asphalt roads are dense (jacar:C14110549500@0315; jacar:C14110549800@0334). Reliability l.
+- 5 Div north, 9-25 Dec 1941: 192 lorries, 30 motorcycles, 41 armoured vehicles and 6 aircraft captured (jacar:C14110571000@0472).
+  Reliability m.
+- 5 Div north, fuel captured 9-25 Dec in 18-L cans: petrol 21,160 [?], heavy oil 450, diesel 100 [?], motor oil 831, gear oil 291 [?]
+  (jacar:C14110571000@0472). Reliability m. If the petrol reading is right, ~8x the division's own consumption in the period
+  (editorial).
+- 5 Div north, rations and clothing captured at Jitra, Alor Star, Sungei Patani and Taiping, with bracketed 'quantities issued as
+  supply'; most figures illegible (jacar:C14110571000@0473-0474). Reliability m.
+- 5 Div central, 26 Dec 1941 - 12 Jan 1942: 461 lorries, 61 cars, 63 motorcycles, 13 tractors, 16 armoured cars, 54 [?] AFVs and
+  carriers; rations captured at Kampar, Slim River and Kuala Lumpur used for J supply; captured petrol 11,26? [?] units, more than twice
+  own consumption (jacar:C14110572600@0787-0789; jacar:C14110572600@0791). Reliability m.
+- 5 Div south, 13 Jan - 1 Feb 1942: 81 lorries, 45 cars, 8 motorcycles, 6 tractors, 2 water trucks, 14 'tanks' [carriers]; fuel 2,500
+  petrol, 3,300 paraffin, 243 motor oil, 500 coconut oil in the same containers as its consumption return; 701 prisoners
+  (jacar:C14110574000@1014). Reliability m.
+- 5 Div south, food seized 17 Jan - 5 Feb [?]: Seremban 6,500 bags of polished rice (100 kg) = 650 t and 35,000 bags of paddy; Gemas
+  1,175 bags (175 issued); Johore Bahru 6,000 bags (440 issued); 96,000 cigarettes, all issued (jacar:C14110574000@1015). Reliability m
+  (faint numerals). ~61 t of captured rice issued in the period (editorial).
+- 5 Div Singapore, 2-15 Feb 1942: 600 lorries, 81 cars and 100 motorcycles captured (jacar:C14110575400@1258); food captured at Bukit
+  Panjang, Bukit Timah and the race course used at once, 100 t of the 190 t of rice captured fed the division
+  (jacar:C14110575400@1259). Reliability h.
+- I/4 Gds captures (J claims): Sungei Siput 26-27 Dec, 80 POW, 65 rifles, 8 LMG, 7 SMG, 3 dischargers [2-in mortars?], 7,600 rounds,
+  3-4 AFVs claimed (jacar:C14110708000@1308; jacar:C14110707600@1292); Klang 10-11 Jan, 4 POW, 1 AFV destroyed, 8 rifles, 1 MG [?], 1 car
+  (jacar:C14110709500@1370); Singapore 9-15 Feb, 287 rifles, 23 MG, 11 mortars, 11 vehicles, 1 armoured car, 10 SMG, 1,000 grenades,
+  160 + 280 boxes of ammunition [?] (jacar:C14110712700@1555). Reliability h (unit tables) / m (claims).
+- I/4 Gds at Klang: rice 20,000 [bags or kg?] and sugar 8,500 [unit?] captured (jacar:C14110709500@1370); order 268 to seize civilian
+  craft, pier facilities and military stores at Klang and Port Swettenham (jacar:C14110709800@1388). Reliability h (units unclear).
+- III/114i, Singapore, 9-15 Feb 1942: 1,577 PW (52 officers; ~1,500 at Gillman Barracks, ~500 fit), 38 LMG, 2 [2?] HMG, 185 rifles, 14
+  SMG/automatic rifles, 4 AA guns, 3 mortars, 1 AT gun; 95 motor vehicles, 8 carriers, 17 motorcycles, 5 searchlights, 2 sound locators,
+  50 telephones; ammunition 27,500 rifle, 2,250 LMG, 2,720 HMG, 5,000 automatic-rifle, 2,400 AA and 600 artillery rounds
+  (jacar:C14110617000@0779); most vehicles and the AA guns came from rear areas on the Jurong road on 10 Feb (54 vehicles, 6 carriers,
+  4 AA guns; jacar:C14110616600@0666). Reliability h.
+- 25th Army, landing to Johore Bahru: captured ~13 aircraft, 330 guns, 550 MGs, 5,000 rifles, 50 tanks and armoured cars, 3,600
+  vehicles, 800 locomotives and wagons; ~8,000 prisoners (jacar:C14110770200@0104). Reliability l (map legend summary).
+- Airfields: Kuala Kubu airfield (~1,000 x 200 m) found with petrol tins set out on it as obstacles (jacar:C14110572100@0725); KL airfield
+  and station reported demolished 13:30 10 Jan (15:00) by air, yet the airfield and wireless station were occupied by Watanabe Force the
+  evening of 11 Jan (jacar:C14110572100@0737; jacar:C14110572100@0758). Reliability m.
+
+### Bridges and engineer repair
+
+- Pre-war expectation, Sep 1941: the General Staff expected prepared bridge and road demolitions on the frontier roads and ordered
+  countermeasures studied; agents reported, 15-23 Jul 1941, 17 charges placed at night round the 1st and 2nd pillboxes at the Sadao
+  frontier, 11 at the road fork N of Jitra, and every concrete bridge on the Jitra roads with 4 charges; charges also reported on the
+  railway and in the Johore road net (jacar:C14110610400@0025-0028; jacar:C14110610700@0063). Reliability l-m (agents' reports).
+- Counts: ~30 demolitions repaired on the 5 Div main axis and ~20 on the Ando axis, 9-25 Dec, with timber for repair near each site and
+  stone dumps along the main road (jacar:C14110570000@0241; jacar:C14110570000@0244); 25 destroyed bridges N of Grik by 17 Dec and ~20
+  repaired by III/42 on the Kroh - Kuala Ketil road (jacar:C14110570400@0363); ~80 road bridges repaired or rebuilt by 5 Div, Gemas -
+  Johore Bahru, 13 Jan - 1 Feb (jacar:C14110573100@0803); 25th Army in all, landing to Johore Bahru (55 days, 1,100 km), 250 road
+  bridges repaired, railway bridges excluded (jacar:C14110770200@0101). Reliability m / l. ~1 bridge per 4.4 km of advance, ~4.5 a
+  day for the army (editorial).
+- Counts by stretch on the 25A map: Kroh road 6; near Kuala Kangsar 4; S of Ipoh (Kampar) 10; S of Slim 4; Jemaluang - Kluang road [?] 12;
+  coast road S of Batu Pahat 3 (jacar:C14110770200@0102-0104). Reliability l.
+- Density, Johore trunk road: 7 bridges MS 36-31 and 7 MS 25-21 (~1.4 a mile); 6 on the Paloh - Yong Peng road; 3 Ayer Hitam - Kluang
+  (jacar:C14110573600@0968; jacar:C14110573600@0997-2; jacar:C14110573400@0908; jacar:C14110573500@0938). Reliability m.
+- Repairs, 5 Div north, 10-14 Dec 1941: Prik [?] bridge ~7 km N of Sadao ~06:30 -> 15:35 10 Dec, ~9 h (1 Tk Regt and Kawamura
+  engineers); the big Thung Pho demolition, 10 Dec -> 18:30 11 Dec, >1 day by an infantry battalion under engineer direction, vehicles
+  pushed past one at a time; bridge S of Changlun ~4 1/2-6 1/2 h by 3 engineer platoons, 11 Dec; Jitra bridge passable 03:30 13 Dec, ~1
+  1/2 h after the blow if Kirby's time; Kepala Batas bridge 10:00 -> 21:00 13 Dec, 11 h, with ~200 infantry added for rain and lack of
+  labour; Alor Star rail bridge (damaged, not dropped) fit for motor vehicles 07:30 -> 10:00 14 Dec, 2 1/2 h
+  (jacar:C14110570200@0272-0291; jacar:C14110570200@0305; jacar:C14110570300@0320-0321; jacar:C14110570300@0336). Reliability m-h.
+- Repairs, 5 Div north, 16-25 Dec 1941: bridge N of MS 40 (~14 km N of Kuala Ketil) 04:00 -> 15:30 16 Dec, 11 1/2 h + 2 h more for tanks;
+  Kuala Ketil W and SW bridges over the Muda, night 16/17 -> 10:30-15:30 19 Dec, ~2-2 1/2 days against an estimate (06:30 17 Dec) of 3-4
+  days for lorries and ~1 week for tanks, with parties of ~200, then 100 + 120 + 80 men and 1 coy of 3 Tk Gp engineers; Kulim - Serdang,
+  4 bridges in sequence done 09:00, 10:50, 13:00 and 20:30 20 Dec, 13 1/2 h for 4; Selama bridge 06:00 21 Dec -> 18:30 22 Dec, ~36 h,
+  with three engineer units; Pondok Tanjong bridge, first crossing 15:15 24 Dec, 5 h late, 'took only a few vehicles, part had sagged',
+  the concentration at Taiping a day late (jacar:C14110570300@0345-0351; jacar:C14110570400@0361; jacar:C14110570500@0411-0427;
+  jacar:C14110570500@0449-0450). Reliability m-h.
+- Main river bridge: on 24 Dec the Army's air reconnaissance judged the Kuala Kangsar Perak bridge repairable in 3 days; the division's
+  engineers on the ground said at least 10, and the division crossed at Blanja instead (jacar:C14110570500@0452). Reliability h.
+- Rail bridges: the three rail bridges at the frontier were 'a week's work for one railway company'; a 35 m rail bridge needed ~half a
+  day (jacar:C14110570200@0268; jacar:C14110570200@0273). Reliability m.
+- Mud: 'repaired places turned to deep mud' after squalls, greatly affecting tanks and motor vehicles; the Saeki start slipped ~half a
+  day on 10-11 Dec for this reason (jacar:C14110570000@0237; jacar:C14110570200@0275-0276); IGHQ: squalls 'wreck roads and wash away
+  bridges' (jacar:C14110549400@0306). Reliability m / l.
+- Repairs, 5 Div central, 30 Dec 1941 - 8 Jan 1942: Kampong Kuala Dipang (Sungei Kampar) 18:30 30 Dec -> 12:00 31 Dec (20:00-13:30),
+  17 1/2 h; 2 km S of it, one engineer company, 11:30-19:30 31 Dec, 8 h; 2 km N of Kampar, engineers 10+ casualties under fire, 1 Jan; 3 km
+  N of Kampar, emergency tank crossing 2 h (02:30-04:30) and the bridge 7 h (06:30-13:30) 3 Jan; Tapah, foot crossing ~1 h, full bridge
+  ~27 1/2 h (11:30 4 Jan - 15:10 5 Jan); two bridges near Tanjong Malim, one coy each after a 4-h move, both done by 18:30 8 Jan, < 9 h
+  (jacar:C14110571800@0616; jacar:C14110571900@0626; jacar:C14110571900@0665; jacar:C14110572000@0674-0676; jacar:C14110572000@0721).
+  Reliability m-h.
+- Repairs, 5 Div central, 8-11 Jan 1942 (Tanjong Malim - KL): Tanjong Malim ~6 h, done 01:00 9 Jan (02:30); 2 km N of Kerling 10:30-15:30
+  9 Jan, 5 h; rail crossing S of Kerling 13:00-19:00 9 Jan, 6 h; Rasa, material arrived ~22:30 9 Jan, steady work from 01:30, done 11:30
+  10 Jan: ~10 h effective, ~13 h from the arrival of the material, all of it lorried from Tanjong Malim; Serendah done 07:00 11 Jan, ~24 h
+  after the blow; 7 km SE of Rawang, a company sent ahead by bicycle, 11:00-20:00 11 Jan, 9 h, troops passing meanwhile by a bypass to
+  the N; 'all road and bridge demolitions as far as Kuala Lumpur repaired by 21:30 11 Jan' (jacar:C14110572100@0733-0740;
+  jacar:C14110572100@0759-0760; jacar:C14110572100@0771; jacar:C14110584600@1382-1392). Reliability m-h. The slow case (Rasa) was
+  slow because the bridging material was late, not the work (editorial).
+- Repairs, 5 Div south, Jan 1942: small bridges in a run of 3-7 took one company or group ~1 1/2-5 h each (MS 41-38, four done 09:30,
+  11:00, 12:10 and 14:30 29 Jan (11:00, 12:30, 13:40, 16:00); MS 34-31, three done 05:00, 10:30, 15:00 30 Jan (06:30, 12:00, 16:30);
+  MS 25-21, six of seven between before dawn and 16:30 31 Jan (18:00)) (jacar:C14110573600@0974; jacar:C14110573600@0985;
+  jacar:C14110573600@0997-2). Reliability h.
+- Repairs, 5 Div south, large bridges: Segamat (65 m) by three companies, the enemy gone before dawn, done 17:30 21 Jan (19:00); Ayer
+  Hitam MS 60 (~50 m), taken 04:00 26 Jan (05:30), done 15:30 and 20:00 (17:00, 21:30): 12-16 h; the 50 m Gemas river bridge under
+  shellfire ~2 1/2 days, done 19:00 18 Jan (20:30); four Genuang - Labis bridges, 140 m in all, ~1 day (jacar:C14110573400@0893;
+  jacar:C14110573500@0943; jacar:C14110573300@0860; jacar:C14110573400@0899). Reliability h. The rail bridge E of Gemas repaired by
+  ~12:30 17 Jan (Demolitions and route denial, above) is a different bridge.
+- Engineer organisation: two engineer regiments (5 Engr and 15 Indep Engr) leapfrogged, one company to a gap, the 1st Engineer
+  commander allotting sites, and the 8 Jan order told the engineers to pass the motorised units and agree work sites between themselves
+  (jacar:C14110572000@0718; jacar:C14110572100@0731; jacar:C14110573500@0962; jacar:C14110573600@0985); a heavy-ferry element of 3 Tk Gp
+  engineers followed in the 2nd echelon (jacar:C14110572100@0743-0744); on 24 Jan 5 Div centralised all engineers under its own control
+  (jacar:C14110573500@0914). Reliability m-h. Gaps 2-5 km apart were worked at once and the front stayed about one repair time
+  (5-10 h) ahead of the wheels (editorial).
+- Engineer scale (IGHQ, Aug 1942): a division advancing on one road in Malaya needed at least six road/traffic-engineer companies, more
+  with a tank group, in 2-3 engineer groups able to repair 2-3 blown bridges in depth at once; at a blown bridge the 1st echelon's own
+  engineer company first throws a footbridge, the infantry crosses and presses on, and the 1st engineer group repairs for vehicles, often
+  needing artillery and AA cover (jacar:C14060118200@1743-1748). Reliability l (later summary).
+- Effect of demolitions (5 Div and lessons): demolitions separated the infantry from its guns rather than stopping it; on 29 Jan at MS 30
+  a counter-attack by ~1,000 hit the leading battalion 'exploiting the separation of our infantry from its guns'
+  (jacar:C14110573600@0967); 11i: demolished bridges are 'the greatest obstacle' to mounted units and cannot in practice be prevented;
+  heavy weapons kept up only by dismantling guns and carrying motorcycles across; artillery and tanks could not follow, so the pursuit
+  became infantry-only (jacar:C14110577900@1546-1548; jacar:C14110577900@1563-1564). Reliability h / m.
+- Seizure: 5 Recon's first principle was to seize bridges before they were blown, by picked parties at night or through jungle
+  (jacar:C14110578000@1570); 5 FA: sudden fire on rear key points sometimes made the British miss the moment to blow a bridge
+  (jacar:C14110578100@1610). Reliability m.
+- Race outcomes, north, Dec 1941: forestalled or failed: Chichi-pachang (charges removed), Changlun ('prepared demolitions could not be
+  fired'), Alor Star rail bridge (not dropped), the bridges 5 km and 3 km N of Kuala Ketil (left intact), the Kulim - Selama - Taiping
+  road (reported intact 19 Dec); fired in time: Alor Star road bridge (seconds before the motorcycle platoon), all Muda road and rail
+  bridges, Kuala Kangsar road and rail (night 22/23 Dec), Blanja pontoon (blown 23/24 Dec despite an aircraft over it all night)
+  (jacar:C14110570100@0255; jacar:C14110570200@0288; jacar:C14110570300@0320; jacar:C14110570300@0345-0348;
+  jacar:C14110570400@0379; jacar:C14110570500@0433; jacar:C14110570500@0442-0449; jacar:C14110570900@0468). Reliability m-h.
+- Covered demolitions (conflict): 5 Div: 'in view of our fierce advance made possible by the engineers' lightning repairs, he progressively
+  placed troops on the far bank of demolition points or laid artillery fire on them' (jacar:C14110570100@0252; jacar:C14110570100@0256);
+  5 FA: the C pattern was a demolished bridge with wire, mines and AT guns at the gap and guns behind firing on the site to stop repair
+  (jacar:C14110578100@1581; jacar:C14110578100@1604-1605). Reliability m. Against this the Changi syndicate says demolitions were 'in
+  practically every case' left uncovered (awm52-8divgs:notes-p62, above). Keep both; the J record suggests covering became common after
+  the north.
+- C rearguard as seen by 42i: 2-4 lorry-loads of mainly automatic weapons left to blow the bridges, the withdrawal bound ~10 miles a night,
+  all by lorry (jacar:C14110577700@1489). Reliability m.
+- Mines and traps: demolished bridges S of Tanjong Malim booby-trapped (mines, grenades) and houses fitted with time bombs
+  (jacar:C14110572000@0717); mines laid with the demolitions 9 Jan (jacar:C14110572100@0728-0729); Labis bridge mines cleared 23 Jan
+  (jacar:C14110573400@0906); Kluang airfield mined, engineers clearing 26 Jan (jacar:C14110573500@0944); fuel oil let down streams and
+  fired with incendiaries to catch men in culverts, road mines and trench booby traps common (jacar:C14110577800@1523-1524). Reliability
+  m-h.
+- Demolition depth S of KL: 12 Jan air report, 'bridges from KL to S of Seremban almost all heavily demolished, some with no piers left';
+  no enemy N of Seremban (jacar:C14110572100@0772). Reliability m.
+- Causeway: 5 Div learned at 09:35 31 Jan (11:05) that it was down; aircraft reported two breaches and 'countless mines' were said to
+  be laid near it (jacar:C14110573600@0989; jacar:C14110573600@0999). Reliability h (time learned) / l (mines, hearsay).
+- Supply road on the island: on 13 Feb two engineer platoons were taken from the line to repair 5 Div's supply road under the transport
+  unit (jacar:C14110575000@1194-1195). Reliability h. A J supply route needed engineer effort within 4 days of landing (editorial).
+
+### Air supply and air threat
+
+- Air drop to I/4 Gds cut off behind Batu Pahat, answering a radio request: 15:00 19 Jan 1942 (16:30), 8 boxes from 5 aircraft with 8,640
+  rifle + 3,510 MG rounds; 21 Jan wireless dry batteries; 22 Jan hard biscuit; later tobacco (jacar:C14110711600@1494;
+  jacar:C14110710700@1432; jacar:C14110710800@1450). Reliability h. The one drop exceeded the battalion's whole 11-day expenditure of
+  6,000 rifle and 2,633 HMG rounds (editorial).
+- Conflict (J sources): IGHQ (Aug 1942) says air supply cannot sustain a unit in jungle, citing the Kimura Det and II/20i [?] on Bataan
+  and the 'Oka Battalion near Batu Pahat' (jacar:C14060118100@1734); the Guards battalion's own report shows ammunition, batteries and
+  biscuit delivered and food requisitioned locally. Keep both; the identity of the 'Oka Battalion' is not yet settled.
+- Airfield work: 5 Div was told by Army Op Order 102 to help 3rd Air Group open KL airfield before resuming the pursuit, ~11-12 Jan
+  (jacar:C14110572100@0762; jacar:C14110572100@0767; jacar:C14110572200@0774). Reliability h. An airfield-repair pause for the ground
+  advance (editorial).
+- Air threat on the road: British aircraft strafed and bombed the 5 Div column near Gemas on 16 Jan; orders of 22 and 24 Jan require AA
+  cover at demolition sites and concealment and dispersal on the road (jacar:C14110573800@1006; jacar:C14110573400@0889;
+  jacar:C14110573500@0917). Reliability h.
+- Air losses: III/114i's Type 92 bn gun was lost to a British aircraft's bomb on 9 Feb (jacar:C14110616500@0613). Reliability h.
+- L of C, Dec 1941 - Jan 1942: no air attack on MT42's Saigon - Bangkok move, though the 29 Dec orders stress concealment from the air
+  (jacar:C14110628200@0308); Bangkok bombed 8 Jan, no company loss stated; 15th Army trucks camouflaged under factory roofs and billeted
+  dispersed at Taiping (jacar:C14110629000@0554-0555). Reliability m.
+
+### Losses (Japanese equipment)
+
+- 5 Div incl. attachments, 9-25 Dec 1941: 1 Type 90 field gun, 2 infantry guns, 1 medium tank, 11 lorries, 20 motorcycles, 4 sidecars, 2
+  cars (jacar:C14110571000@0475). Reliability h.
+- 5 Div, 26 Dec 1941 - 12 Jan 1942: 1 medium tank (jacar:C14110572600@0790). Reliability m.
+- 5 Div incl. attachments, 13 Jan - 1 Feb 1942: 2 cars, 11 sidecars, 17 [?] lorries, 2 medium and 2 light tanks; 34 rifles, 10 LMGs, 4
+  grenade dischargers (jacar:C14110574000@1016). Reliability m (faint numeral).
+- 5 Div, 2-15 Feb 1942: 2 medium tanks, 2 field guns, 1 mountain gun, 1 37 mm gun, 10 MGs, 15 wireless sets, 7 vehicles
+  (jacar:C14110575400@1260). Reliability h.
+- I/4 Gds weapons lost: Sungei Siput 1 LMG, 1 rifle (jacar:C14110708000@1307); Klang 1 pistol (jacar:C14110709500@1369); Batu Pahat 1 HMG,
+  repairable (jacar:C14110711100@1462); Singapore 2 HMG sights [?], 2 LMG, 1 rifle (jacar:C14110712700@1554). Reliability h.
+- III/114i, 9-15 Feb 1942: 1 Type 92 bn gun (+2 ammunition boxes), 24 rifles, 8 bayonets, 3 LMGs, 1 LMG barrel, 1 grenade discharger,
+  'all destroyed by enemy shells and air bombs' (jacar:C14110617000@0778). Reliability h.
+- MT42: no vehicle losses on the pages read; every column had a recovery party with a medic at the tail to collect broken-down vehicles,
+  and the column reached Bangkok with 'all vehicles, no incident' (jacar:C14110628200@0295; jacar:C14110628200@0298;
+  jacar:C14110628200@0304). Reliability h.
+- Doctrine: 'in tropical campaigns far more fall to disease than to bullets'; horses lost to heatstroke, laminitis after long rail and sea
+  transport, and trypanosomiasis (jacar:C14110549500@0316-0317; jacar:C14110550800@0362; jacar:C14110550900@0363-0365). Reliability l.
