@@ -21,6 +21,7 @@ from datetime import date, timedelta
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from common import DB, connect, hav  # noqa: E402
+from kanji_fold import fold  # noqa: E402
 
 MAX_WIN = 10
 PLAN = re.compile(r"\b(will|would|was to|were to|is to|are to|plan(?:s|ned)?|intend(?:ed|s)?|propos\w+|decided|decision|ordered|orders?|instruct\w+|should|expected|contemplat\w+|objectives?|mission)\b", re.I)
@@ -91,10 +92,11 @@ def _terms(query):
 def _fts(con, sql, query, params):
     """Run an FTS5 MATCH query; a query that is not valid FTS syntax is retried as one quoted phrase. The trigram tokenizer cannot
     match a term shorter than 3 characters (two-kanji words such as 戦車), so such a query becomes an AND of LIKE '%term%' scans."""
+    query = fold(query)   # same folding as the indexed text_f / heading_f columns
     terms = _terms(query)
     if terms and min(len(t) for t in terms) < 3:
         tab, alias = re.search(r"JOIN (\w+) (\w+) ON", sql).groups()
-        like = " AND ".join(f"{alias}.text LIKE ?" for _ in terms)
+        like = " AND ".join(f"{alias}.text_f LIKE ?" for _ in terms)
         sql2 = re.sub(r"FROM \w+_fts f JOIN (\w+ \w+) ON \S+", r"FROM \1", sql).replace(r"bm25(" + tab + "_fts)", "0")
         sql2 = re.sub(r"WHERE \w+_fts MATCH \?", "WHERE " + like, sql2)
         return con.execute(sql2, [f"%{t}%" for t in terms] + params).fetchall()
@@ -107,8 +109,9 @@ def _fts(con, sql, query, params):
 def snippet(text, query, width=240):
     """Text around the first query term found (case-insensitive), whitespace collapsed."""
     t = " ".join(text.split())
-    terms = _terms(query)
-    hits = [i for i in (t.lower().find(x.lower()) for x in terms) if i >= 0]
+    terms = _terms(fold(query))
+    tf = fold(t).lower()   # folded copy has the same length, so offsets carry over to the original text
+    hits = [i for i in (tf.find(x.lower()) for x in terms) if i >= 0]
     i = max(0, min(hits) - width // 3) if hits else 0
     out = t[i:i + width]
     return ("…" if i else "") + out + ("…" if i + width < len(t) else "")

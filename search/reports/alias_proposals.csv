@@ -1,0 +1,59 @@
+alias,unit_id,side,scope,evidence_ref,conf,count
+Imperial Guards (Konoye) Division,J_IGD,J,,jacar:11inf_3coy_1942 C14110584700 1453: Guards Div,l,348
+41st Infantry Regiment,J_41INF,J,,jacar:25army C14110546800 p.0113: 41i,l,242
+"25th Army line-of-communication, duty and service units (motor transport, land/sea duty, construction, airfield, anchorage, hospital, ordnance...)",J_LOCTPS,J,,jacar:25army: 第二十野戦道路隊,l,180
+"Sugiura Unit (21st Bde, Maj-Gen Sugiura, Johore)",J_SUGIURA,J,,jacar:C14110584700 C14110584700 f.1456: 杉浦部隊,l,170
+18th Division,J_18DIV,J,,jacar:25army: 18 Div,l,146
+III/11th Battalion (Ichikawa Detachment),J_III_11,J,,jacar:C14110584500 C14110584500 f.1340: 市川支隊,l,146
+21st Infantry Regiment,J_21INF,J,,jacar:25army: 21i,l,143
+4th Guards Infantry Regiment (Kokushi Detachment),J_4GDS,J,,jacar:bakri C14110759700: 4Gi,l,138
+I/4th Guards Battalion,J_I_4GDS,J,,jacar:bakri C14110760100 f.0897: 第一大隊,l,122
+"5th Guards Infantry Regiment (Iwakuro [岩畔] Pursuit Unit; earlier label ""Iwase"")",J_5GDS,J,,jacar:bakri C14110759700: Ⅱ/5Gi,l,95
+Independent anti-tank companies/units (numbered),J_ATKCOY,J,,jacar:25army C14110547100 p.0128: 独立速射砲第一中隊,l,88
+25th Army Signal Unit,J_25SIG,J,,jacar:25army C14110547100 p.0130: 電信第一連隊,l,81
+Saeki Detachment (JM-54 SAENI/SAINI/SAHEKI Unit: 5th Recon Regt nucleus + tank company),J_SAEKI,J,,jacar:campaign_summary_to_31jan C14110756700: 佐伯支隊,l,81
+"5th Field Transport Unit (8 ind MT bns 35, 42, 45, 55, 57, 59, 60, 61; 11 ind MT coys; 28 MT Regt)",J_5FTRANS,J,,jacar:25army C14110547100 p.0132: 独立自動車第三十五大隊,l,71
+25th Army Air Defense Unit (17th Field Air Defence Unit),J_ARMYAD,J,,jacar:25army C14110546800: 独立野戦高射砲第二十六中隊,l,70
+6th Tank Regiment,J_6TK,J,,jacar:25army: 6TK,l,61
+Bridging / river-crossing material companies (numbered),J_BRIDGE,J,,jacar:25army C14110547100 p.0131: 第二十一架橋材料中隊,l,60
+III/4th Guards Battalion (Yoshida Detachment),J_III_4GDS,J,,jacar:C14110584500 C14110584500 f.1327: 吉田大隊,l,60
+Mukoda [向田] Detachment (Kirby: Mukaide; JM-54: Kouda),J_MUKAIDE,J,,jacar:C14110584700 C14110584700 f.1440: 向田支隊,l,55
+5th Field Artillery Regiment,J_5FA,J,,jacar:campaign_summary_to_31jan C14110756700: 野砲兵第五連隊,l,51
+III/114th Battalion,J_III_114,J,,jacar:singapore_attack_cr C14110616200: III/114i,l,49
+5th Engineer Regiment,J_5ENGR,J,,jacar:diary_11inf_3coy_1941nov_dec C14110583500 f.0993: 工兵第五連隊,l,37
+Japanese 15th Army,J_15ARMY,J,,jacar:25army C14110546800 p.0111: 第十五軍,l,34
+3rd Heavy Field Artillery Regiment,J_3HFA,J,,jacar:25army C14110547100 p.0129: 野戦重砲兵第三連隊,l,33
+3rd Guards Infantry Regiment,J_3GDS,J,,jacar:cr7_singapore_island C14110712900 f.1558-1561: 近衛歩兵第三連隊,l,28
+15th Independent Engineer Regiment,J_15ENG,J,,jacar:25army C14110547100 p.0130: 独立工兵第十五連隊,l,23
+"Masaki Detachment (Imperial Guards advance, 4 Gds nucleus)",J_MASAKI,J,,jacar:campaign_summary_to_31jan C14110756700: 正木支隊,l,23
+8th Australian Division (A.I.F. Malaya),C_8AUSDIV,C,,jacar:C14110584700 C14110584700 f.1451: 濠洲第八師団,l,20
+II/4th Guards Battalion,J_II_4GDS,J,,jacar:bakri C14110760300 f.0907: Ⅱ/4Gi,l,18
+26th Independent Engineer Regiment,J_26ENG,J,,jacar:25army: 独立工兵第二十六連隊,l,17
+25th Army Headquarters (staff),J_ARMYHQ,J,,jacar:25army C14110547100 p.0128: 第二十五軍司令部,l,17
+14th Tank Regiment (light),J_14TK,J,,jacar:25army: 14TK,l,16
+3rd Air Group / Air Division (Lt-Gen Sugawara),J_3AIR,J,,jacar:C14110584700 C14110584700 f.1457: 第三飛行団,l,16
+9th Railway Regiment,J_9RLY,J,,jacar:25army: 鉄道第九連隊,l,15
+1st Independent Anti-Tank Battalion,J_1ATKBN,J,,jacar:25army C14110547100 p.0128: 独立速射砲第一大隊,l,14
+18th Heavy Field Artillery Regiment,J_18HFA,J,,jacar:25army C14110547100 p.0129: 野戦重砲兵第十八連隊,l,14
+23rd Independent Engineer Regiment,J_23ENG,J,,jacar:25army C14110547100 p.0130: 独立工兵第二十三連隊,l,14
+5th Independent Engineer Company/Regiment,J_5INDENG,J,,jacar:25army C14110547100 p.0130: 独立工兵第五中隊,l,13
+12th Engineer Regiment,J_12ENG,J,,jacar:25army C14110547100 p.0141: 工兵第十二連隊,l,13
+Japanese 16th Army,J_16ARMY,J,,jacar:army_navy_coop C14060092400 f.44: 第16軍,l,12
+5th Transport Regiment,J_5TRANS,J,,jacar:diary_11inf_3coy_1941nov_dec C14110583500 f.0993: 輜重兵第五連隊,l,11
+"1st Balloon Company (気球第一中隊), artillery observation",J_BALLOON1,J,,jacar:25army C14110547100 p.0140: 気球第一中隊,l,10
+2nd Tank Regiment,J_2TK,J,,jacar:25army: 2TK,l,9
+14th Independent Heavy Mortar Battalion (獨立臼砲第十四大隊),J_14HVYMORT,J,,jacar:25army C14110547100 p.0129: 独立臼砲第十四大隊,l,9
+Guards Engineer Regiment,J_GDSENG,J,,jacar:bakri C14110760100 f.0897: 近衛工兵連隊,l,9
+4th Independent Engineer Regiment,J_4ENG,J,,jacar:25army C14110547100 p.0130: 独立工兵第四連隊,l,8
+27th Australian Infantry Brigade,C_27AUSBDE,C,,jacar:div5_cr_singapore C14110574700 f.1045: 27iB,l,7
+18th Mountain Artillery Regiment,J_18MTNART,J,,jacar:25army C14110547100 p.0141: 山砲兵第十八連隊,l,6
+54th Infantry Brigade (18th Division),C_54BDE,C,,jacar:map_sg_island_progress: 54iB,l,6
+3rd Independent Mountain Artillery Regiment,J_3MTNART,J,,jacar:25army C14110547100 p.0129: 独立山砲兵第三連隊,l,5
+14th Independent Engineer Regiment,J_14ENG,J,,jacar:div5_cr_landing C14110568700 f.0086-0087: 独立工兵第十四連隊,l,4
+55th Infantry Brigade (18th Division),C_55BDE,C,,jacar:map_sg_island_progress: 55iB,l,4
+5th Railway Regiment (less one bn),J_5RLY,J,,jacar:25army C14110547100 p.0130: 鉄道第五連隊,l,2
+20th Independent Engineer Regiment,J_20ENG,J,,jacar:singapore_summary C14110761400 f.0944: 独立工兵第二十連隊,l,2
+124th Infantry Regiment (Borneo),J_124INF,J,,jacar:25army C14110547500: 124i,l,1
+Guards Artillery (Field Artillery) Regiment,J_GDSART,J,,jacar:bakri C14110760100 f.0897: 近衛野砲兵連隊,l,1
+12th Transport Regiment,J_12TRANS,J,,jacar:kotabharu C14110756100 f.0746: 輜重兵第十二連隊,l,1
+Independent trench mortar battalions (3rd and 5th; 16th in later sources),J_MORTAR,J,,jacar:sa_oob_1941nov C14060009300: 迫撃第三・第五大隊,l,1

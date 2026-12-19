@@ -19,6 +19,8 @@ from datetime import date, timedelta
 HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, HERE)
 import docs  # noqa: E402
+from kanji_fold import fold  # noqa: E402
+import ja_units  # noqa: E402
 from common import DB, ROOT, SEG, WIN_HI, WIN_LO, has_month, hav, is_heading, iso, parse_dates, tokens  # noqa: E402
 
 sys.path.insert(0, os.path.join(ROOT, "units"))
@@ -38,7 +40,7 @@ ECH_W = {"army_group": 6, "army": 6, "fleet": 5, "corps": 5, "div": 5, "command"
          "group": 4, "force": 3.5, "bn": 3, "hq": 3, "sqn": 2, "det": 2, "coy": 1, "bty": 1}
 MAX_DATE_WINDOW = 10   # days; wider windows are kept in the table but `gaps` ignores them
 SCHEMA = """
-CREATE TABLE sentences(src TEXT, n INTEGER, text TEXT, page TEXT, chunk_id TEXT, heading TEXT, date_lo TEXT, date_hi TEXT, date_basis TEXT, is_heading INTEGER, PRIMARY KEY(src,n));
+CREATE TABLE sentences(src TEXT, n INTEGER, text TEXT, page TEXT, chunk_id TEXT, heading TEXT, date_lo TEXT, date_hi TEXT, date_basis TEXT, is_heading INTEGER, text_f TEXT, PRIMARY KEY(src,n));
 CREATE TABLE mentions(src TEXT, n INTEGER, kind TEXT, id TEXT, surface TEXT, conf TEXT, method TEXT, start INTEGER);
 CREATE TABLE records(rid TEXT PRIMARY KEY, file TEXT, line INTEGER, type TEXT, src TEXT, s TEXT, d TEXT, dq TEXT, t TEXT, u TEXT, pl TEXT,
   unit_ids TEXT, place_ids TEXT, side TEXT, superseded INTEGER, conf TEXT);
@@ -51,7 +53,7 @@ CREATE TABLE units(id TEXT PRIMARY KEY, side TEXT, short TEXT, name TEXT, echelo
 CREATE TABLE oob_timeline(unit_id TEXT, parent_id TEXT, rel TEXT, from_date TEXT, to_date TEXT, src TEXT, conf TEXT, note TEXT);
 CREATE TABLE meta(k TEXT, v TEXT);
 CREATE TABLE doc_passages(id INTEGER PRIMARY KEY, src TEXT, path TEXT, item TEXT, ref TEXT, frame_or_page TEXT, date_lo TEXT, date_hi TEXT,
-  lang TEXT, heading TEXT, text TEXT, date_basis TEXT);
+  lang TEXT, heading TEXT, text TEXT, date_basis TEXT, heading_f TEXT, text_f TEXT);
 CREATE TABLE doc_mentions(pid INTEGER, kind TEXT, id TEXT, surface TEXT, conf TEXT, method TEXT, start INTEGER);
 """
 INDEXES = """
@@ -427,18 +429,72 @@ class Tagger:
 DOC_COLS = ("src", "path", "item", "ref", "frame_or_page", "date_lo", "date_hi", "lang", "heading", "text", "date_basis")
 
 
+def ja_tag(p, pid, d_, existing, mapper, pmap, un_cnt, pl_cnt):
+    """ja_rule unit/place mentions of a jacar passage (folded text, so offsets match the original); skips ones the English tagger already found."""
+    t = fold(p["text"])
+    mapper.src, mapper.d, mapper.ref = p["src"], d_, f"{p['src']} {p['ref'] or ''} {p['frame_or_page'] or ''}".strip()
+    have = [(m[1], m[5], m[5] + len(m[2])) for m in existing]
+    out, spans = [], []
+    for m in mapper.tag(t):
+        if any(h[0] == m[1] and h[1] < m[5] + len(m[2]) and m[5] < h[2] for h in have):
+            continue
+        out.append(m)
+        spans.append((m[5], m[5] + len(m[2])))
+    for m in ja_units.PlaceMap.tag(pmap, t):
+        if not any(h[0] == m[1] and h[1] < m[5] + len(m[2]) and m[5] < h[2] for h in have):
+            out.append(m)
+    for st, s_ in ja_units.unit_like(t):
+        if not any(a <= st < b or st <= a < st + len(s_) for a, b in spans):
+            e = un_cnt.setdefault(s_, [0, mapper.ref])
+            e[0] += 1
+    got = set(pmap.ja)
+    for s_ in pmap.strings(t):
+        if s_ not in got and not any(g in s_ for g in got):
+            e = pl_cnt.setdefault(s_, [0, mapper.ref])
+            e[0] += 1
+    return out
+
+
+def write_ja_reports(mapper, pmap, un_cnt, pl_cnt):
+    import csv
+    rd = os.path.join(os.path.dirname(os.path.abspath(__file__)), "reports")
+    def dump(name, header, rows):
+        with open(os.path.join(rd, name), "w", newline="") as f:
+            w = csv.writer(f)
+            w.writerow(header)
+            w.writerows(rows)
+    dump("ja_unmatched_units.csv", ["string", "count", "example_ref"], [(k, v[0], v[1]) for k, v in sorted(un_cnt.items(), key=lambda x: -x[1][0])])
+    dump("ja_unmatched_places.csv", ["string", "count", "example_ref"], [(k, v[0], v[1]) for k, v in sorted(pl_cnt.items(), key=lambda x: -x[1][0])])
+    dump("ja_ambiguous.csv", ["surface", "candidate_ids", "evidence"], mapper.ambig)
+    dump("alias_proposals.csv", ["alias", "unit_id", "side", "scope", "evidence_ref", "conf", "count"],
+         [(a, u, u[0], "", v[1], "l", v[0]) for (a, u), v in sorted(mapper.proposals.items(), key=lambda x: -x[1][0])])
+    dump("place_proposals.csv", ["name_as_written", "romanised", "place_id_or_latlon", "evidence_ref", "conf"],
+         [(ja, en, "", ev, "l") for (ja, en), ev in sorted(pmap.proposals.items())])
+    log(f"ja reports: unmatched units {len(un_cnt)}, unmatched places {len(pl_cnt)}, ambiguous {len(mapper.ambig)}, alias proposals {len(mapper.proposals)}, place proposals {len(pmap.proposals)}")
+
+
 def load_docs(con, tagger):
     """doc_passages (+ trigram FTS) from search/docs.py, and doc_mentions tagged on the English text only."""
     fam = defaultdict(int)
     ments = []
+    mapper = ja_units.Mapper(tagger.units, tagger.R)
+    mapper.names = {u: (tagger.units[u]["name"] if isinstance(tagger.units[u], dict) or hasattr(tagger.units[u], "keys") else "") for u in tagger.units}
+    pmap = ja_units.PlaceMap(ROOT)
+    un_cnt, pl_cnt = {}, {}
     for pid, p in enumerate(docs.passages(), 1):
-        con.execute(f"INSERT INTO doc_passages VALUES (?,{','.join('?' * len(DOC_COLS))})", (pid,) + tuple(p[k] for k in DOC_COLS))
+        con.execute(f"INSERT INTO doc_passages VALUES (?,{','.join('?' * (len(DOC_COLS) + 2))})",
+                    (pid,) + tuple(p[k] for k in DOC_COLS) + (fold(p["heading"]), fold(p["text"])))
         fam[p["src"].split(":")[0] + (":fulltext" if p["src"].endswith(":fulltext") else "")] += 1
         view = docs.tag_view(p["text"], p["lang"])
-        ments += [(pid,) + m for m in tagger.tag(view, p["src"], None, mid_date(p["date_lo"], p["date_hi"]))]
+        d_ = mid_date(p["date_lo"], p["date_hi"])
+        ms = list(tagger.tag(view, p["src"], None, d_))
+        if p["src"].startswith("jacar:"):
+            ms += ja_tag(p, pid, d_, ms, mapper, pmap, un_cnt, pl_cnt)
+        ments += [(pid,) + m for m in ms]
     con.executemany("INSERT INTO doc_mentions VALUES (?,?,?,?,?,?,?)", ments)
-    con.execute("CREATE VIRTUAL TABLE doc_passages_fts USING fts5(heading, text, content='doc_passages', content_rowid='id', tokenize='trigram')")
-    con.execute("INSERT INTO doc_passages_fts(rowid, heading, text) SELECT id, heading, text FROM doc_passages")
+    write_ja_reports(mapper, pmap, un_cnt, pl_cnt)
+    con.execute("CREATE VIRTUAL TABLE doc_passages_fts USING fts5(heading_f, text_f, content='doc_passages', content_rowid='id', tokenize='trigram')")
+    con.execute("INSERT INTO doc_passages_fts(rowid, heading_f, text_f) SELECT id, heading_f, text_f FROM doc_passages")
     log(f"doc passages {sum(fam.values())} ({', '.join(f'{k} {v}' for k, v in sorted(fam.items()))}); "
         f"doc mentions {len(ments)} (unit {sum(1 for m in ments if m[1] == 'unit')}, place {sum(1 for m in ments if m[1] == 'place')})")
 
@@ -499,9 +555,9 @@ def main():
 
     # --- sentences
     srows = load_sentences()
-    con.executemany("INSERT INTO sentences VALUES (?,?,?,?,?,?,?,?,?,?)", srows)
-    con.execute("CREATE VIRTUAL TABLE sentences_fts USING fts5(text, content='sentences', content_rowid='rowid', tokenize='trigram')")
-    con.execute("INSERT INTO sentences_fts(rowid, text) SELECT rowid, text FROM sentences")
+    con.executemany("INSERT INTO sentences VALUES (?,?,?,?,?,?,?,?,?,?,?)", [tuple(r) + (fold(r[2]),) for r in srows])
+    con.execute("CREATE VIRTUAL TABLE sentences_fts USING fts5(text_f, content='sentences', content_rowid='rowid', tokenize='trigram')")
+    con.execute("INSERT INTO sentences_fts(rowid, text_f) SELECT rowid, text_f FROM sentences")
     log(f"sentences {len(srows)} ({len(DATE_FIXED)} bare-day sentences re-dated from the records citing them)")
     sdate = {(r[0], r[1]): (r[6], r[7], r[8]) for r in srows}
 

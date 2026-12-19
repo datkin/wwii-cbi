@@ -1,0 +1,394 @@
+surface,candidate_ids,evidence
+18 Div,J_18DIV|C_18DIV,"jacar:25army: later events, not the plan.
+- **J_124INF / J_35BDE (Kawaguchi):** listed as 欠如 (detached) from the 1"
+5 Div,J_5DIV,"jacar:25army C14110546800: any (printed 2〓AA, second digit hand-corrected to 6; agrees with 別表第二, which lists 独立野戦高射砲第二十六中隊 in "
+18 Div,J_18DIV|C_18DIV,"jacar:campaign_summary_to_31jan C14110756700: ime / main body late |
+| Kuala Lumpur | X+15 | 11 Jan (X+34) | **19 days late** |
+| Army main body ("
+18 Div,J_18DIV|C_18DIV,"jacar:campaign_summary_to_31jan C14110756700: servoirs–Bukit Timah racecourse), and positions of 11 Ind Div, 8 Aus Div (22, 27 Bdes), 44 Ind Bde, "
+5 Div,J_5DIV,jacar:campaign_summary_to_31jan  0804: date: 1941-12-21; place: Krian River (Selama); type: cross; detail_en: Head of 5 Div (II/11i) crosse
+5 Div,J_5DIV,jacar:campaign_summary_to_31jan  0810: 942-01-11; time: 20:00; time_malaya: 18:30; place: Kuala Lumpur; type: occupy; detail_en: 11th Inf (
+5 Div,J_5DIV,"jacar:cr5_klang: crossing and left 21:50 Malaya 9 Jan (jacar:C14110709900@1392; C14110709100@1349)**"". Supports the 5"
+5 Div,J_5DIV,"jacar:cr6_batu_pahat: 24 rows. The Japanese rows are the seaborne force by sub-unit, the regiment's other battalions and 5"
+5 Div,J_5DIV,"jacar:cr7_singapore_island: d 2 killed, 2 wounded. At 11:30 (order 206) the battalion **broke off** because the boundary
+  with "
+5 Div,J_5DIV,"jacar:cr7_singapore_island C14110712900 f.1583-1585: morning of the 11th and is pressing
+   into Singapore town.** The boundary between the division and "
+5 Div,J_5DIV,"jacar:cr7_singapore_island C14110712900 f.1589-1591: 346, Kokushi Detachment, **12 Feb 18:30 (Malaya 17:00)**, Hill 185 NE of the northern reservoir:
+1. "
+5 Div,J_5DIV,"jacar:cr7_singapore_island C14110712900 f.1605-1606: uthern reservoir - irregular
+   five-way junction about 3 km SSW of Paya Lebar; the line belongs to "
+5 Div,J_5DIV,"jacar:cr7_singapore_island C14110713100 f.1637-1638: Copy to: R.
+[This is the order behind the narrative's ""broke off at 11:00 because the boundary with "
+5 Div,J_5DIV,"jacar:cr7_singapore_island C14110713100 f.1637-1638: ry with 5 Div was extended"" (@1528, @1605). The five-way junction is the
+objective of order 205, so "
+5 Div,J_5DIV,jacar:cr7_singapore_island C14110713100 jacar:C14110713100@1637-1638: ; detail_en: Order 206: bn breaks off the attack and concentrates on △110 because the boundary with 
+18 Div,J_18DIV|C_18DIV,"jacar:div18_combat_report: presumably Tokyo. JM-54 has 21:00 Tokyo.
+   The enemy N of Kuala Krai was estimated at ~6,000.
+5. **"
+18 Div,J_18DIV|C_18DIV,"jacar:div18_combat_report: o loss figures, and its enemy strengths are estimates.
+
+- **S47 Mersing (A), `alt_ja`.** Add: ""**J ("
+18 Div,J_18DIV|C_18DIV,"jacar:div18_combat_report: me and the text says 22:30, the text is the odd one out.
+- **S34 Sarimbun (B), `alt_ja`.**
+  - Add """
+18 Div,J_18DIV|C_18DIV,"jacar:div18_combat_report: Already reflected by the singapore_summary rows.
+- **S43 Pasir Panjang (A), `alt_ja`.**
+  - Add ""**1"
+18 Div,J_18DIV|C_18DIV,"jacar:div18_combat_report: he Hill 226 dispute concerns the 14th (S44).
+- **S44 Depot Rd - Alexandra (B), `alt_ja`.**
+  - Add """
+18 Div,J_18DIV|C_18DIV,jacar:div18_combat_report C14110723800 C14110723800@0548: date: 1941-11-15; place: Canton; type: other; detail_en: 18 Div transferred from 23rd to 25th Army; 
+5 Div,J_5DIV,jacar:div5_cr_central: 110572100@0725); KL airfield and station demolished 13:30 (15:00) 10 Jan (jacar:C14110572100@0737); 
+8 Div,C_8AUSDIV,jacar:div5_cr_central: e 3rd Tank Group engineers followed in the 2nd Echelon (jacar:C14110572100@0743-0744). Supports the 
+5 Div,J_5DIV,"jacar:div5_cr_central: Jan had the airfield being demolished (jacar:C14110572100@0737, 0758); Army Op Order 102 then tied 5"
+5 Div,J_5DIV,"jacar:div5_cr_central C14110571200: ne pages in one line.
+- `events.csv`: 178 dated events with Tokyo and Malaya times.
+- `orders.csv`: "
+5 Div,J_5DIV,"jacar:div5_cr_central C14110571200: Gemas, 5 Div via Tampin–Gemas–Kluang after helping open KL airfield.
+
+**Annex totals 26 Dec–12 Jan ("
+5 Div,J_5DIV,"jacar:div5_cr_central: -0608; C14110571900@0634, 0641)"".
+- `j_losses`: ""'heavy losses at Kampar' (jawiki…, low conf)"" → **"""
+5 Div,J_5DIV,"jacar:div5_cr_central: - `alt_ja`: add ""5 Div report: 10 medium tanks + 1 rifle coy + engr pl broke 7 lines over 6 km (5 wi"
+5 Div,J_5DIV,"jacar:div5_cr_central: - `alt_ja`: add ""5 Div report: medium tanks alone at Slim bridge, held from 12:00 (13:30); claim 2 i"
+5 Div,J_5DIV,jacar:div5_cr_central: - `att_units`: J_III_11;J_4GDS → **J_II_11 (missing id);J_4GDS** — the 5 Div report calls the force 
+5 Div,J_5DIV,"jacar:div5_cr_central: dings or one place misreported — second-hand in this report (conf m).
+- `att_units`: J_4GDS — keep ("
+5 Div,J_5DIV,"jacar:div5_cr_central: ce the id exists: it fought W of Rawang on 10 Jan (below).
+- `alt_ja` (replace the earlier draft): """
+5 Div,J_5DIV,"jacar:div5_cr_central: el J_III_11 ""III/11 (Shiba)""; (b) leave units.csv until JM-54 is checked. Recommendation: (a) — the "
+5 Div,J_5DIV,jacar:div5_cr_central: ment that units.csv calls J_MUKAIDE is written 向田 (Mukōda/Mukaida) throughout Army Op Order 102 and 
+5 Div,J_5DIV,"jacar:div5_cr_central C14110572000 f.0709: must be kept strictly clear. 10. I am at ""Nab…[?] Estate"", later Trolak. Lt-Gen Matsui Takurō, GOC 5"
+18 Div,J_18DIV|C_18DIV,jacar:div5_cr_central C14110572100 f.0761: l Malaya was annihilated near Slim by 5 Div's fierce attack and pursuit; remnants retreating south. 
+5 Div,J_5DIV,jacar:div5_cr_central C14110572100 f.0766: astal-road area via Malacca. [Continues on frame 0767 (already transcribed): Mukōda Det under army; 
+5 Div,J_5DIV,"jacar:div5_cr_central C14110571700 C14110571700@0525: iping; type: order; detail_en: 25th Army Op Order A 49: cross the Perak, pursue, take Kuala Lumpur; "
+5 Div,J_5DIV,jacar:div5_cr_central C14110571700 C14110571700@0548-0551: date: 1941-12-26; time: 20:30; time_malaya: 19:00; place: Trong; type: order; detail_en: 5 Div Op Or
+5 Div,J_5DIV,jacar:div5_cr_central C14110571800 C14110571800@0611: anabe Det leaves Taiping for Lumut; Port Weld boats moved to Lumut; 6TK (less 1 coy) re-attached to 
+5 Div,J_5DIV,jacar:div5_cr_central C14110572100 C14110572100@0751: advance; detail_en: Kokushi Det pursuing E through Kg Dengkil[?] (~30 km SE of Klang) (as known to 5
+5D,J_5DIV,"jacar:div5_cr_landing: ty:
+  - 5D landed with only 300 of its vehicles in the main body and 91 on the Andō side. The rest ("
+5D,J_5DIV,"jacar:div5_cr_landing: table)**
+- 10 transports of 7,134-9,258 GRT.
+- Fitted capacity 273-749 men; actual loads 579-1,075 5"
+5D,J_5DIV,"jacar:div5_cr_landing: per tsubo; 30-60 craft per ship (jacar:C14110568700@0089-0091). Reliability m.
+
+**Second flight**
+- "
+5 Div,J_5DIV,"jacar:div5_cr_landing C14110567800: - Enemy (Thai) and own strength: 568200.
+  - Narrative 4 Nov - 8 Dec, with 25 Army Order No.1 and 5 "
+5D,J_5DIV,"jacar:div5_cr_landing C14110567800: 2 Dec X-day was fixed as 8 Dec.
+- **Ships and loads:**
+  - Main body: 10 ships, 11,622 men, of whom "
+5D,J_5DIV,"jacar:div5_cr_landing: 10569500@0228), so about 2,650 on 9 Dec.""
+- Add: ""the whole **Andō Det ground element was ~4,000** ("
+5D,J_5DIV,"jacar:div5_cr_landing: 第一連隊(一中隊欠) |
+| J_5DIV | 1941-12-08 | jacar:C14110568700@0095 | add | 8180 | reported | stated | m | "
+5D,J_5DIV,"jacar:div5_cr_landing: d | 8180 | reported | stated | m | 5D units in main-body first flight, 300 vehicles; plus Andō side "
+5 Div,J_5DIV,"jacar:div5_cr_landing C14110568300 f.0030: trol, lands at Chumphon 「チ」, Bandon 「バ」 and Nakhon 「ナ」 as separately directed. 9. The commanders of "
+18 Div,J_18DIV|C_18DIV,"jacar:div5_cr_landing C14110568300 f.0030: ands at Chumphon 「チ」, Bandon 「バ」 and Nakhon 「ナ」 as separately directed. 9. The commanders of 5 Div, "
+5 Div,J_5DIV,"jacar:div5_cr_landing C14110568300 f.0031: th Div. 12. The Army signal unit, based on Ryūjō
+[Maru] and 「コ」[?], provides communications between "
+5D,J_5DIV,"jacar:div5_cr_landing C14110568700 f.0083-0084: 400, 第十五航空通信隊ノ一部 100,
+気象第一中隊(一部欠) 70, 野戦高射砲第三十二大隊(?)ノ一中隊 150, 独立工兵第十一連隊(一中隊欠) [illeg].
+Vehicles: **5"
+5D,J_5DIV,"jacar:div5_cr_landing C14110568700 f.0086-0087: First flight, 5D: 歩兵第四十二連隊 **2,800** / 捜索第五連隊ノ装甲車中隊[?] 35 / 野砲兵第五連隊第三大隊(一中欠) 460[?] / 工兵第五連隊ノ一中隊 230"
+5D,J_5DIV,"jacar:div5_cr_landing C14110568700 f.0089-0091: / 3 / 3/5T (3 Coy 5 Transport) 88 / 8 / 1/3 5S (medical) 156 / 5 / 1/3 2Bo (water purif.) 36 / 4.
+**"
+5D,J_5DIV,"jacar:div5_cr_landing C14110568700 f.0089-0091: per tsubo: 2.3 / 2.2 / 2.6 / 2.9 / 3.1 / 2.3.** Transport commanders 丸谷少佐, 中村[?], 安藤[?] etc.
+備考: 1 5"
+5D,J_5DIV,"jacar:div5_cr_landing C14110568700 f.0089-0091: .
+備考: 1 5D及同配属部隊ノ自動車ハ第一次ニ輸送スルモノハ右ノミトス 本表以外ノ残数自動車ハ所要ノ運搬船ニ依リ第二次ニ輸送スルモノトス 2 阿蘇・鬼怒川ハ独立シテ上陸スルコトアルベシ[?] 3 "
+5D,J_5DIV,"jacar:div5_cr_landing C14110568700 f.0089-0091: リ第二次ニ輸送スルモノトス 2 阿蘇・鬼怒川ハ独立シテ上陸スルコトアルベシ[?] 3 5D配属部隊及航空部隊ノ主力ハ[illeg]ニ於テ乗船スルモノトス
+
+*Notes: 1. Only these "
+5D,J_5DIV,"jacar:div5_cr_landing C14110568700 f.0093-0095: 14 t, 749, 50 / (906) 九州 8,666 t, 512, 50 /
+(900) 竜城 [t illeg], 500, 5 / (810) 佐渡 7,180 t, 327, 50.
+"
+5D,J_5DIV,"jacar:div5_cr_landing C14110568700 f.0093-0095: DTL 176 / 7 / 5T(-3) 277 / 40 / 5S(-1/3)
+339 / 11 / 4 Field Hosp 208 / 9 / II Bo (water) 97 / 10. **"
+5D,J_5DIV,"jacar:div5_cr_landing C14110568700 f.0093-0095: .4 / 2.6.** Transport commanders: 市川少佐, 渡辺大佐, 田村大佐, 上木中佐, 三宅少佐, 中平大佐,
+岡部大佐, 友野中佐, 豊島大佐, 小林少佐.
+備考: 1 "
+5D,J_5DIV,jacar:div5_cr_landing C14110568700 f.0093-0095: D及同配属部隊ノ自動車ハ第一次ニ輸送スルモノハ右ノミトス 本表以外ノ残数自動車ハ所要ノ運搬船ヲ以テ第二次ニ輸送スルモノトス 2 九州ハ状況ニ依リ独立シテ行動スルコトアルヲ予期シ本区分ヲ決定シアリ 3 
+5D,J_5DIV,"jacar:div5_cr_landing C14110568700 f.0093-0095: トス 2 九州ハ状況ニ依リ独立シテ行動スルコトアルヲ予期シ本区分ヲ決定シアリ 3 5D配属部隊及航空部隊ノ主力ハ[illeg]ニ於テ乗船スルモノトス
+
+*Notes: 1. **Only these "
+5 Div,J_5DIV,"jacar:div5_cr_landing C14110569000 f.0121: d Air Group and 22nd Air Flotilla, Sanya, 28 Nov 1941
+[?]; this copy is the local agreement between "
+5D,J_5DIV,jacar:div5_cr_landing C14110569000 f.0124: 第一次: 5D 師団主力 「シンゴラ」 「シンゴラ」東側海岸 / 安藤支隊 「ターペー」「パタニ」 「ターペー」北側海岸、「パタニ」河口西側海岸 / 佗美支隊 「コタバル」 「ケランタン」河口東側「サ
+5 Div,J_5DIV,"jacar:div5_cr_landing C14110569000 f.0129: 力約9 集合点 カムラン湾 到着 X+?日迄ニ[?] 出発 第一回 X+?日午前 第二回 X+?日午後[?]; 佗美支隊 第一回 二 第二回 三 速力約9 カムラン湾.
+*First flight: "
+5 Div,J_5DIV,"jacar:div5_cr_landing C14110569000 f.0129: e at Sanya, sail 08:00 X-4 [actual: 07:20 4 Dec = X-4]; Takumi
+Det 3 ships, 16 kt. **Second flight: "
+5D,J_5DIV,"jacar:div5_cr_landing C14110569000 f.0130: 第四 上陸開始期日時刻及上陸日程: 第一次 5D 0200[?] X日 (figure reads ""0360""[?]) 払暁迄ニ二回揚陸シ一日半ニテ完了 / 佗美支隊 0130 X日頃 (状況止ムヲ"
+5 Div,J_5DIV,"jacar:div5_cr_landing C14110569100 f.0171-0207: , call signs and schedules. 0200-0203: notes and net
+diagrams. 0204-0207: second signals agreement ("
+5 Div,J_5DIV,"jacar:div5_cr_landing C14110569200 f.0211-0214: *Sketch 1, voyage net: Ryūjō Maru (Army), Kashii Maru (5 Div / Takumi), **Fushimi Maru (Uno Det)**, "
+5 Div,J_5DIV,"jacar:div5_cr_north: ards 4th Inf Regt, 1 field arty bn, 1 engineer coy, parts of medical unit and water dept; under GOC "
+5D,J_5DIV,"jacar:div5_cr_north C14110570200 f.0277-0279: , III/11i, ?/11i TA 1小, E, 5S 主力 (assembled by
+  [20:00?] 8 Dec). Second bracket: 「九日二一〇〇~二四〇〇到着ス」 ["
+5 Div,J_5DIV,"jacar:div5_cr_singapore: ssault crossing of a water obstacle""**
+- Night assault crossing of the Johore Strait, 8/9 Feb 1942, "
+18 Div,J_18DIV|C_18DIV,jacar:div5_cr_singapore: ~+42 h) (jacar:C14110574900@1147; jacar:C14110574900@1160). Engineers handed 30 folding boats on to 
+5 Div,J_5DIV,"jacar:div5_cr_singapore: ate in a wave that arrives after its fire support lifts.
+
+**R-TIME-1 (day and night phases)**
+- The "
+5 Div,J_5DIV,"jacar:div5_cr_singapore: 4110575000@1185).
+
+**R-WEAR-1 (J supply strain)**
+- 12-14 Feb: no ammunition shortage is stated for "
+18 Div,J_18DIV|C_18DIV,"jacar:div5_cr_singapore: un, 15,193 Type 90 field-gun and 2,144 15 cm rounds in 2-15 Feb (jacar:C14110575400@1260). Contrast "
+5 Div,J_5DIV,"jacar:div5_cr_singapore: - **Ammunition expenditure:** add the 5 Div table for 2-15 Feb (jacar:C14110575400@1260): rifle 1,72"
+5 Div,J_5DIV,"jacar:div5_cr_singapore: e above; 600 lorries, 81 cars and 100 motorcycles captured (jacar:C14110575400@1258).
+- **Losses:** "
+5 Div,J_5DIV,"jacar:div5_cr_singapore: efore the fighting: 574400. Weather and terrain: 574500. Enemy: 574600.
+  - Narrative 2-5 Feb, with "
+5 Div,J_5DIV,"jacar:div5_cr_singapore: cealment, signals, supply, medical, task organisation), 25 Army Order 168 and CoS
+    instructions, "
+5 Div,J_5DIV,"jacar:div5_cr_singapore: organisation, garrison map: 575200.
+  - Annex: units of outstanding merit; 25 Army citation (感状) to "
+5 Div,J_5DIV,"jacar:div5_cr_singapore: illery 10, tank regiment 10).
+  Each man carried 3 days' rice and 2 days' biscuit. 25 Army allotted "
+5 Div,J_5DIV,"jacar:div5_cr_singapore  f.1257-1261: - **5 Div own units, 2-15 Feb:** killed in action 547 (29 officers), died of wounds 16, died of dise"
+5 Div,J_5DIV,"jacar:div5_cr_singapore  f.1257-1261: tanks, heavy artillery and so on.
+- The 25 Army summary (`../singapore_summary/`, frame 0973) gives "
+5 Div,J_5DIV,"jacar:div5_cr_singapore: ontact.
+- **Strengths:** there is no strength return. The loss table with Kirby App.15's 15,342 for "
+5 Div,J_5DIV,"jacar:div5_cr_singapore: 34). This agrees with the 25A summary and
+  the first-written 2/19 times.
+- `att_arty_note`: add ""**"
+5 Div,J_5DIV,"jacar:div5_cr_singapore: **S37 Jurong Line (A)**
+- `alt_ja`: add ""5 Div: III/21i with tanks secured the Pengsiang bridge 1 km"
+5 Div,J_5DIV,"jacar:div5_cr_singapore: rse / Bukit Timah Rd (B)**
+- `att_units`: add **J_21BDE;J_42INF;J_21INF;J_3TKGP**.
+- `alt_ja`: add """
+5 Div,J_5DIV,"jacar:div5_cr_singapore: ort (jacar:C14110575000@1187).
+- `att_tanks`: add ""3TKGP (1TK, 6TK, Mukaida medium tanks) attached; "
+5 Div,J_5DIV,"jacar:div5_cr_singapore: 125 16:30
+  [18:00]; second envoy 17:00 [18:30]; 25A cease-fire received just before 18:30 [20:00]; "
+5 Div,J_5DIV,"jacar:div5_cr_singapore: 30 [20:00]; 21i took
+  hill 80 at 18:00 [19:30] (jacar:C14110575100@1227-1229)"".
+- `j_losses`: add """
+5 Div,J_5DIV,jacar:div5_cr_singapore: - `alt_ja` (S34-S45): 5 Div's own table gives KIA 547 against 542 in the 25A summary (frame 0973). K
+5 Div,J_5DIV,"jacar:div5_cr_singapore: summary (frame 0973). Keep the summary figure for
+  cross-division comparison and cite this one for "
+5 Div,J_5DIV,"jacar:div5_cr_singapore: Keep the summary figure for
+  cross-division comparison and cite this one for 5 Div.
+- Captures by 5"
+5 Div,J_5DIV,"jacar:div5_cr_singapore: probably carriers.
+- The 25A summary and this report differ by 5 KIA. Which should be the canonical "
+18D,J_18DIV|C_18DIV,"jacar:div5_cr_singapore C14110574700 f.1070: 斗司令所ヲ「スンゲイダンガエステート」東南方約三粁ニ推進ス
+第五師団長 松井太久郎
+下達法 軍隊区分ニ基ク各隊長ヲ集メ口達シタル後印刷交付 配布先 隷下指揮下各部隊各部 報告先 富集団 通報先 DG "
+18D,J_18DIV|C_18DIV,"jacar:div5_cr_singapore C14110574800 f.1097-1098: 兵勤 (ordnance
+  duty), 物收 (materiel collection), IBO; IA and IIA (I and II Bns 5 FA) gun positions; 1"
+18D,J_18DIV|C_18DIV,"jacar:div5_cr_singapore C14110574800 f.1097-1098: h] X-3[?] (sequence as written; probably ""X-3 to X-2""); X―2日朝出発 5P[?] — depart X-2
+  morning; X―3日中ニ"
+5 Div,J_5DIV,"jacar:div5_cr_singapore C14110574800 f.1105-1109: i river – Kranji river mouth – milestone 12.
+6. Army artillery: X-1 a part supports the Guards' and "
+5 Div,J_5DIV,jacar:div5_cr_singapore C14110574800 f.1105-1109: art supports the Guards' and 5 Div's feints; from morning X to X+1 15:00 [13:30] main body supports 
+18 Div,J_18DIV|C_18DIV,"jacar:div5_cr_singapore C14110574800 f.1105-1109: morning X to X+1 15:00 [13:30] main body supports 5 Div, a part neutralises enemy artillery facing 1"
+5 Div,J_5DIV,"jacar:div5_cr_singapore C14110574800 f.1105-1109: its continue.
+10. Army troops under the 3rd Tank Group commander cross from night X+1 mainly on the "
+5 Div,J_5DIV,jacar:div5_cr_singapore C14110574800 f.1105-1109: the 3rd Tank Group commander cross from night X+1 mainly on the 5 Div front and concentrate behind 5
+5D,J_5DIV,"jacar:div5_cr_singapore C14110574800 f.1105-1109: Signed 第二十五軍司令官 山下奉文. Method: given orally to div commanders, then printed copies. Distribution GD, "
+18D,J_18DIV|C_18DIV,"jacar:div5_cr_singapore C14110574800 f.1105-1109: ed 第二十五軍司令官 山下奉文. Method: given orally to div commanders, then printed copies. Distribution GD, 5D, "
+18 Div,J_18DIV|C_18DIV,"jacar:div5_cr_singapore C14110574800 f.1114-1120: lery from morning X to X+1 15:00 mainly supports the division, a part neutralises enemy guns facing "
+5 Div,J_5DIV,"jacar:div5_cr_singapore C14110574900 f.1120: cross the strait and bound forward along the main road towards hill 55 east of ""Selinbang"" [?]. GOC "
+18 Div,J_18DIV|C_18DIV,"jacar:div5_cr_singapore C14110574900 f.1130-1133: ons facing Sugiura, and with a part (I Bn) those facing Kawamura and the enemy interfering from the "
+18 Div,J_18DIV|C_18DIV,jacar:div5_cr_singapore C14110574900 f.1140-1144: ugiura and Kawamura forces are destroying the stubborn enemy and thrusting towards Tengah airfield. 
+5 Div,J_5DIV,"jacar:div5_cr_singapore C14110574900 f.1140-1144: nemy stragglers.
+14. I am at ""Namazai Estate""; tomorrow 10th I bound towards Tengah airfield. — GOC "
+18D,J_18DIV|C_18DIV,"jacar:div5_cr_singapore C14110574900 f.1140-1144: Div Matsui Takurō.
+Method: gist by phone/telegram, then printed. Report to Tomi-shūdan; copies GD, 1"
+18 Div,J_18DIV|C_18DIV,"jacar:div5_cr_singapore C14110574900 f.1159-1160: , it started the attack without waiting for dusk, to break through as planned. To avoid mixing with "
+18 Div,J_18DIV|C_18DIV,"jacar:div5_cr_singapore C14110574900 f.1162-1163: heights, turn towards the area north of the reservoirs and first sweep near Seletar. Boundary with 1"
+5 Div,J_5DIV,"jacar:div5_cr_singapore C14110574900 f.1162-1163: h airfield.
+(p.47, frame 1166:) After the Panjang heights are taken I expect to move to them. — GOC "
+18D,J_18DIV|C_18DIV,"jacar:div5_cr_singapore C14110574900 f.1162-1163: both brigades, then printed (oral recipients to note it in writing). Report Tomi-shūdan; copies GD, "
+18 Div,J_18DIV|C_18DIV,"jacar:div5_cr_singapore C14110575000 f.1170-1175: nks attack the enemy on the road ahead, and posted flank guards against enemy falling back from the "
+18 Div,J_18DIV|C_18DIV,"jacar:div5_cr_singapore C14110575000 f.1170-1175: ployed as follows:
+(1172) 1. The Marutani bn (catching up) reverted to Andō. 2. About 07:40 [06:10] "
+18 Div,J_18DIV|C_18DIV,"jacar:div5_cr_singapore C14110575000 f.1176-1181: 衛師団ハ「ニースーン」村附近ノ敵ヲ攻撃中ニシテ独立飛行第七十三中隊ノ通報ニ依レバ師団当面ノ敵ハ正午頃以降逐次後退シツツ在ルモノノ如シ 軍ハ敵ノ降伏スルト否トヲ問ハズ新嘉坡全島ノ攻略席捲ヲ企図ス
+5. "
+18 Div,J_18DIV|C_18DIV,"jacar:div5_cr_singapore C14110575000 f.1176-1181: ons forward to near Bukit Timah.
+6. Engineers continue; in particular hand over 30 folding boats to "
+18 Div,J_18DIV|C_18DIV,jacar:div5_cr_singapore C14110575000 f.1176-1181: cular hand over 30 folding boats to 18 Div near Bukit Timah. 15 Indep Engr Regt comes under the GOC 
+18 Div,J_18DIV|C_18DIV,jacar:div5_cr_singapore C14110575000: e main body of the Indep Mortar Bn at present location come under the 3rd Tank Group commander [and 
+18D,J_18DIV|C_18DIV,"jacar:div5_cr_singapore C14110575000: ace course). — GOC Matsui Takurō. Method: gist to commanders, printed after. Report 25A; copies GD, "
+18 Div,J_18DIV|C_18DIV,"jacar:div5_cr_singapore C14110575000 f.1191-1193: 八師団ハ概ネ我ガ師団ト斉頭面ニアリテ攻撃中ナルモノノ如ク又近衛師団ハ既ニ北部水源地東北方地区ニ主力ノ集結ヲ完了シ爾後水源地東側地区ヲ経テ新嘉坡北側地区ニ進出シ師団当面ノ敵ノ退路ヲ遮断スル筈ナリ
+8. "
+18 Div,J_18DIV|C_18DIV,jacar:div5_cr_singapore C14110575000: m SW of ms5 and is continuing the attack; the artillery is closely supporting the infantry thrust. 1
+18D,J_18DIV|C_18DIV,"jacar:div5_cr_singapore C14110575000: north of the race course. — GOC Matsui. Method: gist by phone then printed. Report 25A; copies GD, 1"
+5 Div,J_5DIV,"jacar:div5_cr_singapore C14110575000 f.1208-1211: e area SE of the southern reservoir, cutting the retreat of the enemy facing the Army main body. 5. "
+18D,J_18DIV|C_18DIV,"jacar:div5_cr_singapore C14110575000: the race course. — GOC Matsui. Method: gist by phone (orally) then printed. Report 25A; copies GD, 1"
+18D,J_18DIV|C_18DIV,jacar:div5_cr_singapore C14110575100 f.1226: 、爾余ノ諸隊ハ依然現任務ヲ続行スベシ 九、予ハ競馬場北方300高地ニ在リ 第五師団長 松井太久郎 / 下達法 要旨電話(口達)後印刷交付 配布先 隷下指揮下各部隊 各部 報告先 25A 通報先 GD 
+5 Div,J_5DIV,jacar:div5_cr_singapore C14110575100 f.1226: s command. 8. Other units continue present tasks. 9. I am on hill 300 north of the race course. GOC 
+5 Div,J_5DIV,"jacar:div5_cr_singapore C14110575200 f.1232-1251: Malaya except Johore state and Shōnan island; Order Kō 404 issued same day.
+- pp.7-12 (1238-1243): 5"
+18 Div,J_18DIV|C_18DIV,"jacar:div5_cr_singapore C14110575200 f.1232-1251: re; garrison units: North (Perak, Kedah, Kelantan, Trengganu, Penang; ~1 coy to Kota Bharu, relieve "
+18D,J_18DIV|C_18DIV,"jacar:div5_cr_singapore C14110575200 f.1232-1251: continues; GOC at race course W end, to Kuala Lumpur about 26 Feb. Signed Matsui; to 25A (富集団), GD, "
+18D,J_18DIV|C_18DIV,"jacar:div5_cr_singapore C14110575200 f.1232-1251: in two halves (garrison sectors North, West, East, South across Malaya with unit symbols; Johore = 1"
+18 Div,J_18DIV|C_18DIV,jacar:div5_cr_singapore C14110575000 jacar:C14110575000@1179: type: order; detail_en: deployment for attack at dawn 12th toward the Kallang; 30 folding boats to 1
+5 Div,J_5DIV,"jacar:div5_cr_south: nd dispersal on the road (jacar:C14110573400@0889;
+  jacar:C14110573500@0917).""
+
+**R-C2-1: add**
+- """
+5 Div,J_5DIV,"jacar:div5_cr_south: t 18th Division forward
+  (jacar:C14110573400@0893). Reliability h.
+- Vehicles lost 13 Jan - 1 Feb, "
+5 Div,J_5DIV,"jacar:div5_cr_south: - Seized food, 17 Jan - 5 Feb [?] (5 Div 'third period' list): Seremban 6,500 bags of polished rice "
+5 Div,J_5DIV,"jacar:div5_cr_south: - 5 Div incl. attached units, 13 Jan - 1 Feb 1942 (20 days): 100,454 rifle and 39,563 MG rounds; 1,3"
+5 Div,J_5DIV,"jacar:div5_cr_south: - 5 Div incl. attached units, 13 Jan - 1 Feb 1942: petrol 4,230, tank diesel 177, Mobil oil 3,850 (2"
+5 Div,J_5DIV,"jacar:div5_cr_south: - 5 Div units only, 13 Jan - 1 Feb 1942: killed 19 officers + 315 men; died of wounds 17; died of di"
+5 Div,J_5DIV,"jacar:div5_cr_south: B cleared 1 Feb; about 1,500
+  stragglers met E of Senai, 300 disarmed.
+- **Losses, 13 Jan - 1 Feb ("
+5 Div,J_5DIV,"jacar:div5_cr_south: **`alt_ja` (B)** — the current entry (campaign summary 0820) is confirmed. Add:
+- ""J 5 Div: Hanawa B"
+5 Div,J_5DIV,"jacar:div5_cr_south: DIV | 1942-02-01 | jacar:C14110574000@1013 | add | | after_loss | stated | h | losses 13 Jan-1 Feb, "
+5 Div,J_5DIV,jacar:div5_cr_south: 42-02-01 | jacar:C14110574000@1016 | add | | after_loss | stated | m | tanks lost 13 Jan-1 Feb (all 
+5 Div,J_5DIV,"jacar:div5_cr_south C14110573400 f.0900: one infantry bn, an engineer coy, a telegraph section, a (mountain-gun) company of 5th FA, part of 5"
+18 Div,J_18DIV|C_18DIV,jacar:div5_cr_south C14110573300 C14110573300@0835;0838: ; time: 14:00; time_malaya: 12:30; place: 10 km N of Endau; type: move; detail_en: Koba Detachment (
+11 Div,C_11DIV,"jacar:intel_br_malaya_1941 C14110609800: deployment on Singapore and the northern frontier, with a reserve in central Malaya. This matches
+  "
+11 Div,C_11DIV,"jacar:intel_br_malaya_1941 C14110609800: luang.
+- Agents' July 1941 reports on the Jitra axis (C14110610400@0027-0028) are close to the real "
+9 Div,C_9DIV,"jacar:intel_br_malaya_1941 C14110609800: battalion, and at least 100 AFVs in Malaya.
+  This matches 11 Div's brigade pattern; it misses that "
+8 Div,C_8AUSDIV,"jacar:lessons_malaya C14110577300: Evidence to add: ""5 Div lessons (Feb 42), the Japanese view is the reverse of the 8 Div Changi treat"
+5 Div,J_5DIV,"jacar:lessons_malaya C14110577300: 団 (5th Division), cover dated 昭和十七年二月 (February 1942), marked 軍事極秘, series mark 松馬戦詳附録其ノ二
+  (Matsu ["
+5D,J_5DIV,"jacar:map_campaign_progress C14110770200 f.0104: - GD and 5D down the Perak trunk road; 破壊ケ所 四 (4 demolitions) near Kuala Kangsar (GD route [?]).
+- 2"
+5D,J_5DIV,jacar:map_campaign_progress C14110770200 C14110770200@0103: date: 1941-12-10; place: Thai-Kedah frontier; type: attack; detail_en: 5D frontier breakthrough oper
+5D,J_5DIV,jacar:map_campaign_progress C14110770200 C14110770200@0103: date: 1941-12-12; place: Jitra; type: attack; detail_en: 5D date marker; page: C14110770200@0103; co
+5D,J_5DIV,jacar:map_campaign_progress C14110770200 C14110770200@0103: date: 1941-12-13; place: Alor Star; type: attack; detail_en: 5D date marker; page: C14110770200@0103
+5D,J_5DIV,jacar:map_campaign_progress C14110770200 C14110770200@0104: date: 1941-12-28; place: Ipoh; type: move; detail_en: 5D date marker; page: C14110770200@0104; conf:
+5D,J_5DIV,"jacar:map_malaya_progress C14110792700: surprise attack on the
+Malay Peninsula and take Singapore in a short time""; concentration: Army HQ, "
+18D,J_18DIV|C_18DIV,"jacar:map_malaya_progress C14110792700: a short time""; concentration: Army HQ, 5D and Takumi Det at Samah 29 Nov-3 Dec, sailed 07:00
+4 Dec; "
+5D,J_5DIV,"jacar:map_malaya_progress C14110792700: Army for Thailand. Remarks: 4 Gds Regt reached Haadyai by rail 12 Dec, GD main 23 Dec; GD followed 5"
+18D,J_18DIV|C_18DIV,"jacar:map_malaya_progress C14110792700: Dec (09:30 Malaya), Grik [?] 12:00 19 Dec.
+- Reinforcement schedule (British) as seen by 25th Army; "
+5D,J_5DIV,"jacar:map_malaya_progress C14110792900 f.1784: and capture Singapore in a short time.
+二、作戦準備ノ為ノ集結 (2. Concentration for the operation):
+- 軍主力(軍司令部・"
+5D,J_5DIV,"jacar:map_malaya_progress C14110792900 f.1784: on for the operation):
+- 軍主力(軍司令部・5D・佗美支隊)=三亞 29/11~3/12 集結 4/12 0700 出発 — Army main body (Army HQ, "
+18D,J_18DIV|C_18DIV,"jacar:map_malaya_progress C14110792900 f.1787: ess 2 coys) of 4th Guards, seaborne (arrow along the coast to Batu Pahat).
+- 增加兵力(印度 44iB、印度 45iB、英 "
+5D,J_5DIV,jacar:map_malaya_progress C14110792900 C14110792900@1784: ; time: 07:00; time_malaya: 05:30; place: Samah (Hainan); type: move; detail_en: Army main body (HQ 
+5D,J_5DIV,jacar:map_malaya_progress C14110792900 C14110792900@1785: : 1941-12-11; time: 04:00; time_malaya: 02:30; place: Thai-Kedah frontier; type: attack; detail_en: 
+5D,J_5DIV,jacar:map_malaya_progress C14110792900 C14110792900@1785: date: 1941-12-13; place: Alor Star; type: move; detail_en: 5D date marker; page: C14110792900@1785; 
+5D,J_5DIV,jacar:map_malaya_progress C14110792900 C14110792900@1787: date: 1941-12-28; place: Ipoh; type: move; detail_en: Ipoh taken; GD follows 5D to Rawang; page: C14
+18D,J_18DIV|C_18DIV,jacar:map_malaya_progress C14110792900 C14110792900@1787: date: 1942-01-31; place: Johore Bahru; Kluang; type: move; detail_en: 25A reaches Johore Bahru; 18D 
+5D,J_5DIV,jacar:map_malaya_progress C14110792900 C14110792900@1787: date: 1942-02-08; time: night; place: Singapore NW; type: crossing; detail_en: 5D and 18D cross (rea
+18D,J_18DIV|C_18DIV,jacar:map_malaya_progress C14110792900 C14110792900@1787: date: 1942-02-08; time: night; place: Singapore NW; type: crossing; detail_en: 5D and 18D cross (rea
+18 Div,J_18DIV|C_18DIV,"jacar:map_sg_island_progress: - Crossing night 8/9 Feb: 18 Div (Mutaguchi) with Takumi (23 Bde, 4 bns) at Tg Murai/Sarimbun at 00:"
+8D,C_8AUSDIV,"jacar:map_sg_island_progress: matching singapore_summary's 4 + 3). British
+formation labels (22iB, 27iB, 28iB, 44iB, 54iB, 55iB, 8"
+11D,C_11DIV,"jacar:map_sg_island_progress: ching singapore_summary's 4 + 3). British
+formation labels (22iB, 27iB, 28iB, 44iB, 54iB, 55iB, 8D, "
+18D,J_18DIV|C_18DIV,"jacar:map_sg_island_progress: singapore_summary's 4 + 3). British
+formation labels (22iB, 27iB, 28iB, 44iB, 54iB, 55iB, 8D, 11D, 1"
+18 Div,J_18DIV|C_18DIV,"jacar:map_sg_island_progress C14110793700: Johore shore opposite Tg Murai, hatched
+  assembly areas.
+- 小久 (三大) - Kohisa [Col., 114th Inf Regt, "
+18 Div,J_18DIV|C_18DIV,"jacar:map_sg_island_progress C14110793700: bar across the Strait near Tg Kliang / Sarimbun.
+- 侘美 (四大) - Takumi [Maj-Gen Takumi, 23rd Inf Bde, 1"
+18D,J_18DIV|C_18DIV,"jacar:map_sg_island_progress C14110793700: llage with an arrow E.
+- 衛 (六大[?]) with a bar at Thomson Road Village and ?/13日 - Guards, 13 Feb.
+- "
+18 Div,J_18DIV|C_18DIV,"jacar:map_sg_island_progress C14110793700: arrow E.
+- 衛 (六大[?]) with a bar at Thomson Road Village and ?/13日 - Guards, 13 Feb.
+- 18D - British "
+18 Div,J_18DIV|C_18DIV,jacar:map_sg_island_progress C14110793700 C14110793700@1862: 9; time: 0010 [?]; time_malaya: 22:40 8 Feb; place: Tg Murai - Sarimbun; type: crossing; detail_en: 
+5D,J_5DIV,"jacar:sa_lessons_1942aug C14060118200 f.1749: ...infantry advances on its own, it is vital to have the air units cooperate with it (5th Division ["
+56 Div,J_56DIV,"jacar:sa_oob_1941nov C14060009300: 第五師団 / 第十八師団 | J_IGD / J_5DIV / J_18DIV | |
+| 第五十六師団 (pencil, 大陸命574, 27 Nov) | J_56DIV | confirms 5"
+11 Div,C_11DIV,jacar:sg_defence_diagram: he reservoirs and the race course - Pasir Panjang. Dispositions shown: III Corps (3C) N and NE with 
+18 Div,J_18DIV|C_18DIV,"jacar:sg_defence_diagram: ourse - Pasir Panjang. Dispositions shown: III Corps (3C) N and NE with 11 Div
+(28, 53, 8 Bdes) and "
+18 Div,J_18DIV|C_18DIV,"jacar:sg_defence_diagram: ah withdrew night of the
+9th; 1 bn of 27 Bde withdrew on the 10th; 8 Bde left Nee Soon on the 12th; "
+18D,J_18DIV|C_18DIV,"jacar:sg_defence_diagram: 0th; 8 Bde left Nee Soon on the 12th; 18 Div moved into the town perimeter on the
+13th; final ovals "
+11D,C_11DIV,"jacar:sg_defence_diagram: e left Nee Soon on the 12th; 18 Div moved into the town perimeter on the
+13th; final ovals 18D (N), "
+8D,C_8AUSDIV,"jacar:sg_defence_diagram: Soon on the 12th; 18 Div moved into the town perimeter on the
+13th; final ovals 18D (N), 11D (NE), 8"
+18 Div,J_18DIV|C_18DIV,"jacar:sg_defence_diagram: by): 22 and 27 Aust Bdes and 44 Ind Bde
+  under 8 Aus Div in the W; 11 Ind Div (28, 8, 53 Bdes) and "
+11 Div,C_11DIV,"jacar:sg_defence_diagram: Div (28, 8, 53 Bdes) and 18 Div (54, 55 Bdes) under III Corps in the N/NE. 53 Bde is
+  placed with 1"
+18 Div,J_18DIV|C_18DIV,"jacar:sg_defence_diagram: withdrawal 10-11 Feb) ~ ""1 bn withdrew 10th""; S42 Nee Soon end 12 Feb ~ ""8 Bde withdrew 12th""; S45 1"
+8 Div,C_8AUSDIV,"jacar:sg_defence_diagram C14110645900: )"" on the heavy curve from the Jurong head NE across Bt Panjang
+  toward Nee Soon (boundary between "
+18D,J_18DIV|C_18DIV,"jacar:sg_defence_diagram C14110645900: i - Tanah Merah shore.
+
+Final perimeter round the town (parts 8, 11, 12; frames 1583, 1586, 1587)
+- "
+18D,J_18DIV|C_18DIV,"jacar:sg_defence_diagram C14110645900: s 8, 11, 12; frames 1583, 1586, 1587)
+- 18D 十三日移動 - ""18 Division, moved on the 13th"", with the oval "
+11D,C_11DIV,"jacar:sg_defence_diagram C14110645900: Division, moved on the 13th"", with the oval 18D (HQ flag) N of the town (Thomson/Braddell area).
+- 1"
+8D,C_8AUSDIV,"jacar:sg_defence_diagram C14110645900: .
+- 11D in an oval NE of the town (Paya Lebar/Geylang area), HQ flag; arrow from 3C area into it.
+- "
+8D,C_8AUSDIV,"jacar:sg_defence_diagram C14110645900: area into it.
+- 8D oval with HQ flag W of the town (Tanglin / Holland Road area).
+- 44iB oval S of 8"
+8D,C_8AUSDIV,"jacar:sg_defence_diagram C14110645900: from Buona Vista Village to Keppel Harbour
+  and Pasir Panjang.
+- An arrow from the W ending at the "
+18 Div,J_18DIV|C_18DIV,"jacar:singapore_attack_cr C14110616200: yan civil time with Tokyo time (as written) in brackets. All figures are for one battalion group
+of "
+18 Div,J_18DIV|C_18DIV,"jacar:singapore_attack_cr C14110616200: tinct from R-CBT-2 (tanks vs AT).
+- **New R-NIGHT-1, dusk and night attacks (status: hypothesis):** "
+18 Div,J_18DIV|C_18DIV,jacar:singapore_attack_cr: 1. **III/114i's path across the island** follows 18 Div's centre-left axis: Pt 140 → Jurong Rd at th
+18 Div,J_18DIV|C_18DIV,"jacar:singapore_attack_cr: ineer Regt, 5th Independent AT Coy, part of the regimental signals). They are a lower bound for the "
+5 Div,J_5DIV,"jacar:singapore_attack_cr: ): moving SE from the landing via Pts 105-102-140, met at 07:50 (09:20 T) an enemy pushed off the
+  "
+5 Div,J_5DIV,"jacar:singapore_attack_cr: anised resistance on this axis to ~16:00 vs `end`
+  15:00; `end` not changed, matching the existing "
+18 Div,J_18DIV|C_18DIV,"jacar:singapore_attack_cr: - `notes`: append ""18 Div did not join the night attack on Bukit Timah: III/114i was ordered 18:40 ("
+18 Div,J_18DIV|C_18DIV,"jacar:singapore_attack_cr: - `att_arty_note`: append ""J (114i): on Pt 200 only the regt-gun coy (14 rds) and bn gun (54 rds); 1"
+18 Div,J_18DIV|C_18DIV,"jacar:singapore_attack_cr: Div's cease-fire order at
+  18:30, jacar:C14110575100 via div5_cr_singapore README)
+- `j_losses`: ""1"
+18 Div,J_18DIV|C_18DIV,"jacar:singapore_attack_cr C14110616600 f.0663: d on 10 Feb, see 0645, 0654).
+The engineer company is confirmed as 2nd Coy, 12th Engineer Regiment ("
+18 Div,J_18DIV|C_18DIV,"jacar:singapore_attack_cr C14110616700 f.0689: attached: regimental-gun coy, 1 pl | — | | 少尉 岩崎全衆[?] | |
+| attached: 2nd Coy, 12th Engineer Regt (1"
+18 Div,J_18DIV|C_18DIV,"jacar:singapore_attack_cr C14110616900 f.0735: efore the main
+figure; not included in the totals).
+
+| | III Bn | attached: 2nd Coy 12th Engr Regt ("
+18 Div,J_18DIV|C_18DIV,"jacar:singapore_attack_cr C14110616900 f.0761: 不蔵[?] | 代 軍曹 丸江潔 |
+| III Bn gun platoon | – | 少尉 田中常次 | – | – |
+| attached: 2nd Coy 12th Engr Regt ("
+18 Div,J_18DIV|C_18DIV,"jacar:singapore_attack_cr C14110617000 f.0777: Bn; attached: 1st Pl, 12th[?] Independent AT Coy; regimental-gun coy; 2nd Coy, 12th Engineer Regt (1"
+18 Div,J_18DIV|C_18DIV,jacar:singapore_attack_cr C14110616400 jacar:C14110616400@0574: 942-01-20; time: 16:00; time_malaya: 14:30; place: Cam Ranh Bay; type: move; detail_en: sailed with 
+18 Div,J_18DIV|C_18DIV,jacar:singapore_attack_cr C14110616500 jacar:C14110616500@0602: date: 1942-02-08; time: 12:00-24:00; time_malaya: 10:30-22:30; place: Johore Strait (18 Div front); 
+18 Div,J_18DIV|C_18DIV,"jacar:singapore_summary C14110760500: ndings 22:40 (18 Div) and 22:50 (5 Div) | 0918, 0953, 0955 |
+| att_units | J_5DIV;J_18DIV | add the "
+18 Div,J_18DIV|C_18DIV,"jacar:singapore_summary C14110760500: 114 Inf) 3 bns; Army arty (3rd and 18th FHA, 2nd Indep Heavy Bn) | 0955, 0922 |
+| att_men | empty | "
+5 Div,J_5DIV,"jacar:singapore_summary C14110760500: d 18th FHA, 2nd Indep Heavy Bn) | 0955, 0922 |
+| att_men | empty | 18 Div first crossing **7 bns**; "
+5 Div,J_5DIV,"jacar:singapore_summary C14110760500: , which is probably inflated | 0956 |
+| j_losses | empty | not separable. Qualitative: light on the "
+18 Div,J_18DIV|C_18DIV,"jacar:singapore_summary C14110760500: | field | current | proposed | basis |
+|---|---|---|---|
+| att_arty_note | 18 Div now supported by a"
+5D,J_5DIV,"jacar:singapore_summary C14110761700 f.0978: ケル損害少キニ反シ、第十八師団正面ハ師団砲兵(山砲)ノミナリシ為攻撃準備射撃ノ成果十分ナラズシテ、相当ノ損害ヲ出シアル事実モ此ヲ証明スルニ足ルベシ。
+4 渡河資材ノ豊富十分ナリシコト及之ヲ重点使用シ "
+18D,J_18DIV|C_18DIV,"jacar:singapore_summary C14110761700 f.0978: 害少キニ反シ、第十八師団正面ハ師団砲兵(山砲)ノミナリシ為攻撃準備射撃ノ成果十分ナラズシテ、相当ノ損害ヲ出シアル事実モ此ヲ証明スルニ足ルベシ。
+4 渡河資材ノ豊富十分ナリシコト及之ヲ重点使用シ 5D "
+18 Div,J_18DIV|C_18DIV,jacar:singapore_summary  0950;0961: ed all night with casualties; 18th FHA cannot concentrate; only one mountain-artillery battalion of 
+18 Div,J_18DIV|C_18DIV,jacar:singapore_summary  0950;0961: th casualties; 18th FHA cannot concentrate; only one mountain-artillery battalion of 18 Div across; 
