@@ -1,0 +1,133 @@
+date,time,time_malaya,place,type,detail_en,quantities,page,conf
+1941-12-25,18:30,17:00,Taiping,order,"25th Army Op Order A 49: cross the Perak, pursue, take Kuala Lumpur; 5 Div main by Blanja, strong part by sea",,C14110571700@0525,high
+1941-12-25,20:00,18:30,Taiping,order,"5 Div Op Order A 243: Kawamura Force to cross at Blanja and drive on Gopeng; Watanabe Det to Lumut for sea move to Klang (~2 Jan)",,C14110571700@0531,high
+1941-12-26,11:00,09:30,~5 km SW of Taiping,repair,"Bridge repaired by Guards engineers too weak for heavy vehicles; divisional engineers take over repair",,C14110571700@0547,med
+1941-12-26,12:00,10:30,Trong,move,"Kawamura Force foot elements reach Trong (motor elements 15:00), repairing demolished bridges",,C14110571700@0547,low
+1941-12-26,17:00,15:30,Trong,move,Division battle HQ reaches Trong,,C14110571700@0547,low
+1941-12-26,20:30,19:00,Trong,order,"5 Div Op Order A 246: two bridges near Kampong Padang Gajah demolished, repair by morning 27th; bivouac; bicycle troops to push on without waiting for repairs",,C14110571700@0548-0551,high
+1941-12-26,21:15,19:45,"Telok [Bulan?], ~4 km upstream of Blanja bridge",crossing,"Omoto[?] Bn (II/41i?) crosses the Perak under enemy shellfire, moves S on left bank to cut retreat at Blanja",,C14110571700@0552,med
+1941-12-26,,,Trong - Kampong Pasir Panjang,repair,"Engineers repair three demolished bridges in parallel, working all night",3 bridges,C14110571700@0552,high
+1941-12-26,13:00,11:30,Telok Anson,intel,"Air observation: Telok Anson quiet; two petrol tanks at [Kampong Pendatang] emptied into the Perak, much oil floating",,C14110571700@0555,med
+1941-12-26,11:16,09:46,Gopeng-Tapah road,intel,"Air observation: 40-odd vehicles moving south, apparently a fairly large force; Ipoh AA fire fierce, enemy preparing to withdraw",40+ vehicles,C14110571700@0555,med
+1941-12-26,23:30,22:00,Trong,order,"Division disposition: crossing unit to Blanja after Padang Gajah bridge repaired; Kawamura to cross ASAP and build a pontoon bridge in parallel with ferrying",,C14110571700@0553,high
+1941-12-27,08:00,06:30,opposite Blanja,attack,"Omoto Bn (II/41) drives off ~1 coy of enemy opposite Blanja",1 coy,C14110571700@0556,med
+1941-12-27,09:00,07:30,Blanja,crossing,"Crossing working unit begins preparing the Perak crossing at Blanja; three ferry sites (A vehicle ferry with heavy rafts, B and C personnel)",3 sites,C14110571700@0558,high
+1941-12-27,10:00,08:30,Trong,move,"Division battle HQ leaves Trong; reaches junction 8 km S of Manong 12:15",,C14110571700@0557,med
+1941-12-27,11:00,09:30,~5 km SE of Parit,attack,"II/41 drives off 300-400 enemy at Parit, advancing on [Siputeh]; I/41 (2 coys) to hurry along main road toward Gopeng",300-400 enemy,C14110571700@0557,med
+1941-12-27,,,Blanja,loss,"Blanja crossing area shelled by enemy guns near [Glenealy] ~5 km SE of Parit; a few casualties",,C14110571700@0557,med
+1941-12-27,,,"Perak R. crossings (Blanja/Parit)",order,"Div orders: only combat-essential vehicles (tanks?/MT, inf heavy wpns, FA, ind AT guns, light AC) in first lift; 1 heavy-FA battery first after Kawamura vehicles; officer traffic post at ferry; unloaded bridging lorries cleared away","","C14110571700@0559-0561",med
+1941-12-27,23:00,21:30,"state/district boundary N of Ipoh road",advance,"Miyamoto Bn passes through other bn; head at boundary 23:00, enemy apparently withdrawn east","","C14110571700@0561",low
+1941-12-27,23:50,22:20,"3-way junction S of Manong",order,"Op Order 254: cut Ipoh enemy retreat at Menglembu/Kampong Sengat and Kampong Kuala Dipang; Guards attacking ~800 enemy SE of Sungei Siput","enemy ~800","C14110571700@0563",med
+1941-12-28,04:30,03:00,"Lebtee[?] (Perak R. E bank toward Lahat)",advance,"Miyamoto Bn (Kawamura Force) takes [Lebtee?]","","C14110571700@0570",low
+1941-12-28,07:20,05:50,Lahat,advance,"Miyamoto Bn takes Lahat; bridge E of Lahat demolished","","C14110571700@0570",med
+1941-12-28,12:13,10:43,Ipoh,report,"Kawamura reports Ipoh enemy withdrew last night; bridge S of Ipoh demolished","","C14110571700@0570",low
+1941-12-28,12:40,11:10,Ipoh,report,"Air report: part of Guards Div has entered Ipoh; Kawamura ordered to drive south ignoring Ipoh","","C14110571700@0570",med
+1941-12-28,,,"Perak R. crossing",order,"Crossing order of march fixed (Kawamura 1st lift, 1 heavy FA bty, 1st Echelon 1st lift, Div HQ, arty, medical, ... 4 Fd Hosp, transport); crossing parties reorganised for 29 Dec under Col Tamura (5 Engr)","","C14110571700@0572-0573",med
+1941-12-28,14:00,12:30,"Perak R. ferry (Blanja)",crossing,"Crossing party completes ferrying of division-ordered first lift; continues","","C14110571800@0576",med
+1941-12-28,14:30,13:00,"8 km S of Manong -> Parit",hq_move,"Div battle HQ leaves junction 14:30, crosses, at Parit 16:10","1h40","C14110571800@0576",med
+1941-12-28,19:00,17:30,Parit,crossing,"Foot units begin crossing at Parit","","C14110571800@0576",low
+1941-12-28,11:00,09:30,"Kampong Pulai",advance,"Miyamoto Bn bicycle troops reach Kampong Pulai, push enemy AC south","3 rifle coys, RiA, part TA","C14110571800@0576-0577",med
+1941-12-28,13:30,12:00,"Kampong Pulai",counterattack,"Enemy with 3 tanks/AFVs and 4 guns[?] counter-attacks from south; repulsed; 1 AC burned by AT gun","enemy AFV 3, guns 4[?]; AC destroyed 1","C14110571800@0577",med
+1941-12-28,13:00,11:30,"Seroon[?] N of Gopeng",advance,"Kawamura bicycle troops reach area N of Gopeng, face enemy (time doubtful in source)","","C14110571800@0577",low
+1941-12-28,15:30,14:00,"1 km N of Kota Bharu (Perak)",action,"Marudai[?] Bn (left Parit 06:00 by bicycle/foot) fights ~150 enemy with AC and mortars; ~60 enemy dead counted; enemy repulsed","enemy 150; enemy dead 60","C14110571800@0578",med
+1941-12-28,13:00,11:30,"Blanja ferry",crossing,"Artillery element (field-heavy bty etc.) completes crossing; in position 800 m W of Seroon[?] 15:15, harassing fire on Gopeng, counter-battery","2h15 from crossing to firing","C14110571800@0581",med
+1941-12-28,16:00,14:30,Gopeng,attack,"Kawamura Force ([Omoto?] Bn) attacks enemy in prepared positions at Gopeng with field and heavy battery support; Gopeng taken this evening","","C14110571800@0579-0580",med
+1941-12-28,20:00,18:30,"Parit",order,"Division pursuit dispositions: Kawamura toward Kampar, heavy bty follows, 1st Echelon follows; Blanja ferry traffic post to be withdrawn evening 29 Dec","time [?]","C14110571800@0579-0580",low
+1941-12-29,05:00,03:30,"3 km S of Gopeng",action,"Kawamura Force took Gopeng before dawn; Tomono Bn on bicycles defeats enemy with 2 large AC S of Gopeng; from 05:00 attacks enemy with guns on hill 3 km S","enemy AC 2","C14110571800@0584",med
+1941-12-29,09:20,07:50,"Pulen[?] -> 3 km N of Gopeng",hq_move,"Div battle HQ moves 09:20-11:00","","C14110571800@0585",med
+1941-12-29,13:30,12:00,"S of Gopeng",pursuit,"Enemy shows signs of withdrawal; Kawamura pursues with Miyamoto Bn leading","","C14110571800@0586",med
+1941-12-29,16:30,15:00,"700 m W of Kampong Tunggal[?]",action,"Marudai Bn (through jungle and flooded swamp) destroys ~50 retreating enemy with Bren guns; enemy behind resists; swamp along railway impassable for large units","enemy 50","C14110571800@0586",med
+1941-12-29,17:40,16:10,Gopeng,hq_move,"Div battle HQ to Gopeng","","C14110571800@0587",med
+1941-12-29,20:00,18:30,Gopeng,order,"Dispositions to break through enemy S of Gopeng: Kawamura drives on; 1st Echelon follows 2,000 m behind","","C14110571800@0587",med
+1941-12-29,,,"Gopeng-Kampar road",march,"March intervals: Kawamura Force -2,000 m- 1st Echelon -1,500 m- artillery -1,500 m- 2nd Echelon","intervals 2000/1500/1500 m","C14110571800@0588",high
+1941-12-29,18:00,16:30,"Kampong Tunggal / Kampong Panjang",manoeuvre,"Kawamura attacking at Kampong Tunggal; Tomono and Omoto[?] Bns leave road to cross Kampar R. at Kampong Panjang and cut retreat; by 24:00 lost in jungle, position unknown","2 bns","C14110571800@0589,0591",med
+1941-12-29,20:30,19:00,"milestone 73 / Kampong Kuala Dipang",action,"Kawamura front breaks through at Kampong Tunggal, reaches ~MS 73; heavy enemy artillery from Malim Nawar road and N of Kampar","","C14110571800@0591",med
+1941-12-29,09:45,08:15,"2 km N of Gopeng",artillery,"4th Field-Heavy Bty: left position 08:25, in new position 09:45 (80 min displacement), direct support 10:07-11:54","displacement 1h20","C14110571800@0592",high
+1941-12-29,19:00,17:30,"W of Kampong Kuala Dipang",artillery,"FA 2nd and 8th btys direct support, counter-battery, interdiction; ceased 20:15 and concentrated at Gopeng","","C14110571800@0592",high
+1941-12-29,10:00,08:30,"Perak R. ferries",crossing,"Boats added: 3 ferry sites, 6 craft, ~18 vehicles per hour; Kawamura 2nd lift across ~13:00; engineers crossing 13:00","18 veh/h; 3 sites; 6 boats","C14110571800@0593",high
+1941-12-29,,,"Bruas-Lumut road",recce,"Watanabe officer patrol: no demolitions on Bruas-Lumut road except bridge S of Bruas; Lumut shipping destroyed","","C14110571800@0593-0594",med
+1941-12-28,,,Klang,air,"Japanese bombers claim submarine and 2 merchant ships (1,500 t, 3,000 t) sunk at Klang [claim]","","C14110571800@0595",low
+1941-12-30,00:00,22:30,"Kampong Kuala Dipang / Malim Nawar",manoeuvre,"Kawamura sends 1 coy + MG via Malim Nawar down railway to Kampar, 1 coy W of road; Miyamoto Bn engaged at Kuala Dipang since night 29th","","C14110571800@0597",med
+1941-12-30,10:00,08:30,Gopeng,order,"Op Order 263[?]: Hanawa Det (II/42i) by 40 folding boats down Sungei Kinta from Tanjong Tualang to Pekan to cut retreat S of Kampar; reasons: Kampar natural fortress, mountains E, swamp W, frontal attack costly","40 folding boats; ~1 bn","C14110571800@0598-0604",high
+1941-12-30,11:00,09:30,"Tapah-Kampar-Bidor",air,"Air: enemy MT moving north to Tapah; ~50 empty lorries near Tapah apparently to lift out Kampar force; no traffic Bidor-Tanjong Malim (12:05)","lorries ~50","C14110571800@0605",med
+1941-12-30,14:30,13:00,"Kampong Kuala Dipang",order,"Engineers to repair Kuala Dipang bridge behind front line; 1/1TK and a mtn bty to Kawamura; 1/6TK to 1st Echelon (time [?])","","C14110571800@0607",med
+1941-12-30,13:00,11:30,"Gopeng -> Tanjong Tualang",march,"Hanawa Det leaves Gopeng 13:00, at Tanjong Tualang junction 17:00; 60-70 bicycles acquired; crosses Kinta in one native boat until folding boats arrive 18:40","~4h by road; bicycles 60-70","C14110571800@0608",high
+1941-12-30,,,"E bank Sungei Kinta",terrain,"E of Kinta mostly tin-mining ground, not swamp; bicycle road to estate; motor roads crossing pt-Malim Nawar, Ayer Hitam-Kampar, Pekan-Kampar","","C14110571800@0608-0609",med
+1941-12-30,,,"Taiping -> Lumut",move,"Watanabe Det leaves Taiping for Lumut; Port Weld boats moved to Lumut; 6TK (less 1 coy) re-attached to 5 Div, joins evening","","C14110571800@0611",med
+1941-12-30,20:00,18:30,"S of Kampong Kuala Dipang",bridge,"Engineers begin repair of demolished bridge S of Kuala Dipang","","C14110571800@0616",high
+1941-12-30,20:00,18:30,"Perak R. ferries",crossing,"Crossing of Perak R. complete except Watanabe empty lorries (first troops crossed 21:15 26 Dec: ~4 days for division)","","C14110571800@0616",high
+1941-12-30,20:30,19:00,Gopeng,order,"Op Order 265: drive on to KL after Kampar; Watanabe Det to land at Kuala Selangor from night 31 Dec","","C14110571800@0612",high
+1941-12-31,04:00,02:30,"E of main road N of Kampar",manoeuvre,"Tomono Bn reports reaching main road 04:00 (position unclear); enemy shelling 04:30, stops 07:00; 1 coy crosses 06:00; Omoto Bn moves 09:00","","C14110571800@0618",low
+1941-12-31,08:30,07:00,"E of Pekan",action,"Hanawa Det reaches jungle edge E of Pekan; attacks enemy with 3 AC, captures 2 AC; then attacks enemy SW of Kampar","enemy AC 3; captured AC 2","C14110571800@0620",med
+1941-12-31,14:20,12:50,"SW of Kampar",advance,"Element that took Malim Nawar advances via Tanjong Tualang-Kampar road to SW of Kampar (conflicts with Commonwealth date of Kampar withdrawal 2 Jan)","","C14110571800@0620",low
+1941-12-31,,,"Gopeng-Kampar",enemy_est,"Enemy identified as 12 Ind Bde under acting cdr [Hachet?]; most killed/wounded; strength 700-800 [per bn? unclear]; still determined","700-800","C14110571800@0619",low
+1941-12-31,16:00,14:30,Gopeng,order,"Op Order 267[?]: Kawamura (with Hanawa Det) pursues to Bidor; 1st Echelon (Ando) to pass through toward KL; Okabe force exhausted by sleepless fighting since Taiping","","C14110571800@0622-0623",med
+1941-12-31,16:30,15:00,"~4 km N of Kampar",attack,"Okabe Force attacks enemy position 4 km N of Kampar; enemy arty ~2 btys S of Kampar plus AA guns; positions have overhead cover; 3 lines of positions NW of town","enemy arty ~2 btys","C14110571900@0625",med
+1941-12-31,24:00,22:30,"N of Kampar",shelling,"Kawamura HQ hit by heavy enemy artillery concentration; some casualties; HQ moves","","C14110571900@0626",med
+1941-12-31,13:30,12:00,"Kampong Kuala Dipang",bridge,"Engineers complete Kuala Dipang bridge (begun 20:00 30 Dec: ~17.5 h)","17.5 h","C14110571900@0626",high
+1941-12-31,13:00,11:30,"2 km S of Kuala Dipang",bridge,"One engineer coy (dispatched 09:50) repairs second demolished bridge 13:00-21:00","8 h; 1 coy","C14110571900@0626",high
+1941-12-31,10:20,08:50,Kuantan,capture,"Takumi Det takes Kuantan","","C14110571900@0627",med
+1942-01-01,02:00,00:30,"defile NE of Sungei [?] E of Kampar",action,"Omoto Bn drives small enemy party at swamp S of defile; then held by moonlight and illuminating-shell artillery fire; enemy positions in several lines, guns echeloned in depth","","C14110571900@0629-0630",med
+1942-01-01,,,Kampar,enemy_est,"Okabe Force attack on Kampar position held by 4 enemy batteries (apparently 3 guns each) with good OPs","4 btys x 3 guns","C14110571900@0629",med
+1942-01-01,11:00,09:30,"N of Kampar",order,"Medium-tank company of 2nd Echelon put under Kawamura until Kampar taken","1 med tank coy","C14110571900@0630",high
+1942-01-01,,,"Kampar",order,"Division order (heading on missing printed p.90) passes Ando Force through Kawamura Force; Kawamura tired and dispersed; 1 heavy FA bty and 1 engr pl to Ando; 1st-2nd Echelon distance 2,000 m","","C14110571900@0631-0632",med
+1942-01-01,21:00,19:30,"Bernam R. mouth",action,"Watanabe Det (2 daihatsu, 3 shohatsu, ~60[?] native boats; left Lumut) attacked by enemy patrol boats and 3 aircraft; 2 lightly wounded","boats 2+3+60[?]","C14110571900@0633",med
+1942-01-01,23:40,22:10,"Hutan Melintang",order,"Division signals Watanabe Det to land at Hutan Melintang instead of Kuala Selangor and await orders","","C14110571900@0633",high
+1942-01-01,03:35,02:05,Kampar,artillery,"Two thorough counter-battery concentrations 03:35-03:55 after Hanawa position located; enemy artillery neutralised","20 min","C14110571900@0634,0636",high
+1942-01-01,15:00,13:30,"N of Kampar",artillery,"Registration on high ground N of Kampar 15:00-15:20; concentration cancelled at Okabe request; counter-battery S of Kampar; OP at S end of Malim Nawar decisive","20 min registration","C14110571900@0636",high
+1942-01-01,,,"2 km N of Kampar",bridge,"Engineers repairing demolished bridge under concentrated artillery fire; over ten killed/wounded at once; repair stalled","casualties 10+","C14110571900@0637",high
+1942-01-01,20:00,18:30,"Kampong Kuala Dipang",hq_move,"Div battle HQ from Gopeng to Kuala Dipang","","C14110571900@0634",med
+1942-01-01,23:00,21:30,"Hutan Melintang",landing,"Watanabe Det lands at Hutan Melintang, drives off ~50 enemy with Bren guns (time [?])","enemy 50","C14110571900@0634",low
+1942-01-02,06:40,05:10,"2 km N of Kampar, E of road",attack,"Ando Force Kobayashi Bn deploys right of Kawamura; ~10:00 takes high ground S of railway 2 km N of Kampar","","C14110571900@0644",high
+1942-01-02,12:00,10:30,"hills NE of Kampar",attack,"Okabe Force (Miyamoto, Tomono Bns) links with Ando front and takes part of enemy position","","C14110571900@0644",high
+1942-01-02,10:40,09:10,"Telok Anson",landing,"Guards Yoshida Det takes Telok Anson and moves east toward Bidor","","C14110571900@0641,0646",high
+1942-01-02,15:00,13:30,"Kampar, Miyamoto Bn left",counterattack,"Enemy reinforced from 15:00; large counter-attack on Japanese left in evening; repulsed with regimental guns","","C14110571900@0650",high
+1942-01-02,21:00,19:30,"E of Kampar",pursuit,"Omoto Bn leaves position 21:00 pursuing enemy; strong signs of withdrawal (illuminating shells, counter-attacks)","","C14110571900@0650",med
+1942-01-02,22:00,20:30,"Hutan Melintang",move,"Watanabe Det main body leaves Melintang for Telok Anson-Sungkai road","","C14110571900@0643",med
+1942-01-02,19:50,18:20,Kampar,artillery,"Planned concentration on enemy artillery","","C14110571900@0651",high
+1942-01-02,20:30,19:00,Kampar,artillery,"Fire plan: 3 counter-battery concentrations on target boxes ~340x100 m; field btys ~30[?] rds per bty, heavy 16 rds HE; 2 rds per range at 15 s intervals","","C14110571900@0652",low
+1942-01-02,,,"3 km N of Kampar",bridge,"1 engr coy repairs demolished bridge at 3-way junction 3 km N of Kampar using lulls in enemy fire","","C14110571900@0653",med
+1942-01-03,00:00,22:30,Kampar,attack,"Kobayashi Bn and Okabe main body take enemy 2nd-line position ~midnight; Marudai Bn with tank coy passes Kawamura and occupies Kampar (enemy withdrew after dark 2 Jan)","","C14110571900@0656-0657",high
+1942-01-03,04:00,02:30,"2 km SE of Kampar",action,"Kobayashi and Hanawa Bns with tank coy break covering position with mountain guns and mortars","","C14110571900@0657",med
+1942-01-03,14:20,12:50,"defile 4 km NW of Tapah",action,"Marudai Bn with tank coy beats enemy with armoured vehicles, then guns/mortars on high ground NW of Tapah; 15:40 at 2 km NW of Tapah; enemy ~4 btys + mortars on Tapah R. left bank","enemy 4 btys","C14110571900@0658",med
+1942-01-03,15:30,14:00,Kampar,pursuit,"Tomono Bn and 5/41i leave Kampar to pursue toward Sungkai (road and railway)","","C14110571900@0659",med
+1942-01-03,10:00,08:30,"Kampong Kuala Dipang",order,"25th Army order summary by phone: pursue to KL; 5 Div main body frontal, part via Kuala Selangor to cut deep; Guards via Changkat Jong","","C14110571900@0660",high
+1942-01-03,08:10,06:40,"~10 km SE of Telok Anson",withdrawal,"Enemy facing Yoshida Bn withdraws; Watanabe passes through, held at river ~10 km SE of Telok Anson by enemy with guns","","C14110571900@0661-0662",med
+1942-01-03,16:30,15:00,"Kuala Dipang -> Kampar",hq_move,"Div battle HQ to Kampar (arr 20:30[?])","","C14110571900@0663",med
+1942-01-03,04:00,02:30,"3 km N of Kampar",bridge,"Engr coy: emergency tank crossing ready 06:00 (2 h), tanks passed; bridge built 08:00-15:00 (7 h)","2 h emergency; 7 h bridge","C14110571900@0665",high
+1942-01-03,19:00,17:30,"2 km S of Kampar",bridge,"2 engr platoons complete emergency bypass by 19:00 then bridge; bridge 3 km S of Kampar complete 05:00 4 Jan","~10 h","C14110571900@0665,0673",high
+1942-01-04,07:00,05:30,Tapah,bridge,"Ando drives off enemy watching party at demolished Tapah bridge; foot crossing made passable in ~1 h; engineers foot bridge from 08:00, main body bridging from 13:00","1 h foot crossing","C14110571900@0670,0673",high
+1942-01-04,12:00,10:30,"Bidor -> Sungkai",advance,"Ando head at Bidor 12:00, Sungkai 19:00; Watanabe Det already at Sungkai 17:00 (via Changkat Jong, Ayer Kuning, Bidor); enemy with 4 guns S of Sungkai","Kampar-Sungkai ~45 km in ~1.5 days","C14110571900@0670,0672",high
+1942-01-04,,,"Ayer Kuning-Bikam",terrain,"Roads Ayer Kuning to Bikam/Sungkai through swamp, impassable for vehicles; units diverted via Bidor","","C14110571900@0671-0672",high
+1942-01-04,16:30,15:00,"railway terminus ~10 km NW of Kuala Selangor",action,"Ichikawa Det advance guard defeats ~60 enemy guarding bridge, secures it; Sabak-Selangor coast road bicycle-only","enemy 60; ~2 coys bicycle","C14110571900@0670,0672",med
+1942-01-05,05:00,03:30,"Sungkai -> MS 60 NW of Trolak",advance,"Ando Force leaves Sungkai 05:00; ~11:00 drives off enemy near MS 60, then held by enemy with 4 guns ~5 km NW of Trolak; plans jungle infiltration both sides of road at nightfall to reach Slim River line","enemy guns 4","C14110572000@0678-0680",high
+1942-01-05,,,"Sungkai-Trolak road",terrain,"No roads either side of Sungkai-Trolak road; jungle SE of road extremely dense; Trolak defile 6 km long, both sides deep jungle","defile 6 km","C14110572000@0678,0687",high
+1942-01-05,04:30,03:00,"NE of Tanjong Karang[?] / Batang Berjuntai",action,"Ichikawa Det surprises ~60 resting enemy; Batang Berjuntai bridges already blown; enemy with several guns across river","enemy 60","C14110572000@0680-0681",med
+1942-01-05,08:30,07:00,"Tapah-Bidor",bridge,"15 Ind Engr completes bridge S of [Kampong ?] 08:30, bridge 2 km NW of Tapah 11:00; 1st Engr Unit completes Tapah bridge 16:40 (begun 13:00 4 Jan: ~27.5 h); 2nd Engr Unit Bidor S bridge 16:00, N bridge 17:00","Tapah bridge ~27.5 h","C14110572000@0682-0683",high
+1942-01-05,18:00,16:30,"Bidor Estate",move,"Ando MT, tanks, artillery, engineer main body move to Bidor Estate (3 km S of Bidor)","","C14110572000@0684",med
+1942-01-06,,,"MS 60 N of Trolak",obstacle,"Enemy first line on high ground N of MS 60; tank obstacle of 6 concrete posts in front; bn/regt guns could not destroy it","6 concrete posts","C14110572000@0688-0689",high
+1942-01-06,16:50,15:20,"Trolak",demolition,"Bridge demolition heard behind enemy; enemy fire then intense; 18:00 no movement possible at MS 61; daylight assault judged unfavourable; night attack set for 05:00 7 Jan","","C14110572000@0689",high
+1942-01-06,13:30,12:00,"Sungkai and 4 km S",bridge,"Sungkai bridge and bridge 4 km S of Sungkai both repaired by 13:30","","C14110572000@0690-0691",high
+1942-01-06,16:00,14:30,"Sungkai bridges",move,"Staff officer gives tanks and artillery priority over repaired bridges to join Ando for dawn breakthrough","","C14110572000@0690",high
+1942-01-07,04:20,02:50,"MS 60-61 Trolak",attack,"Engineer platoon (in rain squall) lifts mines 30 m from enemy, removes tank obstacle, blows 2 wire belts (time 05:00 or ~03:50 per margin); escort coy of III/42 joins 04:20","","C14110572000@0698-0699",high
+1942-01-07,05:00,03:30,"Trolak position",attack,"Medium tank coy (10 tanks) + 1 rifle coy + engr pl break 7 lines over 6 km (5 wired) in 3 h; Trolak entered ~08:10","10 med tanks; 7 lines; 6 km; 3 h","C14110572000@0699",high
+1942-01-07,08:00,06:30,"3 km SE of Trolak",envelopment,"Marudai Bn (I/42) through jungle astride enemy rear; Hanawa Bn (II/42) on enemy left rear","","C14110572000@0699",high
+1942-01-07,13:30,12:00,"Slim River bridge",capture,"Medium tank coy alone surprises enemy 2nd-line (28 Bde) and holds Slim bridge; Kobayashi Bn with light tank coy, Marudai Bn and guns follow; position 30 km deep broken; claim 2 inf bdes, 3 arty regts (46 guns), ~100 tanks[?] destroyed","claim 46 guns","C14110572000@0699-0701",high
+1942-01-07,15:35,14:05,Sungkai,order,"Op Order 295: Watanabe Force passes through Ando to pursue to Tanjong Malim","","C14110572000@0704",high
+1942-01-07,18:00-20:17,16:30-18:47,Sungkai to Trolak,hq_move,Div battle HQ moves Sungkai to Trolak,,C14110572000@0710,high
+1942-01-07,evening,,Slim River-Slim,passage_of_lines,Watanabe Force (11i) overtakes Ando Force between Slim River and Slim and takes up the pursuit,,C14110572000@0710,high
+1942-01-07,04:30,03:00,Kuala Selangor / Batang Berjuntai,enemy_attack,Enemy attacks Ichikawa Det: crossing near Kuala Selangor with ~10 tanks[? AFVs] and ~200 with 6 guns from Batang Berjuntai; Ichikawa counterattacks at noon; own crossing postponed to night 8 Jan for lack of materials,enemy ~200; 6 guns; ~10 AFV[?],C14110572000@0710-0711,med
+1942-01-07,,,Kg Kuala Slim,order,Right Flank Det (Maj Miyamoto I/41i + half RG coy + half AT coy + engr pl) sent via road junction 3 km NW of Trolak to Kg Kuala Slim to mop up and prepare to outflank Tanjong Malim by the Bernam left bank (Op Order 295),1 bn,C14110572000@0706-0707,high
+1942-01-07,,,,order,Yoshida Det (Guards) and attached tanks returned to parent units; 2 coys 26th Ind Engr Regt (Maj Oda) with boats to Guards Div; 3rd Tank Gp HQ 2nd Tank Regt 3rd & 18th Med Arty Regts and bridging/crossing material coys revert to army,,C14110572000@0712-0713,high
+1942-01-08,c.11:00[?],c.09:30,S of Tanjong Malim,air_recce,Air recce: no enemy Tanjong Malim-Rawang in morning; mechanised force withdrawing S of Tanjong Malim ~11:00; bridges blown or prepared,,C14110572000@0716,med
+1942-01-08,,,Slim-Tanjong Malim,demolition,Three bridges destroyed between Slim and Tanjong Malim; bridge S of Tanjong Malim blown and further mined/booby-trapped; houses fitted with mines and time bombs,3 bridges,C14110572000@0716-0717,high
+1942-01-08,,,N of Tanjong Malim,terrain,Crossing point: river ~60 m wide; current ~1.5 m/s[?]; depth ~1 m; RC footbridge,60 m; 1 m deep,C14110572000@0717,med
+1942-01-08,08:30,07:00,Kampong Behrang,advance,Watanabe Det reaches Kg Behrang and presses on across broken bridge,,C14110572000@0717,high
+1942-01-08,13:30-19:30,12:00-18:00,Trolak to Slim,hq_move,Div battle HQ Trolak to Slim,,C14110572000@0718,high
+1942-01-08,afternoon,,1 km N of Tanjong Malim,engagement,Watanabe Force defeats enemy with 4 mortars,4 mortars,C14110572000@0719,high
+1942-01-08,17:30,16:00,Tanjong Malim,occupation,Watanabe Force enters Tanjong Malim,,C14110572000@0719,high
+1942-01-08,19:30,18:00,Kg Kumpal[?] near Kerling,recce,Shiba Bn (III/11i) reconnoitring enemy and ground near Kerling,,C14110572000@0719,med
+1942-01-08,07:00-11:00,05:30-09:30,Trolak (6 km S) to Slim,engineer_move,1st Engineers main body moves ~6 km S of Trolak to Slim in 4 h,,C14110572000@0721,high
+1942-01-08,-20:00,-18:30,8 km N of Tanjong Malim,bridge_repair,1st Engrs: one coy each on bridge 8 km N of Tanjong Malim and bridge 300 m S of it; both complete 20:00 (started after 11:00 arrival at Slim),2 coys; 2 bridges; <9 h,C14110572000@0721,high
+1942-01-08,-16:15,-14:45,1 km S of Kg Behrang,bridge_repair,2nd Engrs one coy repairs broken bridge and road cut S of Behrang; complete 16:15; then to Tanjong Malim bridge with completion expected about midnight,1 coy,C14110572000@0721,high
+1942-01-08,20:30,19:00,Singora,landing,Third-landing echelon (21 Bde HQ; 21i; II/5FA; 2nd Field Hosp) arrives Singora; Maj-Gen Sugiura ordered to KL as fast as possible,,C14110572000@0723,high
