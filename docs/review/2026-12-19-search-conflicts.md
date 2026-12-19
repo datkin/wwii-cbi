@@ -1,3 +1,5 @@
+Merged into 2026-12-19-search-decisions.md
+
 # Search-index triage of conflict and unresolved lists (2026-12-19)
 
 PROPOSE ONLY. Nothing in `units/`, `map/campaign/`, `analysis/`, `extract/` or any shared table was edited; every "Change if approved" is a proposal.
