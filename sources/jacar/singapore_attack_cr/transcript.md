@@ -1007,3 +1007,1412 @@ North arrow at upper left. Two black filming blocks obscure the centre of the ti
 landing at high tide, but there are underwater obstacles"; "suitable for landing"; "cliffs, unsuitable for landing";
 "suitable for landing"; "mangrove swamp, unsuitable for landing"; "generally suitable for landing". Hills: Points 105, 150,
 215 with position hatching along the shore.
+
+---
+
+# C14110616500 (frames 0600-0629): Johore Strait crossing, fight near Point 140, 9 Feb 1942
+
+Each page also carries an inverted stamp at the top (1084, 1085, ...; a second, archival foliation) and the original page
+number in the lower margin (40, 41, ...). Only the JACAR frame is cited.
+
+## C14110616500 p.1, frame 0600: chapter title
+
+```
+各期ニ於ケル戰闘經過概要
+ジョホール水道渡河戰闘
+（一四〇高地附近戰闘）
+二月九日
+```
+
+"Outline of the course of the fighting in each period. The Johore Strait crossing fight (fight near Point 140). 9 February."
+
+## C14110616500 p.2, frame 0601: cross-reference note
+
+```
+自作戰第一日
+至作戰第七日
+前章並陣中日誌參照
+```
+
+"From the 1st day of operations to the 7th day of operations: see the previous chapter and the field diary."
+
+## C14110616500 p.3, frame 0602: 8 Feb, the artillery opens
+
+```
+作戰第八日　　二月八日　　晴天
+一、紀元二六〇三[?]年二月八日是レ實ニ世[?]界戰史ニ輝ク「シンガポール」島攻略開始ノ第一日ナリ
+「ジョホール」水道對岸ニ在ル敵砲兵ハ數日來晝夜ノ別ナク我カ集結ニ對シ攻撃準備破摧射撃ヲ實施ス敵
+高射砲亦吾カ飛行機ノ飛來スル毎ニ一斉ニ空ニ向ヒ咆哮ス
+即チ此ノ日十二時ヲ期シ二十四時ニ至ル間軍統[?]一ノ下ニ攻撃準備射撃ヲ開始サル豫定ノ時[?]
+我[?]砲兵陣地亦[?]砲門ヲ開キ對岸附近ノ敵防禦施設ノ破壊並ニ敵砲兵ヲ制壓ス彼我ノ砲撃戰ハ一段ト殷々
+トシテ砲兵戰ニ依リ先ツ「シンガポール」島攻略ノ幕ハ切ッテ落サレタリ壯觀言語ニ絶スル中
+```
+
+"8th day of operations, 8 February, fine. 1. 8 February of the year 2603[?] of the Imperial era [sic; 1942 = 2602] is truly
+the first day of the capture of Singapore island, which shines in the history of world war. For several days the enemy
+artillery on the far shore of the Johore Strait had fired, day and night without distinction, to break up our assembly
+for the attack; the enemy anti-aircraft guns also roared into the sky all together every time our aircraft came over.
+On this day, from 12:00 to 24:00, the attack-preparation fire was to be opened under Army co-ordination[?]; our
+artillery positions too opened fire, destroying the enemy defences near the far shore and neutralising the enemy
+artillery. The artillery duel between the two sides grew ever more thunderous, and so the curtain on the capture of
+Singapore island was first raised by an artillery battle. Amid a spectacle beyond words, ..." (continues on 0605 item 二,
+after the order; 0603-0604 hold the order.)
+
+Times are Tokyo: 12:00-24:00 [10:30-22:30 Malaya].
+
+## C14110616500 p.4, frame 0603: battalion order Kame Op Order 24 (1)
+
+```
+左記發令ヲ下達ス
+　亀作命第二四號
+　　第三大隊命令　　　　　　　　二月八日[時刻[illeg]]
+　　　　　　　　　　　　　　　　一五三東側
+一、師團及聯隊ノ企圖ハ曩ニ達セル通リ
+二、第三大隊ハ本八日二〇三〇現在地發渡河點ニ至ラントス
+　　各隊ハ一軒家前丁字路ヲ先頭トシ左記行軍序列ニ集合シアルヘシ
+　　　　　左記
+　　第三大隊本部―第九中隊―第十二中隊―第三機關銃中隊―第三大隊砲小隊―速射砲第十二中隊一小隊
+　　隊間距離ハ百米トス
+三、渡河順序及ヒ渡場ノ配當左ノ如シ
+```
+
+"The following order was issued. Kame Operation Order No. 24. III Battalion order, 8 February [time illegible], east side
+of Point 153.
+1. The intentions of the division and the regiment are as already communicated.
+2. III Battalion will leave its present position at 20:30 [19:00 Malaya] tonight, the 8th, for the crossing point. Units
+will be assembled in the following march order, head at the T-junction in front of the lone house: III Bn HQ - 9th Coy -
+12th Coy - 3rd MG Coy - III Bn gun platoon - one platoon of the 12th [Independent] Anti-tank Company. Interval between
+units 100 m.
+3. Crossing order and allotment of crossing places as follows:"
+
+## C14110616500 p.5, frame 0604: Kame Op Order 24 (2)
+
+```
+細部ハ現地ニ於テ副官ヲシテ指示セシム
+　第一渡場　第十二中隊　第三機關銃中隊　第三大隊砲小隊　速射砲第十二中隊一小隊
+　第二渡場　大隊本部　第十中隊[?]
+　第三渡場　第九中隊
+　但シ渡河順序ハ第三回目トシ第二大隊ノ次トス
+四、各隊ハ本夜二三〇〇[?]迄水準備位置ニ於テ舟艇運搬ノ爲所要ノ人員ヲ差出スヘシ
+　　人員差出区分ハ現地ニ於テ直接指示ス
+五、予ハ二〇三〇大隊本部ノ先頭ニ爾後豫備隊第一次上陸部隊ト共ニ上陸ス
+　　　　　　　　　　　　　　　　　大隊長　亀本少佐
+```
+
+"Details will be given on the spot by the adjutant.
+No. 1 crossing place: 12th Coy, 3rd MG Coy, III Bn gun platoon, one platoon of the 12th AT Coy.
+No. 2 crossing place: Bn HQ, 10th[?] Coy.
+No. 3 crossing place: 9th Coy.
+The battalion crosses in the third trip, after II Battalion.
+4. Each unit will provide the men needed to carry the boats at the water-preparation[?] position by 23:00[?] [21:30]
+tonight. The detail of men to be provided will be given directly on the spot.
+5. I shall be at the head of Bn HQ at 20:30, and will then land with the first landing party of the reserve.
+Bn commander Major Kamemoto."
+
+(The march order in item 2 lists 9 and 12 Coys only, item 3 adds 10 Coy[?]; 11 Coy was with II Bn.)
+
+## C14110616500 p.6, frame 0605: method of issue; the evening of 8 Feb
+
+```
+下達法　口達筆記後印刷交付
+注意（１）行軍間各隊ハ二列トナリ道路両側ヲ行進スヘシ
+　　（２）上陸終了セハ各隊毎ニ一五〇高地東側[?]線路[?]上ニ於テ各予ノ指揮下ニ入ルヘシ
+　　（３）第三野戰病院ハ九〇高地附近ニ開設セラレアリ
+二、虎門ニ待機シテ兵ヲ練ル事數月腕ヲ撫シテ此ノ處ニ渡河ヲ待ツ事一旬コレ實ニ此ノ一戰ニ備ヘンカ爲ナリ
+將士ノ志氣正ニ沖天ノ慨アリ
+薄暮迫ル二〇・〇〇[?]一五三高地東側丘陵ニ於テ遥カニ東天ヲ拝シ大元帥陛下ノ萬歳ヲ三唱ス粛々タル志氣自ト
+胸中ニ充ツ今正ニ我
+```
+
+"Method of issue: dictated and taken down, then printed and distributed.
+Notes: (1) On the march units will move in two files on both sides of the road. (2) When the landing is complete, each unit
+will come under my command on the [track/line?] east of Point 150. (3) The 3rd Field Hospital has been opened near Point 90.
+2. For months we waited at Humen (虎門) training the men; for ten days here we waited for the crossing, itching for action;
+all this was truly in preparation for this one battle. The spirit of officers and men rose to the heavens. As dusk fell,
+at 20:00[?] [18:30], on the hill east of Point 153, we bowed far towards the eastern sky and gave three banzai for His
+Majesty the Supreme Commander. A solemn spirit filled every breast. Now at last we ..."
+
+## C14110616500 p.7, frame 0606: night 8/9 Feb, the crossing
+
+```
+等ハ戰ヲ執リ醜ノ御楯タラントス豈男子ノ本懷之ニ過クルモノアランヤ
+泥濘ヲ衝イテ二三〇〇渡河點附近ニ到達直ニ第九第十中隊ヲ差出シ工兵隊ニ渡河運搬使役トシテ協力セシム
+作戰第九日　　二月九日　　晴天
+一、〇〇五〇各々渡場ニ到着敵ノ照明並ニ砲撃ヲ受ケツヽ豫定ノ通リ直ニ渡河開始〇一三〇其ノ第一舟艇
+ヲ以テ對岸ニ着スルヤ上陸兵ニ對シ敵ハ依然砲撃ヲ續行中ニシテ上陸兵並[?]水道ニ一時前進頓挫セシモ各隊ハ
+其ノ間隙ヲ縫ヒ敢然トシテ上陸ヲ續行〇四五〇[?]一〇五高地附近ニ[illeg]
+```
+
+"... we take up arms and become the humble shield of the Emperor: what greater fulfilment could a man desire? Pushing
+through the mud, we reached the crossing point area at 23:00 [21:30] and at once detailed 9th and 10th Coys to the
+engineers as boat-carrying parties for the crossing.
+9th day of operations, 9 February, fine.
+1. At 00:50 [23:20 on 8 Feb] the units reached their crossing places and, under enemy illumination and shellfire, began
+the crossing at once as planned. At 01:30 [00:00] the first boat reached the far shore. The enemy kept up the shelling on
+the landing troops, and for a time the advance of the landing troops and [the boats] in the strait was checked, but the
+units slipped through the gaps and boldly went on landing; at 04:50[?] [03:20] near Point 105 ..." (continues 0607).
+
+## C14110616500 p.8, frame 0607: landing complete; Kame Op Order 25
+
+```
+上陸ヲ完了ス
+依テ直ニ左記命令ヲ下達シ聯隊主力ノ進路ヲ先ツ「テンガ」飛行場西側ニ向ヒ發ス
+　亀作命第二五號
+　　豫備隊命令　　　　　　　　二月九日〇四[?]〇〇
+　　　　　　　　　　　　　　　一〇五高地[?]東側
+一、聯隊主力ノ戰闘ハ豫期ノ如ク進捗シアルモノヽ如シ
+二、大隊ハ聯隊主力ニ追及ノタメ道ヲ現在地發一〇五―△一〇二―△一四〇西側兵[?]線路―△一九三[?]高地―
+　　「テンガ」西南側ニ向ヒ前進セントス
+三、第十中隊ハ尖兵トナリ本隊ノ前方一五〇米ヲ一九三[?]高地ニ向ヒ前進スヘシ
+四、爾餘ノ諸隊ハ本隊トナリ左記行軍序列ニ從
+```
+
+"... completed the landing. So I at once issued the following order and set off on the regimental main body's route,
+first towards the west side of Tengah airfield.
+Kame Operation Order No. 25. Reserve order, 9 Feb 04:[?]00 [02:30], east side of Point 105[?].
+1. The fighting of the regimental main body appears to be progressing as expected.
+2. To catch up with the regimental main body the battalion will advance from its present position by Point 105 -
+triangulation point 102 - triangulation point 140 - the [track?] west of it - triangulation point 193[?] - south-west of
+Tengah.
+3. 10th Coy will be the point (尖兵) and will advance 150 m ahead of the main body towards Point 193[?].
+4. The remaining units will form the main body in the following march order, ..."
+
+## C14110616500 p.9, frame 0608: Kame Op Order 25 (2); 114i Op Order 48 (1)
+
+```
+ヒ前進スヘシ
+　　　　左記
+　第十中隊（[illeg]欠）―第三大隊本部―第九中隊―第十二中隊（一小隊欠）―第三機關銃中隊―第三大隊砲小隊―
+　獨立速射砲第十二中隊一小隊
+五、予ハ本隊ノ先頭ニ在リテ前進ス
+　　　　　　　　　　　　豫備隊長　亀本少佐
+　下達法　口達筆記後印刷交付
+六、斯クテ聯隊ノ進路ヲ「テンガ」ニ向ヒ追及中左記聯隊命令ヲ受領ス
+　歩一一四作命第四八號
+　　左翼隊命令　　　　　　　　二月九日〇六[?]〇〇
+　　　　　　　　　　　　　　　△一四〇[?]東南側一軒家
+一、敵ハ逐次敗退ノ徴アリ
+```
+
+"... advance. Order: 10th Coy (less [illeg]) - III Bn HQ - 9th Coy - 12th Coy (less 1 platoon) - 3rd MG Coy - III Bn gun
+platoon - one platoon of the 12th Independent AT Company.
+5. I shall advance at the head of the main body. Reserve commander Major Kamemoto. Method of issue: dictated and taken
+down, then printed and distributed.
+6. While thus following the regiment's route towards Tengah, we received the following regimental order:
+114i Operation Order No. 48. Left Wing order, 9 Feb 06:[?]00 [04:30], lone house SE of triangulation point 140[?].
+1. The enemy shows signs of falling back by stages."
+
+## C14110616500 p.10, frame 0609: 114i Op Order 48 (2); contact at 09:20
+
+```
+二、左翼隊ハ當面ノ敵ヲ急追シ「アマケン」西側地區ニ進出セントス
+三、第二大隊（第六中隊ヲ欠キ第十一中隊ヲ屬ス）ハ前衛トナリ「テンガ」飛行場西南側地區ニ向ヒ敵ヲ急追スヘシ
+四、第一大隊（第一、第二中隊欠）第三大隊（第十一中隊欠）ハ本隊トナリ前衛ノ後方[?]ヲ前進スヘシ
+　　聯隊砲中隊ハ第三大隊ト共ニ前進スヘシ
+五、予ハ本隊ノ先頭ニ在リテ前進ス
+　　　　　　　　　　　　左翼隊長　小久大佐
+　下達法　各隊命令受領者ヲ集メ口達筆記後印刷交付
+依テ大隊ハ依然豫定ノ進路ヲ前進中〇九二〇尖兵ノ先頭ヲ以テ上陸點東南約二粁一四〇高
+```
+
+"2. The Left Wing will pursue the enemy to its front closely and push out to the area west of Ama Keng (「アマケン」).
+3. II Battalion (less 6th Coy, with 11th Coy attached) will be the advance guard and will pursue the enemy closely towards
+the area SW of Tengah airfield.
+4. I Battalion (less 1st and 2nd Coys) and III Battalion (less 11th Coy) will be the main body and advance behind the
+advance guard. The regimental-gun company will advance with III Battalion.
+5. I shall be at the head of the main body. Left Wing commander Col Kohisa. Method of issue: order recipients of the
+units assembled; dictated and taken down, then printed and distributed.
+So the battalion continued on its planned route; at 09:20 [07:50] the head of the point reached Point 140, about 2 km SE of
+the landing point, ..." (continues 0610).
+
+## C14110616500 p.11, frame 0610: halt at the saddle; enemy rallies on Pts 140/120; Kame Op Order 26 (1)
+
+```
+地西北側鞍部ニ到着小休止ス敵ノ軽爆撃機ハ時ニ飛來ス此ノ頃尤[?]第五師團方面ニ於テ壓迫セラレタル有力
+ナル敵ノ一部ハ一四〇及一二〇高地附近ノ既設陣地ニ蝟集シ且左翼隊ノ進出ニ伴ヒ後退セル敵兵ト合シ殘存砲兵
+ノ一部又之ニ協力シ我カ進出ヲ拒止スルニ至レリ依テ直ニ左記攻撃命令ヲ下達シ一擧殲滅ヲ期ス
+　亀作命第二六號
+　　第三大隊命令　　　　　　　　二月九日一〇[?]〇〇
+　　　　　　　　　　　　　　　　一四〇高地西北五〇〇[?]
+一、第五師團方面ニ於テ壓迫セラレタル敵並ニ我カ方面ニ於ケル敗退セル一部ノ敵ハ逐次一四〇高地既設陣地
+　　附近ニ集結シ我ヲ阻止セントシアルモノヽ如シ
+```
+
+"... [the head of the point reached] the saddle NW of the hill [Point 140] and took a short halt. Enemy light bombers came
+over from time to time. About this time a strong part of the enemy, pushed back on the 5th Division's front, swarmed into
+the prepared positions near Points 140 and 120, joined the enemy troops falling back before the Left Wing, and, with part
+of their remaining artillery helping, came to block our advance. So I at once issued the following attack order, aiming
+to annihilate them at one blow.
+Kame Operation Order No. 26. III Battalion order, 9 Feb 10:[?]00 [08:30], 500[?] m NW of Point 140.
+1. The enemy pushed back on the 5th Division's front and part of the enemy beaten on our front appear to be gathering by
+stages near the prepared positions on Point 140 to block us."
+
+## C14110616500 p.12, frame 0611: Kame Op Order 26 (2)
+
+```
+二、大隊ハ直ケニ之ノ敵ヲ攻撃シ速ニ「テンガ」飛行場附近ニ進出セントス
+三、第十二中隊（一小隊欠）第十中隊ハ第一線トナリ第三機關銃[中隊]一小隊ヲ屬シ[?]第一線中隊ハ之ヲ攻撃所命ノ
+　　線ニ進出スヘシ[?]
+四、機關銃中隊ハ主トシテ第一線兩中隊ノ戰闘ニ協力スヘシ
+五、大隊砲ハ一四〇高地西北側台上ニ陣地ヲ占領シ主トシテ右第一線中隊ノ戰闘ニ協力スヘシ
+六、速射砲小隊ハ概ネ現在地附近ニ陣地ヲ占領シ主トシテ道路上ヲ射撃シ得ル如ク準備スヘシ
+七、第九中隊（一小隊欠）ハ豫備隊トナリ現在地附近ニ待機スヘシ尚一ケ小隊ヲ以テ第十中隊
+```
+
+"2. The battalion will attack this enemy at once and push quickly to the area of Tengah airfield.
+3. 12th Coy (less 1 platoon) and 10th Coy will be the first line, [each] with one platoon of the 3rd MG Coy attached[?]; the
+first-line companies will attack it and push to the assigned line[?]. [the arrangement of this item is not certain]
+4. The MG company will chiefly support the fighting of the two first-line companies.
+5. The battalion guns will occupy positions on the high ground NW of Point 140 and chiefly support the right first-line
+company.
+6. The AT platoon will occupy positions roughly at its present location, ready chiefly to fire along the road.
+7. 9th Coy (less 1 platoon) will be the reserve and wait near the present position; with one platoon it will ..."
+
+## C14110616500 p.13, frame 0612: Kame Op Order 26 (3); the attack on Pt 140
+
+```
+ノ後方ニ位置シ道路以[?]上ノ警戒ニ任セシムヘシ
+八、余ハ第一線兩中隊ノ中央後二〇〇米ニ前進ス
+　　　　　　　　　　　大隊長　亀本少佐
+　下達法　各隊長ヲ集メ要旨ヲ傳ヘタル後命令受領者ニ口達筆記後印刷交付
+三、一時退避セル敵砲兵ハ此ノ頃ニ至リテ再ヒ[?]猛烈[?]ナル敵ノ砲撃熾烈ナリシカ大隊ハ斷然攻撃ヲ續行シ先ツ
+右中隊第十二中隊ハ第三機關銃一小隊ヲ屬シ一四〇高地西北側高地ヲ包圍スル如ク前進シ第十中隊又之ニ連繫シ
+同高地西北小流ノ線ニ展開シテ巧ニ敵射撃ヲ潜リツヽ一進一止前進ヲ續行ス[illeg]
+```
+
+"... [with one platoon, 9th Coy will] stay behind 10th Coy and guard the road [area?].
+8. I shall move up to 200 m behind the centre of the two first-line companies. Bn commander Major Kamemoto. Method of
+issue: the company commanders were assembled and given the gist, then the order was dictated to the order recipients,
+taken down, printed and distributed.
+3. The enemy artillery, which had withdrawn for a while, now opened up again and the shelling was fierce, but the
+battalion pressed the attack resolutely. First the right company, 12th Coy with a platoon of the 3rd MG Coy attached,
+advanced so as to envelop the high ground NW of Point 140; 10th Coy, keeping touch with it, deployed on the line of the
+small stream NW of that hill and, slipping skilfully through the enemy fire, kept advancing by bounds."
+
+## C14110616500 p.14, frame 0613: the assault; gun lost to a bomb
+
+```
+ハ一擧台上ニ突入占領ス此ノ時一彈飛來シ小隊長ハ遂ニ重傷セリ第三機關銃中隊ハ兩中隊ノ略[?]中間地區ニ展開シ
+敵砲彈下ニ敵直火器ヲ求メ猛攻中水[?]中小隊ハ殆ント全滅ニ陷リタル分隊[?]ヲ以テ奮戰遂ニ小隊長ハ戰死セリ
+大隊砲又戰闘ノ進捗ニ伴ヒ逐次前進シ天頂[?]近ク陣地ヲ占領シ一四〇高地方向ニ對シ適確ナル射彈ヲ集中中飛來
+セル敵機ノ投下セル爆彈ニ依リ其ノ一門ハ爆砕[?]ト共ニ跳ヒ散リ原[?]形ヲトゞメサルニ至ル砲手ハ又砲桿ヲ握リタル
+マヽ一塊ノ肉片ヲ留メタルノミ
+四、此レヨリ曩附近ニ在リシ聯隊砲ハ我ニ協力シ敵野砲制壓ニ努メタリ
+速射砲小隊又豫定ノ如ク陣地ヲ占領シ對戰車
+```
+
+"... [12th Coy] rushed the hilltop at one bound and took it. At this moment a shell came in and the platoon commander was
+badly wounded. The 3rd MG Coy deployed roughly between the two companies and, under enemy shellfire, attacked the
+enemy's direct-fire weapons fiercely; the Mizu[?]naka platoon, fighting on with a section[?] after being almost wiped out,
+lost its commander killed. The battalion guns too moved forward by stages as the fight progressed and took position near
+the crest[?]; while they were concentrating accurate fire towards Point 140, a bomb dropped by an enemy aircraft blew one
+gun apart so that nothing of its form remained, and of its gunner, still gripping the trail spike, only a lump of flesh
+remained.
+4. The regimental guns, which had been nearby since before this, supported us and worked to neutralise the enemy field
+guns. The AT platoon too occupied its position as planned, [ready] against tanks ..."
+
+(Note: an enemy aircraft bombing on 9 Feb is unusual; the RAF had left Singapore by then except for a few aircraft.)
+
+## C14110616500 p.15, frame 0614: Pt 140 taken at 11:20; Kame Op Order 27 (1)
+
+```
+戰闘ノ準備ヲ完了ス
+大隊本部行李班[?]豫備隊ハ戰闘ノ進捗ニ應シ逐次一四〇高地方向ニ前進シ一一二〇同高地ヲ完全ニ占領セリ
+サレト頑強ナリシ敵ハ我カ猛攻ニ堪ヘ得ス一一一〇[?]主力ヲ以テ東方ニ一部ヲ以テ東南方ニ敗走セシカ第五師團
+方面ニ敗戰セル敵ハ依然我カ右側背ヲ脅威スル狀態ニ在リ
+依テ直ニ左記攻撃命令ヲ下達シ主力ハ豫定ノ如ク聯隊主力ヘノ追及ヲ急ケリ
+　亀作命第二七號
+　　第三大隊命令　　　　　　　　二月九日一二[?]〇〇
+　　　　　　　　　　　　　　　　一四〇高地[illeg]
+一、前面ノ敵ハ我カ猛攻ニ依リ「テンガ」飛行場方面ニ敗退セルモ依然第五師團方面ニ壓迫
+```
+
+"... completed its preparations for the fight [against tanks].
+Bn HQ, the battalion train[?] and the reserve moved forward by stages towards Point 140 as the fight progressed, and at
+11:20 [09:50] the hill was completely taken.
+The stubborn enemy could not withstand our fierce attack and at 11:10[?] [09:40] fled, the main part eastward and a part
+south-eastward; but the enemy beaten on the 5th Division's front still threatened our right rear.
+So I at once issued the following order, and the main body hurried on, as planned, to catch up with the regimental main
+body.
+Kame Operation Order No. 27. III Battalion order, 9 Feb 12:[?]00 [10:30], Point 140 [illeg].
+1. The enemy to our front has been beaten by our fierce attack and has fallen back towards Tengah airfield, but the enemy
+pushed back on the 5th Division's front ..."
+
+## C14110616500 p.16, frame 0615: Kame Op Order 27 (2)
+
+```
+セラレタル敵ハ我カ右側背方面ヲ脅威シアリ
+二、大隊ハ現在地ニ兵力ヲ集結シ爾後「テンガ」飛行場ニ向ヒ前進セントス
+三、第三機關銃中隊ハ主力ヲ以テ一二〇高地ニ陣地ヲ占領シ右側背ヲ援護スヘシ
+四、第十中隊長ハ一ケ小隊ヲ以テ第三機關銃中隊長ノ指揮下ニ入ラシムヘシ
+五、予ハ一四〇高地南側凹地ニ在リ
+　　　　　　　　　　　大隊長　亀本少佐
+　下達法　機關銃中隊長ニ要旨ヲ傳ヘタル後命令受領者ニ口達筆記後印刷交付
+五、此處ニ於テ第三機關銃中隊（第十中隊一小隊ヲ屬ス）ハ一二〇高地西南側斜面ニ陣地ヲ占領ス
+```
+
+"... still threatens our right rear.
+2. The battalion will concentrate at its present position and then advance on Tengah airfield.
+3. The 3rd MG Coy will occupy a position on Point 120 with its main body and cover the right rear.
+4. The 10th Coy commander will place one platoon under the command of the 3rd MG Coy commander.
+5. I am in the hollow south of Point 140. Bn commander Major Kamemoto. Method of issue: the gist given to the MG company
+commander, then dictated to the order recipients, taken down, printed and distributed.
+5. [narrative item] Accordingly the 3rd MG Coy (with a platoon of 10th Coy attached) occupied a position on the SW slope of
+Point 120, ..."
+
+## C14110616500 p.17, frame 0616: armoured car knocked out; to Pt 193 and the Choa Chu Kang road
+
+```
+ルト共ニ第五師團方面ニ在ル有力ナル敵部隊ヲ制壓シ尚附近ニ在リシ敵装甲車ヲ攻撃之ヲ擱坐セシメタリ
+斯クテ大隊ハ一一四五一四〇高地東南水流ノ線ニ進出シ兵力ノ集結ヲ待ツ事ナク直ニ一九三高地ニ向ケ前進
+一二二〇[?]同高地上ヨリ遠ク「テンガ」飛行場ヲ臨ミ聯隊主力ハ飛行場西南側ヲ進撃中ナルヲ目撃ス
+此ノ頃第三機關銃中隊及第十中隊ハ我ニ追及シツヽアルヲ知リ豫定ノ進路ヲ「テンガ」ニ向ヒ前進シ一四一〇[?]
+主力ヲ以テ「チアチユーコン」(Chua Chu Kang)道路一五哩道標北西一五〇[?]米兩[?]兵[?]線路水流交叉點附近ニ進出[?]ス
+六、此處ニ於テ師團參謀[?][illeg]
+```
+
+"... and at the same time neutralised a strong enemy force on the 5th Division's front, and attacked an enemy armoured car
+nearby and knocked it out.
+So at 11:45 [10:15] the battalion reached the line of the stream SE of Point 140 and, without waiting for its strength to
+assemble, went straight on towards Point 193; at 12:20[?] [10:50], from that hill, it saw Tengah airfield in the distance
+and the regimental main body advancing SW of the airfield. Learning that the 3rd MG Coy and 10th Coy were catching up, it
+went on along the planned route towards Tengah, and at 14:10[?] [12:40] with its main body reached the area of the
+crossing of the [track?] and stream 150[?] m NW of the 15-mile post on the Choa Chu Kang road (「チアチユーコン」, Latin
+gloss "Chua Chu Kang").
+6. Here [a divisional staff officer?] [illeg] ..."
+
+## C14110616500 p.18, frame 0617: mopping up Pts 95/100; Kame Op Order 28 (1)
+
+```
+立標高九五及[?]一〇〇高地ノ殘[?]敵掃蕩ヲ命セラル依テ直ニ左記攻撃命令ヲ下達シ兩高地ノ掃蕩ニ任セシモ我カ企圖
+ヲ察知セル敵ハ早クモ遁走シ敵影ヲ見ス
+　亀作命第二八號
+　　第三大隊命令　　　　　　　　二月九日一四[?]二〇[?]
+　　　　　　　　　　　　　　　　一九[?]高地[illeg]
+一、當面ノ敵ハ聯隊主力ノ猛攻ニ依リ主力ヲ以テ東南方ニ一部ヲ以テ西南方ニ潰走セルモ尚一部ハ獨立標高九五及
+　　一〇〇高地ニ殘存シアルモノヽ如シ
+二、大隊ハ九五高地及一〇〇高地ノ敵ヲ撃破シ「チアチユーコン」(Chua Chu Kang)道路十五哩道標附近ニ進出セントス
+三、第十二中隊ハ第三機關銃中隊一小隊ヲ屬シ右
+```
+
+"... [we were ordered to mop up the remaining enemy on the isolated] spot heights 95 and 100. So I at once issued the
+following attack order and set about clearing both hills, but the enemy, sensing our intention, had already fled and no
+enemy was seen.
+Kame Operation Order No. 28. III Battalion order, 9 Feb 14:[?]20[?] [12:50], Point 19[?] [illeg].
+1. The enemy to our front has been routed by the regimental main body's fierce attack, its main part to the SE and a part
+to the SW, but a part appears to remain on the isolated spot heights 95 and 100.
+2. The battalion will defeat the enemy on Points 95 and 100 and push to the area of the 15-mile post on the Choa Chu Kang
+road.
+3. 12th Coy, with one platoon of the 3rd MG Coy attached, as the right ..."
+
+## C14110616500 p.19, frame 0618: Kame Op Order 28 (2)
+
+```
+第一線トナリ一〇〇高地ノ敵ヲ攻撃スヘシ
+四、第九中隊ハ左第一線トナリ九五高地ノ敵ヲ撃破シタル後右第一線ノ戰闘ニ協力スヘシ
+五、爾餘ノ諸隊ハ豫備隊トナリ左中隊ノ後方ヲ左記ノ順序ニ跟隨前進スヘシ
+　　　　左記
+　第十中隊―第三大隊本部―第三機關銃中隊（一小隊欠）―第三大隊砲小隊―獨立速射砲第十二中隊一小隊
+六、予ハ大隊本部ノ先頭ニ在リ先ツ九五高地ニ至ル
+　　　　　　　　　　　大隊長　亀本少佐
+　下達法　各隊長ニ要旨ヲ傳ヘタル後命令受領者ニ口達筆記後印刷交付
+```
+
+"... [12th Coy ... as the right] first line will attack the enemy on Point 100.
+4. 9th Coy as the left first line will defeat the enemy on Point 95 and then support the right first line.
+5. The remaining units will be the reserve and follow behind the left company in this order: 10th Coy - III Bn HQ - 3rd MG
+Coy (less 1 platoon) - III Bn gun platoon - one platoon of the 12th Independent AT Coy.
+6. I shall be at the head of Bn HQ and go first to Point 95. Bn commander Major Kamemoto. Method of issue: gist to the
+company commanders, then dictated to the order recipients, taken down, printed and distributed."
+
+## C14110616500 p.20, frame 0619: under regimental command at 16:20; 114i Op Order 52 (1)
+
+```
+斯テ一六二〇一五哩道標附近ニ進出聯隊ノ指揮下ニ入ル此ニ於テ左記左翼隊命令ヲ受領ス
+　歩一一四作命第五二號
+　　左翼隊命令　　　　　　　　二月九日一六[?]二〇
+　　　　　　　　　　　　　　　テンガ飛行場西南端
+一、敵ハ「シンガポール」方向ニ退却セリ
+　　師團ハ本夜「テンガ」飛行場附近ニ兵力ヲ集結シ至嚴ナル警戒ヲ以テ夜ヲ徹ス
+二、左翼隊ハ各一部ヲ以テ「テンガ」飛行場西南側無名部落及△105高地ヲ占領シ主力ヲ「チョアチユーカン」[?]西方
+　　一粁ノ中間地區ニ集結シ夜ヲ徹セントス
+三、各大隊ノ警戒區域並ニ捜索地境別紙ノ如シ
+　　第三大隊ハ特ニ其ノ西南方ニ對シ警戒スルヲ要ス
+```
+
+"So at 16:20 [14:50] the battalion reached the area of the 15-mile post and came under regimental command. Here it
+received the following Left Wing order:
+114i Operation Order No. 52. Left Wing order, 9 Feb 16:[?]20 [14:50], SW end of Tengah airfield.
+1. The enemy has retreated towards Singapore. The division will concentrate near Tengah airfield tonight and pass the night
+under the strictest watch.
+2. The Left Wing will occupy, each with a part, the unnamed village SW of Tengah airfield and triangulation point 105, and
+will concentrate its main body in the area between [them and a point] 1 km west of Choa Chu Kang[?], and pass the night
+there.
+3. The battalions' guard sectors and reconnaissance boundaries are as in the attached sheet. III Battalion must guard
+especially to its south-west."
+
+## C14110616500 p.21, frame 0620: 114i Op Order 52 (2); Kame Op Order 29 (1)
+
+```
+四、各大隊ハ特ニ55―65[?]「ブリム」[?]東端ヲ連ヌル線以西ノ地區ヲ捜索シ二一〇〇迄ニ報告スヘシ
+五、第一第三大隊ヨリ將校斥候トシテ長以下五名ヲ速ニ予ノ下ニ差出スヘシ
+依テ二〇二〇[?]左記大隊命令ヲ下達シ捜索警戒ニ任シ特ニ西南方ニ對シ至嚴ナル捜索警戒ヲ實施シツヽ夜ヲ徹セリ
+　亀作命第二九號
+　　第三大隊命令　　　　　　　　二月九日二〇[?]〇〇
+　　　　　　　　　　　　　　　　テンガ飛行場西南約二[?]五〇〇[?]
+一、「シンガポール」島攻撃ノ緒戰[?]ニ於テ將兵一同ノ勇戰奮闘ニ依リ赫々タル武勲ヲ輝カセリ[?]本戰闘ニ於ケル
+　　英靈並ニ負傷者ニ對シ左翼隊長ハ謹テ哀悼ノ意ヲ表サル
+```
+
+"4. Each battalion will reconnoitre in particular the area west of the line joining 55-65[?] and the east end of
+'Burim'[?], and report by 21:00 [19:30].
+5. I and III Battalions will each send me at once an officer patrol of a leader and five men.
+So at 20:20[?] [18:50] I issued the following battalion order and passed the night in reconnaissance and guard duties,
+watching with the greatest care to the south-west.
+Kame Operation Order No. 29. III Battalion order, 9 Feb 20:[?]00 [18:30], about 2,500[?] m SW of Tengah airfield.
+1. In the opening battle of the attack on Singapore island, all officers and men won brilliant distinction by their brave
+fighting. The Left Wing commander respectfully expresses his condolences for the spirits of the fallen and for the wounded
+of this battle."
+
+## C14110616500 p.22, frame 0621: Kame Op Order 29 (2)
+
+```
+捕虜ノ言ニ依レハ約五千名ノ敵ハ東南方約二粁ニ在リ
+左翼隊ハ現態勢ヲ以テ敵情及地形ヲ捜索スルニ決ス
+二、大隊ハ現地ニ於テ兵力ヲ集結シ爾後ノ攻撃準備ノタメ捜索並ニ警戒セントス
+三、各隊警戒區域ハ現地ニ於テ指示ス特ニ西南方ニ對シ重點ヲ置キ各隊ハ嚴ナル警戒ヲナスヘシ
+四、各隊ハ左ノ如ク捜索ニ任スヘシ
+　第九中隊　△70―105ヲ連ヌル線以北
+　第十二中隊　△70―105ヲ連ヌル線以南（獨立標高[?]105―105[?]地區）
+　第十中隊　105―105ヲ連ヌル線以西（105―105[?]間）
+```
+
+"According to prisoners, about 5,000 enemy are some 2 km to the south-east. The Left Wing has decided to reconnoitre the
+enemy and the ground in its present posture.
+2. The battalion will concentrate where it is and reconnoitre and guard in preparation for the next attack.
+3. Each unit's guard sector will be shown on the spot. Units will keep strict watch, with the emphasis to the south-west.
+4. Reconnaissance tasks: 9th Coy, north of the line triangulation point 70 - 105; 12th Coy, south of the line triangulation
+point 70 - 105 (the area of the isolated spot heights 105 - 105[?]); 10th Coy, west of the line 105 - 105 [the spot-height
+numbers in this item are uncertain]."
+
+## C14110616500 p.23, frame 0622: Kame Op Order 29 (3)
+
+```
+　但シ第九中隊ト第十二中隊ハ△70[?]―95[?]ヲ南北ニ連ヌル線以西ノ地區トス
+　第一回報告　二一〇〇提出
+　第二回報告　二三〇〇提出
+　第三回報告　〇六〇〇提出
+五、各隊ハ警戒ノタメ露營地周邊ニ各個掩體ヲ掘リ敵襲ノ際ハ別命ナク配備ニ就キ撃滅スヘシ
+六、給養ハ携帶糧秣ヲ使用シ明十日晝食マテ炊事スヘシ
+七、予ハ露營地中央ニ位置ス
+　　　　　　　　　　　大隊長　亀本少佐
+　下達法　命令受領者ヲ集メ口達筆記後印刷交付ス
+```
+
+"But [the boundary between] 9th and 12th Coys is the area west of the north-south line through triangulation point
+70[?] - 95[?]. First report to be submitted at 21:00 [19:30], second at 23:00 [21:30], third at 06:00 [04:30].
+5. For security each unit will dig individual fire pits round the bivouac and, if attacked, man them without further
+orders and destroy the enemy.
+6. Rations: use the carried rations, and cook up to and including tomorrow's (the 10th) midday meal.
+7. I shall be at the centre of the bivouac. Bn commander Major Kamemoto. Method of issue: order recipients assembled,
+dictated and taken down, printed and distributed."
+
+## C14110616500 p.24, frame 0623: enemy met; results and losses of 9 Feb; terrain and maps
+
+```
+七、本日交戰セル敵ハ第五師團方面ニ於テ壓迫セラレタル山砲數門ヲ有スル濠印軍約四〇〇ニシテ退路ヲ求メテ我ニ反撃シ來リ
+　豫想外ニ頑強ナリ
+　　戰果左ノ如シ
+　　　交戰兵力　　　　　約四〇〇
+　　　確認遺棄死體　　　八二（但シ聯隊砲正面三五）
+　　　鹵獲品　　　　　　附表第四ノ一ノ如シ
+　　我
+　　　戰死　將校一　下士官二　兵三
+　　　戰傷　將校一　下士官六　兵一三
+八、天氣晴朗ニシテ炎暑甚[?]シ
+　　地形ハ一九三七年修正版二万五千分一（英政府改定版）地圖ト一致シ五万十万分一地圖トハ相
+```
+
+"7. The enemy engaged today were about 400 Australian and Indian troops (濠印軍) with several mountain guns, pushed back on
+the 5th Division's front; seeking a way out, they counter-attacked us and were unexpectedly stubborn.
+Results: enemy strength engaged about 400; enemy bodies confirmed 82 (35 of them in front of the regimental guns);
+captured materiel as in annex table 4-1.
+Own: killed 1 officer, 2 NCOs, 3 men; wounded 1 officer, 6 NCOs, 13 men.
+8. Weather clear, very hot. The ground agreed with the 1:25,000 map, 1937 revised edition (British government revised
+edition); the 1:50,000 and 1:100,000 maps ..."
+
+## C14110616500 p.25, frame 0624: maps (end); reference to annexes
+
+```
+違多ク且最近版ニアラサレハ標高ノ相違多シ
+各河川ノ水量ハ比較的豊富ナルモ飲料ニ適スルモノ少ナシ
+（戰闘經過要圖及附表各表第一號裏面ノ如シ）
+```
+
+"... differed in many places and, not being recent editions, had many errors in spot heights. The streams carried fairly
+plentiful water, but little of it was fit to drink. (Sketch of the course of the fight and annex tables, see No. 1 of each
+table, overleaf.)"
+
+## C14110616500 p.26, frame 0625: sketch map No. 1, III Bn fight near Point 140
+
+Title: 「第三大隊一四〇高地附近戰闘經過要圖」(二月九日[自][?]〇〇〇〇[?]至一一三〇[?]ニ於ケル態勢[?]) — "Sketch of the
+course of III Bn's fight near Point 140 (situation on 9 Feb [hours uncertain])". Marked 要圖第一 (sketch No. 1).
+
+Annotations as read:
+- Legend (備考): unit symbol, plain = 第一次 (first phase); flagged = 第二次 (second phase).
+- Phase time brackets in the margins: 自一〇〇〇至一一〇〇[?] (10:00-11:00 [08:30-09:30]); 自一一〇〇至一一四五[?]; 自一一四〇[?]
+  至一二二五[?]; a separate "一一二〇占領" (taken at 11:20 [09:50]) by Pt 140 and "一一四五" (11:45 [10:15]) at the stream line.
+- Unit symbols: 9(-1) and M (9th Coy less 1 pl; HQ/mortar?[?]); IIIMG(-1) (3rd MG Coy less 1 pl); 12(+1/3 IIIMG) (12th Coy
+  with a third of the 3rd MG Coy); 10, then 10(-1) (10th Coy); 1BiA[?] and 8iA (battalion gun, iA = 歩兵砲); RiA (聯隊砲,
+  regimental guns), two positions; ITAS(-1/3)[?] (AT gun detachment); V2(+1/3MG)[?]; IIIMG(-1/3) on the east hill.
+- Point labels: 140, 130, 120[?]; a farm/house symbol; "一門破壊サル[?]" (one gun destroyed) by the battalion-gun position;
+  "擱坐裝甲車" (knocked-out armoured car) on the road; "無名部落" (unnamed village) to the south; arrows of enemy withdrawal
+  to the east and SE; the road running north-south with a column (vehicles) at the bottom.
+- Box: 敵兵力約四〇〇 / 確認遺棄死體八二 / 我損害 戰死 將校一 下士官二 兵三 / 戰傷 將校一 下士官六 兵一三 (enemy about 400;
+  82 bodies; own losses killed 1/2/3, wounded 1/6/13 officers/NCOs/men), as on 0623.
+
+## C14110616500 p.27, frame 0626: annex table 1-1, officers who took part, 9 Feb
+
+Title: 「二月九日（水[sic]）ジョホール水道渡河（カランジ[?]河河口東南二粁一四〇高地附近）戰斗參加將校職員表（附表第一ノ一）第三大隊」
+— "Officers taking part in the Johore Strait crossing fight (Point 140, 2 km SE of the Karanji[?] river mouth), 9 Feb
+(Wed. [sic: 9 Feb 1942 was a Monday]). Annex table 1-1, III Battalion."
+
+| unit | coy commander | 1st pl | 2nd pl | 3rd pl |
+|---|---|---|---|---|
+| Bn HQ | 大隊長 少佐 亀本哲 (Maj Kamemoto Satoshi[?]); 副官 少尉[?] 加藤 均[?] (adjutant); 附 少尉 黒山[?]悠紀雄; [勤務?] 少尉 樫村[?]勇次郎; [illeg] 少尉[?] [illeg]喜重郎[?]; 軍醫中尉 中村信夫; 軍醫少尉 伊藤春夫; 主計少尉 戸津川[?]猛[?]之助 | | | |
+| 9th Coy (第九中隊) | 中尉 春名[?]俊夫 | 少尉 田中一宏[?] | 少尉 岡谷[?]百合彦 | 少尉 近藤金次郎 |
+| 10th Coy | 中尉 西頭[?]武一 | 中尉 宇木[?]敏行 | 中尉 藤本光雄 / 代 曹長 田渕[?]國男 | 少尉 吉田壯[?]藏 |
+| 12th Coy | 中尉 阿保[?]助九郎 | 中尉 高荷[?]文市 | 少尉 芳本政太郎 | 少尉 廣田康男 |
+| 3rd MG Coy | 中尉 稲田伸夫 | 少尉 清水芳二 | 少尉 水戸[?]番男 / 代 曹長 山岸[?]英次 | 少尉 川中[?][illeg] |
+| III Bn gun platoon | (—) | 少尉 田中常次 | | |
+| attached: Indep. AT 12th Coy 1st pl (獨立速射砲第十二中隊第一小隊) | (—) | 少尉 臼田茂 | | |
+
+(Names are given as read; the "代 曹長" entries are sergeant-majors acting as platoon commanders.)
+
+## C14110616500 p.28, frame 0627: annex table 2-1, killed and wounded, 9 Feb
+
+Title: 「戰闘詳報附表第二ノ一　二月九日一四〇高地（カランジ[?]河河口東南二粁）附近戰斗死傷表　第三大隊」 — "Annex 2-1, killed
+and wounded in the fight near Point 140 (2 km SE of the Karanji[?] river mouth), 9 Feb, III Bn."
+
+| | officers | WO | NCOs | men |
+|---|---|---|---|---|
+| III Bn, took part | 22 (3) | – | 17 (3) | 4[?]8[?] (33[?]) |
+| attached Indep. AT 12th Coy 1st pl, took part | 1 | – | 2 | 2[?]3[?] (3[?]) |
+| total, took part | 23 (3) | – | 19 (3) | [illeg] (36) |
+| killed (III Bn = total) | 1 | – | 2 | 3 |
+| wounded (III Bn = total) | 1 | – | 6 | 13 |
+| missing | – | – | – | – |
+
+The bracketed figures are written in parentheses in the original beside each number; their meaning is not stated on the
+page (perhaps attached personnel or men left with the train). The men figure for III Bn reads 四八八[?] (488) but is
+cramped. Remarks column blank.
+
+## C14110616500 p.29, frame 0628: annex table 3-1, ammunition expended and weapons lost, 9 Feb
+
+Title: 「戰闘詳報附表第三ノ一　二月九日一四〇高地（カランジ[?]河河口東南二粁）附近戰斗兵器彈藥損耗表　第三大隊」
+
+Ammunition expended (消費彈藥), III Bn: rifle (小銃彈) 333; LMG (輕機彈) 665; HMG (重機彈) 2,340; grenade-discharger rounds
+(擲彈筒彈) 14; Type 98 rounds (九八式[榴/擲]彈[?]) 24; Type 92 battalion-gun rounds (九二式歩兵砲彈) 17.
+Remarks: 小銃彈ノ一部ハ輕機彈トシテ射耗セリ — "part of the rifle ammunition was fired as LMG ammunition."
+
+Weapons lost (損失兵器): ① Type 92 battalion gun (九二式歩兵砲) 1; ② ditto ammunition boxes (同彈藥箱) 2; ③ Type 38 rifles
+(三八式歩兵銃) 3; ④ Type 30 bayonets (三十年式銃劍) 1; ⑤ ditto [illeg]革 (belts/slings[?]) 2; ⑥ ditto [scabbards?] 2.
+Note: 右ハ敵砲彈及空爆ニ依リ破壊若クハ爆死ニ依リ原形ヲトドメサルニ至レルモノ — "the above were destroyed by enemy shells and
+air bombing, or so wrecked by the deaths [of their bearers] by blast that nothing of their form remained."
+
+## C14110616500 p.30, frame 0629: annex table 4-1, captures, 9 Feb
+
+Title: 「戰闘詳報附表第四ノ一　二月九日一四〇高地（カランジ[?]河河口東南二粁）附近鹵獲表　第三大隊」
+
+Prisoners (俘虜): officers, NCOs, men — blank. Weapons (兵器): HMG (重機) 1; HMG tripod (重機脚) 1. Ammunition (彈藥): rifle
+5,000; hand grenades 4; LMG 2,250; HMG 2,220; mortar bombs (迫撃砲彈) 16. Other (其ノ他): light armoured vehicles / carriers
+(輕裝甲車) 2; motor vehicles (自動車) 6; searchlight (照空燈) 1; searchlight generator truck (照空燈發電車[?]) 1; wireless
+set (無線機) 1. Remarks blank.
+
+---
+
+# C14110616600 (frames 0630-0666): Bukit Timah area, (1) fight near Point 85, 10 Feb 1942
+
+## C14110616600 p.1, frame 0630: chapter title
+
+```
+ブキテマ附近戰闘
+（一）八五高地（東方二八〇[?]米Jurong道十二哩道標）附近戰闘
+二月十日
+```
+
+"Fighting near Bukit Timah. (1) Fight near Point 85 (280[?] m east of the 12-mile post on the Jurong road; 'Jurong' in Latin
+letters). 10 February." (The front matter, 0561, has 一八〇 = 180 m; here the figure reads 二八〇[?].)
+
+## C14110616600 p.2, frame 0631: 10 Feb; 114i Op Order 53 (1)
+
+```
+作戰第十日　　二月十日　　晴天
+一、昨夜「チアチユーコン」(Chua Chu Kang)道十五哩道標東南方約千米105附近ゴム林内ニ露營シ至嚴ナル警戒裡ニ夜ヲ徹ス
+二、一二三〇左記左翼隊命令ヲ受領ス
+　歩一一四作命第五三號
+　　左翼隊命令　　　　　　　　二月十日一一[?]三〇
+　　　　　　　　　　　　　　　テンガ飛行場西南端
+一、各隊ノ奮闘ニ依リ水道沿岸ノ敵ハ略殲滅セラレ「ブキテマ」方向ニ敗退セリ
+　　敵ハ「ブキテマ」附近ニ於テ主抵抗ヲ企圖スルモノヽ如ク其ノ一部（約一千）ノ敵ハ「テンガ」飛行場東南方約四粁
+　　附近ニ在リ
+```
+
+"10th day of operations, 10 February, fine.
+1. Last night we bivouacked in the rubber near Point 105, about 1,000 m SE of the 15-mile post on the Choa Chu Kang road,
+and passed the night under the strictest watch.
+2. At 12:30 [11:00] the following Left Wing order was received:
+114i Operation Order No. 53. Left Wing order, 10 Feb 11:[?]30 [10:00], SW end of Tengah airfield.
+1. Through the hard fighting of all units the enemy on the strait shore has been almost annihilated and has fallen back
+towards Bukit Timah. The enemy seems to intend his main resistance near Bukit Timah; part of him (about 1,000) is about
+4 km SE of Tengah airfield."
+
+## C14110616600 p.3, frame 0632: 114i Op Order 53 (2)
+
+```
+　　師團ハ敗敵ヲ急追シ引續キ一擧ニ「ブキテマ」陣地ヲ攻撃シ△186高地（「ブキテマ」西南一五〇〇米）―186高地
+　　北方一〇〇〇米ノ線ニ進出セントス
+二、旧左翼隊（配屬部隊故ノ如ク新ニ山砲兵第十八聯隊第二大隊（第二中隊欠）ヲ屬ス）ハ爾今右[?]翼隊トナリ敗敵ヲ
+　　急追シ引續キ「ブキテマ」陣地ヲ攻撃シ△186高地東側地區ニ進出セントス
+　　歩兵第五十六聯隊ハ左[?]翼隊トナリ敗敵ヲ急追シ引續キ「ブキテマ」陣地ヲ攻撃シ△180[?]高地ニ急進スル筈
+　　左[?]翼隊トノ戰闘地境左ノ如シ線上ハ左[?]翼隊ニ屬ス
+　　院[?]菜園北端―同東方一二〇〇米'45―同東方
+```
+
+"The division will pursue the beaten enemy closely, attack the Bukit Timah position at one stroke, and push to the line
+triangulation point 186 (1,500 m SW of Bukit Timah) - 1,000 m north of Point 186.
+2. The former Left Wing (attached units as before, with II Bn 18th Mountain Artillery Regiment (less 2nd Battery) newly
+attached) becomes from now the Right[?] Wing; it will pursue the beaten enemy, attack the Bukit Timah position and push to
+the area east of triangulation point 186. The 56th Infantry Regiment becomes the Left[?] Wing and is to push quickly to
+Point 180[?]. The combat boundary with the Left[?] Wing is as follows (points on the line belong to the Left[?] Wing):
+north end of the [illeg] vegetable garden - '45, 1,200 m east of it - east of that ..."
+(The wing names are hard to read; 114i appears to change from Left to Right Wing here, with 56i on its left.)
+
+## C14110616600 p.4, frame 0633: 114i Op Order 53 (3)
+
+```
+　　一五〇〇米'25―同東南一〇〇〇米南部三叉路―「チーサムパラム」[?]ノM[?]ノ字―180・160[?]西南五〇〇米丁字路―
+　　同東方道路三叉路―同以東道路ヲ連ヌル線トス
+三、第三大隊（聯隊砲中隊一小隊、獨立速射砲第五[?]中隊、工兵第二中隊（三小隊欠）、聯隊通信（五號機一、六號機二）
+　　ヲ屬ス）ハ第一線トナリ敗敵ヲ急追シ引續キ「ブキテマ」陣地ヲ攻撃シ△186高地ニ進出スヘシ
+四、第一大隊（聯隊砲中隊（一小隊欠）、速射砲隊、工兵一小隊、五號無線機一、六號無線機三ヲ屬ス）ハ第二線トナリ
+　　第一線大隊ノ後方三〇〇米ヲ前進スヘシ
+```
+
+"... '25, 1,500 m [east] - the road junction at the south, 1,000 m SE of it - the M[?]-shaped [bend?] of 'Chee Sam
+Param'[?] - the T-junction 500 m SW of 180/160[?] - the road junction east of it - the road east of that.
+3. III Battalion (with one platoon of the regimental-gun company, the 5th[?] Independent AT Company, 2nd Engineer Company
+(less 3rd platoon) and regimental signals (one Type 5 and two Type 6 sets) attached) will be the first line; it will pursue
+the beaten enemy, attack the Bukit Timah position and push to triangulation point 186.
+4. I Battalion (with the regimental-gun company less 1 platoon, the AT unit, one engineer platoon, one Type 5 and three
+Type 6 wireless sets attached) will be the second line and advance 300 m behind the first-line battalion."
+
+## C14110616600 p.5, frame 0634: 114i Op Order 53 (4)
+
+```
+五、第二大隊（獨立速射砲第十二中隊一小隊、工兵一小隊、六號無線二機ヲ屬ス）ハ豫備隊トナリ第二線大隊ノ後方三〇〇米
+　　ヲ前進スヘシ
+六、攻撃前進ノ時機ハ一三[?]〇〇ト豫定スルモ別命ス
+七、山砲兵第二大隊ハ第二線大隊ノ後方ヲ追及スヘシ
+　　但シ一中隊ヲ第一線ノ後方ヨリ前進セシム
+八、通信隊長ハ聯隊本部ト第一線大隊間ノ通信連絡ニ任スヘシ
+九、予ハ第二線大隊ノ前方ヲ前進ス
+　　　　　　　　　　　　右翼隊長　小久大佐
+　下達法　各隊命令受領者ヲ集メ口達筆記セ
+```
+
+"5. II Battalion (with one platoon of the 12th Independent AT Coy, one engineer platoon and two Type 6 sets attached) will be
+the reserve and advance 300 m behind the second-line battalion.
+6. The time to begin the attack advance is planned as 13:00[?] [11:30], but will be ordered separately.
+7. II Bn of the mountain artillery will follow behind the second-line battalion, but will send one battery forward behind
+the first line.
+8. The signals commander will provide communications between regimental HQ and the first-line battalion.
+9. I shall advance in front of the second-line battalion. Right Wing commander Col Kohisa. Method of issue: order recipients
+of the units assembled, dictated and taken down, ..."
+
+## C14110616600 p.6, frame 0635: Kame Op Order 30 (1)
+
+```
+シメタル後印刷交付
+此處ニ於テ大隊ハ聯隊ノ第一線トナリ「ブキテマ」ニ向ヒ前進スヘク左記大隊命令ヲ下達ス
+　亀作命第三〇號
+　　第三大隊命令　　　　　　　　二月十日一四[?]〇〇[?]
+　　　　　　　　　　　　　　　　テンガ飛行場西南端
+一、敵狀並ニ友軍ノ狀況歩一一四作命第五三號ノ如シ
+二、第三大隊（聯隊砲中隊一小隊、獨立速射砲第五[?]中隊、工兵第二中隊（三小隊欠）、六號無線機二、五號無線機一ヲ屬ス）
+　　ハ聯隊ノ第一線トナリ敗敵ヲ急追シ一擧ニ「ブキテマ」陣地ヲ攻撃シ△186高地ニ向ヒ進出セントス
+　　攻撃前進ノ時機ハ一三〇〇ト豫定スルモ別命
+```
+
+"... then printed and distributed.
+Here the battalion became the regiment's first line and, to advance on Bukit Timah, I issued the following battalion order:
+Kame Operation Order No. 30. III Battalion order, 10 Feb 14:[?]00[?] [12:30], SW end of Tengah airfield.
+1. Enemy and friendly situation as in 114i Op Order 53.
+2. III Battalion (with one platoon of the regimental-gun coy, the 5th[?] Independent AT Coy, 2nd Engineer Coy (less 3rd
+platoon), two Type 6 and one Type 5 wireless sets attached) as the regiment's first line will pursue the beaten enemy,
+attack the Bukit Timah position at one stroke and push towards triangulation point 186. The attack advance is planned for
+13:00 [11:30] but will be ordered separately."
+(A black redaction-like block covers part of the lower margin of the page; no text appears lost.)
+
+## C14110616600 p.7, frame 0636: Kame Op Order 30 (2)
+
+```
+三、第十二中隊（工兵一分隊、第三機關銃中隊一小隊ヲ屬ス）右第一線、第九中隊（工兵一分隊、第三機關銃中隊一小隊
+　　ヲ屬ス）左第一線トナリ本道北側地區ヲ一八六高地ニ向ヒ前進スヘシ但シ第十二中隊ハ一部ヲ以テ道路南側地區ニ
+　　沿ヒ前進セシムヘシ
+四、爾餘ノ諸隊ハ第二線トナリ左記配置ニ從ヒ概ネ現在地附近ニ集結シ第一線兩中隊ノ後方ヲ疎開前進スヘシ
+　　　　左記
+　第三大隊本部―第三機關銃中隊（二小隊欠）―第十中隊（一小隊欠）―工兵第二中隊（三小隊欠）―第十一中隊（一小隊欠）―
+　獨立速射砲第五中
+```
+
+"3. 12th Coy (with one engineer section and one platoon of the 3rd MG Coy attached) as the right first line and 9th Coy
+(with one engineer section and one MG platoon attached) as the left first line will advance through the area north of the
+main road towards Point 186; 12th Coy will send a part along the area south of the road.
+4. The remaining units will be the second line; they will assemble roughly at the present position in the following order
+and advance in open order behind the two first-line companies: III Bn HQ - 3rd MG Coy (less 2 platoons) - 10th Coy (less
+1 platoon) - 2nd Engineer Coy (less 3rd platoon) - 11th Coy (less 1 platoon) - 5th Independent AT [Company] ..."
+(11th Coy is back under the battalion from here.)
+
+## C14110616600 p.8, frame 0637: Kame Op Order 30 (3); the advance to the Jurong road
+
+```
+隊―第三大隊砲小隊―聯隊砲中隊一小隊―第十一中隊ノ一小隊[?]
+五、予ハ暫時現在地前進ニ際シテハ本隊ノ先頭ニ在リテ前進ス
+　　　　　　　　　　　大隊長　亀本少佐
+　下達法　各隊長ヲ集メ要旨ヲ口達後印刷交付ス
+　注意（１）道路上ハ重火器部隊ノ外一切行動ヲ禁ス
+　　　（２）進路上ノ電線ハ總テ發見次第切斷スヘシ
+二、斯テ一三[?]〇〇豫定ノ通リ露營地發至嚴ナル搜索警戒ヲ實施シツヽ一四〇〇第一線兩中隊ノ先頭ヲ以テ
+「ジュロン」(Jurong)道路十二哩道
+```
+
+"... [5th Independent AT] Coy - III Bn gun platoon - one platoon of the regimental-gun coy - one platoon of 11th Coy[?].
+5. For the present I shall be at the present position; when we advance I shall be at the head of the main body. Bn
+commander Major Kamemoto. Method of issue: company commanders assembled, gist given orally, then printed and distributed.
+Notes: (1) No movement at all on the road except by the heavy-weapons units. (2) All telephone wires found on the line of
+advance are to be cut.
+2. So at 13:00[?] [11:30] the battalion left the bivouac as planned and, reconnoitring and guarding with the greatest care,
+at 14:00 [12:30] the heads of the two first-line companies [reached] the 12-mile post on the Jurong road ..."
+
+## C14110616600 p.9, frame 0638: the enemy at Pts 45, 85, 86; surprise; Kame Op Order 31 issued
+
+```
+標附近ニ進出ス
+諸偵察ノ結果大砲ヲ有スル有力ナル部隊ハ窪[?]地並ニゴム林ヲ利用シ四五及八五兩高地ノ既設陣地附近ニ據レルモノヽ如ク
+更ニ八六高地東南就[?]地ニハ少クモ野山砲ヲ有スル部隊陣地ヲ占領シアリテ我カ進出ヲ拒止セントスルモノヽ如ク判斷
+セラル然レ共敵ハ全然我カ進出ヲ關知セサルモノヽ如ク[?]敵前二〇〇米ニ肉迫スルモ[?]單ニ數發ノ狙撃彈飛來スルノミ
+斯クテ「ブキテマ」主陣地攻防ノ火蓋ハ不意ニ急襲スヘキ絶體ノ主動ノ地位ヲ確得セル我カ第一線兩中隊ニ依リテ切ラレ
+各隊勇躍一擧敵陣ニ殺到ス
+此ノ時左記攻撃命令ヲ下達ス
+　亀作命第三一號
+```
+
+"... [the heads of the two first-line companies] reached the area of the [12-mile] post.
+From various reconnaissances it was judged that a strong force with guns was holding the prepared positions near Points
+45 and 85, using the hollows[?] and the rubber, and that further, on the ground SE of Point 86, a force with at least field
+or mountain guns held a position to stop our advance. But the enemy seemed wholly unaware of our approach: though we
+closed to 200 m of him, only a few snipers' rounds came over. So the battle for the Bukit Timah main position was opened
+by our two first-line companies, which had secured the absolute initiative to strike by surprise, and every unit rushed
+the enemy positions eagerly at one bound. At this moment I issued the following attack order:
+Kame Operation Order No. 31."
+
+## C14110616600 p.10, frame 0639: Kame Op Order 31 (1)
+
+```
+　　第三大隊命令　　　　　　　　二月十日一四〇五
+　　　　　　　　　　　　　　　　ウルジユロン村[?]
+一、野砲並ニ迫撃砲ヲ有スル有力ナル敵ハ「ウルジユロン」(Ulu Jurong)村東方約一粁本道東西ノ線ニ陣地ヲ占領シ我カ
+　　進出ヲ拒止シアリ
+二、大隊ハ重點ヲ左ニ保持シ先ツ'95及'86附近ノ'85高地附近ノ敵ヲ一擧ニ撃滅セントス
+三、右ヨリ第十二中隊（配屬部隊旧ノ如シ）第九中隊（配屬部隊旧ノ如シ）第十中隊（一小隊欠）第十一中隊[?]ヲ第一線トス[?]
+四、第十二中隊ハ概ネ本道北側ノ地區ヨリ先ツ四五高地南側無名標高高地ノ敵ヲ攻撃シタル後八五高地南側ノ敵陣地ヲ
+　　撃滅スヘシ
+```
+
+"III Battalion order, 10 Feb 14:05 [12:35], Ulu Jurong village[?].
+1. A strong enemy with field guns and mortars holds positions on an east-west line along the main road about 1 km east of
+Ulu Jurong village (「ウルジユロン」, Latin gloss "Ulu Jurong") and is blocking our advance.
+2. The battalion, keeping its weight on the left, will first destroy at one stroke the enemy near Point 85 by '95 and '86.
+3. From the right, 12th Coy (attachments as before), 9th Coy (attachments as before), 10th Coy (less 1 platoon) and 11th
+Coy[?] will be the first line[?].
+4. 12th Coy, roughly from the area north of the main road, will first attack the enemy on the unnamed spot height south
+of Point 45, and then destroy the enemy position south of Point 85."
+
+## C14110616600 p.11, frame 0640: Kame Op Order 31 (2)
+
+```
+五、第九中隊第十中隊（一小隊欠）第十一中隊ハ相互連繫シ四五高地ノ敵ヲ包圍攻撃シ之ヲ殲滅シタル後八五高地ノ敵ヲ
+　　攻撃スヘシ
+六、第十中隊（木村小隊欠）ハ八五高地占領後追撃隊トナリ八六高地方向ニ急進スヘシ
+七、木村小隊ハ本道右側我カ右翼ノ地區ヲ掃蕩前進スヘシ
+八、速射砲第五中隊ハ「ウルウジユロン」村東方三〇〇米本道橋梁附近ニ陣地ヲ占領シ對戰車射撃ヲ準備スヘシ
+九、大隊砲小隊並ニ聯隊砲小隊ハ戰闘ノ進捗ニ伴ヒ逐次陣地ヲ變換スヘシ
+　　但シ聯隊砲小隊ハ友軍四五高地ヲ占領セハ速ニ同高地附近ニ陣地ヲ占領シ主トシテ八五高地及八六高地方向ノ敵ヲ求
+```
+
+"5. 9th Coy, 10th Coy (less 1 platoon) and 11th Coy, in touch with one another, will envelop and attack the enemy on Point
+45 and, having destroyed him, attack the enemy on Point 85.
+6. 10th Coy (less the Kimura platoon), after Point 85 is taken, will become the pursuit unit and push quickly towards
+Point 86.
+7. The Kimura platoon will mop up and advance through the area on our right flank, right of the main road.
+8. The 5th [Independent] AT Coy will take position near the main-road bridge 300 m east of Ulu Jurong village and prepare
+anti-tank fire.
+9. The battalion-gun platoon and the regimental-gun platoon will displace forward by stages as the fight progresses. But
+when our troops have taken Point 45, the regimental-gun platoon will at once take position near that hill and seek out
+and fire chiefly on the enemy towards Points 85 and 86."
+(The text of items 3-5 assigns 10th Coy both to the Pt 45 envelopment and to the pursuit; as written.)
+
+## C14110616600 p.12, frame 0641: Kame Op Order 31 (3); deployment in swamp and rubber
+
+```
+メテ射撃スヘシ
+十、爾餘ノ諸隊ハ豫備隊トナリ戰闘ノ進捗ニ伴ヒ逐次本道上ヲ前進スヘシ
+十一、予ハ大隊本部ト共ニ先ツ四五高地南側台上ニ後八五高地ニ至ル
+　　　　　　　　　　　大隊長　亀本少佐
+　下達法　各隊長ニ傳令ヲ以テ各別要旨ヲ傳ヘ後命令受領者ニ全文口達筆記後印刷交付ス
+三、此處ニ於テ各隊相協同シ本道北側ノ濕地及「ゴム」林中ニ逐次ニ展開一意攻撃ニ努ム
+濕地並ニ「ゴム」林内ノ通過ニ困難ヲ來タセル我カ軍ヲ認メタル敵ハ一齊ニ重火器ヲ以テ掃射シ且八六高地ト思考セラルル
+方向ヨリ砲門ヲ開キ
+```
+
+"10. The remaining units will be the reserve and advance by stages along the main road as the fight progresses.
+11. I shall go with Bn HQ first to the high ground south of Point 45 and then to Point 85. Bn commander Major Kamemoto.
+Method of issue: the gist sent to each company commander separately by runner; then the full text dictated to the order
+recipients, taken down, printed and distributed.
+3. The units, working together, deployed by stages in the swamp and rubber north of the main road and pressed the attack
+single-mindedly. The enemy, seeing our troops struggling through the swamp and rubber, swept them all at once with heavy
+weapons, and opened fire with guns from the direction thought to be Point 86, ..."
+
+## C14110616600 p.13, frame 0642: Pt 45 stormed (14:55)
+
+```
+タル砲兵ハ我ニ集中火ヲ浴セ水煙土煙濛々タル中ニ各隊一進一止前進ヲ續ク
+四、第十二中隊ハ一氣ニ濕地ヲ通過シ「ゴム」林中ニ潜入スルヤ巧ニ敵ヲ欺瞞シツヽ四五高地南側谷地ヨリ一擧白兵ヲ以テ無名
+高地ニ突入之ヲ奪取ス
+第九第十第十一各中隊ハ相互連繫ヲ保持シツヽ敵砲彈下ニ「ゴム」林内ヲ挺進シ各山脚ニ到達スルヤ各隊長陣頭ニ立ツテ部下ヲ
+激勵シツヽ怒濤ノ如ク四五高地ニ殺到ス敵ハ遂ニ我カ攻撃ヲ支ヘ得ス茲ニ地形並ニ防禦施設ノ利ヲ頼ミシ「ブキテマ」主陣地
+ノ一角崩レ敵ハ後退ノ止ムナキニ至ル攻撃約一時間（一四五五）ニシテ先ツ敵第一線ヲ奪取セリ
+```
+
+"... the artillery poured concentrated fire on us, and amid clouds of spray and earth every unit kept advancing by bounds.
+4. 12th Coy crossed the swamp at a stroke and, slipping into the rubber and deceiving the enemy skilfully, burst from the
+valley south of Point 45 with the bayonet onto the unnamed hill and took it.
+9th, 10th and 11th Coys, keeping touch with one another, pushed through the rubber under enemy shellfire; on reaching the
+foot of each hill, the company commanders went to the front and, urging their men on, surged onto Point 45 like a raging
+wave. The enemy could not hold our attack; a corner of the Bukit Timah main position, which relied on the ground and its
+defences, collapsed, and the enemy had to fall back. After about an hour of attack (14:55 [13:25]) we had taken the enemy
+first line."
+
+## C14110616600 p.14, frame 0643: Pt 85 taken (16:00); several hundred enemy cut off
+
+```
+七[?]、敗退セル敵ハ更ニ八五高地既設陣地ノ敵ト合シ熾烈ナル銃火ヲ我ニ集中セシカ各隊緊密ニ連繫ヲ保持シ敵砲彈下ニ屈[?]スル
+事ナク八五高地ニ向ヒ攻撃前進ノ歩ヲ續ク
+第十二中隊ノ進出ニ伴ヒ第九中隊右翼小隊ヲ樞軸トシテ左翼各隊ハ巧ニ地形地物ヲ利用旋回シ左翼第十一中隊ハ九〇高地方向ニ
+轉進シ其ノ包圍隊形全クナリ一擧敵主陣地ニ突入之ヲ奪取ス時正ニ一六〇〇ナリ
+八、次テ各隊ヲ超越シテ敵ヲ急追セル第十中隊ノ進出ハ迅速ニシテ數百ノ敵ハ遂ニ退路ヲ遮斷セラレ八五高地南側凹地附近ニ完全ニ
+捕捉セラレ銃器ヲ捨テヽ彷徨シツヽアリ
+九、此レヨリ曩キ本道右側輕「ジヤングル」地ヲ掃蕩
+```
+
+"7[?] [sic; item 5]. The beaten enemy joined the enemy in the prepared positions on Point 85 and concentrated fierce fire on
+us, but the units kept close touch and, undaunted by the shelling, kept up the attack towards Point 85.
+As 12th Coy advanced, the units of the left wheeled skilfully, using the ground, on the right platoon of 9th Coy as pivot;
+the left-flank 11th Coy swung towards Point 90, the envelopment was complete, and at one bound they burst into the enemy
+main position and took it. The time was exactly 16:00 [14:30].
+8. Then 10th Coy, passing through the other units and pursuing the enemy fast, advanced so quickly that several hundred
+enemy had their retreat cut off; they were completely trapped near the hollow south of Point 85 and were wandering about,
+having thrown away their weapons.
+9. Before this, [the Kimura platoon,] mopping up the light jungle right of the main road, ..."
+
+## C14110616600 p.15, frame 0644: mopping up the hollow south of Pt 85; the battalion guns
+
+```
+シツヽ有リシ木村小隊ハ此ノ頃八五高地南側地區ニ進出ス
+更ニ大隊本部（含行李班[?]）豫備隊タリシ工兵小隊並ニ第三機關銃主力モ同高地附近ニ集結依テ直ニ前記小隊並ニ大隊本部兵ヲ
+シテ直ニ前面凹地ノ敵掃蕩ヲナシ且[?]殘兵ノ武裝ヲ解除セシム各隊又當面敗殘兵ヲ適切ニ射殺シ或ハ武裝解除ニ努ム
+十[?]、本道橋梁兩側ニ陣地ヲ占領セル大隊砲小隊モ亦射撃準備ヲ完了シ四五高地ニ友軍ノ進出意ノ如クナラサルヲ判斷シ小隊長ハ
+獨斷先ツ四五高地ニ對シ射撃ヲ開始ス次テ八五高地ニ對シ射撃戰闘ノ進捗ニ伴ヒ逐次陣地ヲ變換八五高地南側閉鎖曲線ニ於テ
+八六高地射撃ノ準備ヲナス
+```
+
+"... the Kimura platoon, [mopping up the light jungle right of the main road,] now reached the area south of Point 85.
+Bn HQ (with the train[?]), the engineer platoon that had been in reserve, and the main body of the 3rd MG Coy also gathered
+near that hill, so I at once had that platoon and the Bn HQ men clear the enemy from the hollow in front and disarm the
+remnants. The units, too, duly shot or disarmed the beaten stragglers to their front.
+10[?]. The battalion-gun platoon, in position on both sides of the main-road bridge, had also completed its preparations;
+judging that our troops were not getting forward on Point 45 as they wished, the platoon commander on his own initiative
+opened fire first on Point 45, then on Point 85; as the fight progressed it displaced forward by stages and, in the closed
+contour [hollow] south of Point 85, prepared to fire on Point 86."
+(射殺 "shot dead" of beaten stragglers is recorded as written.)
+
+## C14110616600 p.16, frame 0645: AT company; enemy on the right; platoon commander killed
+
+```
+聯隊砲小隊モ亦然リ
+速射砲中隊ハ本道上ノ對戰車射撃ニ即應シツヽ陣地ヲ推進ス
+十二、八五高地附近占領前新ナル敵ノ一部ハ八五高地西南二〇〇米本道右側台上ニ出没シアリシカ逐次増加シ來リ我カ右翼ヲ
+脅威スルニ至レリ
+此處ニ於テ第十二中隊長ハ高荷小隊並ニ配屬機關銃一小隊ヲ同高地方向ニ推進セシムルニ敵ハ意外ニ優勢ニシテ我ニ抵抗ヲ試ミン
+カ該小隊ハ屈[?]セス攻撃ヲ續行同地ヲ確保セシモ小隊長ハ台上稜線ニ於テ狙撃セラレ遂ニ戰死セリ
+十三、此ノ頃第十一中隊ハ大隊本部ニ兵力ヲ集結爾
+```
+
+"So too did the regimental-gun platoon. The AT company moved its positions forward, ready at once for anti-tank fire on
+the main road.
+12. Before Point 85 was taken, part of a fresh enemy force had been appearing on the high ground right of the main road,
+200 m SW of Point 85; it grew by stages and came to threaten our right flank. The 12th Coy commander therefore pushed the
+Takani[?] platoon and the attached MG platoon towards that height; the enemy was unexpectedly strong and resisted, but the
+platoon pressed the attack undaunted and secured the ground. Its commander, however, was shot by a sniper on the ridge of
+the high ground and killed.
+13. About this time 11th Coy concentrated its strength at Bn HQ, and thereafter ..."
+
+## C14110616600 p.17, frame 0646: enemy still on Pt 86; Kame Op Order 32 (1)
+
+```
+後豫備隊[?][illeg]
+斯クテ敵陣ハ我カ猛攻ニ依リ壊滅セラレタルモ[?]依然八六高地東南側本道右側高地一帶ニハ尚有力ナル敵殘存シ其ノ抵抗執拗ヲ極ム
+此處ニ於テ山砲大隊長ト協定スル所アリテ左記命令ヲ下達ス
+　亀作命第三二號
+　　第三大隊命令　　　　　　　　二月十日一六[?]一〇[?]
+　　　　　　　　　　　　　　　　ジユロン道十二哩道標
+一、各隊ノ猛攻ニ依リ敵主陣地ハ潰滅セルモ尚大砲ヲ有スル敵ハ八六高地並ニ其ノ東南方本道右側高地上ニ殘存シ有リ
+二、大隊ハ引續キ此ノ敵ヲ攻撃シタル後依然前進ヲ續行セントス
+三、第十中隊（一小隊欠）ハ八六高地ノ敵ヲ攻撃シ
+```
+
+"... thereafter [11th Coy] became the reserve[?].
+So the enemy position was shattered by our fierce attack, but a strong enemy still remained on Point 86 and the high
+ground right of the main road SE of it, and his resistance was extremely stubborn. Here, after agreeing arrangements with
+the mountain-artillery battalion commander, I issued the following order:
+Kame Operation Order No. 32. III Battalion order, 10 Feb 16:[?]10[?] [14:40], 12-mile post on the Jurong road.
+1. The enemy main position has been shattered by the fierce attack of all units, but an enemy with guns remains on Point
+86 and on the high ground right of the main road SE of it.
+2. The battalion will go on to attack this enemy and then continue the advance.
+3. 10th Coy (less 1 platoon) will attack the enemy on Point 86 and ..."
+
+## C14110616600 p.18, frame 0647: Kame Op Order 32 (2)
+
+```
+タル後依然追撃隊トナリ本道北側ノ地區ヲ前進シ一八六高地ニ進出スヘシ
+四、第十二中隊（配屬故ノ如シ）ハ本道右側ノ地區ヲ攻撃シ九五高地北側高地ヲ經テ「ウルウパンダン」(Ulu Pandan)村西方
+　　兩[?]兵[?]線路ニ進出スヘシ
+五、第九中隊（大隊無線ヲ除キ故ノ如シ）ハ第十二中隊ノ北側地區ヲ攻撃シ九五高地ヲ經テ「ウルウパンダン」村西方兩[?]兵[?]線路
+　　ニ進出スヘシ
+六、爾餘ノ諸隊ハ豫備隊トナリ左記行軍序列ニ依リ本道上ヲ一八六高地ニ向ヒ前進スヘシ
+　　　　左記
+　第十一中隊一小隊―（一〇〇米）―大隊本部―工兵第二中隊（三小隊欠）―第十一中隊（一小隊欠）―
+```
+
+"... and then, still as the pursuit unit, advance through the area north of the main road and push to triangulation
+point 186.
+4. 12th Coy (attachments as before) will attack through the area right of the main road and, by the high ground north of
+Point 95, push to the [track/line?] west of Ulu Pandan village (「ウルウパンダン」, Latin gloss "Ulu Pandan").
+5. 9th Coy (as before, less the battalion wireless) will attack through the area north of 12th Coy and, by Point 95, push to
+the [track/line?] west of Ulu Pandan village.
+6. The remaining units will be the reserve and advance along the main road towards Point 186 in the following march
+order: one platoon of 11th Coy - (100 m) - Bn HQ - 2nd Engineer Coy (less 3rd platoon) - 11th Coy (less 1 platoon) - ..."
+(「兩兵線路」 recurs (also on 0616); the reading is uncertain; it may denote a railway or a track.)
+
+## C14110616600 p.19, frame 0648: Kame Op Order 32 (3); 114i Op Order Ko 54 (1)
+
+```
+第三機關銃中隊（二小隊欠）―獨立速射砲第五中隊―第三大隊砲小隊
+七、予ハ大隊本部ノ先頭ニ在リテ前進ス
+　　　　　　　　　　　大隊長　亀本少佐
+　下達法　第十中隊第十二中隊ニハ將校傳令ヲ以テ第九中隊長ハ集合セシメ各要旨ヲ口達後命令受領者ニ口達筆記セシメタル後
+　　　　　印刷交付
+暫クニシテ左記聯隊命令ヲ受領以テ聯隊所命ノ進出線ニ向ヒ猛進ヲ續ク
+　歩一一四作命甲第五四號
+　　右翼隊命令　　　　　　　　二月十日一六[?]一〇
+　　　　　　　　　　　　　　　八五高地
+一、敵ハ八六高地南北ノ線及其ノ東方地區ニ陣地ヲ占領シアリ
+```
+
+"... - 3rd MG Coy (less 2 platoons) - 5th Independent AT Coy - III Bn gun platoon.
+7. I shall advance at the head of Bn HQ. Bn commander Major Kamemoto. Method of issue: to 10th and 12th Coys by officer
+runner, the 9th Coy commander called in; the gist given orally to each, then dictated to the order recipients, taken down,
+printed and distributed.
+Shortly afterwards the following regimental order was received, and the battalion kept pressing on towards the line the
+regiment had ordered:
+114i Operation Order Ko No. 54. Right Wing order, 10 Feb 16:[?]10 [14:40], Point 85.
+1. The enemy holds positions on the north-south line through Point 86 and in the area east of it."
+
+## C14110616600 p.20, frame 0649: 114i Op Order Ko 54 (2); the advance to Pt 95
+
+```
+二、第一線大隊ハ當面ノ敵陣地ヲ攻撃ス
+二、山砲兵大隊ハ八五高地附近ニ陣地ヲ占領シ第一線大隊ノ戰闘ニ協力スヘシ
+　　第三大隊ハ八六高地ヲ奪取セハ該高地ニ陣地ヲ變換スヘシ
+三、予ハ八五高地ニ在リ爾後八六高地ニ前進ス
+　下達法　口達筆記後印刷交付　　　　　右翼隊長　小久大佐
+三、此處ニ於テ各隊各々所命ノ如ク戰闘ヲ續行隨所ニ敵ヲ撃破シツヽ一意前進ニ努ム
+就中第九第十二中隊ノ攻撃路ハ豫期セサル濕地ニ遭遇シツヽ攻撃ハ意[?]外困難ヲ來セルモ良ク之レヲ克服シ九五高地附近ニ不意ニ
+進出シ
+```
+
+"2. The first-line battalion will attack the enemy position to its front.
+2 [sic]. The mountain-artillery battalion will take position near Point 85 and support the first-line battalion; when III
+Battalion has taken Point 86, it will move its position onto that hill.
+3. I am on Point 85 and will then move to Point 86. Method of issue: dictated and taken down, then printed and distributed.
+Right Wing commander Col Kohisa.
+3 [narrative]. Here each unit carried on the fight as ordered, beating the enemy wherever met, and pressed forward
+single-mindedly. In particular the attack routes of 9th and 12th Coys ran into unexpected swamp, making the attack
+unexpectedly hard, but they overcame it well and came out unexpectedly near Point 95, ..."
+
+## C14110616600 p.21, frame 0650: AA position at Pt 95 taken (17:25); Pt 86 cleared; pursuit to Pt 105
+
+```
+一擧該高地ノ敵ヲ攻撃一七二五高射砲陣地ヲ奪取セリ
+四、第十中隊ハ八六高地ノ戰闘有利ニ進捗シ其ノ主力ヲ以テ八六高地ノ敵ヲ撃滅シ猛進ヲ續ク（一六、五五）
+大隊本部並ニ豫備隊タル各隊又八六高地東南側ニ進出ス
+此處ニ於テ第九第十二中隊ノ兵力ヲ集結セントセシモ九五高地方向ニ進出セル兩中隊ハ未タ戰闘中ニテ兵力ノ集結ヲ待ツ事ナク
+部署ヲ變更シ第十一中隊ヲ尖兵中隊第十中隊ノ一小隊ヲ最後尾トシ依然前進ヲ續行ス時ニ一七〇〇[?]
+五、大隊ハ嚴密ナル搜索ヲ續行シツヽ一八四〇[?]八六高地西[?]方約一粁一〇五高地附近ニ達スル
+```
+
+"... [9th and 12th Coys] attacked the enemy on that hill at one stroke and at 17:25 [15:55] took an anti-aircraft gun
+position.
+4. 10th Coy's fight for Point 86 went well; with its main body it destroyed the enemy on Point 86 and pressed on (16:55
+[15:25]). Bn HQ and the reserve units also came up to the SE side of Point 86.
+I meant to concentrate 9th and 12th Coys here, but the two companies that had gone towards Point 95 were still fighting;
+so, without waiting to concentrate, I changed the dispositions, made 11th Coy the point company and a platoon of 10th Coy
+the rear, and kept advancing. The time was 17:00[?] [15:30].
+5. The battalion, reconnoitring carefully, reached the area of Point 105, about 1 km [east?] of Point 86, at 18:40[?]
+[17:10], ..."
+
+## C14110616600 p.22, frame 0651: Pts 145/180 at dusk; 114i Op Order Ko 55 (1)
+
+```
+ヤ第九第十二中隊追及シ來リ各々掌握下ニ納ム第九第十一中隊ハ各々本道西[?]側高地ヲ逐次前進シ一九二〇[?]頃第十一中隊ハ
+△一八六高地北側一四五高地ニ進出セルモ該高地ニハ敵影ヲ見ス此ノ頃一四五高地西北方本道北側台上ニ在リシ毛利[?]小隊（一八〇
+高地方向ニ敵兵アリ）トノ報告ニ基キ直ニ大隊長台上ニ登リ偵察ニ努メ更ニ聯隊長又次テ來隊砲兵観測班ト共ニ観測セシモ薄暮漸ク
+迫リ彼我識別困難ナリ
+茲ニ於テ左記聯隊命令ヲ受領ス
+　歩一一四作命甲第五五號
+　　右翼隊命令　　　　　　　　二月十日二〇[?]〇〇
+　　　　　　　　　　　　　　　一五五[?]高地西南三〇〇米三叉路
+一、第一線大隊ハ「ブキテマ」西南側ニ前進シ敵ノ退路ヲ遮斷スヘシ
+```
+
+"... when 9th and 12th Coys caught up and were taken back under command. 9th and 11th Coys advanced by stages along the
+high ground [west?] of the main road; about 19:20[?] [17:50] 11th Coy reached Point 145, north of triangulation point 186,
+but saw no enemy on it. About this time the Mōri[?] platoon, on the high ground north of the main road NW of Point 145,
+reported 'enemy troops in the direction of Point 180'. The battalion commander at once climbed the high ground to
+reconnoitre, and then observed together with the regimental commander and an artillery observation party that came up,
+but dusk was falling and it was hard to tell friend from foe.
+Here the following regimental order was received:
+114i Operation Order Ko No. 55. Right Wing order, 10 Feb 20:[?]00 [18:30], road junction 300 m SW of Point 155[?].
+1. The first-line battalion will advance to the SW side of Bukit Timah and cut the enemy's line of retreat."
+(Point 145 north of Pt 186 appears here; cf. the Pt 45/145 question in the README.)
+
+## C14110616600 p.23, frame 0652: 114i Op Order Ko 55 (2); Kame Op Order 33 (1)
+
+```
+二、爾餘ノ諸隊ハ依然第一線大隊ノ後方ヲ前進スヘシ
+三、予ハ第二線大隊ノ先頭ヲ前進ス
+　　　　　　　　　　　右翼隊長　小久大佐
+　下達法　口達筆記後印刷交付
+之ニ基キ直チニ左記大隊命令ヲ下達シ第十一中隊ヲ撤退セシメ共ニ直ニ前進ス
+　亀作命第三三號
+　　第三大隊命令　　　　　　　　二月十日二〇一〇
+　　　　　　　　　　　　　　　　一五五高地西南三叉路
+一、當面ノ敵情不明ナルモ尚優勢ナル敵アルモノヽ如シ
+二、大隊ハ「ブキテマ」西南側ニ向ヒ前進以テ敵ノ退路ヲ遮斷セントス之カ爲先ツ一五五高地附近ニ展開爾後「ブキテマ」ニ夜襲ヲ
+　　決行セン
+```
+
+"2. The remaining units will continue to advance behind the first-line battalion.
+3. I shall advance at the head of the second-line battalion. Right Wing commander Col Kohisa. Method of issue: dictated and
+taken down, then printed and distributed.
+On this basis I at once issued the following battalion order, withdrew 11th Coy [from Pt 145], and advanced with it at
+once.
+Kame Operation Order No. 33. III Battalion order, 10 Feb 20:10 [18:40], road junction SW of Point 155.
+1. The enemy situation to our front is unclear, but there appears still to be a superior enemy.
+2. The battalion will advance towards the SW side of Bukit Timah and cut the enemy's line of retreat. To this end it will
+first deploy near Point 155 and then make a night attack on Bukit Timah."
+
+## C14110616600 p.24, frame 0653: Kame Op Order 33 (2); enemy guns cover the retreat
+
+```
+トス
+三、第十一中隊ハ一八六高地附近ヲ第九中隊ハ一五五高地附近ヲ占領敵情地形ヲ搜索スヘシ
+四、第十二中隊ハ第十中隊ノ後方爾餘ノ諸隊ハ故ノ如ク序列ニ依リ前進スヘシ
+五、予ハ依然大隊本部ノ先頭ニ在リ
+　　　　　　　　　　　大隊長　亀本少佐
+　下達法　各隊長ニ要旨ヲ傳ヘタル後印刷交付ス
+六、此ノ頃我追撃的進出ニ伴ヒ退路ヲ遮斷サレントシ既ニ全面的ニ敗退南走シツヽアリシ敵ハ退却收容ノ目的ヲ以テ俄[?]カニ
+「ブキテマ」西南一帶及一八〇高地附近ニ陣地ヲ占領シアリシ敵砲
+```
+
+"3. 11th Coy will occupy the area of Point 186 and 9th Coy the area of Point 155, and reconnoitre the enemy and the ground.
+4. 12th Coy will advance behind 10th Coy, the remaining units in the previous order.
+5. I remain at the head of Bn HQ. Bn commander Major Kamemoto. Method of issue: gist given to the company commanders, then
+printed and distributed.
+6. About this time the enemy, whose retreat was about to be cut by our pursuit-like advance and who was already falling
+back southward on the whole front, had hastily[?] occupied positions SW of Bukit Timah and near Point 180 to cover the
+retreat; the enemy artillery ..."
+
+## C14110616600 p.25, frame 0654: 9th Coy commander killed at Pt 155; 114i Op Order Ko 56 received
+
+```
+兵ハ我カ第九中隊ノ二一〇〇頃一五五高地西南鞍部附近ニ達スルヤ依然砲撃ヲ開始スルニ至ル
+依テ直ニ同中隊ハ同高地西側斜面ヲ占領大隊主力又附近ニ到着シアリシニ[?]敵ノ一彈ハ折カラ指揮中ナリシ同中隊長ノ身邊近ク
+炸裂シ同中隊長ハ部下數名ト共ニ壯烈ニ一五五高地西側鞍部ニ散華セリ
+七、此ノ頃砲撃ハ益熾烈ニシテ前進困難ナリシ時聯隊命令要旨ニ接シ一部ヲ以テ當面ノ高地ヲ占領主力ヲ以テ一時八六高地
+西北本道附近ニ集結ヲ命セラル
+次テ二三三〇左記聯隊命令ヲ受領ス
+　歩一一四作命甲第五六號
+```
+
+"... the enemy artillery, when our 9th Coy reached the saddle SW of Point 155 about 21:00 [19:30], opened fire all the
+more[?].
+So 9th Coy at once occupied the western slope of that hill, and the battalion main body had also arrived nearby, when an
+enemy shell burst close to the company commander, who was directing his men at that moment; he fell gloriously, with
+several of his men, on the saddle west of Point 155.
+7. The shelling grew ever fiercer and the advance became difficult; at this point we received the gist of a regimental
+order and were ordered to hold the high ground to our front with a part and to concentrate the main body for the time
+being near the main road NW of Point 86. Then at 23:30 [22:00] the following regimental order was received:
+114i Operation Order Ko No. 56."
+(The 9th Coy commander on annex 1-1 of 9 Feb was 中尉 春名[?]俊夫.)
+
+## C14110616600 p.26, frame 0655: 114i Op Order Ko 56 (1)
+
+```
+　　右翼隊命令　　　　　　　　二月十日二三三〇
+　　　　　　　　　　　　　　　△一八六高地北麓
+一、敵ハ「ブキテマ」附近ニ堅固ニ陣地ヲ占領シアリ
+　　師團ハ當面ノ敵陣地ヲ攻撃スル目的ヲ以テ本夜現在地附近ニ位置シ前面ノ敵情地形ヲ搜索ス
+二、右翼隊（獨立速射砲第十二中隊ノ二分ノ一ノ配屬ヲ解キ新ニ獨立速射砲第七中隊ヲ配屬セラル）ハ明拂曉敵ヲ攻撃スル目的ヲ
+　　以テ本道（含マス）以南地區ニ位置シ前面ノ敵情地形ヲ搜索セントス
+　　左翼隊ハ本道（含ム）以北ノ地區ニ位置シ敵情地形ヲ搜索スル筈
+　　之トノ戰闘地境ハ故ノ如シ
+```
+
+"Right Wing order, 10 Feb 23:30 [22:00], north foot of triangulation point 186.
+1. The enemy holds strong positions near Bukit Timah. The division will stay near its present positions tonight to attack
+the enemy position to its front, and will reconnoitre the enemy and the ground.
+2. The Right Wing (half of the 12th Independent AT Company is released from attachment, and the 7th Independent AT Company
+newly attached) will be in the area south of the main road (exclusive), to attack the enemy at dawn tomorrow, and will
+reconnoitre the enemy and the ground to its front. The Left Wing is to be in the area north of the main road (inclusive)
+and reconnoitre. The boundary with it is as before."
+
+## C14110616600 p.27, frame 0656: 114i Op Order Ko 56 (2)
+
+```
+三、第三大隊ハ一部ヲ以テ一五五高地西南側高地及△一八六高地ヲ占領シ「ブキテマ」附近ノ敵情地形ヲ搜索スヘシ
+四、第一大隊ハ一三〇高地―一二五高地ヲ連ヌル線以南ノ敵情地形ヲ搜索スヘシ
+五、第二大隊ハ同線以北ノ敵情地形ヲ搜索スヘシ
+六、山砲兵大隊ハ一四五西麓附近ニ位置スヘシ
+七、通信隊長ハ聯隊本部ト各大隊間ノ通信連絡ニ任スヘシ
+八、予ハ一四五高地ニ在リ
+　　　　　　　　　　　右翼隊長　小久大佐
+　下達法　各隊命令受領者ヲ集メ口達筆記セシメタル後印刷交付
+```
+
+"3. III Battalion will occupy, with a part, the high ground SW of Point 155 and triangulation point 186, and reconnoitre the
+enemy and the ground near Bukit Timah.
+4. I Battalion will reconnoitre the enemy and ground south of the line Point 130 - Point 125.
+5. II Battalion will reconnoitre north of that line.
+6. The mountain-artillery battalion will be near the western foot of Point 145.
+7. The signals commander will keep communications between regimental HQ and the battalions.
+8. I am on Point 145. Right Wing commander Col Kohisa. Method of issue: order recipients assembled, dictated and taken
+down, then printed and distributed."
+
+## C14110616600 p.28, frame 0657: Kame Op Order 34 (1)
+
+```
+八、依テ直ニ集結並ニ搜索ニ關スル大隊命令ヲ下達至嚴ナル警戒ノ中ニ夜ヲ徹セリ
+　亀作命第三四號
+　　第三大隊命令　　　　　　　　二月十日二三五〇
+　　　　　　　　　　　　　　　　一八六高地北側道路上
+一、敵情並ニ友軍ノ狀況右翼隊命令第五六號ノ如シ
+二、大隊（配屬部隊故ノ如シ）ハ一部ヲ以テ一五五西南側高地及一八六高地ヲ占領シ「ブキテマ」附近ノ敵情地形ヲ搜索ス
+三、第十一中隊（一小隊欠第三機關銃一小隊ヲ屬ス）ハ一五五西南側高地附近ヲ占領シ主トシテ東方ニ對シ警戒スルト共ニ一四五
+　　高地方向ノ敵情地形ヲ搜索スヘシ
+　　尚一小隊ヲ以テ△一八六高地西北本道北側
+```
+
+"8. So I at once issued a battalion order for concentration and reconnaissance, and we passed the night under the strictest
+watch.
+Kame Operation Order No. 34. III Battalion order, 10 Feb 23:50 [22:20], on the road north of Point 186.
+1. Enemy and friendly situation as in Right Wing order No. 56.
+2. The battalion (attachments as before) will occupy with a part the high ground SW of Point 155 and Point 186, and
+reconnoitre the enemy and the ground near Bukit Timah.
+3. 11th Coy (less 1 platoon, with one platoon of the 3rd MG Coy attached) will occupy the high ground SW of Point 155,
+watch chiefly to the east, and reconnoitre the enemy and ground towards Point 145. Further, with one platoon, [it will] ...
+the north side of the main road NW of triangulation point 186 ..."
+
+## C14110616600 p.29, frame 0658: Kame Op Order 34 (2)
+
+```
+台地ヲ占領西北方ニ對シ警戒セシムヘシ
+　　大隊本部トノ間ニ有線連絡ヲナス筈
+四、第十中隊ハ主力ヲ以テ△一八六西北側高地ヲ占領シ主トシテ東北方ニ對シ警戒搜索スヘシ
+五、獨立速射砲第五中隊第三大隊砲小隊聯隊砲中隊一小隊ハ概ネ現在地附近ニ陣地ヲ占領シ各隊毎ニ警戒ヲ實施スヘシ
+六、爾餘ノ諸隊ハ逐次△一八六高地北側道路ニ集合待機シ四周ニ對シ至嚴ナル警戒ヲ實施スヘシ
+七、予ハ暫時現在地ニ於テ部隊收容ニ任シ後集結地ニ至ル
+　　　　　　　　　　　大隊長　亀本少佐
+```
+
+"... occupy the high ground [north of the main road NW of Pt 186] and watch to the north-west. A wire line will be laid to
+Bn HQ.
+4. 10th Coy will occupy with its main body the high ground NW of triangulation point 186 and watch and reconnoitre chiefly
+to the north-east.
+5. The 5th Independent AT Coy, the III Bn gun platoon and one platoon of the regimental-gun coy will take position roughly
+where they are and each provide its own guard.
+6. The remaining units will assemble by stages on the road north of Point 186, wait there and keep the strictest watch all
+round.
+7. For the present I shall stay here to gather in the units, then go to the assembly area. Bn commander Major Kamemoto."
+
+## C14110616600 p.30, frame 0659: night counter-attacks; results and losses of 10 Feb
+
+```
+　下達法　要旨ヲ各別ニ傳ヘ後口達筆記後印刷交付
+（配備後）數次ニ亘リ敵ノ逆襲アリタルモ所命ノ高地ヲ確保黎明アケテ紀元二千六百三[?]年二月十一日ノ天日ヲ拜セリ
+九、本日交戰セル敵ハ火砲數門ヲ有スル英濠印軍歩砲高射砲隊ニシテ其ノ兵力約一〇〇〇名有利ナル天嶮ヲ利用シ極メテ頑強ナリ
+　　戰果左ノ如シ
+　　彼　確認遺棄死體　　二一八
+　　我　戰死　將校三　下士官三　兵七
+　　　　戰傷　　　　　下士官九　兵一九
+　　鹵獲品　附表第四ノ二ノ如シ
+十、天候晴朗ニシテ朝來炎暑酷シク加フルニ此ノ日
+```
+
+"Method of issue: gist given to each separately, then dictated, taken down, printed and distributed.
+(After deployment) the enemy counter-attacked several times, but we held the hills ordered and, as dawn broke, bowed to the
+sun of 11 February of the year 2603[?] [sic].
+9. The enemy engaged today were British, Australian and Indian infantry, artillery and anti-aircraft units with several
+guns, about 1,000 strong; they used the favourable natural strongpoints and were extremely stubborn.
+Results: enemy bodies confirmed 218. Own: killed 3 officers, 3 NCOs, 7 men; wounded 9 NCOs, 19 men. Captures as in annex
+table 4-2.
+10. The weather was clear, the heat severe from the morning; and moreover on this day ..."
+
+## C14110616600 p.31, frame 0660: weather, water, terrain, maps (end of narrative)
+
+```
+午[?]後ニ至リテハ無風ナリ
+水質悪ク飲料ニ適セス
+作戰行動地帶ノ多クハ濕地乃至標高一〇〇前後ノ山稜多ク行動必スシモ容易ナラス
+地圖ハ二万五千分一ト一致ス
+（要圖第二及附表裏面ノ如シ）
+```
+
+"... in the afternoon there was no wind. The water was bad and unfit to drink. Much of the zone of operations was swamp or
+ridges of about 100 [ft] in height, and movement was by no means easy. The ground agreed with the 1:25,000 map. (See sketch
+No. 2 and the annex tables overleaf.)"
+
+## C14110616600 p.32, no frame: split-filming target sheet
+
+Typeset archive slip: 「分割撮影ターゲット」 (split-filming target). Order of filming of the divided parts: 1 (upper), 2 (lower).
+Reason: 「A3版以上のため」 (larger than A3). Document title (handwritten): 「第3大隊85高地付近戦闘経過要図」 (sketch of the course of
+III Bn's fight near Point 85). 「上記のとおり分割撮影したことを証明する。」 (certifies that the item was filmed in parts as
+above).
+
+## C14110616600 pp.33-34, frames 0661-0662: sketch map No. 2, III Bn fight near Point 85 (two halves of one A3 sheet)
+
+Title: 「第三大隊八五高地附近戰闘經過要圖」(二月十日自一四〇〇至一七〇〇) — "Sketch of the course of III Bn's fight near Point 85
+(10 Feb, 14:00-17:00 [12:30-15:30])". Marked 要圖第二 (sketch No. 2). Both frame numbers 0661 and 0662 are stamped on the
+upper half. Scale note at upper left "1:36,500[?]" with a north arrow.
+
+Upper half (0661), annotations as read:
+- Legend (備考): 第一次 展開 / 第一次 攻撃準備 / 第一次 陣地確保 (first phase: deployment, attack preparation, position secured);
+  第二次 展開 / 第二次 陣地確保 (second phase: deployment, position secured).
+- Phase times: 自一四〇〇至一四五五 (14:00-14:55 [12:30-13:25]) on the left; 自一四五五至一六〇〇 (14:55-16:00 [13:25-14:30])
+  on the right.
+- "一四五五占領" (taken 14:55) by Point 45 (top); "一六〇〇占領" (taken 16:00) by Point 85; "一部退却" (part [of the enemy]
+  withdrew) to the east.
+- "附近濕地帶" / "濕地" (swamp belt nearby / swamp) along the stream west and south; "地" "帶" spread across the lower half
+  (i.e. 濕地帶, swamp belt).
+- Unit symbols: 11; 10(-1/3); 9(-1/3) with 1/3 IIIMG; 12(+1/3 IIIMG); 1/3 10 (a platoon of 10 Coy); BiA (battalion gun) on the
+  road at the left and later forward; STAS (AT guns, 速射砲) on the road; RiA (regimental gun); IIIMG(-2/3); "爾後豫備隊" (then
+  reserve) beside 11.
+- Near Point 85: "敵ノ將校[?]以下[?] / 數[?]ノ自動車 / 其ノ他アリ[?]" — apparently "enemy officers etc., several motor vehicles
+  and others here" (reading uncertain).
+
+Lower half (0662):
+- Phase time: 自一六〇〇至一七〇〇 (16:00-17:00 [14:30-15:30]).
+- "一六五五占領" (taken 16:55) at Point 86; "2/18BA" (II Bn, 18th Mountain Artillery) and RiA in position near Point 86;
+  5TAS (5th Independent AT Coy) on the road; "一七二五占領" (taken 17:25) at Point 95 with "(14)[?]"; Point 55.
+- 9 (+1/3MG, 1/6P[?]), 12 (+1/3MG[?]), 11 "爾後豫備隊"; a column on the road at the right: 1/3 10, TAS, RiA, BiA, P[?],
+  MG; arrow "至ブキテマ" (to Bukit Timah).
+- Box: 敵兵力約一〇〇〇 / 確認遺棄死體二一八 / 我損害 戰死 將校三 下士官三 兵七 / 戰傷 下士官[illeg] 兵[illeg] (enemy about
+  1,000; 218 bodies; own killed 3/3/7; the wounded figures in the box are partly illegible; the narrative on 0659 gives 9 NCOs,
+  19 men).
+
+## C14110616600 p.35, frame 0663: annex table 1-2, officers who took part, 10 Feb
+
+Title (partly under the gutter shadow): 「二月十日八五高地（ジユロング道十二哩道標東方一八〇[?]米）附近戰斗參加將校職員表（附表第一ノ二）第三大隊」.
+
+| unit | coy commander | 1st pl | 2nd pl | 3rd pl |
+|---|---|---|---|---|
+| Bn HQ | 大隊長 少佐 亀本哲; 副官 [中/少]尉 加藤 均[?]; 附 少尉 黒山[?]悠紀雄; 勤務[?] 少尉 [illeg]喜重郎[?]; 軍醫中尉 中村信夫; 軍醫少尉 伊藤春夫; 主計少尉 戸津川[?]猛之助 | | | |
+| 9th Coy | 中尉 春名[?]俊夫 / 代 少尉 田中一宏 | 少尉 田中一宏 / 代 曹長 市川政雄 | 少尉 岡谷百合彦 | 少尉 近藤金次郎 |
+| 10th Coy | 中尉 西頭武一 | 中尉 宇木[?]敏行 | 少尉 木村勇次郎 | 少尉 吉田壯[?]藏 |
+| 11th Coy | 中尉 田中[?]章[?]男 | 代 曹長 永峯[?]繁 | 少尉 毛利忠政 | 少尉 平野[illeg] |
+| 12th Coy | 中尉 阿保助九郎 | 中尉 高荷文市 / 代 曹長 末廣[?]松一 | 少尉 芳本政太郎 / 代 曹長 宗[?]武[?]貞[?]男 | 少尉 廣田康男 |
+| 3rd MG Coy | 中尉 稲田伸夫 | 少尉 清水芳二 | 少尉 川中末藏 | 代 曹長 山名[?]英[illeg] |
+| III Bn gun pl | — | 少尉 田中常次 | | |
+| attached: regimental-gun coy, 1 pl (聯隊砲中隊一小隊) | — | | 少尉 岩崎[?]全[?]衆[?] | |
+| attached: 18th Div Engineer Regt 12, 2nd Coy (第十八師團工兵第十二聯隊第二中隊) | 中尉 坂本[?]光[?]令[?] | 少尉 古賀 靖[?] | | |
+| attached: 5th Independent AT Coy (獨立速射砲第五中隊) | 中尉 田村 猛 | 中尉 美甘勇雄 | 少尉 脇[?]坂[?]喜藏 | 少尉 荻野[?][illeg] |
+
+"代" entries are acting commanders (the 9th Coy commander and the 12th Coy's Takani were killed on 10 Feb, see 0645, 0654).
+The engineer company is confirmed as 2nd Coy, 12th Engineer Regiment (18 Div).
+
+## C14110616600 p.36, frame 0664: annex table 2-2, killed and wounded, 10 Feb
+
+Title: 「戰闘詳報附表第二ノ二　二月十日八五高地附近戰斗死傷表　第三大隊」 (faint; a dark band from the gutter covers one column).
+Columns as read (parenthesised figures as in the original; their meaning is not stated):
+
+| | officers | NCOs | men |
+|---|---|---|---|
+| III Bn, took part | 2[?]3[?] (3) | [illeg]四 [?] | [illeg] (4[?]7[?]) |
+| regimental-gun pl, took part | 1 | 4 | 3[?]0[?] |
+| 2/12 Engr, took part | 2 | 2 | (3) 4[?]3[?] |
+| 5th Indep AT Coy, took part | 4 | 1[?]4[?] | (3) [illeg]7 |
+| total, took part | [illeg] | (3) [illeg] | (3[?]) [illeg] |
+| killed: III Bn | 3 | 3 | 6 |
+| killed: 5th AT Coy | – | – | 1 |
+| killed: total | 3 | 3 | 7 |
+| wounded: III Bn | – | (1) 8 | (3[?]) 15[?] |
+| wounded: 5th AT Coy | – | – | 2 |
+| wounded: total | – | (1) 8 | (3[?]) 17 |
+
+The narrative (0659) gives killed 3/3/7 and wounded 9 NCOs, 19 men, which matches if the parenthesised figures are added to
+the wounded (8+1, 17+2[?]). The strength rows are mostly illegible on this frame.
+
+## C14110616600 p.37, frame 0665: annex table 3-2, ammunition expended and weapons lost, 10 Feb
+
+Title: 「戰闘詳報附表第三ノ二　二月十日八五高地（道標東方一八〇[?]米）附近戰闘兵器彈藥損耗表　第三大隊」
+
+| ammunition expended (消費彈藥) | III Bn | regt-gun pl | 5th AT Coy | total |
+|---|---|---|---|---|
+| rifle (小銃彈) | 1,070 | | | 1,070 |
+| LMG (輕機彈) | 6,025 | | | 6,025 |
+| HMG (重機彈) | 1,860 | | | 1,860 |
+| grenade-discharger (擲彈筒彈) | 47 | 2 | | 49 |
+| hand grenades (手榴彈) | 15 | 5 | | 20 |
+| Type 98 [discharger/grenade] rounds (九八式擲[?]彈) | 110 | | | 110 |
+| Type 92 battalion-gun rounds (九二式歩兵砲榴[?]彈) | 16 | | | 16 |
+| smoke dischargers[?] (發煙筒[?]) | 3 | [5?] | | 8 |
+| signal rounds (信號彈) | 1 | | | 1 |
+| Type 41 mountain(regimental)-gun HE (四一式山砲榴彈) | | 25 | | 25 |
+| HE (榴彈, AT gun) | | | 5 | 5 |
+| AP (徹甲彈) | | | 12 | 12 |
+
+Weapons lost (損失兵器): ① Type 11 LMG (十一年式輕機) 1; ② Type 11 LMG barrel (十一年式輕機銃身) 1; ③ Type 11 LMG ammunition
+hoppers/boxes (十一年式輕機彈函) 4; ④ Type 38 rifles 5; ⑤ small shovels (小圓匙) 2. Note: 以上破損 ... 敵砲彈ニ依リ[illeg]
+("all the above damaged ... by enemy shellfire").
+
+## C14110616600 p.38, frame 0666: annex table 4-2, captures, 10 Feb
+
+Title: 「戰闘詳報附表第四ノ二　二月十日八五高地（ジユロング道十二哩道標東方一八〇米）附近戰斗鹵獲表　第三大隊」
+(the title gives 一八〇米 = 180 m east of the 12-mile post.)
+
+III Bn column: prisoners (俘虜) officers 1, NCOs 4, men 25. Weapons (兵器): HMG 15; LMG 12; AA guns (高射砲) 4; mortars (迫撃砲)
+2; rifles 71; automatic rifles / sub-machine guns (自動小銃) 2; pistols (拳銃) 6. Ammunition (彈藥): shells (砲彈) 600; rifle
+ammunition 15,7[?]00; hand grenades 44; pistol ammunition 500. Other (其ノ他): motor vehicles (自動車) 54; light armoured
+vehicles / carriers (輕裝甲車) 6; motorcycles (オートバイ) 16; sound locator (聽音機) 1; searchlight (照空燈) 1.
+Remarks: 陣地構築材料無數ニアリ — "countless materials for building positions."

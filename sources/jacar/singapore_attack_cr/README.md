@@ -35,15 +35,17 @@
 
 ## Files
 
-- `page_map.csv`: all 229 pages. Pages not yet transcribed are typed from 40-dpi contact sheets and marked
+- `page_map.csv`: all 229 pages (rows for 616200-616600 refined). Pages not yet transcribed are typed from 40-dpi contact sheets and marked
   "not yet assessed" for legibility.
-- `transcript.md`: C14110616200, C14110616300 and C14110616400 in full (48 pages), Japanese then English, with all map and
-  sketch annotations.
-- `events.csv`: 25 rows so far (the move from China to the strait, the orders, and one header row per action from the
-  Part 2 force tables). `time` = Tokyo, `time_malaya` = Tokyo − 1:30.
-- `forces.csv`: 21 rows (J task organisations; C rows are the Japanese estimates of the enemy they met).
-- `results.csv`: 5 rows (enemy bodies counted per action). Own losses are expected in the chapter annex tables (not yet read).
-- `orders.csv`: 7 orders (114i Ko 35, Ko 41, Ko 45; Kame 15, 16, 21, 23).
+- `transcript.md`: C14110616200 to C14110616600 in full (116 pages), Japanese then English, with all map and sketch
+  annotations and the annex tables.
+- `events.csv`: 57 rows: the move from China to the strait, the orders, one header row per action from the Part 2 force
+  tables, and the 9-10 Feb actions timed to the minute. `time` = Tokyo, `time_malaya` = Tokyo − 1:30.
+- `forces.csv`: 30 rows (J task organisations; C rows are the Japanese estimates of the enemy they met).
+- `results.csv`: 21 rows: enemy bodies per action, and for 9-10 Feb own killed and wounded, ammunition expended, weapons lost,
+  prisoners and captures.
+- `orders.csv`: 24 orders (114i Ko 35, 41, 45, 48, 52, Ko 53-56; Kame 15, 16, 21, 23-34).
+- `strength.csv`: III/114i strength taking part from the annex 2 tables (9 Feb read; 10 Feb illegible).
 - `STANDS_NOTES.md`, `LEDGER_NOTES.md`: started with preliminary notes; to be completed by the last chunk.
 
 ## Legibility and conventions
@@ -122,40 +124,60 @@ Parts 2-3 also assess the enemy's quality and tactics, the weather, terrain and 
    (0598-0599) grade the shore: "landing suitable", "cliff, unsuitable", "mangrove swamp, unsuitable", "suitable at high
    tide but underwater obstacles", with a strait width of "a little under 1,000 m".
 
+## (c) Findings from chunk 2 (9-10 Feb, C14110616500 and C14110616600)
+
+1. **9 Feb, crossing:** III Bn (less 11 Coy) left E of Pt 153 at 20:30 Tokyo [19:00 Malaya] on 8 Feb, crossed in the third
+   trip after II Bn from 00:50 [23:20], first boat ashore 01:30 [00:00], landing complete ~04:50[?] [03:20]. The Army
+   preparation fire was planned 12:00-24:00 [10:30-22:30] on 8 Feb (0602-0607).
+2. **9 Feb, Pt 140:** as Left Wing reserve, III Bn followed the regiment SE towards Tengah and at 09:20 [07:50] met ~400
+   "Australian and Indian" troops with mountain guns who had been pushed off the 5th Division's front and had rallied on
+   prepared positions on Pts 140/120. Pt 140 was taken at 11:20 [09:50]; 82 bodies; own 6 killed, 20 wounded; a battalion gun
+   was destroyed by an enemy aircraft's bomb; captures included 2 carriers, 6 vehicles and a searchlight (0609-0629). This
+   answers the chunk-1 question: the "Pt 140 fight" was an encounter on the way inland, not the first-wave landing.
+3. **9 Feb evening:** the battalion reached the Choa Chu Kang road at the 15-mile post (16:20 [14:50]) and bivouacked SW of
+   Tengah; PW said ~5,000 enemy 2 km SE (0619-0622).
+4. **10 Feb, Jurong road:** III Bn was 114i's first line (114i now the Right[?] Wing, with II/18 Mtn Arty, 5th Independent AT
+   Coy and 2nd Coy 12th Engineers). It reached the Jurong Rd 12-mile post at 14:00 [12:30], surprised the enemy, and took
+   Pt 45 (14:55), Pt 85 (16:00), Pt 86 (16:55) and an AA position at Pt 95 (17:25) [13:25-15:55 Malaya]. Several hundred enemy
+   were cut off in the hollow S of Pt 85; 218 bodies, 30 PW; captures 15 HMG, 4 AA guns, 54 vehicles, 6 carriers, 16
+   motorcycles. Own losses 13 killed (3 officers), 28 wounded (0631-0666).
+5. **10 Feb night:** ordered at 20:10 [18:40] to cut the retreat SW of Bukit Timah; the 9th Coy commander was killed by shellfire
+   at Pt 155 about 21:00 [19:30]; III Bn held the heights SW of Pt 155 and Pt 186 against several night counter-attacks for a
+   dawn attack on 11 Feb (0651-0659).
+6. **Ammunition per battalion-day:** 9 Feb: HMG 2,340, LMG 665, rifle 333; 10 Feb: LMG 6,025, HMG 1,860, rifle 1,070, and 25
+   regimental-gun rounds (0628, 0665).
+7. **Terrain:** swamp belts and rubber N of the Jurong road slowed the attack; the water was unfit to drink. The 1:25,000 map
+   (1937 revision) was accurate; the 1:50,000 and 1:100,000 were not (0623-0624, 0660).
+8. **Orders:** the full text of Kame Op Orders 24-34 and 114i Op Orders 48, 52, Ko 53-56 is transcribed. 114i appears to change
+   from the Left Wing to the Right Wing on 10 Feb (the wing names are hard to read).
+9. **Officers:** annexes 1-1 and 1-2 list the company and platoon commanders by name. The Kimura (10 Coy), Mōri (11 Coy) and
+   Takani (12 Coy) platoons named in the narrative are identified there.
+
 ## Coverage
 
-- **Transcribed in full:** C14110616200 pp.1-3, C14110616300 p.1, C14110616400 pp.1-44 (frames 0552-0599; 48 pages).
-  Page 0553 is a blank redacted sheet (one line).
-- **Typed only (page_map from contact sheets):** C14110616500 to C14110617000 (181 pages, frames 0600-0779).
+- **Transcribed in full:** C14110616200 pp.1-3, C14110616300 p.1, C14110616400 pp.1-44 (frames 0552-0599);
+  C14110616500 pp.1-30 (frames 0600-0629); C14110616600 pp.1-38 (frames 0630-0666, plus the unnumbered target sheet p.32).
+  116 pages in total. Page 0553 is a blank redacted sheet (one line).
+- **Partly legible:** annex table 2-2 (0664). A dark gutter band hides most of the strength rows; the loss rows are read.
+  Uncertain readings are marked `[?]` throughout, mainly some order times (the minute digits) and some personal names.
+- **Typed only (page_map from contact sheets):** C14110616700 to C14110617000 (113 pages, frames 0667-0779).
 
 ## Progress (for continuation)
 
-- **Last done:** C14110616400 p.44 (frame 0599). Chunk 1 is complete: page_map for all 229 pages; transcript, CSVs and
-  README for 616200/616300/616400.
-- **Next:** C14110616500 p.1 (frame 0600), then 616600 to 617000 in order. Suggested chunks:
-  - chunk 2: 616500 (30 pp) + 616600 pp.1-25;
-  - chunk 3: 616600 pp.26-38 + 616700 (26 pp) + 616800 pp.1-20;
-  - chunk 4: 616800 pp.21-32 + 616900 + 617000, then STANDS_NOTES and LEDGER_NOTES in full.
+- **Last done:** C14110616600 p.38 (frame 0666). Chunk 2 is complete: transcript, page_map rows, events/forces/results/orders/
+  strength CSVs, and STANDS_NOTES additions for 616500 and 616600.
+- **Next:** C14110616700 p.1 (frame 0667: the chapter on the fight near Pt 45/145 SW of Bukit Timah, 11 Feb), then 616800,
+  616900 and 617000. Suggested chunks:
+  - chunk 3: 616700 (26 pp) + 616800 (32 pp);
+  - chunk 4: 616900 (40 pp) + 617000 (15 pp), then STANDS_NOTES and LEDGER_NOTES in full.
 - **What a fresh agent must know:**
-  - **Workflow:** scripts and images are in `/tmp/claude-0/s/046771463014/scratchpad/work/sgatk/` (contact sheets
-    `sheet_part_0*.png`; `scripts/pm.py` regenerates page_map.csv, so edit the CSV directly afterwards rather than rerun
-    it). A workable reading setup is `pdftoppm -r 110`, then crop the bottom 12 % and `-fuzz 15% -trim`, then a 2-page
-    montage per image. That is legible for this hand; zoom to 170-200 dpi only for numbers and marginalia.
-  - **Page_map caveats:**
-    - Pages after 616400 have provisional types and the summary "not yet transcribed". Update the summary and legibility
-      as you go.
-    - 616600 p.32 is a split-filming target sheet with no frame.
-    - 616600 pp.33-34 are the two halves of one A3 map (frames 0661-0662). p.38 = 0666 was checked.
-    - Each chapter ends with a map and 2-4 annex tables, probably personnel (附表第二ノ一 to ノ五 are cited on 0560-0564),
-      losses and ammunition. Put strengths in `strength.csv` and own losses in `results.csv`.
-  - **Questions to settle from the narrative chapters:**
-    - Where III Bn actually crossed and fought on 9 Feb. Order Ko 45 makes it the reserve, but Part 2 credits it with the
-      Pt 140 fight, the left first line's objective.
-    - The exact Pt 45 / 145 and 180 / 280 m readings.
-    - Whether the "カランジ/カラン" river is Sungei Kranji (it cannot be, if the 5/18 Div boundary is the Sarimbun river
-      mouth) or a smaller stream west of Sarimbun.
-  - **Stand comparison:**
-    - The 5 Div report (`div5_cr_singapore`) has the artillery registration 15:00-17:00 and preparation from 18:00
-      Tokyo on 8 Feb. Order Ko 45 plans fire from 12:00 Tokyo; check the actual time in 616500.
-    - Stands S34, S35, S37, S39, S41 and S44 are the likely ones. S45 and S49 are probably not touched by this
-      battalion; check 616900 for 13-15 Feb.
+  - **Workflow:** chunk 2 used `/tmp/claude-0/s/046771463014/scratchpad/work/sgatk2/`. `prep4.sh <dir> <out> n1 n2 n3 n4`
+    makes a 4-page row; it works for the large hand of the early pages. `prep2.sh <ref> n1 n2 <out>` makes 2 pages at 150 dpi,
+    1150 px tall; use it for denser pages. Tables are landscape with the table in the left half: render at 220 dpi, trim, then
+    crop about 9-45 % of the width and 0-75 % of the height, and `-normalize` the faint ones.
+  - **Each chapter has the same structure:** a narrative with Kame orders, then a map, then annexes 1-n (officers), 2-n
+    (strength taking part and killed/wounded; parenthesised figures beside the numbers, meaning not stated), 3-n (ammunition
+    and weapons lost) and 4-n (captures). The 11 Feb annexes should be 1-3 to 4-3.
+  - **Names:** the battalion's orders are 亀作命 (Kame) Nos. 24-34 so far; the regimental orders are 歩一一四作命(甲) Nos. 48-56.
+    The writer gives the imperial year as 二六〇三 (sic, for 2602).
+  - **Repeated uncertain term:** 「兩[?]兵[?]線路」 (0616, 0647), possibly a railway or a track.
