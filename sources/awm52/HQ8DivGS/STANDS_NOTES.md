@@ -190,3 +190,55 @@ C_2_15FD 3 Feb 16×25pr + 4×18pr + 10×4.5H, 9 Feb less 4×25pr, 3×18pr, 1×4.
 ## New stand candidates
 
 None. The HQ log gives no stand with start, end, units and outcome all stated that is not already in the table.
+
+## Addendum: syndicate reports (NOT APPLIED)
+
+Second pass over 4470537 (notes-p9–12, 24–93, 107–121, 125–127; extracts in `lessons.md` sections 3, 6a, 10–23). These are Changi
+syndicate treatises written from memory in Oct 1942; none gives a stand's start, end, units and outcome together.
+
+**New stand candidates.** One, weak:
+- Buloh Kasap bridge (27 Aus Bde withdrawal S of Segamat, c. 21 Jan 42 [date not in source]): "the ground on the S. side of the river
+  was ideally suited to defence but the troops moved further back when the bridge was blown and the Japs repaired it as they wanted
+  to" (notes-p62). No times, units or losses given; only add as a stand if Wigmore or the 27 Bde/2/26–2/30 diaries supply them.
+  Otherwise use it as R-BRG-1 evidence (uncovered demolition).
+
+**Evidence for existing stands** (no field changes proposed):
+- S34 Sarimbun / NW beaches: "two platoons of M.M.G.s, in section posts, were in action from 2130 hrs to 0230 hrs on the following
+  morning at ranges down to 20 yds"; not overrun (notes-p111). The 2130 start is an hour before the S34 start of 22:30; treat as
+  memory, not a correction. Infiltration at the landing "to previously selected R.V.s in rear" (notes-p43). Two days later "one
+  platoon was in action in daylight for two hours covering the withdrawal of 20th[?] Bn" (notes-p111): probably 2/20 Bn, 10–11 Feb.
+- S26 Bakri: "At BAKRI when the Japanese Imperial Guard attacked 2/29 Bn their men received far more than they gave, & were forced to
+  flee"; 2/29 casualties "from rifle & LMG nests in trees" (notes-p46; notes-p43).
+- S27 Parit Sulong: "approx 120 A.I.F. and [?] Indian wounded" captured and killed (notes-p44). Fits the c_losses/notes field only
+  as a memory figure.
+- S22/S23 Gemas: "after the ambush by 2/30 Bn, enemy planes were quickly overhead & rendered close support to their own fwd tps"
+  (notes-p43); supports `air` = J for S23.
+- S36 Kranji / 22 Bde front: "Approx 1 Coy of enemy who filtered through 2/20 Bn area of Kranji front, passing by a battery of 2/15 Fd
+  Regt without molesting it" (notes-p71); the stand the "Kranji front" means is unclear [?].
+- S31 Nithsdale / Jemaluang: "Prams, rickshaws, and bicycles roped together were used to carry M.M.G. and portions of mountain guns"
+  at Jemaluang (notes-p71).
+
+**Rule-ledger evidence** (quantitative items only):
+- **R-MORT-1**: J 2" ~700 yd, J 4" ~4000 yd, British 2" 475 yd, British 3" 1500 yd (notes-p32); British 3" max 1600 yd (notes-p114);
+  J 4" "4000[?]x" (notes-p46); Gordon's "[3/5/8],000" overtyped (notes-p115); mortars as batteries need ~4000 yd range (notes-p39);
+  two detachments' mortars in one truck by divisional order (notes-p34); J mountain gun ~3000 yd, crew 12 (notes-p66).
+- **R-TIME-1**: up to 60 men with bicycles per 3-ton truck (notes-p57); up to 80 per 3-ton GS on short hauls, from reports (notes-p118);
+  British load 15–20 men per 3-ton (notes-p44); fully equipped Japanese run 2–3 mi (notes-p57); whole companies moved by bicycle or
+  collected transport (notes-p52; notes-p65); 100 men to haul a mountain gun (notes-p118); halts of "some hours" after a success, on
+  at least 2 occasions (notes-p72).
+- **R-CUT-1**: road cut "one or two mls beyond the point where first contact had been made" (notes-p43).
+- **R-BRG-1**: five bridges blown by night and overcome by next morning (notes-p45); roads and bridges usable "within a mere matter of
+  hours" (notes-p27); one span blown in most bridges Johore Bahru[?]–K.L., jacked and pig-styed (notes-p126).
+- **R-WEAR-1**: Japanese front line relieved every 24 h at dusk (notes-p58); British fighting 15–18 h a day, some units a week in action
+  (notes-p59); light-automatic gunners had fired ~10 rds per gun before action (notes-p59); "two drivers ... on any trip of over 100
+  miles" (notes-p119); Bn tpt pl 1 Sgt, 1 Cpl, 55 drivers (notes-p120); 36 grenades 24 per platoon (notes-p29).
+- **R-MG-1**: MMG platoons in section posts 2130–0230 at the landing, ranges to 20 yd, not overrun (notes-p111); one platoon two hours
+  covering a withdrawal (notes-p111); MG pl transport 6 × 1-ton trucks, 3 + 1 M/C proposed, 2 + 1 minimum (notes-p111); 2/4 MG Bn 13
+  months' training without infantry exercises (notes-p112).
+- **R-C2-1**: 109 set with dipole "good for 20-hour service up to 100 miles"; 108 set inadequate in Bns (notes-p93; notes-p92); 6-line
+  switchboards for Bns (notes-p84).
+- **R-FOG-1**: visibility in rubber "never more than a few hundred yards", jungle "almost nil" (notes-p51); average target distance
+  "100x-150x or less" (notes-p73).
+- **R-ARTY-1** and **R-C2-2**: no new quantitative items (qualitative only: artillery under Bn command worked, centralised control lost
+  time on the Island, notes-p92; a new officer affects discipline, notes-p64).
+- **R-AIR-1**, **R-CBT-2**, **R-AMB-1**: no new quantitative items.

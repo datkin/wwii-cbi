@@ -49,9 +49,12 @@ the Gemencheh ambush (2/30 diary ~16:20).
 **4470537 (notes and reports).**
 - Changi lectures and syndicate treatises, Oct–Nov 1942, from the HQ 22/27 Mixed Bde Gp officers' course (instructions notes-p105–106).
   - Galleghan's lessons lecture (notes-p3–5) and Hunt's artillery notes (notes-p6–8).
-  - Directing-staff comments (notes-p9–12).
+  - Directing-staff comments (notes-p9–12; the first form is dated 24 Feb 43 and may belong to a later course).
   - Kappe's "Notes on operations in Malaya" (notes-p96–104; carbon notes-p15–22).
-  - Syndicate treatises on infantry, mortars, artillery troop, signals, carriers, MMG, battalion transport, RAE and pioneers.
+  - Syndicate treatises on infantry (notes-p24–31, 43–75), mortars (notes-p32–42, 114–116), artillery troop (notes-p76–81),
+    signals (notes-p82–84), carriers (notes-p85–89), suggestions (notes-p91–93), MMG (notes-p108–113), battalion transport
+    (notes-p117–121), RAE (notes-p122–124) and pioneers (notes-p125–127, 107). All were read in full and extracted in `lessons.md`
+    (sections 3, 6a and 10–23 were added in a second pass).
   - "Japanese Army" notes (notes-p94–95).
 - Pay Office note (notes-p23); POW diet list (notes-p90).
 - AA&QMG covering letter, 5 Mar 1946 (notes-p2).
@@ -64,8 +67,9 @@ the Gemencheh ambush (2/30 diary ~16:20).
 - `transcript.md` has **93 `[?]` and 46 `[illeg]`**, excluding the conventions line. The `[illeg]` cluster in the 21 Jan remarks
   (5 lines) and the faded 4–8 Feb pages.
 - In 4470537, the typescripts and clear manuscripts read well. The DS comments (notes-p9–12), the "Lessons learned" syndicate
-  (notes-p43–50) and the pioneer report (notes-p125–127) are poor.
-- `lessons.md` has 7 `[?]`.
+  (notes-p43–50) and the pioneer report (notes-p125–127) are poor; the signals typescript p.1 (notes-p82) is a near-blank carbon.
+  Most syndicate signatures and name strips are only partly legible.
+- `lessons.md` has 67 `[?]` and 19 `[illeg]`, most of them in author names.
 
 ## (a) Day-by-day summary
 
@@ -206,7 +210,11 @@ the Gemencheh ambush (2/30 diary ~16:20).
 See `lessons.md`. The most model-relevant claims are:
 - Japanese repair of six 60-ft road gaps within 6 h (notes-p122; R-BRG-1).
 - The 2-pdr and the 25-pdr AP/HE "practical certainty" against Japanese tanks (notes-p101; R-CBT-2).
-- The Japanese 4" mortar out-ranges the 3" (~5,000 vs 1,600 yd; notes-p115).
+- The Japanese 4" mortar out-ranges the 3" (about 4,000 vs 1,500–1,600 yd; notes-p32, notes-p46, notes-p114; Gordon's "5[?],000" at
+  notes-p115 is an overtyped digit).
+- Japanese 3-ton lorries carried up to 60 men with bicycles (notes-p57), or 80 on short hauls by report (notes-p118); the Japanese
+  cut the road 1–2 mi behind the point of contact (notes-p43).
+- Two MMG platoons held section posts at the Singapore landing from 2130 to 0230 without being overrun (notes-p111; R-MG-1).
 - Japanese artillery weak but mobile and air-spotted (notes-p77–79).
 - Pay records of 819 killed and 2,215 missing (notes-p23; R-DISP-1).
 
@@ -218,7 +226,10 @@ See `lessons.md`. The most model-relevant claims are:
 3. The 14 Jan 1130 and 8 Feb 2240/"2130" times are early against unit and Japanese sources. Do not use the HQ log for start times.
 4. The p.46 phase-line wording (Paris right / "(27) Bde right", "See note III ?") is unresolved.
 5. The 2 Feb ammunition limits for 25pr and 4.5 How (13[?], 39[?] rpg) need a re-read at higher resolution.
-6. 4470537: the syndicate treatises at notes-p24–75, 82–93, 107–113 and 117–121 are page-mapped and summarised but not extracted verbatim.
-   The truck-lift (60/80 men) and short mortar-range figures seen there need page verification before use.
+6. **Resolved (Dec 2026).** The syndicate treatises (notes-p24–93, 107–121, 125–127) are now read and extracted in `lessons.md`.
+   Truck lift: 60 men with bicycles per 3-ton truck (notes-p57) and 80 men per 3-ton GS for short hauls, "from reports only"
+   (notes-p118); the first pass's "30-cwt 80" was a misreading. Mortar ranges: J 2" ~700 yd, J 4" ~4000 yd, British 2" 475 yd,
+   British 3" 1500 yd (notes-p32); 3" max 1600 yd (notes-p114). The Gordon 4" figure (notes-p115) stays "[3, 5 or 8],000": the digit
+   is overtyped. Still open: the DS comments (notes-p9–12) are dated 24 Feb 43, so their link to the Oct 42 syndicates is unproven.
 7. Unit ids not in `units/units.csv`: Pasir Laba fort battery; No 2 Coy AASC; 2/3 Reserve MT Coy. 6/15 Ind Bde = `C_6_15BDE`;
    Res Bn = `C_ASRB`; Tomforce = `C_TOM`.
